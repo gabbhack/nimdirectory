@@ -14,6 +14,27 @@
       <a href="/?tag={{ tag }}" data-tag="{{ tag }}" data-nim="{{ tag }}" data-nimony="{{ nimonyTag }}">{{ tag }}</a>
     {% endfor %}
   </div>
+  {% if data.boards.len > 0 %}
+    <section id="highlights" aria-label="Package rankings">
+      <div class="rank-head">
+        <h2>Package rankings</h2>
+        <a href="/analytics.html">Explore the ecosystem →</a>
+      </div>
+      <div class="front-boards">
+        {% for i, board in data.boards %}
+          {% if i < 3 %}
+            <input id="rank-{{ i }}" class="visually-hidden" name="ranking" type="radio" {% if i == 0 %}checked{% endif %}>
+            <label for="rank-{{ i }}">{{ board.tab }}</label>
+            <section>
+              <h3><a href="/analytics.html#{{ board.id }}">{{ board.title }}</a></h3>
+              <p>{{ board.caption }}</p>
+              {{ boardList(board, 3) | safe }}
+            </section>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </section>
+  {% endif %}
   <div class="toolbar">
     <nav class="filters" aria-label="Package collections">
       <a href="/" id="all" aria-current="page">All packages <span>{{ count }}</span></a>

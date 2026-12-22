@@ -1,5 +1,6 @@
 // Apply the saved preference before the first paint, even on a package page.
 const root = document.documentElement;
+if (location.pathname === '/' && location.search) root.classList.add('filtered');
 root.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 try {
   const saved = localStorage.getItem('theme');
@@ -32,12 +33,15 @@ addEventListener('DOMContentLoaded', () => {
   document.addEventListener('click', event => {
     if (!menu.contains(event.target)) showMenu(false);
   });
-  if (location.pathname === '/about.html') document.querySelector('#about-link').setAttribute('aria-current', 'page');
+  for (const link of nav.querySelectorAll('a')) {
+    if (link.getAttribute('href') === location.pathname) link.setAttribute('aria-current', 'page');
+  }
 
   const command = document.querySelector('#cmd');
   if (!command) return;
   // Keep the README close to the install command on narrow screens.
   if (matchMedia('(max-width: 860px)').matches) document.querySelector('.metadata').open = false;
+  if (location.hash === '#used-by' && document.querySelector('#used-by')) document.querySelector('#used-by').open = true;
   command.addEventListener('click', () => command.select());
   const status = document.querySelector('#copy-result');
   let timeout;

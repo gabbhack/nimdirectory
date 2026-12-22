@@ -82,3 +82,23 @@ test('year rollover: retain old observations on failure, then retry', async t =>
   assert.deepEqual(fallback, saved);
   assert.equal((await starEvents(repos, 2025, fallback)).years[1][2025], 10);
 });
+
+test('rank only complete seven and thirty day download windows, including observed zeroes', () => {
+  const points = Array.from({ length: 31 }, (_, i) => [`2026-03-${String(i + 1).padStart(2, '0')}`, 10, i === 0 ? null : i]);
+  const results = days => activity(pkg({}).github, { points: days, files: { a: 465 } });
+  assert.equal(results(points).downloads7, 189);
+  assert.equal(results(points).downloads30, 465);
+  assert.equal(results(points.slice(0, 30)).downloads30, -1);
+  assert.equal(results(points.filter((_, i) => i !== 27)).downloads7, -1);
+  points[30][2] = 0;
+  assert.equal(results(points).downloads7, 159);
+  points[30][2] = null;
+  assert.equal(results(points).downloads7, -1);
+});
+
+test('seven-day star changes compare exact dates, not the last seven rows or the sum of star events', () => {
+  const change = points => activity(pkg({}).github, {points}).starChange7;
+  assert.equal(change([['2026-01-31', 9, null], ['2026-02-07', 13, null]]), 4);
+  assert.equal(change([['2026-01-31', 9, null], ['2026-02-07', 8, null]]), -1);
+  assert.equal(change([['2026-01-31', 9, null], ['2026-02-08', 13, null]]), undefined);
+});

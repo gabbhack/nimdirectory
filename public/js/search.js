@@ -236,6 +236,9 @@ async function render(typing = false) {
   sort.options[0].disabled = !q;
   sort.value = ['name', 'stars', 'updated'].includes(order) ? order : q ? 'relevance' : 'stars';
   $('#nimony-note').hidden = !nimony;
+  const highlights = $('#highlights');
+  if (highlights) highlights.hidden = !!(q || tag || nimony || sort.value !== 'stars');
+  document.documentElement.classList.remove('filtered');
   for (const id of ['all', 'nimony']) {
     if ((id === 'nimony') === nimony) $('#' + id).setAttribute('aria-current', 'page');
     else $('#' + id).removeAttribute('aria-current');

@@ -28,6 +28,25 @@ try {
   assert(homeFiles.includes('/js/initial.json'));
   assert(!homeFiles.some(path => /packages\.json|stats\.json|previews\/|pagefind\/|fuse\.js/.test(path)));
   assert(await $('#more').isHidden());
+  assert(await $('#highlights').isVisible());
+  assert.equal(await $('#highlights .ranking a').first().getAttribute('href'), '/pkg/canvas.html#releases');
+  await page.setViewportSize({ width: 320, height: 800 });
+  await $('label[for=rank-1]').tap();
+  assert.equal(await $('#highlights .ranking:visible a').first().getAttribute('href'), '/pkg/colors.html#used-by');
+  await fits();
+  await $('#highlights .rank-head a').tap();
+  await page.waitForURL('**/analytics.html');
+  assert.equal(await $('#analytics-link').getAttribute('aria-current'), 'page');
+  assert.equal(await $('.columns time').count(), 22);
+  assert.equal(await $('#downloads .ranking strong').first().textContent(), '160');
+  assert.equal(await $('.topics a').first().textContent(), 'graphics3');
+  await fits();
+  await $('#dependencies .ranking a').first().tap();
+  await page.waitForURL('**/pkg/colors.html#used-by');
+  assert(await $('#used-by').evaluate(el => el.open));
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await page.goto('/');
+  await $('.card').first().waitFor();
   const first = $('.card').first();
   // The text and the row's blank margin are native links, not JS redirects.
   assert(await first.locator('.license, time').evaluateAll(fields => fields.length === 2 && fields.every(field => {
@@ -62,6 +81,7 @@ try {
   const search = $('#search');
   assert.equal(await $('form[role=search] input[type=checkbox]').count(), 0);
   await search.fill('canv');
+  assert(await $('#highlights').isHidden());
   await $('#completions li').first().waitFor();
   await search.press('ArrowDown');
   assert.equal(await search.getAttribute('aria-activedescendant'), 'choice-0');
@@ -137,8 +157,11 @@ try {
   await fits();
   await $('.package-nav a[href="#releases"]').tap();
   await $('#releases').waitFor();
-  assert.match(await $('#releases h2').textContent(), /160 release asset downloads/);
-  assert.equal(await $('#releases meter').count(), 2);
+  assert.equal(await $('.download-summary strong').textContent(), '160');
+  assert.equal(await $('#releases meter, #releases progress').count(), 0);
+  assert.equal(await $('.split-chart circle').count(), 2);
+  assert.deepEqual(await $('.releases tbody td:last-child').allTextContents(), ['31.2%', '—', '68.8%']);
+  assert(await $('.releases time').first().isVisible());
   await fits();
   await page.goBack();
   await $('#activity').waitFor();
@@ -150,6 +173,7 @@ try {
   await $('.card').first().waitFor();
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
   assert.equal(await $('.card').count(), 2);
+  assert(await $('#highlights').isHidden());
   await search.fill('grap');
   await $('#completions li').filter({ hasText: 'Tag' }).first().tap();
   await page.waitForURL(/tag=graphics/);
