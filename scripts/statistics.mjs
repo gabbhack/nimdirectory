@@ -4,6 +4,11 @@ import { starEvents } from './star-events.mjs';
 const sum = files => Object.values(files).reduce((a, b) => a + b, 0);
 const dayMs = 86_400_000;
 
+function recentPoints(previous, day) {
+  const cutoff = Date.parse(day) - 90 * dayMs;
+  return (previous.points || []).filter(([d]) => d <= day && Date.parse(d) > cutoff);
+}
+
 // Keep one observation per UTC day. Store the last two sets of counters so
 // another deployment today can still compare to yesterday, not this morning.
 export function observe(pkg, day, previous = {}) {
@@ -11,7 +16,8 @@ export function observe(pkg, day, previous = {}) {
   const complete = !cursor && releases.length === count && releases.every(r => r.files !== null);
   const files = complete ? Object.assign({}, ...releases.map(r => r.files)) : null;
   const baseline = previous.day === day ? previous.baseline : previous.files;
-  const points = (previous.points || []).filter(([d]) => d < day && Date.parse(day) - Date.parse(d) < 90 * dayMs);
+  const points = recentPoints(previous, day);
+  if (points.at(-1)?.[0] === day) points.pop();
   const yesterday = points.at(-1)?.[0];
   let downloads = null;
   if (files && Object.keys(files).length && baseline && Date.parse(day) - Date.parse(yesterday) === dayMs) {
@@ -72,21 +78,37 @@ export function activity(repo, snapshot, years) {
   };
 }
 
+export function updateHistory(packages, day, previous = {}) {
+  const repos = packages.filter(p => p.github?.id && p.stars != null);
+  const history = {};
+  for (const pkg of repos) {
+    const { id } = pkg.github;
+    history[id] ??= observe(pkg, day, previous[id]);
+  }
+  // Count this run before carrying over missing repositories. Even a snapshot
+  // published earlier today is not evidence that this collection succeeded.
+  const observed = Object.keys(history).length;
+  for (const [id, snapshot] of Object.entries(previous)) {
+    if (Object.hasOwn(history, id)) continue;
+    const points = recentPoints(snapshot, day);
+    if (points.length) history[id] = { ...snapshot, points };
+  }
+  return { repos, history, observed };
+}
+
 export async function statistics(packages) {
   const file = process.env.NIMDIR_HISTORY;
   const saved = file ? JSON.parse(readFileSync(file, 'utf8')) : {};
   const day = new Date().toISOString().slice(0, 10);
-  const repos = packages.filter(p => p.github?.id && p.stars != null);
+  const { repos, history, observed } = updateHistory(packages, day, saved.history);
   const year = Number(day.slice(0, 4)) - 1;
   const archive = process.env.NIMDIR_GITHUB === '1' && !process.env.NIMDIR_SOURCE
     ? await starEvents(repos.map(p => p.github), year, saved.archive) : saved.archive;
-  const history = {};
   for (const pkg of repos) {
     const { id } = pkg.github;
-    history[id] ??= observe(pkg, day, saved.history?.[id]);
     pkg.activity = activity(pkg.github, history[id], archive?.years[id] || pkg.github.years);
   }
   // Published together with the site. PRs and failed builds cannot advance
   // the baseline. This file is for the next build, not a browser download.
-  writeFileSync('public/stats.json', JSON.stringify({ history, archive }));
+  writeFileSync('public/stats.json', JSON.stringify({ history, observed, archive }));
 }

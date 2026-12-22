@@ -32,9 +32,9 @@ export function prepare(pkg) {
     console.warn(`Can't render ${pkg.name}: ${error.message}`);
   }
   const summary = [...(pkg.description || manifest.description || `Read the documentation and installation instructions for ${pkg.name}.`).replace(/\s+/g, ' ').trim()];
-  const nimk = pkg.manifest?.name?.endsWith('.nimk');
-  const tag = /^v?\d+(?:\.\d+){1,3}$/.test(pkg.pnakTag) ? pkg.pnakTag : '';
-  const pnakUrl = source.repo && !source.path && (!nimk || tag) ? url + (tag ? `#${tag}` : '') : '';
+  const manifestName = pkg.manifest?.name || '';
+  const tag = manifestName.endsWith('.nimk') && /^v?\d+(?:\.\d+){1,3}$/.test(pkg.pnakTag) ? pkg.pnakTag : '';
+  const pnakUrl = source.repo && !source.path && (manifestName.endsWith('.nimble') || tag) ? url + (tag ? `#${tag}` : '') : '';
   const fileUrl = file => file && source.blob ? source.blob + source.path + file.name : '';
   return {
     name: pkg.name, url, owner: source.repo?.split('/')[0], unlisted: pkg.unlisted,

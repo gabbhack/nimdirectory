@@ -11,6 +11,8 @@ const batchSize = 24;
 const number = new Intl.NumberFormat('en');
 let packages, fuse, matches, params, timer, byHit;
 let initialRequest, catalogRequest;
+// A cancelled search can populate the cache while matches still holds the first page.
+let showingInitial = false;
 let textHits = new Map();
 let revision = 0;
 let showSuggestions = false;
@@ -264,6 +266,7 @@ async function render(typing = false) {
       if (current !== revision) return;
       const group = nimony ? 'nimony' : 'all';
       matches = page[group];
+      showingInitial = true;
       textHits.clear();
       status.textContent = '';
       appendBatch();
@@ -287,6 +290,7 @@ async function render(typing = false) {
     console.error(error);
     return;
   }
+  showingInitial = false;
   const include = pkg => (!nimony || pkg.nimony) &&
     (!tag || pkg.tags.some(t => t.toLowerCase() === tag.toLowerCase()));
   textHits = new Map();
@@ -386,12 +390,13 @@ $('#clear').addEventListener('click', () => {
 sort.addEventListener('change', () => update({ sort: sort.value === 'relevance' ? '' : sort.value }));
 more.addEventListener('click', async () => {
   const current = revision;
-  if (!packages) {
+  if (showingInitial) {
     more.disabled = true;
     try {
       const all = await fullCatalog();
       if (current !== revision) return;
       matches = all.filter(pkg => params.get('nimony') !== '1' || pkg.nimony);
+      showingInitial = false;
       matches.sort((a, b) => (b.stars ?? -1) - (a.stars ?? -1));
     } catch (error) {
       if (current === revision) status.textContent = 'Could not load more packages. Reload the page to try again.';

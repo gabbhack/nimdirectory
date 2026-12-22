@@ -1,5 +1,6 @@
 import GithubSlugger from 'github-slugger';
 import hljs from 'highlight.js';
+import { DomUtils, parseDocument } from 'htmlparser2';
 import { Marked } from 'marked';
 import sanitizeHtml from 'sanitize-html';
 
@@ -13,7 +14,7 @@ export function renderReadme(file, source) {
   const markdown = new Marked({ renderer: {
     heading({ tokens, depth }) {
       const title = this.parser.parseInline(tokens);
-      const plain = title.replace(/<[^>]*>|&\w+;/g, '');
+      const plain = /[<&]/.test(title) ? DomUtils.textContent(parseDocument(title)) : title;
       const slug = slugger.slug(plain);
       headings.add(slug);
       // Some tables of contents omit the section numbers (1.2. Setup).
