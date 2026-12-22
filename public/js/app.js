@@ -36,6 +36,8 @@ addEventListener('DOMContentLoaded', () => {
 
   const command = document.querySelector('#cmd');
   if (!command) return;
+  // Keep the README close to the install command on narrow screens.
+  if (matchMedia('(max-width: 860px)').matches) document.querySelector('.metadata').open = false;
   command.addEventListener('click', () => command.select());
   const status = document.querySelector('#copy-result');
   let timeout;

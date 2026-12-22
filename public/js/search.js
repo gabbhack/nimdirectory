@@ -47,8 +47,9 @@ function snippet(el, text) {
 function card(pkg, fragment) {
   const el = $('#card').content.firstElementChild.cloneNode(true);
   const find = selector => el.querySelector(selector);
-  const link = find('h2 a');
-  link.textContent = pkg.name;
+  const link = find('.package-link');
+  find('h2').textContent = pkg.name;
+  link.setAttribute('aria-label', pkg.name);
   link.href = `/pkg/${encodeURIComponent(pkg.id)}.html`;
   find('.version').textContent = pkg.archived ? 'Archived' : pkg.version || '';
   if (pkg.stars == null) find('.stars').remove();
@@ -62,7 +63,7 @@ function card(pkg, fragment) {
     if (anchor?.startsWith('readme-')) link.href = link.getAttribute('href') + '#' + anchor;
   } else find('p').textContent = pkg.description || 'No description available.';
   const tags = find('.tags');
-  if (pkg.nimony) {
+  if (pkg.nimony && params.get('nimony') !== '1') {
     const badge = document.createElement('a');
     badge.className = 'badge';
     badge.href = '/?nimony=1';
@@ -78,14 +79,18 @@ function card(pkg, fragment) {
     a.href = '/?tag=' + encodeURIComponent(tag);
     tags.append(a);
   }
-  const repo = find('.card-footer a');
+  const repo = find('.repo');
   if (pkg.url) {
     repo.href = pkg.url;
     repo.title = pkg.url;
-    find('.card-footer a span').textContent = pkg.owner || 'Repository';
+    find('.repo span').textContent = pkg.owner || 'Repository';
   } else repo.remove();
-  if (pkg.license) find('.license span').textContent = pkg.license;
-  else find('.license').remove();
+  find('.license').textContent = pkg.license || '';
+  if (pkg.updated) {
+    const date = find('time');
+    date.textContent = date.dateTime = pkg.updated;
+    date.title = `Last commit: ${pkg.updated}`;
+  } else find('time').remove();
   return el;
 }
 
@@ -187,15 +192,12 @@ async function render(typing = false) {
   const order = params.get('sort');
   sort.options[0].disabled = !q;
   sort.value = ['name', 'stars', 'updated'].includes(order) ? order : q ? 'relevance' : 'stars';
-  $('#headline span').textContent = nimony ? 'Nimony' : 'Nim';
-  $('#intro').textContent = nimony
-    ? 'Nim 3 projects from Nimble and GitHub. Check each README for compatibility.'
-    : 'Find libraries and tools for your next project.';
-  for (const id of ['all', 'packages-link', 'nimony', 'nimony-link']) {
-    const selected = id.startsWith('nimony') === nimony;
-    if (selected) $('#' + id).setAttribute('aria-current', 'page');
+  $('#nimony-note').hidden = !nimony;
+  for (const id of ['all', 'nimony']) {
+    if ((id === 'nimony') === nimony) $('#' + id).setAttribute('aria-current', 'page');
     else $('#' + id).removeAttribute('aria-current');
   }
+  input.placeholder = full.checked ? 'Search READMEs' : 'Search packages';
   for (const a of document.querySelectorAll('.suggestions a')) {
     const topic = nimony ? a.dataset.nimony : a.dataset.nim;
     a.dataset.tag = a.textContent = topic;
@@ -311,6 +313,7 @@ try {
     ],
     threshold: 0.3, ignoreLocation: true,
   });
+  $('#all span').textContent = number.format(packages.length);
   if (!packages.some(pkg => pkg.stars != null)) sort.options[1].textContent = 'Registry order';
   render(document.activeElement === input);
 } catch (error) {

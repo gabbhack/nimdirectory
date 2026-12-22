@@ -15,12 +15,11 @@
   <a href="#main" class="skip">Skip to content</a>
   <header class="top">
     <div class="wrap top-inner">
-      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="36" height="36">Nim Directory</a>
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/" id="packages-link">Packages</a>
-        <a href="/?nimony=1" id="nimony-link">Nimony <span class="mini">Nim 3</span></a>
+        {% block collections %}<a href="/?nimony=1" id="nimony-link">Nimony</a>{% endblock %}
         <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Publish a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -36,7 +35,7 @@
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Built with <a href="https://nim-lang.org/">Nim</a> · {{ buildTime }}</span>
+      <span>Index updated {{ buildTime }}</span>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
