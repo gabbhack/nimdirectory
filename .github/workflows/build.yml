@@ -1,32 +1,87 @@
 name: Build
 
 on:
+  pull_request:
+  push:
+    branches: [master]
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '17 0 * * *'
+  workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: directory-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v3
-
-      - name: Set up Nim
-        uses: jiro4989/setup-nim-action@v1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+      - uses: jiro4989/setup-nim-action@ffdfa74c59695df1548c2048caf44dc1c60220a3 # v2.5.2
+        with:
+          nim-version: '2.4.4'
           repo-token: ${{ secrets.GITHUB_TOKEN }}
-          nim-version: 1.6.12
+      - name: Install locked dependencies
+        run: |
+          npm ci --ignore-scripts
+          nimble install -dy
+          nimble setup -y
+      - name: Test build and search with local data
+        run: |
+          npm test
+          NIMDIR_SOURCE=tests/packages.json nimble make
+          CHROMIUM=$(command -v google-chrome) npm run test:browser
 
-      - name: Install dependencies
-        run: nimble install -d -y
+      # Fork PRs use the same offline tests, without a token or network crawl.
+      - name: Restore public source files by Git blob ID
+        if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .cache/sources.json
+          key: sources-v1-${{ github.run_id }}
+          restore-keys: sources-v1-
+      - name: Build current registry and full-text index
+        if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NIMDIR_GITHUB: '1'
+        run: |
+          nimble make
+          node scripts/verify.mjs
+          tar -czf directory.tar.gz -C public .
+      - name: Save site for preview or deployment
+        if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: directory
+          path: directory.tar.gz
+          retention-days: 5
+          compression-level: 0
 
-      - name: Build
-        run: nimble make
-
-      - name: Deploy
-        uses: peaceiris/actions-gh-pages@v3
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: directory
+      - name: Unpack verified static site
+        run: mkdir public && tar -xzf directory.tar.gz -C public
+      - name: Publish to GitHub Pages
+        uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4.1.0
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./public

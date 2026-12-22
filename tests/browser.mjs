@@ -1,0 +1,96 @@
+import assert from 'node:assert/strict';
+import { chromium } from 'playwright';
+import { spawn } from 'node:child_process';
+import { once } from 'node:events';
+
+// Run against built HTML, including our actual CSP, Pagefind WASM and local assets.
+const server = spawn('python3', ['-u', '-m', 'http.server', '0', '-b', '127.0.0.1', '-d', 'public']);
+const errors = [];
+let browser;
+try {
+  const [banner] = await once(server.stdout, 'data');
+  const baseURL = `http://127.0.0.1:${banner.toString().match(/port (\d+)/)[1]}`;
+  browser = await chromium.launch({ executablePath: process.env.CHROMIUM });
+  const page = await browser.newPage({ baseURL, colorScheme: 'light', hasTouch: true });
+  page.setDefaultTimeout(5000);
+  page.on('pageerror', error => errors.push(error.message));
+  page.on('console', message => { if (message.type() === 'error') errors.push(message.text()); });
+  await page.route('https://**', route => route.fulfill({ contentType: 'image/svg+xml', body:
+    '<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500"/>' }));
+  const $ = selector => page.locator(selector);
+  const fits = async () => assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, page.url());
+  await page.goto('/');
+  await $('.card').first().waitFor();
+  assert.equal(await $('.card').count(), 5);
+  assert.equal(await $('.card h2 a').first().innerText(), 'canvas');
+  assert.equal(await $('.card p img').count(), 0);
+  assert.equal(await page.evaluate(() => performance.getEntriesByType('resource').some(r => r.name.includes('/pagefind/'))), false);
+  await page.keyboard.press('/');
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'search');
+  const search = $('#search');
+  await search.fill('canv');
+  await $('#completions li').first().waitFor();
+  await search.press('ArrowDown');
+  assert.equal(await search.getAttribute('aria-activedescendant'), 'choice-0');
+  await search.press('Enter');
+  assert.equal(await search.inputValue(), 'canvas');
+  assert.equal(await $('#completions').isHidden(), true);
+  await $('#nimony').click();
+  await $('.card').first().waitFor();
+  assert.equal(await $('.card').count(), 1);
+  assert.equal(await $('.card h2 a').getAttribute('href'), '/pkg/nimony~other~canvas.html');
+  await $('#full-text').check();
+  await $('.card p mark').first().waitFor();
+  assert.equal(await $('.card').count(), 1);
+  await $('#all').click();
+  await $('#sort').selectOption('stars');
+  await $('.card').nth(1).waitFor();
+  assert.equal(await $('.card h2 a').first().getAttribute('href'), '/pkg/canvas.html');
+  await search.fill('intentionally'); // A README-only hit in a code example.
+  await page.waitForURL(/intentionally/);
+  await $('.card p mark').first().waitFor();
+  assert.equal(await $('.card p mark').first().textContent(), 'intentionally');
+  await page.reload();
+  await $('.card h2 a').click();
+  await page.waitForURL(/pkg\/canvas.html/);
+  assert.equal(new URL(page.url()).hash, '#readme-quick-start');
+  assert.equal(await $('#cmd').inputValue(), 'nimble install canvas');
+  assert.equal(await $('.readme script').count(), 0);
+  assert.equal(await $('.readme h2').count(), 1);
+  assert.equal(await $('.readme pre .hljs-keyword').first().textContent(), 'import');
+  assert.equal(await $('.project-links a').nth(1).getAttribute('href'), 'https://example.org/docs/');
+  assert.equal(await $('.related a').first().getAttribute('href'), '/pkg/colors.html');
+  for (const width of [1440, 900, 768, 390, 320]) {
+    await page.setViewportSize({ width, height: 800 });
+    await fits();
+    assert(await $('#cmd').isVisible());
+    assert(await $('.readme pre').evaluate(pre => pre.scrollWidth > pre.clientWidth));
+  }
+  assert(await $('.readme table').evaluate(el => el.scrollWidth > el.clientWidth));
+  await $('#theme').tap();
+  await $('#menu').tap();
+  await $('#nimony-link').tap();
+  await $('.card').first().waitFor();
+  assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
+  assert.equal(await $('.card').count(), 2);
+  await search.fill('grap');
+  await $('#completions li').filter({ hasText: 'Tag' }).first().tap();
+  await page.waitForURL(/tag=graphics/);
+  assert.equal(await $('.card').count(), 1);
+  await fits();
+  await $('.card h2 a').click();
+  assert.equal(await $('#cmd').inputValue(), 'https://github.com/other/canvas');
+  await fits();
+  await page.goto('/?q=colour');
+  await $('.card h2 a').first().waitFor();
+  assert.equal(await $('.card h2 a').first().innerText(), 'colors');
+  await $('#clear').click();
+  await fits();
+  await search.fill('zzzzzxxy');
+  await page.getByText('No packages found.', { exact: false }).waitFor();
+  assert.deepEqual(errors, []);
+  console.log('Search, autocomplete, package links and responsive layouts passed.');
+} finally {
+  await browser?.close();
+  server.kill();
+}

@@ -1,6 +1,49 @@
-nimble.directory is permanently inaccessible due to backend errors. This project does not use a backend. All packages from [packages.json](https://github.com/nim-lang/packages/blob/master/packages.json) are downloaded at [build stage](https://github.com/gabbhack/nimdirectory/blob/master/.github/workflows/build.yml), information from them is used to generate static html files. The search is performed using [Fuse.js](https://www.fusejs.io/).
+# [Nim Directory](https://nimble.eu.org/)
 
-The rebuild happens once a day. You can find build time at footer.
+[![Build](https://github.com/gabbhack/nimdirectory/actions/workflows/build.yml/badge.svg)](https://github.com/gabbhack/nimdirectory/actions/workflows/build.yml)
 
-Same projects:
-- [nimpkgs.dayl.in](https://nimpkgs.dayl.in)
+A static package explorer for **Nim** and **[Nimony (Nim 3)](https://nimble.eu.org/?nimony=1)**. Built in Nim with Nimja, hosted on GitHub Pages. No database or search backend.
+
+- Press `/` to search names, aliases, descriptions, tags and authors. Use ↑ / ↓ and Enter to complete a package or tag, or Esc to dismiss. Fuzzy matching uses [Fuse.js](https://www.fusejs.io/).
+- Check **Full text** to search inside READMEs (including code), package metadata and requirements. [Pagefind](https://pagefind.app/) loads index chunks and excerpts on demand. Click a result to jump to the matching section when available.
+- Filter by tag or Nimony, sort by stars, last commit or name, and share the resulting URL. Examples: [graphics](https://nimble.eu.org/?tag=graphics), [full-text search](https://nimble.eu.org/?full=1&q=drawText).
+- Package pages include installation instructions, repository and documentation links, versions, releases, GitHub stats, dependencies and reverse dependencies when available. They remain readable without JavaScript.
+
+## Data sources
+
+The [Nimble registry](https://github.com/nim-lang/packages/blob/master/packages.json) is authoritative for registered packages and aliases. To add or update one, [submit it upstream](https://github.com/nim-lang/packages/). As in `pnak search --nimony`, the Nimony collection uses `nimony` / `nim3` tags and GitHub topics. It also recognises `compiler = "nimony"` in manifests. Extra projects must be public, non-fork, non-archived Nim repositories with an identifiable root `.nimble` or `.nimk` file. They have separate URLs and no misleading Nimble install command. **Inclusion is not a compilation test.**
+
+The builder reads public files, never runs package scripts. Versions come from the default branch and may differ from the latest GitHub release. The parser reads literal top-level fields and `requires` calls only; computed, multiline and conditional values may be absent. Missing repositories still get a registry page. Markdown is converted to sanitised HTML at build time, with syntax highlighting, local anchors and links resolved against the original repository.
+
+## Run locally
+
+Use **Nim 2.4.4**, Nimble and **Node.js 24 LTS** (24.2+). From the repository root:
+
+```sh
+npm ci --ignore-scripts
+nimble install -dy
+nimble setup -y
+NIMDIR_SOURCE=tests/packages.json nimble make
+python3 -m http.server 8000 --directory public
+```
+
+Open <http://localhost:8000/>. Serve `public/` at the site root over HTTP, not `file://`. Generated pages, fonts, search bundles and data are ignored by Git. The sample build needs no network after dependency installation.
+
+| Command | Data |
+| --- | --- |
+| `NIMDIR_GITHUB=1 nimble make` | Full catalogue and stats via authenticated [GitHub CLI](https://cli.github.com/) (`gh auth login` or `GH_TOKEN`). Reuses cached source blobs by ID. |
+| `nimble make` | Token-free fallback using raw files; fewer stats and README previews, subject to rate limits. |
+| `NIMDIR_SOURCE=.cache/sources.json nimble make` | Rebuild offline from the last successful download. |
+
+## Checks and deployment
+
+```sh
+npm test
+NIMDIR_SOURCE=tests/packages.json nimble make
+npx playwright install chromium --only-shell
+npm run test:browser
+```
+
+Alternatively, set `CHROMIUM` to the path of a local Chrome/Chromium executable and skip the browser download. Browser tests require Python 3 and the sample build. Use `node scripts/verify.mjs` **after a full build** to check coverage before publishing.
+
+[Build](.github/workflows/build.yml) runs checks on pull requests, builds the full site for same-repository PRs, and publishes **only from `master`** on push, manual dispatch or daily at 00:17 UTC. The verified site is attached to the run as `directory`. Only the separate deploy job can write `gh-pages`; it retains `public/CNAME`. GitHub may disable schedules after 60 days without repository activity; re-enable Build under Actions and select **Run workflow** to refresh immediately.

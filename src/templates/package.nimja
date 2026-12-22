@@ -1,54 +1,82 @@
-{% extends templates/base.nimja%}
-{% block content -%}
-<div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">{{package.name}}</h3>
-        <p class="tags">
-            {% for tag in package.tags %}
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">{{tag}}</button></a>
-                </span>
-            {% endfor %}
-        </p>
-        {% if package.description.isSome %}
-            <p class="pkg-desc">{{package.description.get()}}</p>
+{% extends templates/base.nimja %}
+{% block content %}
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:{{ pkg.id }}"
+           data-pagefind-filter="collection:{% if pkg.nimony %}nimony{% else %}nim{% endif %}"
+           data-pagefind-sort="stars[data-stars],updated[data-updated]" data-stars="{{ pkg.stars }}" data-updated="{% if pkg.updated.len > 0 %}{{ pkg.updated }}{% else %}0000-00-00{% endif %}">
+    <div class="title-line">
+      <h1 data-pagefind-sort="name:{{ pkg.name.toLowerAscii }}">{{ pkg.name }}</h1>
+      {% if pkg.version.len > 0 %}<span class="version">{{ pkg.version }}</span>{% endif %}
+      {% if pkg.nimony %}<a class="badge" href="/?nimony=1">Nimony · Nim 3</a>{% endif %}
+      {% if pkg.archived %}<span class="badge">Archived</span>{% endif %}
+    </div>
+    <p>{{ pkg.description }}</p>
+    <div class="tags">
+      {% for tag in pkg.tags %}<a class="tag" data-pagefind-filter="tag:{{ tag.toLowerAscii }}" href="/?tag={{ encodeUrl(tag) }}">{{ tag }}</a>{% endfor %}
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="panel details">
+        {% if pkg.unlisted %}
+          <h2>Project URL</h2>
+          <p>Not in Nimble. See the project README for setup.</p>
+        {% else %}
+          <h2>Install with Nimble</h2>
         {% endif %}
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install {{package.name}}" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
-    </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
-            {% if package.readme.isSome %}
-                {{package.readme.get()}}
-            {% else %%}
-                <p class="no-readme"><i>The package README is not present or from an unsupported forge.</i></p>
-            {% endif %}
+        <div class="command">
+          <input id="cmd" readonly aria-label="Copy value" value="{% if pkg.unlisted %}{{ pkg.url }}{% else %}nimble install {{ pkg.name }}{% endif %}">
+          <button type="button" id="copy" class="icon-button" aria-label="Copy to clipboard" title="Copy to clipboard">
+            <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+          </button>
         </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                {% if package.license.isSome %}
-                    <p>
-                        <strong>Licence:</strong>
-                        {{package.license.get()}}
-                    </p>
-                {% endif %}
-
-                {% if package.web.isSome %}
-                    <p> <a href="{{package.web.get()}}">Project website</a> </p>
-                {% endif %}
-
-                {% if package.docs.isSome %}
-                    <p><a href="{{package.docs.get()}}">Docs</a></p>
-                {% endif %}
-            </div>
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          {% if pkg.url.len > 0 %}<a href="{{ pkg.url }}">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>{% endif %}
+          {% if pkg.docs.len > 0 %}<a href="{{ pkg.docs }}">Documentation <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>{% endif %}
+          {% if pkg.web.len > 0 %}<a href="{{ pkg.web }}">Website <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>{% endif %}
         </div>
-    </div>
-</div>
-{%- endblock %}
+        <dl data-pagefind-body>
+          {% if pkg.author.len > 0 %}<dt>Author</dt><dd>{{ pkg.author }}</dd>{% endif %}
+          {% if pkg.owner.len > 0 %}<dt>Owner</dt><dd>{{ pkg.owner }}</dd>{% endif %}
+          {% if pkg.license.len > 0 %}<dt>License</dt><dd>{{ pkg.license }}</dd>{% endif %}
+          {% if pkg.updated.len > 0 %}<dt>Last commit</dt><dd>{{ pkg.updated }}</dd>{% endif %}
+          {% if pkg.stars >= 0 %}<dt>Stars</dt><dd>{{ pkg.stars }}</dd>{% endif %}
+          {% if pkg.forks >= 0 %}<dt>Forks</dt><dd>{{ pkg.forks }}</dd>{% endif %}
+          {% if pkg.releaseUrl.len > 0 %}<dt>Latest release</dt><dd><a href="{{ pkg.releaseUrl }}">{{ pkg.release }}</a></dd>{% endif %}
+          {% if pkg.manifest.len > 0 %}<dt>Manifest</dt><dd><a href="{{ pkg.manifest }}">{{ pkg.manifestName }}</a></dd>{% endif %}
+          {% if pkg.aliases.len > 0 %}<dt>Aliases</dt><dd>{{ pkg.aliases.join(", ") }}</dd>{% endif %}
+        </dl>
+      </section>
+      {% if pkg.dependencies.len > 0 %}
+        <details class="panel related" open>
+          <summary>Requirements ({{ pkg.dependencies.len }})</summary>
+          <ul data-pagefind-body>
+            {% for dep in pkg.dependencies %}
+              <li>{% if dep.id.len > 0 %}<a href="/pkg/{{ dep.id }}.html">{{ dep.text }}</a>{% else %}{{ dep.text }}{% endif %}</li>
+            {% endfor %}
+          </ul>
+        </details>
+      {% endif %}
+      {% if pkg.dependents.len > 0 %}
+        <details class="panel related">
+          <summary>Used by ({{ pkg.dependents.len }})</summary>
+          <ul>{% for dep in pkg.dependents %}<li><a href="/pkg/{{ dep.id }}.html">{{ dep.text }}</a></li>{% endfor %}</ul>
+        </details>
+      {% endif %}
+    </aside>
+    <section class="panel readme-panel" aria-labelledby="readme-title">
+      <div class="readme-header">
+        <h2 id="readme-title"><svg class="icon"><use href="/img/icons.svg#repo"/></svg> README</h2>
+        {% if pkg.readmeUrl.len > 0 %}<a href="{{ pkg.readmeUrl }}">View source ↗</a>{% endif %}
+      </div>
+      <article class="readme" data-pagefind-body>
+        {% if pkg.readme.len > 0 %}
+          {{ pkg.readme | safe }}
+        {% else %}
+          <p>No README preview available.{% if pkg.url.len > 0 %} <a href="{{ pkg.url }}">Browse the repository</a>.{% endif %}</p>
+        {% endif %}
+      </article>
+    </section>
+  </div>
+{% endblock %}
