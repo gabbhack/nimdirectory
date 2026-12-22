@@ -2,10 +2,9 @@
 {% block content %}
   <a class="back" id="back" href="/">← All packages</a>
   <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:{{ pkg.id }}"
-           data-pagefind-filter="collection:{% if pkg.nimony %}nimony{% else %}nim{% endif %}"
-           data-pagefind-sort="stars[data-stars],updated[data-updated]" data-stars="{{ pkg.stars }}" data-updated="{% if pkg.updated.len > 0 %}{{ pkg.updated }}{% else %}0000-00-00{% endif %}">
+           data-pagefind-sort="catalog:{{ position }}">
     <div class="title-line">
-      <h1 data-pagefind-weight="5" data-pagefind-sort="name:{{ pkg.name.toLowerAscii }}">{{ pkg.name }}</h1>
+      <h1 data-pagefind-weight="5">{{ pkg.name }}</h1>
       {% if pkg.version.len > 0 %}<span class="version">{{ pkg.version }}</span>{% endif %}
       {% if pkg.nimony %}<a class="badge" href="/?nimony=1">Nimony · Nim 3</a>{% endif %}
       {% if pkg.archived %}<span class="badge">Archived</span>{% endif %}
@@ -13,7 +12,7 @@
     <p>{{ pkg.description }}</p>
     <div class="tags">
       {% for tag in pkg.tags %}
-        <a class="tag" data-pagefind-filter="tag[data-tag]" data-tag="{{ tag.toLowerAscii }}" href="/?tag={{ encodeUrl(tag) }}">{{ tag }}</a>
+        <a class="tag" href="/?tag={{ encodeUrl(tag) }}">{{ tag }}</a>
       {% endfor %}
     </div>
   </section>

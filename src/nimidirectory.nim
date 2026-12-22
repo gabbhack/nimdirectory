@@ -12,7 +12,7 @@ proc aboutPage(): string =
   let title = "About · Nim Package Directory"
   compileTemplateFile(getScriptDir() / "templates/about.nimja", escapeWith = htmlEscape)
 
-proc packagePage(pkg: Package): string =
+proc packagePage(pkg: Package, position: int): string =
   let title = pkg.name & " · Nim Package Directory"
   compileTemplateFile(getScriptDir() / "templates/package.nimja", escapeWith = htmlEscape)
 
@@ -26,11 +26,11 @@ proc main() =
   createDir(packageDir)
   var index = newJArray()
   var nimonyCount, readmeCount: int
-  for pkg in packages:
+  for position, pkg in packages:
     if pkg.nimony: inc nimonyCount
     if pkg.readme.len > 0: inc readmeCount
     index.add searchRecord(pkg)
-    writeFile(packageDir / pkg.id & ".html", packagePage(pkg))
+    writeFile(packageDir / pkg.id & ".html", packagePage(pkg, position))
 
   writeFile("public/index.html", homePage(packages.len, nimonyCount))
   writeFile("public/about.html", aboutPage())

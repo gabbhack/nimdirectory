@@ -3,7 +3,6 @@ import Fuse from './fuse.js';
 
 const $ = selector => document.querySelector(selector);
 const input = $('#search');
-const full = $('#full-text');
 const sort = $('#sort');
 const status = $('#status');
 const results = $('#results');
@@ -11,7 +10,8 @@ const more = $('#more');
 const activeTag = $('#active-tag');
 const batchSize = 24;
 const number = new Intl.NumberFormat('en');
-let packages, byId, fuse, matches, params, timer;
+let packages, fuse, matches, params, timer, byHit;
+let textHits = new Map();
 let revision = 0;
 let showSuggestions = false;
 
@@ -98,44 +98,51 @@ async function appendBatch() {
   const current = revision;
   const start = results.childElementCount;
   more.hidden = true;
-  try {
-    const batch = matches.slice(start, start + batchSize);
-    // Fetch only visible fragments. Reuse these for README completions.
-    const fragments = batch[0]?.data ? await Promise.all(batch.map(hit => hit.data())) : null;
-    if (current !== revision) return;
-    if (fragments) {
-      results.append(...fragments.map(fragment => card(byId.get(fragment.meta.pid), fragment)));
-    } else {
-      results.append(...batch.map(pkg => card(pkg)));
+  const batch = matches.slice(start, start + batchSize);
+  // Only load visible excerpts. Direct package links should open at the top,
+  // not jump to a random mention of the package in its own README.
+  const term = input.value.trim().toLowerCase();
+  const fragments = await Promise.all(batch.map(async pkg => {
+    const hit = textHits.get(pkg);
+    if (!hit || pkg.name.toLowerCase().startsWith(term)) return;
+    try {
+      const fragment = await hit.data();
+      if (fragment.meta.pid === pkg.id) return fragment;
+    } catch (error) {
+      // A missing excerpt must not hide this package or the rest of the batch.
+      console.warn('Could not load excerpt for', pkg.name, error);
     }
-    more.hidden = results.childElementCount >= matches.length;
-    return fragments;
-  } catch (error) {
-    if (current === revision) searchFailed(error);
-  }
+  }));
+  if (current !== revision) return;
+  results.append(...batch.map((pkg, i) => card(pkg, fragments[i])));
+  more.hidden = results.childElementCount >= matches.length;
+  return fragments.filter(Boolean);
 }
 
-function searchFailed(error) {
-  status.textContent = 'Could not load full-text results. Turn off Full text to search package details.';
-  console.error(error);
-}
-
-function quickSearch(q, nimony, tag) {
-  let items = q ? fuse.search(q).map(hit => hit.item) : packages.slice();
-  if (nimony) items = items.filter(pkg => pkg.nimony);
-  if (tag) items = items.filter(pkg => pkg.tags.some(t => t.toLowerCase() === tag.toLowerCase()));
-  return items;
-}
-
-async function textSearch(q, nimony, tag) {
+async function textSearch(q) {
   const pagefind = await import('/pagefind/pagefind.js');
-  const filters = {};
-  if (nimony) filters.collection = 'nimony';
-  if (tag) filters.tag = tag.toLowerCase();
-  const order = sort.value;
-  const options = { filters };
-  if (order !== 'relevance') options.sort = { [order]: order === 'name' ? 'asc' : 'desc' };
-  return (await pagefind.search(q, options)).results;
+  if (!byHit) {
+    // The generator assigns each page its position in packages.json. A null
+    // query returns just hit IDs in that order, without fetching any excerpts.
+    const all = await pagefind.search(null, { sort: { catalog: 'asc' } });
+    if (all.results.length !== packages.length) throw new Error('Search index out of sync');
+    byHit = new Map(all.results.map((hit, i) => [hit.id, packages[i]]));
+  }
+  const { results } = await pagefind.search(q);
+  return new Map(results.map(hit => [byHit.get(hit.id), hit]));
+}
+
+function ranked(q, metadata, hits) {
+  const term = q.toLowerCase();
+  const exact = [], prefix = [];
+  for (const pkg of metadata) {
+    const name = pkg.name.toLowerCase();
+    if (name === term || pkg.aliases?.some(a => a.toLowerCase() === term)) exact.push(pkg);
+    else if (name.startsWith(term)) prefix.push(pkg);
+  }
+  // Keep the rank within each group. Both engines reference the same package
+  // objects, so same-name projects stay distinct while duplicate hits disappear.
+  return [...new Set([...exact, ...prefix, ...hits.keys(), ...metadata])];
 }
 
 // Pagefind highlights whole tokens (e.g. `drawText(x,`). Complete just the
@@ -148,7 +155,7 @@ function readmeTerms(q, fragments) {
     for (const [, token] of fragment.excerpt.matchAll(/<mark>(.*?)<\/mark>/gu)) {
       for (const word of token.match(/[\p{L}\d_]+/gu) || []) {
         if (word.length <= prefix.length || word.length > 64 || !word.toLowerCase().startsWith(prefix)) continue;
-        terms.set(word.toLowerCase(), { text: q.slice(0, -prefix.length) + word, detail: 'Full text' });
+        terms.set(word.toLowerCase(), { text: q.slice(0, -prefix.length) + word, detail: 'In text' });
         if (terms.size === 3) return [...terms.values()];
       }
     }
@@ -156,7 +163,7 @@ function readmeTerms(q, fragments) {
   return [...terms.values()];
 }
 
-function completions(q, items, fragments = []) {
+function completions(q, items, fragments) {
   const term = q.toLowerCase();
   const tags = new Set();
   const names = new Set();
@@ -172,11 +179,11 @@ function completions(q, items, fragments = []) {
     }
     if (names.size >= 5 && tags.size >= 2) break;
   }
-  for (const choice of readmeTerms(q, fragments)) {
+  for (const choice of readmeTerms(q, fragments || [])) {
     if (!names.has(choice.text.toLowerCase())) choices.push(choice);
   }
   for (const tag of [...tags].slice(0, 2)) choices.push({ text: tag, detail: 'Tag', tag });
-  if (!choices.length && !fragments.length) {
+  if (!choices.length && fragments?.length === 0) {
     for (const pkg of items.slice(0, 4)) choices.push({ text: pkg.name, detail: pkg.owner || 'Package' });
   }
   return choices.slice(0, 8);
@@ -197,7 +204,6 @@ async function render(typing = false) {
     if ((id === 'nimony') === nimony) $('#' + id).setAttribute('aria-current', 'page');
     else $('#' + id).removeAttribute('aria-current');
   }
-  input.placeholder = full.checked ? 'Search READMEs' : 'Search packages';
   for (const a of document.querySelectorAll('.suggestions a')) {
     const topic = nimony ? a.dataset.nimony : a.dataset.nim;
     a.dataset.tag = a.textContent = topic;
@@ -211,28 +217,36 @@ async function render(typing = false) {
   activeTag.setAttribute('aria-label', `Remove tag ${tag}`);
   more.hidden = true;
   results.replaceChildren();
-  if (full.checked && q) {
+  const include = pkg => (!nimony || pkg.nimony) &&
+    (!tag || pkg.tags.some(t => t.toLowerCase() === tag.toLowerCase()));
+  textHits = new Map();
+  let unavailable = false;
+  if (q) {
+    const metadata = fuse.search(q).map(hit => hit.item).filter(include);
+    if (typing && showSuggestions) suggest(completions(q, metadata));
     status.textContent = 'Searching packages and READMEs…';
     try {
-      const hits = await textSearch(q, nimony, tag);
+      const hits = await textSearch(q);
       if (current !== revision) return;
-      matches = hits;
+      textHits = hits;
     } catch (error) {
-      if (current === revision) searchFailed(error);
-      return;
+      if (current !== revision) return;
+      console.warn('Full-text search unavailable', error);
+      unavailable = true;
     }
+    matches = ranked(q, metadata, textHits).filter(include);
   } else {
-    matches = quickSearch(q, nimony, tag);
-    if (typing && q && showSuggestions) suggest(completions(q, matches));
-    if (sort.value === 'stars') matches.sort((a, b) => (b.stars ?? -1) - (a.stars ?? -1));
-    if (sort.value === 'updated') matches.sort((a, b) => (b.updated || '').localeCompare(a.updated || ''));
-    if (sort.value === 'name') matches.sort((a, b) => a.name.localeCompare(b.name, 'en'));
+    matches = packages.filter(include);
   }
+  if (sort.value === 'stars') matches.sort((a, b) => (b.stars ?? -1) - (a.stars ?? -1));
+  if (sort.value === 'updated') matches.sort((a, b) => (b.updated || '').localeCompare(a.updated || ''));
+  if (sort.value === 'name') matches.sort((a, b) => a.name.localeCompare(b.name, 'en'));
   status.textContent = matches.length === 0 ? 'No packages found. Try a different search or tag.'
     : filtered ? `${number.format(matches.length)} result${matches.length === 1 ? '' : 's'}` : '';
+  if (unavailable) status.textContent += ' · README search unavailable. Showing package metadata only.';
   const fragments = await appendBatch();
-  if (fragments && typing && showSuggestions && current === revision) {
-    suggest(completions(q, fragments.map(f => byId.get(f.meta.pid)), fragments));
+  if (q && typing && showSuggestions && current === revision && !input.hasAttribute('aria-activedescendant')) {
+    suggest(completions(q, matches, fragments));
   }
 }
 
@@ -253,13 +267,13 @@ function restore() {
   clearTimeout(timer);
   params = new URLSearchParams(location.search);
   input.value = params.get('q') || '';
-  full.checked = params.get('full') === '1';
+  // Old shared URLs used ?full=1 to opt into README search.
+  params.delete('full');
   render();
 }
 
 restore();
 addEventListener('popstate', restore);
-full.addEventListener('change', () => update({ full: full.checked ? '1' : '' }));
 input.addEventListener('keydown', event => {
   if (event.key === 'Escape') showSuggestions = false;
 });
@@ -305,7 +319,6 @@ try {
   const response = await fetch('/js/packages.json');
   if (!response.ok) throw new Error(response.statusText);
   packages = await response.json();
-  byId = new Map(packages.map(pkg => [pkg.id, pkg]));
   fuse = new Fuse(packages, {
     keys: [
       { name: 'name', weight: 5 }, { name: 'aliases', weight: 4 }, { name: 'tags', weight: 3 },
