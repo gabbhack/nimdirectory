@@ -1,0 +1,59 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { prepare, manifestFields } from '../scripts/prepare.mjs';
+import { addNimony, repository, sourceFiles, webUrl } from '../scripts/sources.mjs';
+import { renderReadme } from '../scripts/readme.mjs';
+
+const source = repository({ url: 'https://github.com/example/library.git?subdir=bindings/nim' });
+const render = text => renderReadme({ name: 'README.md', text }, source);
+
+test('rewrite relative URLs including subdirectories, preserve absolute links and anchors', () => {
+  assert.equal(source.path, 'bindings/nim/');
+  assert.equal(source.repo, 'example/library');
+  const html = render('# Hello, world!\n\n[link](#hello-world) [docs](guide.md) ![logo](../logo.png)\n\n<a href="https://example.org/">External</a>');
+  assert.match(html, /id="readme-hello-world"/);
+  assert.match(html, /href="#readme-hello-world"/);
+  assert.ok(html.includes('https://github.com/example/library/blob/HEAD/bindings/nim/guide.md'));
+  assert.ok(html.includes('https://raw.githubusercontent.com/example/library/HEAD/bindings/logo.png'));
+  assert.ok(html.includes('href="https://example.org/"'));
+});
+
+test('sanitize embedded HTML, preserve GFM tables, code and checklists', () => {
+  const html = render('<script>bad()</script>\n\n<img src="./file" onerror="bad()"><a id="copy" href="javascript:bad()">hi</a>\n\n```nim\nlet value = "<x>"\n```\n\n| key |\n|---|\n|value|\n\n- [x] Done');
+  assert.doesNotMatch(html, /script>|onerror|javascript:|id="copy"/);
+  assert.match(html, /id="readme-copy"/);
+  assert.match(html, /<table>/);
+  assert.match(html, /<input .*disabled/);
+  assert.match(html, /hljs-keyword/);
+  assert.match(html, /&lt;x&gt;/);
+  assert.equal(webUrl('javascript:alert(1)'), '');
+  assert.equal(webUrl('https://user@example.com/'), '');
+  assert.equal(repository({ url: 'https://example.com/github.com/other' }).raw, undefined);
+});
+
+test('read only literal manifest fields and top-level dependencies', () => {
+  const text = `version  = "2.0" # default branch
+license = "MIT"
+author = someProc()
+requires "nim >= 2.2", "httpclient"
+requires("jsony >= 1")
+when defined(windows):
+  requires "winim"`;
+  assert.deepEqual(manifestFields(text), { version: '2.0', license: 'MIT', requires: ['nim >= 2.2', 'httpclient', 'jsony >= 1'] });
+  const entries = ['lib.nimble', 'tool.nimble', 'ReadMe.MD'].map(name => ({ name, type: 'blob' }));
+  assert.equal(sourceFiles(entries, 'lib').manifest.name, 'lib.nimble');
+  assert.equal(sourceFiles(entries, 'other').manifest, null);
+  assert.equal(sourceFiles(entries, 'lib').readme.name, 'ReadMe.MD');
+  assert.equal(prepare({ name: 'lib', doc: 'https://docs.example.org/' }).docs, 'https://docs.example.org/');
+});
+
+test('merge GitHub topics by repository, not package name', () => {
+  const packages = [{ name: 'library', source }];
+  const make = owner => ({ name: 'library', full_name: `${owner}/library`, html_url: `https://github.com/${owner}/library` });
+  addNimony(packages, [make('example'), make('other'), make('other'), { ...make('fork'), fork: true }]);
+  assert.equal(packages.length, 2);
+  assert(packages[0].nimony && !packages[0].unlisted);
+  assert(packages[1].nimony && packages[1].unlisted);
+  assert.equal(prepare({ manifest: { text: 'compiler = "nimony"' } }).nimony, true);
+  assert.equal(prepare({ description: 'No Nimony support' }).nimony, false);
+});

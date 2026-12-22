@@ -1,19 +1,12 @@
-# Package
-
-version       = "0.1.0"
+version       = "0.2.0"
 author        = "Gabben"
-description   = "A new awesome nimble package directory"
+description   = "Static Nim and Nimony package directory"
 license       = "GPLv3"
 srcDir        = "src"
 bin           = @["nimidirectory"]
 
+requires "nim >= 2.2.0"
+requires "nimja == 0.11.0"
 
-# Dependencies
-
-requires "nim >= 1.6.0"
-requires "deser_json == 0.2.0"
-requires "nimja == 0.8.7"
-requires "markdown == 0.8.7"
-
-task make, "Do the job":
-  exec "nim r -d:ssl src/nimidirectory"
+task make, "Fetch public package data and generate the static directory":
+  exec "nim r -d:release src/nimidirectory"
