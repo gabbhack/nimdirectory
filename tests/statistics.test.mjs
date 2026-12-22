@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { activity, observe } from '../scripts/statistics.mjs';
+import { activity, observe, updateHistory } from '../scripts/statistics.mjs';
 import { readReleases, collectReleases } from '../scripts/releases.mjs';
 import { starEvents } from '../scripts/star-events.mjs';
 import { prepare, checkDependencies } from '../scripts/prepare.mjs';
@@ -15,6 +15,35 @@ test('daily observations compare asset IDs, replacing same-day builds and ignori
   assert.equal(observe(pkg({ a: 16, c: 2 }), '2025-01-03', third).points.at(-1)[2], 0);
   assert.equal(observe(pkg({ a: 20 }), '2025-01-04', third).points.at(-1)[2], null);
   assert.equal(observe(pkg({ a: 24 }), '2025-06-01', third).points.length, 1);
+});
+
+test('keep unobserved repositories for 90 days without filling gaps or inflating coverage', () => {
+  const repo = pkg({ a: 10 });
+  repo.github.id = 42;
+  const first = updateHistory([repo, repo], '2026-01-01');
+  assert.equal(first.observed, 1); // Two packages in the same repository.
+  const missing = updateHistory([], '2026-01-02', first.history);
+  assert.equal(missing.observed, 0);
+  assert.deepEqual(missing.history, first.history);
+  const back = updateHistory([repo], '2026-01-03', missing.history);
+  assert.deepEqual(back.history[42].points, [['2026-01-01', 10, null], ['2026-01-03', 10, null]]);
+  const partial = updateHistory([], '2026-04-01', back.history);
+  assert.deepEqual(partial.history[42].points, [['2026-01-03', 10, null]]);
+  assert.deepEqual(updateHistory([], '2026-04-03', partial.history).history, {});
+});
+
+test('a missed same-day refresh keeps the last snapshot and its original baseline', () => {
+  const repo = pkg({ a: 10 });
+  repo.github.id = 42;
+  const first = updateHistory([repo], '2026-01-01');
+  repo.github.releases[0].files = { a: 12 };
+  const morning = updateHistory([repo], '2026-01-02', first.history);
+  const missed = updateHistory([], '2026-01-02', morning.history);
+  assert.equal(missed.observed, 0);
+  assert.deepEqual(missed.history, morning.history);
+  repo.github.releases[0].files = { a: 15 };
+  const evening = updateHistory([repo], '2026-01-02', missed.history);
+  assert.deepEqual(evening.history[42].points, [['2026-01-01', 10, null], ['2026-01-02', 10, 5]]);
 });
 
 test('only count uploaded assets; hide unknown totals and do not invent star observations', () => {
@@ -57,6 +86,7 @@ test('reuse annual archive by repository ID, excluding years before repository c
 test('pnak selects a verified .nimble tag instead of the default .nimk branch', () => {
   const item = { name: 'example', nimony: true, url: 'https://github.com/org/example.git', manifest: { name: 'example.nimk' } };
   assert.equal(prepare(item).pnakUrl, '');
+  assert.equal(prepare({ ...item, manifest: undefined }).pnakUrl, '');
   assert.equal(prepare({ ...item, pnakTag: 'v0.1.0' }).pnakUrl, 'https://github.com/org/example#v0.1.0');
   assert.equal(prepare({ ...item, manifest: { name: 'example.nimble' } }).pnakUrl, 'https://github.com/org/example');
 });

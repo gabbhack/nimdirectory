@@ -21,7 +21,7 @@ try {
   const fits = async () => assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, page.url());
   await page.goto('/');
   await $('.card').first().waitFor();
-  assert.equal(await $('.card').count(), 5);
+  assert.equal(await $('.card').count(), 6);
   assert.equal(await $('.card h2').first().innerText(), 'canvas');
   assert.equal(await $('.card p img').count(), 0);
   const homeFiles = await page.evaluate(() => performance.getEntriesByType('resource').map(r => new URL(r.name).pathname));
@@ -190,7 +190,7 @@ try {
   await $('#nimony-link').tap();
   await $('.card').first().waitFor();
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
-  assert.equal(await $('.card').count(), 2);
+  assert.equal(await $('.card').count(), 3);
   assert(await $('#highlights').isHidden());
   await search.fill('grap');
   await $('#completions li').filter({ hasText: 'Tag' }).first().tap();
@@ -202,7 +202,8 @@ try {
   assert.equal(await $('.metadata').evaluate(el => el.open), false);
   await $('.metadata summary').tap();
   assert(await $('.metadata dl').isVisible());
-  assert.equal(await $('#cmd').inputValue(), 'pnak fetch');
+  assert.equal(await $('#pnak-cmd').inputValue(), 'pnak fetch');
+  assert(await $('#pnak-cmd').isVisible());
   assert.equal(await $('.install-choice, #atlas-cmd').count(), 0);
   assert.equal(await $('#requirement').textContent(), 'requires "https://github.com/other/canvas#v1.8.0"');
   assert.equal(await $('meta[property="og:image"]').getAttribute('content'), 'https://nimble.eu.org/previews/pkg/nimony~other~canvas.jpg');
@@ -218,6 +219,27 @@ try {
   await page.getByText('Copied!', { exact: true }).waitFor();
   assert.equal(await page.evaluate(() => navigator.clipboard.readText()), 'nimble install canvas');
   await page.reload();
+  assert(await $('#cmd').isVisible());
+  // A Nimony tag alone does not establish that pnak can read the manifest.
+  await page.goto('/pkg/jsonlite.html');
+  assert.equal(await $('#cmd').inputValue(), 'nimble install jsonlite');
+  assert.equal(await $('#use-pnak, #requirement, #pnak-cmd').count(), 0);
+  await $('label[for=use-atlas]').tap();
+  assert.equal(await $('#atlas-cmd').inputValue(), 'atlas use jsonlite');
+  assert(await $('#atlas-cmd').isVisible());
+  await page.goto('/pkg/streams.html');
+  assert(await $('#atlas-cmd').isVisible());
+  assert(await $('#requirement').isHidden());
+  await $('label[for=use-pnak]').tap();
+  assert.equal(await $('#requirement').textContent(), 'requires "https://github.com/example/streams"');
+  assert.equal(await $('.command input:visible').inputValue(), 'pnak fetch');
+  await $('[data-copy="pnak-cmd"]').tap();
+  await page.getByText('Copied!', { exact: true }).waitFor();
+  assert.equal(await page.evaluate(() => navigator.clipboard.readText()), 'pnak fetch');
+  await fits();
+  await page.reload();
+  assert(await $('#use-pnak').isChecked());
+  await page.goto('/pkg/jsonlite.html');
   assert(await $('#cmd').isVisible());
   await page.goto('/?full=1&q=intentionally');
   await $('.card p mark').waitFor();
@@ -242,6 +264,41 @@ try {
   await fits();
   await search.fill('zzzzzxxy');
   await page.getByText('No packages found.', { exact: false }).waitFor();
+
+  // A cancelled search can finish downloading packages.json after the initial
+  // page has already been restored. Neither collection may stop at its sentinel.
+  const catalog = Array.from({ length: 60 }, (_, i) => ({
+    id: `pkg${i}`, name: `pkg${i}`, stars: 60 - i, tags: [], nimony: i % 2 === 0,
+  }));
+  const groups = { all: catalog, nimony: catalog.filter(p => p.nimony) };
+  await page.route('**/js/initial.json', route => route.fulfill({ json: {
+    all: groups.all.slice(0, 25), nimony: groups.nimony.slice(0, 25),
+  } }), { times: 2 });
+  for (const [collection, rows] of Object.entries(groups)) {
+    const gate = Promise.withResolvers();
+    await page.route('**/js/packages.json', async route => {
+      await gate.promise;
+      await route.fulfill({ json: catalog });
+    }, { times: 1 });
+    await page.goto(collection === 'all' ? '/' : '/?nimony=1');
+    await $('#more').waitFor();
+    const request = page.waitForRequest('**/js/packages.json');
+    await search.fill('pkg');
+    await request;
+    await $('#clear').click();
+    await $('#more').waitFor();
+    assert.equal(await $('.card').count(), 24);
+    const response = page.waitForResponse('**/js/packages.json');
+    gate.resolve();
+    await (await response).finished();
+    await $('#more').click();
+    await $('.card').nth(24).waitFor();
+    assert.equal(await $('.card').count(), Math.min(48, rows.length));
+    if (rows.length > 48) await $('#more').click();
+    assert.deepEqual(await $('.card h2').allTextContents(), rows.map(p => p.name));
+    assert(await $('#more').isHidden());
+  }
+
   await page.route('**/pagefind/pagefind.js', route => route.fulfill({
     contentType: 'text/javascript', body: 'export function search() { throw new Error("Unavailable"); }',
   }));

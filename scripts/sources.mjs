@@ -63,22 +63,25 @@ async function get(url, limit) {
 // pnak search --nimony looks for both topics. One repo may have both, or
 // already be listed in Nimble; never merge different repos by name alone.
 export function addNimony(packages, projects) {
+  const active = projects.filter(p => !p.private && !p.archived && !p.fork);
+  mergeProjects(packages, active.map(p => ({
+    name: p.name, url: p.html_url, description: p.description || '', license: p.license?.spdx_id || '',
+    tags: p.topics || [], web: p.homepage, stars: p.stargazers_count, updated: p.pushed_at, forks: p.forks_count,
+  })));
+}
+
+function mergeProjects(packages, projects) {
   const known = new Map(packages.filter(p => p.source.repo).map(p => [p.source.repo.toLowerCase(), p]));
   for (const project of projects) {
-    const key = project.full_name.toLowerCase();
+    const source = repository(project);
+    if (!source.repo) continue;
+    const key = source.repo.toLowerCase();
     const existing = known.get(key);
     if (existing) {
       existing.nimony = true;
       continue;
     }
-    const source = repository({ url: project.html_url });
-    if (!source.repo || project.private || project.archived || project.fork) continue;
-    const pkg = {
-      name: project.name, url: source.url, source, method: 'git',
-      description: project.description || '', license: project.license?.spdx_id || '',
-      tags: project.topics || [], web: project.homepage, nimony: true, unlisted: true,
-      stars: project.stargazers_count, updated: project.pushed_at, forks: project.forks_count,
-    };
+    const pkg = { ...project, url: source.url, source, method: 'git', nimony: true, unlisted: true };
     packages.push(pkg);
     known.set(key, pkg);
   }
@@ -136,8 +139,8 @@ export function sourceFiles(entries, name) {
   return { manifest, readme };
 }
 
-async function enrichBatch(batch, previous) {
-  const data = await graphql(batch.map((pkg, i) => query(pkg, i, `
+export async function enrichBatch(batch, previous, lookup = graphql) {
+  const data = await lookup(batch.map((pkg, i) => query(pkg, i, `
     databaseId nameWithOwner createdAt stargazerCount forkCount isArchived latestRelease{tagName url}
     issues(states:OPEN){totalCount} pullRequests(states:OPEN){totalCount}
     ${releasesQuery(6)}
@@ -173,7 +176,7 @@ async function enrichBatch(batch, previous) {
     if (fields.length) requests.push(query(pkg, i, fields.join(' ')));
   }
   if (!requests.length) return;
-  const blobs = await graphql(requests);
+  const blobs = await lookup(requests);
   for (const { i, file, key } of pending) {
     const repo = blobs[`p${i}`];
     const value = repo?.[key];
@@ -245,8 +248,7 @@ export async function enrichRaw(packages, previous) {
   await Promise.all(Array.from({ length: 3 }, worker));
 }
 
-export async function collect() {
-  const previous = existsSync(cache) ? JSON.parse(readFileSync(cache, 'utf8')) : [];
+export async function loadRegistry(previous = []) {
   const packages = JSON.parse(await get(registry, 8_000_000)).map(pkg => ({
     name: pkg.name, alias: pkg.alias, method: pkg.method, url: pkg.url, source: repository(pkg),
     description: pkg.description, tags: pkg.tags, author: pkg.author, license: pkg.license,
@@ -257,8 +259,18 @@ export async function collect() {
     addNimony(packages, await discover());
   } catch (err) {
     console.warn(`Nimony topic search: ${err.message}`);
-    packages.push(...previous.filter(p => p.unlisted));
+    // Only recover discovery fields. The repository lookup must confirm
+    // today's counters and blob IDs before we can use any cached contents.
+    const projects = previous.filter(p => p.unlisted).map(({ name, url, description, license, tags, web }) =>
+      ({ name, url, description, license, tags, web }));
+    mergeProjects(packages, projects);
   }
+  return packages;
+}
+
+export async function collect() {
+  const previous = existsSync(cache) ? JSON.parse(readFileSync(cache, 'utf8')) : [];
+  const packages = await loadRegistry(previous);
   const active = packages.filter(p => !p.alias);
   const byUrl = new Map(previous.map(p => [p.url, p]));
   if (process.env.NIMDIR_GITHUB === '1') {

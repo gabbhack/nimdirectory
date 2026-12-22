@@ -42,6 +42,7 @@ proc packagePage(pkg: Package, position: int): string =
   let canonical = origin & "/pkg/" & pkg.id & ".html"
   let image = origin & "/previews/pkg/" & pkg.id & ".jpg"
   let description = pkg.summary
+  let canPnak = pkg.nimony and pkg.pnakUrl.len > 0
   compileTemplateFile(getScriptDir() / "templates/package.nimja", escapeWith = htmlEscape)
 
 proc initialPage(packages: seq[Package]): JsonNode =

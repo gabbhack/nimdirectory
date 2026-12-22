@@ -37,15 +37,18 @@ addEventListener('DOMContentLoaded', () => {
     if (link.getAttribute('href') === location.pathname) link.setAttribute('aria-current', 'page');
   }
 
-  if (!document.querySelector('#cmd')) return;
+  const status = document.querySelector('#copy-result');
+  if (!status) return;
   // Keep the README close to the install command on narrow screens.
   if (matchMedia('(max-width: 860px)').matches) document.querySelector('.metadata').open = false;
   if (location.hash === '#used-by' && document.querySelector('#used-by')) document.querySelector('#used-by').open = true;
-  const status = document.querySelector('#copy-result');
   const choice = document.querySelector('.install-choice');
   if (choice) {
     try {
-      if (localStorage.getItem('installer') === 'atlas') choice.querySelector('#use-atlas').checked = true;
+      const saved = localStorage.getItem('installer');
+      for (const option of choice.querySelectorAll('input')) {
+        if (option.value === saved) option.checked = true;
+      }
     } catch { /* Storage is optional. */ }
     choice.addEventListener('change', event => {
       status.textContent = '';

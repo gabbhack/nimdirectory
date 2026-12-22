@@ -1,8 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { prepare, manifestFields } from '../scripts/prepare.mjs';
-import { addNimony, enrichRaw, repository, sourceFiles, webUrl } from '../scripts/sources.mjs';
+import { addNimony, enrichBatch, enrichRaw, loadRegistry, repository, sourceFiles, webUrl } from '../scripts/sources.mjs';
 import { renderReadme } from '../scripts/readme.mjs';
+import { updateHistory } from '../scripts/statistics.mjs';
 
 const source = repository({ url: 'https://github.com/example/library.git?subdir=bindings/nim' });
 const render = text => renderReadme({ name: 'README.md', text }, source);
@@ -16,6 +17,19 @@ test('rewrite relative URLs including subdirectories, preserve absolute links an
   assert.ok(html.includes('https://github.com/example/library/blob/HEAD/bindings/nim/guide.md'));
   assert.ok(html.includes('https://raw.githubusercontent.com/example/library/HEAD/bindings/logo.png'));
   assert.ok(html.includes('href="https://example.org/"'));
+});
+
+test('README slugs use decoded heading text, including apostrophes, entities and inline formatting', () => {
+  const html = render(`[Changes](#whats-new-in-659) [Next](#whats-new-in-659-1) [Docs](#café-api)
+
+## What's new in 6.59
+## What&#39;s **new** in 6.59
+## Caf&eacute; <em title="x > y">&#x41;PI</em>`);
+  for (const id of ['whats-new-in-659', 'whats-new-in-659-1', 'café-api']) {
+    assert.ok(html.includes(`href="#readme-${encodeURIComponent(id)}"`));
+    assert.ok(html.includes(`id="readme-${id}"`));
+  }
+  assert.ok(html.includes('<strong>new</strong>'));
 });
 
 test('sanitize embedded HTML, preserve GFM tables, code and checklists', () => {
@@ -56,6 +70,37 @@ test('merge GitHub topics by repository, not package name', () => {
   assert(packages[1].nimony && packages[1].unlisted);
   assert.equal(prepare({ manifest: { text: 'compiler = "nimony"' } }).nimony, true);
   assert.equal(prepare({ description: 'No Nimony support' }).nimony, false);
+});
+
+test('a topic search outage restores discovery only, not cached GitHub observations or files', async t => {
+  const cached = name => ({
+    name, url: `https://github.com/example/${name}`, unlisted: true, nimony: true,
+    description: 'Nimony tools', tags: ['nimony'], license: 'MIT', stars: 20, forks: 3,
+    github: { id: 42, count: 1, releases: [{ files: { a: 10 } }] }, release: { tagName: 'v1' },
+    manifest: { name: `${name}.nimk`, text: 'compiler = "nimony"' }, pnakTag: 'v1.0',
+    readme: { name: 'README.md', text: '# old' }, updated: '2026-12-21',
+  });
+  const registered = { name: 'listed', url: 'https://github.com/example/listed.git' };
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(globalThis, 'fetch', async url => url.endsWith('/packages.json')
+    ? Response.json([registered]) : new Response(null, { status: 503 }));
+  const previous = [cached('tool'), cached('listed')];
+  const packages = await loadRegistry(previous);
+  assert.equal(packages.length, 2);
+  assert(packages[0].nimony && !packages[0].unlisted); // Newly registered, not duplicated.
+  const project = packages[1];
+  assert(project.unlisted && project.nimony);
+  assert.equal(project.source.repo, 'example/tool');
+  assert.equal(project.description, 'Nimony tools');
+  const cache = new Map(previous.map(p => [p.url, p]));
+  await enrichBatch(packages, cache, async () => ({ p0: null, p1: null }));
+  for (const field of ['github', 'stars', 'forks', 'updated', 'release', 'manifest', 'readme', 'pnakTag']) {
+    assert.equal(project[field], undefined, field);
+  }
+  const yesterday = updateHistory(previous, '2026-12-21');
+  const today = updateHistory(packages, '2026-12-22', yesterday.history);
+  assert.equal(today.observed, 0);
+  assert.deepEqual(today.history[42].points, [['2026-12-21', 20, null]]);
 });
 
 test('resolve case and section numbering in older README links without guessing ambiguous anchors', () => {
