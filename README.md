@@ -4,9 +4,9 @@
 
 A static package explorer for **Nim** and **[Nimony (Nim 3)](https://nimble.eu.org/?nimony=1)**. Built in Nim with Nimja, hosted on GitHub Pages. No database or search backend.
 
-- Press `/` to search names, aliases, descriptions, tags and authors. Use ↑ / ↓ and Enter to complete a package or tag, or Esc to dismiss. Fuzzy matching uses [Fuse.js](https://www.fusejs.io/).
-- Check **Full text** to search inside READMEs (including code), package metadata and requirements. [Pagefind](https://pagefind.app/) loads index chunks and excerpts on demand. Suggestions include identifiers from matching snippets. Click a result to jump to the matching section when available.
-- Filter by tag or Nimony, sort by stars, last commit or name, and share the resulting URL. Examples: [graphics](https://nimble.eu.org/?tag=graphics), [full-text search](https://nimble.eu.org/?full=1&q=drawText).
+- Press `/` to search packages, aliases, tags, authors, dependencies and READMEs (including code) together. Use ↑ / ↓ and Enter to complete a package, tag or identifier, or Esc to dismiss.
+- Exact package names and aliases come first by relevance. [Pagefind](https://pagefind.app/) loads full-text results and excerpts on demand; [Fuse.js](https://www.fusejs.io/) adds typo-tolerant metadata matches and works even if the full-text index is unavailable. README matches link to the matching section when available.
+- Filter by tag or Nimony, sort by stars, last commit or name, and share the resulting URL. Examples: [graphics](https://nimble.eu.org/?tag=graphics), [full-text search](https://nimble.eu.org/?q=drawText).
 - Package pages include installation instructions, repository and documentation links, versions, releases, GitHub stats, dependencies and reverse dependencies when available. They remain readable without JavaScript.
 
 ## Data sources

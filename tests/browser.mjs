@@ -57,6 +57,7 @@ try {
   await page.keyboard.press('/');
   assert.equal(await page.evaluate(() => document.activeElement.id), 'search');
   const search = $('#search');
+  assert.equal(await $('form[role=search] input[type=checkbox]').count(), 0);
   await search.fill('canv');
   await $('#completions li').first().waitFor();
   await search.press('ArrowDown');
@@ -64,20 +65,23 @@ try {
   await search.press('Enter');
   assert.equal(await search.inputValue(), 'canvas');
   assert.equal(await $('#completions').isHidden(), true);
+  // Two same-name projects and a third package with the term only in its README.
+  await $('.card p mark').first().waitFor();
+  assert.equal(await $('#status').textContent(), '3 results');
+  assert.deepEqual(await $('.card h2').allTextContents(), ['canvas', 'canvas', 'colors']);
+  assert.equal(await $('.card .excerpt').first().locator('..').getAttribute('href'), '/pkg/colors.html#readme-usage');
   await $('#nimony').click();
   await $('.card').first().waitFor();
   assert.equal(await $('.card').count(), 1);
   assert.equal(await $('.package-link').getAttribute('href'), '/pkg/nimony~other~canvas.html');
-  await $('#full-text').check();
-  await $('.card p mark').first().waitFor();
-  assert.equal(await $('.card').count(), 1);
   await $('#all').click();
   await $('.suggestions [data-tag=web]').click();
   await $('.package-link').first().waitFor();
   assert.equal(await $('.card').count(), 1);
   await $('#active-tag').click();
   await $('#sort').selectOption('stars');
-  await $('.card').nth(1).waitFor();
+  await $('.card').nth(2).waitFor();
+  assert.deepEqual(await $('.card h2').allTextContents(), ['canvas', 'colors', 'canvas']);
   assert.equal(await $('.package-link').first().getAttribute('href'), '/pkg/canvas.html');
   await search.fill('rendering'); // The last tag: not joined to the previous tag.
   await page.waitForURL(/rendering/);
@@ -85,11 +89,12 @@ try {
   assert.equal(await $('.card p mark').first().textContent(), 'rendering');
   // A README-only identifier inside a code example, including completion.
   await search.fill('intentio');
-  await $('#completions li').filter({ hasText: 'Full text' }).first().waitFor();
+  await $('#completions li').filter({ hasText: 'intentionally' }).first().waitFor();
   await search.press('ArrowDown');
   await search.press('Enter');
   assert.equal(await search.inputValue(), 'intentionally');
   await page.waitForURL(/intentionally/);
+  assert.equal(new URL(page.url()).searchParams.has('full'), false);
   await $('.card p mark').first().waitFor();
   assert.equal(await $('.card p mark').first().textContent(), 'intentionally');
   await page.reload();
@@ -127,6 +132,15 @@ try {
   assert(await $('.metadata dl').isVisible());
   assert.equal(await $('#cmd').inputValue(), 'https://github.com/other/canvas');
   await fits();
+  await page.goto('/?full=1&q=intentionally');
+  await $('.card p mark').waitFor();
+  assert.equal(await $('.card h2').textContent(), 'canvas');
+  await $('#nimony').click();
+  await page.getByText('No packages found.', { exact: false }).waitFor();
+  assert.equal(new URL(page.url()).searchParams.has('full'), false);
+  await page.goto('/?q=jsnlite'); // A typo still matches metadata.
+  await $('.package-link').first().waitFor();
+  assert.equal(await $('.card h2').first().innerText(), 'jsonlite');
   await page.goto('/?q=colour');
   await $('.package-link').first().waitFor();
   assert.equal(await $('.card h2').first().innerText(), 'colors');
@@ -141,6 +155,13 @@ try {
   await fits();
   await search.fill('zzzzzxxy');
   await page.getByText('No packages found.', { exact: false }).waitFor();
+  await page.route('**/pagefind/pagefind.js', route => route.fulfill({
+    contentType: 'text/javascript', body: 'export function search() { throw new Error("Unavailable"); }',
+  }));
+  await page.goto('/?nimony=1&q=canvas');
+  await $('.package-link').first().waitFor();
+  assert.equal(await $('.package-link').getAttribute('href'), '/pkg/nimony~other~canvas.html');
+  assert.match(await $('#status').textContent(), /README search unavailable/);
   assert.deepEqual(errors, []);
   console.log('Search, autocomplete, package links and responsive layouts passed.');
 } finally {
