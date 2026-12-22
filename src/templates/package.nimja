@@ -37,7 +37,22 @@
           <h2>Add with <a href="https://github.com/nim-nation/nimk">nimk</a></h2>
           <p>No verified .nimble tag for pnak. Check the project’s setup instructions.</p>
         {% else %}
-          <h2>Install with Nimble</h2>
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use {{ pkg.name }}">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
         {% endif %}
         <div class="command">
           <input id="cmd" readonly aria-label="Install command" value="{% if pkg.nimony and pkg.pnakUrl.len > 0 %}pnak fetch{% elif pkg.unlisted %}nimk add {{ pkg.url }}{% else %}nimble install {{ pkg.name }}{% endif %}">

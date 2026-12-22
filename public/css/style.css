@@ -220,6 +220,12 @@ aside { grid-area: 1 / 2; min-width: 0; overflow-wrap: anywhere; font-size: .88r
 .details h2, aside summary { font-size: .94rem; font-weight: 630; }
 .details p { color: var(--muted); margin: .6rem 0; }
 .details .install-note { border-left: 3px solid var(--highlight); padding-left: .7rem; color: var(--ink); }
+.install-choice { display: flex; align-items: baseline; gap: .9rem; }
+.install-choice label { color: var(--muted); font-weight: 600; cursor: pointer; padding: .4rem 0; }
+.install-choice input:checked + label { color: var(--ink); box-shadow: inset 0 -3px var(--highlight); }
+.install-choice input:focus-visible + label { outline: 2px solid var(--link); outline-offset: 2px; }
+.install-choice:not(:has(#use-atlas:checked)) + .atlas-install,
+.install-choice:has(#use-atlas:checked) ~ .command { display: none; }
 .command { display: flex; align-items: center; margin-top: .75rem; background: var(--tint); border: 1px solid var(--line); border-radius: .25rem; }
 .command input { min-width: 0; width: 100%; padding: 0 .7rem; background: none; border: none; font: .85rem var(--mono); }
 .command code { white-space: pre-wrap; min-width: 0; flex: 1; padding: .6rem .7rem; font: .85rem/1.5 var(--mono); }

@@ -8,6 +8,7 @@ A static package explorer for **Nim** and **[Nimony (Nim 3)](https://nimble.eu.o
 - Exact package names and aliases come first by relevance. [Pagefind](https://pagefind.app/) loads full-text results and excerpts on demand; [Fuse.js](https://www.fusejs.io/) adds typo-tolerant metadata matches and works even if the full-text index is unavailable. README matches link to the matching section when available.
 - Filter by tag or Nimony, sort by stars, last commit or name, and share the resulting URL. Examples: [graphics](https://nimble.eu.org/?tag=graphics), [full-text search](https://nimble.eu.org/?q=drawText).
 - Package pages include installation instructions, repository and documentation links, versions, releases, GitHub stats, dependencies and reverse dependencies when available. They remain readable without JavaScript.
+- Choose **Nimble** (`nimble install <name>`) or **[Atlas](https://github.com/nim-lang/atlas)** (`atlas use <name>` in your project) on a registry package page. Your browser remembers the choice.
 
 ## Data sources
 
@@ -24,7 +25,7 @@ The home page highlights downloads, rising projects and widely used dependencies
 New projects (7–180 days old) are ranked by net stars gained in a week, falling back to average stars per week since creation. The download ranking uses 30 or 7 complete daily increments when available. Before then, it compares downloads of files from releases **published** in the last 90 days, not downloads observed in that time.
 
 - **Activity** combines public GitHub counts (stars, forks, issues and pull requests) and optional annual [GH Archive](https://www.gharchive.org/) `WatchEvent` aggregates via [ClickHouse](https://clickhouse.com/docs/getting-started/example-datasets/github). The latter count star additions, not net growth. Only completed years are shown, and previous repository names may be missing.
-- **Releases** shows published GitHub releases and uploaded file downloads. These are **not Nimble or pnak installs**, clones, unique users or automatic source archives. Incomplete totals are suppressed. At most 166 releases and 40 assets per release are fetched per repository.
+- **Releases** shows published GitHub releases and uploaded file downloads. These are **not Nimble, Atlas or pnak installs**, clones, unique users or automatic source archives. Incomplete totals are suppressed. At most 166 releases and 40 assets per release are fetched per repository.
 - Builds keep 90 days of observations per GitHub repository ID in `public/stats.json`. Consecutive published UTC dates enable asset download deltas. Missing days stay blank and same-day builds replace the latest point. Set `NIMDIR_HISTORY` to a previous snapshot file to reproduce this locally. The workflow loads the last published file from `gh-pages`, never a PR or test fixture.
 - Every package has a canonical URL, Open Graph and Twitter Card tags and a generated 1200×630 JPEG. `public/CNAME` determines the public origin. Preview images and the history file are not loaded by the UI. The default listing needs only `initial.json`; the full catalogue, Fuse and Pagefind load on demand.
 

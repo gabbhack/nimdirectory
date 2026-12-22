@@ -37,13 +37,24 @@ addEventListener('DOMContentLoaded', () => {
     if (link.getAttribute('href') === location.pathname) link.setAttribute('aria-current', 'page');
   }
 
-  const command = document.querySelector('#cmd');
-  if (!command) return;
+  if (!document.querySelector('#cmd')) return;
   // Keep the README close to the install command on narrow screens.
   if (matchMedia('(max-width: 860px)').matches) document.querySelector('.metadata').open = false;
   if (location.hash === '#used-by' && document.querySelector('#used-by')) document.querySelector('#used-by').open = true;
-  command.addEventListener('click', () => command.select());
   const status = document.querySelector('#copy-result');
+  const choice = document.querySelector('.install-choice');
+  if (choice) {
+    try {
+      if (localStorage.getItem('installer') === 'atlas') choice.querySelector('#use-atlas').checked = true;
+    } catch { /* Storage is optional. */ }
+    choice.addEventListener('change', event => {
+      status.textContent = '';
+      try { localStorage.setItem('installer', event.target.value); } catch { /* Private browsing. */ }
+    });
+  }
+  for (const command of document.querySelectorAll('.command input')) {
+    command.addEventListener('click', () => command.select());
+  }
   let timeout;
   document.querySelectorAll('[data-copy]').forEach(button => button.addEventListener('click', async () => {
     const target = document.getElementById(button.dataset.copy);
@@ -51,9 +62,10 @@ addEventListener('DOMContentLoaded', () => {
       await navigator.clipboard.writeText(target.value ?? target.textContent);
       status.textContent = 'Copied!';
     } catch {
-      command.focus();
-      if (target.select) target.select();
-      else getSelection().selectAllChildren(target);
+      if (target.select) {
+        target.focus();
+        target.select();
+      } else getSelection().selectAllChildren(target);
       status.textContent = 'Selected — copy manually';
     }
     clearTimeout(timeout);
