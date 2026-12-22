@@ -39,6 +39,7 @@ jobs:
       - name: Test build and search with local data
         run: |
           npm test
+          nim r tests/test_rankings.nim
           NIMDIR_SOURCE=tests/packages.json nimble make
           CHROMIUM=$(command -v google-chrome) npm run test:browser
 

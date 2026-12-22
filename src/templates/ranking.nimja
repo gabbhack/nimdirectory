@@ -1,0 +1,7 @@
+<ol class="ranking">
+  {% for i, entry in board.entries %}
+    {% if i < limit %}
+      <li><a href="{{ entry.url }}"><span class="rank" aria-hidden="true">{{ i + 1 }}</span><span>{{ entry.name }}</span><strong>{{ entry.value }}</strong></a></li>
+    {% endif %}
+  {% endfor %}
+</ol>

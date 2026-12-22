@@ -11,6 +11,8 @@ function checkPreview(html, page, image) {
 }
 checkPreview(readFileSync('public/index.html', 'utf8'), '/', '/previews/directory.jpg');
 checkPreview(readFileSync('public/about.html', 'utf8'), '/about.html', '/previews/directory.jpg');
+const analytics = readFileSync('public/analytics.html', 'utf8');
+checkPreview(analytics, '/analytics.html', '/previews/directory.jpg');
 const packages = JSON.parse(readFileSync('public/js/packages.json'));
 const initial = JSON.parse(readFileSync('public/js/initial.json'));
 const popular = packages.toSorted((a, b) => (b.stars ?? -1) - (a.stars ?? -1));
@@ -19,6 +21,12 @@ assert.deepEqual(initial.nimony, popular.filter(p => p.nimony).slice(0, 25));
 assert(Buffer.byteLength(JSON.stringify(initial)) < 64 * 1024, 'Initial package payload over 64 KiB');
 const ids = new Set(packages.map(p => p.id));
 assert.equal(ids.size, packages.length, 'Duplicate package pages');
+for (const page of [readFileSync('public/index.html', 'utf8'), analytics]) {
+  for (const [, id, section] of page.matchAll(/href="\/pkg\/([^"/]+)\.html#([^"]+)"/g)) {
+    assert(ids.has(id) && readFileSync(`public/pkg/${id}.html`, 'utf8').includes(`id="${section}"`), `Broken ranking: ${id}#${section}`);
+  }
+}
+
 const readmes = packages.filter(p => {
   const html = readFileSync(`public/pkg/${p.id}.html`, 'utf8');
   checkPreview(html, `/pkg/${p.id}.html`, `/previews/pkg/${p.id}.jpg`);

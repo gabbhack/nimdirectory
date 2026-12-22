@@ -1,12 +1,24 @@
 import std/[algorithm, json, os, osproc, strutils, times, uri]
 import nimja
-import nimidirectory/packages
+import nimidirectory/[packages, analytics]
 
 let origin = "https://" & readFile("public/CNAME").strip
 let directoryImage = origin & "/previews/directory.jpg"
-let buildTime = now().utc.format("yyyy-MM-dd HH:mm 'UTC'")
+let today = now().utc
+let buildTime = today.format("yyyy-MM-dd HH:mm 'UTC'")
 
-proc homePage(count, nimonyCount: int): string =
+proc boardList(board: Board, limit: int): string =
+  compileTemplateFile(getScriptDir() / "templates/ranking.nimja", escapeWith = htmlEscape)
+
+proc ecosystemPage(count: int, data: Analytics): string =
+  let title = "Nim ecosystem · Nim Package Directory"
+  let canonical = origin & "/analytics.html"
+  let image = directoryImage
+  let description = "The Nim ecosystem in numbers: package rankings, new projects, release activity, downloads and the dependencies behind Nim libraries."
+  compileTemplateFile(getScriptDir() / "templates/analytics.nimja", escapeWith = htmlEscape)
+
+proc homePage(count: int, data: Analytics): string =
+  let nimonyCount = data.nimony
   let title = "Nim Package Directory"
   let canonical = origin & "/"
   let image = directoryImage
@@ -22,6 +34,7 @@ proc aboutPage(): string =
 
 proc activityPanel(pkg: Package): string =
   let stats = pkg.activity
+  let slices = releaseSplit(stats)
   compileTemplateFile(getScriptDir() / "templates/activity.nimja", escapeWith = htmlEscape)
 
 proc packagePage(pkg: Package, position: int): string =
@@ -55,14 +68,13 @@ proc main() =
   removeDir(packageDir)
   createDir(packageDir)
   var index = newJArray()
-  var nimonyCount, readmeCount: int
+  let data = analyze(packages, today)
   for position, pkg in packages:
-    if pkg.nimony: inc nimonyCount
-    if pkg.readme.len > 0: inc readmeCount
     index.add searchRecord(pkg)
     writeFile(packageDir / pkg.id & ".html", packagePage(pkg, position))
 
-  writeFile("public/index.html", homePage(packages.len, nimonyCount))
+  writeFile("public/index.html", homePage(packages.len, data))
+  writeFile("public/analytics.html", ecosystemPage(packages.len, data))
   writeFile("public/about.html", aboutPage())
   writeFile("public/js/packages.json", $index)
   writeFile("public/js/initial.json", $initialPage(packages))
@@ -75,6 +87,6 @@ proc main() =
   if execCmd("node scripts/previews.mjs") != 0: quit("Failed to render link previews")
   removeDir("public/pagefind")
   if execCmd("npm run index") != 0: quit("Failed to build full-text index")
-  echo "Generated ", packages.len, " packages (", nimonyCount, " Nimony), ", readmeCount, " READMEs."
+  echo "Generated ", packages.len, " packages (", data.nimony, " Nimony), ", data.readmes, " READMEs."
 
 when isMainModule: main()

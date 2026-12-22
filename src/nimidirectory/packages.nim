@@ -21,7 +21,7 @@ type
   Activity* = object
     created*: string
     charts*: seq[Chart]
-    issues*, pulls*, count*, downloads*, maxDownloads*: int
+    repoId*, issues*, pulls*, count*, downloads*, downloads7*, downloads30*, starChange7*: int
     releases*: seq[Release]
 
   Package* = object
@@ -97,6 +97,7 @@ proc parsePackages*(records: JsonNode): seq[Package] =
 
   # Resolve dependencies after all canonical names and aliases are known.
   for i in 0..<result.len:
+    var linked: HashSet[int]
     for dep in result[i].requires:
       let name = dep.split({' ', '<', '>', '=', '#', '@'}, maxsplit = 1)[0]
       let target = if name.startsWith("https://"):
@@ -110,7 +111,8 @@ proc parsePackages*(records: JsonNode): seq[Package] =
       var link = Link(text: dep)
       if target >= 0 and target != i:
         link.id = result[target].id
-        result[target].dependents.add Link(text: result[i].name, id: result[i].id)
+        if not linked.containsOrIncl(target):
+          result[target].dependents.add Link(text: result[i].name, id: result[i].id)
       result[i].dependencies.add link
 
 proc searchRecord*(pkg: Package): JsonNode =

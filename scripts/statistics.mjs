@@ -39,6 +39,14 @@ function chart(title, note, values) {
   };
 }
 
+// Do not compare unequal time spans or count missed observations as zero.
+function windowTotal(points, days) {
+  const recent = points.slice(-days);
+  if (recent.length < days || recent.some(([, , n]) => n == null) ||
+      Date.parse(recent.at(-1)[0]) - Date.parse(recent[0][0]) !== (days - 1) * dayMs) return -1;
+  return recent.reduce((total, [, , n]) => total + n, 0);
+}
+
 export function activity(repo, snapshot, years) {
   const { points, files } = snapshot;
   const releases = repo.releases.map(r => ({
@@ -47,15 +55,19 @@ export function activity(repo, snapshot, years) {
   })).sort((a, b) => b.date.localeCompare(a.date));
   const starEvents = Object.entries(years || {});
   const stars = points.map(([d, n]) => [d, n]);
+  // Stars are a gauge: only the two endpoints exactly one week apart matter.
+  const latest = points.at(-1);
+  const weekAgo = points.find(([day]) => Date.parse(latest[0]) - Date.parse(day) === 7 * dayMs);
   const downloads = points.filter(p => p[2] !== null).map(([d, , n]) => [d, n]);
   const charts = [];
   if (stars.length > 1) charts.push(chart('Stars over time', 'Observed GitHub star count by day (UTC).', stars));
   if (downloads.length) charts.push(chart('Daily asset downloads', 'Increases between consecutive daily snapshots. Not installs.', downloads));
   if (starEvents.length) charts.push(chart('Stars added by year', 'Archived star events, not net growth. Excludes the current year.', starEvents));
   return {
-    created: repo.created, issues: repo.issues, pulls: repo.pulls, count: repo.count,
+    repoId: repo.id, created: repo.created, issues: repo.issues, pulls: repo.pulls, count: repo.count,
     downloads: files && Object.keys(files).length ? sum(files) : -1,
-    maxDownloads: Math.max(1, ...releases.map(r => r.downloads)),
+    ...(weekAgo && { starChange7: latest[1] - weekAgo[1] }),
+    downloads7: windowTotal(points, 7), downloads30: windowTotal(points, 30),
     releases, charts,
   };
 }

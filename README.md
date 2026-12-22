@@ -19,6 +19,10 @@ For Nimony projects, put the suggested `requires` lines into your project’s `.
 
 ## Statistics and sharing
 
+The home page highlights downloads, rising projects and widely used dependencies. [Ecosystem analytics](https://nimble.eu.org/analytics.html) expands those rankings with release cadence, repository creation, dependency counts and popular tags. Everything is calculated at build time. Repository metrics deduplicate GitHub IDs; reverse dependencies count each direct consumer once, excluding the compiler.
+
+New projects (7–180 days old) are ranked by net stars gained in a week, falling back to average stars per week since creation. The download ranking uses 30 or 7 complete daily increments when available. Before then, it compares downloads of files from releases **published** in the last 90 days, not downloads observed in that time.
+
 - **Activity** combines public GitHub counts (stars, forks, issues and pull requests) and optional annual [GH Archive](https://www.gharchive.org/) `WatchEvent` aggregates via [ClickHouse](https://clickhouse.com/docs/getting-started/example-datasets/github). The latter count star additions, not net growth. Only completed years are shown, and previous repository names may be missing.
 - **Releases** shows published GitHub releases and uploaded file downloads. These are **not Nimble or pnak installs**, clones, unique users or automatic source archives. Incomplete totals are suppressed. At most 166 releases and 40 assets per release are fetched per repository.
 - Builds keep 90 days of observations per GitHub repository ID in `public/stats.json`. Consecutive published UTC dates enable asset download deltas. Missing days stay blank and same-day builds replace the latest point. Set `NIMDIR_HISTORY` to a previous snapshot file to reproduce this locally. The workflow loads the last published file from `gh-pages`, never a PR or test fixture.
@@ -48,6 +52,7 @@ Open <http://localhost:8000/>. Serve `public/` at the site root over HTTP, not `
 
 ```sh
 npm test
+nim r tests/test_rankings.nim
 NIMDIR_SOURCE=tests/packages.json nimble make
 npx playwright install chromium --only-shell
 npm run test:browser

@@ -1,0 +1,76 @@
+{% extends templates/base.nimja %}
+{% block styles %}<link rel="stylesheet" href="/css/analytics.css">{% endblock %}
+{% block content %}
+<article class="ecosystem">
+  <header>
+    <a class="back" href="/">← All packages</a>
+    <h1>The Nim ecosystem</h1>
+    <p>{{ number(count) }} packages, including <a href="/?nimony=1">{{ number(data.nimony) }} Nimony projects</a>. Repository statistics cover {{ number(data.repositories) }} distinct GitHub repositories.</p>
+  </header>
+  <nav aria-label="Analytics sections">
+    <a href="#activity">Activity</a><a href="#rankings">Rankings</a><a href="#network">Dependencies</a><a href="#topics">Topics</a><a href="#method">Methodology</a>
+  </nav>
+  <section id="activity">
+    <div class="section-title"><h2>Last 90 days</h2><span>Through {{ today.format("d MMM yyyy") }} UTC</span></div>
+    <dl class="totals">
+      <div><dt>Active repositories</dt><dd>{{ number(data.active) }}</dd><small>Latest commit in period</small></div>
+      <div><dt>New repositories</dt><dd>{{ number(data.created) }}</dd><small>By creation date</small></div>
+      <div><dt>Stable releases</dt><dd>{{ number(data.releases) }}</dd><small>From {{ number(data.publishers) }} repositories</small></div>
+      <div><dt>Active share</dt><dd>{{ percent(data.active, data.repositories) }}</dd><small>Of tracked repositories</small></div>
+    </dl>
+    <div class="plots">
+      {% for plot in data.plots %}
+        <figure>
+          <figcaption>{{ plot.title }}</figcaption>
+          <p>{{ plot.caption }}</p>
+          <div class="columns">
+            {% for point in plot.columns %}
+              <div title="{{ point.label }}: {{ number(point.count) }}">
+                <span>{{ number(point.count) }}</span>
+                <svg viewBox="0 0 10 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0" y="{{ 100 - point.height }}" width="10" height="{{ point.height }}"/></svg>
+                {% if point.label.len == 7 %}
+                  <time datetime="{{ point.label }}">{{ parse(point.label, "yyyy-MM").format("MMM") }}</time>
+                {% else %}
+                  <time datetime="{{ point.label }}">’{{ point.label[2..3] }}</time>
+                {% endif %}
+              </div>
+            {% endfor %}
+          </div>
+          <div class="plot-range"><span>{{ plot.columns[0].label }}</span><span>{{ plot.columns[^1].label }}</span></div>
+        </figure>
+      {% endfor %}
+    </div>
+  </section>
+  <section id="rankings">
+    <h2>Package rankings</h2>
+    <p>Downloads count GitHub release files, not package installs. {{ number(data.withAssets) }} repositories report {{ number(data.downloads) }} downloads in total.</p>
+    <div class="boards">
+      {% for board in data.boards %}
+        <section id="{{ board.id }}">
+          <h3>{{ board.title }}</h3>
+          <p>{{ board.caption }}</p>
+          {{ boardList(board, board.entries.len) | safe }}
+        </section>
+      {% endfor %}
+    </div>
+  </section>
+  <section id="network">
+    <h2>Dependency network</h2>
+    <p>{{ number(data.consumers) }} packages directly depend on {{ number(data.dependencies) }} other packages. That’s {{ number(data.links) }} distinct links, excluding the Nim compiler.</p>
+    <p>{% if data.dependencies > 0 %}See <a href="#dependencies">most depended on</a> for the packages that connect the most projects. {% endif %}Unknown and dynamic requirements are not counted.</p>
+  </section>
+  <section id="topics">
+    <h2>Popular topics</h2>
+    <p>Package counts by tag. Select a topic to browse its libraries.</p>
+    <div class="topics">
+      {% for tag in data.tags %}<a href="{{ tag.url }}"><span class="tag">{{ tag.name }}</span><strong>{{ tag.value }}</strong></a>{% endfor %}
+    </div>
+  </section>
+  <section id="method">
+    <h2>How to read these numbers</h2>
+    <p>Repository figures count each GitHub project once, even if it provides multiple packages. Charts describe today’s catalogue, not historical registry size. Repository age is measured from GitHub creation, not registration on Nimble.</p>
+    <p>Rising projects are non-archived repositories aged 7–180 days. We rank positive net star gains between snapshots seven days apart. Until available, we show current stars divided by age in weeks. Quiet essentials have fewer than 50 stars and are ranked by direct dependents.</p>
+    <p>New releases count downloads of files attached to releases published in the last 90 days. The 7- and 30-day download rankings use only uninterrupted daily observations and appear once available. No extrapolation is used. <a href="/about.html#statistics">Sources and limitations →</a></p>
+  </section>
+</article>
+{% endblock %}
