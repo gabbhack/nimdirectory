@@ -63,9 +63,6 @@ proc parsePackages*(records: JsonNode): seq[Package] =
     pkg.installMethod = item{"method"}.getStr
     pkg.stars = item{"stars"}.getInt(-1)
     pkg.forks = item{"forks"}.getInt(-1)
-    for tag in pkg.tags:
-      if tag.strip.toLowerAscii in ["nimony", "nim3", "nim-3", "nim 3"]:
-        pkg.nimony = true
     if pkg.nimony and pkg.pnakUrl.len > 0:
       byOwner[(pkg.owner & "/" & pkg.name).toLowerAscii] = result.len
     result.add pkg

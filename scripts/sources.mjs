@@ -259,8 +259,14 @@ export async function loadRegistry(previous = []) {
     addNimony(packages, await discover());
   } catch (err) {
     console.warn(`Nimony topic search: ${err.message}`);
-    // Only recover discovery fields. The repository lookup must confirm
-    // today's counters and blob IDs before we can use any cached contents.
+    // Only carry over the topic match for registered repositories. An old
+    // registry entry must never override a fresh one or resurrect a removal.
+    const known = new Set(previous.filter(p => p.nimony && !p.unlisted)
+      .map(p => repository(p).repo?.toLowerCase()).filter(Boolean));
+    for (const pkg of packages) {
+      if (known.has(pkg.source.repo?.toLowerCase())) pkg.nimony = true;
+    }
+    // Recover discovery fields only; counters and blob IDs need a fresh lookup.
     const projects = previous.filter(p => p.unlisted).map(({ name, url, description, license, tags, web }) =>
       ({ name, url, description, license, tags, web }));
     mergeProjects(packages, projects);
