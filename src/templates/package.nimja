@@ -5,14 +5,16 @@
            data-pagefind-filter="collection:{% if pkg.nimony %}nimony{% else %}nim{% endif %}"
            data-pagefind-sort="stars[data-stars],updated[data-updated]" data-stars="{{ pkg.stars }}" data-updated="{% if pkg.updated.len > 0 %}{{ pkg.updated }}{% else %}0000-00-00{% endif %}">
     <div class="title-line">
-      <h1 data-pagefind-sort="name:{{ pkg.name.toLowerAscii }}">{{ pkg.name }}</h1>
+      <h1 data-pagefind-weight="5" data-pagefind-sort="name:{{ pkg.name.toLowerAscii }}">{{ pkg.name }}</h1>
       {% if pkg.version.len > 0 %}<span class="version">{{ pkg.version }}</span>{% endif %}
       {% if pkg.nimony %}<a class="badge" href="/?nimony=1">Nimony · Nim 3</a>{% endif %}
       {% if pkg.archived %}<span class="badge">Archived</span>{% endif %}
     </div>
     <p>{{ pkg.description }}</p>
     <div class="tags">
-      {% for tag in pkg.tags %}<a class="tag" data-pagefind-filter="tag:{{ tag.toLowerAscii }}" href="/?tag={{ encodeUrl(tag) }}">{{ tag }}</a>{% endfor %}
+      {% for tag in pkg.tags %}
+        <a class="tag" data-pagefind-filter="tag[data-tag]" data-tag="{{ tag.toLowerAscii }}" href="/?tag={{ encodeUrl(tag) }}">{{ tag }}</a>
+      {% endfor %}
     </div>
   </section>
   <div class="package-layout">
@@ -37,15 +39,15 @@
           {% if pkg.web.len > 0 %}<a href="{{ pkg.web }}">Website <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>{% endif %}
         </div>
         <dl data-pagefind-body>
-          {% if pkg.author.len > 0 %}<dt>Author</dt><dd>{{ pkg.author }}</dd>{% endif %}
-          {% if pkg.owner.len > 0 %}<dt>Owner</dt><dd>{{ pkg.owner }}</dd>{% endif %}
-          {% if pkg.license.len > 0 %}<dt>License</dt><dd>{{ pkg.license }}</dd>{% endif %}
-          {% if pkg.updated.len > 0 %}<dt>Last commit</dt><dd>{{ pkg.updated }}</dd>{% endif %}
-          {% if pkg.stars >= 0 %}<dt>Stars</dt><dd>{{ pkg.stars }}</dd>{% endif %}
-          {% if pkg.forks >= 0 %}<dt>Forks</dt><dd>{{ pkg.forks }}</dd>{% endif %}
-          {% if pkg.releaseUrl.len > 0 %}<dt>Latest release</dt><dd><a href="{{ pkg.releaseUrl }}">{{ pkg.release }}</a></dd>{% endif %}
-          {% if pkg.manifest.len > 0 %}<dt>Manifest</dt><dd><a href="{{ pkg.manifest }}">{{ pkg.manifestName }}</a></dd>{% endif %}
-          {% if pkg.aliases.len > 0 %}<dt>Aliases</dt><dd>{{ pkg.aliases.join(", ") }}</dd>{% endif %}
+          {% if pkg.author.len > 0 %}<dt>Author</dt> <dd>{{ pkg.author }}</dd>{% endif %}
+          {% if pkg.owner.len > 0 %}<dt>Owner</dt> <dd>{{ pkg.owner }}</dd>{% endif %}
+          {% if pkg.license.len > 0 %}<dt>License</dt> <dd>{{ pkg.license }}</dd>{% endif %}
+          {% if pkg.updated.len > 0 %}<dt>Last commit</dt> <dd>{{ pkg.updated }}</dd>{% endif %}
+          {% if pkg.stars >= 0 %}<dt>Stars</dt> <dd>{{ pkg.stars }}</dd>{% endif %}
+          {% if pkg.forks >= 0 %}<dt>Forks</dt> <dd>{{ pkg.forks }}</dd>{% endif %}
+          {% if pkg.releaseUrl.len > 0 %}<dt>Latest release</dt> <dd><a href="{{ pkg.releaseUrl }}">{{ pkg.release }}</a></dd>{% endif %}
+          {% if pkg.manifest.len > 0 %}<dt>Manifest</dt> <dd><a href="{{ pkg.manifest }}">{{ pkg.manifestName }}</a></dd>{% endif %}
+          {% if pkg.aliases.len > 0 %}<dt>Aliases</dt> <dd>{{ pkg.aliases.join(", ") }}</dd>{% endif %}
         </dl>
       </section>
       {% if pkg.dependencies.len > 0 %}
@@ -70,7 +72,7 @@
         <h2 id="readme-title"><svg class="icon"><use href="/img/icons.svg#repo"/></svg> README</h2>
         {% if pkg.readmeUrl.len > 0 %}<a href="{{ pkg.readmeUrl }}">View source ↗</a>{% endif %}
       </div>
-      <article class="readme" data-pagefind-body>
+      <article class="readme"{% if pkg.readme.len > 0 %} data-pagefind-body{% endif %}>
         {% if pkg.readme.len > 0 %}
           {{ pkg.readme | safe }}
         {% else %}

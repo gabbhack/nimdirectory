@@ -13,6 +13,7 @@ const batchSize = 24;
 const number = new Intl.NumberFormat('en');
 let packages, byId, fuse, matches, params, timer;
 let revision = 0;
+let showSuggestions = false;
 
 const suggest = autocomplete(input, option => {
   input.value = option.tag ? '' : option.text;
@@ -22,11 +23,24 @@ const suggest = autocomplete(input, option => {
 function snippet(el, text) {
   // Render only the highlight boundaries, never HTML from the search index.
   const pieces = text.split(/<\/?mark>/);
+  const query = input.value.trim().toLowerCase();
   el.className = 'excerpt';
   for (const [i, piece] of pieces.entries()) {
-    const node = i % 2 ? document.createElement('mark') : document.createTextNode('');
-    node.textContent = piece.replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&amp;', '&');
-    el.append(node);
+    const value = piece.replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&amp;', '&');
+    if (i % 2 === 0) {
+      el.append(value);
+      continue;
+    }
+    // Pagefind marks whole tokens, sometimes including function arguments.
+    const at = value.toLowerCase().indexOf(query);
+    const mark = document.createElement('mark');
+    if (at < 0) {
+      mark.textContent = value;
+      el.append(mark);
+    } else {
+      mark.textContent = value.slice(at, at + query.length);
+      el.append(value.slice(0, at), mark, value.slice(at + query.length));
+    }
   }
 }
 
@@ -81,15 +95,16 @@ async function appendBatch() {
   more.hidden = true;
   try {
     const batch = matches.slice(start, start + batchSize);
-    const cards = await Promise.all(batch.map(async hit => {
-      if (!hit.data) return card(hit);
-      // Download excerpts for the displayed results only, not for every hit.
-      const fragment = await hit.data();
-      return card(byId.get(fragment.meta.pid), fragment);
-    }));
+    // Fetch only visible fragments. Reuse these for README completions.
+    const fragments = batch[0]?.data ? await Promise.all(batch.map(hit => hit.data())) : null;
     if (current !== revision) return;
-    results.append(...cards);
+    if (fragments) {
+      results.append(...fragments.map(fragment => card(byId.get(fragment.meta.pid), fragment)));
+    } else {
+      results.append(...batch.map(pkg => card(pkg)));
+    }
     more.hidden = results.childElementCount >= matches.length;
+    return fragments;
   } catch (error) {
     if (current === revision) searchFailed(error);
   }
@@ -118,7 +133,25 @@ async function textSearch(q, nimony, tag) {
   return (await pagefind.search(q, options)).results;
 }
 
-function completions(q, items) {
+// Pagefind highlights whole tokens (e.g. `drawText(x,`). Complete just the
+// identifier, keeping the earlier words of a multi-word query intact.
+function readmeTerms(q, fragments) {
+  const prefix = q.match(/[\p{L}\d_]+$/u)?.[0].toLowerCase();
+  if (!prefix) return [];
+  const terms = new Map();
+  for (const fragment of fragments) {
+    for (const [, token] of fragment.excerpt.matchAll(/<mark>(.*?)<\/mark>/gu)) {
+      for (const word of token.match(/[\p{L}\d_]+/gu) || []) {
+        if (word.length <= prefix.length || word.length > 64 || !word.toLowerCase().startsWith(prefix)) continue;
+        terms.set(word.toLowerCase(), { text: q.slice(0, -prefix.length) + word, detail: 'Full text' });
+        if (terms.size === 3) return [...terms.values()];
+      }
+    }
+  }
+  return [...terms.values()];
+}
+
+function completions(q, items, fragments = []) {
   const term = q.toLowerCase();
   const tags = new Set();
   const names = new Set();
@@ -134,11 +167,14 @@ function completions(q, items) {
     }
     if (names.size >= 5 && tags.size >= 2) break;
   }
+  for (const choice of readmeTerms(q, fragments)) {
+    if (!names.has(choice.text.toLowerCase())) choices.push(choice);
+  }
   for (const tag of [...tags].slice(0, 2)) choices.push({ text: tag, detail: 'Tag', tag });
-  if (!choices.length) {
+  if (!choices.length && !fragments.length) {
     for (const pkg of items.slice(0, 4)) choices.push({ text: pkg.name, detail: pkg.owner || 'Package' });
   }
-  return choices;
+  return choices.slice(0, 8);
 }
 
 async function render(typing = false) {
@@ -161,10 +197,12 @@ async function render(typing = false) {
     else $('#' + id).removeAttribute('aria-current');
   }
   for (const a of document.querySelectorAll('.suggestions a')) {
-    a.classList.toggle('selected', a.dataset.tag === tag);
+    const topic = nimony ? a.dataset.nimony : a.dataset.nim;
+    a.dataset.tag = a.textContent = topic;
+    a.href = `/?${nimony ? 'nimony=1&' : ''}tag=${encodeURIComponent(topic)}`;
+    a.classList.toggle('selected', topic === tag);
   }
-  const quick = quickSearch(q, nimony, tag);
-  suggest(typing && q ? completions(q, quick) : []);
+  suggest([]);
   $('#clear').hidden = !filtered;
   activeTag.hidden = !tag;
   activeTag.textContent = tag ? `${tag} ×` : '';
@@ -182,14 +220,18 @@ async function render(typing = false) {
       return;
     }
   } else {
-    matches = quick;
+    matches = quickSearch(q, nimony, tag);
+    if (typing && q && showSuggestions) suggest(completions(q, matches));
     if (sort.value === 'stars') matches.sort((a, b) => (b.stars ?? -1) - (a.stars ?? -1));
     if (sort.value === 'updated') matches.sort((a, b) => (b.updated || '').localeCompare(a.updated || ''));
     if (sort.value === 'name') matches.sort((a, b) => a.name.localeCompare(b.name, 'en'));
   }
   status.textContent = matches.length === 0 ? 'No packages found. Try a different search or tag.'
     : filtered ? `${number.format(matches.length)} result${matches.length === 1 ? '' : 's'}` : '';
-  appendBatch();
+  const fragments = await appendBatch();
+  if (fragments && typing && showSuggestions && current === revision) {
+    suggest(completions(q, fragments.map(f => byId.get(f.meta.pid)), fragments));
+  }
 }
 
 function update(changes, typing = false) {
@@ -216,7 +258,12 @@ function restore() {
 restore();
 addEventListener('popstate', restore);
 full.addEventListener('change', () => update({ full: full.checked ? '1' : '' }));
+input.addEventListener('keydown', event => {
+  if (event.key === 'Escape') showSuggestions = false;
+});
+input.addEventListener('blur', () => { showSuggestions = false; });
 input.addEventListener('input', () => {
+  showSuggestions = true;
   ++revision;
   suggest([]);
   clearTimeout(timer);
