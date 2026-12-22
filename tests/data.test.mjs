@@ -103,6 +103,26 @@ test('a topic search outage restores discovery only, not cached GitHub observati
   assert.deepEqual(today.history[42].points, [['2026-12-21', 20, null]]);
 });
 
+test('repeated topic outages keep registered projects by repository, not by name or old metadata', async t => {
+  const url = 'https://github.com/team/tool';
+  const registered = { name: 'tool', url: `${url}.git`, tags: ['io'], description: 'Current registry' };
+  let outage = true;
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(globalThis, 'fetch', async url => url.endsWith('/packages.json')
+    ? Response.json([registered]) : outage ? new Response(null, { status: 503 }) : Response.json({ items: [] }));
+  const first = await loadRegistry([{ name: 'tool', url, unlisted: true, nimony: true }]);
+  assert(first[0].nimony && !first[0].unlisted);
+  const cached = { ...first[0], description: 'Old', stars: 4, github: { id: 1 }, manifest: { name: 'tool.nimble' } };
+  const second = await loadRegistry([cached]);
+  assert.equal(second.length, 1);
+  assert.deepEqual(second, first);
+  const moved = await loadRegistry([{ ...cached, url: 'https://github.com/other/tool' }]);
+  assert.equal(moved.length, 1);
+  assert(!moved[0].nimony);
+  outage = false; // A successful topic search is authoritative again.
+  assert(!(await loadRegistry(second))[0].nimony);
+});
+
 test('resolve case and section numbering in older README links without guessing ambiguous anchors', () => {
   const html = render('[A](#Usage) [B](#setup) [C](#More) [D](#Raw)\n\n## Usage\n## 1.2. Setup\n## 1.3. More\n## 2.4. More\n<a name="Raw"></a>');
   for (const id of ['usage', '12-setup', 'More', 'Raw']) assert.ok(html.includes(`href="#readme-${id}"`));

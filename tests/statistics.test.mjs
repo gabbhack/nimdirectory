@@ -91,6 +91,23 @@ test('pnak selects a verified .nimble tag instead of the default .nimk branch', 
   assert.equal(prepare({ ...item, manifest: { name: 'example.nimble' } }).pnakUrl, 'https://github.com/org/example');
 });
 
+test('Nimony registry tags trigger pnak dependency checks before rendering', async () => {
+  const packages = ['nim3', 'NIMONY', ' nim-3 ', 'Nim 3', 'nim30'].map((tag, i) => prepare({
+    name: `streams${i}`, tags: ['io', tag], url: `https://github.com/x/streams${i}`,
+    manifest: { name: `streams${i}.nimble`, text: 'requires "https://github.com/x/missing"' },
+  }));
+  await checkDependencies(packages, async names => {
+    assert.deepEqual(names, ['x/missing']);
+    return new Map([['x/missing', null]]);
+  });
+  for (const pkg of packages.slice(0, 4)) {
+    assert.equal(pkg.nimony, true);
+    assert.equal(pkg.missingRepo, 'x/missing');
+  }
+  assert.equal(packages[4].nimony, false);
+  assert.equal(packages[4].missingRepo, undefined);
+});
+
 test('follow renamed repos and cycles when reporting missing pnak dependencies', async () => {
   const pkg = (name, deps) => prepare({ name, nimony: true, url: `https://github.com/x/${name}`,
     manifest: { name: `${name}.nimble`, text: deps.map(dep => `requires "https://github.com/x/${dep}"`).join('\n') } });

@@ -38,7 +38,8 @@ export function prepare(pkg) {
   const fileUrl = file => file && source.blob ? source.blob + source.path + file.name : '';
   return {
     name: pkg.name, url, owner: source.repo?.split('/')[0], unlisted: pkg.unlisted,
-    nimony: pkg.nimony || manifest.compiler?.toLowerCase() === 'nimony',
+    nimony: pkg.nimony || manifest.compiler?.toLowerCase() === 'nimony' ||
+      (pkg.tags || []).some(tag => /^(nimony|nim[ -]?3)$/i.test(tag.trim())),
     method: pkg.method, tags: pkg.tags, description: pkg.description || manifest.description,
     web: web.replace(/\/$/, '') === url.replace(/\/$/, '') ? '' : web,
     docs: webUrl(pkg.docs) || webUrl(pkg.doc),
