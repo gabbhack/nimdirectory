@@ -1,60 +1,61 @@
 {% extends templates/base.nimja %}
+{% block collections %}{% endblock %}
 {% block content %}
-  <section class="hero" aria-labelledby="headline">
-    <h1 id="headline">Explore <span>Nim</span> packages.</h1>
-    <p id="intro">Find libraries and tools for your next project.</p>
-    <form class="search" role="search" action="/">
-      <svg class="icon"><use href="/img/icons.svg#search"/></svg>
-      <input type="search" id="search" name="q" placeholder="Search packages…" aria-label="Search packages, tags and authors" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="completions" autocomplete="off" spellcheck="false">
-      <label class="scope" title="Full-text search including README files">
-        <input id="full-text" type="checkbox" name="full" value="1"> Full text
-      </label>
-      <kbd>/</kbd>
-      <ul id="completions" role="listbox" aria-label="Search suggestions" hidden></ul>
-    </form>
-    <div class="suggestions" aria-label="Popular tags">
-      <span>Popular</span>
-      {% for (tag, nimonyTag) in [("web", "web"), ("cli", "stdlib"), ("graphics", "networking"), ("async", "ui"), ("parser", "parser"), ("json", "html")] %}
-        <a class="tag" href="/?tag={{ tag }}" data-tag="{{ tag }}" data-nim="{{ tag }}" data-nimony="{{ nimonyTag }}">{{ tag }}</a>
-      {% endfor %}
-    </div>
-  </section>
+  <h1 class="visually-hidden">Nim packages</h1>
+  <form class="search" role="search" action="/">
+    <svg class="icon"><use href="/img/icons.svg#search"/></svg>
+    <input type="search" id="search" name="q" placeholder="Search packages" aria-label="Search packages, tags and authors" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="completions" autocomplete="off" spellcheck="false">
+    <kbd>/</kbd>
+    <label class="scope" title="Include READMEs and examples in the search">
+      <input id="full-text" type="checkbox" name="full" value="1"> Full text
+    </label>
+    <ul id="completions" role="listbox" aria-label="Search suggestions" hidden></ul>
+  </form>
+  <div class="suggestions">
+    <span>Tags</span>
+    {% for (tag, nimonyTag) in [("web", "web"), ("cli", "stdlib"), ("graphics", "networking"), ("async", "ui"), ("parser", "parser"), ("json", "html")] %}
+      <a href="/?tag={{ tag }}" data-tag="{{ tag }}" data-nim="{{ tag }}" data-nimony="{{ nimonyTag }}">{{ tag }}</a>
+    {% endfor %}
+  </div>
   <div class="toolbar">
-    <div class="filters" aria-label="Package collections">
+    <nav class="filters" aria-label="Package collections">
       <a href="/" id="all" aria-current="page">All packages <span>{{ count }}</span></a>
       <a href="/?nimony=1" id="nimony">Nimony <span>{{ nimonyCount }}</span></a>
-    </div>
+    </nav>
     <label class="sort">
-      <svg class="icon"><use href="/img/icons.svg#sort"/></svg>
+      <span>Sort by</span>
       <select id="sort" aria-label="Sort packages">
         <option value="relevance">Relevance</option>
         <option value="stars" selected>Most stars</option>
-        <option value="updated">Recently updated</option>
+        <option value="updated">Last commit</option>
         <option value="name">Name A–Z</option>
       </select>
     </label>
   </div>
+  <p id="nimony-note" hidden>Projects tagged for <strong>Nimony (Nim 3)</strong>. Check each README for compatibility and setup.</p>
   <div class="result-info">
     <span id="status" role="status">Loading packages…</span>
-    <button type="button" class="tag" id="active-tag" hidden></button>
-    <button type="button" class="text-button" id="clear" hidden>Clear filters</button>
+    <button type="button" id="active-tag" hidden></button>
+    <button type="button" id="clear" hidden>Clear filters</button>
   </div>
   <noscript>Enable JavaScript to search the directory.</noscript>
-  <section id="results" aria-label="Packages" class="cards"></section>
-  <button class="action more" type="button" id="more" hidden>Show more packages</button>
+  <section id="results" aria-label="Packages"></section>
+  <button class="more" type="button" id="more" hidden>Show more packages</button>
   <template id="card">
-    <article class="card panel">
-      <div class="card-title">
-        <span class="cube"><svg class="icon"><use href="/img/icons.svg#box"/></svg></span>
-        <h2><a></a></h2>
-        <span class="version"></span>
+    <article class="card">
+      <a class="package-link">
+        <div class="card-title">
+          <h2></h2>
+          <span class="version"></span>
+        </div>
         <span class="stars"><svg class="icon"><use href="/img/icons.svg#star"/></svg><span></span></span>
-      </div>
-      <p></p>
-      <div class="tags"></div>
+        <p></p>
+      </a>
       <div class="card-footer">
-        <a><svg class="icon"><use href="/img/icons.svg#repo"/></svg><span></span></a>
-        <span class="license"><svg class="icon"><use href="/img/icons.svg#scale"/></svg><span></span></span>
+        <a class="repo"><span></span><svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <span class="license"></span>
+        <div class="tags"></div>
+        <time></time>
       </div>
     </article>
   </template>

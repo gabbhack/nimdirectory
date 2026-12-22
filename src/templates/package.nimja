@@ -19,7 +19,7 @@
   </section>
   <div class="package-layout">
     <aside aria-label="Package details">
-      <section class="panel details">
+      <section class="details">
         {% if pkg.unlisted %}
           <h2>Project URL</h2>
           <p>Not in Nimble. See the project README for setup.</p>
@@ -38,6 +38,9 @@
           {% if pkg.docs.len > 0 %}<a href="{{ pkg.docs }}">Documentation <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>{% endif %}
           {% if pkg.web.len > 0 %}<a href="{{ pkg.web }}">Website <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>{% endif %}
         </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
         <dl data-pagefind-body>
           {% if pkg.author.len > 0 %}<dt>Author</dt> <dd>{{ pkg.author }}</dd>{% endif %}
           {% if pkg.owner.len > 0 %}<dt>Owner</dt> <dd>{{ pkg.owner }}</dd>{% endif %}
@@ -49,9 +52,9 @@
           {% if pkg.manifest.len > 0 %}<dt>Manifest</dt> <dd><a href="{{ pkg.manifest }}">{{ pkg.manifestName }}</a></dd>{% endif %}
           {% if pkg.aliases.len > 0 %}<dt>Aliases</dt> <dd>{{ pkg.aliases.join(", ") }}</dd>{% endif %}
         </dl>
-      </section>
+      </details>
       {% if pkg.dependencies.len > 0 %}
-        <details class="panel related" open>
+        <details class="related">
           <summary>Requirements ({{ pkg.dependencies.len }})</summary>
           <ul data-pagefind-body>
             {% for dep in pkg.dependencies %}
@@ -61,15 +64,15 @@
         </details>
       {% endif %}
       {% if pkg.dependents.len > 0 %}
-        <details class="panel related">
+        <details class="related">
           <summary>Used by ({{ pkg.dependents.len }})</summary>
           <ul>{% for dep in pkg.dependents %}<li><a href="/pkg/{{ dep.id }}.html">{{ dep.text }}</a></li>{% endfor %}</ul>
         </details>
       {% endif %}
     </aside>
-    <section class="panel readme-panel" aria-labelledby="readme-title">
+    <section class="readme-panel" aria-labelledby="readme-title">
       <div class="readme-header">
-        <h2 id="readme-title"><svg class="icon"><use href="/img/icons.svg#repo"/></svg> README</h2>
+        <h2 id="readme-title">README</h2>
         {% if pkg.readmeUrl.len > 0 %}<a href="{{ pkg.readmeUrl }}">View source ↗</a>{% endif %}
       </div>
       <article class="readme"{% if pkg.readme.len > 0 %} data-pagefind-body{% endif %}>

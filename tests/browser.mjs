@@ -22,9 +22,38 @@ try {
   await page.goto('/');
   await $('.card').first().waitFor();
   assert.equal(await $('.card').count(), 5);
-  assert.equal(await $('.card h2 a').first().innerText(), 'canvas');
+  assert.equal(await $('.card h2').first().innerText(), 'canvas');
   assert.equal(await $('.card p img').count(), 0);
   assert.equal(await page.evaluate(() => performance.getEntriesByType('resource').some(r => r.name.includes('/pagefind/'))), false);
+  const first = $('.card').first();
+  // The text and the row's blank margin are native links, not JS redirects.
+  assert(await first.locator('.license, time').evaluateAll(fields => fields.length === 2 && fields.every(field => {
+    const { x, y, width, height } = field.getBoundingClientRect();
+    return document.elementFromPoint(x + width / 2, y + height / 2).closest('.package-link');
+  })));
+  // Observe after the site's handlers, without leaving the test server or
+  // relying on headless browsers opening background tabs.
+  async function checkNativeLink(selector, href, modifiers = []) {
+    await page.evaluate(() => window.addEventListener('click', event => {
+      window.linkClick = [event.target.closest('a')?.getAttribute('href'), event.defaultPrevented];
+      event.preventDefault();
+    }, { once: true }));
+    await first.locator(selector).click({ modifiers });
+    assert.deepEqual(await page.evaluate(() => window.linkClick), [href, false]);
+  }
+  await checkNativeLink('.repo', 'https://github.com/example/canvas');
+  await checkNativeLink('p', '/pkg/canvas.html', ['ControlOrMeta']);
+  await first.locator('.tag').first().click();
+  await page.waitForURL(/tag=web/);
+  await $('#active-tag').click();
+  await first.click({ position: { x: 8, y: 6 } });
+  await page.waitForURL('**/pkg/canvas.html');
+  await page.goBack();
+  await first.locator('.package-link').focus();
+  await page.keyboard.press('Enter');
+  await page.waitForURL('**/pkg/canvas.html');
+  await page.goto('/');
+  await $('.card').first().waitFor();
   await page.keyboard.press('/');
   assert.equal(await page.evaluate(() => document.activeElement.id), 'search');
   const search = $('#search');
@@ -38,18 +67,18 @@ try {
   await $('#nimony').click();
   await $('.card').first().waitFor();
   assert.equal(await $('.card').count(), 1);
-  assert.equal(await $('.card h2 a').getAttribute('href'), '/pkg/nimony~other~canvas.html');
+  assert.equal(await $('.package-link').getAttribute('href'), '/pkg/nimony~other~canvas.html');
   await $('#full-text').check();
   await $('.card p mark').first().waitFor();
   assert.equal(await $('.card').count(), 1);
   await $('#all').click();
   await $('.suggestions [data-tag=web]').click();
-  await $('.card h2 a').first().waitFor();
+  await $('.package-link').first().waitFor();
   assert.equal(await $('.card').count(), 1);
   await $('#active-tag').click();
   await $('#sort').selectOption('stars');
   await $('.card').nth(1).waitFor();
-  assert.equal(await $('.card h2 a').first().getAttribute('href'), '/pkg/canvas.html');
+  assert.equal(await $('.package-link').first().getAttribute('href'), '/pkg/canvas.html');
   await search.fill('rendering'); // The last tag: not joined to the previous tag.
   await page.waitForURL(/rendering/);
   await $('.card p mark').first().waitFor();
@@ -64,7 +93,7 @@ try {
   await $('.card p mark').first().waitFor();
   assert.equal(await $('.card p mark').first().textContent(), 'intentionally');
   await page.reload();
-  await $('.card h2 a').click();
+  await $('.card .excerpt').click();
   await page.waitForURL(/pkg\/canvas.html/);
   assert.equal(new URL(page.url()).hash, '#readme-quick-start');
   assert.equal(await $('#cmd').inputValue(), 'nimble install canvas');
@@ -91,13 +120,24 @@ try {
   await page.waitForURL(/tag=graphics/);
   assert.equal(await $('.card').count(), 1);
   await fits();
-  await $('.card h2 a').click();
+  await $('.card p').tap();
+  await page.waitForURL('**/pkg/nimony~other~canvas.html');
+  assert.equal(await $('.metadata').evaluate(el => el.open), false);
+  await $('.metadata summary').tap();
+  assert(await $('.metadata dl').isVisible());
   assert.equal(await $('#cmd').inputValue(), 'https://github.com/other/canvas');
   await fits();
   await page.goto('/?q=colour');
-  await $('.card h2 a').first().waitFor();
-  assert.equal(await $('.card h2 a').first().innerText(), 'colors');
+  await $('.package-link').first().waitFor();
+  assert.equal(await $('.card h2').first().innerText(), 'colors');
   await $('#clear').click();
+  await fits();
+  assert.equal(await $('#all').evaluate(tab => {
+    const label = document.createRange();
+    label.selectNodeContents(tab.firstChild);
+    return label.getClientRects().length;
+  }), 1);
+  await $('#sort').selectOption('updated');
   await fits();
   await search.fill('zzzzzxxy');
   await page.getByText('No packages found.', { exact: false }).waitFor();
