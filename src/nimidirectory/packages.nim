@@ -4,6 +4,26 @@ type
   Link* = object
     text*, id*: string
 
+  Release* = object
+    tag*, date*, url*: string
+    downloads*: int
+    prerelease*: bool
+
+  Sample* = object
+    date*: string
+    value*, x*, height*: int
+
+  Chart* = object
+    title*, note*: string
+    width*, peak*: int
+    samples*: seq[Sample]
+
+  Activity* = object
+    created*: string
+    charts*: seq[Chart]
+    issues*, pulls*, count*, downloads*, maxDownloads*: int
+    releases*: seq[Release]
+
   Package* = object
     id*, name*, description*, license*, url*, web*, docs*, owner*, author*: string
     installMethod*, version*, updated*, manifest*, manifestName*: string
@@ -11,6 +31,9 @@ type
     tags*, aliases*, requires*: seq[string]
     dependencies*, dependents*: seq[Link]
     stars*, forks*: int
+    pnakUrl*, missingRepo*, summary*: string
+    pnakRequirements*: seq[string]
+    activity*: Activity
     archived*, nimony*, unlisted*: bool
 
 proc validName(name: string): bool =
@@ -20,7 +43,7 @@ proc validName(name: string): bool =
 proc key(name: string): string = name.toLowerAscii.replace("_", "")
 
 proc parsePackages*(records: JsonNode): seq[Package] =
-  var byName, byUrl: Table[string, int]
+  var byName, byUrl, byOwner: Table[string, int]
   var ids: HashSet[string]
   for item in records:
     if item.hasKey("alias"): continue
@@ -43,6 +66,8 @@ proc parsePackages*(records: JsonNode): seq[Package] =
     for tag in pkg.tags:
       if tag.strip.toLowerAscii in ["nimony", "nim3", "nim-3", "nim 3"]:
         pkg.nimony = true
+    if pkg.nimony and pkg.pnakUrl.len > 0:
+      byOwner[(pkg.owner & "/" & pkg.name).toLowerAscii] = result.len
     result.add pkg
 
   for item in records:
@@ -53,14 +78,34 @@ proc parsePackages*(records: JsonNode): seq[Package] =
         result[byName[target]].aliases.add alias
         byName[key(alias)] = byName[target]
 
+  # pnak resolves bare names through the Nimble registry first. For siblings
+  # we can qualify unversioned references using the same GitHub owner. Include
+  # transitive siblings once, but never silently override version constraints.
+  for i in 0..<result.len:
+    if not result[i].nimony or result[i].pnakUrl.len == 0: continue
+    let owner = result[i].owner.toLowerAscii & "/"
+    var queue = @[i]
+    var seen = toHashSet(queue)
+    var n = 0
+    while n < queue.len:
+      let sibling = result[queue[n]]
+      result[i].pnakRequirements.add "requires \"" & sibling.pnakUrl & "\""
+      for dep in sibling.requires:
+        let target = byOwner.getOrDefault(owner & dep.toLowerAscii, -1)
+        if target >= 0 and not seen.containsOrIncl(target): queue.add target
+      inc n
+
   # Resolve dependencies after all canonical names and aliases are known.
   for i in 0..<result.len:
     for dep in result[i].requires:
       let name = dep.split({' ', '<', '>', '=', '#', '@'}, maxsplit = 1)[0]
       let target = if name.startsWith("https://"):
           var url = name.toLowerAscii
+          url = url.split('#', maxsplit = 1)[0]
           url.removeSuffix(".git")
           byUrl.getOrDefault(url, -1)
+        elif result[i].nimony and (result[i].owner & "/" & name).toLowerAscii in byOwner:
+          byOwner[(result[i].owner & "/" & name).toLowerAscii]
         else: byName.getOrDefault(key(name), -1)
       var link = Link(text: dep)
       if target >= 0 and target != i:

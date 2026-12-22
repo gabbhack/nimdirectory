@@ -56,6 +56,16 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NIMDIR_GITHUB: '1'
         run: |
+          # Read history only from the last successful deployment. The PR
+          # artifact, temporary test build and cache are never the baseline.
+          pages=$(gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/heads/gh-pages" --jq '.[] | select(.ref=="refs/heads/gh-pages") | .object.sha')
+          if [ -n "$pages" ]; then
+            blob=$(gh api "repos/$GITHUB_REPOSITORY/git/trees/$pages" --jq '.tree[] | select(.path=="stats.json") | .sha')
+            if [ -n "$blob" ]; then
+              gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GITHUB_REPOSITORY/git/blobs/$blob" > .cache/history.json
+              export NIMDIR_HISTORY=.cache/history.json
+            fi
+          fi
           nimble make
           node scripts/verify.mjs
           tar -czf directory.tar.gz -C public .

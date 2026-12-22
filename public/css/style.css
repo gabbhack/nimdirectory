@@ -182,12 +182,14 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
 .package-heading .tags { font-size: .87rem; }
 .package-layout { display: grid; grid-template-columns: minmax(0, 1fr) 18.5rem; align-items: start; gap: 2.5rem; }
 aside { grid-area: 1 / 2; min-width: 0; overflow-wrap: anywhere; font-size: .88rem; }
-.details h2, .readme-header h2, aside summary { font-size: .94rem; font-weight: 630; }
+.details h2, aside summary { font-size: .94rem; font-weight: 630; }
 .details p { color: var(--muted); margin: .6rem 0; }
+.details .install-note { border-left: 3px solid var(--highlight); padding-left: .7rem; color: var(--ink); }
 .command { display: flex; align-items: center; margin-top: .75rem; background: var(--tint); border: 1px solid var(--line); border-radius: .25rem; }
 .command input { min-width: 0; width: 100%; padding: 0 .7rem; background: none; border: none; font: .85rem var(--mono); }
-#copy { color: var(--muted); }
-#copy:hover { color: var(--link); }
+.command code { white-space: pre-wrap; min-width: 0; flex: 1; padding: .6rem .7rem; font: .85rem/1.5 var(--mono); }
+.command button { color: var(--muted); }
+.command button:hover { color: var(--link); }
 #copy-result:not(:empty) { display: block; margin-top: .55rem; color: var(--link); }
 .project-links { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-top: .9rem; }
 aside details { border-top: 1px solid var(--line); padding-block: .8rem; }
@@ -198,7 +200,42 @@ aside details { border-top: 1px solid var(--line); padding-block: .8rem; }
 .related ul { list-style: none; padding: 0; max-height: 18rem; overflow: auto; margin: .85rem 0 0; }
 .related li { margin-block: .4rem; font: .85rem/1.6 var(--mono); }
 .readme-panel { min-width: 0; }
-.readme-header { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 1.4rem; font-size: .86rem; }
+/* Fragment links also work with JavaScript disabled and browser history. */
+.package-nav { display: flex; flex-wrap: wrap; align-items: baseline; gap: .45rem 1.4rem; margin-bottom: 1.2rem; border-bottom: 1px solid var(--line); font-size: .92rem; }
+.package-nav a { padding-block: .2rem .65rem; font-weight: 580; color: var(--muted); }
+.package-nav .source-link { margin-left: auto; font-size: .84rem; font-weight: 400; }
+.package-nav span { font-size: .8rem; font-weight: 400; }
+.repo-panel:not(:target), .readme-panel:has(.repo-panel:target) #readme { display: none; }
+.readme-panel:not(:has(.repo-panel:target)) a[href="#readme"],
+.readme-panel:has(#activity:target) a[href="#activity"],
+.readme-panel:has(#releases:target) a[href="#releases"] { color: var(--ink); box-shadow: inset 0 -3px var(--highlight); }
+.repo-panel, #readme { scroll-margin-top: 5rem; }
+.repo-panel { font-size: .88rem; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.repo-panel h2 { font-size: 1.08rem; }
+.repo-panel p, .repo-metrics dt, .chart .axis, .chart figcaption span { font-size: .84rem; color: var(--muted); font-weight: 400; }
+.repo-metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.repo-metrics dd { margin: .2rem 0 0; font-size: 1.3rem; font-weight: 600; }
+.chart { margin: 1.35rem 0; padding-top: 1rem; border-top: 1px solid var(--line); }
+.chart figcaption, .chart .axis { display: flex; justify-content: space-between; gap: .5rem; }
+.chart figcaption { font-size: .98rem; font-weight: 620; }
+.chart p { margin: .4rem 0 1rem; }
+.chart svg { display: block; width: 100%; height: 8rem; fill: var(--link); border-bottom: 1px solid var(--control); }
+.chart rect:hover { fill: var(--highlight); }
+.chart .axis { margin: .35rem 0 .6rem; }
+.chart summary { color: var(--link); }
+.chart dl { display: grid; grid-template-columns: auto auto; max-height: 12rem; overflow: auto; padding: 0 .6rem; }
+.chart dd, .repo-panel th:last-child, .repo-panel td:last-child { text-align: right; }
+.repo-panel table { width: 100%; border-collapse: collapse; text-align: left; }
+.repo-panel :is(th,td) { padding: .6rem .25rem; border-bottom: 1px solid var(--line); }
+.repo-panel td:nth-child(2) { white-space: nowrap; }
+.repo-panel meter { width: min(9rem, 13vw); margin-right: .55rem; }
+@media (max-width: 550px) {
+  .package-nav { gap: .85rem; font-size: .86rem; }
+  .package-nav .source-link { display: none; }
+  .repo-panel meter { width: 3.5rem; display: block; margin: 0 0 0 auto; }
+  .repo-metrics { grid-template-columns: repeat(2, 1fr); }
+  .repo-panel table { font-size: .8rem; }
+}
 .about { max-width: 44rem; margin: auto; }
 .about, .readme { overflow-wrap: anywhere; line-height: 1.7; }
 .about h2, .readme :is(h1,h2,h3,h4,h5,h6) { margin: 1.4em 0 .6em; scroll-margin-top: 1rem; }

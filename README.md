@@ -15,6 +15,15 @@ The [Nimble registry](https://github.com/nim-lang/packages/blob/master/packages.
 
 The builder reads public files, never runs package scripts. Versions come from the default branch and may differ from the latest GitHub release. The parser reads literal top-level fields and `requires` calls only; computed, multiline and conditional values may be absent. Missing repositories still get a registry page. Markdown is converted to sanitised HTML at build time, with syntax highlighting, local anchors and links resolved against the original repository.
 
+For Nimony projects, put the suggested `requires` lines into your project’s `.nimble` and run `pnak fetch`. The directory qualifies bare dependencies from the same GitHub owner to disambiguate names. For `.nimk` projects it looks for a recent version tag that still contains a `.nimble` manifest. The tag and the default-branch version can differ.
+
+## Statistics and sharing
+
+- **Activity** combines public GitHub counts (stars, forks, issues and pull requests) and optional annual [GH Archive](https://www.gharchive.org/) `WatchEvent` aggregates via [ClickHouse](https://clickhouse.com/docs/getting-started/example-datasets/github). The latter count star additions, not net growth. Only completed years are shown, and previous repository names may be missing.
+- **Releases** shows published GitHub releases and uploaded file downloads. These are **not Nimble or pnak installs**, clones, unique users or automatic source archives. Incomplete totals are suppressed. At most 166 releases and 40 assets per release are fetched per repository.
+- Builds keep 90 days of observations per GitHub repository ID in `public/stats.json`. Consecutive published UTC dates enable asset download deltas. Missing days stay blank and same-day builds replace the latest point. Set `NIMDIR_HISTORY` to a previous snapshot file to reproduce this locally. The workflow loads the last published file from `gh-pages`, never a PR or test fixture.
+- Every package has a canonical URL, Open Graph and Twitter Card tags and a generated 1200×630 JPEG. `public/CNAME` determines the public origin. Preview images and the history file are not loaded by the UI. The default listing needs only `initial.json`; the full catalogue, Fuse and Pagefind load on demand.
+
 ## Run locally
 
 Use **Nim 2.4.4**, Nimble and **Node.js 24 LTS** (24.2+). From the repository root:

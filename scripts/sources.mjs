@@ -4,6 +4,8 @@ import { execFile } from 'node:child_process';
 import { existsSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import { setTimeout as sleep } from 'node:timers/promises';
 
+import { collectReleases, readReleases, releasesQuery } from './releases.mjs';
+
 const registry = 'https://raw.githubusercontent.com/nim-lang/packages/master/packages.json';
 const cache = '.cache/sources.json';
 const maxBytes = 512 * 1024;
@@ -136,7 +138,9 @@ export function sourceFiles(entries, name) {
 
 async function enrichBatch(batch, previous) {
   const data = await graphql(batch.map((pkg, i) => query(pkg, i, `
-    stargazerCount forkCount isArchived latestRelease{tagName url}
+    databaseId nameWithOwner createdAt stargazerCount forkCount isArchived latestRelease{tagName url}
+    issues(states:OPEN){totalCount} pullRequests(states:OPEN){totalCount}
+    ${releasesQuery(6)}
     defaultBranchRef{target{... on Commit{committedDate}}}
     tree:object(expression:"HEAD:${pkg.source.path.slice(0, -1)}"){... on Tree{entries{name oid type}}}
   `)));
@@ -149,6 +153,10 @@ async function enrichBatch(batch, previous) {
     pkg.archived = repo.isArchived;
     pkg.updated = repo.defaultBranchRef?.target.committedDate;
     pkg.release = repo.latestRelease;
+    pkg.github = {
+      id: repo.databaseId, name: repo.nameWithOwner, created: repo.createdAt.slice(0, 10),
+      issues: repo.issues.totalCount, pulls: repo.pullRequests.totalCount, ...readReleases(repo),
+    };
     const files = sourceFiles(repo.tree?.entries || [], pkg.name);
     const old = previous.get(pkg.url);
     const fields = [];
@@ -188,6 +196,13 @@ async function enrichGithub(packages, previous) {
     }
     if (i % 300 === 0) console.log(`GitHub: ${i + batch.length}/${packages.length}`);
   }
+  await extraMetadata(packages);
+}
+
+export async function extraMetadata(packages) {
+  await collectReleases(packages, graphql, query);
+  try { await findPnakTags(packages); }
+  catch (error) { console.warn(`Optional pnak tag check: ${error.message}`); }
 }
 
 // Other supported forges and local builds without a GitHub token.
@@ -258,4 +273,44 @@ export async function collect() {
   writeFileSync(`${cache}.tmp`, JSON.stringify(result));
   renameSync(`${cache}.tmp`, cache);
   return result;
+}
+
+// pnak reads .nimble, not .nimk. Older tags sometimes still include a
+// compatible manifest. Verify the file exists at that tag before recommending it.
+export async function findPnakTags(packages) {
+  const targets = packages.filter(p => p.source?.repo && !p.source.path && p.manifest?.name?.endsWith('.nimk'));
+  for (let i = 0; i < targets.length; i += 20) {
+    const batch = targets.slice(i, i + 20);
+    const tags = await graphql(batch.map((pkg, j) => query(pkg, j,
+      'refs(refPrefix:"refs/tags/",first:8,orderBy:{field:TAG_COMMIT_DATE,direction:DESC}){nodes{name}}')));
+    const pending = [];
+    for (const [j, pkg] of batch.entries()) {
+      const repo = tags[`p${j}`];
+      if (repo?.visibility !== 'PUBLIC') continue;
+      const names = repo.refs.nodes.map(tag => tag.name).filter(name => /^v?\d+(?:\.\d+){1,3}$/.test(name));
+      if (names.length) pending.push({ pkg, names });
+    }
+    if (!pending.length) continue;
+    const data = await graphql(pending.map(({ pkg, names }, j) => query(pkg, j, names.map((tag, k) =>
+      `t${k}:object(expression:"refs/tags/${tag}:${pkg.manifest.name.slice(0, -5)}.nimble"){__typename}`).join(' '))));
+    for (const [j, { pkg, names }] of pending.entries()) {
+      const repo = data[`p${j}`];
+      if (repo?.visibility === 'PUBLIC') pkg.pnakTag = names.find((_, k) => repo[`t${k}`]?.__typename === 'Blob');
+    }
+  }
+}
+
+// Only query canonical GitHub paths parsed by repository(). A moved project
+// may resolve to another name; a failed network request is not a missing repo.
+export async function resolveRepos(names) {
+  const resolved = new Map();
+  for (let i = 0; i < names.length; i += 40) {
+    const batch = names.slice(i, i + 40);
+    const data = await graphql(batch.map((repo, j) => query({ source: { repo } }, j, 'nameWithOwner')));
+    for (const [j, name] of batch.entries()) {
+      const repo = data[`p${j}`];
+      resolved.set(name, repo?.visibility === 'PUBLIC' ? repo.nameWithOwner.toLowerCase() : null);
+    }
+  }
+  return resolved;
 }

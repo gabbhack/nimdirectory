@@ -1,0 +1,84 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { activity, observe } from '../scripts/statistics.mjs';
+import { readReleases, collectReleases } from '../scripts/releases.mjs';
+import { starEvents } from '../scripts/star-events.mjs';
+import { prepare, checkDependencies } from '../scripts/prepare.mjs';
+
+const pkg = (files, stars = 10) => ({ stars, github: { count: 1, releases: [{ files, date: '2025-01-01' }] } });
+
+test('daily observations compare asset IDs, replacing same-day builds and ignoring removed files', () => {
+  const first = observe(pkg({ a: 10, b: 42 }), '2025-01-01');
+  const second = observe(pkg({ a: 13 }), '2025-01-02', first);
+  const third = observe(pkg({ a: 16, c: 2 }, 9), '2025-01-02', second);
+  assert.deepEqual(third.points, [['2025-01-01', 10, null], ['2025-01-02', 9, 8]]);
+  assert.equal(observe(pkg({ a: 16, c: 2 }), '2025-01-03', third).points.at(-1)[2], 0);
+  assert.equal(observe(pkg({ a: 20 }), '2025-01-04', third).points.at(-1)[2], null);
+  assert.equal(observe(pkg({ a: 24 }), '2025-06-01', third).points.length, 1);
+});
+
+test('only count uploaded assets; hide unknown totals and do not invent star observations', () => {
+  const full = pkg({ a: 3, b: 4 });
+  const first = observe(full, '2025-01-01');
+  const stats = activity(full.github, first, { 2021: 120, 2023: 7 });
+  assert.equal(stats.downloads, 7);
+  assert.equal(stats.charts.length, 1);
+  assert.equal(stats.charts[0].samples[1].x, 21); // Gap for the absent year.
+  for (const other of [pkg(null), pkg({}), { ...full, github: { ...full.github, cursor: 'more' } }]) {
+    const snapshot = observe(other, '2025-01-02', first);
+    assert.equal(snapshot.points.at(-1)[2], null);
+    assert.equal(activity(other.github, snapshot).downloads, -1);
+  }
+  const data = activity(full.github, observe(full, '2025-01-02', first));
+  assert.equal(data.charts[1].samples[0].height, 0);
+});
+
+test('paginate published releases and discard truncated per-release asset totals', async () => {
+  const batch = (id, tag, totalCount, cursor = null) => ({ databaseId: id, visibility: 'PUBLIC', releases: {
+    totalCount: 2, pageInfo: { hasNextPage: !!cursor, endCursor: cursor },
+    nodes: [{ tagName: tag, publishedAt: '2025-01-01T10:00:00Z', releaseAssets: { totalCount, nodes: [{ id: 'a', downloadCount: 12 }] } }],
+  } });
+  const github = { id: 1, ...readReleases(batch(1, 'v2', 1, 'next')) };
+  await collectReleases([{ github }], async () => ({ p0: batch(1, 'v1', 42) }), () => '');
+  assert.deepEqual(github.releases.map(r => r.files), [{ a: 12 }, null]);
+  assert.equal(github.cursor, null);
+});
+
+test('reuse annual archive by repository ID, excluding years before repository creation', async t => {
+  const repos = [{ id: 1, name: 'team/project', created: '2024-06-24' }];
+  const calls = t.mock.method(globalThis, 'fetch', async () => new Response('["team/project",202303,47]\n["team/project",202407,8]\n["team/project",202410,10]\n'));
+  const saved = await starEvents(repos, 2024);
+  assert.deepEqual(saved.years[1], { 2024: 18 });
+  const next = await starEvents(repos, 2024, saved);
+  assert.deepEqual(next, saved);
+  assert.equal(calls.mock.callCount(), 1);
+});
+
+test('pnak selects a verified .nimble tag instead of the default .nimk branch', () => {
+  const item = { name: 'example', nimony: true, url: 'https://github.com/org/example.git', manifest: { name: 'example.nimk' } };
+  assert.equal(prepare(item).pnakUrl, '');
+  assert.equal(prepare({ ...item, pnakTag: 'v0.1.0' }).pnakUrl, 'https://github.com/org/example#v0.1.0');
+  assert.equal(prepare({ ...item, manifest: { name: 'example.nimble' } }).pnakUrl, 'https://github.com/org/example');
+});
+
+test('follow renamed repos and cycles when reporting missing pnak dependencies', async () => {
+  const pkg = (name, deps) => prepare({ name, nimony: true, url: `https://github.com/x/${name}`,
+    manifest: { name: `${name}.nimble`, text: deps.map(dep => `requires "https://github.com/x/${dep}"`).join('\n') } });
+  const projects = [pkg('a', ['old-b']), pkg('b', ['a', 'gone#v1.2']), pkg('c', [])];
+  await checkDependencies(projects, async names => {
+    assert.deepEqual(names, ['x/old-b', 'x/gone']);
+    return new Map([['x/old-b', 'x/b'], ['x/gone', null]]);
+  });
+  assert.deepEqual(projects.map(p => p.missingRepo), ['x/gone', 'x/gone', undefined]);
+});
+
+test('year rollover: retain old observations on failure, then retry', async t => {
+  const repos = [{ id: 1, name: 'team/project', created: '2021-06-24' }];
+  const saved = { through: 2024, years: { 1: { 2024: 8 } } };
+  t.mock.method(console, 'warn', () => {});
+  const responses = [new Response(null, {status: 503}), new Response('["team/project",202407,8]\n["team/project",202509,10]')];
+  t.mock.method(globalThis, 'fetch', async () => responses.shift());
+  const fallback = await starEvents(repos, 2025, saved);
+  assert.deepEqual(fallback, saved);
+  assert.equal((await starEvents(repos, 2025, fallback)).years[1][2025], 10);
+});

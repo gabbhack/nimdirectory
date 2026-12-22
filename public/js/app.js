@@ -41,16 +41,18 @@ addEventListener('DOMContentLoaded', () => {
   command.addEventListener('click', () => command.select());
   const status = document.querySelector('#copy-result');
   let timeout;
-  document.querySelector('#copy').addEventListener('click', async () => {
+  document.querySelectorAll('[data-copy]').forEach(button => button.addEventListener('click', async () => {
+    const target = document.getElementById(button.dataset.copy);
     try {
-      await navigator.clipboard.writeText(command.value);
+      await navigator.clipboard.writeText(target.value ?? target.textContent);
       status.textContent = 'Copied!';
     } catch {
       command.focus();
-      command.select();
+      if (target.select) target.select();
+      else getSelection().selectAllChildren(target);
       status.textContent = 'Selected — copy manually';
     }
     clearTimeout(timeout);
     timeout = setTimeout(() => { status.textContent = ''; }, 2500);
-  });
+  }));
 });

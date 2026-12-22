@@ -1,11 +1,27 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 
+const origin = 'https://' + readFileSync('public/CNAME', 'utf8').trim();
+function checkPreview(html, page, image) {
+  assert(html.includes(`<link rel="canonical" href="${origin}${page}">`), page);
+  assert(html.includes(`<meta property="og:url" content="${origin}${page}">`), page);
+  assert(html.includes(`<meta property="og:image" content="${origin}${image}">`), page);
+  assert(html.includes(`<meta name="twitter:image" content="${origin}${image}">`), page);
+  assert(existsSync('public' + image), image);
+}
+checkPreview(readFileSync('public/index.html', 'utf8'), '/', '/previews/directory.jpg');
+checkPreview(readFileSync('public/about.html', 'utf8'), '/about.html', '/previews/directory.jpg');
 const packages = JSON.parse(readFileSync('public/js/packages.json'));
+const initial = JSON.parse(readFileSync('public/js/initial.json'));
+const popular = packages.toSorted((a, b) => (b.stars ?? -1) - (a.stars ?? -1));
+assert.deepEqual(initial.all, popular.slice(0, 25), 'First page order does not match pagination');
+assert.deepEqual(initial.nimony, popular.filter(p => p.nimony).slice(0, 25));
+assert(Buffer.byteLength(JSON.stringify(initial)) < 64 * 1024, 'Initial package payload over 64 KiB');
 const ids = new Set(packages.map(p => p.id));
 assert.equal(ids.size, packages.length, 'Duplicate package pages');
 const readmes = packages.filter(p => {
   const html = readFileSync(`public/pkg/${p.id}.html`, 'utf8');
+  checkPreview(html, `/pkg/${p.id}.html`, `/previews/pkg/${p.id}.jpg`);
   for (const [, target] of html.matchAll(/href="\/pkg\/([^"/]+)\.html"/g)) {
     assert(ids.has(target), `Missing package link: ${p.id} -> ${target}`);
   }
@@ -17,6 +33,7 @@ console.log(`Verifying ${packages.length} packages, ${nimony} Nimony, ${stats} G
 // Keep the last published site if a source failed or returned partial data.
 assert(packages.length >= 2000, 'Registry is incomplete');
 assert(nimony > 0, 'Missing Nimony projects');
+assert(Object.keys(JSON.parse(readFileSync('public/stats.json')).history).length > packages.length * 0.7, 'Missing repository history');
 assert(stats >= packages.length * 0.75, 'GitHub metadata unavailable');
 assert(readmes >= packages.length * 0.65, 'Too many missing README previews');
 assert(existsSync('public/pagefind/pagefind-entry.json'), 'Missing full-text index');
