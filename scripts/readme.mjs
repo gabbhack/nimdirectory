@@ -8,10 +8,19 @@ import sanitizeHtml from 'sanitize-html';
 export function renderReadme(file, source) {
   if (!file?.text) return '';
   const slugger = new GithubSlugger();
+  const headings = new Set();
+  const unnumbered = new Map();
   const markdown = new Marked({ renderer: {
     heading({ tokens, depth }) {
       const title = this.parser.parseInline(tokens);
-      const slug = slugger.slug(title.replace(/<[^>]*>|&\w+;/g, ''));
+      const plain = title.replace(/<[^>]*>|&\w+;/g, '');
+      const slug = slugger.slug(plain);
+      headings.add(slug);
+      // Some tables of contents omit the section numbers (1.2. Setup).
+      if (/^\d+(?:\.\d+)*\.\s/.test(plain)) {
+        const short = slug.replace(/^\d+-/, '');
+        unnumbered.set(short, unnumbered.has(short) ? null : slug);
+      }
       return `<h${depth} id="${slug}">${title}</h${depth}>\n`;
     },
     code({ text, lang }) {
@@ -23,6 +32,13 @@ export function renderReadme(file, source) {
   const html = /\.(rst|txt)$/i.test(file.name)
     ? `<pre>${file.text.replaceAll('&', '&amp;').replaceAll('<', '&lt;')}</pre>`
     : markdown.parse(file.text);
+
+  function localAnchor(value) {
+    const id = value.slice(1);
+    const lower = id.toLowerCase();
+    const heading = headings.has(lower) ? lower : unnumbered.get(lower);
+    return '#readme-' + (heading || id);
+  }
 
   function resolve(value, base) {
     if (!value) return '';
@@ -57,7 +73,7 @@ export function renderReadme(file, source) {
         if (attrs.id) attrs.id = 'readme-' + attrs.id;
         if (tagName === 'a') {
           if (attrs.name) attrs.id = 'readme-' + attrs.name;
-          attrs.href = attrs.href?.startsWith('#') ? '#readme-' + attrs.href.slice(1) : resolve(attrs.href, source.blob);
+          attrs.href = attrs.href?.startsWith('#') ? localAnchor(attrs.href) : resolve(attrs.href, source.blob);
         }
         if (tagName === 'img') {
           attrs.src = resolve(attrs.src, source.raw);

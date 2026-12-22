@@ -26,11 +26,13 @@ export function repository(pkg) {
   const host = url.hostname.replace(/^www\./, '');
   const repo = parts.join('/');
   const path = subdir ? `${subdir}/` : '';
-  if (parts.length !== 2 || !parts.every(part => segment.test(part)) ||
+  const owner = host === 'git.sr.ht' ? parts[0]?.replace(/^~/, '') : parts[0];
+  if (parts.length !== 2 || !segment.test(owner) || !segment.test(parts[1]) ||
       (subdir && !subdir.split('/').every(part => segment.test(part)))) return { url: url.href };
   const base = `https://${host}/${repo}`;
   switch (host) {
     case 'github.com': return { url: base, repo, path, raw: `https://raw.githubusercontent.com/${repo}/HEAD/`, blob: `${base}/blob/HEAD/` };
+    case 'git.sr.ht': return { url: base, path, raw: `${base}/blob/HEAD/`, blob: `${base}/tree/HEAD/item/` };
     case 'gitlab.com': return { url: base, path, raw: `${base}/-/raw/HEAD/`, blob: `${base}/-/blob/HEAD/` };
     case 'codeberg.org': return { url: base, path, raw: `${base}/raw/branch/main/`, blob: `${base}/src/branch/main/` };
     case 'bitbucket.org': return { url: base, path, raw: `${base}/raw/HEAD/`, blob: `${base}/src/HEAD/` };
@@ -46,6 +48,7 @@ async function get(url, limit) {
   const res = await fetch(url, { headers, signal: AbortSignal.timeout(15000), redirect: 'error' });
   if (res.status === 404) return '';
   if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
+  if (res.headers.get('content-type')?.startsWith('text/html')) throw new Error(`Not a raw file: ${url}`);
   let body = '', bytes = 0;
   for await (const chunk of res.body.pipeThrough(new TextDecoderStream())) {
     bytes += Buffer.byteLength(chunk);
@@ -188,8 +191,16 @@ async function enrichGithub(packages, previous) {
 }
 
 // Other supported forges and local builds without a GitHub token.
-async function enrichRaw(packages, previous) {
+export async function enrichRaw(packages, previous) {
   const queue = packages.values();
+  let nextGitlabRequest = 0;
+  async function throttleGitlab() {
+    // Each worker reserves a separate slot; a per-worker delay still caused 429s.
+    const now = Date.now();
+    const slot = Math.max(now, nextGitlabRequest);
+    nextGitlabRequest = slot + 1300;
+    await sleep(slot - now);
+  }
   async function worker() {
     for (const pkg of queue) {
       const { raw, path } = pkg.source;
@@ -201,8 +212,7 @@ async function enrichRaw(packages, previous) {
       try {
         for (const [key, choices] of Object.entries(names)) {
           for (const name of choices) {
-            // GitLab's unauthenticated raw-file endpoint throttles bursts.
-            if (raw.startsWith('https://gitlab.com/')) await sleep(1750);
+            if (raw.startsWith('https://gitlab.com/')) await throttleGitlab();
             const text = await get(raw + path + name, maxBytes);
             if (text) { pkg[key] = { name, text }; break; }
           }

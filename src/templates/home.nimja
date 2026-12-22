@@ -14,8 +14,8 @@
     </form>
     <div class="suggestions" aria-label="Popular tags">
       <span>Popular</span>
-      {% for tag in ["web", "cli", "graphics", "async", "parser", "json"] %}
-        <a class="tag" href="/?tag={{ tag }}" data-tag="{{ tag }}">{{ tag }}</a>
+      {% for (tag, nimonyTag) in [("web", "web"), ("cli", "stdlib"), ("graphics", "networking"), ("async", "ui"), ("parser", "parser"), ("json", "html")] %}
+        <a class="tag" href="/?tag={{ tag }}" data-tag="{{ tag }}" data-nim="{{ tag }}" data-nimony="{{ nimonyTag }}">{{ tag }}</a>
       {% endfor %}
     </div>
   </section>

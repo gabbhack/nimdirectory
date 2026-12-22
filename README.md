@@ -5,7 +5,7 @@
 A static package explorer for **Nim** and **[Nimony (Nim 3)](https://nimble.eu.org/?nimony=1)**. Built in Nim with Nimja, hosted on GitHub Pages. No database or search backend.
 
 - Press `/` to search names, aliases, descriptions, tags and authors. Use ↑ / ↓ and Enter to complete a package or tag, or Esc to dismiss. Fuzzy matching uses [Fuse.js](https://www.fusejs.io/).
-- Check **Full text** to search inside READMEs (including code), package metadata and requirements. [Pagefind](https://pagefind.app/) loads index chunks and excerpts on demand. Click a result to jump to the matching section when available.
+- Check **Full text** to search inside READMEs (including code), package metadata and requirements. [Pagefind](https://pagefind.app/) loads index chunks and excerpts on demand. Suggestions include identifiers from matching snippets. Click a result to jump to the matching section when available.
 - Filter by tag or Nimony, sort by stars, last commit or name, and share the resulting URL. Examples: [graphics](https://nimble.eu.org/?tag=graphics), [full-text search](https://nimble.eu.org/?full=1&q=drawText).
 - Package pages include installation instructions, repository and documentation links, versions, releases, GitHub stats, dependencies and reverse dependencies when available. They remain readable without JavaScript.
 

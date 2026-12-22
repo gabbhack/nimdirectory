@@ -43,10 +43,23 @@ try {
   await $('.card p mark').first().waitFor();
   assert.equal(await $('.card').count(), 1);
   await $('#all').click();
+  await $('.suggestions [data-tag=web]').click();
+  await $('.card h2 a').first().waitFor();
+  assert.equal(await $('.card').count(), 1);
+  await $('#active-tag').click();
   await $('#sort').selectOption('stars');
   await $('.card').nth(1).waitFor();
   assert.equal(await $('.card h2 a').first().getAttribute('href'), '/pkg/canvas.html');
-  await search.fill('intentionally'); // A README-only hit in a code example.
+  await search.fill('rendering'); // The last tag: not joined to the previous tag.
+  await page.waitForURL(/rendering/);
+  await $('.card p mark').first().waitFor();
+  assert.equal(await $('.card p mark').first().textContent(), 'rendering');
+  // A README-only identifier inside a code example, including completion.
+  await search.fill('intentio');
+  await $('#completions li').filter({ hasText: 'Full text' }).first().waitFor();
+  await search.press('ArrowDown');
+  await search.press('Enter');
+  assert.equal(await search.inputValue(), 'intentionally');
   await page.waitForURL(/intentionally/);
   await $('.card p mark').first().waitFor();
   assert.equal(await $('.card p mark').first().textContent(), 'intentionally');

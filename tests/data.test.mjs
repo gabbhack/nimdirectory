@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { prepare, manifestFields } from '../scripts/prepare.mjs';
-import { addNimony, repository, sourceFiles, webUrl } from '../scripts/sources.mjs';
+import { addNimony, enrichRaw, repository, sourceFiles, webUrl } from '../scripts/sources.mjs';
 import { renderReadme } from '../scripts/readme.mjs';
 
 const source = repository({ url: 'https://github.com/example/library.git?subdir=bindings/nim' });
@@ -56,4 +56,31 @@ test('merge GitHub topics by repository, not package name', () => {
   assert(packages[1].nimony && packages[1].unlisted);
   assert.equal(prepare({ manifest: { text: 'compiler = "nimony"' } }).nimony, true);
   assert.equal(prepare({ description: 'No Nimony support' }).nimony, false);
+});
+
+test('resolve case and section numbering in older README links without guessing ambiguous anchors', () => {
+  const html = render('[A](#Usage) [B](#setup) [C](#More) [D](#Raw)\n\n## Usage\n## 1.2. Setup\n## 1.3. More\n## 2.4. More\n<a name="Raw"></a>');
+  for (const id of ['usage', '12-setup', 'More', 'Raw']) assert.ok(html.includes(`href="#readme-${id}"`));
+  assert.ok(html.includes('id="readme-Raw"'));
+});
+
+test('resolve SourceHut file and image links without mistaking other hosts for SourceHut', () => {
+  const srht = repository({ url: 'https://git.sr.ht/~example/demo' });
+  const html = renderReadme({ name: 'README.md', text: '[Manual](doc.md) ![logo](logo.png)' }, srht);
+  assert.ok(html.includes('href="https://git.sr.ht/~example/demo/tree/HEAD/item/doc.md"'));
+  assert.ok(html.includes('src="https://git.sr.ht/~example/demo/blob/HEAD/logo.png"'));
+  assert.equal(repository({ url: 'https://github.com/~example/demo' }).repo, undefined);
+});
+
+test('keep the last good README on temporary source failure, never cache HTML error pages', async t => {
+  const url = 'https://codeberg.org/owner/demo';
+  const pkg = { name: 'demo', url, source: repository({ url }), method: 'git' };
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(globalThis, 'fetch', async url => url.endsWith('.nimble')
+    ? new Response('version = "1.1"')
+    : new Response('<html>Not a README</html>', { headers: { 'Content-Type': 'text/html' } }));
+  const previous = { readme: { text: '# Good README' }, manifest: { text: 'version = "1.0"' } };
+  await enrichRaw([pkg], new Map([[url, previous]]));
+  assert.equal(pkg.readme.text, '# Good README');
+  assert.equal(pkg.manifest.text, 'version = "1.1"');
 });
