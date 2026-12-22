@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
+import { catalogId } from './catalog.mjs';
 
 const origin = 'https://' + readFileSync('public/CNAME', 'utf8').trim();
 function checkPreview(html, page, image) {
@@ -19,8 +20,10 @@ const popular = packages.toSorted((a, b) => (b.stars ?? -1) - (a.stars ?? -1));
 assert.deepEqual(initial.all, popular.slice(0, 25), 'First page order does not match pagination');
 assert.deepEqual(initial.nimony, popular.filter(p => p.nimony).slice(0, 25));
 assert(Buffer.byteLength(JSON.stringify(initial)) < 64 * 1024, 'Initial package payload over 64 KiB');
-const ids = new Set(packages.map(p => p.id));
+const ordered = packages.map(p => p.id).sort();
+const ids = new Map(ordered.map((id, i) => [id, i]));
 assert.equal(ids.size, packages.length, 'Duplicate package pages');
+assert.equal(initial.catalogId, catalogId(ordered), 'Inconsistent catalogue IDs');
 for (const page of [readFileSync('public/index.html', 'utf8'), analytics]) {
   for (const [, id, section] of page.matchAll(/href="\/pkg\/([^"/]+)\.html#([^"]+)"/g)) {
     assert(ids.has(id) && readFileSync(`public/pkg/${id}.html`, 'utf8').includes(`id="${section}"`), `Broken ranking: ${id}#${section}`);
@@ -30,6 +33,8 @@ for (const page of [readFileSync('public/index.html', 'utf8'), analytics]) {
 const readmes = packages.filter(p => {
   const html = readFileSync(`public/pkg/${p.id}.html`, 'utf8');
   checkPreview(html, `/pkg/${p.id}.html`, `/previews/pkg/${p.id}.jpg`);
+  assert(html.includes(`data-pagefind-sort="catalog:${ids.get(p.id)}"`), `Wrong search position: ${p.id}`);
+  assert(html.includes(`data-pagefind-filter="catalogId:${initial.catalogId}"`), `Wrong search catalogue: ${p.id}`);
   for (const [, target] of html.matchAll(/href="\/pkg\/([^"/]+)\.html"/g)) {
     assert(ids.has(target), `Missing package link: ${p.id} -> ${target}`);
   }

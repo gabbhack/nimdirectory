@@ -9,7 +9,7 @@ const more = $('#more');
 const activeTag = $('#active-tag');
 const batchSize = 24;
 const number = new Intl.NumberFormat('en');
-let packages, fuse, matches, params, timer, byHit;
+let packages, fuse, matches, params, timer, hitMapRequest;
 let initialRequest, catalogRequest;
 // A cancelled search can populate the cache while matches still holds the first page.
 let showingInitial = false;
@@ -106,10 +106,10 @@ const visible = new IntersectionObserver(entries => {
   }
 }, { rootMargin: '250px' });
 
-async function appendBatch() {
+async function appendBatch(size = batchSize) {
   const current = revision;
   const start = results.childElementCount;
-  const batch = matches.slice(start, start + batchSize);
+  const batch = matches.slice(start, start + size);
   const term = input.value.trim().toLowerCase();
   const first = [];
   const cards = batch.map((pkg, i) => {
@@ -146,17 +146,33 @@ async function appendBatch() {
   return (await Promise.all(first)).filter(Boolean);
 }
 
+// The catalogue and Pagefind may come from different deployments. Derive the
+// same key as the generator from the actual IDs, independent of JSON order.
+async function indexPackages(pagefind) {
+  const byId = new Map(packages.map(pkg => [pkg.id, pkg]));
+  const ids = [...byId.keys()].sort();
+  const bytes = new TextEncoder().encode(ids.join('\n'));
+  const digest = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes));
+  const catalogId = Array.from(digest, b => b.toString(16).padStart(2, '0')).join('');
+  // Fetch only Pagefind IDs in canonical order, not thousands of excerpts.
+  const all = await pagefind.search(null, { sort: { catalog: 'asc' }, filters: { catalogId } });
+  if (ids.length !== packages.length || all.results.length !== ids.length ||
+      all.filters.catalogId?.[catalogId] !== ids.length) throw new Error('Search index out of sync');
+  return new Map(all.results.map((hit, i) => [hit.id, byId.get(ids[i])]));
+}
+
 async function textSearch(q) {
   const pagefind = await import('/pagefind/pagefind.js');
-  if (!byHit) {
-    // The generator assigns each page its position in packages.json. A null
-    // query returns just hit IDs in that order, without fetching any excerpts.
-    const all = await pagefind.search(null, { sort: { catalog: 'asc' } });
-    if (all.results.length !== packages.length) throw new Error('Search index out of sync');
-    byHit = new Map(all.results.map((hit, i) => [hit.id, packages[i]]));
-  }
+  hitMapRequest ??= indexPackages(pagefind);
+  const byHit = await hitMapRequest;
   const { results } = await pagefind.search(q);
-  return new Map(results.map(hit => [byHit.get(hit.id), hit]));
+  const hits = new Map();
+  for (const hit of results) {
+    const pkg = byHit.get(hit.id);
+    if (!pkg) throw new Error('Unknown package in search index');
+    hits.set(pkg, hit);
+  }
+  return hits;
 }
 
 function ranked(q, metadata, hits) {
@@ -390,18 +406,27 @@ $('#clear').addEventListener('click', () => {
 sort.addEventListener('change', () => update({ sort: sort.value === 'relevance' ? '' : sort.value }));
 more.addEventListener('click', async () => {
   const current = revision;
+  let size = batchSize;
   if (showingInitial) {
     more.disabled = true;
     try {
       const all = await fullCatalog();
       if (current !== revision) return;
-      matches = all.filter(pkg => params.get('nimony') !== '1' || pkg.nimony);
+      const rows = all.filter(pkg => params.get('nimony') !== '1' || pkg.nimony);
+      rows.sort((a, b) => (b.stars ?? -1) - (a.stars ?? -1));
+      // Even if membership is unchanged, today's star order can displace an
+      // item across the page boundary. Repaint the prefix before appending.
+      const shown = results.childElementCount;
+      if (JSON.stringify(matches.slice(0, shown)) !== JSON.stringify(rows.slice(0, shown))) {
+        results.replaceChildren();
+        size += shown;
+      }
+      matches = rows;
       showingInitial = false;
-      matches.sort((a, b) => (b.stars ?? -1) - (a.stars ?? -1));
     } catch (error) {
       if (current === revision) status.textContent = 'Could not load more packages. Reload the page to try again.';
       return;
     } finally { more.disabled = false; }
   }
-  appendBatch();
+  appendBatch(size);
 });

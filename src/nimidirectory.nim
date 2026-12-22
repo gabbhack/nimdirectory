@@ -37,7 +37,7 @@ proc activityPanel(pkg: Package): string =
   let slices = releaseSplit(stats)
   compileTemplateFile(getScriptDir() / "templates/activity.nimja", escapeWith = htmlEscape)
 
-proc packagePage(pkg: Package, position: int): string =
+proc packagePage(pkg: Package, position: int, catalogId: string): string =
   let title = pkg.name & (if pkg.unlisted: " by " & pkg.owner & " · Nimony" else: "") & " · Nim Package Directory"
   let canonical = origin & "/pkg/" & pkg.id & ".html"
   let image = origin & "/previews/pkg/" & pkg.id & ".jpg"
@@ -45,40 +45,28 @@ proc packagePage(pkg: Package, position: int): string =
   let canPnak = pkg.nimony and pkg.pnakUrl.len > 0
   compileTemplateFile(getScriptDir() / "templates/package.nimja", escapeWith = htmlEscape)
 
-proc initialPage(packages: seq[Package]): JsonNode =
-  # Enough for the first screen of either collection. Keep the same stable
-  # star order as the full catalogue, including ties and missing counts.
-  const limit = 25 # One more than the first batch signals that more rows exist.
-  var popular = newJArray()
-  var nimony = newJArray()
-  var positions: seq[int]
-  for i in 0..<packages.len: positions.add i
-  positions.sort(proc(a, b: int): int = cmp(packages[b].stars, packages[a].stars))
-  for i in positions:
-    if popular.len < limit: popular.add searchRecord(packages[i])
-    if packages[i].nimony and nimony.len < limit: nimony.add searchRecord(packages[i])
-    if popular.len == limit and nimony.len == limit: break
-  %*{"all": popular, "nimony": nimony}
-
 proc main() =
   if execCmd("node scripts/prepare.mjs") != 0: quit("Could not prepare package data")
-  let packages = parsePackages(parseFile(".cache/catalog.json"))
+  var packages = parsePackages(parseFile(".cache/catalog.json"))
   if packages.len == 0: quit("No packages to publish")
 
   const packageDir = "public/pkg"
   removeDir(packageDir)
   createDir(packageDir)
+  # Pagefind positions are canonical ASCII ID ranks, not registry positions.
+  packages.sort(proc(a, b: Package): int = cmp(a.id, b.id))
   var index = newJArray()
+  for pkg in packages: index.add searchRecord(pkg)
+  writeFile("public/js/packages.json", $index)
+  if execCmd("node scripts/catalog.mjs") != 0: quit("Could not build the initial catalogue")
+  let catalogId = parseFile("public/js/initial.json")["catalogId"].getStr
   let data = analyze(packages, today)
   for position, pkg in packages:
-    index.add searchRecord(pkg)
-    writeFile(packageDir / pkg.id & ".html", packagePage(pkg, position))
+    writeFile(packageDir / pkg.id & ".html", packagePage(pkg, position, catalogId))
 
   writeFile("public/index.html", homePage(packages.len, data))
   writeFile("public/analytics.html", ecosystemPage(packages.len, data))
   writeFile("public/about.html", aboutPage())
-  writeFile("public/js/packages.json", $index)
-  writeFile("public/js/initial.json", $initialPage(packages))
   copyFile("node_modules/fuse.js/dist/fuse.basic.min.mjs", "public/js/fuse.js")
   copyFile("node_modules/fuse.js/LICENSE", "public/js/fuse.LICENSE.txt")
   createDir("public/fonts")
