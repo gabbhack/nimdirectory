@@ -24,7 +24,10 @@ try {
   assert.equal(await $('.card').count(), 5);
   assert.equal(await $('.card h2').first().innerText(), 'canvas');
   assert.equal(await $('.card p img').count(), 0);
-  assert.equal(await page.evaluate(() => performance.getEntriesByType('resource').some(r => r.name.includes('/pagefind/'))), false);
+  const homeFiles = await page.evaluate(() => performance.getEntriesByType('resource').map(r => new URL(r.name).pathname));
+  assert(homeFiles.includes('/js/initial.json'));
+  assert(!homeFiles.some(path => /packages\.json|stats\.json|previews\/|pagefind\/|fuse\.js/.test(path)));
+  assert(await $('#more').isHidden());
   const first = $('.card').first();
   // The text and the row's blank margin are native links, not JS redirects.
   assert(await first.locator('.license, time').evaluateAll(fields => fields.length === 2 && fields.every(field => {
@@ -69,6 +72,7 @@ try {
   await $('.card p mark').first().waitFor();
   assert.equal(await $('#status').textContent(), '3 results');
   assert.deepEqual(await $('.card h2').allTextContents(), ['canvas', 'canvas', 'colors']);
+  assert(!(await $('.card .excerpt').first().textContent()).startsWith('Utilities for working with colours'));
   assert.equal(await $('.card .excerpt').first().locator('..').getAttribute('href'), '/pkg/colors.html#readme-usage');
   await $('#nimony').click();
   await $('.card').first().waitFor();
@@ -114,6 +118,32 @@ try {
     assert(await $('.readme pre').evaluate(pre => pre.scrollWidth > pre.clientWidth));
   }
   assert(await $('.readme table').evaluate(el => el.scrollWidth > el.clientWidth));
+  assert.equal(await $('link[rel=canonical]').getAttribute('href'), 'https://nimble.eu.org/pkg/canvas.html');
+  assert.equal(await $('meta[property="og:description"]').getAttribute('content'), 'A lightweight 2D drawing library for the web & desktop.');
+  assert.equal(await $('meta[name="twitter:card"]').getAttribute('content'), 'summary_large_image');
+  assert.equal(await $('meta[property="og:image"]').getAttribute('content'), 'https://nimble.eu.org/previews/pkg/canvas.jpg');
+  assert.deepEqual(await page.evaluate(async () => {
+    const image = new Image();
+    image.src = '/previews/pkg/canvas.jpg';
+    await image.decode();
+    return [image.naturalWidth, image.naturalHeight];
+  }), [1200, 630]);
+  await $('.package-nav a[href="#activity"]').tap();
+  await $('#activity').waitFor();
+  assert(await $('#readme').isHidden());
+  assert.equal(await $('.chart rect').count(), 3);
+  await $('.chart summary').tap();
+  assert.deepEqual(await $('.chart dd').allTextContents(), ['14', '111', '8']);
+  await fits();
+  await $('.package-nav a[href="#releases"]').tap();
+  await $('#releases').waitFor();
+  assert.match(await $('#releases h2').textContent(), /160 release asset downloads/);
+  assert.equal(await $('#releases meter').count(), 2);
+  await fits();
+  await page.goBack();
+  await $('#activity').waitFor();
+  await $('.package-nav a[href="#readme"]').tap();
+  await $('#readme').waitFor();
   await $('#theme').tap();
   await $('#menu').tap();
   await $('#nimony-link').tap();
@@ -130,7 +160,14 @@ try {
   assert.equal(await $('.metadata').evaluate(el => el.open), false);
   await $('.metadata summary').tap();
   assert(await $('.metadata dl').isVisible());
-  assert.equal(await $('#cmd').inputValue(), 'https://github.com/other/canvas');
+  assert.equal(await $('#cmd').inputValue(), 'pnak fetch');
+  assert.equal(await $('#requirement').textContent(), 'requires "https://github.com/other/canvas#v1.8.0"');
+  assert.equal(await $('meta[property="og:image"]').getAttribute('content'), 'https://nimble.eu.org/previews/pkg/nimony~other~canvas.jpg');
+  assert.equal(await $('#activity').count(), 0);
+  await page.context().grantPermissions(['clipboard-write', 'clipboard-read']);
+  await $('[data-copy="requirement"]').tap();
+  await page.getByText('Copied!', { exact: true }).waitFor();
+  assert.equal(await page.evaluate(() => navigator.clipboard.readText()), await $('#requirement').textContent());
   await fits();
   await page.goto('/?full=1&q=intentionally');
   await $('.card p mark').waitFor();

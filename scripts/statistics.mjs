@@ -1,0 +1,80 @@
+import { readFileSync, writeFileSync } from 'node:fs';
+import { starEvents } from './star-events.mjs';
+
+const sum = files => Object.values(files).reduce((a, b) => a + b, 0);
+const dayMs = 86_400_000;
+
+// Keep one observation per UTC day. Store the last two sets of counters so
+// another deployment today can still compare to yesterday, not this morning.
+export function observe(pkg, day, previous = {}) {
+  const { releases, count, cursor } = pkg.github;
+  const complete = !cursor && releases.length === count && releases.every(r => r.files !== null);
+  const files = complete ? Object.assign({}, ...releases.map(r => r.files)) : null;
+  const baseline = previous.day === day ? previous.baseline : previous.files;
+  const points = (previous.points || []).filter(([d]) => d < day && Date.parse(day) - Date.parse(d) < 90 * dayMs);
+  const yesterday = points.at(-1)?.[0];
+  let downloads = null;
+  if (files && Object.keys(files).length && baseline && Date.parse(day) - Date.parse(yesterday) === dayMs) {
+    // Compare IDs, not totals: removing or replacing an asset is not a
+    // negative download. A new asset starts at zero between observations.
+    downloads = Object.entries(files).reduce((n, [id, value]) => n + Math.max(0, value - (baseline[id] ?? 0)), 0);
+  }
+  points.push([day, pkg.stars, downloads]);
+  return { day, points, files, baseline };
+}
+
+// Leave gaps for days when no snapshot was published. Archives are sparse
+// too: an absent observation is not a measured zero.
+function chart(title, note, values) {
+  const yearly = values[0][0].length === 4;
+  const slot = date => yearly ? Number(date) : Date.parse(date) / dayMs;
+  const first = slot(values[0][0]);
+  const peak = Math.max(...values.map(([, value]) => value));
+  return {
+    title, note, peak, width: (slot(values.at(-1)[0]) - first + 1) * 10,
+    samples: values.map(([date, value]) => ({
+      date, value, x: (slot(date) - first) * 10 + 1,
+      height: value ? Math.max(1, Math.round(100 * value / peak)) : 0,
+    })),
+  };
+}
+
+export function activity(repo, snapshot, years) {
+  const { points, files } = snapshot;
+  const releases = repo.releases.map(r => ({
+    tag: r.tag, date: r.date, url: r.url, prerelease: r.prerelease,
+    downloads: r.files && Object.keys(r.files).length ? sum(r.files) : -1,
+  })).sort((a, b) => b.date.localeCompare(a.date));
+  const starEvents = Object.entries(years || {});
+  const stars = points.map(([d, n]) => [d, n]);
+  const downloads = points.filter(p => p[2] !== null).map(([d, , n]) => [d, n]);
+  const charts = [];
+  if (stars.length > 1) charts.push(chart('Stars over time', 'Observed GitHub star count by day (UTC).', stars));
+  if (downloads.length) charts.push(chart('Daily asset downloads', 'Increases between consecutive daily snapshots. Not installs.', downloads));
+  if (starEvents.length) charts.push(chart('Stars added by year', 'Archived star events, not net growth. Excludes the current year.', starEvents));
+  return {
+    created: repo.created, issues: repo.issues, pulls: repo.pulls, count: repo.count,
+    downloads: files && Object.keys(files).length ? sum(files) : -1,
+    maxDownloads: Math.max(1, ...releases.map(r => r.downloads)),
+    releases, charts,
+  };
+}
+
+export async function statistics(packages) {
+  const file = process.env.NIMDIR_HISTORY;
+  const saved = file ? JSON.parse(readFileSync(file, 'utf8')) : {};
+  const day = new Date().toISOString().slice(0, 10);
+  const repos = packages.filter(p => p.github?.id && p.stars != null);
+  const year = Number(day.slice(0, 4)) - 1;
+  const archive = process.env.NIMDIR_GITHUB === '1' && !process.env.NIMDIR_SOURCE
+    ? await starEvents(repos.map(p => p.github), year, saved.archive) : saved.archive;
+  const history = {};
+  for (const pkg of repos) {
+    const { id } = pkg.github;
+    history[id] ??= observe(pkg, day, saved.history?.[id]);
+    pkg.activity = activity(pkg.github, history[id], archive?.years[id] || pkg.github.years);
+  }
+  // Published together with the site. PRs and failed builds cannot advance
+  // the baseline. This file is for the next build, not a browser download.
+  writeFileSync('public/stats.json', JSON.stringify({ history, archive }));
+}

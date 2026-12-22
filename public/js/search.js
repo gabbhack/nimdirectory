@@ -1,5 +1,4 @@
 import { autocomplete } from './autocomplete.js';
-import Fuse from './fuse.js';
 
 const $ = selector => document.querySelector(selector);
 const input = $('#search');
@@ -11,6 +10,7 @@ const activeTag = $('#active-tag');
 const batchSize = 24;
 const number = new Intl.NumberFormat('en');
 let packages, fuse, matches, params, timer, byHit;
+let initialRequest, catalogRequest;
 let textHits = new Map();
 let revision = 0;
 let showSuggestions = false;
@@ -25,6 +25,7 @@ function snippet(el, text) {
   const pieces = text.split(/<\/?mark>/);
   const query = input.value.trim().toLowerCase();
   el.className = 'excerpt';
+  el.replaceChildren();
   for (const [i, piece] of pieces.entries()) {
     const value = piece.replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&amp;', '&');
     if (i % 2 === 0) {
@@ -44,7 +45,7 @@ function snippet(el, text) {
   }
 }
 
-function card(pkg, fragment) {
+function card(pkg) {
   const el = $('#card').content.firstElementChild.cloneNode(true);
   const find = selector => el.querySelector(selector);
   const link = find('.package-link');
@@ -57,11 +58,7 @@ function card(pkg, fragment) {
     find('.stars span').textContent = number.format(pkg.stars);
     find('.stars').setAttribute('aria-label', `${pkg.stars} stars`);
   }
-  if (fragment?.excerpt) {
-    snippet(find('p'), fragment.excerpt);
-    const anchor = fragment.sub_results?.[0]?.url.split('#')[1];
-    if (anchor?.startsWith('readme-')) link.href = link.getAttribute('href') + '#' + anchor;
-  } else find('p').textContent = pkg.description || 'No description available.';
+  find('p').textContent = pkg.description || 'No description available.';
   const tags = find('.tags');
   if (pkg.nimony && params.get('nimony') !== '1') {
     const badge = document.createElement('a');
@@ -94,29 +91,57 @@ function card(pkg, fragment) {
   return el;
 }
 
+// Paint links immediately. Only fetch excerpts for the first few suggestions
+// and rows that are in or near the viewport. Never hold up a whole batch for
+// the slowest README, or update results that belong to an older query.
+const pending = new WeakMap();
+const visible = new IntersectionObserver(entries => {
+  for (const { target, isIntersecting } of entries) {
+    if (!isIntersecting) continue;
+    visible.unobserve(target);
+    pending.get(target)?.();
+    pending.delete(target);
+  }
+}, { rootMargin: '250px' });
+
 async function appendBatch() {
   const current = revision;
   const start = results.childElementCount;
-  more.hidden = true;
   const batch = matches.slice(start, start + batchSize);
-  // Only load visible excerpts. Direct package links should open at the top,
-  // not jump to a random mention of the package in its own README.
   const term = input.value.trim().toLowerCase();
-  const fragments = await Promise.all(batch.map(async pkg => {
+  const first = [];
+  const cards = batch.map((pkg, i) => {
+    const row = card(pkg);
     const hit = textHits.get(pkg);
-    if (!hit || pkg.name.toLowerCase().startsWith(term)) return;
-    try {
-      const fragment = await hit.data();
-      if (fragment.meta.pid === pkg.id) return fragment;
-    } catch (error) {
-      // A missing excerpt must not hide this package or the rest of the batch.
-      console.warn('Could not load excerpt for', pkg.name, error);
+    if (!hit || pkg.name.toLowerCase().startsWith(term)) return row;
+    async function excerpt() {
+      if (current !== revision) return;
+      try {
+        const fragment = await hit.data();
+        if (current !== revision || fragment.meta.pid !== pkg.id) return;
+        if (fragment.excerpt) {
+          snippet(row.querySelector('p'), fragment.excerpt);
+          const anchor = fragment.sub_results?.[0]?.url.split('#')[1];
+          if (anchor?.startsWith('readme-')) {
+            const link = row.querySelector('.package-link');
+            link.href = link.getAttribute('href') + '#' + anchor;
+          }
+        }
+        return fragment;
+      } catch (error) {
+        console.warn('Could not load excerpt for', pkg.name, error);
+      }
     }
-  }));
-  if (current !== revision) return;
-  results.append(...batch.map((pkg, i) => card(pkg, fragments[i])));
+    if (start === 0 && i < 5) first.push(excerpt());
+    else {
+      pending.set(row, excerpt);
+      visible.observe(row);
+    }
+    return row;
+  });
+  results.append(...cards);
   more.hidden = results.childElementCount >= matches.length;
-  return fragments.filter(Boolean);
+  return (await Promise.all(first)).filter(Boolean);
 }
 
 async function textSearch(q) {
@@ -189,8 +214,19 @@ function completions(q, items, fragments) {
   return choices.slice(0, 8);
 }
 
+async function load(file) {
+  const response = await fetch('/js/' + file + '.json');
+  if (!response.ok) throw new Error(response.statusText);
+  return response.json();
+}
+
+async function fullCatalog() {
+  catalogRequest ??= load('packages');
+  packages = await catalogRequest;
+  return packages;
+}
+
 async function render(typing = false) {
-  if (!packages) return;
   const current = ++revision;
   const q = input.value.trim();
   const nimony = params.get('nimony') === '1';
@@ -216,17 +252,49 @@ async function render(typing = false) {
   activeTag.textContent = tag ? `${tag} ×` : '';
   activeTag.setAttribute('aria-label', `Remove tag ${tag}`);
   more.hidden = true;
+  visible.disconnect();
   results.replaceChildren();
+  try {
+    if (!packages && !filtered && sort.value === 'stars') {
+      initialRequest ??= load('initial');
+      const page = await initialRequest;
+      if (current !== revision) return;
+      const group = nimony ? 'nimony' : 'all';
+      matches = page[group];
+      textHits.clear();
+      status.textContent = '';
+      appendBatch();
+      return;
+    }
+    const [, library] = await Promise.all([fullCatalog(), q && !fuse ? import('./fuse.js') : null]);
+    if (current !== revision) return;
+    if (library) {
+      const Fuse = library.default;
+      fuse = new Fuse(packages, {
+        keys: [
+          { name: 'name', weight: 5 }, { name: 'aliases', weight: 4 }, { name: 'tags', weight: 3 },
+          { name: 'owner', weight: 2 }, { name: 'author', weight: 2 }, { name: 'description', weight: 1 },
+        ],
+        threshold: 0.3, ignoreLocation: true,
+      });
+    }
+  } catch (error) {
+    if (current !== revision) return;
+    status.textContent = 'Could not load packages. Reload the page to try again.';
+    console.error(error);
+    return;
+  }
   const include = pkg => (!nimony || pkg.nimony) &&
     (!tag || pkg.tags.some(t => t.toLowerCase() === tag.toLowerCase()));
   textHits = new Map();
   let unavailable = false;
   if (q) {
+    const searching = textSearch(q);
     const metadata = fuse.search(q).map(hit => hit.item).filter(include);
     if (typing && showSuggestions) suggest(completions(q, metadata));
     status.textContent = 'Searching packages and READMEs…';
     try {
-      const hits = await textSearch(q);
+      const hits = await searching;
       if (current !== revision) return;
       textHits = hits;
     } catch (error) {
@@ -313,23 +381,19 @@ $('#clear').addEventListener('click', () => {
   input.focus();
 });
 sort.addEventListener('change', () => update({ sort: sort.value === 'relevance' ? '' : sort.value }));
-more.addEventListener('click', appendBatch);
-
-try {
-  const response = await fetch('/js/packages.json');
-  if (!response.ok) throw new Error(response.statusText);
-  packages = await response.json();
-  fuse = new Fuse(packages, {
-    keys: [
-      { name: 'name', weight: 5 }, { name: 'aliases', weight: 4 }, { name: 'tags', weight: 3 },
-      { name: 'owner', weight: 2 }, { name: 'author', weight: 2 }, { name: 'description', weight: 1 },
-    ],
-    threshold: 0.3, ignoreLocation: true,
-  });
-  $('#all span').textContent = number.format(packages.length);
-  if (!packages.some(pkg => pkg.stars != null)) sort.options[1].textContent = 'Registry order';
-  render(document.activeElement === input);
-} catch (error) {
-  status.textContent = 'Could not load the package index. Reload the page to try again.';
-  console.error(error);
-}
+more.addEventListener('click', async () => {
+  const current = revision;
+  if (!packages) {
+    more.disabled = true;
+    try {
+      const all = await fullCatalog();
+      if (current !== revision) return;
+      matches = all.filter(pkg => params.get('nimony') !== '1' || pkg.nimony);
+      matches.sort((a, b) => (b.stars ?? -1) - (a.stars ?? -1));
+    } catch (error) {
+      if (current === revision) status.textContent = 'Could not load more packages. Reload the page to try again.';
+      return;
+    } finally { more.disabled = false; }
+  }
+  appendBatch();
+});

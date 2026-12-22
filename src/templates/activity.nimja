@@ -1,0 +1,52 @@
+<section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="{{ pkg.url }}/stargazers">{{ pkg.stars }}</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="{{ pkg.url }}/forks">{{ pkg.forks }}</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="{{ pkg.url }}/issues">{{ stats.issues }}</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="{{ pkg.url }}/pulls">{{ stats.pulls }}</a></dd></div>
+  </dl>
+  <p>Repository created {{ stats.created }}. <a href="/about.html#statistics">How stats are collected</a></p>
+  {% if stats.downloads >= 0 %}
+    <p><a href="#releases">{{ stats.downloads }} release asset downloads</a> · not Nimble or pnak installs.</p>
+  {% endif %}
+  {% for chart in stats.charts %}
+    <figure class="chart">
+      <figcaption>{{ chart.title }} <span>Peak: {{ chart.peak }}</span></figcaption>
+      <p>{{ chart.note }}</p>
+      <svg viewBox="0 0 {{ chart.width }} 100" preserveAspectRatio="none" role="img" aria-label="{{ chart.title }}. Peak: {{ chart.peak }}. Values below.">
+        {% for point in chart.samples %}
+          <rect x="{{ point.x }}" y="{{ 100 - point.height }}" width="8" height="{{ point.height }}"><title>{{ point.date }}: {{ point.value }}</title></rect>
+        {% endfor %}
+      </svg>
+      <div class="axis"><span>{{ chart.samples[0].date }}</span>{% if chart.samples.len > 1 %}<span>{{ chart.samples[^1].date }}</span>{% endif %}</div>
+      <details>
+        <summary>Show values</summary>
+        <dl>{% for point in chart.samples %}<dt>{{ point.date }}</dt><dd>{{ point.value }}</dd>{% endfor %}</dl>
+      </details>
+    </figure>
+  {% endfor %}
+  {% if stats.charts.len == 0 %}<p>No historical observations available yet.</p>{% endif %}
+</section>
+{% if stats.count > 0 %}
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    {% if stats.downloads >= 0 %}
+      <h2>{{ stats.downloads }} release asset downloads</h2>
+      <p>GitHub counts downloads of uploaded files, not installs, clones or automatic source archives. “—” means no asset count is available.</p>
+    {% else %}
+      <p>Published GitHub releases. No complete download totals available.</p>
+    {% endif %}
+    <table>
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      {% for r in stats.releases %}
+        <tr>
+          <td><a href="{{ r.url }}">{{ r.tag }}</a>{% if r.prerelease %} <small>Pre-release</small>{% endif %}</td>
+          <td>{{ r.date }}</td>
+          <td>{% if r.downloads >= 0 %}<meter aria-hidden="true" value="{{ r.downloads }}" max="{{ stats.maxDownloads }}"></meter> {{ r.downloads }}{% else %}—{% endif %}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    <p><a href="{{ pkg.url }}/releases">All releases on GitHub ↗</a></p>
+  </section>
+{% endif %}
