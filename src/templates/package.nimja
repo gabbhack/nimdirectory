@@ -2,7 +2,7 @@
 {% block content %}
   <a class="back" id="back" href="/">← All packages</a>
   <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:{{ pkg.id }}"
-           data-pagefind-sort="catalog:{{ position }}">
+           data-pagefind-sort="catalog:{{ position }}" data-pagefind-filter="catalogId:{{ catalogId }}">
     <div class="title-line">
       <h1 data-pagefind-weight="5">{{ pkg.name }}</h1>
       {% if pkg.version.len > 0 %}<span class="version">{{ pkg.version }}</span>{% endif %}

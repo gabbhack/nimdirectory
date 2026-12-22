@@ -265,15 +265,35 @@ try {
   await search.fill('zzzzzxxy');
   await page.getByText('No packages found.', { exact: false }).waitFor();
 
+  // JSON and Pagefind can come from independent caches after a deployment.
+  const fixture = await (await page.request.get('/js/packages.json')).json();
+  const reordered = [...fixture];
+  [reordered[0], reordered[1]] = [reordered[1], reordered[0]];
+  await page.route('**/js/packages.json', route => route.fulfill({ json: reordered }), { times: 1 });
+  await page.goto('/?q=intentionally');
+  await $('.card').first().waitFor();
+  assert.deepEqual(await $('.card h2').allTextContents(), ['canvas']);
+  await $('.card p mark').waitFor();
+  assert.equal(await $('.package-link').getAttribute('href'), '/pkg/canvas.html#readme-quick-start');
+  // Same number of packages, different membership: fail closed, not by position.
+  const replaced = fixture.map(p => p.id === 'canvas' ? { ...p, id: 'other', name: 'other' } : p);
+  await page.route('**/js/packages.json', route => route.fulfill({ json: replaced }), { times: 1 });
+  await page.goto('/?q=intentionally');
+  await page.getByText('README search unavailable', { exact: false }).waitFor();
+  assert.equal(await $('.card').count(), 0);
+  await search.fill('colour');
+  await $('.card').first().waitFor();
+  assert.equal(await $('.card h2').first().textContent(), 'colors');
+  assert.match(await $('#status').textContent(), /README search unavailable/);
+
   // A cancelled search can finish downloading packages.json after the initial
   // page has already been restored. Neither collection may stop at its sentinel.
   const catalog = Array.from({ length: 60 }, (_, i) => ({
     id: `pkg${i}`, name: `pkg${i}`, stars: 60 - i, tags: [], nimony: i % 2 === 0,
   }));
   const groups = { all: catalog, nimony: catalog.filter(p => p.nimony) };
-  await page.route('**/js/initial.json', route => route.fulfill({ json: {
-    all: groups.all.slice(0, 25), nimony: groups.nimony.slice(0, 25),
-  } }), { times: 2 });
+  const initial = { all: groups.all.slice(0, 25), nimony: groups.nimony.slice(0, 25) };
+  await page.route('**/js/initial.json', route => route.fulfill({ json: initial }), { times: 2 });
   for (const [collection, rows] of Object.entries(groups)) {
     const gate = Promise.withResolvers();
     await page.route('**/js/packages.json', async route => {
@@ -296,6 +316,20 @@ try {
     assert.equal(await $('.card').count(), Math.min(48, rows.length));
     if (rows.length > 48) await $('#more').click();
     assert.deepEqual(await $('.card h2').allTextContents(), rows.map(p => p.name));
+    assert(await $('#more').isHidden());
+  }
+
+  // A new top package displaces the 24th one between initial.json and Show more.
+  const updated = catalog.map(pkg => pkg.id === 'pkg58' ? { ...pkg, stars: 100 } : pkg);
+  await page.route('**/js/initial.json', route => route.fulfill({ json: initial }), { times: 2 });
+  await page.route('**/js/packages.json', route => route.fulfill({ json: updated }), { times: 2 });
+  for (const nimony of [false, true]) {
+    await page.goto(nimony ? '/?nimony=1' : '/');
+    const expected = updated.filter(pkg => !nimony || pkg.nimony).sort((a, b) => b.stars - a.stars);
+    await $('#more').click();
+    await $('.card').nth(24).waitFor();
+    if (expected.length > 48) await $('#more').click();
+    assert.deepEqual(await $('.card h2').allTextContents(), expected.map(p => p.name));
     assert(await $('#more').isHidden());
   }
 
