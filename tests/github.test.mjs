@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { enrichBatch, repository } from '../scripts/sources.mjs';
+import { enrichBatch, repository, sourceCache } from '../scripts/sources.mjs';
 
 const packages = n => Array.from({ length: n }, (_, i) => {
   const url = `https://github.com/team/lib${i}`;
@@ -17,7 +17,7 @@ const contents = id => ({ visibility: 'PUBLIC', databaseId: id, readme: { oid: f
 
 test('GitHub reads a few changed blobs in the next metadata query, keeping fresh stats and flushing the final batch', async () => {
   const pkgs = packages(31);
-  const previous = new Map(pkgs.slice(1, 30).map((p, i) => [p.url, { stars: 500, readme: { ...file(i + 1), text: 'cached' } }]));
+  const previous = sourceCache(pkgs.slice(1, 30).map((p, i) => ({ ...p, stars: 500, readme: { ...file(i + 1), text: 'cached' } })));
   const calls = [];
   await enrichBatch(pkgs, previous, async fields => {
     calls.push(fields);

@@ -33,7 +33,7 @@ function selection(group, i, { directory, cursor = null, paths }) {
 function prefetch(group, previous) {
   const paths = new Set();
   for (const pkg of group) {
-    if (previous.get(pkg.url)?.source?.gitlab) continue;
+    if (previous.get(pkg)?.source?.gitlab) continue;
     for (const name of ['README.md', 'readme.md', 'README.rst', '.nimble', `${pkg.name}.nimble`, `${pkg.name.toLowerCase()}.nimble`]) {
       paths.add(pkg.source.path + name);
     }
@@ -51,53 +51,66 @@ function readFile(pkg, key, file, blobs) {
   return true;
 }
 
-async function collectBatch(batch, previous, lookup, fallback) {
+async function collectBatch(batch, previous, lookup) {
   const directory = batch[0].source.path.slice(0, -1);
   const repos = await lookup(batch, group => ({ directory, paths: prefetch(group, previous) }));
   const missing = new Map();
-  // Once a tree lookup succeeds, never revive deleted files or repositories
-  // just because another project needs a second request that might fail.
-  for (const pkg of batch) {
-    if (!repos.get(pkg.source.gitlab.toLowerCase())?.tree) fallback.set(pkg, []);
-  }
+  const paged = [];
   let reused = 0;
-  for (const pkg of batch) {
-    const id = pkg.source.gitlab.toLowerCase();
-    const repo = repos.get(id);
-    if (!repo?.tree) continue;
-    const entries = [];
-    let files = repo.tree.blobs;
-    for (let page = 1; page <= 10; page++) {
-      for (const { name, sha } of files.nodes) entries.push({ name, oid: sha, type: 'blob' });
-      if (!files.pageInfo.hasNextPage || page === 10) break;
-      const cursor = files.pageInfo.endCursor;
-      const next = await lookup([pkg], () => ({ directory, cursor, paths: [] }));
-      files = next.get(id)?.tree?.blobs;
-      if (!files) break;
-    }
-    const old = previous.get(pkg.url);
-    const unresolved = [];
-    fallback.set(pkg, unresolved);
-    if (!files) continue;
+
+  function processTree(pkg, nodes) {
+    const old = previous.get(pkg);
+    const entries = nodes.map(({ name, sha }) => ({ name, oid: sha, type: 'blob' }));
     for (const [key, file] of Object.entries(sourceFiles(entries, pkg.name))) {
       if (!file?.oid) continue;
       if (old?.[key]?.oid === file.oid && old[key].text != null) {
         pkg[key] = { ...file, text: old[key].text };
         reused++;
-      } else if (!readFile(pkg, key, file, repo.blobs)) {
-        unresolved.push(key);
+      } else if (!readFile(pkg, key, file, repos.get(pkg).blobs)) {
         if (!missing.has(pkg)) missing.set(pkg, []);
         missing.get(pkg).push({ key, file });
       }
     }
   }
+
+  // Apply every complete tree, including deletions, before starting more I/O.
+  for (const pkg of batch) {
+    if (!repos.has(pkg)) {
+      cachedFiles(pkg, previous.get(pkg));
+      continue;
+    }
+    const files = repos.get(pkg)?.tree?.blobs;
+    if (!files) continue;
+    if (files.pageInfo.hasNextPage) paged.push(pkg);
+    else processTree(pkg, files.nodes);
+  }
+
+  for (const pkg of paged) {
+    let files = repos.get(pkg).tree.blobs;
+    const nodes = [...files.nodes];
+    for (let page = 2; page <= 10 && files.pageInfo.hasNextPage; page++) {
+      const cursor = files.pageInfo.endCursor;
+      const next = await lookup([pkg], () => ({ directory, cursor, paths: [] }));
+      if (!next.has(pkg)) break; // An incomplete tree cannot establish deletions.
+      files = next.get(pkg)?.tree?.blobs;
+      if (!files) break;
+      nodes.push(...files.nodes);
+    }
+    if (!files) continue;
+    if (files.pageInfo.hasNextPage) cachedFiles(pkg, previous.get(pkg));
+    else processTree(pkg, nodes);
+  }
+
   if (missing.size) {
     const extra = await lookup([...missing.keys()], group => ({
       paths: [...new Set(group.flatMap(p => missing.get(p).map(({ file }) => p.source.path + file.name)))],
     }));
     for (const [pkg, files] of missing) {
-      const repo = extra.get(pkg.source.gitlab.toLowerCase());
-      for (const { key, file } of files) readFile(pkg, key, file, repo?.blobs);
+      if (!extra.has(pkg)) {
+        cachedFiles(pkg, previous.get(pkg), files.map(f => f.key));
+        continue;
+      }
+      for (const { key, file } of files) readFile(pkg, key, file, extra.get(pkg)?.blobs);
     }
   }
   return reused;
@@ -109,6 +122,7 @@ export async function enrichGitlab(packages, previous, wait) {
   if (!packages.length) return;
   let requests = 0, reused = 0, budget = 120_000;
   let token = process.env.GITLAB_TOKEN;
+  let rateLimited = false;
   async function request(query, auth) {
     const headers = { 'Content-Type': 'application/json' };
     if (auth && token) headers.Authorization = `Bearer ${token}`;
@@ -135,50 +149,48 @@ export async function enrichGitlab(packages, previous, wait) {
       }
     }
   }
+
+  // Map entries are authoritative, including null for a missing or private
+  // repository. An absent key means its request failed and permits fallback.
   async function lookup(batch, options, auth = !!token) {
-    const fields = [];
-    for (let i = 0; i < batch.length; i += groupSize) {
-      const group = batch.slice(i, i + groupSize);
-      fields.push(selection(group, fields.length, options(group)));
-    }
+    if (rateLimited) return new Map();
+    const groups = [];
+    for (let i = 0; i < batch.length; i += groupSize) groups.push(batch.slice(i, i + groupSize));
+    const fields = groups.map((group, i) => selection(group, i, options(group)));
     const query = `query { ${fields.join('\n')} }`;
-    let data;
     try {
       if (query.length > 10_000) throw new Error('GitLab query too long');
-      data = await request(query, auth);
-    } catch (error) {
-      if (batch.length < 2 || !/complexity|query too long|too large|timed? out/i.test(error.message)) throw error;
-      const half = Math.floor(batch.length / 2);
-      const first = await lookup(batch.slice(0, half), options, auth);
-      const second = await lookup(batch.slice(half), options, auth);
-      return new Map([...first, ...second]);
-    }
-    const projects = new Map();
-    for (const [i] of fields.entries()) {
-      const { nodes } = data[`p${i}`];
-      for (const item of nodes) {
-        if (item?.visibility !== 'public') continue;
-        // A public project can restrict its repository to members. Do not
-        // publish content obtained with membership privileges.
-        if (auth && item.maxAccessLevel?.integerValue !== 0) return lookup(batch, options, false);
-        projects.set(item.fullPath.toLowerCase(), item.repository);
+      const data = await request(query, auth);
+      const projects = new Map();
+      for (const [i, group] of groups.entries()) {
+        const byPath = new Map();
+        for (const item of data[`p${i}`].nodes) {
+          if (item?.visibility !== 'public') continue;
+          // A public project can restrict its repository to members. Do not
+          // publish content obtained with membership privileges.
+          if (auth && item.maxAccessLevel?.integerValue !== 0) return lookup(batch, options, false);
+          byPath.set(item.fullPath.toLowerCase(), item.repository);
+        }
+        for (const pkg of group) projects.set(pkg, byPath.get(pkg.source.gitlab.toLowerCase()) ?? null);
       }
-    }
-    return projects;
-  }
-  const fallback = new Map();
-  const batches = [];
-  for (const group of Map.groupBy(packages, pkg => pkg.source.path).values()) {
-    for (let i = 0; i < group.length; i += batchSize) batches.push(group.slice(i, i + batchSize));
-  }
-  for (const [i, batch] of batches.entries()) {
-    try {
-      reused += await collectBatch(batch, previous, lookup, fallback);
+      return projects;
     } catch (error) {
-      const deferred = error.status === 429 ? batches.slice(i).flat() : batch;
-      for (const pkg of deferred) cachedFiles(pkg, previous.get(pkg.url), fallback.get(pkg));
-      console.warn(`GitLab: ${error.message}; using cached files where available for ${deferred.length} projects`);
-      if (error.status === 429) break;
+      const splittable = error.name === 'TimeoutError' || /complexity|query too long|too large|timed? out/i.test(error.message);
+      if (batch.length > 1 && splittable) {
+        const half = Math.floor(batch.length / 2);
+        const first = await lookup(batch.slice(0, half), options, auth);
+        const second = await lookup(batch.slice(half), options, auth);
+        return new Map([...first, ...second]);
+      }
+      if (error.status === 429) rateLimited = true;
+      console.warn(`GitLab: ${error.message}; using cached files where available`);
+      return new Map();
+    }
+  }
+
+  for (const group of Map.groupBy(packages, pkg => pkg.source.path).values()) {
+    for (let i = 0; i < group.length; i += batchSize) {
+      reused += await collectBatch(group.slice(i, i + batchSize), previous, lookup);
     }
   }
   console.log(`GitLab: ${packages.length} projects, API requests: ${requests}, unchanged files reused: ${reused}`);

@@ -44,6 +44,17 @@ export function repository(pkg) {
   }
 }
 
+// A monorepo can have several manifests in one directory and multiple
+// directories sharing the same registry URL. Keep the on-disk snapshot intact.
+export function sourceCache(packages) {
+  function key(pkg) {
+    const { url, path } = pkg.source ?? repository(pkg);
+    return JSON.stringify([url, path, pkg.name]);
+  }
+  const entries = new Map(packages.filter(p => !p.alias).map(p => [key(p), p]));
+  return { get: pkg => entries.get(key(pkg)) };
+}
+
 // pnak search --nimony looks for both topics. One repo may have both, or
 // already be listed in Nimble; never merge different repos by name alone.
 export function addNimony(packages, projects) {
@@ -136,7 +147,7 @@ function readMetadata(batch, previous, data) {
       issues: repo.issues.totalCount, pulls: repo.pullRequests.totalCount, ...readReleases(repo),
     };
     const files = sourceFiles(repo.tree?.entries || [], pkg.name);
-    const old = previous.get(pkg.url);
+    const old = previous.get(pkg);
     const missing = [];
     for (const [key, file] of Object.entries(files)) {
       if (!file) continue;
@@ -239,7 +250,7 @@ export async function enrichRaw(packages, previous, wait = sleep) {
         }
       } catch (err) {
         console.warn(`Unavailable source for ${pkg.name}: ${err.message}`);
-        cachedFiles(pkg, previous.get(pkg.url));
+        cachedFiles(pkg, previous.get(pkg));
       }
     }
   }
@@ -279,14 +290,14 @@ export async function collect() {
   const previous = existsSync(cache) ? JSON.parse(readFileSync(cache, 'utf8')) : [];
   const packages = await loadRegistry(previous);
   const active = packages.filter(p => !p.alias);
-  const byUrl = new Map(previous.map(p => [p.url, p]));
+  const sources = sourceCache(previous);
   if (process.env.NIMDIR_GITHUB === '1') {
     await Promise.all([
-      enrichGithub(active.filter(p => p.source.repo), byUrl),
-      enrichRaw(active.filter(p => !p.source.repo), byUrl),
+      enrichGithub(active.filter(p => p.source.repo), sources),
+      enrichRaw(active.filter(p => !p.source.repo), sources),
     ]);
   } else {
-    await enrichRaw(active, byUrl);
+    await enrichRaw(active, sources);
   }
   const result = packages.filter(p => !p.unlisted || p.manifest?.text);
   writeFileSync(`${cache}.tmp`, JSON.stringify(result));
