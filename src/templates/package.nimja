@@ -123,6 +123,7 @@
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        {% if panel["docs"].getStr.len > 0 %}<a href="{{ panel["docs"].getStr }}">Documentation</a>{% endif %}
         {% if pkg.activity.created.len > 0 %}
           <a href="#activity">Activity</a>
           {% if pkg.activity.count > 0 %}<a href="#releases">Releases <span>{{ pkg.activity.count }}</span></a>{% endif %}
