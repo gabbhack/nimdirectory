@@ -5,6 +5,7 @@ import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { apiDiff, fromSource, fromJsondoc } from '../scripts/docs-data.mjs';
 import { buildDocs, coverage } from '../scripts/docs.mjs';
+import { description } from '../scripts/highlight.mjs';
 import { containerOptions, limitRevision, projects } from '../scripts/docs-worker.mjs';
 import { searchSymbols } from '../public/js/docs-search.js';
 
@@ -41,13 +42,33 @@ test('source fallback preserves generic overloads, doc comments and examples', (
   assert.equal(coverage([]).coverage, null);
 });
 
+test('documentation highlights Nim in comments, preserving indentation and escaping prose and output', () => {
+  const source = ['proc demo*() =', '  ## <img> `true`', '  ## ```Nim', '  ## if true:',
+    '  ##   echo "<test> &"', '  ## ```', '  ## ```text', '  ## let <output>', '  ## ```',
+    '  ## .. code-block:: nim', '  ##', '  ##   let n = 2', '  ##', '  ##   echo n', '  ## Normal prose.'].join('\n');
+  const html = description(fromSource(path, source).entries[0].description);
+  assert.match(html, /&lt;img&gt; <code><span class="hljs-literal">true/);
+  assert.match(html, /<pre><code><span class="hljs-keyword">if/);
+  assert.match(html, /\n  echo <span class="hljs-string">&quot;&lt;test&gt; &amp;/);
+  assert.match(html, /<pre><code>let &lt;output&gt;<\/code><\/pre>/);
+  assert.match(description('```\nvar x = 1\n```'), /<pre><code><span class="hljs-keyword">var/);
+  assert.match(description('``one`` by `two` with ``three``'), /<code>one<\/code> by <code>two<\/code> with <code>three<\/code>/);
+  assert.match(html, /<span class="hljs-keyword">let<\/span> n = <span class="hljs-number">2/);
+  assert.match(html, /\n\n  echo n<\/code><\/pre>\nNormal prose\./);
+});
+
 test('JSON docs require a real source path and keep plain descriptions', () => {
   const files = new Map([[path, code]]);
-  const record = { orig: '/src/' + path, entries: [
-    { type: 'skProc', name: 'readValue', line: 6, code: 'proc readValue()', description: '<em>Read</em> &amp; parse' },
-    { type: 'data', name: 'bad' },
-  ] };
+  const record = {
+    orig: '/src/' + path,
+    moduleDescription: 'Use <tt class="docutils literal">true</tt>.<pre class="listing"><span class="Keyword">let</span> n = 1</pre>',
+    entries: [
+      { type: 'skProc', name: 'readValue', line: 6, code: 'proc readValue()', description: '<em>Read</em> &amp; parse' },
+      { type: 'data', name: 'bad' },
+    ],
+  };
   const doc = fromJsondoc(record, files);
+  assert.equal(doc.description, 'Use `true`.\n```nim\nlet n = 1\n```');
   assert.equal(doc.entries.length, 1);
   assert.equal(doc.entries[0].description, 'Read & parse');
   assert.equal(fromJsondoc({ ...record, orig: '/src/../../etc/private.nim' }, files), undefined);
@@ -123,10 +144,13 @@ test('static docs link versions and symbols, escape untrusted text and reject mi
     const html = readFileSync('public' + page, 'utf8');
     assert.ok(html.includes('id="' + anchor + '"'));
     assert.ok(html.includes('blob/' + 'a'.repeat(40) + '/src/util.nim#L3'));
+    assert.match(html, /<code id="docs-code"><span class="hljs-keyword">import<\/span> util/);
+    assert.match(html, /<pre><code><span class="hljs-keyword">proc<\/span> readValue/);
     assert.match(html, /&lt;img onerror=bad&gt;/);
     assert.doesNotMatch(html, /<img/);
     const symbols = JSON.parse(readFileSync('public/js/symbols.json'));
     assert.equal(symbols.filter(s => s.id === 'demo').length, 3);
+    assert.ok(symbols.every(s => !s.signature.includes('<span class="hljs-')));
     const json = symbols.find(s => s.id === 'std' && s.name === 'parseJson');
     assert.ok(json);
     if (json.url.startsWith('/docs/std/2.4.4/')) {

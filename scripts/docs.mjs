@@ -3,6 +3,7 @@ import { existsSync, readFileSync, rmSync } from 'node:fs';
 import { apiDiff, modulePath, standardLibrary } from './docs-data.mjs';
 import { esc, packageLink, page, write } from './site.mjs';
 import { repository, webUrl } from './sources.mjs';
+import { buildHighlighter, description, nim } from './highlight.mjs';
 
 const status = { full: 'Compiler documentation', source: 'Source index', failed: 'Build failed' };
 const kinds = { proc: 'Procedures', func: 'Functions', method: 'Methods', type: 'Types', template: 'Templates', macro: 'Macros',
@@ -50,7 +51,7 @@ function versionsNav(revisions, selected, path) {
 function diffView(previous, current) {
   if (!previous || !current.symbols.length) return '';
   const { added, changed, removed, newRequirements, oldRequirements } = apiDiff(previous, current);
-  const row = (op, item) => '<li><code>' + esc(op + ' ' + item.path + ' · ' + item.signature) + '</code></li>';
+  const row = (op, item) => '<li><code>' + esc(op + ' ' + item.path) + ' · ' + nim(item.signature) + '</code></li>';
   const entries = [
     ...oldRequirements.map(dep => '<li><code>− requires ' + esc(dep) + '</code></li>'),
     ...newRequirements.map(dep => '<li><code>+ requires ' + esc(dep) + '</code></li>'),
@@ -113,15 +114,15 @@ function modulePage(pkg, revisions, rev, mod) {
         '<li>' + link(m.url, m.name) + '</li>').join('')}</ul></details>
     </aside>
     <article><h1>${esc(mod.name)}</h1><p>${status[rev.status]} · ${link(mod.source, 'View source ↗')}</p>
-    ${mod.description ? '<p class="docs-description">' + esc(mod.description) + '</p>' : ''}
+    ${description(mod.description)}
     ${sample ? `<details class="docs-example"><summary>Example</summary>
-      <pre><code id="docs-code">${esc(sample)}</code></pre>
+      <pre><code id="docs-code">${nim(sample)}</code></pre>
       <a hidden id="docs-play" data-package="${esc(pkg.id)}" data-commit="${esc(rev.commit)}" data-compiler="${esc(compiler)}">Open in NimPlay${esc(choice)} ↗</a></details>` : ''}
     ${groups.map(([kind, rows]) => `<section id="kind-${esc(kind)}"><h2>${esc(kinds[kind])} <small>${rows.length}</small></h2>
       ${rows.map(entry => `<div class="docs-entry" id="${entry.anchor}">
         <div>${link('#' + entry.anchor, entry.name)} ${link(mod.source + '#L' + entry.line, 'Source ↗')}</div>
-        <pre><code>${esc(entry.signature)}</code></pre>
-        ${entry.description ? '<p class="docs-description">' + esc(entry.description) + '</p>' : ''}
+        <pre><code>${nim(entry.signature)}</code></pre>
+        ${description(entry.description)}
       </div>`).join('')}</section>`).join('')}
     </article></div></div>`, options);
 }
@@ -144,6 +145,7 @@ function render(pkg, data) {
 }
 
 export async function buildDocs({ packages, byId }) {
+  buildHighlighter();
   const file = '.cache/docs.json';
   const cache = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : { schema: 1, projects: [] };
   if (cache.schema !== 1 || !Array.isArray(cache.projects)) throw Error('Unsupported docs snapshot');
