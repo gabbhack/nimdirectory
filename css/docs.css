@@ -5,7 +5,7 @@
 .docs p { margin: .6rem 0 1rem; }
 .docs code { font: .9rem/1.55 var(--mono); white-space: pre-wrap; }
 .docs pre, .docs-diff li { margin: .6rem 0; padding: .8rem 1rem; background: var(--tint); border-radius: .25rem; }
-.docs-head, .docs-versions, .docs-entry > div, .docs-search, .docs-list li { display: flex; align-items: baseline; gap: .75rem; }
+.docs-head, .docs-versions, .docs-entry > div:first-child, .docs-search, .docs-list li { display: flex; align-items: baseline; gap: .75rem; }
 .docs-head, .docs-versions { flex-wrap: wrap; font-size: .9rem; }
 .docs-head { justify-content: space-between; margin-bottom: 1.5rem; }
 .docs-search { flex: 1 1 18rem; gap: 0; }
@@ -30,13 +30,15 @@
 .docs-note { font-size: .86rem; color: var(--muted); }
 .docs-columns, .docs-module { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 2rem; }
 .docs-list, .docs-diff ul { padding: 0; list-style: none; }
-.docs-list li, .docs-entry > div { justify-content: space-between; }
+.docs-list li, .docs-entry > div:first-child { justify-content: space-between; }
 .docs-list li { margin-bottom: .45rem; }
+.docs-list small { flex: none; }
 .docs-module { grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); }
 .docs-module aside { grid-area: auto; position: sticky; top: .8rem; max-height: 90vh; overflow-y: auto; align-self: start; padding-right: 1rem; }
 .docs-module aside h2 { font-size: 1rem; }
 .docs-module article { min-width: 0; }
-.docs-description { white-space: pre-line; font-size: .94rem; }
+.docs-description { margin: .6rem 0 1rem; white-space: pre-line; font-size: .94rem; }
+.docs-description > code { padding: .08rem .25rem; border-radius: .2rem; background: var(--tint); }
 .docs-entry { margin-top: .9rem; padding-top: .9rem; border-top: 1px solid var(--line); }
 .docs-entry:target { border-color: var(--highlight); border-width: .25rem; }
 .docs-entry a:first-child { font-weight: 620; }

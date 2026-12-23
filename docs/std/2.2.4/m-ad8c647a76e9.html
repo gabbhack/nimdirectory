@@ -1,0 +1,1531 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>std/strutils · Standard library 2.2.4 · Nim Directory</title>
+  <meta name="description" content="std/strutils in Standard library 2.2.4. 133 API symbols, signatures and source links.">
+  <link rel="canonical" href="https://nimble.eu.org/docs/std/2.2.4/m-ad8c647a76e9.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="std/strutils · Standard library 2.2.4 · Nim Directory">
+  <meta property="og:description" content="std/strutils in Standard library 2.2.4. 133 API symbols, signatures and source links.">
+  <meta property="og:url" content="https://nimble.eu.org/docs/std/2.2.4/m-ad8c647a76e9.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="std/strutils · Standard library 2.2.4 · Nim Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="std/strutils · Standard library 2.2.4 · Nim Directory">
+  <meta name="twitter:description" content="std/strutils in Standard library 2.2.4. 133 API symbols, signatures and source links.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta name="twitter:image:alt" content="std/strutils · Standard library 2.2.4 · Nim Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
+    <div class="docs">
+    <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/std/2.2.4/">Standard library 2.2.4</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><a href="/docs/std/2.4.4/m-ad8c647a76e9.html">2.4.4</a><strong aria-current="page">2.2.4</strong></nav>
+      <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-const">Constants</a><small>12</small></li><li><a href="#kind-func">Functions</a><small>108</small></li><li><a href="#kind-iterator">Iterators</a><small>9</small></li><li><a href="#kind-proc">Procedures</a><small>1</small></li><li><a href="#kind-type">Types</a><small>3</small></li></ul></nav>
+      <details><summary>All modules · 181</summary><ul class="docs-list"><li><a href="/docs/std/2.2.4/m-cbc4d5016c6d.html">std/algorithm</a></li><li><a href="/docs/std/2.2.4/m-bd22201222b4.html">std/appdirs</a></li><li><a href="/docs/std/2.2.4/m-37d9f588f5f5.html">std/assertions</a></li><li><a href="/docs/std/2.2.4/m-8718bd20d8f6.html">std/asyncdispatch</a></li><li><a href="/docs/std/2.2.4/m-4660da1d55ff.html">std/asyncfile</a></li><li><a href="/docs/std/2.2.4/m-ba16b549390c.html">std/asyncfutures</a></li><li><a href="/docs/std/2.2.4/m-fc0fd624b33f.html">std/asynchttpserver</a></li><li><a href="/docs/std/2.2.4/m-5a4968d51cf0.html">std/asyncjs</a></li><li><a href="/docs/std/2.2.4/m-3d9f322d9a99.html">std/asyncmacro</a></li><li><a href="/docs/std/2.2.4/m-9f70fdd37f83.html">std/asyncnet</a></li><li><a href="/docs/std/2.2.4/m-ff61b8f2c9f9.html">std/asyncstreams</a></li><li><a href="/docs/std/2.2.4/m-d09847397079.html">std/atomics</a></li><li><a href="/docs/std/2.2.4/m-cc4f63a53ac1.html">std/base64</a></li><li><a href="/docs/std/2.2.4/m-90f02eea936d.html">std/bitops</a></li><li><a href="/docs/std/2.2.4/m-db4b2d71ffc9.html">std/browsers</a></li><li><a href="/docs/std/2.2.4/m-9dd025d7c659.html">std/cgi</a></li><li><a href="/docs/std/2.2.4/m-57e426e6eb31.html">std/chains</a></li><li><a href="/docs/std/2.2.4/m-e159a2050def.html">std/cmdline</a></li><li><a href="/docs/std/2.2.4/m-123aafda1f86.html">std/colors</a></li><li><a href="/docs/std/2.2.4/m-89173eb9858a.html">std/compilesettings</a></li><li><a href="/docs/std/2.2.4/m-4beb02970977.html">std/complex</a></li><li><a href="/docs/std/2.2.4/m-82ec20ade0c2.html">std/cookies</a></li><li><a href="/docs/std/2.2.4/m-ffb4a3e3dd69.html">std/coro</a></li><li><a href="/docs/std/2.2.4/m-3951d345226b.html">std/cpuinfo</a></li><li><a href="/docs/std/2.2.4/m-3ecfcf5c502f.html">std/cpuload</a></li><li><a href="/docs/std/2.2.4/m-82fda78bcf02.html">std/critbits</a></li><li><a href="/docs/std/2.2.4/m-d202c3a2e829.html">std/cstrutils</a></li><li><a href="/docs/std/2.2.4/m-dde4814af41d.html">std/decls</a></li><li><a href="/docs/std/2.2.4/m-8791c4b564f2.html">std/deques</a></li><li><a href="/docs/std/2.2.4/m-12fec15d2d24.html">std/dirs</a></li><li><a href="/docs/std/2.2.4/m-88b6e3afdd40.html">std/distros</a></li><li><a href="/docs/std/2.2.4/m-1651b2b7686b.html">std/dom</a></li><li><a href="/docs/std/2.2.4/m-13af0944cb60.html">std/dynlib</a></li><li><a href="/docs/std/2.2.4/m-b92dc6445ef8.html">std/editdistance</a></li><li><a href="/docs/std/2.2.4/m-b4aaff688b69.html">std/effecttraits</a></li><li><a href="/docs/std/2.2.4/m-63070542ba5c.html">std/encodings</a></li><li><a href="/docs/std/2.2.4/m-5e279f5abc2d.html">std/enumerate</a></li><li><a href="/docs/std/2.2.4/m-8f55c21d8ba1.html">std/enumutils</a></li><li><a href="/docs/std/2.2.4/m-3cc9919e8d5e.html">std/envvars</a></li><li><a href="/docs/std/2.2.4/m-44d2d189e746.html">std/epoll</a></li><li><a href="/docs/std/2.2.4/m-bb4b2ecfd196.html">std/exitprocs</a></li><li><a href="/docs/std/2.2.4/m-46ce252bbee7.html">std/fenv</a></li><li><a href="/docs/std/2.2.4/m-d290cebdb048.html">std/files</a></li><li><a href="/docs/std/2.2.4/m-592d600b418e.html">std/formatfloat</a></li><li><a href="/docs/std/2.2.4/m-9174d028ef85.html">std/genasts</a></li><li><a href="/docs/std/2.2.4/m-8f98e7617bc9.html">std/hashes</a></li><li><a href="/docs/std/2.2.4/m-146f69845986.html">std/heapqueue</a></li><li><a href="/docs/std/2.2.4/m-06996fb43b87.html">std/htmlgen</a></li><li><a href="/docs/std/2.2.4/m-d2dc5dceec72.html">std/htmlparser</a></li><li><a href="/docs/std/2.2.4/m-89519b45aad1.html">std/httpclient</a></li><li><a href="/docs/std/2.2.4/m-e28ca7f118c4.html">std/httpcore</a></li><li><a href="/docs/std/2.2.4/m-47770fa762b2.html">std/importutils</a></li><li><a href="/docs/std/2.2.4/m-3c1155289a00.html">std/inotify</a></li><li><a href="/docs/std/2.2.4/m-47f6340ba460.html">std/intsets</a></li><li><a href="/docs/std/2.2.4/m-0cfaf0226bf9.html">std/ioselectors_epoll</a></li><li><a href="/docs/std/2.2.4/m-9f0fbedfc896.html">std/ioselectors_kqueue</a></li><li><a href="/docs/std/2.2.4/m-44edcf89c323.html">std/ioselectors_poll</a></li><li><a href="/docs/std/2.2.4/m-0e904f4db754.html">std/ioselectors_select</a></li><li><a href="/docs/std/2.2.4/m-948a6ea8a920.html">std/isolation</a></li><li><a href="/docs/std/2.2.4/m-88eb442efd66.html">std/jsbigints</a></li><li><a href="/docs/std/2.2.4/m-73dff50a2be5.html">std/jsconsole</a></li><li><a href="/docs/std/2.2.4/m-dd3c7b5ad07b.html">std/jscore</a></li><li><a href="/docs/std/2.2.4/m-cc2473f886c7.html">std/jsfetch</a></li><li><a href="/docs/std/2.2.4/m-67d0640796d6.html">std/jsffi</a></li><li><a href="/docs/std/2.2.4/m-63f7655905f1.html">std/jsformdata</a></li><li><a href="/docs/std/2.2.4/m-ec193fa9f137.html">std/jsheaders</a></li><li><a href="/docs/std/2.2.4/m-14742d433bdc.html">std/json</a></li><li><a href="/docs/std/2.2.4/m-df899b74400a.html">std/jsonutils</a></li><li><a href="/docs/std/2.2.4/m-a5795e4fdb7f.html">std/jsre</a></li><li><a href="/docs/std/2.2.4/m-2aeba47f7570.html">std/kqueue</a></li><li><a href="/docs/std/2.2.4/m-e648ca1399cb.html">std/lenientops</a></li><li><a href="/docs/std/2.2.4/m-6a7d8a23a318.html">std/lexbase</a></li><li><a href="/docs/std/2.2.4/m-a12f8b55ae58.html">std/linenoise</a></li><li><a href="/docs/std/2.2.4/m-d861ab2c9df0.html">std/linux</a></li><li><a href="/docs/std/2.2.4/m-fdf1533a1724.html">std/lists</a></li><li><a href="/docs/std/2.2.4/m-05bbde871328.html">std/locks</a></li><li><a href="/docs/std/2.2.4/m-0118439b9152.html">std/logging</a></li><li><a href="/docs/std/2.2.4/m-2e5db01f0154.html">std/logic</a></li><li><a href="/docs/std/2.2.4/m-6ec2b2ffd5df.html">std/macrocache</a></li><li><a href="/docs/std/2.2.4/m-152f3299e4c0.html">std/macros</a></li><li><a href="/docs/std/2.2.4/m-c95b88ad4f94.html">std/marshal</a></li><li><a href="/docs/std/2.2.4/m-79435f2e7167.html">std/math</a></li><li><a href="/docs/std/2.2.4/m-289c185fb3cd.html">std/md5</a></li><li><a href="/docs/std/2.2.4/m-5ced7555443a.html">std/memfiles</a></li><li><a href="/docs/std/2.2.4/m-82c841095d0b.html">std/mimetypes</a></li><li><a href="/docs/std/2.2.4/m-edb327837147.html">std/monotimes</a></li><li><a href="/docs/std/2.2.4/m-28a609b47cac.html">std/nativesockets</a></li><li><a href="/docs/std/2.2.4/m-123d798b3975.html">std/net</a></li><li><a href="/docs/std/2.2.4/m-d1b064da8b48.html">std/nimprof</a></li><li><a href="/docs/std/2.2.4/m-bc3243faae4e.html">std/nre</a></li><li><a href="/docs/std/2.2.4/m-f41b2489d99a.html">std/objectdollar</a></li><li><a href="/docs/std/2.2.4/m-67e56047a199.html">std/oids</a></li><li><a href="/docs/std/2.2.4/m-4bbe89009e84.html">std/openssl</a></li><li><a href="/docs/std/2.2.4/m-2e9c0c86dd4d.html">std/options</a></li><li><a href="/docs/std/2.2.4/m-8ed10106605d.html">std/os</a></li><li><a href="/docs/std/2.2.4/m-c793a226a46e.html">std/oserrors</a></li><li><a href="/docs/std/2.2.4/m-c96b1ed9edac.html">std/osproc</a></li><li><a href="/docs/std/2.2.4/m-dc4f32766b17.html">std/outparams</a></li><li><a href="/docs/std/2.2.4/m-212e1ade23e9.html">std/packedsets</a></li><li><a href="/docs/std/2.2.4/m-656db060851a.html">std/parsecfg</a></li><li><a href="/docs/std/2.2.4/m-8d3b32a49fd2.html">std/parsecsv</a></li><li><a href="/docs/std/2.2.4/m-60065435e4f9.html">std/parsejson</a></li><li><a href="/docs/std/2.2.4/m-eb6241dba4f4.html">std/parseopt</a></li><li><a href="/docs/std/2.2.4/m-01ac84e1a50d.html">std/parsesql</a></li><li><a href="/docs/std/2.2.4/m-21ec27c4d180.html">std/parseutils</a></li><li><a href="/docs/std/2.2.4/m-cf3c60bb8666.html">std/parsexml</a></li><li><a href="/docs/std/2.2.4/m-eb1701abdcf6.html">std/pathnorm</a></li><li><a href="/docs/std/2.2.4/m-42187d8e75a1.html">std/paths</a></li><li><a href="/docs/std/2.2.4/m-260c65ab8f71.html">std/pcre</a></li><li><a href="/docs/std/2.2.4/m-834470add8bf.html">std/pegs</a></li><li><a href="/docs/std/2.2.4/m-c41c09133bbe.html">std/posix</a></li><li><a href="/docs/std/2.2.4/m-da8504f590bf.html">std/posix_freertos_consts</a></li><li><a href="/docs/std/2.2.4/m-c40f30ff467d.html">std/posix_haiku</a></li><li><a href="/docs/std/2.2.4/m-5c4e97913baf.html">std/posix_linux_amd64</a></li><li><a href="/docs/std/2.2.4/m-c1cbe4128704.html">std/posix_linux_amd64_consts</a></li><li><a href="/docs/std/2.2.4/m-3628558fe0ff.html">std/posix_macos_amd64</a></li><li><a href="/docs/std/2.2.4/m-124f717cf27d.html">std/posix_nintendoswitch</a></li><li><a href="/docs/std/2.2.4/m-ace70d6e098f.html">std/posix_nintendoswitch_consts</a></li><li><a href="/docs/std/2.2.4/m-de31a05a741f.html">std/posix_openbsd_amd64</a></li><li><a href="/docs/std/2.2.4/m-8e62b60c287d.html">std/posix_other</a></li><li><a href="/docs/std/2.2.4/m-7a3beb701491.html">std/posix_other_consts</a></li><li><a href="/docs/std/2.2.4/m-8abcd15ceed2.html">std/posix_utils</a></li><li><a href="/docs/std/2.2.4/m-5f912f84d43f.html">std/random</a></li><li><a href="/docs/std/2.2.4/m-732bbd87f64e.html">std/rationals</a></li><li><a href="/docs/std/2.2.4/m-bb692b68faee.html">std/re</a></li><li><a href="/docs/std/2.2.4/m-bdc19bcf1518.html">std/reservedmem</a></li><li><a href="/docs/std/2.2.4/m-188e4f02c777.html">std/rlocks</a></li><li><a href="/docs/std/2.2.4/m-447e1df2f3b5.html">std/ropes</a></li><li><a href="/docs/std/2.2.4/m-f43c651d9e30.html">std/rtarrays</a></li><li><a href="/docs/std/2.2.4/m-1372142d85c3.html">std/selectors</a></li><li><a href="/docs/std/2.2.4/m-5bcacc6f2c56.html">std/sequtils</a></li><li><a href="/docs/std/2.2.4/m-02028d3ed3a6.html">std/sets</a></li><li><a href="/docs/std/2.2.4/m-d16024709782.html">std/setutils</a></li><li><a href="/docs/std/2.2.4/m-9da99a9a36e2.html">std/sha1</a></li><li><a href="/docs/std/2.2.4/m-b9dec97cfea2.html">std/sharedlist</a></li><li><a href="/docs/std/2.2.4/m-8e9f8e76a722.html">std/sharedtables</a></li><li><a href="/docs/std/2.2.4/m-598ed1fd7fcf.html">std/socketstreams</a></li><li><a href="/docs/std/2.2.4/m-2e08cb9b8b05.html">std/ssl_certs</a></li><li><a href="/docs/std/2.2.4/m-10cc14b4f7ae.html">std/ssl_config</a></li><li><a href="/docs/std/2.2.4/m-d02c2fb5f8b7.html">std/stackframes</a></li><li><a href="/docs/std/2.2.4/m-d2ac8e293625.html">std/staticos</a></li><li><a href="/docs/std/2.2.4/m-d06610073370.html">std/stats</a></li><li><a href="/docs/std/2.2.4/m-5526ac76682c.html">std/strbasics</a></li><li><a href="/docs/std/2.2.4/m-f11c2c914b65.html">std/streams</a></li><li><a href="/docs/std/2.2.4/m-f9e684ac80f7.html">std/streamwrapper</a></li><li><a href="/docs/std/2.2.4/m-41e0f628f509.html">std/strformat</a></li><li><a href="/docs/std/2.2.4/m-63ee5cff6c8f.html">std/strmisc</a></li><li><a href="/docs/std/2.2.4/m-41b140463ade.html">std/strscans</a></li><li><a href="/docs/std/2.2.4/m-c48a9f785e5a.html">std/strtabs</a></li><li><a href="/docs/std/2.2.4/m-ad8c647a76e9.html">std/strutils</a></li><li><a href="/docs/std/2.2.4/m-45269214f0d8.html">std/sugar</a></li><li><a href="/docs/std/2.2.4/m-43cad6c53dab.html">std/symlinks</a></li><li><a href="/docs/std/2.2.4/m-5654978e663c.html">std/syncio</a></li><li><a href="/docs/std/2.2.4/m-0cfe551c570c.html">std/sysatomics</a></li><li><a href="/docs/std/2.2.4/m-61a8e333d8ed.html">std/sysrand</a></li><li><a href="/docs/std/2.2.4/m-c7ae564e6108.html">std/system</a></li><li><a href="/docs/std/2.2.4/m-2590cea3d1e8.html">std/tableimpl</a></li><li><a href="/docs/std/2.2.4/m-1847303fe789.html">std/tables</a></li><li><a href="/docs/std/2.2.4/m-b297f8938d5c.html">std/tasks</a></li><li><a href="/docs/std/2.2.4/m-febbb1932f1c.html">std/tempfiles</a></li><li><a href="/docs/std/2.2.4/m-eb1ea9401277.html">std/terminal</a></li><li><a href="/docs/std/2.2.4/m-75117e2b47dc.html">std/termios</a></li><li><a href="/docs/std/2.2.4/m-d1ad82f00dce.html">std/threadpool</a></li><li><a href="/docs/std/2.2.4/m-4312c4d5284d.html">std/times</a></li><li><a href="/docs/std/2.2.4/m-43b28c80ca2d.html">std/tinyc</a></li><li><a href="/docs/std/2.2.4/m-7f92d57aad43.html">std/typedthreads</a></li><li><a href="/docs/std/2.2.4/m-abd3a10386cf.html">std/typeinfo</a></li><li><a href="/docs/std/2.2.4/m-dddc0583d16f.html">std/typetraits</a></li><li><a href="/docs/std/2.2.4/m-13155beae11f.html">std/unicode</a></li><li><a href="/docs/std/2.2.4/m-ca782abcff12.html">std/unidecode</a></li><li><a href="/docs/std/2.2.4/m-5743174b7c8b.html">std/unittest</a></li><li><a href="/docs/std/2.2.4/m-1745c2e05055.html">std/uri</a></li><li><a href="/docs/std/2.2.4/m-f875cb1ad0a4.html">std/varints</a></li><li><a href="/docs/std/2.2.4/m-0c722f9010f9.html">std/vmutils</a></li><li><a href="/docs/std/2.2.4/m-c95c18cbc335.html">std/volatile</a></li><li><a href="/docs/std/2.2.4/m-2b2250c9e2b3.html">std/widestrs</a></li><li><a href="/docs/std/2.2.4/m-eac9a0950e09.html">std/with</a></li><li><a href="/docs/std/2.2.4/m-803b746c9e64.html">std/wordwrap</a></li><li><a href="/docs/std/2.2.4/m-37ff387a2324.html">std/wrapnils</a></li><li><a href="/docs/std/2.2.4/m-d25147dc1134.html">std/xmlparser</a></li><li><a href="/docs/std/2.2.4/m-0958e0402f55.html">std/xmltree</a></li></ul></details>
+    </aside>
+    <article><h1>std/strutils</h1><p>Source index · <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim">View source ↗</a></p>
+    
+    <details class="docs-example"><summary>Example</summary>
+      <pre><code id="docs-code"><span class="hljs-keyword">import</span> std/strutils
+
+<span class="hljs-keyword">let</span>
+  numbers = @[<span class="hljs-number">867</span>, <span class="hljs-number">5309</span>]
+  multiLineString = <span class="hljs-string">&quot;first line\nsecond line\nthird line&quot;</span>
+
+<span class="hljs-keyword">let</span> jenny = numbers.join(<span class="hljs-string">&quot;-&quot;</span>)
+assert jenny == <span class="hljs-string">&quot;867-5309&quot;</span>
+
+assert splitLines(multiLineString) ==
+       @[<span class="hljs-string">&quot;first line&quot;</span>, <span class="hljs-string">&quot;second line&quot;</span>, <span class="hljs-string">&quot;third line&quot;</span>]
+assert split(multiLineString) == @[<span class="hljs-string">&quot;first&quot;</span>, <span class="hljs-string">&quot;line&quot;</span>, <span class="hljs-string">&quot;second&quot;</span>,
+                                   <span class="hljs-string">&quot;line&quot;</span>, <span class="hljs-string">&quot;third&quot;</span>, <span class="hljs-string">&quot;line&quot;</span>]
+assert indent(multiLineString, <span class="hljs-number">4</span>) ==
+       <span class="hljs-string">&quot;    first line\n    second line\n    third line&quot;</span>
+assert &#x27;z&#x27;.repeat(<span class="hljs-number">5</span>) == <span class="hljs-string">&quot;zzzzz&quot;</span></code></pre>
+      <a hidden id="docs-play" data-package="std" data-commit="f7145dd26efeeeb6eeae6fff649db244d81b212d" data-compiler="2.2.16">Open in NimPlay · Nim 2.2.16 (nearest available version) ↗</a></details>
+    <section id="kind-const"><h2>Constants <small>12</small></h2>
+      <div class="docs-entry" id="s-76b46c70f934">
+        <div><a href="#s-76b46c70f934">Whitespace</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L91">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">Whitespace</span> = {&#x27; &#x27;, &#x27;\t&#x27;, &#x27;\v&#x27;, &#x27;\r&#x27;, &#x27;\l&#x27;, &#x27;\f&#x27;}</code></pre>
+        <div class="docs-description">All the characters that count as whitespace (space, tab, vertical tab,
+carriage return, new line, form feed).</div>
+      </div><div class="docs-entry" id="s-2044f509ece0">
+        <div><a href="#s-2044f509ece0">Letters</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L95">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">Letters</span> = {&#x27;A&#x27;..&#x27;Z&#x27;, &#x27;a&#x27;..&#x27;z&#x27;}</code></pre>
+        <div class="docs-description">The set of letters.</div>
+      </div><div class="docs-entry" id="s-c7745105c836">
+        <div><a href="#s-c7745105c836">UppercaseLetters</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L98">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UppercaseLetters</span> = {&#x27;A&#x27;..&#x27;Z&#x27;}</code></pre>
+        <div class="docs-description">The set of uppercase ASCII letters.</div>
+      </div><div class="docs-entry" id="s-ea804908e892">
+        <div><a href="#s-ea804908e892">LowercaseLetters</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L101">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">LowercaseLetters</span> = {&#x27;a&#x27;..&#x27;z&#x27;}</code></pre>
+        <div class="docs-description">The set of lowercase ASCII letters.</div>
+      </div><div class="docs-entry" id="s-e5ce1ce196bd">
+        <div><a href="#s-e5ce1ce196bd">PunctuationChars</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L104">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">PunctuationChars</span> = {&#x27;!&#x27;..&#x27;/&#x27;, &#x27;:&#x27;..&#x27;@&#x27;, &#x27;[&#x27;..&#x27;`&#x27;, &#x27;{&#x27;..&#x27;~&#x27;}</code></pre>
+        <div class="docs-description">The set of all ASCII punctuation characters.</div>
+      </div><div class="docs-entry" id="s-edeb9b2af0af">
+        <div><a href="#s-edeb9b2af0af">Digits</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L107">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">Digits</span> = {&#x27;<span class="hljs-number">0</span>&#x27;..&#x27;<span class="hljs-number">9</span>&#x27;}</code></pre>
+        <div class="docs-description">The set of digits.</div>
+      </div><div class="docs-entry" id="s-4f44aa94f7ca">
+        <div><a href="#s-4f44aa94f7ca">HexDigits</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L110">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">HexDigits</span> = {&#x27;<span class="hljs-number">0</span>&#x27;..&#x27;<span class="hljs-number">9</span>&#x27;, &#x27;A&#x27;..&#x27;F&#x27;, &#x27;a&#x27;..&#x27;f&#x27;}</code></pre>
+        <div class="docs-description">The set of hexadecimal digits.</div>
+      </div><div class="docs-entry" id="s-eb1263861120">
+        <div><a href="#s-eb1263861120">IdentChars</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L113">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">IdentChars</span> = {&#x27;a&#x27;..&#x27;z&#x27;, &#x27;A&#x27;..&#x27;Z&#x27;, &#x27;<span class="hljs-number">0</span>&#x27;..&#x27;<span class="hljs-number">9</span>&#x27;, &#x27;_&#x27;}</code></pre>
+        <div class="docs-description">The set of characters an identifier can consist of.</div>
+      </div><div class="docs-entry" id="s-dd48e2af36a3">
+        <div><a href="#s-dd48e2af36a3">IdentStartChars</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L116">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">IdentStartChars</span> = {&#x27;a&#x27;..&#x27;z&#x27;, &#x27;A&#x27;..&#x27;Z&#x27;, &#x27;_&#x27;}</code></pre>
+        <div class="docs-description">The set of characters an identifier can start with.</div>
+      </div><div class="docs-entry" id="s-59878766e749">
+        <div><a href="#s-59878766e749">Newlines</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L119">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">Newlines</span> = {&#x27;\<span class="hljs-number">13</span>&#x27;, &#x27;\<span class="hljs-number">10</span>&#x27;}</code></pre>
+        <div class="docs-description">The set of characters a newline terminator can start with (carriage
+return, line feed).</div>
+      </div><div class="docs-entry" id="s-07641ac2af50">
+        <div><a href="#s-07641ac2af50">PrintableChars</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L123">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">PrintableChars</span> = <span class="hljs-type">Letters</span> + <span class="hljs-type">Digits</span> + <span class="hljs-type">PunctuationChars</span> + <span class="hljs-type">Whitespace</span></code></pre>
+        <div class="docs-description">The set of all printable ASCII characters (letters, digits, whitespace, and punctuation characters).</div>
+      </div><div class="docs-entry" id="s-3cc70ecaf8fa">
+        <div><a href="#s-3cc70ecaf8fa">AllChars</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L126">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">AllChars</span> = {&#x27;\x00&#x27;..&#x27;\xFF&#x27;}</code></pre>
+        <div class="docs-description">A set with all the possible characters.
+
+Not very useful by its own, you can use it to create *inverted* sets to
+make the <code>find <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#find,string,set[char],Natural,int&gt;</span></code>_
+find **invalid** characters in strings. Example:
+<pre><code>  <span class="hljs-keyword">let</span> invalid = <span class="hljs-type">AllChars</span> - <span class="hljs-type">Digits</span>
+  doAssert <span class="hljs-string">&quot;01234&quot;</span>.find(invalid) == -<span class="hljs-number">1</span>
+  doAssert <span class="hljs-string">&quot;01A34&quot;</span>.find(invalid) == <span class="hljs-number">2</span></code></pre></div>
+      </div></section><section id="kind-func"><h2>Functions <small>108</small></h2>
+      <div class="docs-entry" id="s-b4135f669902">
+        <div><a href="#s-b4135f669902">isAlphaAscii</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L138">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> isAlphaAscii(c: <span class="hljs-type">char</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuIsAlphaAsciiChar&quot;.}</span></code></pre>
+        <div class="docs-description">Checks whether or not character <code>c</code> is alphabetical.
+
+This checks a-z, A-Z ASCII characters only.
+Use <code><span class="hljs-type">Unicode</span> module&lt;unicode.html&gt;</code>_ for UTF-8 support.</div>
+      </div><div class="docs-entry" id="s-5620693ab6dd">
+        <div><a href="#s-5620693ab6dd">isAlphaNumeric</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L149">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> isAlphaNumeric(c: <span class="hljs-type">char</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuIsAlphaNumericChar&quot;.}</span></code></pre>
+        <div class="docs-description">Checks whether or not <code>c</code> is alphanumeric.
+
+This checks a-z, A-Z, 0-9 ASCII characters only.</div>
+      </div><div class="docs-entry" id="s-a95812279d20">
+        <div><a href="#s-a95812279d20">isDigit</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L159">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> isDigit(c: <span class="hljs-type">char</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuIsDigitChar&quot;.}</span></code></pre>
+        <div class="docs-description">Checks whether or not <code>c</code> is a number.
+
+This checks 0-9 ASCII characters only.</div>
+      </div><div class="docs-entry" id="s-1ec84e2b5bf7">
+        <div><a href="#s-1ec84e2b5bf7">isSpaceAscii</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L168">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> isSpaceAscii(c: <span class="hljs-type">char</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuIsSpaceAsciiChar&quot;.}</span></code></pre>
+        <div class="docs-description">Checks whether or not <code>c</code> is a whitespace character.</div>
+      </div><div class="docs-entry" id="s-542b313c2995">
+        <div><a href="#s-542b313c2995">isLowerAscii</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L176">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> isLowerAscii(c: <span class="hljs-type">char</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuIsLowerAsciiChar&quot;.}</span></code></pre>
+        <div class="docs-description">Checks whether or not <code>c</code> is a lower case character.
+
+This checks ASCII characters only.
+Use <code><span class="hljs-type">Unicode</span> module&lt;unicode.html&gt;</code>_ for UTF-8 support.
+
+See also:
+* <code>toLowerAscii <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#toLowerAscii,char&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-425e2cb60f5f">
+        <div><a href="#s-425e2cb60f5f">isUpperAscii</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L190">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> isUpperAscii(c: <span class="hljs-type">char</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuIsUpperAsciiChar&quot;.}</span></code></pre>
+        <div class="docs-description">Checks whether or not <code>c</code> is an upper case character.
+
+This checks ASCII characters only.
+Use <code><span class="hljs-type">Unicode</span> module&lt;unicode.html&gt;</code>_ for UTF-8 support.
+
+See also:
+* <code>toUpperAscii <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#toUpperAscii,char&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-4794017046b0">
+        <div><a href="#s-4794017046b0">toLowerAscii</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L204">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> toLowerAscii(c: <span class="hljs-type">char</span>): <span class="hljs-type">char</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuToLowerAsciiChar&quot;.}</span></code></pre>
+        <div class="docs-description">Returns the lower case version of character <code>c</code>.
+
+This works only for the letters <code>A-Z</code>. See `unicode.toLower
+&lt;unicode.html#toLower,Rune&gt;`_ for a version that works for any Unicode
+character.
+
+See also:
+* <code>isLowerAscii <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#isLowerAscii,char&gt;</span></code>_
+* <code>toLowerAscii <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#toLowerAscii,string&gt;</span></code>_ for converting a string</div>
+      </div><div class="docs-entry" id="s-4be01d593e09">
+        <div><a href="#s-4be01d593e09">toLowerAscii</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L227">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> toLowerAscii(s: <span class="hljs-type">string</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuToLowerAsciiStr&quot;.}</span></code></pre>
+        <div class="docs-description">Converts string <code>s</code> into lower case.
+
+This works only for the letters <code>A-Z</code>. See `unicode.toLower
+&lt;unicode.html#toLower,string&gt;`_ for a version that works for any Unicode
+character.
+
+See also:
+* <code>normalize <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#normalize,string&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-a9dbe985bd12">
+        <div><a href="#s-a9dbe985bd12">toUpperAscii</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L240">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> toUpperAscii(c: <span class="hljs-type">char</span>): <span class="hljs-type">char</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuToUpperAsciiChar&quot;.}</span></code></pre>
+        <div class="docs-description">Converts character <code>c</code> into upper case.
+
+This works only for the letters <code>A-Z</code>.  See `unicode.toUpper
+&lt;unicode.html#toUpper,Rune&gt;`_ for a version that works for any Unicode
+character.
+
+See also:
+* <code>isUpperAscii <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#isUpperAscii,char&gt;</span></code>_
+* <code>toUpperAscii <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#toUpperAscii,string&gt;</span></code>_ for converting a string
+* <code>capitalizeAscii <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#capitalizeAscii,string&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-67d0ef255e14">
+        <div><a href="#s-67d0ef255e14">toUpperAscii</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L259">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> toUpperAscii(s: <span class="hljs-type">string</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuToUpperAsciiStr&quot;.}</span></code></pre>
+        <div class="docs-description">Converts string <code>s</code> into upper case.
+
+This works only for the letters <code>A-Z</code>.  See `unicode.toUpper
+&lt;unicode.html#toUpper,string&gt;`_ for a version that works for any Unicode
+character.
+
+See also:
+* <code>capitalizeAscii <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#capitalizeAscii,string&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-0d47f4d05901">
+        <div><a href="#s-0d47f4d05901">capitalizeAscii</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L272">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> capitalizeAscii(s: <span class="hljs-type">string</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuCapitalizeAscii&quot;.}</span></code></pre>
+        <div class="docs-description">Converts the first character of string <code>s</code> into upper case.
+
+This works only for the letters <code>A-Z</code>.
+Use <code><span class="hljs-type">Unicode</span> module&lt;unicode.html&gt;</code>_ for UTF-8 support.
+
+See also:
+* <code>toUpperAscii <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#toUpperAscii,char&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-41071de6205f">
+        <div><a href="#s-41071de6205f">nimIdentNormalize</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L286">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> nimIdentNormalize(s: <span class="hljs-type">string</span>): <span class="hljs-type">string</span></code></pre>
+        <div class="docs-description">Normalizes the string <code>s</code> as a Nim identifier.
+
+That means to convert to lower case and remove any &#39;_&#39; on all characters
+except first one.
+
+.. Warning:: Backticks (`) are not handled: they remain *as is* and
+   spaces are preserved. See `nimIdentBackticksNormalize
+   &lt;dochelpers.html#nimIdentBackticksNormalize,string&gt;`_ for
+   an alternative approach.</div>
+      </div><div class="docs-entry" id="s-ddf753336b71">
+        <div><a href="#s-ddf753336b71">normalize</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L312">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> normalize(s: <span class="hljs-type">string</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuNormalize&quot;.}</span></code></pre>
+        <div class="docs-description">Normalizes the string <code>s</code>.
+
+That means to convert it to lower case and remove any &#39;_&#39;. This
+should NOT be used to normalize Nim identifier names.
+
+See also:
+* <code>toLowerAscii <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#toLowerAscii,string&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-fca7368532d9">
+        <div><a href="#s-fca7368532d9">cmpIgnoreCase</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L334">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> cmpIgnoreCase(a, b: <span class="hljs-type">string</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuCmpIgnoreCase&quot;.}</span></code></pre>
+        <div class="docs-description">Compares two strings in a case insensitive manner. Returns:
+
+| <code><span class="hljs-number">0</span></code> if a == b
+| <code>&lt; <span class="hljs-number">0</span></code> if a &lt; b
+| <code>&gt; <span class="hljs-number">0</span></code> if a &gt; b</div>
+      </div><div class="docs-entry" id="s-a10d78bca153">
+        <div><a href="#s-a10d78bca153">cmpIgnoreStyle</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L349">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> cmpIgnoreStyle(a, b: <span class="hljs-type">string</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuCmpIgnoreStyle&quot;.}</span></code></pre>
+        <div class="docs-description">Semantically the same as <code>cmp(normalize(a), normalize(b))</code>. It
+is just optimized to not allocate temporary strings. This should
+NOT be used to compare Nim identifier names.
+Use <code>macros.eqIdent&lt;macros.html<span class="hljs-comment">#eqIdent,string,string&gt;</span></code>_ for that.
+
+Returns:
+
+| <code><span class="hljs-number">0</span></code> if a == b
+| <code>&lt; <span class="hljs-number">0</span></code> if a &lt; b
+| <code>&gt; <span class="hljs-number">0</span></code> if a &gt; b</div>
+      </div><div class="docs-entry" id="s-aa87c81eeed6">
+        <div><a href="#s-aa87c81eeed6">split</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L746">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> split(s: <span class="hljs-type">string</span>, sep: <span class="hljs-type">char</span>, maxsplit: <span class="hljs-type">int</span> = -<span class="hljs-number">1</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] <span class="hljs-meta">{.rtl, extern: &quot;nsuSplitChar&quot;.}</span></code></pre>
+        <div class="docs-description">The same as the <code>split <span class="hljs-keyword">iterator</span> &lt;<span class="hljs-comment">#split.i,string,char,int&gt;</span></code>_ (see its
+documentation), but is a func that returns a sequence of substrings.
+
+See also:
+* <code>split <span class="hljs-keyword">iterator</span> &lt;<span class="hljs-comment">#split.i,string,char,int&gt;</span></code>_
+* <code>rsplit <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#rsplit,string,char,int&gt;</span></code>_
+* <code>splitLines <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#splitLines,string&gt;</span></code>_
+* <code>splitWhitespace <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#splitWhitespace,string,int&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-ed25bc85d0e5">
+        <div><a href="#s-ed25bc85d0e5">split</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L761">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> split(s: <span class="hljs-type">string</span>, seps: <span class="hljs-type">set</span>[<span class="hljs-type">char</span>] = <span class="hljs-type">Whitespace</span>, maxsplit: <span class="hljs-type">int</span> = -<span class="hljs-number">1</span>): <span class="hljs-type">seq</span>[</code></pre>
+        
+      </div><div class="docs-entry" id="s-c8ae061a9af7">
+        <div><a href="#s-c8ae061a9af7">split</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L780">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> split(s: <span class="hljs-type">string</span>, sep: <span class="hljs-type">string</span>, maxsplit: <span class="hljs-type">int</span> = -<span class="hljs-number">1</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] <span class="hljs-meta">{.rtl, extern: &quot;nsuSplitString&quot;.}</span></code></pre>
+        <div class="docs-description">Splits the string <code>s</code> into substrings using a string separator.
+
+Substrings are separated by the string <code>sep</code>. This is a wrapper around the
+<code>split <span class="hljs-keyword">iterator</span> &lt;<span class="hljs-comment">#split.i,string,string,int&gt;</span></code>_.
+
+ .. note:: Empty separator string results in returning an original string,
+  following the interpretation &quot;split by no element&quot;.
+
+See also:
+* <code>split <span class="hljs-keyword">iterator</span> &lt;<span class="hljs-comment">#split.i,string,string,int&gt;</span></code>_
+* <code>rsplit <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#rsplit,string,string,int&gt;</span></code>_
+* <code>splitLines <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#splitLines,string&gt;</span></code>_
+* <code>splitWhitespace <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#splitWhitespace,string,int&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-a66fcdeed35e">
+        <div><a href="#s-a66fcdeed35e">rsplit</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L805">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> rsplit(s: <span class="hljs-type">string</span>, sep: <span class="hljs-type">char</span>, maxsplit: <span class="hljs-type">int</span> = -<span class="hljs-number">1</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] <span class="hljs-meta">{.rtl, extern: &quot;nsuRSplitChar&quot;.}</span></code></pre>
+        <div class="docs-description">The same as the <code>rsplit <span class="hljs-keyword">iterator</span> &lt;<span class="hljs-comment">#rsplit.i,string,char,int&gt;</span></code>_, but is a func
+that returns a sequence of substrings in original order.
+
+A possible common use case for <code>rsplit</code> is path manipulation,
+particularly on systems that don&#39;t use a common delimiter.
+
+For example, if a system had <code><span class="hljs-comment">#</span></code> as a delimiter, you could
+do the following to get the tail of the path:
+
+<pre><code>  <span class="hljs-keyword">var</span> tailSplit = rsplit(<span class="hljs-string">&quot;Root#Object#Method#Index&quot;</span>, &#x27;<span class="hljs-comment">#&#x27;, maxsplit=1)</span></code></pre>
+
+Results in <code>tailSplit</code> containing:
+
+<pre><code>  @[<span class="hljs-string">&quot;Root#Object#Method&quot;</span>, <span class="hljs-string">&quot;Index&quot;</span>]</code></pre>
+
+See also:
+* <code>rsplit <span class="hljs-keyword">iterator</span> &lt;<span class="hljs-comment">#rsplit.i,string,char,int&gt;</span></code>_
+* <code>split <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#split,string,char,int&gt;</span></code>_
+* <code>splitLines <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#splitLines,string&gt;</span></code>_
+* <code>splitWhitespace <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#splitWhitespace,string,int&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-49b591fe3349">
+        <div><a href="#s-49b591fe3349">rsplit</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L834">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> rsplit(s: <span class="hljs-type">string</span>, seps: <span class="hljs-type">set</span>[<span class="hljs-type">char</span>] = <span class="hljs-type">Whitespace</span>, maxsplit: <span class="hljs-type">int</span> = -<span class="hljs-number">1</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-f8bbf0fedd16">
+        <div><a href="#s-f8bbf0fedd16">rsplit</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L867">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> rsplit(s: <span class="hljs-type">string</span>, sep: <span class="hljs-type">string</span>, maxsplit: <span class="hljs-type">int</span> = -<span class="hljs-number">1</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] <span class="hljs-meta">{.rtl, extern: &quot;nsuRSplitString&quot;.}</span></code></pre>
+        <div class="docs-description">The same as the <code>rsplit <span class="hljs-keyword">iterator</span> &lt;<span class="hljs-comment">#rsplit.i,string,string,int,bool&gt;</span></code>_, but is a func
+that returns a sequence of substrings in original order.
+
+A possible common use case for <code>rsplit</code> is path manipulation,
+particularly on systems that don&#39;t use a common delimiter.
+
+For example, if a system had <code><span class="hljs-comment">#</span></code> as a delimiter, you could
+do the following to get the tail of the path:
+
+<pre><code>  <span class="hljs-keyword">var</span> tailSplit = rsplit(<span class="hljs-string">&quot;Root#Object#Method#Index&quot;</span>, <span class="hljs-string">&quot;#&quot;</span>, maxsplit=<span class="hljs-number">1</span>)</code></pre>
+
+Results in <code>tailSplit</code> containing:
+
+<pre><code>  @[<span class="hljs-string">&quot;Root#Object#Method&quot;</span>, <span class="hljs-string">&quot;Index&quot;</span>]</code></pre>
+
+ .. note:: Empty separator string results in returning an original string,
+  following the interpretation &quot;split by no element&quot;.
+
+See also:
+* <code>rsplit <span class="hljs-keyword">iterator</span> &lt;<span class="hljs-comment">#rsplit.i,string,string,int,bool&gt;</span></code>_
+* <code>split <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#split,string,string,int&gt;</span></code>_
+* <code>splitLines <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#splitLines,string&gt;</span></code>_
+* <code>splitWhitespace <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#splitWhitespace,string,int&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-e140713006ce">
+        <div><a href="#s-e140713006ce">splitLines</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L909">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> splitLines(s: <span class="hljs-type">string</span>, keepEol = <span class="hljs-literal">false</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] <span class="hljs-meta">{.rtl, extern: &quot;nsuSplitLines&quot;.}</span></code></pre>
+        <div class="docs-description">The same as the <code>splitLines <span class="hljs-keyword">iterator</span>&lt;<span class="hljs-comment">#splitLines.i,string&gt;</span></code>_ (see its
+documentation), but is a func that returns a sequence of substrings.
+
+See also:
+* <code>splitLines <span class="hljs-keyword">iterator</span>&lt;<span class="hljs-comment">#splitLines.i,string&gt;</span></code>_
+* <code>splitWhitespace <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#splitWhitespace,string,int&gt;</span></code>_
+* <code>countLines <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#countLines,string&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-6b8e92fbbef6">
+        <div><a href="#s-6b8e92fbbef6">splitWhitespace</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L920">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> splitWhitespace(s: <span class="hljs-type">string</span>, maxsplit: <span class="hljs-type">int</span> = -<span class="hljs-number">1</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] <span class="hljs-meta">{.rtl, extern: &quot;nsuSplitWhitespace&quot;.}</span></code></pre>
+        <div class="docs-description">The same as the <code>splitWhitespace <span class="hljs-keyword">iterator</span> &lt;<span class="hljs-comment">#splitWhitespace.i,string,int&gt;</span></code>_
+(see its documentation), but is a func that returns a sequence of substrings.
+
+See also:
+* <code>splitWhitespace <span class="hljs-keyword">iterator</span> &lt;<span class="hljs-comment">#splitWhitespace.i,string,int&gt;</span></code>_
+* <code>splitLines <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#splitLines,string&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-fe7431d8d864">
+        <div><a href="#s-fe7431d8d864">toBin</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L930">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> toBin(x: <span class="hljs-type">BiggestInt</span>, len: <span class="hljs-type">Positive</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuToBin&quot;.}</span></code></pre>
+        <div class="docs-description">Converts <code>x</code> into its binary representation.
+
+The resulting string is always <code>len</code> characters long. No leading <code><span class="hljs-number">0</span>b</code>
+prefix is generated.</div>
+      </div><div class="docs-entry" id="s-2404ec3320c6">
+        <div><a href="#s-2404ec3320c6">toOct</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L952">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> toOct(x: <span class="hljs-type">BiggestInt</span>, len: <span class="hljs-type">Positive</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuToOct&quot;.}</span></code></pre>
+        <div class="docs-description">Converts <code>x</code> into its octal representation.
+
+The resulting string is always <code>len</code> characters long. No leading <code><span class="hljs-number">0</span>o</code>
+prefix is generated.
+
+Do not confuse it with <code>toOctal <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#toOctal,char&gt;</span></code>_.</div>
+      </div><div class="docs-entry" id="s-74814bec9a93">
+        <div><a href="#s-74814bec9a93">toHex</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L987">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> toHex[T: <span class="hljs-type">SomeInteger</span>](x: T, len: <span class="hljs-type">Positive</span>): <span class="hljs-type">string</span></code></pre>
+        <div class="docs-description">Converts <code>x</code> to its hexadecimal representation.
+
+The resulting string will be exactly <code>len</code> characters long. No prefix like
+<code><span class="hljs-number">0</span>x</code> is generated. <code>x</code> is treated as an unsigned value.</div>
+      </div><div class="docs-entry" id="s-98036dbc99c7">
+        <div><a href="#s-98036dbc99c7">toHex</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1009">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> toHex[T: <span class="hljs-type">SomeInteger</span>](x: T): <span class="hljs-type">string</span></code></pre>
+        <div class="docs-description">Shortcut for <code>toHex(x, T.sizeof * <span class="hljs-number">2</span>)</code></div>
+      </div><div class="docs-entry" id="s-5d709961a810">
+        <div><a href="#s-5d709961a810">toHex</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1022">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> toHex(s: <span class="hljs-type">string</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl.}</span></code></pre>
+        <div class="docs-description">Converts a bytes string to its hexadecimal representation.
+
+The output is twice the input long. No prefix like
+<code><span class="hljs-number">0</span>x</code> is generated.
+
+See also:
+* <code>parseHexStr <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#parseHexStr,string&gt;</span></code>_ for the reverse operation</div>
+      </div><div class="docs-entry" id="s-3056ea48536c">
+        <div><a href="#s-3056ea48536c">toOctal</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1047">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> toOctal(c: <span class="hljs-type">char</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuToOctal&quot;.}</span></code></pre>
+        <div class="docs-description">Converts a character <code>c</code> to its octal representation.
+
+The resulting string may not have a leading zero. Its length is always
+exactly 3.
+
+Do not confuse it with <code>toOct <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#toOct,BiggestInt,Positive&gt;</span></code>_.</div>
+      </div><div class="docs-entry" id="s-85969db30384">
+        <div><a href="#s-85969db30384">fromBin</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1066">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> fromBin[T: <span class="hljs-type">SomeInteger</span>](s: <span class="hljs-type">string</span>): T</code></pre>
+        <div class="docs-description">Parses a binary integer value from a string <code>s</code>.
+
+If <code>s</code> is not a valid binary integer, <code><span class="hljs-type">ValueError</span></code> is raised. <code>s</code> can have
+one of the following optional prefixes: <code><span class="hljs-number">0</span>b</code>, <code><span class="hljs-number">0</span>B</code>. Underscores within
+<code>s</code> are ignored.
+
+Does not check for overflow. If the value represented by <code>s</code>
+is too big to fit into a return type, only the value of the rightmost
+binary digits of <code>s</code> is returned without producing an error.</div>
+      </div><div class="docs-entry" id="s-5059972b6860">
+        <div><a href="#s-5059972b6860">fromOct</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1089">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> fromOct[T: <span class="hljs-type">SomeInteger</span>](s: <span class="hljs-type">string</span>): T</code></pre>
+        <div class="docs-description">Parses an octal integer value from a string <code>s</code>.
+
+If <code>s</code> is not a valid octal integer, <code><span class="hljs-type">ValueError</span></code> is raised. <code>s</code> can have
+one of the following optional prefixes: <code><span class="hljs-number">0</span>o</code>, <code><span class="hljs-number">0</span>O</code>. Underscores within
+<code>s</code> are ignored.
+
+Does not check for overflow. If the value represented by <code>s</code>
+is too big to fit into a return type, only the value of the rightmost
+octal digits of <code>s</code> is returned without producing an error.</div>
+      </div><div class="docs-entry" id="s-91dfea7532ae">
+        <div><a href="#s-91dfea7532ae">fromHex</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1112">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> fromHex[T: <span class="hljs-type">SomeInteger</span>](s: <span class="hljs-type">string</span>): T</code></pre>
+        <div class="docs-description">Parses a hex integer value from a string <code>s</code>.
+
+If <code>s</code> is not a valid hex integer, <code><span class="hljs-type">ValueError</span></code> is raised. <code>s</code> can have
+one of the following optional prefixes: <code><span class="hljs-number">0</span>x</code>, <code><span class="hljs-number">0</span>X</code>, <code><span class="hljs-comment">#</span></code>. Underscores within
+<code>s</code> are ignored.
+
+Does not check for overflow. If the value represented by <code>s</code>
+is too big to fit into a return type, only the value of the rightmost
+hex digits of <code>s</code> is returned without producing an error.</div>
+      </div><div class="docs-entry" id="s-d0f6d0aa94e7">
+        <div><a href="#s-d0f6d0aa94e7">intToStr</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1135">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> intToStr(x: <span class="hljs-type">int</span>, minchars: <span class="hljs-type">Positive</span> = <span class="hljs-number">1</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuIntToStr&quot;.}</span></code></pre>
+        <div class="docs-description">Converts <code>x</code> to its decimal representation.
+
+The resulting string will be minimally <code>minchars</code> characters long. This is
+achieved by adding leading zeros.</div>
+      </div><div class="docs-entry" id="s-3dccef0dc41a">
+        <div><a href="#s-3dccef0dc41a">parseInt</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1150">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> parseInt(s: <span class="hljs-type">string</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuParseInt&quot;.}</span></code></pre>
+        <div class="docs-description">Parses a decimal integer value contained in <code>s</code>.
+
+If <code>s</code> is not a valid integer, <code><span class="hljs-type">ValueError</span></code> is raised.</div>
+      </div><div class="docs-entry" id="s-7f6c04fb1c7b">
+        <div><a href="#s-7f6c04fb1c7b">parseBiggestInt</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1161">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> parseBiggestInt(s: <span class="hljs-type">string</span>): <span class="hljs-type">BiggestInt</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuParseBiggestInt&quot;.}</span></code></pre>
+        <div class="docs-description">Parses a decimal integer value contained in <code>s</code>.
+
+If <code>s</code> is not a valid integer, <code><span class="hljs-type">ValueError</span></code> is raised.</div>
+      </div><div class="docs-entry" id="s-fc44e5b53d1f">
+        <div><a href="#s-fc44e5b53d1f">parseUInt</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1171">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> parseUInt(s: <span class="hljs-type">string</span>): <span class="hljs-type">uint</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuParseUInt&quot;.}</span></code></pre>
+        <div class="docs-description">Parses a decimal unsigned integer value contained in <code>s</code>.
+
+If <code>s</code> is not a valid integer, <code><span class="hljs-type">ValueError</span></code> is raised.</div>
+      </div><div class="docs-entry" id="s-e4ec38f2f64e">
+        <div><a href="#s-e4ec38f2f64e">parseBiggestUInt</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1180">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> parseBiggestUInt(s: <span class="hljs-type">string</span>): <span class="hljs-type">BiggestUInt</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuParseBiggestUInt&quot;.}</span></code></pre>
+        <div class="docs-description">Parses a decimal unsigned integer value contained in <code>s</code>.
+
+If <code>s</code> is not a valid integer, <code><span class="hljs-type">ValueError</span></code> is raised.</div>
+      </div><div class="docs-entry" id="s-55375d8a4b4e">
+        <div><a href="#s-55375d8a4b4e">parseFloat</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1190">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> parseFloat(s: <span class="hljs-type">string</span>): <span class="hljs-type">float</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuParseFloat&quot;.}</span></code></pre>
+        <div class="docs-description">Parses a decimal floating point value contained in <code>s</code>.
+
+If <code>s</code> is not a valid floating point number, <code><span class="hljs-type">ValueError</span></code> is raised.
+<code><span class="hljs-type">NAN</span></code>, <code><span class="hljs-type">INF</span></code>, <code>-<span class="hljs-type">INF</span></code> are also supported (case insensitive comparison).</div>
+      </div><div class="docs-entry" id="s-50651553bcfa">
+        <div><a href="#s-50651553bcfa">parseBinInt</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1203">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> parseBinInt(s: <span class="hljs-type">string</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuParseBinInt&quot;.}</span></code></pre>
+        <div class="docs-description">Parses a binary integer value contained in <code>s</code>.
+
+If <code>s</code> is not a valid binary integer, <code><span class="hljs-type">ValueError</span></code> is raised. <code>s</code> can have
+one of the following optional prefixes: <code><span class="hljs-number">0</span>b</code>, <code><span class="hljs-number">0</span>B</code>. Underscores within
+<code>s</code> are ignored.</div>
+      </div><div class="docs-entry" id="s-dc4420de8b03">
+        <div><a href="#s-dc4420de8b03">parseOctInt</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1221">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> parseOctInt(s: <span class="hljs-type">string</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuParseOctInt&quot;.}</span></code></pre>
+        <div class="docs-description">Parses an octal integer value contained in <code>s</code>.
+
+If <code>s</code> is not a valid oct integer, <code><span class="hljs-type">ValueError</span></code> is raised. <code>s</code> can have one
+of the following optional prefixes: <code><span class="hljs-number">0</span>o</code>, <code><span class="hljs-number">0</span>O</code>.  Underscores within
+<code>s</code> are ignored.</div>
+      </div><div class="docs-entry" id="s-b88d675e9061">
+        <div><a href="#s-b88d675e9061">parseHexInt</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1232">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> parseHexInt(s: <span class="hljs-type">string</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuParseHexInt&quot;.}</span></code></pre>
+        <div class="docs-description">Parses a hexadecimal integer value contained in <code>s</code>.
+
+If <code>s</code> is not a valid hex integer, <code><span class="hljs-type">ValueError</span></code> is raised. <code>s</code> can have one
+of the following optional prefixes: <code><span class="hljs-number">0</span>x</code>, <code><span class="hljs-number">0</span>X</code>, <code><span class="hljs-comment">#</span></code>.  Underscores
+within <code>s</code> are ignored.</div>
+      </div><div class="docs-entry" id="s-1e878a43e157">
+        <div><a href="#s-1e878a43e157">parseHexStr</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1258">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> parseHexStr(s: <span class="hljs-type">string</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuParseHexStr&quot;.}</span></code></pre>
+        <div class="docs-description">Converts hex-encoded string to byte string, e.g.:
+
+Raises <code><span class="hljs-type">ValueError</span></code> for an invalid hex values. The comparison is
+case-insensitive.
+
+See also:
+* <code>toHex <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#toHex,string&gt;</span></code>_ for the reverse operation</div>
+      </div><div class="docs-entry" id="s-4be7eb262be9">
+        <div><a href="#s-4be7eb262be9">parseBool</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1289">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> parseBool(s: <span class="hljs-type">string</span>): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Parses a value into a <code><span class="hljs-type">bool</span></code>.
+
+If <code>s</code> is one of the following values: <code>y, yes, <span class="hljs-literal">true</span>, <span class="hljs-number">1</span>, on</code>, then
+returns <code><span class="hljs-literal">true</span></code>. If <code>s</code> is one of the following values: `n, no, false,
+0, off<code>, then returns </code>false<code>.  <span class="hljs-type">If</span> </code>s` is something else a
+<code><span class="hljs-type">ValueError</span></code> exception is raised.</div>
+      </div><div class="docs-entry" id="s-f7dfa3e0bb7e">
+        <div><a href="#s-f7dfa3e0bb7e">parseEnum</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1305">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> parseEnum[T: <span class="hljs-keyword">enum</span>](s: <span class="hljs-type">string</span>): T</code></pre>
+        <div class="docs-description">Parses an enum <code>T</code>. This errors at compile time, if the given enum
+type contains multiple fields with the same string value.
+
+Raises <code><span class="hljs-type">ValueError</span></code> for an invalid value in <code>s</code>. The comparison is
+done in a style insensitive way (first letter is still case-sensitive).</div>
+      </div><div class="docs-entry" id="s-eb1af405a519">
+        <div><a href="#s-eb1af405a519">parseEnum</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1325">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> parseEnum[T: <span class="hljs-keyword">enum</span>](s: <span class="hljs-type">string</span>, default: T): T</code></pre>
+        <div class="docs-description">Parses an enum <code>T</code>. This errors at compile time, if the given enum
+type contains multiple fields with the same string value.
+
+Uses <code>default</code> for an invalid value in <code>s</code>. The comparison is done in a
+style insensitive way (first letter is still case-sensitive).</div>
+      </div><div class="docs-entry" id="s-3d151f281707">
+        <div><a href="#s-3d151f281707">repeat</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1344">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> repeat(c: <span class="hljs-type">char</span>, count: <span class="hljs-type">Natural</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuRepeatChar&quot;.}</span></code></pre>
+        <div class="docs-description">Returns a string of length <code>count</code> consisting only of
+the character <code>c</code>.</div>
+      </div><div class="docs-entry" id="s-cd6978c8e0bb">
+        <div><a href="#s-cd6978c8e0bb">repeat</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1353">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> repeat(s: <span class="hljs-type">string</span>, n: <span class="hljs-type">Natural</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuRepeatStr&quot;.}</span></code></pre>
+        <div class="docs-description">Returns string <code>s</code> concatenated <code>n</code> times.</div>
+      </div><div class="docs-entry" id="s-dc0fa1d68cb6">
+        <div><a href="#s-dc0fa1d68cb6">spaces</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1361">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> spaces(n: <span class="hljs-type">Natural</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Returns a string with <code>n</code> space characters. You can use this func
+to left align strings.
+
+See also:
+* <code>align <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#align,string,Natural,char&gt;</span></code>_
+* <code>alignLeft <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#alignLeft,string,Natural,char&gt;</span></code>_
+* <code>indent <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#indent,string,Natural,string&gt;</span></code>_
+* <code>center <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#center,string,int,char&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-ff80554e8d3b">
+        <div><a href="#s-ff80554e8d3b">align</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1381">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> align(s: <span class="hljs-type">string</span>, count: <span class="hljs-type">Natural</span>, padding = &#x27; &#x27;): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuAlignString&quot;.}</span></code></pre>
+        <div class="docs-description">Aligns a string <code>s</code> with <code>padding</code>, so that it is of length <code>count</code>.
+
+<code>padding</code> characters (by default spaces) are added before <code>s</code> resulting in
+right alignment. If <code>s.len &gt;= count</code>, no spaces are added and <code>s</code> is
+returned unchanged. If you need to left align a string use the `alignLeft
+func&lt;#alignLeft,string,Natural,char&gt;`_.
+
+See also:
+* <code>alignLeft <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#alignLeft,string,Natural,char&gt;</span></code>_
+* <code>spaces <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#spaces,Natural&gt;</span></code>_
+* <code>indent <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#indent,string,Natural,string&gt;</span></code>_
+* <code>center <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#center,string,int,char&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-8eebeccef988">
+        <div><a href="#s-8eebeccef988">alignLeft</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1408">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> alignLeft(s: <span class="hljs-type">string</span>, count: <span class="hljs-type">Natural</span>, padding = &#x27; &#x27;): <span class="hljs-type">string</span></code></pre>
+        <div class="docs-description">Left-Aligns a string <code>s</code> with <code>padding</code>, so that it is of length <code>count</code>.
+
+<code>padding</code> characters (by default spaces) are added after <code>s</code> resulting in
+left alignment. If <code>s.len &gt;= count</code>, no spaces are added and <code>s</code> is
+returned unchanged. If you need to right align a string use the `align
+func&lt;#align,string,Natural,char&gt;`_.
+
+See also:
+* <code>align <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#align,string,Natural,char&gt;</span></code>_
+* <code>spaces <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#spaces,Natural&gt;</span></code>_
+* <code>indent <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#indent,string,Natural,string&gt;</span></code>_
+* <code>center <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#center,string,int,char&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-17275d9924b5">
+        <div><a href="#s-17275d9924b5">center</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1435">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> center(s: <span class="hljs-type">string</span>, width: <span class="hljs-type">int</span>, fillChar: <span class="hljs-type">char</span> = &#x27; &#x27;): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuCenterString&quot;.}</span></code></pre>
+        <div class="docs-description">Return the contents of <code>s</code> centered in a string <code>width</code> long using
+<code>fillChar</code> (default: space) as padding.
+
+The original string is returned if <code>width</code> is less than or equal
+to <code>s.len</code>.
+
+See also:
+* <code>align <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#align,string,Natural,char&gt;</span></code>_
+* <code>alignLeft <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#alignLeft,string,Natural,char&gt;</span></code>_
+* <code>spaces <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#spaces,Natural&gt;</span></code>_
+* <code>indent <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#indent,string,Natural,string&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-68ad5cfbe713">
+        <div><a href="#s-68ad5cfbe713">indent</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1470">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> indent(s: <span class="hljs-type">string</span>, count: <span class="hljs-type">Natural</span>, padding: <span class="hljs-type">string</span> = <span class="hljs-string">&quot; &quot;</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuIndent&quot;.}</span></code></pre>
+        <div class="docs-description">Indents each line in <code>s</code> by <code>count</code> amount of <code>padding</code>.
+
+**Note:** This does not preserve the new line characters used in <code>s</code>.
+
+See also:
+* <code>align <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#align,string,Natural,char&gt;</span></code>_
+* <code>alignLeft <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#alignLeft,string,Natural,char&gt;</span></code>_
+* <code>spaces <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#spaces,Natural&gt;</span></code>_
+* <code>unindent <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#unindent,string,Natural,string&gt;</span></code>_
+* <code>dedent <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#dedent,string,Natural&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-805f39985567">
+        <div><a href="#s-805f39985567">unindent</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1495">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> unindent(s: <span class="hljs-type">string</span>, count: <span class="hljs-type">Natural</span> = <span class="hljs-type">int</span>.high, padding: <span class="hljs-type">string</span> = <span class="hljs-string">&quot; &quot;</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuUnindent&quot;.}</span></code></pre>
+        <div class="docs-description">Unindents each line in <code>s</code> by <code>count</code> amount of <code>padding</code>.
+
+**Note:** This does not preserve the new line characters used in <code>s</code>.
+
+See also:
+* <code>dedent <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#dedent,string,Natural&gt;</span></code>_
+* <code>align <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#align,string,Natural,char&gt;</span></code>_
+* <code>alignLeft <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#alignLeft,string,Natural,char&gt;</span></code>_
+* <code>spaces <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#spaces,Natural&gt;</span></code>_
+* <code>indent <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#indent,string,Natural,string&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-df61d3edef64">
+        <div><a href="#s-df61d3edef64">indentation</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1528">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> indentation(s: <span class="hljs-type">string</span>): <span class="hljs-type">Natural</span> <span class="hljs-meta">{.since: (1, 3).}</span></code></pre>
+        <div class="docs-description">Returns the amount of indentation all lines of <code>s</code> have in common,
+ignoring lines that consist only of whitespace.</div>
+      </div><div class="docs-entry" id="s-8721993e9209">
+        <div><a href="#s-8721993e9209">dedent</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1541">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> dedent(s: <span class="hljs-type">string</span>, count: <span class="hljs-type">Natural</span> = indentation(s)): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuDedent&quot;, since: (1, 3).}</span></code></pre>
+        <div class="docs-description">Unindents each line in <code>s</code> by <code>count</code> amount of <code>padding</code>.
+The only difference between this and the
+<code>unindent <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#unindent,string,Natural,string&gt;</span></code>_ is that this by default
+only cuts off the amount of indentation that all lines of <code>s</code> share as
+opposed to all indentation. It only supports spaces as padding.
+
+**Note:** This does not preserve the new line characters used in <code>s</code>.
+
+See also:
+* <code>unindent <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#unindent,string,Natural,string&gt;</span></code>_
+* <code>align <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#align,string,Natural,char&gt;</span></code>_
+* <code>alignLeft <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#alignLeft,string,Natural,char&gt;</span></code>_
+* <code>spaces <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#spaces,Natural&gt;</span></code>_
+* <code>indent <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#indent,string,Natural,string&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-f00d6756e59a">
+        <div><a href="#s-f00d6756e59a">delete</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1566">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> delete(s: <span class="hljs-keyword">var</span> <span class="hljs-type">string</span>, slice: <span class="hljs-type">Slice</span>[<span class="hljs-type">int</span>])</code></pre>
+        <div class="docs-description">Deletes the items <code>s[slice]</code>, raising <code><span class="hljs-type">IndexDefect</span></code> if the slice contains
+elements out of range.
+
+This operation moves all elements after <code>s[slice]</code> in linear time, and
+is the string analog to <code>sequtils.delete</code>.</div>
+      </div><div class="docs-entry" id="s-2d917890889b">
+        <div><a href="#s-2d917890889b">delete</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1596">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> delete(s: <span class="hljs-keyword">var</span> <span class="hljs-type">string</span>, first, last: <span class="hljs-type">int</span>) <span class="hljs-meta">{.rtl, extern: &quot;nsuDelete&quot;, deprecated: &quot;use `delete(s, first..last)`&quot;.}</span></code></pre>
+        <div class="docs-description">Deletes in <code>s</code> the characters at positions <code>first .. last</code> (both ends included).</div>
+      </div><div class="docs-entry" id="s-2a58e4a8c369">
+        <div><a href="#s-2a58e4a8c369">startsWith</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1620">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> startsWith(s: <span class="hljs-type">string</span>, prefix: <span class="hljs-type">char</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Returns true if <code>s</code> starts with character <code>prefix</code>.
+
+See also:
+* <code>endsWith <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#endsWith,string,char&gt;</span></code>_
+* <code>continuesWith <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#continuesWith,string,string,Natural&gt;</span></code>_
+* <code>removePrefix <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#removePrefix,string,char&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-ab31912bb57e">
+        <div><a href="#s-ab31912bb57e">startsWith</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1633">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> startsWith(s, prefix: <span class="hljs-type">string</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuStartsWith&quot;.}</span></code></pre>
+        <div class="docs-description">Returns true if <code>s</code> starts with string <code>prefix</code>.
+
+If <code>prefix == <span class="hljs-string">&quot;&quot;</span></code> true is returned.
+
+See also:
+* <code>endsWith <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#endsWith,string,string&gt;</span></code>_
+* <code>continuesWith <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#continuesWith,string,string,Natural&gt;</span></code>_
+* <code>removePrefix <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#removePrefix,string,string&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-ee6dc81335dd">
+        <div><a href="#s-ee6dc81335dd">endsWith</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1649">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> endsWith(s: <span class="hljs-type">string</span>, suffix: <span class="hljs-type">char</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Returns true if <code>s</code> ends with <code>suffix</code>.
+
+See also:
+* <code>startsWith <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#startsWith,string,char&gt;</span></code>_
+* <code>continuesWith <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#continuesWith,string,string,Natural&gt;</span></code>_
+* <code>removeSuffix <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#removeSuffix,string,char&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-7d8fdcb475c7">
+        <div><a href="#s-7d8fdcb475c7">endsWith</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1662">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> endsWith(s, suffix: <span class="hljs-type">string</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuEndsWith&quot;.}</span></code></pre>
+        <div class="docs-description">Returns true if <code>s</code> ends with <code>suffix</code>.
+
+If <code>suffix == <span class="hljs-string">&quot;&quot;</span></code> true is returned.
+
+See also:
+* <code>startsWith <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#startsWith,string,string&gt;</span></code>_
+* <code>continuesWith <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#continuesWith,string,string,Natural&gt;</span></code>_
+* <code>removeSuffix <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#removeSuffix,string,string&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-bc0a1c9864c4">
+        <div><a href="#s-bc0a1c9864c4">continuesWith</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1678">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> continuesWith(s, substr: <span class="hljs-type">string</span>, start: <span class="hljs-type">Natural</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuContinuesWith&quot;.}</span></code></pre>
+        <div class="docs-description">Returns true if <code>s</code> continues with <code>substr</code> at position <code>start</code>.
+
+If <code>substr == <span class="hljs-string">&quot;&quot;</span></code> true is returned.
+
+See also:
+* <code>startsWith <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#startsWith,string,string&gt;</span></code>_
+* <code>endsWith <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#endsWith,string,string&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-bed31dffc9ab">
+        <div><a href="#s-bed31dffc9ab">removePrefix</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1700">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> removePrefix(s: <span class="hljs-keyword">var</span> <span class="hljs-type">string</span>, chars: <span class="hljs-type">set</span>[<span class="hljs-type">char</span>] = <span class="hljs-type">Newlines</span>) <span class="hljs-meta">{.rtl, extern: &quot;nsuRemovePrefixCharSet&quot;.}</span></code></pre>
+        <div class="docs-description">Removes all characters from <code>chars</code> from the start of the string <code>s</code>
+(in-place).
+
+See also:
+* <code>removeSuffix <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#removeSuffix,string,set[char]&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-f8895043b365">
+        <div><a href="#s-f8895043b365">removePrefix</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1722">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> removePrefix(s: <span class="hljs-keyword">var</span> <span class="hljs-type">string</span>, c: <span class="hljs-type">char</span>) <span class="hljs-meta">{.rtl, extern: &quot;nsuRemovePrefixChar&quot;.}</span></code></pre>
+        <div class="docs-description">Removes all occurrences of a single character (in-place) from the start
+of a string.
+
+See also:
+* <code>removeSuffix <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#removeSuffix,string,char&gt;</span></code>_
+* <code>startsWith <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#startsWith,string,char&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-f3856bbe9378">
+        <div><a href="#s-f3856bbe9378">removePrefix</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1736">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> removePrefix(s: <span class="hljs-keyword">var</span> <span class="hljs-type">string</span>, prefix: <span class="hljs-type">string</span>) <span class="hljs-meta">{.rtl, extern: &quot;nsuRemovePrefixString&quot;.}</span></code></pre>
+        <div class="docs-description">Remove the first matching prefix (in-place) from a string.
+
+See also:
+* <code>removeSuffix <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#removeSuffix,string,string&gt;</span></code>_
+* <code>startsWith <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#startsWith,string,string&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-0e122852140e">
+        <div><a href="#s-0e122852140e">removeSuffix</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1750">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> removeSuffix(s: <span class="hljs-keyword">var</span> <span class="hljs-type">string</span>, chars: <span class="hljs-type">set</span>[<span class="hljs-type">char</span>] = <span class="hljs-type">Newlines</span>) <span class="hljs-meta">{.rtl, extern: &quot;nsuRemoveSuffixCharSet&quot;.}</span></code></pre>
+        <div class="docs-description">Removes all characters from <code>chars</code> from the end of the string <code>s</code>
+(in-place).
+
+See also:
+* <code>removePrefix <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#removePrefix,string,set[char]&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-619286a981fb">
+        <div><a href="#s-619286a981fb">removeSuffix</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1773">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> removeSuffix(s: <span class="hljs-keyword">var</span> <span class="hljs-type">string</span>, c: <span class="hljs-type">char</span>) <span class="hljs-meta">{.rtl, extern: &quot;nsuRemoveSuffixChar&quot;.}</span></code></pre>
+        <div class="docs-description">Removes all occurrences of a single character (in-place) from the end
+of a string.
+
+See also:
+* <code>removePrefix <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#removePrefix,string,char&gt;</span></code>_
+* <code>endsWith <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#endsWith,string,char&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-006a501f8632">
+        <div><a href="#s-006a501f8632">removeSuffix</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1792">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> removeSuffix(s: <span class="hljs-keyword">var</span> <span class="hljs-type">string</span>, suffix: <span class="hljs-type">string</span>) <span class="hljs-meta">{.rtl, extern: &quot;nsuRemoveSuffixString&quot;.}</span></code></pre>
+        <div class="docs-description">Remove the first matching suffix (in-place) from a string.
+
+See also:
+* <code>removePrefix <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#removePrefix,string,string&gt;</span></code>_
+* <code>endsWith <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#endsWith,string,string&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-b6bebf3ebd2a">
+        <div><a href="#s-b6bebf3ebd2a">addSep</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1809">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> addSep(dest: <span class="hljs-keyword">var</span> <span class="hljs-type">string</span>, sep = <span class="hljs-string">&quot;, &quot;</span>, startLen: <span class="hljs-type">Natural</span> = <span class="hljs-number">0</span>) <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Adds a separator to <code>dest</code> only if its length is bigger than <code>startLen</code>.
+
+A shorthand for:
+
+<pre><code>  <span class="hljs-keyword">if</span> dest.len &gt; startLen: add(dest, sep)</code></pre>
+
+This is often useful for generating some code where the items need to
+be *separated* by <code>sep</code>. <code>sep</code> is only added if <code>dest</code> is longer than
+<code>startLen</code>. The following example creates a string describing
+an array of integers.</div>
+      </div><div class="docs-entry" id="s-757465ae63fd">
+        <div><a href="#s-757465ae63fd">allCharsInSet</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1832">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> allCharsInSet(s: <span class="hljs-type">string</span>, theSet: <span class="hljs-type">set</span>[<span class="hljs-type">char</span>]): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Returns true if every character of <code>s</code> is in the set <code>theSet</code>.</div>
+      </div><div class="docs-entry" id="s-d4e0f55d5239">
+        <div><a href="#s-d4e0f55d5239">abbrev</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1842">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> abbrev(s: <span class="hljs-type">string</span>, possibilities: openArray[<span class="hljs-type">string</span>]): <span class="hljs-type">int</span></code></pre>
+        <div class="docs-description">Returns the index of the first item in <code>possibilities</code> which starts
+with <code>s</code>, if not ambiguous.
+
+Returns -1 if no item has been found and -2 if multiple items match.</div>
+      </div><div class="docs-entry" id="s-8c1c7357c7cd">
+        <div><a href="#s-8c1c7357c7cd">join</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1864">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> join(a: openArray[<span class="hljs-type">string</span>], sep: <span class="hljs-type">string</span> = <span class="hljs-string">&quot;&quot;</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuJoinSep&quot;.}</span></code></pre>
+        <div class="docs-description">Concatenates all strings in the container <code>a</code>, separating them with <code>sep</code>.</div>
+      </div><div class="docs-entry" id="s-865c21ff5661">
+        <div><a href="#s-865c21ff5661">initSkipTable</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1896">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> initSkipTable(a: <span class="hljs-keyword">var</span> <span class="hljs-type">SkipTable</span>, sub: <span class="hljs-type">string</span>) <span class="hljs-meta">{.rtl, extern: &quot;nsuInitSkipTable&quot;.}</span></code></pre>
+        <div class="docs-description">Initializes table <code>a</code> for efficient search of substring <code>sub</code>.
+
+See also:
+* <code>initSkipTable <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#initSkipTable,string&gt;</span></code>_
+* <code>find <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#find,SkipTable,string,string,Natural,int&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-4851424f48f2">
+        <div><a href="#s-4851424f48f2">initSkipTable</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1910">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> initSkipTable(sub: <span class="hljs-type">string</span>): <span class="hljs-type">SkipTable</span> <span class="hljs-meta">{.noinit, rtl, extern: &quot;nsuInitNewSkipTable&quot;.}</span></code></pre>
+        <div class="docs-description">Returns a new table initialized for <code>sub</code>.
+
+See also:
+* <code>initSkipTable <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#initSkipTable,SkipTable,string&gt;</span></code>_
+* <code>find <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#find,SkipTable,string,string,Natural,int&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-167b7e828efe">
+        <div><a href="#s-167b7e828efe">find</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1919">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> find(a: <span class="hljs-type">SkipTable</span>, s, sub: <span class="hljs-type">string</span>, start: <span class="hljs-type">Natural</span> = <span class="hljs-number">0</span>, last = -<span class="hljs-number">1</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-2984cf6aadcf">
+        <div><a href="#s-2984cf6aadcf">find</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1959">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> find(s: <span class="hljs-type">string</span>, sub: <span class="hljs-type">char</span>, start: <span class="hljs-type">Natural</span> = <span class="hljs-number">0</span>, last = -<span class="hljs-number">1</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuFindChar&quot;.}</span></code></pre>
+        <div class="docs-description">Searches for <code>sub</code> in <code>s</code> inside range <code>start..last</code> (both ends included).
+If <code>last</code> is unspecified or negative, it defaults to <code>s.high</code> (the last element).
+
+Searching is case-sensitive. If <code>sub</code> is not in <code>s</code>, -1 is returned.
+Otherwise the index returned is relative to <code>s[<span class="hljs-number">0</span>]</code>, not <code>start</code>.
+Subtract <code>start</code> from the result for a <code>start</code>-origin index.
+
+See also:
+* <code>rfind <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#rfind,string,char,Natural,int&gt;</span></code>_
+* <code>replace <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#replace,string,char,char&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-60cf047ee8af">
+        <div><a href="#s-60cf047ee8af">find</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1991">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> find(s: <span class="hljs-type">string</span>, chars: <span class="hljs-type">set</span>[<span class="hljs-type">char</span>], start: <span class="hljs-type">Natural</span> = <span class="hljs-number">0</span>, last = -<span class="hljs-number">1</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-851ebf4d0645">
+        <div><a href="#s-851ebf4d0645">find</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2017">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> find(s, sub: <span class="hljs-type">string</span>, start: <span class="hljs-type">Natural</span> = <span class="hljs-number">0</span>, last = -<span class="hljs-number">1</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuFindStr&quot;.}</span></code></pre>
+        <div class="docs-description">Searches for <code>sub</code> in <code>s</code> inside range <code>start..last</code> (both ends included).
+If <code>last</code> is unspecified or negative, it defaults to <code>s.high</code> (the last element).
+
+Searching is case-sensitive. If <code>sub</code> is not in <code>s</code>, -1 is returned.
+Otherwise the index returned is relative to <code>s[<span class="hljs-number">0</span>]</code>, not <code>start</code>.
+Subtract <code>start</code> from the result for a <code>start</code>-origin index.
+
+See also:
+* <code>rfind <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#rfind,string,string,Natural,int&gt;</span></code>_
+* <code>replace <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#replace,string,string,string&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-fea56018d090">
+        <div><a href="#s-fea56018d090">rfind</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2051">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> rfind(s: <span class="hljs-type">string</span>, sub: <span class="hljs-type">char</span>, start: <span class="hljs-type">Natural</span> = <span class="hljs-number">0</span>, last = -<span class="hljs-number">1</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuRFindChar&quot;.}</span></code></pre>
+        <div class="docs-description">Searches for <code>sub</code> in <code>s</code> inside range <code>start..last</code> (both ends included)
+in reverse -- starting at high indexes and moving lower to the first
+character or <code>start</code>.  If <code>last</code> is unspecified, it defaults to <code>s.high</code>
+(the last element).
+
+Searching is case-sensitive. If <code>sub</code> is not in <code>s</code>, -1 is returned.
+Otherwise the index returned is relative to <code>s[<span class="hljs-number">0</span>]</code>, not <code>start</code>.
+Subtract <code>start</code> from the result for a <code>start</code>-origin index.
+
+See also:
+* <code>find <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#find,string,char,Natural,int&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-cf1bf2868448">
+        <div><a href="#s-cf1bf2868448">rfind</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2069">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> rfind(s: <span class="hljs-type">string</span>, chars: <span class="hljs-type">set</span>[<span class="hljs-type">char</span>], start: <span class="hljs-type">Natural</span> = <span class="hljs-number">0</span>, last = -<span class="hljs-number">1</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-de05a2795206">
+        <div><a href="#s-de05a2795206">rfind</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2087">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> rfind(s, sub: <span class="hljs-type">string</span>, start: <span class="hljs-type">Natural</span> = <span class="hljs-number">0</span>, last = -<span class="hljs-number">1</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuRFindStr&quot;.}</span></code></pre>
+        <div class="docs-description">Searches for <code>sub</code> in <code>s</code> inside range <code>start..last</code> (both ends included)
+included) in reverse -- starting at high indexes and moving lower to the
+first character or <code>start</code>. If <code>last</code> is unspecified, it defaults to
+<code>s.high</code> (the last element).
+
+Searching is case-sensitive. If <code>sub</code> is not in <code>s</code>, -1 is returned.
+Otherwise the index returned is relative to <code>s[<span class="hljs-number">0</span>]</code>, not <code>start</code>.
+Subtract <code>start</code> from the result for a <code>start</code>-origin index.
+
+See also:
+* <code>find <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#find,string,string,Natural,int&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-1b8e8487ebee">
+        <div><a href="#s-1b8e8487ebee">count</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2117">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> count(s: <span class="hljs-type">string</span>, sub: <span class="hljs-type">char</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuCountChar&quot;.}</span></code></pre>
+        <div class="docs-description">Counts the occurrences of the character <code>sub</code> in the string <code>s</code>.
+
+See also:
+* <code>countLines <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#countLines,string&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-56b726e79c33">
+        <div><a href="#s-56b726e79c33">count</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2126">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> count(s: <span class="hljs-type">string</span>, subs: <span class="hljs-type">set</span>[<span class="hljs-type">char</span>]): <span class="hljs-type">int</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuCountCharSet&quot;.}</span></code></pre>
+        <div class="docs-description">Counts the occurrences of the group of character <code>subs</code> in the string <code>s</code>.
+
+See also:
+* <code>countLines <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#countLines,string&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-67701e95faf7">
+        <div><a href="#s-67701e95faf7">count</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2137">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> count(s: <span class="hljs-type">string</span>, sub: <span class="hljs-type">string</span>, overlapping: <span class="hljs-type">bool</span> = <span class="hljs-literal">false</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuCountString&quot;.}</span></code></pre>
+        <div class="docs-description">Counts the occurrences of a substring <code>sub</code> in the string <code>s</code>.
+Overlapping occurrences of <code>sub</code> only count when <code>overlapping</code>
+is set to true (default: false).
+
+See also:
+* <code>countLines <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#countLines,string&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-929784873636">
+        <div><a href="#s-929784873636">countLines</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2155">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> countLines(s: <span class="hljs-type">string</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuCountLines&quot;.}</span></code></pre>
+        <div class="docs-description">Returns the number of lines in the string <code>s</code>.
+
+This is the same as <code>len(splitLines(s))</code>, but much more efficient
+because it doesn&#39;t modify the string creating temporary objects. Every
+<code>character literal &lt;manual.html<span class="hljs-comment">#lexical-analysis-character-literals&gt;</span></code>_
+newline combination (CR, LF, CR-LF) is supported.
+
+In this context, a line is any string separated by a newline combination.
+A line can be an empty string.
+
+See also:
+* <code>splitLines <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#splitLines,string&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-2bbe965e9087">
+        <div><a href="#s-2bbe965e9087">contains</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2182">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> contains(s, sub: <span class="hljs-type">string</span>): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Same as <code>find(s, sub) &gt;= <span class="hljs-number">0</span></code>.
+
+See also:
+* <code>find <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#find,string,string,Natural,int&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-1aa686d29e54">
+        <div><a href="#s-1aa686d29e54">contains</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2189">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> contains(s: <span class="hljs-type">string</span>, chars: <span class="hljs-type">set</span>[<span class="hljs-type">char</span>]): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Same as <code>find(s, chars) &gt;= <span class="hljs-number">0</span></code>.
+
+See also:
+* <code>find <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#find,string,set[char],Natural,int&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-b2b140645430">
+        <div><a href="#s-b2b140645430">replace</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2196">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> replace(s, sub: <span class="hljs-type">string</span>, by = <span class="hljs-string">&quot;&quot;</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuReplaceStr&quot;.}</span></code></pre>
+        <div class="docs-description">Replaces every occurrence of the string <code>sub</code> in <code>s</code> with the string <code>by</code>.
+
+See also:
+* <code>find <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#find,string,string,Natural,int&gt;</span></code>_
+* <code>replace <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#replace,string,char,char&gt;</span></code>_ for replacing
+  single characters
+* <code>replaceWord <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#replaceWord,string,string,string&gt;</span></code>_
+* <code>multiReplace <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#multiReplace,string,varargs[]&gt;</span></code>_ for substrings
+* <code>multiReplace <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#multiReplace,openArray[char],varargs[]&gt;</span></code>_ for single characters</div>
+      </div><div class="docs-entry" id="s-007d980730e3">
+        <div><a href="#s-007d980730e3">replace</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2238">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> replace(s: <span class="hljs-type">string</span>, sub, by: <span class="hljs-type">char</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuReplaceChar&quot;.}</span></code></pre>
+        <div class="docs-description">Replaces every occurrence of the character <code>sub</code> in <code>s</code> with the character
+<code>by</code>.
+
+Optimized version of <code>replace &lt;<span class="hljs-comment">#replace,string,string,string&gt;</span></code>_ for
+characters.
+
+See also:
+* <code>find <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#find,string,char,Natural,int&gt;</span></code>_
+* <code>replaceWord <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#replaceWord,string,string,string&gt;</span></code>_
+* <code>multiReplace <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#multiReplace,string,varargs[]&gt;</span></code>_ for substrings
+* <code>multiReplace <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#multiReplace,openArray[char],varargs[]&gt;</span></code>_ for single characters</div>
+      </div><div class="docs-entry" id="s-a191dfdbeb24">
+        <div><a href="#s-a191dfdbeb24">replaceWord</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2258">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> replaceWord(s, sub: <span class="hljs-type">string</span>, by = <span class="hljs-string">&quot;&quot;</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuReplaceWord&quot;.}</span></code></pre>
+        <div class="docs-description">Replaces every occurrence of the string <code>sub</code> in <code>s</code> with the string <code>by</code>.
+
+Each occurrence of <code>sub</code> has to be surrounded by word boundaries
+(comparable to <code>\b</code> in regular expressions), otherwise it is not
+replaced.</div>
+      </div><div class="docs-entry" id="s-2344bc0dc8ed">
+        <div><a href="#s-2344bc0dc8ed">multiReplace</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2288">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> multiReplace(s: <span class="hljs-type">string</span>, replacements: <span class="hljs-type">varargs</span>[(<span class="hljs-type">string</span>, <span class="hljs-type">string</span>)]): <span class="hljs-type">string</span></code></pre>
+        <div class="docs-description">Same as <code>replace&lt;<span class="hljs-comment">#replace,string,string,string&gt;</span></code>_, but specialized for
+doing multiple replacements in a single pass through the input string.
+
+<code>multiReplace</code> scans the input string from left to right and replaces the
+matching substrings in the same order as passed in the argument list.
+
+The implications of the order of scanning the string and matching the
+replacements:
+  - In case of multiple matches at a given position, the earliest
+    replacement is applied.
+  - Overlaps are not handled. After performing a replacement, the scan
+    continues from the character after the matched substring. If the
+    resulting string then contains a possible match starting in a newly
+    placed substring, the additional replacement is not performed.
+
+If the resulting string is not longer than the original input string,
+only a single memory allocation is required.</div>
+      </div><div class="docs-entry" id="s-bf215d6b3134">
+        <div><a href="#s-bf215d6b3134">multiReplace</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2335">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> multiReplace(s: openArray[<span class="hljs-type">char</span>]; replacements: <span class="hljs-type">varargs</span>[(<span class="hljs-type">set</span>[<span class="hljs-type">char</span>], <span class="hljs-type">char</span>)]): <span class="hljs-type">string</span> <span class="hljs-meta">{.noinit.}</span></code></pre>
+        <div class="docs-description">Performs multiple character replacements in a single pass through the input.
+
+<code>multiReplace</code> scans the input <code>s</code> from left to right and replaces
+characters based on character sets, applying the first matching replacement
+at each position. Useful for sanitizing or transforming strings with
+predefined character mappings.
+
+The order of the <code>replacements</code> matters:
+  - First matching replacement is applied
+  - Subsequent replacements are not considered for the same character
+
+See also:
+- <code>multiReplace(s: <span class="hljs-type">string</span>; replacements: <span class="hljs-type">varargs</span>[(<span class="hljs-type">string</span>, <span class="hljs-type">string</span>)]) &lt;<span class="hljs-comment">#multiReplace,string,varargs[]&gt;</span></code>_,</div>
+      </div><div class="docs-entry" id="s-37a2fa62b5cb">
+        <div><a href="#s-37a2fa62b5cb">insertSep</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2368">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> insertSep(s: <span class="hljs-type">string</span>, sep = &#x27;_&#x27;, digits = <span class="hljs-number">3</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuInsertSep&quot;.}</span></code></pre>
+        <div class="docs-description">Inserts the separator <code>sep</code> after <code>digits</code> characters (default: 3)
+from right to left.
+
+Even though the algorithm works with any string <code>s</code>, it is only useful
+if <code>s</code> contains a number.</div>
+      </div><div class="docs-entry" id="s-9741ed4b6c37">
+        <div><a href="#s-9741ed4b6c37">escape</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2402">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> escape(s: <span class="hljs-type">string</span>, prefix = <span class="hljs-string">&quot;\&quot;&quot;</span>, suffix = <span class="hljs-string">&quot;\&quot;&quot;</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuEscape&quot;.}</span></code></pre>
+        <div class="docs-description">Escapes a string <code>s</code>.
+
+.. note:: The escaping scheme is different from
+   <code>system.addEscapedChar</code>.
+
+* replaces <code>&#x27;\<span class="hljs-number">0</span>&#x27;..&#x27;\<span class="hljs-number">31</span>&#x27;</code> and <code>&#x27;\<span class="hljs-number">127</span>&#x27;..&#x27;\<span class="hljs-number">255</span>&#x27;</code> by <code>\xHH</code> where <code><span class="hljs-type">HH</span></code> is its hexadecimal value
+* replaces <code>\</code> by <code>\\</code>
+* replaces <code>&#x27;</code> by <code>\&#x27;</code>
+* replaces <code><span class="hljs-string">&quot;</span></code> by <code>\<span class="hljs-string">&quot;</span></code>
+
+The resulting string is prefixed with <code>prefix</code> and suffixed with <code>suffix</code>.
+Both may be empty strings.
+
+See also:
+* <code>addEscapedChar <span class="hljs-keyword">proc</span>&lt;system.html<span class="hljs-comment">#addEscapedChar,string,char&gt;</span></code>_
+* <code>unescape <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#unescape,string,string,string&gt;</span></code>_ for the opposite
+  operation</div>
+      </div><div class="docs-entry" id="s-88f3b3e57958">
+        <div><a href="#s-88f3b3e57958">unescape</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2434">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> unescape(s: <span class="hljs-type">string</span>, prefix = <span class="hljs-string">&quot;\&quot;&quot;</span>, suffix = <span class="hljs-string">&quot;\&quot;&quot;</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuUnescape&quot;.}</span></code></pre>
+        <div class="docs-description">Unescapes a string <code>s</code>.
+
+This complements <code>escape <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#escape,string,string,string&gt;</span></code>_
+as it performs the opposite operations.
+
+If <code>s</code> does not begin with <code>prefix</code> and end with <code>suffix</code> a
+ValueError exception will be raised.</div>
+      </div><div class="docs-entry" id="s-8564ef2c624c">
+        <div><a href="#s-8564ef2c624c">validIdentifier</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2477">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> validIdentifier(s: <span class="hljs-type">string</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuValidIdentifier&quot;.}</span></code></pre>
+        <div class="docs-description">Returns true if <code>s</code> is a valid identifier.
+
+A valid identifier starts with a character of the set <code><span class="hljs-type">IdentStartChars</span></code>
+and is followed by any number of characters of the set <code><span class="hljs-type">IdentChars</span></code>.</div>
+      </div><div class="docs-entry" id="s-9dbaa62ed6cb">
+        <div><a href="#s-9dbaa62ed6cb">formatBiggestFloat</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2503">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> formatBiggestFloat(f: <span class="hljs-type">BiggestFloat</span>, format: <span class="hljs-type">FloatFormatMode</span> = ffDefault, precision: <span class="hljs-type">range</span>[-<span class="hljs-number">1</span>..<span class="hljs-number">32</span>] = <span class="hljs-number">16</span>; decimalSep = &#x27;.&#x27;): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsu$1&quot;.}</span></code></pre>
+        <div class="docs-description">Converts a floating point value <code>f</code> to a string.
+
+If <code>format == ffDecimal</code> then precision is the number of digits to
+be printed after the decimal point.
+If <code>format == ffScientific</code> then precision is the maximum number
+of significant digits to be printed.
+<code>precision</code>&#39;s default value is the maximum number of meaningful digits
+after the decimal point for Nim&#39;s <code>biggestFloat</code> type.
+
+If <code>precision == -<span class="hljs-number">1</span></code>, it tries to format it nicely.</div>
+      </div><div class="docs-entry" id="s-207ab4ff157a">
+        <div><a href="#s-207ab4ff157a">formatFloat</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2579">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> formatFloat(f: <span class="hljs-type">float</span>, format: <span class="hljs-type">FloatFormatMode</span> = ffDefault, precision: <span class="hljs-type">range</span>[-<span class="hljs-number">1</span>..<span class="hljs-number">32</span>] = <span class="hljs-number">16</span>; decimalSep = &#x27;.&#x27;): <span class="hljs-type">string</span> <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-a5c3cc6cff36">
+        <div><a href="#s-a5c3cc6cff36">trimZeros</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2600">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> trimZeros(x: <span class="hljs-keyword">var</span> <span class="hljs-type">string</span>; decimalSep = &#x27;.&#x27;)</code></pre>
+        <div class="docs-description">Trim trailing zeros from a formatted floating point
+value <code>x</code> (must be declared as <code><span class="hljs-keyword">var</span></code>).
+
+This modifies <code>x</code> itself, it does not return a copy.</div>
+      </div><div class="docs-entry" id="s-d490c6430d9e">
+        <div><a href="#s-d490c6430d9e">formatSize</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2625">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> formatSize(bytes: <span class="hljs-type">int64</span>, decimalSep = &#x27;.&#x27;, prefix = bpIEC, includeSpace = <span class="hljs-literal">false</span>): <span class="hljs-type">string</span></code></pre>
+        <div class="docs-description">Rounds and formats <code>bytes</code>.
+
+By default, uses the IEC/ISO standard binary prefixes, so 1024 will be
+formatted as 1KiB.  Set prefix to <code>bpColloquial</code> to use the colloquial
+names from the SI standard (e.g. k for 1000 being reused as 1024).
+
+<code>includeSpace</code> can be set to true to include the (SI preferred) space
+between the number and the unit (e.g. 1 KiB).
+
+See also:
+* <code>strformat module&lt;strformat.html&gt;</code>_ for string interpolation and formatting</div>
+      </div><div class="docs-entry" id="s-511b4eebd3ca">
+        <div><a href="#s-511b4eebd3ca">formatEng</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2681">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> formatEng(f: <span class="hljs-type">BiggestFloat</span>, precision: <span class="hljs-type">range</span>[<span class="hljs-number">0</span>..<span class="hljs-number">32</span>] = <span class="hljs-number">10</span>, trim: <span class="hljs-type">bool</span> = <span class="hljs-literal">true</span>, siPrefix: <span class="hljs-type">bool</span> = <span class="hljs-literal">false</span>, unit: <span class="hljs-type">string</span> = <span class="hljs-string">&quot;&quot;</span>, decimalSep = &#x27;.&#x27;, useUnitSpace = <span class="hljs-literal">false</span>): <span class="hljs-type">string</span></code></pre>
+        <div class="docs-description">Converts a floating point value <code>f</code> to a string using engineering notation.
+
+Numbers in of the range -1000.0&lt;f&lt;1000.0 will be formatted without an
+exponent. Numbers outside of this range will be formatted as a
+significand in the range -1000.0&lt;f&lt;1000.0 and an exponent that will always
+be an integer multiple of 3, corresponding with the SI prefix scale k, M,
+G, T etc for numbers with an absolute value greater than 1 and m, μ, n, p
+etc for numbers with an absolute value less than 1.
+
+The default configuration (<code>trim=<span class="hljs-literal">true</span></code> and <code>precision=<span class="hljs-number">10</span></code>) shows the
+**shortest** form that precisely (up to a maximum of 10 decimal places)
+displays the value. For example, 4.100000 will be displayed as 4.1 (which
+is mathematically identical) whereas 4.1000003 will be displayed as
+4.1000003.
+
+If <code>trim</code> is set to true, trailing zeros will be removed; if false, the
+number of digits specified by <code>precision</code> will always be shown.
+
+<code>precision</code> can be used to set the number of digits to be shown after the
+decimal point or (if <code>trim</code> is true) the maximum number of digits to be
+shown.
+
+<pre><code>   formatEng(<span class="hljs-number">0</span>, <span class="hljs-number">2</span>, trim=<span class="hljs-literal">false</span>) == <span class="hljs-string">&quot;0.00&quot;</span>
+   formatEng(<span class="hljs-number">0</span>, <span class="hljs-number">2</span>) == <span class="hljs-string">&quot;0&quot;</span>
+   formatEng(<span class="hljs-number">0</span>.<span class="hljs-number">053</span>, <span class="hljs-number">0</span>) == <span class="hljs-string">&quot;53e-3&quot;</span>
+   formatEng(<span class="hljs-number">52731234</span>, <span class="hljs-number">2</span>) == <span class="hljs-string">&quot;52.73e6&quot;</span>
+   formatEng(-<span class="hljs-number">52731234</span>, <span class="hljs-number">2</span>) == <span class="hljs-string">&quot;-52.73e6&quot;</span></code></pre>
+
+If <code>siPrefix</code> is set to true, the number will be displayed with the SI
+prefix corresponding to the exponent. For example 4100 will be displayed
+as &quot;4.1 k&quot; instead of &quot;4.1e3&quot;. Note that <code>u</code> is used for micro- in place
+of the greek letter mu (μ) as per ISO 2955. Numbers with an absolute
+value outside of the range 1e-18&lt;f&lt;1000e18 (1a&lt;f&lt;1000E) will be displayed
+with an exponent rather than an SI prefix, regardless of whether
+<code>siPrefix</code> is true.
+
+If <code>useUnitSpace</code> is true, the provided unit will be appended to the string
+(with a space as required by the SI standard). This behaviour is slightly
+different to appending the unit to the result as the location of the space
+is altered depending on whether there is an exponent.
+
+<pre><code>   formatEng(<span class="hljs-number">4100</span>, siPrefix=<span class="hljs-literal">true</span>, unit=<span class="hljs-string">&quot;V&quot;</span>) == <span class="hljs-string">&quot;4.1 kV&quot;</span>
+   formatEng(<span class="hljs-number">4</span>.<span class="hljs-number">1</span>, siPrefix=<span class="hljs-literal">true</span>, unit=<span class="hljs-string">&quot;V&quot;</span>) == <span class="hljs-string">&quot;4.1 V&quot;</span>
+   formatEng(<span class="hljs-number">4</span>.<span class="hljs-number">1</span>, siPrefix=<span class="hljs-literal">true</span>) == <span class="hljs-string">&quot;4.1&quot;</span> <span class="hljs-comment"># Note lack of space</span>
+   formatEng(<span class="hljs-number">4100</span>, siPrefix=<span class="hljs-literal">true</span>) == <span class="hljs-string">&quot;4.1 k&quot;</span>
+   formatEng(<span class="hljs-number">4</span>.<span class="hljs-number">1</span>, siPrefix=<span class="hljs-literal">true</span>, unit=<span class="hljs-string">&quot;&quot;</span>) == <span class="hljs-string">&quot;4.1 &quot;</span> <span class="hljs-comment"># Space with unit=&quot;&quot;</span>
+   formatEng(<span class="hljs-number">4100</span>, siPrefix=<span class="hljs-literal">true</span>, unit=<span class="hljs-string">&quot;&quot;</span>) == <span class="hljs-string">&quot;4.1 k&quot;</span>
+   formatEng(<span class="hljs-number">4100</span>) == <span class="hljs-string">&quot;4.1e3&quot;</span>
+   formatEng(<span class="hljs-number">4100</span>, unit=<span class="hljs-string">&quot;V&quot;</span>) == <span class="hljs-string">&quot;4.1e3 V&quot;</span>
+   formatEng(<span class="hljs-number">4100</span>, unit=<span class="hljs-string">&quot;&quot;</span>, useUnitSpace=<span class="hljs-literal">true</span>) == <span class="hljs-string">&quot;4.1e3 &quot;</span> <span class="hljs-comment"># Space with useUnitSpace=true</span></code></pre>
+
+<code>decimalSep</code> is used as the decimal separator.
+
+See also:
+* <code>strformat module&lt;strformat.html&gt;</code>_ for string interpolation and formatting</div>
+      </div><div class="docs-entry" id="s-c16e9f8f6b04">
+        <div><a href="#s-c16e9f8f6b04">addf</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2832">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> addf(s: <span class="hljs-keyword">var</span> <span class="hljs-type">string</span>, formatstr: <span class="hljs-type">string</span>, a: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]) <span class="hljs-meta">{.rtl, extern: &quot;nsuAddf&quot;.}</span></code></pre>
+        <div class="docs-description">The same as <code>add(s, formatstr % a)</code>, but more efficient.</div>
+      </div><div class="docs-entry" id="s-08aeff5bea55">
+        <div><a href="#s-08aeff5bea55">%</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2895">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> `%`(formatstr: <span class="hljs-type">string</span>, a: openArray[<span class="hljs-type">string</span>]): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuFormatOpenArray&quot;.}</span></code></pre>
+        <div class="docs-description">Interpolates a format string with the values from <code>a</code>.
+
+The <code>substitution</code>:idx: operator performs string substitutions in
+<code>formatstr</code> and returns a modified <code>formatstr</code>. This is often called
+<code><span class="hljs-type">string</span> interpolation</code>:idx:.
+
+This is best explained by an example:
+
+<pre><code>  <span class="hljs-string">&quot;$1 eats $2.&quot;</span> % [<span class="hljs-string">&quot;The cat&quot;</span>, <span class="hljs-string">&quot;fish&quot;</span>]</code></pre>
+
+Results in:
+
+<pre><code>  <span class="hljs-string">&quot;The cat eats fish.&quot;</span></code></pre>
+
+The substitution variables (the thing after the <code>$</code>) are enumerated
+from 1 to <code>a.len</code>.
+To produce a verbatim <code>$</code>, use <code>$$</code>.
+The notation <code>$<span class="hljs-comment">#</span></code> can be used to refer to the next substitution
+variable:
+
+<pre><code>  <span class="hljs-string">&quot;$# eats $#.&quot;</span> % [<span class="hljs-string">&quot;The cat&quot;</span>, <span class="hljs-string">&quot;fish&quot;</span>]</code></pre>
+
+Substitution variables can also be words (that is
+<code>[A-<span class="hljs-type">Za</span>-z_]+[A-<span class="hljs-type">Za</span>-z0-<span class="hljs-number">9_</span>]*</code>) in which case the arguments in <code>a</code> with even
+indices are keys and with odd indices are the corresponding values.
+An example:
+
+<pre><code>  <span class="hljs-string">&quot;$animal eats $food.&quot;</span> % [<span class="hljs-string">&quot;animal&quot;</span>, <span class="hljs-string">&quot;The cat&quot;</span>, <span class="hljs-string">&quot;food&quot;</span>, <span class="hljs-string">&quot;fish&quot;</span>]</code></pre>
+
+Results in:
+
+<pre><code>  <span class="hljs-string">&quot;The cat eats fish.&quot;</span></code></pre>
+
+The variables are compared with <code>cmpIgnoreStyle</code>. <code><span class="hljs-type">ValueError</span></code> is
+raised if an ill-formed format string has been passed to the <code>%</code> operator.
+
+See also:
+* <code>strformat module&lt;strformat.html&gt;</code>_ for string interpolation and formatting</div>
+      </div><div class="docs-entry" id="s-5ebd1f115f17">
+        <div><a href="#s-5ebd1f115f17">%</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2948">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> `%`(formatstr, a: <span class="hljs-type">string</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuFormatSingleElem&quot;.}</span></code></pre>
+        <div class="docs-description">This is the same as <code>formatstr % [a]</code> (see
+<code>% <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#%25,string,openArray[string]&gt;</span></code>_).</div>
+      </div><div class="docs-entry" id="s-71d7d7c5024c">
+        <div><a href="#s-71d7d7c5024c">format</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2955">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> format(formatstr: <span class="hljs-type">string</span>, a: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuFormatVarargs&quot;.}</span></code></pre>
+        <div class="docs-description">This is the same as <code>formatstr % a</code> (see
+<code>% <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#%25,string,openArray[string]&gt;</span></code>_) except that it supports
+auto stringification.
+
+See also:
+* <code>strformat module&lt;strformat.html&gt;</code>_ for string interpolation and formatting</div>
+      </div><div class="docs-entry" id="s-259adf64f936">
+        <div><a href="#s-259adf64f936">strip</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2967">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> strip(s: <span class="hljs-type">string</span>, leading = <span class="hljs-literal">true</span>, trailing = <span class="hljs-literal">true</span>, chars: <span class="hljs-type">set</span>[<span class="hljs-type">char</span>] = <span class="hljs-type">Whitespace</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuStrip&quot;.}</span></code></pre>
+        <div class="docs-description">Strips leading or trailing <code>chars</code> (default: whitespace characters)
+from <code>s</code> and returns the resulting string.
+
+If <code>leading</code> is true (default), leading <code>chars</code> are stripped.
+If <code>trailing</code> is true (default), trailing <code>chars</code> are stripped.
+If both are false, the string is returned unchanged.
+
+See also:
+* <code>strip <span class="hljs-keyword">proc</span>&lt;strbasics.html<span class="hljs-comment">#strip,string,set[char]&gt;</span></code>_ Inplace version.
+* <code>stripLineEnd <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#stripLineEnd,string&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-e59afccee979">
+        <div><a href="#s-e59afccee979">stripLineEnd</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L3003">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> stripLineEnd(s: <span class="hljs-keyword">var</span> <span class="hljs-type">string</span>)</code></pre>
+        <div class="docs-description">Strips one of these suffixes from <code>s</code> in-place:
+<code>\r, \n, \r\n, \f, \v</code> (at most once instance).
+For example, can be useful in conjunction with <code>osproc.execCmdEx</code>.
+aka: <code>chomp</code>:idx:</div>
+      </div><div class="docs-entry" id="s-8637cc59cada">
+        <div><a href="#s-8637cc59cada">isEmptyOrWhitespace</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L3065">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> isEmptyOrWhitespace(s: <span class="hljs-type">string</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.rtl, extern: &quot;nsuIsEmptyOrWhitespace&quot;.}</span></code></pre>
+        <div class="docs-description">Checks if <code>s</code> is empty or consists entirely of whitespace characters.</div>
+      </div></section><section id="kind-iterator"><h2>Iterators <small>9</small></h2>
+      <div class="docs-entry" id="s-a0985101c671">
+        <div><a href="#s-a0985101c671">split</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L421">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> split(s: <span class="hljs-type">string</span>, sep: <span class="hljs-type">char</span>, maxsplit: <span class="hljs-type">int</span> = -<span class="hljs-number">1</span>): <span class="hljs-type">string</span></code></pre>
+        <div class="docs-description">Splits the string <code>s</code> into substrings using a single separator.
+
+Substrings are separated by the character <code>sep</code>.
+The code:
+<pre><code>  <span class="hljs-keyword">for</span> word <span class="hljs-keyword">in</span> split(<span class="hljs-string">&quot;;;this;is;an;;example;;;&quot;</span>, &#x27;;&#x27;):
+    writeLine(<span class="hljs-built_in">stdout</span>, word)</code></pre>
+Results in:
+<pre><code>  <span class="hljs-string">&quot;&quot;</span>
+  <span class="hljs-string">&quot;&quot;</span>
+  <span class="hljs-string">&quot;this&quot;</span>
+  <span class="hljs-string">&quot;is&quot;</span>
+  <span class="hljs-string">&quot;an&quot;</span>
+  <span class="hljs-string">&quot;&quot;</span>
+  <span class="hljs-string">&quot;example&quot;</span>
+  <span class="hljs-string">&quot;&quot;</span>
+  <span class="hljs-string">&quot;&quot;</span>
+  <span class="hljs-string">&quot;&quot;</span></code></pre>
+
+See also:
+* <code>rsplit <span class="hljs-keyword">iterator</span>&lt;<span class="hljs-comment">#rsplit.i,string,char,int&gt;</span></code>_
+* <code>splitLines <span class="hljs-keyword">iterator</span>&lt;<span class="hljs-comment">#splitLines.i,string&gt;</span></code>_
+* <code>splitWhitespace <span class="hljs-keyword">iterator</span>&lt;<span class="hljs-comment">#splitWhitespace.i,string,int&gt;</span></code>_
+* <code>split <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#split,string,char,int&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-7bc18c2ccfb6">
+        <div><a href="#s-7bc18c2ccfb6">split</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L451">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> split(s: <span class="hljs-type">string</span>, seps: <span class="hljs-type">set</span>[<span class="hljs-type">char</span>] = <span class="hljs-type">Whitespace</span>, maxsplit: <span class="hljs-type">int</span> = -<span class="hljs-number">1</span>): <span class="hljs-type">string</span></code></pre>
+        <div class="docs-description">Splits the string <code>s</code> into substrings using a group of separators.
+
+Substrings are separated by a substring containing only <code>seps</code>.
+
+<pre><code>  <span class="hljs-keyword">for</span> word <span class="hljs-keyword">in</span> split(<span class="hljs-string">&quot;this\lis an\texample&quot;</span>):
+    writeLine(<span class="hljs-built_in">stdout</span>, word)</code></pre>
+
+...generates this output:
+
+<pre><code>  <span class="hljs-string">&quot;this&quot;</span>
+  <span class="hljs-string">&quot;is&quot;</span>
+  <span class="hljs-string">&quot;an&quot;</span>
+  <span class="hljs-string">&quot;example&quot;</span></code></pre>
+
+And the following code:
+
+<pre><code>  <span class="hljs-keyword">for</span> word <span class="hljs-keyword">in</span> split(<span class="hljs-string">&quot;this:is;an$example&quot;</span>, {&#x27;;&#x27;, &#x27;:&#x27;, &#x27;$&#x27;}):
+    writeLine(<span class="hljs-built_in">stdout</span>, word)</code></pre>
+
+...produces the same output as the first example. The code:
+
+<pre><code>  <span class="hljs-keyword">let</span> date = <span class="hljs-string">&quot;2012-11-20T22:08:08.398990&quot;</span>
+  <span class="hljs-keyword">let</span> separators = {&#x27; &#x27;, &#x27;-&#x27;, &#x27;:&#x27;, &#x27;T&#x27;}
+  <span class="hljs-keyword">for</span> number <span class="hljs-keyword">in</span> split(date, separators):
+    writeLine(<span class="hljs-built_in">stdout</span>, number)</code></pre>
+
+...results in:
+
+<pre><code>  <span class="hljs-string">&quot;2012&quot;</span>
+  <span class="hljs-string">&quot;11&quot;</span>
+  <span class="hljs-string">&quot;20&quot;</span>
+  <span class="hljs-string">&quot;22&quot;</span>
+  <span class="hljs-string">&quot;08&quot;</span>
+  <span class="hljs-string">&quot;08.398990&quot;</span></code></pre>
+
+ .. note:: Empty separator set results in returning an original string,
+  following the interpretation &quot;split by no element&quot;.
+
+See also:
+* <code>rsplit <span class="hljs-keyword">iterator</span>&lt;<span class="hljs-comment">#rsplit.i,string,set[char],int&gt;</span></code>_
+* <code>splitLines <span class="hljs-keyword">iterator</span>&lt;<span class="hljs-comment">#splitLines.i,string&gt;</span></code>_
+* <code>splitWhitespace <span class="hljs-keyword">iterator</span>&lt;<span class="hljs-comment">#splitWhitespace.i,string,int&gt;</span></code>_
+* <code>split <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#split,string,set[char],int&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-8233ac693b37">
+        <div><a href="#s-8233ac693b37">split</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L508">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> split(s: <span class="hljs-type">string</span>, sep: <span class="hljs-type">string</span>, maxsplit: <span class="hljs-type">int</span> = -<span class="hljs-number">1</span>): <span class="hljs-type">string</span></code></pre>
+        <div class="docs-description">Splits the string <code>s</code> into substrings using a string separator.
+
+Substrings are separated by the string <code>sep</code>.
+The code:
+
+<pre><code>  <span class="hljs-keyword">for</span> word <span class="hljs-keyword">in</span> split(<span class="hljs-string">&quot;thisDATAisDATAcorrupted&quot;</span>, <span class="hljs-string">&quot;DATA&quot;</span>):
+    writeLine(<span class="hljs-built_in">stdout</span>, word)</code></pre>
+
+Results in:
+
+<pre><code>  <span class="hljs-string">&quot;this&quot;</span>
+  <span class="hljs-string">&quot;is&quot;</span>
+  <span class="hljs-string">&quot;corrupted&quot;</span></code></pre>
+
+ .. note:: Empty separator string results in returning an original string,
+  following the interpretation &quot;split by no element&quot;.
+
+See also:
+* <code>rsplit <span class="hljs-keyword">iterator</span>&lt;<span class="hljs-comment">#rsplit.i,string,string,int,bool&gt;</span></code>_
+* <code>splitLines <span class="hljs-keyword">iterator</span>&lt;<span class="hljs-comment">#splitLines.i,string&gt;</span></code>_
+* <code>splitWhitespace <span class="hljs-keyword">iterator</span>&lt;<span class="hljs-comment">#splitWhitespace.i,string,int&gt;</span></code>_
+* <code>split <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#split,string,string,int&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-098ed0e382f2">
+        <div><a href="#s-098ed0e382f2">rsplit</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L564">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> rsplit(s: <span class="hljs-type">string</span>, sep: <span class="hljs-type">char</span>, maxsplit: <span class="hljs-type">int</span> = -<span class="hljs-number">1</span>): <span class="hljs-type">string</span></code></pre>
+        <div class="docs-description">Splits the string <code>s</code> into substrings from the right using a
+string separator. Works exactly the same as `split iterator
+&lt;#split.i,string,char,int&gt;`_ except in **reverse** order.
+
+<pre><code>  <span class="hljs-keyword">for</span> piece <span class="hljs-keyword">in</span> <span class="hljs-string">&quot;foo:bar&quot;</span>.rsplit(&#x27;:&#x27;):
+    echo piece</code></pre>
+
+Results in:
+
+<pre><code>  <span class="hljs-string">&quot;bar&quot;</span>
+  <span class="hljs-string">&quot;foo&quot;</span></code></pre>
+
+Substrings are separated from the right by the char <code>sep</code>.
+
+See also:
+* <code>split <span class="hljs-keyword">iterator</span>&lt;<span class="hljs-comment">#split.i,string,char,int&gt;</span></code>_
+* <code>splitLines <span class="hljs-keyword">iterator</span>&lt;<span class="hljs-comment">#splitLines.i,string&gt;</span></code>_
+* <code>splitWhitespace <span class="hljs-keyword">iterator</span>&lt;<span class="hljs-comment">#splitWhitespace.i,string,int&gt;</span></code>_
+* <code>rsplit <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#rsplit,string,char,int&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-8e29c93dd3e4">
+        <div><a href="#s-8e29c93dd3e4">rsplit</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L591">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> rsplit(s: <span class="hljs-type">string</span>, seps: <span class="hljs-type">set</span>[<span class="hljs-type">char</span>] = <span class="hljs-type">Whitespace</span>, maxsplit: <span class="hljs-type">int</span> = -<span class="hljs-number">1</span>): <span class="hljs-type">string</span></code></pre>
+        <div class="docs-description">Splits the string <code>s</code> into substrings from the right using a
+string separator. Works exactly the same as `split iterator
+&lt;#split.i,string,char,int&gt;`_ except in **reverse** order.
+
+<pre><code>  <span class="hljs-keyword">for</span> piece <span class="hljs-keyword">in</span> <span class="hljs-string">&quot;foo bar&quot;</span>.rsplit(<span class="hljs-type">WhiteSpace</span>):
+    echo piece</code></pre>
+
+Results in:
+
+<pre><code>  <span class="hljs-string">&quot;bar&quot;</span>
+  <span class="hljs-string">&quot;foo&quot;</span></code></pre>
+
+Substrings are separated from the right by the set of chars <code>seps</code>
+
+ .. note:: Empty separator set results in returning an original string,
+  following the interpretation &quot;split by no element&quot;.
+
+See also:
+* <code>split <span class="hljs-keyword">iterator</span>&lt;<span class="hljs-comment">#split.i,string,set[char],int&gt;</span></code>_
+* <code>splitLines <span class="hljs-keyword">iterator</span>&lt;<span class="hljs-comment">#splitLines.i,string&gt;</span></code>_
+* <code>splitWhitespace <span class="hljs-keyword">iterator</span>&lt;<span class="hljs-comment">#splitWhitespace.i,string,int&gt;</span></code>_
+* <code>rsplit <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#rsplit,string,set[char],int&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-75d7820d7939">
+        <div><a href="#s-75d7820d7939">rsplit</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L621">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> rsplit(s: <span class="hljs-type">string</span>, sep: <span class="hljs-type">string</span>, maxsplit: <span class="hljs-type">int</span> = -<span class="hljs-number">1</span>, keepSeparators: <span class="hljs-type">bool</span> = <span class="hljs-literal">false</span>): <span class="hljs-type">string</span></code></pre>
+        <div class="docs-description">Splits the string <code>s</code> into substrings from the right using a
+string separator. Works exactly the same as `split iterator
+&lt;#split.i,string,string,int&gt;`_ except in **reverse** order.
+
+<pre><code>  <span class="hljs-keyword">for</span> piece <span class="hljs-keyword">in</span> <span class="hljs-string">&quot;foothebar&quot;</span>.rsplit(<span class="hljs-string">&quot;the&quot;</span>):
+    echo piece</code></pre>
+
+Results in:
+
+<pre><code>  <span class="hljs-string">&quot;bar&quot;</span>
+  <span class="hljs-string">&quot;foo&quot;</span></code></pre>
+
+Substrings are separated from the right by the string <code>sep</code>
+
+ .. note:: Empty separator string results in returning an original string,
+  following the interpretation &quot;split by no element&quot;.
+
+See also:
+* <code>split <span class="hljs-keyword">iterator</span>&lt;<span class="hljs-comment">#split.i,string,string,int&gt;</span></code>_
+* <code>splitLines <span class="hljs-keyword">iterator</span>&lt;<span class="hljs-comment">#splitLines.i,string&gt;</span></code>_
+* <code>splitWhitespace <span class="hljs-keyword">iterator</span>&lt;<span class="hljs-comment">#splitWhitespace.i,string,int&gt;</span></code>_
+* <code>rsplit <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#rsplit,string,string,int&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-97bdbfdaf63d">
+        <div><a href="#s-97bdbfdaf63d">splitLines</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L653">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> splitLines(s: <span class="hljs-type">string</span>, keepEol = <span class="hljs-literal">false</span>): <span class="hljs-type">string</span></code></pre>
+        <div class="docs-description">Splits the string <code>s</code> into its containing lines.
+
+Every <code>character literal &lt;manual.html<span class="hljs-comment">#lexical-analysis-character-literals&gt;</span></code>_
+newline combination (CR, LF, CR-LF) is supported. The result strings
+contain no trailing end of line characters unless the parameter <code>keepEol</code>
+is set to <code><span class="hljs-literal">true</span></code>.
+
+Example:
+
+<pre><code>  <span class="hljs-keyword">for</span> line <span class="hljs-keyword">in</span> splitLines(<span class="hljs-string">&quot;\nthis\nis\nan\n\nexample\n&quot;</span>):
+    writeLine(<span class="hljs-built_in">stdout</span>, line)</code></pre>
+
+Results in:
+
+<pre><code>  <span class="hljs-string">&quot;&quot;</span>
+  <span class="hljs-string">&quot;this&quot;</span>
+  <span class="hljs-string">&quot;is&quot;</span>
+  <span class="hljs-string">&quot;an&quot;</span>
+  <span class="hljs-string">&quot;&quot;</span>
+  <span class="hljs-string">&quot;example&quot;</span>
+  <span class="hljs-string">&quot;&quot;</span></code></pre>
+
+See also:
+* <code>splitWhitespace <span class="hljs-keyword">iterator</span>&lt;<span class="hljs-comment">#splitWhitespace.i,string,int&gt;</span></code>_
+* <code>splitLines <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#splitLines,string&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-f20f4ad26a36">
+        <div><a href="#s-f20f4ad26a36">splitWhitespace</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L704">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> splitWhitespace(s: <span class="hljs-type">string</span>, maxsplit: <span class="hljs-type">int</span> = -<span class="hljs-number">1</span>): <span class="hljs-type">string</span></code></pre>
+        <div class="docs-description">Splits the string <code>s</code> at whitespace stripping leading and trailing
+whitespace if necessary. If <code>maxsplit</code> is specified and is positive,
+no more than <code>maxsplit</code> splits is made.
+
+The following code:
+
+<pre><code>  <span class="hljs-keyword">let</span> s = <span class="hljs-string">&quot;  foo \t bar  baz  &quot;</span>
+  <span class="hljs-keyword">for</span> ms <span class="hljs-keyword">in</span> [-<span class="hljs-number">1</span>, <span class="hljs-number">1</span>, <span class="hljs-number">2</span>, <span class="hljs-number">3</span>]:
+    echo <span class="hljs-string">&quot;------ maxsplit = &quot;</span>, ms, <span class="hljs-string">&quot;:&quot;</span>
+    <span class="hljs-keyword">for</span> item <span class="hljs-keyword">in</span> s.splitWhitespace(maxsplit=ms):
+      echo &#x27;<span class="hljs-string">&quot;&#x27;, item, &#x27;&quot;</span>&#x27;</code></pre>
+
+...results in:
+
+<pre><code>  ------ maxsplit = -<span class="hljs-number">1</span>:
+  <span class="hljs-string">&quot;foo&quot;</span>
+  <span class="hljs-string">&quot;bar&quot;</span>
+  <span class="hljs-string">&quot;baz&quot;</span>
+  ------ maxsplit = <span class="hljs-number">1</span>:
+  <span class="hljs-string">&quot;foo&quot;</span>
+  <span class="hljs-string">&quot;bar  baz  &quot;</span>
+  ------ maxsplit = <span class="hljs-number">2</span>:
+  <span class="hljs-string">&quot;foo&quot;</span>
+  <span class="hljs-string">&quot;bar&quot;</span>
+  <span class="hljs-string">&quot;baz  &quot;</span>
+  ------ maxsplit = <span class="hljs-number">3</span>:
+  <span class="hljs-string">&quot;foo&quot;</span>
+  <span class="hljs-string">&quot;bar&quot;</span>
+  <span class="hljs-string">&quot;baz&quot;</span></code></pre>
+
+See also:
+* <code>splitLines <span class="hljs-keyword">iterator</span>&lt;<span class="hljs-comment">#splitLines.i,string&gt;</span></code>_
+* <code>splitWhitespace <span class="hljs-keyword">func</span>&lt;<span class="hljs-comment">#splitWhitespace,string,int&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-d19a4d97c16d">
+        <div><a href="#s-d19a4d97c16d">tokenize</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L3029">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> tokenize(s: <span class="hljs-type">string</span>, seps: <span class="hljs-type">set</span>[<span class="hljs-type">char</span>] = <span class="hljs-type">Whitespace</span>): <span class="hljs-keyword">tuple</span>[</code></pre>
+        
+      </div></section><section id="kind-proc"><h2>Procedures <small>1</small></h2>
+      <div class="docs-entry" id="s-5bac6fbc7519">
+        <div><a href="#s-5bac6fbc7519">join</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1881">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> join[T: <span class="hljs-keyword">not</span> <span class="hljs-type">string</span>](a: openArray[T], sep: <span class="hljs-type">string</span> = <span class="hljs-string">&quot;&quot;</span>): <span class="hljs-type">string</span></code></pre>
+        <div class="docs-description">Converts all elements in the container <code>a</code> to strings using <code>$</code>,
+and concatenates them with <code>sep</code>.</div>
+      </div></section><section id="kind-type"><h2>Types <small>3</small></h2>
+      <div class="docs-entry" id="s-fa9f5a587e24">
+        <div><a href="#s-fa9f5a587e24">SkipTable</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L1894">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">SkipTable</span> = <span class="hljs-type">array</span>[<span class="hljs-type">char</span>, <span class="hljs-type">int</span>]</code></pre>
+        <div class="docs-description">Character table for efficient substring search.</div>
+      </div><div class="docs-entry" id="s-da8235e24a56">
+        <div><a href="#s-da8235e24a56">FloatFormatMode</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2497">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">FloatFormatMode</span> = <span class="hljs-keyword">enum</span></code></pre>
+        <div class="docs-description">The different modes of floating point formatting.</div>
+      </div><div class="docs-entry" id="s-4245fbfb83a2">
+        <div><a href="#s-4245fbfb83a2">BinaryPrefixMode</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/strutils.nim#L2621">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">BinaryPrefixMode</span> = <span class="hljs-keyword">enum</span></code></pre>
+        <div class="docs-description">The different names for binary prefixes.</div>
+      </div></section>
+    </article></div></div>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

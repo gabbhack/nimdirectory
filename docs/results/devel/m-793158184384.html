@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>results · results devel · Nim Directory</title>
+  <meta name="description" content="results in results devel. 96 API symbols, signatures and source links.">
+  <link rel="canonical" href="https://nimble.eu.org/docs/results/devel/m-793158184384.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="results · results devel · Nim Directory">
+  <meta property="og:description" content="results in results devel. 96 API symbols, signatures and source links.">
+  <meta property="og:url" content="https://nimble.eu.org/docs/results/devel/m-793158184384.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="results · results devel · Nim Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="results · results devel · Nim Directory">
+  <meta name="twitter:description" content="results in results devel. 96 API symbols, signatures and source links.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta name="twitter:image:alt" content="results · results devel · Nim Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
+    <div class="docs">
+    <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/results/devel/">results devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong><a href="/docs/results/0.5.1/m-793158184384.html">0.5.1</a><a href="/docs/results/0.5.0/m-793158184384.html">0.5.0</a></nav>
+      <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>4</small></li><li><a href="#kind-const">Constants</a><small>3</small></li><li><a href="#kind-template">Templates</a><small>42</small></li><li><a href="#kind-proc">Procedures</a><small>41</small></li><li><a href="#kind-iterator">Iterators</a><small>6</small></li></ul></nav>
+      <details><summary>All modules · 1</summary><ul class="docs-list"><li><a href="/docs/results/devel/m-793158184384.html">results</a></li></ul></details>
+    </aside>
+    <article><h1>results</h1><p>Compiler documentation · <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim">View source ↗</a></p>
+    
+    
+    <section id="kind-type"><h2>Types <small>4</small></h2>
+      <div class="docs-entry" id="s-d4050b5ea4ce">
+        <div><a href="#s-d4050b5ea4ce">ResultError</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L8">Source ↗</a></div>
+        <pre><code><span class="hljs-type">ResultError</span>[E] = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">ValueError</span>
+  error*: E</code></pre>
+        <div class="docs-description">Error raised when using <code>tryValue</code> value of result when error is set See also Exception bridge mode</div>
+      </div><div class="docs-entry" id="s-200d6fa8ee0b">
+        <div><a href="#s-200d6fa8ee0b">ResultDefect</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L13">Source ↗</a></div>
+        <pre><code><span class="hljs-type">ResultDefect</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">Defect</span></code></pre>
+        <div class="docs-description">Defect raised when accessing value when error is set and vice versa See also Exception bridge mode</div>
+      </div><div class="docs-entry" id="s-e2ffc0f647aa">
+        <div><a href="#s-e2ffc0f647aa">Result</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L17">Source ↗</a></div>
+        <pre><code><span class="hljs-type">Result</span>[T; E] = <span class="hljs-keyword">object</span>
+  <span class="hljs-keyword">when</span> T <span class="hljs-keyword">is</span> <span class="hljs-type">void</span>:
+    <span class="hljs-keyword">when</span> E <span class="hljs-keyword">is</span> <span class="hljs-type">void</span>:
+      oResultPrivate*: <span class="hljs-type">bool</span>
+    <span class="hljs-keyword">else</span>:
+      <span class="hljs-keyword">case</span> oResultPrivate*: <span class="hljs-type">bool</span>
+      <span class="hljs-keyword">of</span> <span class="hljs-literal">false</span>:
+        eResultPrivate*: E
+      <span class="hljs-keyword">of</span> <span class="hljs-literal">true</span>:
+        <span class="hljs-keyword">nil</span>
+  <span class="hljs-keyword">else</span>:
+    <span class="hljs-keyword">when</span> E <span class="hljs-keyword">is</span> <span class="hljs-type">void</span>:
+      <span class="hljs-keyword">case</span> oResultPrivate*: <span class="hljs-type">bool</span>
+      <span class="hljs-keyword">of</span> <span class="hljs-literal">false</span>:
+        <span class="hljs-keyword">nil</span>
+      <span class="hljs-keyword">of</span> <span class="hljs-literal">true</span>:
+        vResultPrivate*: T
+    <span class="hljs-keyword">else</span>:
+      <span class="hljs-keyword">case</span> oResultPrivate*: <span class="hljs-type">bool</span>
+      <span class="hljs-keyword">of</span> <span class="hljs-literal">false</span>:
+        eResultPrivate*: E
+      <span class="hljs-keyword">of</span> <span class="hljs-literal">true</span>:
+        vResultPrivate*: T</code></pre>
+        <div class="docs-description">Result type that can hold either a value or an error, but not both
+Example
+<pre><code><span class="hljs-keyword">import</span> results
+
+<span class="hljs-comment"># Re-export `results` so that API is always available to users of your module!</span>
+<span class="hljs-keyword">export</span> results
+
+<span class="hljs-comment"># It&#x27;s convenient to create an alias - most likely, you&#x27;ll do just fine</span>
+<span class="hljs-comment"># with strings or cstrings as error for a start</span>
+
+<span class="hljs-keyword">type</span> R = <span class="hljs-type">Result</span>[<span class="hljs-type">int</span>, <span class="hljs-type">string</span>]
+
+<span class="hljs-comment"># Once you have a type, use `ok` and `err`:</span>
+
+<span class="hljs-keyword">func</span> works(): R =
+  <span class="hljs-comment"># ok says it went... ok!</span>
+  R.ok <span class="hljs-number">42</span>
+<span class="hljs-keyword">func</span> fails(): R =
+  <span class="hljs-comment"># or type it like this, to not repeat the type:</span>
+  <span class="hljs-built_in">result</span>.err <span class="hljs-string">&quot;bad luck&quot;</span>
+
+<span class="hljs-keyword">func</span> alsoWorks(): R =
+  <span class="hljs-comment"># or just use the shortcut - auto-deduced from the return type!</span>
+  ok(<span class="hljs-number">24</span>)
+
+<span class="hljs-keyword">if</span> (<span class="hljs-keyword">let</span> w = works(); w.isOk):
+  echo w[], <span class="hljs-string">&quot; or use value: &quot;</span>, w.value
+
+<span class="hljs-comment"># In case you think your callers want to differentiate between errors:</span>
+<span class="hljs-keyword">type</span>
+  <span class="hljs-type">Error</span> = <span class="hljs-keyword">enum</span>
+    a, b, c
+  <span class="hljs-keyword">type</span> <span class="hljs-type">RE</span>[T] = <span class="hljs-type">Result</span>[T, <span class="hljs-type">Error</span>]
+
+<span class="hljs-comment"># You can use the question mark operator to pass errors up the call stack</span>
+<span class="hljs-keyword">func</span> f(): R =
+  <span class="hljs-keyword">let</span> x = ?works() - ?fails()
+  assert <span class="hljs-literal">false</span>, <span class="hljs-string">&quot;will never reach&quot;</span>
+
+<span class="hljs-comment"># If you provide this exception converter, this exception will be raised on</span>
+<span class="hljs-comment"># `tryValue`:</span>
+<span class="hljs-keyword">func</span> toException(v: <span class="hljs-type">Error</span>): <span class="hljs-keyword">ref</span> <span class="hljs-type">CatchableError</span> = (<span class="hljs-keyword">ref</span> <span class="hljs-type">CatchableError</span>)(msg: $v)
+<span class="hljs-keyword">try</span>:
+  <span class="hljs-type">RE</span>[<span class="hljs-type">int</span>].err(a).tryValue()
+<span class="hljs-keyword">except</span> <span class="hljs-type">CatchableError</span>:
+  echo <span class="hljs-string">&quot;in here!&quot;</span>
+
+<span class="hljs-comment"># You can use `Opt[T]` as a replacement for `Option` = `Opt` is an alias for</span>
+<span class="hljs-comment"># `Result[T, void]`, meaning you can use the full `Result` API on it:</span>
+<span class="hljs-keyword">let</span> x = <span class="hljs-type">Opt</span>[<span class="hljs-type">int</span>].ok(<span class="hljs-number">42</span>)
+echo x.get()
+
+<span class="hljs-comment"># ... or `Result[void, E]` as a replacement for `bool`, providing extra error</span>
+<span class="hljs-comment"># information!</span>
+<span class="hljs-keyword">let</span> y = <span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, <span class="hljs-type">string</span>].err(<span class="hljs-string">&quot;computation failed&quot;</span>)
+echo y.</code></pre></div>
+      </div><div class="docs-entry" id="s-5b09da68a9f1">
+        <div><a href="#s-5b09da68a9f1">Opt</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L341">Source ↗</a></div>
+        <pre><code><span class="hljs-type">Opt</span>[T] = <span class="hljs-type">Result</span>[T, <span class="hljs-type">void</span>]</code></pre>
+        
+      </div></section><section id="kind-const"><h2>Constants <small>3</small></h2>
+      <div class="docs-entry" id="s-ead49945d77f">
+        <div><a href="#s-ead49945d77f">resultsGenericsOpenSym</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L344">Source ↗</a></div>
+        <pre><code>resultsGenericsOpenSym <span class="hljs-meta">{.booldefine.}</span> = <span class="hljs-literal">true</span></code></pre>
+        <div class="docs-description">Enable the experimental <code>genericsOpenSym</code> feature or a workaround for the template injection problem in the issue linked below where scoped symbol resolution works differently for expanded bodies in templates depending on whether we&#39;re in a generic context or not.
+The issue leads to surprising errors where symbols from outer scopes get bound instead of the symbol created in the template scope which should be seen as a better candidate, breaking access to <code>error</code> in <code>valueOr</code> and friends.
+In Nim versions that do not support <code>genericsOpenSym</code>, a macro is used instead to reassign symbol matches which may or may not work depending on the complexity of the code.
+Nim 2.0.8 was released with an incomplete fix but already declares <code>nimHasGenericsOpenSym</code>.</div>
+      </div><div class="docs-entry" id="s-10fb6aa01bb0">
+        <div><a href="#s-10fb6aa01bb0">resultsGenericsOpenSymWorkaround</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L373">Source ↗</a></div>
+        <pre><code>resultsGenericsOpenSymWorkaround <span class="hljs-meta">{.booldefine.}</span> = <span class="hljs-literal">false</span></code></pre>
+        <div class="docs-description">Prefer macro workaround to solve genericsOpenSym issue</div>
+      </div><div class="docs-entry" id="s-7fcbc23d4194">
+        <div><a href="#s-7fcbc23d4194">resultsGenericsOpenSymWorkaroundHint</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L378">Source ↗</a></div>
+        <pre><code>resultsGenericsOpenSymWorkaroundHint <span class="hljs-meta">{.booldefine.}</span> = <span class="hljs-literal">true</span></code></pre>
+        
+      </div></section><section id="kind-template"><h2>Templates <small>42</small></h2>
+      <div class="docs-entry" id="s-ac30e1c09e1b">
+        <div><a href="#s-ac30e1c09e1b">ok</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L448">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> ok[T: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; E](R: <span class="hljs-keyword">type</span> <span class="hljs-type">Result</span>[T, E]; x: typed): R:<span class="hljs-keyword">type</span></code></pre>
+        <div class="docs-description">Initialize a result with a success and value Example: <code><span class="hljs-type">Result</span>[<span class="hljs-type">int</span>, <span class="hljs-type">string</span>].ok(<span class="hljs-number">42</span>)</code></div>
+      </div><div class="docs-entry" id="s-661390c0e686">
+        <div><a href="#s-661390c0e686">ok</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L453">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> ok[E](R: <span class="hljs-keyword">type</span> <span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, E]): R:<span class="hljs-keyword">type</span></code></pre>
+        <div class="docs-description">Initialize a result with a success and value Example: <code><span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, <span class="hljs-type">string</span>].ok()</code></div>
+      </div><div class="docs-entry" id="s-9c3920727129">
+        <div><a href="#s-9c3920727129">ok</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L458">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> ok[T: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; E](self: <span class="hljs-keyword">var</span> <span class="hljs-type">Result</span>[T, E]; x: typed)</code></pre>
+        <div class="docs-description">Set the result to success and update value Example: <code><span class="hljs-built_in">result</span>.ok(<span class="hljs-number">42</span>)</code></div>
+      </div><div class="docs-entry" id="s-5f1b6c95f695">
+        <div><a href="#s-5f1b6c95f695">ok</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L463">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> ok[E](self: <span class="hljs-keyword">var</span> <span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, E])</code></pre>
+        <div class="docs-description">Set the result to success and update value Example: <code><span class="hljs-built_in">result</span>.ok()</code></div>
+      </div><div class="docs-entry" id="s-73c8adb18123">
+        <div><a href="#s-73c8adb18123">err</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L468">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> err[T; E: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>](R: <span class="hljs-keyword">type</span> <span class="hljs-type">Result</span>[T, E]; x: typed): R:<span class="hljs-keyword">type</span></code></pre>
+        <div class="docs-description">Initialize the result to an error Example: <code><span class="hljs-type">Result</span>[<span class="hljs-type">int</span>, <span class="hljs-type">string</span>].err(<span class="hljs-string">&quot;uh-oh&quot;</span>)</code></div>
+      </div><div class="docs-entry" id="s-2cecaa67e0c6">
+        <div><a href="#s-2cecaa67e0c6">err</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L473">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> err[T](R: <span class="hljs-keyword">type</span> <span class="hljs-type">Result</span>[T, <span class="hljs-type">cstring</span>]; x: <span class="hljs-type">string</span>): R:<span class="hljs-keyword">type</span></code></pre>
+        <div class="docs-description">Initialize the result to an error Example: <code><span class="hljs-type">Result</span>[<span class="hljs-type">int</span>, <span class="hljs-type">string</span>].err(<span class="hljs-string">&quot;uh-oh&quot;</span>)</code></div>
+      </div><div class="docs-entry" id="s-aa8a7ebb8220">
+        <div><a href="#s-aa8a7ebb8220">err</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L479">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> err[T](R: <span class="hljs-keyword">type</span> <span class="hljs-type">Result</span>[T, <span class="hljs-type">void</span>]): R:<span class="hljs-keyword">type</span></code></pre>
+        <div class="docs-description">Initialize the result to an error Example: <code><span class="hljs-type">Result</span>[<span class="hljs-type">int</span>, <span class="hljs-type">void</span>].err()</code></div>
+      </div><div class="docs-entry" id="s-c01134f81c31">
+        <div><a href="#s-c01134f81c31">err</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L484">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> err[T; E: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>](self: <span class="hljs-keyword">var</span> <span class="hljs-type">Result</span>[T, E]; x: typed)</code></pre>
+        <div class="docs-description">Set the result as an error Example: <code><span class="hljs-built_in">result</span>.err(<span class="hljs-string">&quot;uh-oh&quot;</span>)</code></div>
+      </div><div class="docs-entry" id="s-be35bc39a731">
+        <div><a href="#s-be35bc39a731">err</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L489">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> err[T](self: <span class="hljs-keyword">var</span> <span class="hljs-type">Result</span>[T, <span class="hljs-type">cstring</span>]; x: <span class="hljs-type">string</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-bd769c3f6381">
+        <div><a href="#s-bd769c3f6381">err</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L493">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> err[T](self: <span class="hljs-keyword">var</span> <span class="hljs-type">Result</span>[T, <span class="hljs-type">void</span>])</code></pre>
+        <div class="docs-description">Set the result as an error Example: <code><span class="hljs-built_in">result</span>.err()</code></div>
+      </div><div class="docs-entry" id="s-723a317b7756">
+        <div><a href="#s-723a317b7756">ok</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L498">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> ok(v: typed): <span class="hljs-type">auto</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-4c55804298d7">
+        <div><a href="#s-4c55804298d7">ok</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L501">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> ok(): <span class="hljs-type">auto</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-4ee22e8dde0e">
+        <div><a href="#s-4ee22e8dde0e">err</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L504">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> err(v: typed): <span class="hljs-type">auto</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-ea4e15a9b2d7">
+        <div><a href="#s-ea4e15a9b2d7">err</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L507">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> err(): <span class="hljs-type">auto</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-64916f3b0560">
+        <div><a href="#s-64916f3b0560">isOk</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L510">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> isOk(self: <span class="hljs-type">Result</span>): <span class="hljs-type">bool</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-4c9154df2fb5">
+        <div><a href="#s-4c9154df2fb5">isErr</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L513">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> isErr(self: <span class="hljs-type">Result</span>): <span class="hljs-type">bool</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-66466adc7aea">
+        <div><a href="#s-66466adc7aea">`and`</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L729">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> `<span class="hljs-keyword">and</span>`[<span class="hljs-type">T0</span>, E, <span class="hljs-type">T1</span>](self: <span class="hljs-type">Result</span>[<span class="hljs-type">T0</span>, E]; other: <span class="hljs-type">Result</span>[<span class="hljs-type">T1</span>, E]): <span class="hljs-type">Result</span>[<span class="hljs-type">T1</span>,
+    E]</code></pre>
+        <div class="docs-description">Evaluate <code>other</code> iff self.isOk, else return error fail-fast - will not evaluate other if a is an error</div>
+      </div><div class="docs-entry" id="s-8f72de9b2898">
+        <div><a href="#s-8f72de9b2898">`or`</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L746">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> `<span class="hljs-keyword">or</span>`[T, <span class="hljs-type">E0</span>, <span class="hljs-type">E1</span>](self: <span class="hljs-type">Result</span>[T, <span class="hljs-type">E0</span>]; other: <span class="hljs-type">Result</span>[T, <span class="hljs-type">E1</span>]): <span class="hljs-type">Result</span>[T,
+    <span class="hljs-type">E1</span>]</code></pre>
+        <div class="docs-description">Evaluate <code>other</code> iff <code><span class="hljs-keyword">not</span> self.isOk</code>, else return <code>self</code> fail-fast - will not evaluate <code>other</code> if <code>self</code> is ok
+
+<pre><code><span class="hljs-keyword">func</span> f(): <span class="hljs-type">Result</span>[<span class="hljs-type">int</span>, <span class="hljs-type">SomeEnum</span>] =
+  f2() <span class="hljs-keyword">or</span> err(<span class="hljs-type">SomeEnum</span>.V) <span class="hljs-comment"># Collapse errors from other module / function</span></code></pre></div>
+      </div><div class="docs-entry" id="s-bc2436e8b654">
+        <div><a href="#s-bc2436e8b654">orErr</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L768">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> orErr[T, <span class="hljs-type">E0</span>, <span class="hljs-type">E1</span>](self: <span class="hljs-type">Result</span>[T, <span class="hljs-type">E0</span>]; error: <span class="hljs-type">E1</span>): <span class="hljs-type">Result</span>[T, <span class="hljs-type">E1</span>]</code></pre>
+        <div class="docs-description">Evaluate <code>other</code> iff <code><span class="hljs-keyword">not</span> self.isOk</code>, else return <code>self</code> fail-fast - will not evaluate <code>error</code> if <code>self</code> is ok
+
+<pre><code><span class="hljs-keyword">func</span> f(): <span class="hljs-type">Result</span>[<span class="hljs-type">int</span>, <span class="hljs-type">SomeEnum</span>] =
+  f2().orErr(<span class="hljs-type">SomeEnum</span>.V) <span class="hljs-comment"># Collapse errors from other module / function</span></code></pre>
+
+** Experimental, may be removed **</div>
+      </div><div class="docs-entry" id="s-96a4ed668572">
+        <div><a href="#s-96a4ed668572">catch</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L792">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> catch(body: typed): <span class="hljs-type">Result</span>[typeof(body), <span class="hljs-keyword">ref</span> <span class="hljs-type">CatchableError</span>]</code></pre>
+        <div class="docs-description">Catch exceptions for body and store them in the Result
+
+<pre><code><span class="hljs-keyword">let</span> r = catch: someFuncThatMayRaise()</code></pre></div>
+      </div><div class="docs-entry" id="s-3e0280a87330">
+        <div><a href="#s-3e0280a87330">capture</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L809">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> capture[E: <span class="hljs-type">Exception</span>](T: <span class="hljs-keyword">type</span>; someExceptionExpr: <span class="hljs-keyword">ref</span> E): <span class="hljs-type">Result</span>[T,
+    <span class="hljs-keyword">ref</span> E]</code></pre>
+        <div class="docs-description">Evaluate someExceptionExpr and put the exception into a result, making sure to capture a call stack at the capture site:
+
+<pre><code><span class="hljs-keyword">let</span> eResultPrivate: <span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, <span class="hljs-type">ValueError</span>] = <span class="hljs-type">void</span>.capture((<span class="hljs-keyword">ref</span> <span class="hljs-type">ValueError</span>)(msg: <span class="hljs-string">&quot;test&quot;</span>))
+echo eResultPrivate.error().getStackTrace()</code></pre></div>
+      </div><div class="docs-entry" id="s-470fa2f4f207">
+        <div><a href="#s-470fa2f4f207">`[]`</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L898">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> `[]`[T: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; E](self: <span class="hljs-type">Result</span>[T, E]): T</code></pre>
+        <div class="docs-description">Fetch value of result if set, or raise Defect Exception bridge mode: raise given Exception instead</div>
+      </div><div class="docs-entry" id="s-9b00239a19a9">
+        <div><a href="#s-9b00239a19a9">`[]`</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L903">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> `[]`[E](self: <span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, E])</code></pre>
+        <div class="docs-description">Fetch value of result if set, or raise Defect Exception bridge mode: raise given Exception instead</div>
+      </div><div class="docs-entry" id="s-7e714dcac574">
+        <div><a href="#s-7e714dcac574">unsafeValue</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L908">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> unsafeValue[T: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; E](self: <span class="hljs-type">Result</span>[T, E]): T</code></pre>
+        <div class="docs-description">Fetch value of result if set, undefined behavior if unset See also: <code>unsafeError</code></div>
+      </div><div class="docs-entry" id="s-f5e0240cab67">
+        <div><a href="#s-f5e0240cab67">unsafeValue</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L913">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> unsafeValue[E](self: <span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, E])</code></pre>
+        <div class="docs-description">Fetch value of result if set, undefined behavior if unset See also: <code>unsafeError</code></div>
+      </div><div class="docs-entry" id="s-0f8da9b57154">
+        <div><a href="#s-0f8da9b57154">unsafeError</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1060">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> unsafeError[T; E: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>](self: <span class="hljs-type">Result</span>[T, E]): E</code></pre>
+        <div class="docs-description">Fetch error of result if set, undefined behavior if unset See also: <code>unsafeValue</code></div>
+      </div><div class="docs-entry" id="s-75502ed28772">
+        <div><a href="#s-75502ed28772">unsafeError</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1065">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> unsafeError[T](self: <span class="hljs-type">Result</span>[T, <span class="hljs-type">void</span>])</code></pre>
+        <div class="docs-description">Fetch error of result if set, undefined behavior if unset See also: <code>unsafeValue</code></div>
+      </div><div class="docs-entry" id="s-d324e50df95e">
+        <div><a href="#s-d324e50df95e">get</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1090">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> get[T: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; E](self: <span class="hljs-type">Result</span>[T, E]): T</code></pre>
+        
+      </div><div class="docs-entry" id="s-d25d117991e6">
+        <div><a href="#s-d25d117991e6">get</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1093">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> get[E](self: <span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, E])</code></pre>
+        
+      </div><div class="docs-entry" id="s-246dfea59928">
+        <div><a href="#s-246dfea59928">tryGet</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1096">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> tryGet[T: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; E](self: <span class="hljs-type">Result</span>[T, E]): T</code></pre>
+        
+      </div><div class="docs-entry" id="s-c4d6ef3050c1">
+        <div><a href="#s-c4d6ef3050c1">tryGet</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1099">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> tryGet[E](self: <span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, E])</code></pre>
+        
+      </div><div class="docs-entry" id="s-93c80d5fb8b2">
+        <div><a href="#s-93c80d5fb8b2">unsafeGet</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1102">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> unsafeGet[T: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; E](self: <span class="hljs-type">Result</span>[T, E]): T</code></pre>
+        
+      </div><div class="docs-entry" id="s-821b0f367798">
+        <div><a href="#s-821b0f367798">unsafeGet</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1105">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> unsafeGet[E](self: <span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, E])</code></pre>
+        
+      </div><div class="docs-entry" id="s-af8fb9594261">
+        <div><a href="#s-af8fb9594261">isOkOr</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1346">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> isOkOr[T, E](self: <span class="hljs-type">Result</span>[T, E]; body: untyped)</code></pre>
+        <div class="docs-description">Evaluate <code>body</code> iff result has been assigned an error <code>body</code> is evaluated lazily.
+Example:
+
+<pre><code><span class="hljs-keyword">let</span>
+  v = <span class="hljs-type">Result</span>[<span class="hljs-type">int</span>, <span class="hljs-type">string</span>].err(<span class="hljs-string">&quot;hello&quot;</span>)
+  x = v.isOkOr: echo <span class="hljs-string">&quot;not ok&quot;</span>
+  <span class="hljs-comment"># experimental: direct error access using an unqualified `error` symbol</span>
+  z = v.isOkOr: echo error</code></pre>
+
+<code>error</code> access:
+TODO experimental, might change in the future
+The template contains a shortcut for accessing the error of the result, it can only be used outside of generic code, see https://github.com/status-im/nim-stew/issues/161#issuecomment-1397121386</div>
+      </div><div class="docs-entry" id="s-72a4606be91e">
+        <div><a href="#s-72a4606be91e">isErrOr</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1380">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> isErrOr[T, E](self: <span class="hljs-type">Result</span>[T, E]; body: untyped)</code></pre>
+        <div class="docs-description">Evaluate <code>body</code> iff result has been assigned a value <code>body</code> is evaluated lazily.
+Example:
+
+<pre><code><span class="hljs-keyword">let</span>
+  v = <span class="hljs-type">Result</span>[<span class="hljs-type">int</span>, <span class="hljs-type">string</span>].ok(<span class="hljs-number">42</span>)
+  x = v.isErrOr: echo <span class="hljs-string">&quot;not err&quot;</span>
+  <span class="hljs-comment"># experimental: direct value access using an unqualified `value` symbol</span>
+  z = v.isErrOr: echo value</code></pre>
+
+<code>value</code> access:
+TODO experimental, might change in the future
+The template contains a shortcut for accessing the value of the result, it can only be used outside of generic code, see https://github.com/status-im/nim-stew/issues/161#issuecomment-1397121386</div>
+      </div><div class="docs-entry" id="s-ba6908014ea5">
+        <div><a href="#s-ba6908014ea5">valueOr</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1414">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> valueOr[T: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; E](self: <span class="hljs-type">Result</span>[T, E]; def: untyped): T</code></pre>
+        <div class="docs-description">Fetch value of result if set, or evaluate <code>def</code> <code>def</code> is evaluated lazily, and must be an expression of <code>T</code> or exit the scope (for example using <code><span class="hljs-keyword">return</span></code> / <code><span class="hljs-keyword">raise</span></code>)
+See <code>isOkOr</code> for a version that works with <code><span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, E]</code>.
+Example:
+
+<pre><code><span class="hljs-keyword">let</span>
+  v = <span class="hljs-type">Result</span>[<span class="hljs-type">int</span>, <span class="hljs-type">string</span>].err(<span class="hljs-string">&quot;hello&quot;</span>)
+  x = v.valueOr: <span class="hljs-number">42</span> <span class="hljs-comment"># x == 42 now</span>
+  y = v.valueOr: <span class="hljs-keyword">raise</span> (<span class="hljs-keyword">ref</span> <span class="hljs-type">ValueError</span>)(msg: <span class="hljs-string">&quot;v is an error, gasp!&quot;</span>)
+  <span class="hljs-comment"># experimental: direct error access using an unqualified `error` symbol</span>
+  z = v.valueOr: <span class="hljs-keyword">raise</span> (<span class="hljs-keyword">ref</span> <span class="hljs-type">ValueError</span>)(msg: error)</code></pre>
+
+<code>error</code> access:
+TODO experimental, might change in the future
+The template contains a shortcut for accessing the error of the result, it can only be used outside of generic code, see https://github.com/status-im/nim-stew/issues/161#issuecomment-1397121386</div>
+      </div><div class="docs-entry" id="s-43aa56f8ac77">
+        <div><a href="#s-43aa56f8ac77">errorOr</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1452">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> errorOr[T; E: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>](self: <span class="hljs-type">Result</span>[T, E]; def: untyped): E</code></pre>
+        <div class="docs-description">Fetch error of result if not set, or evaluate <code>def</code> <code>def</code> is evaluated lazily, and must be an expression of <code>T</code> or exit the scope (for example using <code><span class="hljs-keyword">return</span></code> / <code><span class="hljs-keyword">raise</span></code>)
+See <code>isErrOr</code> for a version that works with <code><span class="hljs-type">Result</span>[T, <span class="hljs-type">void</span>]</code>.</div>
+      </div><div class="docs-entry" id="s-10895ff293a4">
+        <div><a href="#s-10895ff293a4">some</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1523">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> some[T](O: <span class="hljs-keyword">type</span> <span class="hljs-type">Opt</span>; v: T): <span class="hljs-type">Opt</span>[T]</code></pre>
+        <div class="docs-description">Create an <code><span class="hljs-type">Opt</span></code> set to a value
+
+<pre><code><span class="hljs-keyword">let</span> oResultPrivate = <span class="hljs-type">Opt</span>.some(<span class="hljs-number">42</span>)
+assert oResultPrivate.isSome <span class="hljs-keyword">and</span> oResultPrivate.value() == <span class="hljs-number">42</span></code></pre></div>
+      </div><div class="docs-entry" id="s-847f8f57336f">
+        <div><a href="#s-847f8f57336f">none</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1532">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> none(O: <span class="hljs-keyword">type</span> <span class="hljs-type">Opt</span>; T: <span class="hljs-keyword">type</span>): <span class="hljs-type">Opt</span>[T]</code></pre>
+        <div class="docs-description">Create an <code><span class="hljs-type">Opt</span></code> set to none
+
+<pre><code><span class="hljs-keyword">let</span> oResultPrivate = <span class="hljs-type">Opt</span>.none(<span class="hljs-type">int</span>)
+assert oResultPrivate.isNone</code></pre></div>
+      </div><div class="docs-entry" id="s-503426796df4">
+        <div><a href="#s-503426796df4">isSome</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1541">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> isSome(oResultPrivate: <span class="hljs-type">Opt</span>): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Alias for <code>isOk</code></div>
+      </div><div class="docs-entry" id="s-29a3ed5c0cfd">
+        <div><a href="#s-29a3ed5c0cfd">isNone</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1545">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> isNone(oResultPrivate: <span class="hljs-type">Opt</span>): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Alias of <code>isErr</code></div>
+      </div><div class="docs-entry" id="s-ed61a74ce76b">
+        <div><a href="#s-ed61a74ce76b">`?`</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1551">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> `?`[T, E](self: <span class="hljs-type">Result</span>[T, E]): <span class="hljs-type">auto</span></code></pre>
+        <div class="docs-description">Early return - if self is an error, we will return from the current function, else we&#39;ll move on..
+
+<pre><code><span class="hljs-keyword">let</span> v = ? funcWithResult()
+echo v <span class="hljs-comment"># prints value, not Result!</span></code></pre>
+ Experimental</div>
+      </div></section><section id="kind-proc"><h2>Procedures <small>41</small></h2>
+      <div class="docs-entry" id="s-0b88442ad929">
+        <div><a href="#s-0b88442ad929">map</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L519">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> map[<span class="hljs-type">T0</span>: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; E; <span class="hljs-type">T1</span>: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>](self: <span class="hljs-type">Result</span>[<span class="hljs-type">T0</span>, E]; f: <span class="hljs-keyword">proc</span> (x: <span class="hljs-type">T0</span>): <span class="hljs-type">T1</span>): <span class="hljs-type">Result</span>[
+    <span class="hljs-type">T1</span>, E] <span class="hljs-meta">{.inline, effectsOf: f.}</span></code></pre>
+        <div class="docs-description">Transform value using f, or return error
+
+<pre><code><span class="hljs-keyword">let</span> r = <span class="hljs-type">Result</span>[<span class="hljs-type">int</span>, <span class="hljs-type">cstring</span>).ok(<span class="hljs-number">42</span>)
+assert r.map(<span class="hljs-keyword">proc</span> (v: <span class="hljs-type">int</span>): <span class="hljs-type">int</span> = $v).value() == <span class="hljs-string">&quot;42&quot;</span></code></pre></div>
+      </div><div class="docs-entry" id="s-4b59f0a3977b">
+        <div><a href="#s-4b59f0a3977b">map</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L541">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> map[T: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; E](self: <span class="hljs-type">Result</span>[T, E]; f: <span class="hljs-keyword">proc</span> (x: T)): <span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, E] <span class="hljs-meta">{.
+    inline, effectsOf: f.}</span></code></pre>
+        <div class="docs-description">Transform value using f, or return error
+
+<pre><code><span class="hljs-keyword">let</span> r = <span class="hljs-type">Result</span>[<span class="hljs-type">int</span>, <span class="hljs-type">cstring</span>).ok(<span class="hljs-number">42</span>)
+assert r.map(<span class="hljs-keyword">proc</span> (v: <span class="hljs-type">int</span>): <span class="hljs-type">int</span> = $v).value() == <span class="hljs-string">&quot;42&quot;</span></code></pre></div>
+      </div><div class="docs-entry" id="s-e3714f4deb3b">
+        <div><a href="#s-e3714f4deb3b">map</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L560">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> map[E; <span class="hljs-type">T1</span>: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>](self: <span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, E]; f: <span class="hljs-keyword">proc</span> (): <span class="hljs-type">T1</span>): <span class="hljs-type">Result</span>[<span class="hljs-type">T1</span>, E] <span class="hljs-meta">{.
+    inline, effectsOf: f.}</span></code></pre>
+        <div class="docs-description">Transform value using f, or return error</div>
+      </div><div class="docs-entry" id="s-7cf398696543">
+        <div><a href="#s-7cf398696543">map</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L573">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> map[E](self: <span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, E]; f: <span class="hljs-keyword">proc</span> ()): <span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, E] <span class="hljs-meta">{.inline,
+    effectsOf: f.}</span></code></pre>
+        <div class="docs-description">Call f if <code>self</code> is ok</div>
+      </div><div class="docs-entry" id="s-09098fbffa1d">
+        <div><a href="#s-09098fbffa1d">flatMap</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L587">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> flatMap[<span class="hljs-type">T0</span>: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; E, <span class="hljs-type">T1</span>](self: <span class="hljs-type">Result</span>[<span class="hljs-type">T0</span>, E];
+                                  f: <span class="hljs-keyword">proc</span> (x: <span class="hljs-type">T0</span>): <span class="hljs-type">Result</span>[<span class="hljs-type">T1</span>, E]): <span class="hljs-type">Result</span>[<span class="hljs-type">T1</span>, E] <span class="hljs-meta">{.
+    inline, effectsOf: f.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-52ab6d061ef4">
+        <div><a href="#s-52ab6d061ef4">flatMap</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L599">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> flatMap[E, <span class="hljs-type">T1</span>](self: <span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, E]; f: <span class="hljs-keyword">proc</span> (): <span class="hljs-type">Result</span>[<span class="hljs-type">T1</span>, E]): <span class="hljs-type">Result</span>[
+    <span class="hljs-type">T1</span>, E] <span class="hljs-meta">{.inline, effectsOf: f.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-84b3360ce06e">
+        <div><a href="#s-84b3360ce06e">mapErr</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L611">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> mapErr[T; <span class="hljs-type">E0</span>: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; <span class="hljs-type">E1</span>: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>](self: <span class="hljs-type">Result</span>[T, <span class="hljs-type">E0</span>];
+    f: <span class="hljs-keyword">proc</span> (x: <span class="hljs-type">E0</span>): <span class="hljs-type">E1</span>): <span class="hljs-type">Result</span>[T, <span class="hljs-type">E1</span>] <span class="hljs-meta">{.inline, effectsOf: f.}</span></code></pre>
+        <div class="docs-description">Transform error using f, or leave untouched</div>
+      </div><div class="docs-entry" id="s-6a769d8a685b">
+        <div><a href="#s-6a769d8a685b">mapErr</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L624">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> mapErr[T; <span class="hljs-type">E1</span>: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>](self: <span class="hljs-type">Result</span>[T, <span class="hljs-type">void</span>]; f: <span class="hljs-keyword">proc</span> (): <span class="hljs-type">E1</span>): <span class="hljs-type">Result</span>[T,
+    <span class="hljs-type">E1</span>] <span class="hljs-meta">{.inline, effectsOf: f.}</span></code></pre>
+        <div class="docs-description">Transform error using f, or return value</div>
+      </div><div class="docs-entry" id="s-980e62fbb248">
+        <div><a href="#s-980e62fbb248">mapErr</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L637">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> mapErr[T; <span class="hljs-type">E0</span>: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>](self: <span class="hljs-type">Result</span>[T, <span class="hljs-type">E0</span>]; f: <span class="hljs-keyword">proc</span> (x: <span class="hljs-type">E0</span>)): <span class="hljs-type">Result</span>[T,
+    <span class="hljs-type">void</span>] <span class="hljs-meta">{.inline, effectsOf: f.}</span></code></pre>
+        <div class="docs-description">Transform error using f, or return value</div>
+      </div><div class="docs-entry" id="s-44aa608da19e">
+        <div><a href="#s-44aa608da19e">mapErr</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L651">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> mapErr[T](self: <span class="hljs-type">Result</span>[T, <span class="hljs-type">void</span>]; f: <span class="hljs-keyword">proc</span> ()): <span class="hljs-type">Result</span>[T, <span class="hljs-type">void</span>] <span class="hljs-meta">{.inline,
+    effectsOf: f.}</span></code></pre>
+        <div class="docs-description">Transform error using f, or return value</div>
+      </div><div class="docs-entry" id="s-aad30800a5ce">
+        <div><a href="#s-aad30800a5ce">mapConvert</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L665">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> mapConvert[<span class="hljs-type">T0</span>: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; E](self: <span class="hljs-type">Result</span>[<span class="hljs-type">T0</span>, E]; <span class="hljs-type">T1</span>: <span class="hljs-keyword">type</span>): <span class="hljs-type">Result</span>[<span class="hljs-type">T1</span>, E] <span class="hljs-meta">{.
+    inline.}</span></code></pre>
+        <div class="docs-description">Convert result value to A using an conversion</div>
+      </div><div class="docs-entry" id="s-4694e7a0faf9">
+        <div><a href="#s-4694e7a0faf9">mapCast</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L682">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> mapCast[<span class="hljs-type">T0</span>: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; E](self: <span class="hljs-type">Result</span>[<span class="hljs-type">T0</span>, E]; <span class="hljs-type">T1</span>: <span class="hljs-keyword">type</span>): <span class="hljs-type">Result</span>[<span class="hljs-type">T1</span>, E] <span class="hljs-meta">{.
+    inline.}</span></code></pre>
+        <div class="docs-description">Convert result value to A using a cast Would be nice with nicer syntax...</div>
+      </div><div class="docs-entry" id="s-c2417354e573">
+        <div><a href="#s-c2417354e573">mapConvertErr</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L699">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> mapConvertErr[T, <span class="hljs-type">E0</span>](self: <span class="hljs-type">Result</span>[T, <span class="hljs-type">E0</span>]; <span class="hljs-type">E1</span>: <span class="hljs-keyword">type</span>): <span class="hljs-type">Result</span>[T, <span class="hljs-type">E1</span>] <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Convert result error to E1 using an conversion</div>
+      </div><div class="docs-entry" id="s-7831a9baf766">
+        <div><a href="#s-7831a9baf766">mapCastErr</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L717">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> mapCastErr[T, <span class="hljs-type">E0</span>](self: <span class="hljs-type">Result</span>[T, <span class="hljs-type">E0</span>]; <span class="hljs-type">E1</span>: <span class="hljs-keyword">type</span>): <span class="hljs-type">Result</span>[T, <span class="hljs-type">E1</span>] <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Convert result value to A using a cast Would be nice with nicer syntax...</div>
+      </div><div class="docs-entry" id="s-5ff93ba149f4">
+        <div><a href="#s-5ff93ba149f4">`==`</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L830">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> `==`[<span class="hljs-type">T0</span>: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; <span class="hljs-type">E0</span>: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; <span class="hljs-type">T1</span>: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; <span class="hljs-type">E1</span>: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>](
+    lhs: <span class="hljs-type">Result</span>[<span class="hljs-type">T0</span>, <span class="hljs-type">E0</span>]; rhs: <span class="hljs-type">Result</span>[<span class="hljs-type">T1</span>, <span class="hljs-type">E1</span>]): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-88b30834c47a">
+        <div><a href="#s-88b30834c47a">`==`</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L847">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> `==`[<span class="hljs-type">E0</span>, <span class="hljs-type">E1</span>](lhs: <span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, <span class="hljs-type">E0</span>]; rhs: <span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, <span class="hljs-type">E1</span>]): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-33e93c5e1456">
+        <div><a href="#s-33e93c5e1456">`==`</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L858">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> `==`[<span class="hljs-type">T0</span>, <span class="hljs-type">T1</span>](lhs: <span class="hljs-type">Result</span>[<span class="hljs-type">T0</span>, <span class="hljs-type">void</span>]; rhs: <span class="hljs-type">Result</span>[<span class="hljs-type">T1</span>, <span class="hljs-type">void</span>]): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-62df064521dc">
+        <div><a href="#s-62df064521dc">value</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L869">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> value[E](self: <span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, E]) <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Fetch value of result if set, or raise Defect Exception bridge mode: raise given Exception instead See also: Option.get</div>
+      </div><div class="docs-entry" id="s-4cf2829b3c8d">
+        <div><a href="#s-4cf2829b3c8d">value</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L876">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> value[T: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; E](self: <span class="hljs-type">Result</span>[T, E]): maybeLent T <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Fetch value of result if set, or raise Defect Exception bridge mode: raise given Exception instead See also: Option.get</div>
+      </div><div class="docs-entry" id="s-eac1200df971">
+        <div><a href="#s-eac1200df971">value</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L887">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> value[T: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; E](self: <span class="hljs-keyword">var</span> <span class="hljs-type">Result</span>[T, E]): <span class="hljs-keyword">var</span> T <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Fetch value of result if set, or raise Defect Exception bridge mode: raise given Exception instead See also: Option.get</div>
+      </div><div class="docs-entry" id="s-bb1f7925ccd7">
+        <div><a href="#s-bb1f7925ccd7">tryValue</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L918">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> tryValue[E](self: <span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, E]) <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Fetch value of result if set, or raise When E is an Exception, raise that exception - otherwise, raise a ResultErrorE</div>
+      </div><div class="docs-entry" id="s-90a83578a032">
+        <div><a href="#s-90a83578a032">tryValue</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L931">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> tryValue[T: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; E](self: <span class="hljs-type">Result</span>[T, E]): maybeLent T <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Fetch value of result if set, or raise When E is an Exception, raise that exception - otherwise, raise a ResultErrorE</div>
+      </div><div class="docs-entry" id="s-a573ef10fd4c">
+        <div><a href="#s-a573ef10fd4c">expect</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L945">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> expect[E](self: <span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, E]; m: <span class="hljs-type">string</span>)</code></pre>
+        <div class="docs-description">Return value of Result, or raise a <code><span class="hljs-type">Defect</span></code> with the given message - use this helper to extract the value when an error is not expected, for example because the program logic dictates that the operation should never fail
+
+<pre><code><span class="hljs-keyword">let</span> r = <span class="hljs-type">Result</span>[<span class="hljs-type">int</span>, <span class="hljs-type">int</span>].ok(<span class="hljs-number">42</span>)
+<span class="hljs-comment"># Put here a helpful comment why you think this won&#x27;t fail</span>
+echo r.expect(<span class="hljs-string">&quot;r was just set to ok(42)&quot;</span>)</code></pre></div>
+      </div><div class="docs-entry" id="s-d212f631fbef">
+        <div><a href="#s-d212f631fbef">expect</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L964">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> expect[T: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; E](self: <span class="hljs-type">Result</span>[T, E]; m: <span class="hljs-type">string</span>): maybeLent T</code></pre>
+        <div class="docs-description">Return value of Result, or raise a <code><span class="hljs-type">Defect</span></code> with the given message - use this helper to extract the value when an error is not expected, for example because the program logic dictates that the operation should never fail
+
+<pre><code><span class="hljs-keyword">let</span> r = <span class="hljs-type">Result</span>[<span class="hljs-type">int</span>, <span class="hljs-type">int</span>].ok(<span class="hljs-number">42</span>)
+<span class="hljs-comment"># Put here a helpful comment why you think this won&#x27;t fail</span>
+echo r.expect(<span class="hljs-string">&quot;r was just set to ok(42)&quot;</span>)</code></pre></div>
+      </div><div class="docs-entry" id="s-3b8d67ea98a2">
+        <div><a href="#s-3b8d67ea98a2">expect</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L984">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> expect[T: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; E](self: <span class="hljs-keyword">var</span> <span class="hljs-type">Result</span>[T, E]; m: <span class="hljs-type">string</span>): <span class="hljs-keyword">var</span> T</code></pre>
+        
+      </div><div class="docs-entry" id="s-c6e92997443c">
+        <div><a href="#s-c6e92997443c">`$`</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L996">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> `$`[T, E](self: <span class="hljs-type">Result</span>[T, E]): <span class="hljs-type">string</span></code></pre>
+        <div class="docs-description">Returns string representation of <code>self</code></div>
+      </div><div class="docs-entry" id="s-bf1ae751872d">
+        <div><a href="#s-bf1ae751872d">error</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1010">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> error[T](self: <span class="hljs-type">Result</span>[T, <span class="hljs-type">void</span>])</code></pre>
+        <div class="docs-description">Fetch error of result if set, or raise Defect</div>
+      </div><div class="docs-entry" id="s-1528842198c7">
+        <div><a href="#s-1528842198c7">error</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1021">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> error[T; E: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>](self: <span class="hljs-type">Result</span>[T, E]): maybeLent E</code></pre>
+        <div class="docs-description">Fetch error of result if set, or raise Defect</div>
+      </div><div class="docs-entry" id="s-a7136e19050c">
+        <div><a href="#s-a7136e19050c">tryError</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1033">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> tryError[T](self: <span class="hljs-type">Result</span>[T, <span class="hljs-type">void</span>]) <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Fetch error of result if set, or raise Raises a ResultErrorT</div>
+      </div><div class="docs-entry" id="s-33192bfd7f0b">
+        <div><a href="#s-33192bfd7f0b">tryError</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1046">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> tryError[T; E: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>](self: <span class="hljs-type">Result</span>[T, E]): maybeLent E <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Fetch error of result if set, or raise Raises a ResultErrorT</div>
+      </div><div class="docs-entry" id="s-c485badedef2">
+        <div><a href="#s-c485badedef2">optValue</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1070">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> optValue[T, E](self: <span class="hljs-type">Result</span>[T, E]): <span class="hljs-type">Opt</span>[T]</code></pre>
+        <div class="docs-description">Return the value of a Result as an Opt, or none if Result is an error</div>
+      </div><div class="docs-entry" id="s-e9fe412b725c">
+        <div><a href="#s-e9fe412b725c">optError</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1081">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> optError[T, E](self: <span class="hljs-type">Result</span>[T, E]): <span class="hljs-type">Opt</span>[E]</code></pre>
+        <div class="docs-description">Return the error of a Result as an Opt, or none if Result is a value</div>
+      </div><div class="docs-entry" id="s-d582bea199d4">
+        <div><a href="#s-d582bea199d4">get</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1110">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> get[T: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; E](self: <span class="hljs-keyword">var</span> <span class="hljs-type">Result</span>[T, E]): <span class="hljs-keyword">var</span> T</code></pre>
+        
+      </div><div class="docs-entry" id="s-8e12ecb92a7f">
+        <div><a href="#s-8e12ecb92a7f">get</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1113">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> get[T, E](self: <span class="hljs-type">Result</span>[T, E]; otherwise: T): T <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Fetch value of result if set, or return the value <code>otherwise</code> See <code>valueOr</code> for a template version that avoids evaluating <code>otherwise</code> unless necessary</div>
+      </div><div class="docs-entry" id="s-518067a75fa1">
+        <div><a href="#s-518067a75fa1">flatten</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1471">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> flatten[T, E](self: <span class="hljs-type">Result</span>[<span class="hljs-type">Result</span>[T, E], E]): <span class="hljs-type">Result</span>[T, E]</code></pre>
+        <div class="docs-description">Remove one level of nesting</div>
+      </div><div class="docs-entry" id="s-19d6a4f7d73e">
+        <div><a href="#s-19d6a4f7d73e">filter</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1482">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> filter[T, E](self: <span class="hljs-type">Result</span>[T, E]; callback: <span class="hljs-keyword">proc</span> (x: T): <span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, E]): <span class="hljs-type">Result</span>[
+    T, E] <span class="hljs-meta">{.effectsOf: callback.}</span></code></pre>
+        <div class="docs-description">Apply <code>callback</code> to the <code>self</code>, iff <code>self</code> is not an error. If <code>callback</code> returns an error, return that error, else return <code>self</code></div>
+      </div><div class="docs-entry" id="s-f7e03c5f8f20">
+        <div><a href="#s-f7e03c5f8f20">filter</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1494">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> filter[E](self: <span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, E]; callback: <span class="hljs-keyword">proc</span> (): <span class="hljs-type">Result</span>[<span class="hljs-type">void</span>, E]): <span class="hljs-type">Result</span>[
+    <span class="hljs-type">void</span>, E] <span class="hljs-meta">{.effectsOf: callback.}</span></code></pre>
+        <div class="docs-description">Apply <code>callback</code> to the <code>self</code>, iff <code>self</code> is not an error. If <code>callback</code> returns an error, return that error, else return <code>self</code></div>
+      </div><div class="docs-entry" id="s-f34828bf15fa">
+        <div><a href="#s-f34828bf15fa">filter</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1506">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> filter[T](self: <span class="hljs-type">Result</span>[T, <span class="hljs-type">void</span>]; callback: <span class="hljs-keyword">proc</span> (x: T): <span class="hljs-type">bool</span>): <span class="hljs-type">Result</span>[T,
+    <span class="hljs-type">void</span>] <span class="hljs-meta">{.effectsOf: callback.}</span></code></pre>
+        <div class="docs-description">Apply <code>callback</code> to the <code>self</code>, iff <code>self</code> is not an error. If <code>callback</code> returns an error, return that error, else return <code>self</code></div>
+      </div><div class="docs-entry" id="s-4443150804a7">
+        <div><a href="#s-4443150804a7">containsValue</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1631">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> containsValue(self: <span class="hljs-type">Result</span>; v: <span class="hljs-type">auto</span>): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Return true iff the given result is set to a value that equals <code>v</code></div>
+      </div><div class="docs-entry" id="s-6f0c7c45dfe5">
+        <div><a href="#s-6f0c7c45dfe5">containsError</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1639">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> containsError(self: <span class="hljs-type">Result</span>; e: <span class="hljs-type">auto</span>): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Return true iff the given result is set to an error that equals <code>e</code></div>
+      </div><div class="docs-entry" id="s-fa7c7ad8c273">
+        <div><a href="#s-fa7c7ad8c273">contains</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1647">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> contains(self: <span class="hljs-type">Opt</span>; v: <span class="hljs-type">auto</span>): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Return true iff the given <code><span class="hljs-type">Opt</span></code> is set to a value that equals <code>v</code> - can also be used in the &quot;infix&quot; <code><span class="hljs-keyword">in</span></code> form:
+
+<pre><code>assert <span class="hljs-string">&quot;value&quot;</span> <span class="hljs-keyword">in</span> <span class="hljs-type">Opt</span>.some(<span class="hljs-string">&quot;value&quot;</span>)</code></pre></div>
+      </div></section><section id="kind-iterator"><h2>Iterators <small>6</small></h2>
+      <div class="docs-entry" id="s-cd596d1d0fa1">
+        <div><a href="#s-cd596d1d0fa1">values</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1586">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> values[T, E](self: <span class="hljs-type">Result</span>[T, E]): maybeLent T</code></pre>
+        <div class="docs-description">Iterate over a Result as a 0/1-item collection, returning its value if set</div>
+      </div><div class="docs-entry" id="s-8792c4dc1108">
+        <div><a href="#s-8792c4dc1108">errors</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1594">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> errors[T, E](self: <span class="hljs-type">Result</span>[T, E]): maybeLent E</code></pre>
+        <div class="docs-description">Iterate over a Result as a 0/1-item collection, returning its error if set</div>
+      </div><div class="docs-entry" id="s-9373c48ad165">
+        <div><a href="#s-9373c48ad165">items</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1602">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> items[T](self: <span class="hljs-type">Opt</span>[T]): maybeLent T</code></pre>
+        <div class="docs-description">Iterate over an Opt as a 0/1-item collection, returning its value if set</div>
+      </div><div class="docs-entry" id="s-8f786edea3f5">
+        <div><a href="#s-8f786edea3f5">mvalues</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1610">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> mvalues[T, E](self: <span class="hljs-keyword">var</span> <span class="hljs-type">Result</span>[T, E]): <span class="hljs-keyword">var</span> T</code></pre>
+        
+      </div><div class="docs-entry" id="s-d6bc74304ab6">
+        <div><a href="#s-d6bc74304ab6">merrors</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1617">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> merrors[T, E](self: <span class="hljs-keyword">var</span> <span class="hljs-type">Result</span>[T, E]): <span class="hljs-keyword">var</span> E</code></pre>
+        
+      </div><div class="docs-entry" id="s-94e8775e5760">
+        <div><a href="#s-94e8775e5760">mitems</a> <a href="https://github.com/arnetheduck/nim-results/blob/6f4e4b08901645f41eae7730b29b8c1137365eb0/results.nim#L1624">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> mitems[T](self: <span class="hljs-keyword">var</span> <span class="hljs-type">Opt</span>[T]): <span class="hljs-keyword">var</span> T</code></pre>
+        
+      </div></section>
+    </article></div></div>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

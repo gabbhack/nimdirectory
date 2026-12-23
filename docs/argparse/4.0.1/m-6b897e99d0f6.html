@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>argparse · argparse 4.0.1 · Nim Directory</title>
+  <meta name="description" content="argparse in argparse 4.0.1. 10 API symbols, signatures and source links.">
+  <link rel="canonical" href="https://nimble.eu.org/docs/argparse/4.0.1/m-6b897e99d0f6.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="argparse · argparse 4.0.1 · Nim Directory">
+  <meta property="og:description" content="argparse in argparse 4.0.1. 10 API symbols, signatures and source links.">
+  <meta property="og:url" content="https://nimble.eu.org/docs/argparse/4.0.1/m-6b897e99d0f6.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="argparse · argparse 4.0.1 · Nim Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="argparse · argparse 4.0.1 · Nim Directory">
+  <meta name="twitter:description" content="argparse in argparse 4.0.1. 10 API symbols, signatures and source links.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta name="twitter:image:alt" content="argparse · argparse 4.0.1 · Nim Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
+    <div class="docs">
+    <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/argparse/4.0.1/">argparse 4.0.1</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><a href="/docs/argparse/devel/m-6b897e99d0f6.html">devel</a><a href="/docs/argparse/4.0.2/m-6b897e99d0f6.html">4.0.2</a><strong aria-current="page">4.0.1</strong></nav>
+      <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-template">Templates</a><small>5</small></li><li><a href="#kind-proc">Procedures</a><small>5</small></li></ul></nav>
+      <details><summary>All modules · 4</summary><ul class="docs-list"><li><a href="/docs/argparse/4.0.1/m-6b897e99d0f6.html">argparse</a></li><li><a href="/docs/argparse/4.0.1/m-c765f4f510f5.html">argparse/backend</a></li><li><a href="/docs/argparse/4.0.1/m-db8e72fc36a0.html">argparse/filler</a></li><li><a href="/docs/argparse/4.0.1/m-b8f3a4b7f5b1.html">argparse/macrohelp</a></li></ul></details>
+    </aside>
+    <article><h1>argparse</h1><p>Compiler documentation · <a href="https://github.com/iffy/nim-argparse/blob/98c7c99bfbcaae750ac515a6fd603f85ed68668f/src/argparse.nim">View source ↗</a></p>
+    <div class="docs-description">argparse is an explicit, strongly-typed command line argument parser.
+Use <code>newParser</code> to create a parser.  Within the body of the parser use the following procs/templates (read the individual documentation below for more details):
+ProcDescription
+<code>flag(...)</code>boolean flag (e.g. <code>--dryrun</code>)
+<code>option(...)</code>option with argument (e.g. <code>--output foo</code>)
+<code>arg(...)</code>positional argument (e.g. <code>file1 file2</code>)
+<code>help(...)</code>add a help string to the parser or subcommand
+<code>command <span class="hljs-string">&quot;NAME&quot;</span>:</code>add a sub command
+<code>run:</code>code to run when the parser is used in run mode
+<code>nohelpflag()</code>disable the automatic <code>-h/--help</code> flag
+The following special variables are available within <code>run</code> blocks:
+<code>opts</code> - contains your user-defined options. Same thing as returned from <code>parse(...)</code> scoped to the subcommand.
+<code>opts.parentOpts</code> - a reference to parent options (i.e. from a subcommand)
+<code>opts.argparse_command</code> - a string holding the chosen command
+<code>opts.command</code> - same as above (if there is no flag/option/arg named <code><span class="hljs-string">&quot;command&quot;</span></code>)
+<code>opts.argparse_NAMEOFCOMMAND_opts</code> - an <code><span class="hljs-type">Option</span>[...]</code> that will hold the options for the command named <code><span class="hljs-type">NAMEOFCOMMAND</span></code>
+<code>opts.<span class="hljs-type">NAMEOFCOMMAND</span></code> - Same as above, but a shorter version (if there&#39;s no name conflict with other flags/options/args)
+
+If <code><span class="hljs-type">Parser</span>.parse()</code> and <code><span class="hljs-type">Parser</span>.run()</code> are called without arguments, they use the arguments from the command line.
+By default (unless <code>nohelpflag</code> is present) calling <code>parse()</code> with a help flag (<code>-h</code> / <code>--help</code>) will raise a <code><span class="hljs-type">ShortCircuit</span></code> error.  The error&#39;s <code>flag</code> field will contain the name of the flag that triggered the short circuit. For help-related short circuits, the error&#39;s <code>help</code> field will contain the help text of the given subcommand.</div>
+    <details class="docs-example"><summary>Example</summary>
+      <pre><code id="docs-code"><span class="hljs-keyword">import</span> argparse
+
+<span class="hljs-keyword">var</span> res:<span class="hljs-type">string</span>
+<span class="hljs-keyword">var</span> p = newParser:
+  help(<span class="hljs-string">&quot;A demonstration of this library in a program named {prog}&quot;</span>)
+  flag(<span class="hljs-string">&quot;-n&quot;</span>, <span class="hljs-string">&quot;--dryrun&quot;</span>)
+  option(<span class="hljs-string">&quot;--name&quot;</span>, default=some(<span class="hljs-string">&quot;bob&quot;</span>), help = <span class="hljs-string">&quot;Name to use&quot;</span>)
+  command(<span class="hljs-string">&quot;ls&quot;</span>):
+    run:
+      res = <span class="hljs-string">&quot;did ls &quot;</span> &amp; opts.parentOpts.name
+  command(<span class="hljs-string">&quot;run&quot;</span>):
+    option(<span class="hljs-string">&quot;-c&quot;</span>, <span class="hljs-string">&quot;--command&quot;</span>)
+    run:
+      <span class="hljs-keyword">let</span> name = opts.parentOpts.name
+      <span class="hljs-keyword">if</span> opts.parentOpts.dryrun:
+        res = <span class="hljs-string">&quot;would have run: &quot;</span> &amp; opts.command &amp; <span class="hljs-string">&quot; &quot;</span> &amp; name
+      <span class="hljs-keyword">else</span>:
+        res = <span class="hljs-string">&quot;ran &quot;</span> &amp; opts.command &amp; <span class="hljs-string">&quot; &quot;</span> &amp; name
+<span class="hljs-keyword">try</span>:
+  p.run(@[<span class="hljs-string">&quot;-n&quot;</span>, <span class="hljs-string">&quot;run&quot;</span>, <span class="hljs-string">&quot;--command&quot;</span>, <span class="hljs-string">&quot;something&quot;</span>])
+<span class="hljs-keyword">except</span> <span class="hljs-type">UsageError</span>:
+  <span class="hljs-built_in">stderr</span>.writeLine getCurrentExceptionMsg()
+  quit(<span class="hljs-number">1</span>)
+assert res == <span class="hljs-string">&quot;would have run: something bob&quot;</span></code></pre>
+      <a hidden id="docs-play" data-package="argparse" data-commit="98c7c99bfbcaae750ac515a6fd603f85ed68668f" data-compiler="">Open in NimPlay ↗</a></details>
+    <section id="kind-template"><h2>Templates <small>5</small></h2>
+      <div class="docs-entry" id="s-ced464179d95">
+        <div><a href="#s-ced464179d95">newParser</a> <a href="https://github.com/iffy/nim-argparse/blob/98c7c99bfbcaae750ac515a6fd603f85ed68668f/src/argparse.nim#L116">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> newParser(name: <span class="hljs-type">string</span>; body: untyped): untyped</code></pre>
+        <div class="docs-description">Create a new parser with a static program name.</div>
+      </div><div class="docs-entry" id="s-bbd06cc63766">
+        <div><a href="#s-bbd06cc63766">newParser</a> <a href="https://github.com/iffy/nim-argparse/blob/98c7c99bfbcaae750ac515a6fd603f85ed68668f/src/argparse.nim#L130">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> newParser(body: untyped): untyped</code></pre>
+        <div class="docs-description">Create a new command-line parser named the same as the current executable.</div>
+      </div><div class="docs-entry" id="s-1cd9ceeb7df4">
+        <div><a href="#s-1cd9ceeb7df4">run</a> <a href="https://github.com/iffy/nim-argparse/blob/98c7c99bfbcaae750ac515a6fd603f85ed68668f/src/argparse.nim#L285">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> run(body: untyped): untyped</code></pre>
+        <div class="docs-description">Add a run block to this command</div>
+      </div><div class="docs-entry" id="s-f07d74712097">
+        <div><a href="#s-f07d74712097">command</a> <a href="https://github.com/iffy/nim-argparse/blob/98c7c99bfbcaae750ac515a6fd603f85ed68668f/src/argparse.nim#L295">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> command(name: <span class="hljs-type">string</span>; group: <span class="hljs-type">string</span>; content: untyped): untyped</code></pre>
+        <div class="docs-description">Add a subcommand to this parser
+<code>group</code> is a string used to group commands in help output</div>
+      </div><div class="docs-entry" id="s-c98885e6ca49">
+        <div><a href="#s-c98885e6ca49">command</a> <a href="https://github.com/iffy/nim-argparse/blob/98c7c99bfbcaae750ac515a6fd603f85ed68668f/src/argparse.nim#L308">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> command(name: <span class="hljs-type">string</span>; content: untyped): untyped</code></pre>
+        <div class="docs-description">Add a subcommand to this parser</div>
+      </div></section><section id="kind-proc"><h2>Procedures <small>5</small></h2>
+      <div class="docs-entry" id="s-55c1a89c63aa">
+        <div><a href="#s-55c1a89c63aa">flag</a> <a href="https://github.com/iffy/nim-argparse/blob/98c7c99bfbcaae750ac515a6fd603f85ed68668f/src/argparse.nim#L143">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> flag(name1: <span class="hljs-type">string</span>; name2 = <span class="hljs-string">&quot;&quot;</span>; multiple = <span class="hljs-literal">false</span>; help = <span class="hljs-string">&quot;&quot;</span>;
+          hidden = <span class="hljs-literal">false</span>; shortcircuit = <span class="hljs-literal">false</span>) <span class="hljs-meta">{.compileTime, raises: [],
+    tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Add a boolean flag to the argument parser.  The boolean will be available on the parsed options object as the longest named flag.
+If <code>multiple</code> is true then the flag can be specified multiple times and the datatype will be an int.
+If <code>hidden</code> is true then the flag usage is not shown in the help.
+If <code>shortcircuit</code> is true, then when the flag is encountered during processing, the parser will immediately raise a <code><span class="hljs-type">ShortCircuit</span></code> error with the <code>flag</code> attribute set to this flag&#39;s name.  This is how the default help flag is implemented.
+<code>help</code> is additional help text for this flag.</div>
+      </div><div class="docs-entry" id="s-98e2a749fbd8">
+        <div><a href="#s-98e2a749fbd8">option</a> <a href="https://github.com/iffy/nim-argparse/blob/98c7c99bfbcaae750ac515a6fd603f85ed68668f/src/argparse.nim#L183">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> option(name1: <span class="hljs-type">string</span>; name2 = <span class="hljs-string">&quot;&quot;</span>; help = <span class="hljs-string">&quot;&quot;</span>; default = none[<span class="hljs-type">string</span>]();
+            env = <span class="hljs-string">&quot;&quot;</span>; multiple = <span class="hljs-literal">false</span>; choices: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] = @[];
+            required = <span class="hljs-literal">false</span>; hidden = <span class="hljs-literal">false</span>) <span class="hljs-meta">{.compileTime, raises: [],
+    tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Add an option to the argument parser.  The longest named flag will be used as the name on the parsed result.
+Additionally, an <code><span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]</code> named <code><span class="hljs-type">FLAGNAME_opt</span></code> will be available on the parse result.
+Set <code>multiple</code> to true to accept multiple options.
+Set <code>default</code> to the default string value.
+Set <code>env</code> to an environment variable name to use as the default value
+Set <code>choices</code> to restrict the possible choices.
+Set <code>required = <span class="hljs-literal">true</span></code> if this is a required option. Yes, calling it a &quot;required option&quot; is a paradox :)
+Set <code>hidden</code> to prevent the option usage listing in the help text.
+<code>help</code> is additional help text for this option.</div>
+      </div><div class="docs-entry" id="s-6e8fc88b23b6">
+        <div><a href="#s-6e8fc88b23b6">arg</a> <a href="https://github.com/iffy/nim-argparse/blob/98c7c99bfbcaae750ac515a6fd603f85ed68668f/src/argparse.nim#L228">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> arg(varname: <span class="hljs-type">string</span>; default = none[<span class="hljs-type">string</span>](); env = <span class="hljs-string">&quot;&quot;</span>; help = <span class="hljs-string">&quot;&quot;</span>;
+         nargs = <span class="hljs-number">1</span>) <span class="hljs-meta">{.compileTime, raises: [], tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Add an argument to the argument parser.
+Set <code>default</code> to the default <code><span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]</code> value.  This is only allowed for <code>nargs = <span class="hljs-number">1</span></code>.
+Set <code>env</code> to an environment variable name to use as the default value. This is only allowed for <code>nargs = <span class="hljs-number">1</span></code>.
+The value <code>nargs</code> has the following meanings:
+<code>nargs = <span class="hljs-number">1</span></code> : A single argument. The value type will be <code><span class="hljs-type">string</span></code>
+<code>nargs = <span class="hljs-number">2</span></code> (or more) : Accept a specific number of arguments.  The value type will be <code><span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]</code>
+<code>nargs = -<span class="hljs-number">1</span></code> : Accept 0 or more arguments. Only one <code>nargs = -<span class="hljs-number">1</span></code> <code>arg()</code> is allowed per parser/command.
+
+<code>help</code> is additional help text for this argument.</div>
+      </div><div class="docs-entry" id="s-7260835911ba">
+        <div><a href="#s-7260835911ba">help</a> <a href="https://github.com/iffy/nim-argparse/blob/98c7c99bfbcaae750ac515a6fd603f85ed68668f/src/argparse.nim#L262">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> help(helptext: <span class="hljs-type">string</span>) <span class="hljs-meta">{.compileTime, raises: [], tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Add help to a parser or subcommand.
+You may use the special string <code>{prog}</code> within any help text, and it will be replaced by the program name.</div>
+      </div><div class="docs-entry" id="s-c4f9d4ac47df">
+        <div><a href="#s-c4f9d4ac47df">nohelpflag</a> <a href="https://github.com/iffy/nim-argparse/blob/98c7c99bfbcaae750ac515a6fd603f85ed68668f/src/argparse.nim#L277">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> nohelpflag() <span class="hljs-meta">{.compileTime, raises: [], tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Disable the automatic <code>-h</code>/<code>--help</code> flag</div>
+      </div></section>
+    </article></div></div>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

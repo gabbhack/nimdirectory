@@ -1,0 +1,1075 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>compiler/ast · c2nim 0.9.19 · Nim Directory</title>
+  <meta name="description" content="compiler/ast in c2nim 0.9.19. 222 API symbols, signatures and source links.">
+  <link rel="canonical" href="https://nimble.eu.org/docs/c2nim/0.9.19/m-6b7c28355957.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="compiler/ast · c2nim 0.9.19 · Nim Directory">
+  <meta property="og:description" content="compiler/ast in c2nim 0.9.19. 222 API symbols, signatures and source links.">
+  <meta property="og:url" content="https://nimble.eu.org/docs/c2nim/0.9.19/m-6b7c28355957.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="compiler/ast · c2nim 0.9.19 · Nim Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="compiler/ast · c2nim 0.9.19 · Nim Directory">
+  <meta name="twitter:description" content="compiler/ast in c2nim 0.9.19. 222 API symbols, signatures and source links.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta name="twitter:image:alt" content="compiler/ast · c2nim 0.9.19 · Nim Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
+    <div class="docs">
+    <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/c2nim/0.9.19/">c2nim 0.9.19</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><a href="/docs/c2nim/devel/m-6b7c28355957.html">devel</a><strong aria-current="page">0.9.19</strong><a href="/docs/c2nim/0.9.18/m-6b7c28355957.html">0.9.18</a></nav>
+      <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>52</small></li><li><a href="#kind-const">Constants</a><small>80</small></li><li><a href="#kind-var">Variables</a><small>1</small></li><li><a href="#kind-proc">Procedures</a><small>80</small></li><li><a href="#kind-template">Templates</a><small>7</small></li><li><a href="#kind-iterator">Iterators</a><small>2</small></li></ul></nav>
+      <details><summary>All modules · 50</summary><ul class="docs-list"><li><a href="/docs/c2nim/0.9.19/m-a72145ec03c5.html">clexer</a></li><li><a href="/docs/c2nim/0.9.19/m-6b7c28355957.html">compiler/ast</a></li><li><a href="/docs/c2nim/0.9.19/m-a38ad1139040.html">compiler/idents</a></li><li><a href="/docs/c2nim/0.9.19/m-675b48280a13.html">compiler/lexer</a></li><li><a href="/docs/c2nim/0.9.19/m-607b483c4eb4.html">compiler/lineinfos</a></li><li><a href="/docs/c2nim/0.9.19/m-79615cf7c0fe.html">compiler/llstream</a></li><li><a href="/docs/c2nim/0.9.19/m-8d210fcad3e2.html">compiler/msgs</a></li><li><a href="/docs/c2nim/0.9.19/m-cf0298dd63f8.html">compiler/nimlexbase</a></li><li><a href="/docs/c2nim/0.9.19/m-9ebd547575fe.html">compiler/nversion</a></li><li><a href="/docs/c2nim/0.9.19/m-d2c02d813eb2.html">compiler/options</a></li><li><a href="/docs/c2nim/0.9.19/m-f6ee3eea7fae.html">compiler/pathutils</a></li><li><a href="/docs/c2nim/0.9.19/m-e61f20f50ef4.html">compiler/renderer</a></li><li><a href="/docs/c2nim/0.9.19/m-5dddabdc5230.html">compiler/wordrecg</a></li><li><a href="/docs/c2nim/0.9.19/m-9485f1f6312b.html">cparser</a></li><li><a href="/docs/c2nim/0.9.19/m-6bbae2f931f2.html">postprocessor</a></li><li><a href="/docs/c2nim/0.9.19/m-5c3a0d2efcea.html">testsuite/results/bitfield</a></li><li><a href="/docs/c2nim/0.9.19/m-170964d97ca1.html">testsuite/results/bitfieldwithheader</a></li><li><a href="/docs/c2nim/0.9.19/m-c4858c018ae8.html">testsuite/results/bug107_108</a></li><li><a href="/docs/c2nim/0.9.19/m-6e867b095667.html">testsuite/results/bug128</a></li><li><a href="/docs/c2nim/0.9.19/m-82b177e59794.html">testsuite/results/bug141</a></li><li><a href="/docs/c2nim/0.9.19/m-9a4c21cf4d67.html">testsuite/results/commaop</a></li><li><a href="/docs/c2nim/0.9.19/m-daabe11adf8b.html">testsuite/results/constructorcall</a></li><li><a href="/docs/c2nim/0.9.19/m-5d25379357e6.html">testsuite/results/cpp11</a></li><li><a href="/docs/c2nim/0.9.19/m-86079f142e66.html">testsuite/results/defbug</a></li><li><a href="/docs/c2nim/0.9.19/m-502d9e041e6f.html">testsuite/results/discardables</a></li><li><a href="/docs/c2nim/0.9.19/m-6c472218f814.html">testsuite/results/enum</a></li><li><a href="/docs/c2nim/0.9.19/m-11368e8b7d49.html">testsuite/results/flexarray</a></li><li><a href="/docs/c2nim/0.9.19/m-21cf5a9fa264.html">testsuite/results/inttemplateparam</a></li><li><a href="/docs/c2nim/0.9.19/m-d5bbeb2ee7fc.html">testsuite/results/matrix</a></li><li><a href="/docs/c2nim/0.9.19/m-56991cf17b50.html">testsuite/results/more11features</a></li><li><a href="/docs/c2nim/0.9.19/m-5e004b176ffa.html">testsuite/results/nested</a></li><li><a href="/docs/c2nim/0.9.19/m-b7a8cc8652ca.html">testsuite/results/nestedanonymousstruct</a></li><li><a href="/docs/c2nim/0.9.19/m-12b0bdd3107c.html">testsuite/results/opconverters</a></li><li><a href="/docs/c2nim/0.9.19/m-74f158eebc5d.html">testsuite/results/rcl_allocator</a></li><li><a href="/docs/c2nim/0.9.19/m-d88e35ec51c5.html">testsuite/results/rcl_arguments</a></li><li><a href="/docs/c2nim/0.9.19/m-aaaa6cd2c51c.html">testsuite/results/skipsection</a></li><li><a href="/docs/c2nim/0.9.19/m-e95b414c1730.html">testsuite/results/smartptrs</a></li><li><a href="/docs/c2nim/0.9.19/m-cdb3afc24e9f.html">testsuite/results/struct_anonym</a></li><li><a href="/docs/c2nim/0.9.19/m-201677574f5e.html">testsuite/results/struct_directives</a></li><li><a href="/docs/c2nim/0.9.19/m-45298634eef1.html">testsuite/results/structdefine</a></li><li><a href="/docs/c2nim/0.9.19/m-e01ded4a14ec.html">testsuite/results/systest</a></li><li><a href="/docs/c2nim/0.9.19/m-66b18b97c7b0.html">testsuite/results/systest2</a></li><li><a href="/docs/c2nim/0.9.19/m-328b9e381ce5.html">testsuite/results/tenumnamespace</a></li><li><a href="/docs/c2nim/0.9.19/m-a957b01fa5ee.html">testsuite/results/tforeachloops</a></li><li><a href="/docs/c2nim/0.9.19/m-cfc0a2c1b67c.html">testsuite/results/tifdef_in_class</a></li><li><a href="/docs/c2nim/0.9.19/m-7f92efb9bbdc.html">testsuite/results/tokenconcat</a></li><li><a href="/docs/c2nim/0.9.19/m-a7dc7f205c01.html">testsuite/results/tskipthrow</a></li><li><a href="/docs/c2nim/0.9.19/m-d403f55a2b59.html">testsuite/results/tsyncpoints</a></li><li><a href="/docs/c2nim/0.9.19/m-d8549057dad9.html">testsuite/results/vincent</a></li><li><a href="/docs/c2nim/0.9.19/m-7a9e777bd863.html">testsuite/results/vincenth</a></li></ul></details>
+    </aside>
+    <article><h1>compiler/ast</h1><p>Source index · <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim">View source ↗</a></p>
+    
+    
+    <section id="kind-type"><h2>Types <small>52</small></h2>
+      <div class="docs-entry" id="s-0ccd63b0dccd">
+        <div><a href="#s-0ccd63b0dccd">TCallingConvention</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L17">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TCallingConvention</span> = <span class="hljs-keyword">enum</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-90f6e60b526f">
+        <div><a href="#s-90f6e60b526f">TNodeKind</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L35">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TNodeKind</span> = <span class="hljs-keyword">enum</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-df4e8e733354">
+        <div><a href="#s-df4e8e733354">TNodeKinds</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L227">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TNodeKinds</span> = <span class="hljs-type">set</span>[<span class="hljs-type">TNodeKind</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-262705dd00f5">
+        <div><a href="#s-262705dd00f5">TSymFlag</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L230">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TSymFlag</span> = <span class="hljs-keyword">enum</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-18fb88ff2383">
+        <div><a href="#s-18fb88ff2383">TSymFlags</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L286">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TSymFlags</span> = <span class="hljs-type">set</span>[<span class="hljs-type">TSymFlag</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-cd2ebc92061c">
+        <div><a href="#s-cd2ebc92061c">TTypeKind</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L340">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TTypeKind</span> = <span class="hljs-keyword">enum</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-e3ed9dd6bb0a">
+        <div><a href="#s-e3ed9dd6bb0a">TTypeKinds</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L453">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TTypeKinds</span> = <span class="hljs-type">set</span>[<span class="hljs-type">TTypeKind</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-acaf403324ed">
+        <div><a href="#s-acaf403324ed">TNodeFlag</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L455">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TNodeFlag</span> = <span class="hljs-keyword">enum</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-e4fe74c04243">
+        <div><a href="#s-e4fe74c04243">TNodeFlags</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L480">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TNodeFlags</span> = <span class="hljs-type">set</span>[<span class="hljs-type">TNodeFlag</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-7c49fbd7800c">
+        <div><a href="#s-7c49fbd7800c">TTypeFlag</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L481">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TTypeFlag</span> = <span class="hljs-keyword">enum</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-881596d2c04d">
+        <div><a href="#s-881596d2c04d">TTypeFlags</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L541">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TTypeFlags</span> = <span class="hljs-type">set</span>[<span class="hljs-type">TTypeFlag</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-dfce26c9e389">
+        <div><a href="#s-dfce26c9e389">TSymKind</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L543">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TSymKind</span> = <span class="hljs-keyword">enum</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-6c0c196246ee">
+        <div><a href="#s-6c0c196246ee">TSymKinds</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L576">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TSymKinds</span> = <span class="hljs-type">set</span>[<span class="hljs-type">TSymKind</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-816953c892da">
+        <div><a href="#s-816953c892da">TMagic</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L592">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TMagic</span> = <span class="hljs-keyword">enum</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-0a61ae4c0914">
+        <div><a href="#s-0a61ae4c0914">PNode</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L706">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">PNode</span> = <span class="hljs-keyword">ref</span> <span class="hljs-type">TNode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-2a11017b05b1">
+        <div><a href="#s-2a11017b05b1">TNodeSeq</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L707">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TNodeSeq</span> = <span class="hljs-type">seq</span>[<span class="hljs-type">PNode</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-06253bf302c6">
+        <div><a href="#s-06253bf302c6">PType</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L708">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">PType</span> = <span class="hljs-keyword">ref</span> <span class="hljs-type">TType</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-94da2a76e978">
+        <div><a href="#s-94da2a76e978">PSym</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L709">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">PSym</span> = <span class="hljs-keyword">ref</span> <span class="hljs-type">TSym</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-ef93e5f2fb58">
+        <div><a href="#s-ef93e5f2fb58">TNode</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L710">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TNode</span><span class="hljs-meta">{.final, acyclic.}</span> = <span class="hljs-keyword">object</span>
+  id*: <span class="hljs-type">int</span>
+  typ*: <span class="hljs-type">PType</span>
+  info*: <span class="hljs-type">TLineInfo</span>
+  flags*: <span class="hljs-type">TNodeFlags</span>
+  kind*: <span class="hljs-type">TNodeKind</span>
+  strVal*: <span class="hljs-type">string</span>
+  sym*: <span class="hljs-type">PSym</span>
+  ident*: <span class="hljs-type">PIdent</span>
+  sons*: <span class="hljs-type">TNodeSeq</span>
+  comment*: <span class="hljs-type">string</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-036ac3e36749">
+        <div><a href="#s-036ac3e36749">TStrTable</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L727">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TStrTable</span> = <span class="hljs-keyword">object</span>
+  counter*: <span class="hljs-type">int</span>
+  data*: <span class="hljs-type">seq</span>[<span class="hljs-type">PSym</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-a519e5ac2fe5">
+        <div><a href="#s-a519e5ac2fe5">TLocKind</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L732">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TLocKind</span> = <span class="hljs-keyword">enum</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-391c4c315e7c">
+        <div><a href="#s-391c4c315e7c">TLocFlag</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L744">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TLocFlag</span> = <span class="hljs-keyword">enum</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-5dfbd6dffbd8">
+        <div><a href="#s-5dfbd6dffbd8">TStorageLoc</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L758">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TStorageLoc</span> = <span class="hljs-keyword">enum</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-d5a6036bdf60">
+        <div><a href="#s-d5a6036bdf60">TLocFlags</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L764">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TLocFlags</span> = <span class="hljs-type">set</span>[<span class="hljs-type">TLocFlag</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-9709e12a6d80">
+        <div><a href="#s-9709e12a6d80">TLoc</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L765">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TLoc</span> = <span class="hljs-keyword">object</span>
+  k*: <span class="hljs-type">TLocKind</span>
+  storage*: <span class="hljs-type">TStorageLoc</span>
+  flags*: <span class="hljs-type">TLocFlags</span>
+  lode*: <span class="hljs-type">PNode</span>
+  r*: <span class="hljs-type">Rope</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-5d30682ff40b">
+        <div><a href="#s-5d30682ff40b">TLibKind</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L774">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TLibKind</span> = <span class="hljs-keyword">enum</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-4c4c1d560bc4">
+        <div><a href="#s-4c4c1d560bc4">TLib</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L777">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TLib</span> = <span class="hljs-keyword">object</span>
+  kind*: <span class="hljs-type">TLibKind</span>
+  generated*: <span class="hljs-type">bool</span>
+  isOverriden*: <span class="hljs-type">bool</span>
+  name*: <span class="hljs-type">Rope</span>
+  path*: <span class="hljs-type">PNode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-646921b07c50">
+        <div><a href="#s-646921b07c50">CompilesId</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L785">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CompilesId</span> = <span class="hljs-type">int</span></code></pre>
+        <div class="docs-description">id that is used for the caching logic within
+<code>system.compiles</code>. See the seminst module.</div>
+      </div><div class="docs-entry" id="s-db7125406307">
+        <div><a href="#s-db7125406307">TInstantiation</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L787">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TInstantiation</span> = <span class="hljs-keyword">object</span>
+  sym*: <span class="hljs-type">PSym</span>
+  concreteTypes*: <span class="hljs-type">seq</span>[<span class="hljs-type">PType</span>]
+  compilesId*: <span class="hljs-type">CompilesId</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-fabc75b9159e">
+        <div><a href="#s-fabc75b9159e">PInstantiation</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L792">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">PInstantiation</span> = <span class="hljs-keyword">ref</span> <span class="hljs-type">TInstantiation</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-49641b129f9b">
+        <div><a href="#s-49641b129f9b">TScope</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L794">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TScope</span> = <span class="hljs-keyword">object</span>
+  depthLevel*: <span class="hljs-type">int</span>
+  symbols*: <span class="hljs-type">TStrTable</span>
+  parent*: <span class="hljs-type">PScope</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-6b75445380ec">
+        <div><a href="#s-6b75445380ec">PScope</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L799">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">PScope</span> = <span class="hljs-keyword">ref</span> <span class="hljs-type">TScope</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-44be54548b3a">
+        <div><a href="#s-44be54548b3a">PLib</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L801">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">PLib</span> = <span class="hljs-keyword">ref</span> <span class="hljs-type">TLib</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-156d0f09b621">
+        <div><a href="#s-156d0f09b621">TSym</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L802">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TSym</span> <span class="hljs-meta">{.acyclic.}</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">TIdObj</span>
+  kind*: <span class="hljs-type">TSymKind</span>
+  typeInstCache*: <span class="hljs-type">seq</span>[<span class="hljs-type">PType</span>]
+  procInstCache*: <span class="hljs-type">seq</span>[<span class="hljs-type">PInstantiation</span>]
+  gcUnsafetyReason*: <span class="hljs-type">PSym</span>
+  transformedBody*: <span class="hljs-type">PNode</span>
+  usedGenerics*: <span class="hljs-type">seq</span>[<span class="hljs-type">PInstantiation</span>]
+  tab*: <span class="hljs-type">TStrTable</span>
+  guard*: <span class="hljs-type">PSym</span>
+  bitsize*: <span class="hljs-type">int</span>
+  magic*: <span class="hljs-type">TMagic</span>
+  typ*: <span class="hljs-type">PType</span>
+  name*: <span class="hljs-type">PIdent</span>
+  info*: <span class="hljs-type">TLineInfo</span>
+  owner*: <span class="hljs-type">PSym</span>
+  flags*: <span class="hljs-type">TSymFlags</span>
+  ast*: <span class="hljs-type">PNode</span>
+  position*: <span class="hljs-type">int</span>
+  offset*: <span class="hljs-type">int</span>
+  loc*: <span class="hljs-type">TLoc</span>
+  annex*: <span class="hljs-type">PLib</span>
+  constraint*: <span class="hljs-type">PNode</span>
+  allUsages*: <span class="hljs-type">seq</span>[<span class="hljs-type">TLineInfo</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-d57b17a6313e">
+        <div><a href="#s-d57b17a6313e">TTypeSeq</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L864">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TTypeSeq</span> = <span class="hljs-type">seq</span>[<span class="hljs-type">PType</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-d15506522972">
+        <div><a href="#s-d15506522972">TLockLevel</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L865">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TLockLevel</span> = <span class="hljs-keyword">distinct</span> <span class="hljs-type">int16</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-6be9f931932c">
+        <div><a href="#s-6be9f931932c">TTypeAttachedOp</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L867">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TTypeAttachedOp</span> = <span class="hljs-keyword">enum</span></code></pre>
+        <div class="docs-description">as usual, order is important here</div>
+      </div><div class="docs-entry" id="s-491404df6ff3">
+        <div><a href="#s-491404df6ff3">TType</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L873">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TType</span> <span class="hljs-meta">{.acyclic.}</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">TIdObj</span>
+  kind*: <span class="hljs-type">TTypeKind</span>
+  callConv*: <span class="hljs-type">TCallingConvention</span>
+  flags*: <span class="hljs-type">TTypeFlags</span>
+  sons*: <span class="hljs-type">TTypeSeq</span>
+  n*: <span class="hljs-type">PNode</span>
+  owner*: <span class="hljs-type">PSym</span>
+  sym*: <span class="hljs-type">PSym</span>
+  attachedOps*: <span class="hljs-type">array</span>[<span class="hljs-type">TTypeAttachedOp</span>, <span class="hljs-type">PSym</span>]
+  methods*: <span class="hljs-type">seq</span>[(<span class="hljs-type">int</span>,<span class="hljs-type">PSym</span>)]
+  size*: <span class="hljs-type">BiggestInt</span>
+  align*: <span class="hljs-type">int16</span>
+  lockLevel*: <span class="hljs-type">TLockLevel</span>
+  loc*: <span class="hljs-type">TLoc</span>
+  typeInst*: <span class="hljs-type">PType</span>
+  uniqueId*: <span class="hljs-type">int</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-80f28338223d">
+        <div><a href="#s-80f28338223d">TPair</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L905">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TPair</span> = <span class="hljs-keyword">object</span>
+  key*, val*: <span class="hljs-type">RootRef</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-35e47351bbea">
+        <div><a href="#s-35e47351bbea">TPairSeq</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L908">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TPairSeq</span> = <span class="hljs-type">seq</span>[<span class="hljs-type">TPair</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-bc5de3185ffe">
+        <div><a href="#s-bc5de3185ffe">TIdPair</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L910">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TIdPair</span> = <span class="hljs-keyword">object</span>
+  key*: <span class="hljs-type">PIdObj</span>
+  val*: <span class="hljs-type">RootRef</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-38014d9c156b">
+        <div><a href="#s-38014d9c156b">TIdPairSeq</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L914">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TIdPairSeq</span> = <span class="hljs-type">seq</span>[<span class="hljs-type">TIdPair</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-a8abba72c05d">
+        <div><a href="#s-a8abba72c05d">TIdTable</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L915">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TIdTable</span> = <span class="hljs-keyword">object</span>
+  counter*: <span class="hljs-type">int</span>
+  data*: <span class="hljs-type">TIdPairSeq</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-cb66e7a852e6">
+        <div><a href="#s-cb66e7a852e6">TIdNodePair</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L919">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TIdNodePair</span> = <span class="hljs-keyword">object</span>
+  key*: <span class="hljs-type">PIdObj</span>
+  val*: <span class="hljs-type">PNode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-5786f615209e">
+        <div><a href="#s-5786f615209e">TIdNodePairSeq</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L923">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TIdNodePairSeq</span> = <span class="hljs-type">seq</span>[<span class="hljs-type">TIdNodePair</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-54f91f48694f">
+        <div><a href="#s-54f91f48694f">TIdNodeTable</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L924">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TIdNodeTable</span> = <span class="hljs-keyword">object</span>
+  counter*: <span class="hljs-type">int</span>
+  data*: <span class="hljs-type">TIdNodePairSeq</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-a668a1b0c299">
+        <div><a href="#s-a668a1b0c299">TNodePair</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L928">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TNodePair</span> = <span class="hljs-keyword">object</span>
+  h*: <span class="hljs-type">Hash</span>
+  key*: <span class="hljs-type">PNode</span>
+  val*: <span class="hljs-type">int</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-9b723f2fec1d">
+        <div><a href="#s-9b723f2fec1d">TNodePairSeq</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L933">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TNodePairSeq</span> = <span class="hljs-type">seq</span>[<span class="hljs-type">TNodePair</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-88900585f61a">
+        <div><a href="#s-88900585f61a">TNodeTable</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L934">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TNodeTable</span> = <span class="hljs-keyword">object</span>
+  counter*: <span class="hljs-type">int</span>
+  data*: <span class="hljs-type">TNodePairSeq</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-6238b8413543">
+        <div><a href="#s-6238b8413543">TObjectSeq</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L939">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TObjectSeq</span> = <span class="hljs-type">seq</span>[<span class="hljs-type">RootRef</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-dc290d8addfe">
+        <div><a href="#s-dc290d8addfe">TObjectSet</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L940">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TObjectSet</span> = <span class="hljs-keyword">object</span>
+  counter*: <span class="hljs-type">int</span>
+  data*: <span class="hljs-type">TObjectSeq</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-343e6f346841">
+        <div><a href="#s-343e6f346841">TImplication</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L944">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TImplication</span> = <span class="hljs-keyword">enum</span></code></pre>
+        
+      </div></section><section id="kind-const"><h2>Constants <small>80</small></h2>
+      <div class="docs-entry" id="s-7c941b1d8b6c">
+        <div><a href="#s-7c941b1d8b6c">CallingConvToStr</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L30">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">CallingConvToStr</span>: <span class="hljs-type">array</span>[<span class="hljs-type">TCallingConvention</span>, <span class="hljs-type">string</span>] = [<span class="hljs-string">&quot;&quot;</span>, <span class="hljs-string">&quot;stdcall&quot;</span>, <span class="hljs-string">&quot;cdecl&quot;</span>, <span class="hljs-string">&quot;safecall&quot;</span>, <span class="hljs-string">&quot;syscall&quot;</span>, <span class="hljs-string">&quot;inline&quot;</span>, <span class="hljs-string">&quot;noinline&quot;</span>, <span class="hljs-string">&quot;fastcall&quot;</span>, <span class="hljs-string">&quot;closure&quot;</span>, <span class="hljs-string">&quot;noconv&quot;</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-c43f0fb9619c">
+        <div><a href="#s-c43f0fb9619c">sfNoInit</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L289">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> sfNoInit = sfMainModule</code></pre>
+        
+      </div><div class="docs-entry" id="s-9cc1023846c6">
+        <div><a href="#s-9cc1023846c6">sfCursor</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L291">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> sfCursor = sfDispatcher</code></pre>
+        
+      </div><div class="docs-entry" id="s-da87fd7ae155">
+        <div><a href="#s-da87fd7ae155">sfAllUntyped</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L295">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> sfAllUntyped = sfVolatile</code></pre>
+        
+      </div><div class="docs-entry" id="s-99b0869dc588">
+        <div><a href="#s-99b0869dc588">sfDirty</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L298">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> sfDirty = sfPure</code></pre>
+        
+      </div><div class="docs-entry" id="s-318829411b95">
+        <div><a href="#s-318829411b95">sfAnon</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L302">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> sfAnon = sfDiscardable</code></pre>
+        
+      </div><div class="docs-entry" id="s-162cd4d3177a">
+        <div><a href="#s-162cd4d3177a">sfHoisted</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L307">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> sfHoisted = sfForward</code></pre>
+        
+      </div><div class="docs-entry" id="s-a10b6dda5b28">
+        <div><a href="#s-a10b6dda5b28">sfNoForward</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L311">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> sfNoForward = sfRegister</code></pre>
+        
+      </div><div class="docs-entry" id="s-a2a3184bb9bc">
+        <div><a href="#s-a2a3184bb9bc">sfReorder</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L313">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> sfReorder = sfForward</code></pre>
+        
+      </div><div class="docs-entry" id="s-abe1c5f1fda6">
+        <div><a href="#s-abe1c5f1fda6">sfCompileToCpp</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L316">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> sfCompileToCpp = sfInfixCall</code></pre>
+        
+      </div><div class="docs-entry" id="s-bc25131ed712">
+        <div><a href="#s-bc25131ed712">sfCompileToObjc</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L317">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> sfCompileToObjc = sfNamedParamCall</code></pre>
+        
+      </div><div class="docs-entry" id="s-c9a101fce46d">
+        <div><a href="#s-c9a101fce46d">sfExperimental</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L318">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> sfExperimental = sfOverriden</code></pre>
+        
+      </div><div class="docs-entry" id="s-670210678871">
+        <div><a href="#s-670210678871">sfGoto</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L319">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> sfGoto = sfOverriden</code></pre>
+        
+      </div><div class="docs-entry" id="s-cd7c359c0ec8">
+        <div><a href="#s-cd7c359c0ec8">sfWrittenTo</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L320">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> sfWrittenTo = sfBorrow</code></pre>
+        
+      </div><div class="docs-entry" id="s-2550f931ff96">
+        <div><a href="#s-2550f931ff96">sfEscapes</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L321">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> sfEscapes = sfProcvar</code></pre>
+        
+      </div><div class="docs-entry" id="s-9236a4e7609b">
+        <div><a href="#s-9236a4e7609b">sfBase</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L322">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> sfBase = sfDiscriminant</code></pre>
+        
+      </div><div class="docs-entry" id="s-d9cd85442aab">
+        <div><a href="#s-d9cd85442aab">sfIsSelf</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L323">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> sfIsSelf = sfOverriden</code></pre>
+        
+      </div><div class="docs-entry" id="s-b95576f64350">
+        <div><a href="#s-b95576f64350">sfCustomPragma</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L324">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> sfCustomPragma = sfRegister</code></pre>
+        
+      </div><div class="docs-entry" id="s-d748caa1371c">
+        <div><a href="#s-d748caa1371c">nkWhen</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L328">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> nkWhen = nkWhenStmt</code></pre>
+        
+      </div><div class="docs-entry" id="s-41376fb8fdcf">
+        <div><a href="#s-41376fb8fdcf">nkWhenExpr</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L329">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> nkWhenExpr = nkWhenStmt</code></pre>
+        
+      </div><div class="docs-entry" id="s-645390a73375">
+        <div><a href="#s-645390a73375">nkEffectList</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L330">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> nkEffectList = nkArgList</code></pre>
+        
+      </div><div class="docs-entry" id="s-e8f2db04bff1">
+        <div><a href="#s-e8f2db04bff1">exceptionEffects</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L332">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> exceptionEffects = <span class="hljs-number">0</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-9e8a61992fe7">
+        <div><a href="#s-9e8a61992fe7">usesEffects</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L333">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> usesEffects = <span class="hljs-number">1</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-62053ea70abb">
+        <div><a href="#s-62053ea70abb">writeEffects</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L334">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> writeEffects = <span class="hljs-number">2</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-5344727c35d2">
+        <div><a href="#s-5344727c35d2">tagEffects</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L335">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> tagEffects = <span class="hljs-number">3</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-1d5633020d26">
+        <div><a href="#s-1d5633020d26">pragmasEffects</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L336">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> pragmasEffects = <span class="hljs-number">4</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-47d972916963">
+        <div><a href="#s-47d972916963">effectListLen</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L337">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> effectListLen = <span class="hljs-number">5</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-7e6db6a2417c">
+        <div><a href="#s-7e6db6a2417c">tyPureObject</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L438">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> tyPureObject = tyTuple</code></pre>
+        
+      </div><div class="docs-entry" id="s-7ee34145ab2a">
+        <div><a href="#s-7ee34145ab2a">GcTypeKinds</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L439">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">GcTypeKinds</span> = {tyRef, tySequence, tyString}</code></pre>
+        
+      </div><div class="docs-entry" id="s-aae168f55ff6">
+        <div><a href="#s-aae168f55ff6">tyError</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L440">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> tyError = tyProxy</code></pre>
+        
+      </div><div class="docs-entry" id="s-2eb1b0454ca7">
+        <div><a href="#s-2eb1b0454ca7">tyUnknown</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L441">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> tyUnknown = tyFromExpr</code></pre>
+        
+      </div><div class="docs-entry" id="s-bd74a34e52d9">
+        <div><a href="#s-bd74a34e52d9">tyUnknownTypes</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L443">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> tyUnknownTypes = {tyError, tyFromExpr}</code></pre>
+        
+      </div><div class="docs-entry" id="s-1393969572c9">
+        <div><a href="#s-1393969572c9">tyTypeClasses</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L445">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> tyTypeClasses = {tyBuiltInTypeClass, tyCompositeTypeClass, tyUserTypeClass, tyUserTypeClassInst, tyAnd, tyOr, tyNot, tyAnything}</code></pre>
+        
+      </div><div class="docs-entry" id="s-6be2d1b3bd5e">
+        <div><a href="#s-6be2d1b3bd5e">tyMetaTypes</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L449">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> tyMetaTypes = {tyGenericParam, tyTypeDesc, tyUntyped} + tyTypeClasses</code></pre>
+        
+      </div><div class="docs-entry" id="s-553ec3d177fa">
+        <div><a href="#s-553ec3d177fa">tyUserTypeClasses</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L450">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> tyUserTypeClasses = {tyUserTypeClass, tyUserTypeClassInst}</code></pre>
+        
+      </div><div class="docs-entry" id="s-29ec0d2cb36a">
+        <div><a href="#s-29ec0d2cb36a">routineKinds</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L579">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> routineKinds = {skProc, skFunc, skMethod, skIterator, skConverter, skMacro, skTemplate}</code></pre>
+        
+      </div><div class="docs-entry" id="s-17d2fc182a67">
+        <div><a href="#s-17d2fc182a67">tfIncompleteStruct</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L581">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> tfIncompleteStruct = tfVarargs</code></pre>
+        
+      </div><div class="docs-entry" id="s-4e8757d3e6ea">
+        <div><a href="#s-4e8757d3e6ea">tfUnion</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L582">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> tfUnion = tfNoSideEffect</code></pre>
+        
+      </div><div class="docs-entry" id="s-bab6f5a149b4">
+        <div><a href="#s-bab6f5a149b4">tfGcSafe</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L583">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> tfGcSafe = tfThread</code></pre>
+        
+      </div><div class="docs-entry" id="s-3f852a977f9e">
+        <div><a href="#s-3f852a977f9e">tfObjHasKids</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L584">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> tfObjHasKids = tfEnumHasHoles</code></pre>
+        
+      </div><div class="docs-entry" id="s-e5703b0dce53">
+        <div><a href="#s-e5703b0dce53">tfReturnsNew</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L585">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> tfReturnsNew = tfInheritable</code></pre>
+        
+      </div><div class="docs-entry" id="s-ed2c1154e8c1">
+        <div><a href="#s-ed2c1154e8c1">skError</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L586">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> skError = skUnknown</code></pre>
+        
+      </div><div class="docs-entry" id="s-daea63f1fa59">
+        <div><a href="#s-daea63f1fa59">eqTypeFlags</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L589">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> eqTypeFlags = {tfIterator, tfNotNil, tfVarIsPtr}</code></pre>
+        
+      </div><div class="docs-entry" id="s-17c7dfe30b8f">
+        <div><a href="#s-17c7dfe30b8f">ctfeWhitelist</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L673">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> ctfeWhitelist = {mNone, mUnaryLt, mSucc, mPred, mInc, mDec, mOrd, mLengthOpenArray, mLengthStr, mLengthArray, mLengthSeq, mXLenStr, mXLenSeq, mArrGet, mArrPut, mAsgn, mDestroy, mIncl, mExcl, mCard, mChr, mAddI, mSubI, mMulI, mDivI, mModI, mAddF64, mSubF64, mMulF64, mDivF64, mShrI, mShlI, mBitandI, mBitorI, mBitxorI, mMinI, mMaxI, mMinF64, mMaxF64, mAddU, mSubU, mMulU, mDivU, mModU, mEqI, mLeI, mLtI, mEqF64, mLeF64, mLtF64,</code></pre>
+        
+      </div><div class="docs-entry" id="s-e42a6ce079c9">
+        <div><a href="#s-e42a6ce079c9">OverloadableSyms</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L952">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">OverloadableSyms</span> = {skProc, skFunc, skMethod, skIterator, skConverter, skModule, skTemplate, skMacro}</code></pre>
+        
+      </div><div class="docs-entry" id="s-ef466c2357f4">
+        <div><a href="#s-ef466c2357f4">GenericTypes</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L955">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">GenericTypes</span>: <span class="hljs-type">TTypeKinds</span> = {tyGenericInvocation, tyGenericBody, tyGenericParam}</code></pre>
+        
+      </div><div class="docs-entry" id="s-32f79cdc6ac3">
+        <div><a href="#s-32f79cdc6ac3">StructuralEquivTypes</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L958">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">StructuralEquivTypes</span>: <span class="hljs-type">TTypeKinds</span> = {tyNil, tyTuple, tyArray, tySet, tyRange, tyPtr, tyRef, tyVar, tyLent, tySequence, tyProc, tyOpenArray, tyVarargs}</code></pre>
+        
+      </div><div class="docs-entry" id="s-e338eff5edbf">
+        <div><a href="#s-e338eff5edbf">ConcreteTypes</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L962">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ConcreteTypes</span>: <span class="hljs-type">TTypeKinds</span> = {</code></pre>
+        
+      </div><div class="docs-entry" id="s-9a860a388bf2">
+        <div><a href="#s-9a860a388bf2">IntegralTypes</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L969">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">IntegralTypes</span> = {tyBool, tyChar, tyEnum, tyInt..tyInt64, tyFloat..tyFloat128, tyUInt..tyUInt64}</code></pre>
+        
+      </div><div class="docs-entry" id="s-8c5c33894acf">
+        <div><a href="#s-8c5c33894acf">ConstantDataTypes</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L971">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ConstantDataTypes</span>: <span class="hljs-type">TTypeKinds</span> = {tyArray, tySet, tyTuple, tySequence}</code></pre>
+        
+      </div><div class="docs-entry" id="s-6e4b94f542ac">
+        <div><a href="#s-6e4b94f542ac">NilableTypes</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L973">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">NilableTypes</span>: <span class="hljs-type">TTypeKinds</span> = {tyPointer, tyCString, tyRef, tyPtr, tyProc, tyError}</code></pre>
+        
+      </div><div class="docs-entry" id="s-98650ed96c1f">
+        <div><a href="#s-98650ed96c1f">ExportableSymKinds</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L975">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ExportableSymKinds</span> = {skVar, skConst, skProc, skFunc, skMethod, skType, skIterator, skMacro, skTemplate, skConverter, skEnumField, skLet, skStub, skAlias}</code></pre>
+        
+      </div><div class="docs-entry" id="s-0cb5a3f374c1">
+        <div><a href="#s-0cb5a3f374c1">PersistentNodeFlags</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L978">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">PersistentNodeFlags</span>: <span class="hljs-type">TNodeFlags</span> = {nfBase2, nfBase8, nfBase16, nfDotSetter, nfDotField, nfIsRef, nfPreventCg, nfLL, nfFromTemplate, nfDefaultRefsParam, nfExecuteOnReload}</code></pre>
+        
+      </div><div class="docs-entry" id="s-915ec58e3ea9">
+        <div><a href="#s-915ec58e3ea9">namePos</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L983">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> namePos = <span class="hljs-number">0</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-80087a7703d6">
+        <div><a href="#s-80087a7703d6">patternPos</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L984">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> patternPos = <span class="hljs-number">1</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-812a3b2c447d">
+        <div><a href="#s-812a3b2c447d">genericParamsPos</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L985">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> genericParamsPos = <span class="hljs-number">2</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-1f373c3e652c">
+        <div><a href="#s-1f373c3e652c">paramsPos</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L986">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> paramsPos = <span class="hljs-number">3</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-b4f9bdacc35f">
+        <div><a href="#s-b4f9bdacc35f">pragmasPos</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L987">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> pragmasPos = <span class="hljs-number">4</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-c6f633fae4ca">
+        <div><a href="#s-c6f633fae4ca">miscPos</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L988">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> miscPos = <span class="hljs-number">5</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-68fa98074f75">
+        <div><a href="#s-68fa98074f75">bodyPos</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L989">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> bodyPos = <span class="hljs-number">6</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-d1fe5773379e">
+        <div><a href="#s-d1fe5773379e">resultPos</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L990">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> resultPos = <span class="hljs-number">7</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-3e44f0d8e637">
+        <div><a href="#s-3e44f0d8e637">dispatcherPos</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L991">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> dispatcherPos = <span class="hljs-number">8</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-b2c444c6c6c4">
+        <div><a href="#s-b2c444c6c6c4">nkCallKinds</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L993">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> nkCallKinds = {nkCall, nkInfix, nkPrefix, nkPostfix, nkCommand, nkCallStrLit, nkHiddenCallConv}</code></pre>
+        
+      </div><div class="docs-entry" id="s-9871b3d918df">
+        <div><a href="#s-9871b3d918df">nkIdentKinds</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L995">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> nkIdentKinds = {nkIdent, nkSym, nkAccQuoted, nkOpenSymChoice, nkClosedSymChoice}</code></pre>
+        
+      </div><div class="docs-entry" id="s-e1891c53d923">
+        <div><a href="#s-e1891c53d923">nkPragmaCallKinds</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L998">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> nkPragmaCallKinds = {nkExprColonExpr, nkCall, nkCallStrLit}</code></pre>
+        
+      </div><div class="docs-entry" id="s-bd13ea6d22d5">
+        <div><a href="#s-bd13ea6d22d5">nkLiterals</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L999">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> nkLiterals = {nkCharLit..nkTripleStrLit}</code></pre>
+        
+      </div><div class="docs-entry" id="s-a19a8231d6ba">
+        <div><a href="#s-a19a8231d6ba">nkFloatLiterals</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1000">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> nkFloatLiterals = {nkFloatLit..nkFloat128Lit}</code></pre>
+        
+      </div><div class="docs-entry" id="s-ee9b5abc5dee">
+        <div><a href="#s-ee9b5abc5dee">nkLambdaKinds</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1001">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> nkLambdaKinds = {nkLambda, nkDo}</code></pre>
+        
+      </div><div class="docs-entry" id="s-1bf5e47bbddf">
+        <div><a href="#s-1bf5e47bbddf">declarativeDefs</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1002">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> declarativeDefs = {nkProcDef, nkFuncDef, nkMethodDef, nkIteratorDef, nkConverterDef}</code></pre>
+        
+      </div><div class="docs-entry" id="s-68fadae89af8">
+        <div><a href="#s-68fadae89af8">procDefs</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1003">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> procDefs = nkLambdaKinds + declarativeDefs</code></pre>
+        
+      </div><div class="docs-entry" id="s-e0df52222b9b">
+        <div><a href="#s-e0df52222b9b">nkSymChoices</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1005">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> nkSymChoices = {nkClosedSymChoice, nkOpenSymChoice}</code></pre>
+        
+      </div><div class="docs-entry" id="s-a856c381c5c5">
+        <div><a href="#s-a856c381c5c5">nkStrKinds</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1006">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> nkStrKinds = {nkStrLit..nkTripleStrLit}</code></pre>
+        
+      </div><div class="docs-entry" id="s-3371756bf8fd">
+        <div><a href="#s-3371756bf8fd">skLocalVars</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1008">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> skLocalVars = {skVar, skLet, skForVar, skParam, skResult}</code></pre>
+        
+      </div><div class="docs-entry" id="s-49c975c0aa43">
+        <div><a href="#s-49c975c0aa43">skProcKinds</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1009">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> skProcKinds = {skProc, skFunc, skTemplate, skMacro, skIterator, skMethod, skConverter}</code></pre>
+        
+      </div><div class="docs-entry" id="s-817db761112a">
+        <div><a href="#s-817db761112a">GrowthFactor</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1135">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">GrowthFactor</span> = <span class="hljs-number">2</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-db6246cdb169">
+        <div><a href="#s-db6246cdb169">StartSize</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1136">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">StartSize</span> = <span class="hljs-number">8</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-2a965edc07fd">
+        <div><a href="#s-2a965edc07fd">UnspecifiedLockLevel</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1247">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UnspecifiedLockLevel</span> = <span class="hljs-type">TLockLevel</span>(-<span class="hljs-number">1&#x27;i16</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-b09bc4fe4c6b">
+        <div><a href="#s-b09bc4fe4c6b">MaxLockLevel</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1248">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">MaxLockLevel</span> = <span class="hljs-number">1000&#x27;i16</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-fc79f6afab07">
+        <div><a href="#s-fc79f6afab07">UnknownLockLevel</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1249">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UnknownLockLevel</span> = <span class="hljs-type">TLockLevel</span>(<span class="hljs-number">1001&#x27;i16</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-f5de5db33647">
+        <div><a href="#s-f5de5db33647">AttachedOpToStr</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1250">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">AttachedOpToStr</span>: <span class="hljs-type">array</span>[<span class="hljs-type">TTypeAttachedOp</span>, <span class="hljs-type">string</span>] = [<span class="hljs-string">&quot;=destroy&quot;</span>, <span class="hljs-string">&quot;=&quot;</span>, <span class="hljs-string">&quot;=sink&quot;</span>, <span class="hljs-string">&quot;=deepcopy&quot;</span>]</code></pre>
+        
+      </div></section><section id="kind-var"><h2>Variables <small>1</small></h2>
+      <div class="docs-entry" id="s-ab232090d4d0">
+        <div><a href="#s-ab232090d4d0">ggDebug</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1012">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">var</span> ggDebug <span class="hljs-meta">{.deprecated.}</span>: <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">convenience switch for trying out things</div>
+      </div></section><section id="kind-proc"><h2>Procedures <small>80</small></h2>
+      <div class="docs-entry" id="s-8d25bbda215c">
+        <div><a href="#s-8d25bbda215c">isCallExpr</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1016">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> isCallExpr(n: <span class="hljs-type">PNode</span>): <span class="hljs-type">bool</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-934af975c143">
+        <div><a href="#s-934af975c143">discardSons</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1019">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> discardSons(father: <span class="hljs-type">PNode</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-891a4ae851e3">
+        <div><a href="#s-891a4ae851e3">len</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1021">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> len(n: <span class="hljs-type">PNode</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-103747d5f8fd">
+        <div><a href="#s-103747d5f8fd">safeLen</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1028">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> safeLen(n: <span class="hljs-type">PNode</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">works even for leaves.</div>
+      </div><div class="docs-entry" id="s-42b3509a2174">
+        <div><a href="#s-42b3509a2174">safeArrLen</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1033">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> safeArrLen(n: <span class="hljs-type">PNode</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">works for array-like objects (strings passed as openArray in VM).</div>
+      </div><div class="docs-entry" id="s-8ec52cb98abe">
+        <div><a href="#s-8ec52cb98abe">add</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1039">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> add(father, son: <span class="hljs-type">PNode</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-a7fb97b9cdfa">
+        <div><a href="#s-a7fb97b9cdfa">newNode</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1057">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newNode(kind: <span class="hljs-type">TNodeKind</span>): <span class="hljs-type">PNode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-12d8ce3b9d23">
+        <div><a href="#s-12d8ce3b9d23">newTree</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1071">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newTree(kind: <span class="hljs-type">TNodeKind</span>; children: <span class="hljs-type">varargs</span>[<span class="hljs-type">PNode</span>]): <span class="hljs-type">PNode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-a7b592bf5d6c">
+        <div><a href="#s-a7b592bf5d6c">newSym</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1080">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newSym(symKind: <span class="hljs-type">TSymKind</span>, name: <span class="hljs-type">PIdent</span>, owner: <span class="hljs-type">PSym</span>, info: <span class="hljs-type">TLineInfo</span>): <span class="hljs-type">PSym</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-a8c2e5481c9c">
+        <div><a href="#s-a8c2e5481c9c">astdef</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1091">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> astdef(s: <span class="hljs-type">PSym</span>): <span class="hljs-type">PNode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-902bc2db06fe">
+        <div><a href="#s-902bc2db06fe">isMetaType</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1098">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> isMetaType(t: <span class="hljs-type">PType</span>): <span class="hljs-type">bool</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-79ca65ac940d">
+        <div><a href="#s-79ca65ac940d">isUnresolvedStatic</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1103">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> isUnresolvedStatic(t: <span class="hljs-type">PType</span>): <span class="hljs-type">bool</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-b15a05226144">
+        <div><a href="#s-b15a05226144">linkTo</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1106">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> linkTo(t: <span class="hljs-type">PType</span>, s: <span class="hljs-type">PSym</span>): <span class="hljs-type">PType</span> <span class="hljs-meta">{.discardable.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-4d1de5797004">
+        <div><a href="#s-4d1de5797004">linkTo</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1111">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> linkTo(s: <span class="hljs-type">PSym</span>, t: <span class="hljs-type">PType</span>): <span class="hljs-type">PSym</span> <span class="hljs-meta">{.discardable.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-23ec9e38fb00">
+        <div><a href="#s-23ec9e38fb00">appendToModule</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1124">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> appendToModule(m: <span class="hljs-type">PSym</span>, n: <span class="hljs-type">PNode</span>)</code></pre>
+        <div class="docs-description">The compiler will use this internally to add nodes that will be
+appended to the module after the sem pass</div>
+      </div><div class="docs-entry" id="s-e94c6f8949ff">
+        <div><a href="#s-e94c6f8949ff">copyStrTable</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1138">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> copyStrTable(dest: <span class="hljs-keyword">var</span> <span class="hljs-type">TStrTable</span>, src: <span class="hljs-type">TStrTable</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-111a529760d5">
+        <div><a href="#s-111a529760d5">copyIdTable</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1143">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> copyIdTable(dest: <span class="hljs-keyword">var</span> <span class="hljs-type">TIdTable</span>, src: <span class="hljs-type">TIdTable</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-62f603d772aa">
+        <div><a href="#s-62f603d772aa">copyObjectSet</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1148">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> copyObjectSet(dest: <span class="hljs-keyword">var</span> <span class="hljs-type">TObjectSet</span>, src: <span class="hljs-type">TObjectSet</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-9fe15532e676">
+        <div><a href="#s-9fe15532e676">discardSons</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1153">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> discardSons(father: <span class="hljs-type">PNode</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-95a132f50f9c">
+        <div><a href="#s-95a132f50f9c">withInfo</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1159">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> withInfo(n: <span class="hljs-type">PNode</span>, info: <span class="hljs-type">TLineInfo</span>): <span class="hljs-type">PNode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-7b74c71efb95">
+        <div><a href="#s-7b74c71efb95">newIdentNode</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1163">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newIdentNode(ident: <span class="hljs-type">PIdent</span>, info: <span class="hljs-type">TLineInfo</span>): <span class="hljs-type">PNode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-0426e328a827">
+        <div><a href="#s-0426e328a827">newSymNode</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1168">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newSymNode(sym: <span class="hljs-type">PSym</span>): <span class="hljs-type">PNode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-1842bcfe328c">
+        <div><a href="#s-1842bcfe328c">newSymNode</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1174">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newSymNode(sym: <span class="hljs-type">PSym</span>, info: <span class="hljs-type">TLineInfo</span>): <span class="hljs-type">PNode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-38f675443d12">
+        <div><a href="#s-38f675443d12">newNodeI</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1180">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newNodeI(kind: <span class="hljs-type">TNodeKind</span>, info: <span class="hljs-type">TLineInfo</span>): <span class="hljs-type">PNode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-b953950137b7">
+        <div><a href="#s-b953950137b7">newNodeI</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1191">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newNodeI(kind: <span class="hljs-type">TNodeKind</span>, info: <span class="hljs-type">TLineInfo</span>, children: <span class="hljs-type">int</span>): <span class="hljs-type">PNode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-d44785dcdf77">
+        <div><a href="#s-d44785dcdf77">newNode</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1204">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newNode(kind: <span class="hljs-type">TNodeKind</span>, info: <span class="hljs-type">TLineInfo</span>, sons: <span class="hljs-type">TNodeSeq</span> = @[], typ: <span class="hljs-type">PType</span> = <span class="hljs-keyword">nil</span>): <span class="hljs-type">PNode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-2ac346f9e77f">
+        <div><a href="#s-2ac346f9e77f">newNodeIT</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1219">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newNodeIT(kind: <span class="hljs-type">TNodeKind</span>, info: <span class="hljs-type">TLineInfo</span>, typ: <span class="hljs-type">PType</span>): <span class="hljs-type">PNode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-39468d823c47">
+        <div><a href="#s-39468d823c47">newStrNode</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1224">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newStrNode(kind: <span class="hljs-type">TNodeKind</span>, strVal: <span class="hljs-type">string</span>): <span class="hljs-type">PNode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-7d35ab1d5d18">
+        <div><a href="#s-7d35ab1d5d18">newStrNode</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1228">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newStrNode(strVal: <span class="hljs-type">string</span>; info: <span class="hljs-type">TLineInfo</span>): <span class="hljs-type">PNode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-ce2bb9ca55f0">
+        <div><a href="#s-ce2bb9ca55f0">addSon</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1232">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> addSon(father, son: <span class="hljs-type">PNode</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-a6e4257700cf">
+        <div><a href="#s-a6e4257700cf">newProcNode</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1238">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newProcNode(kind: <span class="hljs-type">TNodeKind</span>, info: <span class="hljs-type">TLineInfo</span>, body: <span class="hljs-type">PNode</span>, params, name, pattern, genericParams, pragmas, exceptions: <span class="hljs-type">PNode</span>): <span class="hljs-type">PNode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-da286f1b6cbf">
+        <div><a href="#s-da286f1b6cbf">$</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1252">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `$`(x: <span class="hljs-type">TLockLevel</span>): <span class="hljs-type">string</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-4d7ed94e21f5">
+        <div><a href="#s-4d7ed94e21f5">$</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1257">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `$`(s: <span class="hljs-type">PSym</span>): <span class="hljs-type">string</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-cc79f514c986">
+        <div><a href="#s-cc79f514c986">newType</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1263">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newType(kind: <span class="hljs-type">TTypeKind</span>, owner: <span class="hljs-type">PSym</span>): <span class="hljs-type">PType</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-43a0024222de">
+        <div><a href="#s-43a0024222de">newSons</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1278">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newSons(father: <span class="hljs-type">PNode</span>, length: <span class="hljs-type">int</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-eb8f42b7a847">
+        <div><a href="#s-eb8f42b7a847">newSons</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1287">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newSons(father: <span class="hljs-type">PType</span>, length: <span class="hljs-type">int</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-2f82e051c5f7">
+        <div><a href="#s-2f82e051c5f7">sonsLen</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1296">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> sonsLen(n: <span class="hljs-type">PType</span>): <span class="hljs-type">int</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-167e3a7538f5">
+        <div><a href="#s-167e3a7538f5">len</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1297">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> len(n: <span class="hljs-type">PType</span>): <span class="hljs-type">int</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-652bbbc9f68b">
+        <div><a href="#s-652bbbc9f68b">sonsLen</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1298">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> sonsLen(n: <span class="hljs-type">PNode</span>): <span class="hljs-type">int</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-fb3d0cec167d">
+        <div><a href="#s-fb3d0cec167d">lastSon</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1299">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> lastSon(n: <span class="hljs-type">PNode</span>): <span class="hljs-type">PNode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-35009c86bfec">
+        <div><a href="#s-35009c86bfec">lastSon</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1300">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> lastSon(n: <span class="hljs-type">PType</span>): <span class="hljs-type">PType</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-8450b4afaff2">
+        <div><a href="#s-8450b4afaff2">assignType</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1302">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> assignType(dest, src: <span class="hljs-type">PType</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-a9338171e57a">
+        <div><a href="#s-a9338171e57a">copyType</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1322">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> copyType(t: <span class="hljs-type">PType</span>, owner: <span class="hljs-type">PSym</span>, keepId: <span class="hljs-type">bool</span>): <span class="hljs-type">PType</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-fb09832aae75">
+        <div><a href="#s-fb09832aae75">exactReplica</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1329">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> exactReplica(t: <span class="hljs-type">PType</span>): <span class="hljs-type">PType</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-3bb36a5fb395">
+        <div><a href="#s-3bb36a5fb395">copySym</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1331">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> copySym(s: <span class="hljs-type">PSym</span>): <span class="hljs-type">PSym</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-90e5353f5d6f">
+        <div><a href="#s-90e5353f5d6f">initStrTable</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1345">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> initStrTable(x: <span class="hljs-keyword">var</span> <span class="hljs-type">TStrTable</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-9066457911ba">
+        <div><a href="#s-9066457911ba">newStrTable</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1349">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newStrTable: <span class="hljs-type">TStrTable</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-c2c0c7a661f2">
+        <div><a href="#s-c2c0c7a661f2">initIdTable</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1352">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> initIdTable(x: <span class="hljs-keyword">var</span> <span class="hljs-type">TIdTable</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-574b43fecb52">
+        <div><a href="#s-574b43fecb52">newIdTable</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1356">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newIdTable: <span class="hljs-type">TIdTable</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-a9d6f883778f">
+        <div><a href="#s-a9d6f883778f">resetIdTable</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1359">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> resetIdTable(x: <span class="hljs-keyword">var</span> <span class="hljs-type">TIdTable</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-506445ad3209">
+        <div><a href="#s-506445ad3209">initObjectSet</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1365">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> initObjectSet(x: <span class="hljs-keyword">var</span> <span class="hljs-type">TObjectSet</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-964a5bdae273">
+        <div><a href="#s-964a5bdae273">initIdNodeTable</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1369">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> initIdNodeTable(x: <span class="hljs-keyword">var</span> <span class="hljs-type">TIdNodeTable</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-e076615672e7">
+        <div><a href="#s-e076615672e7">initNodeTable</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1373">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> initNodeTable(x: <span class="hljs-keyword">var</span> <span class="hljs-type">TNodeTable</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-56252ca53945">
+        <div><a href="#s-56252ca53945">skipTypes</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1377">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> skipTypes(t: <span class="hljs-type">PType</span>, kinds: <span class="hljs-type">TTypeKinds</span>): <span class="hljs-type">PType</span></code></pre>
+        <div class="docs-description">Used throughout the compiler code to test whether a type tree contains or
+doesn&#39;t contain a specific type/types - it is often the case that only the
+last child nodes of a type tree need to be searched. This is a really hot
+path within the compiler!</div>
+      </div><div class="docs-entry" id="s-c647d933b515">
+        <div><a href="#s-c647d933b515">skipTypes</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1385">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> skipTypes(t: <span class="hljs-type">PType</span>, kinds: <span class="hljs-type">TTypeKinds</span>; maxIters: <span class="hljs-type">int</span>): <span class="hljs-type">PType</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-2504fd8a5bed">
+        <div><a href="#s-2504fd8a5bed">skipTypesOrNil</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1393">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> skipTypesOrNil(t: <span class="hljs-type">PType</span>, kinds: <span class="hljs-type">TTypeKinds</span>): <span class="hljs-type">PType</span></code></pre>
+        <div class="docs-description">same as skipTypes but handles &#39;nil&#39;</div>
+      </div><div class="docs-entry" id="s-f8317fcf57ca">
+        <div><a href="#s-f8317fcf57ca">isGCedMem</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1400">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> isGCedMem(t: <span class="hljs-type">PType</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-06402e885674">
+        <div><a href="#s-06402e885674">propagateToOwner</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1404">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> propagateToOwner(owner, elem: <span class="hljs-type">PType</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-c11555e3cba6">
+        <div><a href="#s-c11555e3cba6">rawAddSon</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1442">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> rawAddSon(father, son: <span class="hljs-type">PType</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-8e903bcfcaa1">
+        <div><a href="#s-8e903bcfcaa1">rawAddSonNoPropagationOfTypeFlags</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1448">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> rawAddSonNoPropagationOfTypeFlags(father, son: <span class="hljs-type">PType</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-897687f154b1">
+        <div><a href="#s-897687f154b1">addSonNilAllowed</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1453">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> addSonNilAllowed(father, son: <span class="hljs-type">PNode</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-08d48c191d4a">
+        <div><a href="#s-08d48c191d4a">delSon</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1458">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> delSon(father: <span class="hljs-type">PNode</span>, idx: <span class="hljs-type">int</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-165e77afdb8e">
+        <div><a href="#s-165e77afdb8e">copyNode</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1467">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> copyNode(src: <span class="hljs-type">PNode</span>): <span class="hljs-type">PNode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-0af28ae10d2d">
+        <div><a href="#s-0af28ae10d2d">shallowCopy</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1486">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> shallowCopy(src: <span class="hljs-type">PNode</span>): <span class="hljs-type">PNode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-6eb1c78a967a">
+        <div><a href="#s-6eb1c78a967a">copyTree</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1503">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> copyTree(src: <span class="hljs-type">PNode</span>): <span class="hljs-type">PNode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-a4d82dd6312e">
+        <div><a href="#s-a4d82dd6312e">hasSonWith</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1525">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> hasSonWith(n: <span class="hljs-type">PNode</span>, kind: <span class="hljs-type">TNodeKind</span>): <span class="hljs-type">bool</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-e45b485b238a">
+        <div><a href="#s-e45b485b238a">hasNilSon</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1531">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> hasNilSon(n: <span class="hljs-type">PNode</span>): <span class="hljs-type">bool</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-1837a5b5357a">
+        <div><a href="#s-1837a5b5357a">containsNode</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1539">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> containsNode(n: <span class="hljs-type">PNode</span>, kinds: <span class="hljs-type">TNodeKinds</span>): <span class="hljs-type">bool</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-fdf76bbfb5ef">
+        <div><a href="#s-fdf76bbfb5ef">hasSubnodeWith</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1547">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> hasSubnodeWith(n: <span class="hljs-type">PNode</span>, kind: <span class="hljs-type">TNodeKind</span>): <span class="hljs-type">bool</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-d0accaf5a2cb">
+        <div><a href="#s-d0accaf5a2cb">getStr</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1556">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> getStr(a: <span class="hljs-type">PNode</span>): <span class="hljs-type">string</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-bfe3e3f1bc9c">
+        <div><a href="#s-bfe3e3f1bc9c">getStrOrChar</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1571">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> getStrOrChar(a: <span class="hljs-type">PNode</span>): <span class="hljs-type">string</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-d9db6812e4b3">
+        <div><a href="#s-d9db6812e4b3">isGenericRoutine</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1580">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> isGenericRoutine(s: <span class="hljs-type">PSym</span>): <span class="hljs-type">bool</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-cde5e3acac16">
+        <div><a href="#s-cde5e3acac16">skipGenericOwner</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1587">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> skipGenericOwner(s: <span class="hljs-type">PSym</span>): <span class="hljs-type">PSym</span></code></pre>
+        <div class="docs-description">Generic instantiations are owned by their originating generic
+symbol. This proc skips such owners and goes straight to the owner
+of the generic itself (the module or the enclosing proc).</div>
+      </div><div class="docs-entry" id="s-09408caeecbe">
+        <div><a href="#s-09408caeecbe">originatingModule</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1596">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> originatingModule(s: <span class="hljs-type">PSym</span>): <span class="hljs-type">PSym</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-2347f09aa740">
+        <div><a href="#s-2347f09aa740">isRoutine</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1600">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> isRoutine(s: <span class="hljs-type">PSym</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-6ea11cff6257">
+        <div><a href="#s-6ea11cff6257">isCompileTimeProc</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1603">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> isCompileTimeProc(s: <span class="hljs-type">PSym</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-c0b1fa2e1940">
+        <div><a href="#s-c0b1fa2e1940">isRunnableExamples</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1607">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> isRunnableExamples(n: <span class="hljs-type">PNode</span>): <span class="hljs-type">bool</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-ed3388c7996f">
+        <div><a href="#s-ed3388c7996f">requiredParams</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1612">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> requiredParams(s: <span class="hljs-type">PSym</span>): <span class="hljs-type">int</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-dcb0ac1ec05f">
+        <div><a href="#s-dcb0ac1ec05f">hasPattern</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1621">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> hasPattern(s: <span class="hljs-type">PSym</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-bd3b064943f7">
+        <div><a href="#s-bd3b064943f7">isAtom</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1630">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> isAtom(n: <span class="hljs-type">PNode</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        
+      </div></section><section id="kind-template"><h2>Templates <small>7</small></h2>
+      <div class="docs-entry" id="s-822b2a54150c">
+        <div><a href="#s-822b2a54150c">[]</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1047">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> `[]`(n: <span class="hljs-type">Indexable</span>, i: <span class="hljs-type">int</span>): <span class="hljs-type">Indexable</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-d53cd7438574">
+        <div><a href="#s-d53cd7438574">[]=</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1048">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> `[]=`(n: <span class="hljs-type">Indexable</span>, i: <span class="hljs-type">int</span>; x: <span class="hljs-type">Indexable</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-991487898000">
+        <div><a href="#s-991487898000">[]</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1050">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> `[]`(n: <span class="hljs-type">Indexable</span>, i: <span class="hljs-type">BackwardsIndex</span>): <span class="hljs-type">Indexable</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-fa0a9ded3211">
+        <div><a href="#s-fa0a9ded3211">[]=</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1051">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> `[]=`(n: <span class="hljs-type">Indexable</span>, i: <span class="hljs-type">BackwardsIndex</span>; x: <span class="hljs-type">Indexable</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-e9b9613a3220">
+        <div><a href="#s-e9b9613a3220">previouslyInferred</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1077">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> previouslyInferred(t: <span class="hljs-type">PType</span>): <span class="hljs-type">PType</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-93af806cbf0f">
+        <div><a href="#s-93af806cbf0f">fileIdx</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1116">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> fileIdx(c: <span class="hljs-type">PSym</span>): <span class="hljs-type">FileIndex</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-c52b34520db5">
+        <div><a href="#s-c52b34520db5">filename</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1120">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> filename(c: <span class="hljs-type">PSym</span>): <span class="hljs-type">string</span></code></pre>
+        
+      </div></section><section id="kind-iterator"><h2>Iterators <small>2</small></h2>
+      <div class="docs-entry" id="s-2098cfd6af3e">
+        <div><a href="#s-2098cfd6af3e">items</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1624">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> items(n: <span class="hljs-type">PNode</span>): <span class="hljs-type">PNode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-ebddb81d5042">
+        <div><a href="#s-ebddb81d5042">pairs</a> <a href="https://github.com/nim-lang/c2nim/blob/5753fa7658ed50432ea6c2df84f0a45e36bcb2ea/compiler/ast.nim#L1627">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> pairs(n: <span class="hljs-type">PNode</span>): <span class="hljs-keyword">tuple</span>[i: <span class="hljs-type">int</span>, n: <span class="hljs-type">PNode</span>]</code></pre>
+        
+      </div></section>
+    </article></div></div>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

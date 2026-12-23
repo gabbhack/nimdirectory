@@ -1,0 +1,582 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>illwill · illwill 0.4.1 · Nim Directory</title>
+  <meta name="description" content="illwill in illwill 0.4.1. 59 API symbols, signatures and source links.">
+  <link rel="canonical" href="https://nimble.eu.org/docs/illwill/0.4.1/m-f8794ea39d96.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="illwill · illwill 0.4.1 · Nim Directory">
+  <meta property="og:description" content="illwill in illwill 0.4.1. 59 API symbols, signatures and source links.">
+  <meta property="og:url" content="https://nimble.eu.org/docs/illwill/0.4.1/m-f8794ea39d96.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="illwill · illwill 0.4.1 · Nim Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="illwill · illwill 0.4.1 · Nim Directory">
+  <meta name="twitter:description" content="illwill in illwill 0.4.1. 59 API symbols, signatures and source links.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta name="twitter:image:alt" content="illwill · illwill 0.4.1 · Nim Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
+    <div class="docs">
+    <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/illwill/0.4.1/">illwill 0.4.1</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><a href="/docs/illwill/devel/m-f8794ea39d96.html">devel</a><strong aria-current="page">0.4.1</strong><a href="/docs/illwill/0.4.0/m-f8794ea39d96.html">0.4.0</a></nav>
+      <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>12</small></li><li><a href="#kind-proc">Procedures</a><small>46</small></li><li><a href="#kind-macro">Macros</a><small>1</small></li></ul></nav>
+      <details><summary>All modules · 1</summary><ul class="docs-list"><li><a href="/docs/illwill/0.4.1/m-f8794ea39d96.html">illwill</a></li></ul></details>
+    </aside>
+    <article><h1>illwill</h1><p>Compiler documentation · <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim">View source ↗</a></p>
+    <div class="docs-description">Authors:John Novak
+This is a curses inspired simple terminal library that aims to make writing cross-platform text mode applications easier. The main features are:
+Non-blocking keyboard input
+Support for key combinations and special keys available in the standard Windows Console (<code>cmd.exe</code>) and most common POSIX terminals
+Virtual terminal buffers with double-buffering support (only display changes from the previous frame and minimise the number of attribute changes to reduce CPU usage)
+Simple graphics using UTF-8 box drawing symbols
+Full-screen support with restoring the contents of the terminal after exit (restoring works only on POSIX)
+Basic suspend/continue (<code><span class="hljs-type">SIGTSTP</span></code>, <code><span class="hljs-type">SIGCONT</span></code>) support on POSIX
+Basic mouse support
+
+The module depends only on the standard terminal module. However, you should not use any terminal functions directly, neither should you use <code>echo</code>, <code>write</code> or other similar functions for output. You should only use the interface provided by the module to interact with the terminal.
+The following symbols are exported from the terminal module (these are safe to use):
+terminalWidth()
+terminalHeight()
+terminalSize()
+hideCursor()
+showCursor()
+Style</div>
+    
+    <section id="kind-type"><h2>Types <small>12</small></h2>
+      <div class="docs-entry" id="s-67bfa24b8814">
+        <div><a href="#s-67bfa24b8814">ForegroundColor</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L45">Source ↗</a></div>
+        <pre><code><span class="hljs-type">ForegroundColor</span> = <span class="hljs-keyword">enum</span>
+  fgNone = <span class="hljs-number">0</span>,               <span class="hljs-comment">## default</span>
+  fgBlack = <span class="hljs-number">30</span>,             <span class="hljs-comment">## black</span>
+  fgRed,                    <span class="hljs-comment">## red</span>
+  fgGreen,                  <span class="hljs-comment">## green</span>
+  fgYellow,                 <span class="hljs-comment">## yellow</span>
+  fgBlue,                   <span class="hljs-comment">## blue</span>
+  fgMagenta,                <span class="hljs-comment">## magenta</span>
+  fgCyan,                   <span class="hljs-comment">## cyan</span>
+  fgWhite                    <span class="hljs-comment">## white</span></code></pre>
+        <div class="docs-description">Foreground colors</div>
+      </div><div class="docs-entry" id="s-f9f2d5434f68">
+        <div><a href="#s-f9f2d5434f68">BackgroundColor</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L56">Source ↗</a></div>
+        <pre><code><span class="hljs-type">BackgroundColor</span> = <span class="hljs-keyword">enum</span>
+  bgNone = <span class="hljs-number">0</span>,               <span class="hljs-comment">## default (transparent)</span>
+  bgBlack = <span class="hljs-number">40</span>,             <span class="hljs-comment">## black</span>
+  bgRed,                    <span class="hljs-comment">## red</span>
+  bgGreen,                  <span class="hljs-comment">## green</span>
+  bgYellow,                 <span class="hljs-comment">## yellow</span>
+  bgBlue,                   <span class="hljs-comment">## blue</span>
+  bgMagenta,                <span class="hljs-comment">## magenta</span>
+  bgCyan,                   <span class="hljs-comment">## cyan</span>
+  bgWhite                    <span class="hljs-comment">## white</span></code></pre>
+        <div class="docs-description">Background colors</div>
+      </div><div class="docs-entry" id="s-1898dc596c27">
+        <div><a href="#s-1898dc596c27">Key</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L67">Source ↗</a></div>
+        <pre><code><span class="hljs-type">Key</span> <span class="hljs-meta">{.pure.}</span> = <span class="hljs-keyword">enum</span>
+  <span class="hljs-type">None</span> = (-<span class="hljs-number">1</span>, <span class="hljs-string">&quot;None&quot;</span>), <span class="hljs-type">CtrlA</span> = (<span class="hljs-number">1</span>, <span class="hljs-string">&quot;CtrlA&quot;</span>), <span class="hljs-type">CtrlB</span> = (<span class="hljs-number">2</span>, <span class="hljs-string">&quot;CtrlB&quot;</span>),
+  <span class="hljs-type">CtrlC</span> = (<span class="hljs-number">3</span>, <span class="hljs-string">&quot;CtrlC&quot;</span>), <span class="hljs-type">CtrlD</span> = (<span class="hljs-number">4</span>, <span class="hljs-string">&quot;CtrlD&quot;</span>), <span class="hljs-type">CtrlE</span> = (<span class="hljs-number">5</span>, <span class="hljs-string">&quot;CtrlE&quot;</span>),
+  <span class="hljs-type">CtrlF</span> = (<span class="hljs-number">6</span>, <span class="hljs-string">&quot;CtrlF&quot;</span>), <span class="hljs-type">CtrlG</span> = (<span class="hljs-number">7</span>, <span class="hljs-string">&quot;CtrlG&quot;</span>), <span class="hljs-type">CtrlH</span> = (<span class="hljs-number">8</span>, <span class="hljs-string">&quot;CtrlH&quot;</span>),
+  <span class="hljs-type">Tab</span> = (<span class="hljs-number">9</span>, <span class="hljs-string">&quot;Tab&quot;</span>), <span class="hljs-type">CtrlJ</span> = (<span class="hljs-number">10</span>, <span class="hljs-string">&quot;CtrlJ&quot;</span>), <span class="hljs-type">CtrlK</span> = (<span class="hljs-number">11</span>, <span class="hljs-string">&quot;CtrlK&quot;</span>),
+  <span class="hljs-type">CtrlL</span> = (<span class="hljs-number">12</span>, <span class="hljs-string">&quot;CtrlL&quot;</span>), <span class="hljs-type">Enter</span> = (<span class="hljs-number">13</span>, <span class="hljs-string">&quot;Enter&quot;</span>), <span class="hljs-type">CtrlN</span> = (<span class="hljs-number">14</span>, <span class="hljs-string">&quot;CtrlN&quot;</span>),
+  <span class="hljs-type">CtrlO</span> = (<span class="hljs-number">15</span>, <span class="hljs-string">&quot;CtrlO&quot;</span>), <span class="hljs-type">CtrlP</span> = (<span class="hljs-number">16</span>, <span class="hljs-string">&quot;CtrlP&quot;</span>), <span class="hljs-type">CtrlQ</span> = (<span class="hljs-number">17</span>, <span class="hljs-string">&quot;CtrlQ&quot;</span>),
+  <span class="hljs-type">CtrlR</span> = (<span class="hljs-number">18</span>, <span class="hljs-string">&quot;CtrlR&quot;</span>), <span class="hljs-type">CtrlS</span> = (<span class="hljs-number">19</span>, <span class="hljs-string">&quot;CtrlS&quot;</span>), <span class="hljs-type">CtrlT</span> = (<span class="hljs-number">20</span>, <span class="hljs-string">&quot;CtrlT&quot;</span>),
+  <span class="hljs-type">CtrlU</span> = (<span class="hljs-number">21</span>, <span class="hljs-string">&quot;CtrlU&quot;</span>), <span class="hljs-type">CtrlV</span> = (<span class="hljs-number">22</span>, <span class="hljs-string">&quot;CtrlV&quot;</span>), <span class="hljs-type">CtrlW</span> = (<span class="hljs-number">23</span>, <span class="hljs-string">&quot;CtrlW&quot;</span>),
+  <span class="hljs-type">CtrlX</span> = (<span class="hljs-number">24</span>, <span class="hljs-string">&quot;CtrlX&quot;</span>), <span class="hljs-type">CtrlY</span> = (<span class="hljs-number">25</span>, <span class="hljs-string">&quot;CtrlY&quot;</span>), <span class="hljs-type">CtrlZ</span> = (<span class="hljs-number">26</span>, <span class="hljs-string">&quot;CtrlZ&quot;</span>),
+  <span class="hljs-type">Escape</span> = (<span class="hljs-number">27</span>, <span class="hljs-string">&quot;Escape&quot;</span>), <span class="hljs-type">CtrlBackslash</span> = (<span class="hljs-number">28</span>, <span class="hljs-string">&quot;CtrlBackslash&quot;</span>),
+  <span class="hljs-type">CtrlRightBracket</span> = (<span class="hljs-number">29</span>, <span class="hljs-string">&quot;CtrlRightBracket&quot;</span>), <span class="hljs-type">Space</span> = (<span class="hljs-number">32</span>, <span class="hljs-string">&quot;Space&quot;</span>),
+  <span class="hljs-type">ExclamationMark</span> = (<span class="hljs-number">33</span>, <span class="hljs-string">&quot;ExclamationMark&quot;</span>), <span class="hljs-type">DoubleQuote</span> = (<span class="hljs-number">34</span>, <span class="hljs-string">&quot;DoubleQuote&quot;</span>),
+  <span class="hljs-type">Hash</span> = (<span class="hljs-number">35</span>, <span class="hljs-string">&quot;Hash&quot;</span>), <span class="hljs-type">Dollar</span> = (<span class="hljs-number">36</span>, <span class="hljs-string">&quot;Dollar&quot;</span>), <span class="hljs-type">Percent</span> = (<span class="hljs-number">37</span>, <span class="hljs-string">&quot;Percent&quot;</span>),
+  <span class="hljs-type">Ampersand</span> = (<span class="hljs-number">38</span>, <span class="hljs-string">&quot;Ampersand&quot;</span>), <span class="hljs-type">SingleQuote</span> = (<span class="hljs-number">39</span>, <span class="hljs-string">&quot;SingleQuote&quot;</span>),
+  <span class="hljs-type">LeftParen</span> = (<span class="hljs-number">40</span>, <span class="hljs-string">&quot;LeftParen&quot;</span>), <span class="hljs-type">RightParen</span> = (<span class="hljs-number">41</span>, <span class="hljs-string">&quot;RightParen&quot;</span>),
+  <span class="hljs-type">Asterisk</span> = (<span class="hljs-number">42</span>, <span class="hljs-string">&quot;Asterisk&quot;</span>), <span class="hljs-type">Plus</span> = (<span class="hljs-number">43</span>, <span class="hljs-string">&quot;Plus&quot;</span>), <span class="hljs-type">Comma</span> = (<span class="hljs-number">44</span>, <span class="hljs-string">&quot;Comma&quot;</span>),
+  <span class="hljs-type">Minus</span> = (<span class="hljs-number">45</span>, <span class="hljs-string">&quot;Minus&quot;</span>), <span class="hljs-type">Dot</span> = (<span class="hljs-number">46</span>, <span class="hljs-string">&quot;Dot&quot;</span>), <span class="hljs-type">Slash</span> = (<span class="hljs-number">47</span>, <span class="hljs-string">&quot;Slash&quot;</span>),
+  <span class="hljs-type">Zero</span> = (<span class="hljs-number">48</span>, <span class="hljs-string">&quot;Zero&quot;</span>), <span class="hljs-type">One</span> = (<span class="hljs-number">49</span>, <span class="hljs-string">&quot;One&quot;</span>), <span class="hljs-type">Two</span> = (<span class="hljs-number">50</span>, <span class="hljs-string">&quot;Two&quot;</span>),
+  <span class="hljs-type">Three</span> = (<span class="hljs-number">51</span>, <span class="hljs-string">&quot;Three&quot;</span>), <span class="hljs-type">Four</span> = (<span class="hljs-number">52</span>, <span class="hljs-string">&quot;Four&quot;</span>), <span class="hljs-type">Five</span> = (<span class="hljs-number">53</span>, <span class="hljs-string">&quot;Five&quot;</span>),
+  <span class="hljs-type">Six</span> = (<span class="hljs-number">54</span>, <span class="hljs-string">&quot;Six&quot;</span>), <span class="hljs-type">Seven</span> = (<span class="hljs-number">55</span>, <span class="hljs-string">&quot;Seven&quot;</span>), <span class="hljs-type">Eight</span> = (<span class="hljs-number">56</span>, <span class="hljs-string">&quot;Eight&quot;</span>),
+  <span class="hljs-type">Nine</span> = (<span class="hljs-number">57</span>, <span class="hljs-string">&quot;Nine&quot;</span>), <span class="hljs-type">Colon</span> = (<span class="hljs-number">58</span>, <span class="hljs-string">&quot;Colon&quot;</span>), <span class="hljs-type">Semicolon</span> = (<span class="hljs-number">59</span>, <span class="hljs-string">&quot;Semicolon&quot;</span>),
+  <span class="hljs-type">LessThan</span> = (<span class="hljs-number">60</span>, <span class="hljs-string">&quot;LessThan&quot;</span>), <span class="hljs-type">Equals</span> = (<span class="hljs-number">61</span>, <span class="hljs-string">&quot;Equals&quot;</span>),
+  <span class="hljs-type">GreaterThan</span> = (<span class="hljs-number">62</span>, <span class="hljs-string">&quot;GreaterThan&quot;</span>), <span class="hljs-type">QuestionMark</span> = (<span class="hljs-number">63</span>, <span class="hljs-string">&quot;QuestionMark&quot;</span>),
+  <span class="hljs-type">At</span> = (<span class="hljs-number">64</span>, <span class="hljs-string">&quot;At&quot;</span>), <span class="hljs-type">ShiftA</span> = (<span class="hljs-number">65</span>, <span class="hljs-string">&quot;ShiftA&quot;</span>), <span class="hljs-type">ShiftB</span> = (<span class="hljs-number">66</span>, <span class="hljs-string">&quot;ShiftB&quot;</span>),
+  <span class="hljs-type">ShiftC</span> = (<span class="hljs-number">67</span>, <span class="hljs-string">&quot;ShiftC&quot;</span>), <span class="hljs-type">ShiftD</span> = (<span class="hljs-number">68</span>, <span class="hljs-string">&quot;ShiftD&quot;</span>), <span class="hljs-type">ShiftE</span> = (<span class="hljs-number">69</span>, <span class="hljs-string">&quot;ShiftE&quot;</span>),
+  <span class="hljs-type">ShiftF</span> = (<span class="hljs-number">70</span>, <span class="hljs-string">&quot;ShiftF&quot;</span>), <span class="hljs-type">ShiftG</span> = (<span class="hljs-number">71</span>, <span class="hljs-string">&quot;ShiftG&quot;</span>), <span class="hljs-type">ShiftH</span> = (<span class="hljs-number">72</span>, <span class="hljs-string">&quot;ShiftH&quot;</span>),
+  <span class="hljs-type">ShiftI</span> = (<span class="hljs-number">73</span>, <span class="hljs-string">&quot;ShiftI&quot;</span>), <span class="hljs-type">ShiftJ</span> = (<span class="hljs-number">74</span>, <span class="hljs-string">&quot;ShiftJ&quot;</span>), <span class="hljs-type">ShiftK</span> = (<span class="hljs-number">75</span>, <span class="hljs-string">&quot;ShiftK&quot;</span>),
+  <span class="hljs-type">ShiftL</span> = (<span class="hljs-number">76</span>, <span class="hljs-string">&quot;ShiftL&quot;</span>), <span class="hljs-type">ShiftM</span> = (<span class="hljs-number">77</span>, <span class="hljs-string">&quot;ShiftM&quot;</span>), <span class="hljs-type">ShiftN</span> = (<span class="hljs-number">78</span>, <span class="hljs-string">&quot;ShiftN&quot;</span>),
+  <span class="hljs-type">ShiftO</span> = (<span class="hljs-number">79</span>, <span class="hljs-string">&quot;ShiftO&quot;</span>), <span class="hljs-type">ShiftP</span> = (<span class="hljs-number">80</span>, <span class="hljs-string">&quot;ShiftP&quot;</span>), <span class="hljs-type">ShiftQ</span> = (<span class="hljs-number">81</span>, <span class="hljs-string">&quot;ShiftQ&quot;</span>),
+  <span class="hljs-type">ShiftR</span> = (<span class="hljs-number">82</span>, <span class="hljs-string">&quot;ShiftR&quot;</span>), <span class="hljs-type">ShiftS</span> = (<span class="hljs-number">83</span>, <span class="hljs-string">&quot;ShiftS&quot;</span>), <span class="hljs-type">ShiftT</span> = (<span class="hljs-number">84</span>, <span class="hljs-string">&quot;ShiftT&quot;</span>),
+  <span class="hljs-type">ShiftU</span> = (<span class="hljs-number">85</span>, <span class="hljs-string">&quot;ShiftU&quot;</span>), <span class="hljs-type">ShiftV</span> = (<span class="hljs-number">86</span>, <span class="hljs-string">&quot;ShiftV&quot;</span>), <span class="hljs-type">ShiftW</span> = (<span class="hljs-number">87</span>, <span class="hljs-string">&quot;ShiftW&quot;</span>),
+  <span class="hljs-type">ShiftX</span> = (<span class="hljs-number">88</span>, <span class="hljs-string">&quot;ShiftX&quot;</span>), <span class="hljs-type">ShiftY</span> = (<span class="hljs-number">89</span>, <span class="hljs-string">&quot;ShiftY&quot;</span>), <span class="hljs-type">ShiftZ</span> = (<span class="hljs-number">90</span>, <span class="hljs-string">&quot;ShiftZ&quot;</span>),
+  <span class="hljs-type">LeftBracket</span> = (<span class="hljs-number">91</span>, <span class="hljs-string">&quot;LeftBracket&quot;</span>), <span class="hljs-type">Backslash</span> = (<span class="hljs-number">92</span>, <span class="hljs-string">&quot;Backslash&quot;</span>),
+  <span class="hljs-type">RightBracket</span> = (<span class="hljs-number">93</span>, <span class="hljs-string">&quot;RightBracket&quot;</span>), <span class="hljs-type">Caret</span> = (<span class="hljs-number">94</span>, <span class="hljs-string">&quot;Caret&quot;</span>),
+  <span class="hljs-type">Underscore</span> = (<span class="hljs-number">95</span>, <span class="hljs-string">&quot;Underscore&quot;</span>), <span class="hljs-type">GraveAccent</span> = (<span class="hljs-number">96</span>, <span class="hljs-string">&quot;GraveAccent&quot;</span>),
+  A = (<span class="hljs-number">97</span>, <span class="hljs-string">&quot;A&quot;</span>), B = (<span class="hljs-number">98</span>, <span class="hljs-string">&quot;B&quot;</span>), C = (<span class="hljs-number">99</span>, <span class="hljs-string">&quot;C&quot;</span>), D = (<span class="hljs-number">100</span>, <span class="hljs-string">&quot;D&quot;</span>), E = (<span class="hljs-number">101</span>, <span class="hljs-string">&quot;E&quot;</span>),
+  F = (<span class="hljs-number">102</span>, <span class="hljs-string">&quot;F&quot;</span>), G = (<span class="hljs-number">103</span>, <span class="hljs-string">&quot;G&quot;</span>), H = (<span class="hljs-number">104</span>, <span class="hljs-string">&quot;H&quot;</span>), I = (<span class="hljs-number">105</span>, <span class="hljs-string">&quot;I&quot;</span>),
+  J = (<span class="hljs-number">106</span>, <span class="hljs-string">&quot;J&quot;</span>), K = (<span class="hljs-number">107</span>, <span class="hljs-string">&quot;K&quot;</span>), L = (<span class="hljs-number">108</span>, <span class="hljs-string">&quot;L&quot;</span>), M = (<span class="hljs-number">109</span>, <span class="hljs-string">&quot;M&quot;</span>),
+  N = (<span class="hljs-number">110</span>, <span class="hljs-string">&quot;N&quot;</span>), O = (<span class="hljs-number">111</span>, <span class="hljs-string">&quot;O&quot;</span>), P = (<span class="hljs-number">112</span>, <span class="hljs-string">&quot;P&quot;</span>), Q = (<span class="hljs-number">113</span>, <span class="hljs-string">&quot;Q&quot;</span>),
+  R = (<span class="hljs-number">114</span>, <span class="hljs-string">&quot;R&quot;</span>), S = (<span class="hljs-number">115</span>, <span class="hljs-string">&quot;S&quot;</span>), T = (<span class="hljs-number">116</span>, <span class="hljs-string">&quot;T&quot;</span>), U = (<span class="hljs-number">117</span>, <span class="hljs-string">&quot;U&quot;</span>),
+  V = (<span class="hljs-number">118</span>, <span class="hljs-string">&quot;V&quot;</span>), W = (<span class="hljs-number">119</span>, <span class="hljs-string">&quot;W&quot;</span>), X = (<span class="hljs-number">120</span>, <span class="hljs-string">&quot;X&quot;</span>), Y = (<span class="hljs-number">121</span>, <span class="hljs-string">&quot;Y&quot;</span>),
+  Z = (<span class="hljs-number">122</span>, <span class="hljs-string">&quot;Z&quot;</span>), <span class="hljs-type">LeftBrace</span> = (<span class="hljs-number">123</span>, <span class="hljs-string">&quot;LeftBrace&quot;</span>), <span class="hljs-type">Pipe</span> = (<span class="hljs-number">124</span>, <span class="hljs-string">&quot;Pipe&quot;</span>),
+  <span class="hljs-type">RightBrace</span> = (<span class="hljs-number">125</span>, <span class="hljs-string">&quot;RightBrace&quot;</span>), <span class="hljs-type">Tilde</span> = (<span class="hljs-number">126</span>, <span class="hljs-string">&quot;Tilde&quot;</span>),
+  <span class="hljs-type">Backspace</span> = (<span class="hljs-number">127</span>, <span class="hljs-string">&quot;Backspace&quot;</span>), <span class="hljs-type">Up</span> = (<span class="hljs-number">1001</span>, <span class="hljs-string">&quot;Up&quot;</span>), <span class="hljs-type">Down</span> = (<span class="hljs-number">1002</span>, <span class="hljs-string">&quot;Down&quot;</span>),
+  <span class="hljs-type">Right</span> = (<span class="hljs-number">1003</span>, <span class="hljs-string">&quot;Right&quot;</span>), <span class="hljs-type">Left</span> = (<span class="hljs-number">1004</span>, <span class="hljs-string">&quot;Left&quot;</span>), <span class="hljs-type">Home</span> = (<span class="hljs-number">1005</span>, <span class="hljs-string">&quot;Home&quot;</span>),
+  <span class="hljs-type">Insert</span> = (<span class="hljs-number">1006</span>, <span class="hljs-string">&quot;Insert&quot;</span>), <span class="hljs-type">Delete</span> = (<span class="hljs-number">1007</span>, <span class="hljs-string">&quot;Delete&quot;</span>), <span class="hljs-type">End</span> = (<span class="hljs-number">1008</span>, <span class="hljs-string">&quot;End&quot;</span>),
+  <span class="hljs-type">PageUp</span> = (<span class="hljs-number">1009</span>, <span class="hljs-string">&quot;PageUp&quot;</span>), <span class="hljs-type">PageDown</span> = (<span class="hljs-number">1010</span>, <span class="hljs-string">&quot;PageDown&quot;</span>), <span class="hljs-type">F1</span> = (<span class="hljs-number">1011</span>, <span class="hljs-string">&quot;F1&quot;</span>),
+  <span class="hljs-type">F2</span> = (<span class="hljs-number">1012</span>, <span class="hljs-string">&quot;F2&quot;</span>), <span class="hljs-type">F3</span> = (<span class="hljs-number">1013</span>, <span class="hljs-string">&quot;F3&quot;</span>), <span class="hljs-type">F4</span> = (<span class="hljs-number">1014</span>, <span class="hljs-string">&quot;F4&quot;</span>), <span class="hljs-type">F5</span> = (<span class="hljs-number">1015</span>, <span class="hljs-string">&quot;F5&quot;</span>),
+  <span class="hljs-type">F6</span> = (<span class="hljs-number">1016</span>, <span class="hljs-string">&quot;F6&quot;</span>), <span class="hljs-type">F7</span> = (<span class="hljs-number">1017</span>, <span class="hljs-string">&quot;F7&quot;</span>), <span class="hljs-type">F8</span> = (<span class="hljs-number">1018</span>, <span class="hljs-string">&quot;F8&quot;</span>), <span class="hljs-type">F9</span> = (<span class="hljs-number">1019</span>, <span class="hljs-string">&quot;F9&quot;</span>),
+  <span class="hljs-type">F10</span> = (<span class="hljs-number">1020</span>, <span class="hljs-string">&quot;F10&quot;</span>), <span class="hljs-type">F11</span> = (<span class="hljs-number">1021</span>, <span class="hljs-string">&quot;F11&quot;</span>), <span class="hljs-type">F12</span> = (<span class="hljs-number">1022</span>, <span class="hljs-string">&quot;F12&quot;</span>),
+  <span class="hljs-type">Mouse</span> = (<span class="hljs-number">5000</span>, <span class="hljs-string">&quot;Mouse&quot;</span>)</code></pre>
+        <div class="docs-description">Supported single key presses and key combinations</div>
+      </div><div class="docs-entry" id="s-4a5e6f101057">
+        <div><a href="#s-4a5e6f101057">IllwillError</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L233">Source ↗</a></div>
+        <pre><code><span class="hljs-type">IllwillError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">CatchableError</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-12b86ca4e78e">
+        <div><a href="#s-12b86ca4e78e">MouseButtonAction</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L236">Source ↗</a></div>
+        <pre><code><span class="hljs-type">MouseButtonAction</span> <span class="hljs-meta">{.pure.}</span> = <span class="hljs-keyword">enum</span>
+  mbaNone, mbaPressed, mbaReleased</code></pre>
+        
+      </div><div class="docs-entry" id="s-564772100c12">
+        <div><a href="#s-564772100c12">MouseInfo</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L239">Source ↗</a></div>
+        <pre><code><span class="hljs-type">MouseInfo</span> = <span class="hljs-keyword">object</span>
+  x*: <span class="hljs-type">int</span>                    <span class="hljs-comment">## X mouse position</span>
+  y*: <span class="hljs-type">int</span>                    <span class="hljs-comment">## Y mouse position</span>
+  button*: <span class="hljs-type">MouseButton</span>       <span class="hljs-comment">## which button was pressed</span>
+  action*: <span class="hljs-type">MouseButtonAction</span> <span class="hljs-comment">## if button was released or pressed</span>
+  ctrl*: <span class="hljs-type">bool</span>                <span class="hljs-comment">## was Ctrl down</span>
+  shift*: <span class="hljs-type">bool</span>               <span class="hljs-comment">## was Shift down</span>
+  scroll*: <span class="hljs-type">bool</span>              <span class="hljs-comment">## if this is a mouse scroll event</span>
+  scrollDir*: <span class="hljs-type">ScrollDirection</span> <span class="hljs-comment">## scroll direction</span>
+  move*: <span class="hljs-type">bool</span>                <span class="hljs-comment">## if this is a mouse move event</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-e3010cc78562">
+        <div><a href="#s-e3010cc78562">MouseButton</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L250">Source ↗</a></div>
+        <pre><code><span class="hljs-type">MouseButton</span> <span class="hljs-meta">{.pure.}</span> = <span class="hljs-keyword">enum</span>
+  mbNone, mbLeft, mbMiddle, mbRight</code></pre>
+        
+      </div><div class="docs-entry" id="s-2b2fc9795b84">
+        <div><a href="#s-2b2fc9795b84">ScrollDirection</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L253">Source ↗</a></div>
+        <pre><code><span class="hljs-type">ScrollDirection</span> <span class="hljs-meta">{.pure.}</span> = <span class="hljs-keyword">enum</span>
+  sdNone, sdUp, sdDown</code></pre>
+        
+      </div><div class="docs-entry" id="s-6aca14f42071">
+        <div><a href="#s-6aca14f42071">TerminalChar</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L886">Source ↗</a></div>
+        <pre><code><span class="hljs-type">TerminalChar</span> = <span class="hljs-keyword">object</span>
+  ch*: <span class="hljs-type">Rune</span>
+  fg*: <span class="hljs-type">ForegroundColor</span>
+  bg*: <span class="hljs-type">BackgroundColor</span>
+  style*: <span class="hljs-type">set</span>[<span class="hljs-type">Style</span>]
+  forceWrite*: <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Represents a character in the terminal buffer, including color and style information.
+If <code>forceWrite</code> is set to <code><span class="hljs-literal">true</span></code>, the character is always output even when double buffering is enabled (this is a hack to achieve better continuity of horizontal lines when using UTF-8 box drawing symbols in the Windows Console).</div>
+      </div><div class="docs-entry" id="s-e853ee37a1fd">
+        <div><a href="#s-e853ee37a1fd">TerminalBuffer</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L900">Source ↗</a></div>
+        <pre><code><span class="hljs-type">TerminalBuffer</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span></code></pre>
+        <div class="docs-description">A virtual terminal buffer of a fixed width and height. It remembers the current color and style settings and the current cursor position.
+Write to the terminal buffer with <code><span class="hljs-type">TerminalBuffer</span>.write()</code> or access the character buffer directly with the index operators.
+Example:
+
+<pre><code><span class="hljs-keyword">import</span> illwill, unicode
+
+<span class="hljs-comment"># Initialise the console in non-fullscreen mode</span>
+illwillInit(fullscreen=<span class="hljs-literal">false</span>)
+
+<span class="hljs-comment"># Create a new terminal buffer</span>
+<span class="hljs-keyword">var</span> tb = newTerminalBuffer(terminalWidth(), terminalHeight())
+
+<span class="hljs-comment"># Write the character &quot;X&quot; at position (5,5) then read it back</span>
+tb[<span class="hljs-number">5</span>,<span class="hljs-number">5</span>] = <span class="hljs-type">TerminalChar</span>(ch: <span class="hljs-string">&quot;X&quot;</span>.runeAt(<span class="hljs-number">0</span>), fg: fgYellow, bg: bgNone, style: {})
+<span class="hljs-keyword">let</span> ch = tb[<span class="hljs-number">5</span>,<span class="hljs-number">5</span>]
+
+<span class="hljs-comment"># Write &quot;foo&quot; at position (10,10) in bright red</span>
+tb.setForegroundColor(fgRed, bright=<span class="hljs-literal">true</span>)
+tb.setCursorPos(<span class="hljs-number">10</span>, <span class="hljs-number">10</span>)
+tb.write(<span class="hljs-string">&quot;foo&quot;</span>)
+
+<span class="hljs-comment"># Write &quot;bar&quot; at position (15,12) in bright red, without changing</span>
+<span class="hljs-comment"># the current cursor position</span>
+tb.write(<span class="hljs-number">15</span>, <span class="hljs-number">12</span>, <span class="hljs-string">&quot;bar&quot;</span>)
+
+tb.write(<span class="hljs-number">0</span>, <span class="hljs-number">20</span>, <span class="hljs-string">&quot;Normal &quot;</span>, fgYellow, <span class="hljs-string">&quot;ESC&quot;</span>, fgWhite,
+                <span class="hljs-string">&quot; or &quot;</span>, fgYellow, <span class="hljs-string">&quot;Q&quot;</span>, fgWhite, <span class="hljs-string">&quot; to quit&quot;</span>)
+
+<span class="hljs-comment"># Output the contents of the buffer to the terminal</span>
+tb.display()
+
+<span class="hljs-comment"># Clean up</span>
+illwillDeinit()</code></pre></div>
+      </div><div class="docs-entry" id="s-1b0fabd4d5ed">
+        <div><a href="#s-1b0fabd4d5ed">BoxBuffer</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1358">Source ↗</a></div>
+        <pre><code><span class="hljs-type">BoxBuffer</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span></code></pre>
+        <div class="docs-description">Box buffers are used to store the results of multiple consecutive box drawing calls. The idea is that when you draw a series of lines and rectangles into the buffer, the overlapping lines will get automatically connected by placing the appropriate UTF-8 symbols at the corner and junction points. The results can then be written to a terminal buffer.</div>
+      </div><div class="docs-entry" id="s-0ac232920fc7">
+        <div><a href="#s-0ac232920fc7">TerminalCmd</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1558">Source ↗</a></div>
+        <pre><code><span class="hljs-type">TerminalCmd</span> = <span class="hljs-keyword">enum</span>
+  resetStyle                 <span class="hljs-comment">## reset attributes</span></code></pre>
+        <div class="docs-description">commands that can be expressed as arguments</div>
+      </div></section><section id="kind-proc"><h2>Procedures <small>46</small></h2>
+      <div class="docs-entry" id="s-0f3fb59f7579">
+        <div><a href="#s-0f3fb59f7579">getMouse</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L260">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> getMouse(): <span class="hljs-type">MouseInfo</span> <span class="hljs-meta">{.raises: [], tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">When the library is initialised with <code>illwillInit(mouse=<span class="hljs-literal">true</span>)</code>, mouse events are captured and can be retrieved by calling this function.
+See <code><span class="hljs-type">MouseInfo</span></code> for further details.
+Example:
+
+<pre><code><span class="hljs-keyword">import</span> illwill, os
+
+<span class="hljs-keyword">proc</span> exitProc() <span class="hljs-meta">{.noconv.}</span> =
+  illwillDeinit()
+  showCursor()
+  quit(<span class="hljs-number">0</span>)
+
+setControlCHook(exitProc)
+illwillInit(mouse=<span class="hljs-literal">true</span>)
+
+<span class="hljs-keyword">var</span> tb = newTerminalBuffer(terminalWidth(), terminalHeight())
+
+<span class="hljs-keyword">while</span> <span class="hljs-literal">true</span>:
+  <span class="hljs-keyword">var</span> key = getKey()
+  <span class="hljs-keyword">if</span> key == <span class="hljs-type">Key</span>.<span class="hljs-type">Mouse</span>:
+    echo getMouse()
+  tb.display()
+  sleep(<span class="hljs-number">10</span>)</code></pre></div>
+      </div><div class="docs-entry" id="s-aac5913eb183">
+        <div><a href="#s-aac5913eb183">illwillInit</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L734">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> illwillInit(fullScreen: <span class="hljs-type">bool</span> = <span class="hljs-literal">true</span>; mouse: <span class="hljs-type">bool</span> = <span class="hljs-literal">false</span>) <span class="hljs-meta">{.
+    raises: [IllwillError, IOError], tags: [ReadEnvEffect, WriteIOEffect],
+    forbids: [].}</span></code></pre>
+        <div class="docs-description">Initializes the terminal and enables non-blocking keyboard input. Needs to be called before doing anything with the library.
+If <code>mouse</code> is set to <code><span class="hljs-literal">true</span></code>, mouse events are captured and can be retrieved with <code>getMouse()</code>.
+If the module is already intialised, <code><span class="hljs-type">IllwillError</span></code> is raised.</div>
+      </div><div class="docs-entry" id="s-eb2f028c4cbb">
+        <div><a href="#s-eb2f028c4cbb">illwillDeinit</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L761">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> illwillDeinit() <span class="hljs-meta">{.raises: [IllwillError, IOError],
+                       tags: [ReadEnvEffect, WriteIOEffect], forbids: [].}</span></code></pre>
+        <div class="docs-description">Resets the terminal to its previous state. Needs to be called before exiting the application.
+If the module is not intialised, <code><span class="hljs-type">IllwillError</span></code> is raised.</div>
+      </div><div class="docs-entry" id="s-abf5fd43b481">
+        <div><a href="#s-abf5fd43b481">getKey</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L855">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> getKey(): <span class="hljs-type">Key</span> <span class="hljs-meta">{.raises: [IllwillError], tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Reads the next keystroke in a non-blocking manner. If there are no keypress events in the buffer, <code><span class="hljs-type">Key</span>.<span class="hljs-type">None</span></code> is returned.
+If a mouse event was captured, <code><span class="hljs-type">Key</span>.<span class="hljs-type">Mouse</span></code> is returned. Call <code>getMouse()</code> to get the details about the event.
+If the module is not intialised, <code><span class="hljs-type">IllwillError</span></code> is raised.</div>
+      </div><div class="docs-entry" id="s-3728772fe57a">
+        <div><a href="#s-3728772fe57a">getKeyWithTimeout</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L870">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> getKeyWithTimeout(ms = <span class="hljs-number">1000</span>): <span class="hljs-type">Key</span> <span class="hljs-meta">{.raises: [IllwillError], tags: [],
+    forbids: [].}</span></code></pre>
+        <div class="docs-description">Reads the next keystroke with a timeout. If there were no keypress events in the specified <code>ms</code> period, <code><span class="hljs-type">Key</span>.<span class="hljs-type">None</span></code> is returned.
+If a mouse event was captured, <code><span class="hljs-type">Key</span>.<span class="hljs-type">Mouse</span></code> is returned. Call <code>getMouse()</code> to get the details about the event.
+If the module is not intialised, <code><span class="hljs-type">IllwillError</span></code> is raised.</div>
+      </div><div class="docs-entry" id="s-0735125cecd9">
+        <div><a href="#s-0735125cecd9">`[]=`</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L949">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `[]=`(tb: <span class="hljs-keyword">var</span> <span class="hljs-type">TerminalBuffer</span>; x, y: <span class="hljs-type">Natural</span>; ch: <span class="hljs-type">TerminalChar</span>) <span class="hljs-meta">{.
+    raises: [], tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Index operator to write a character into the terminal buffer at the specified location. Does nothing if the location is outside of the extents of the terminal buffer.</div>
+      </div><div class="docs-entry" id="s-10334643f09a">
+        <div><a href="#s-10334643f09a">`[]`</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L956">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `[]`(tb: <span class="hljs-type">TerminalBuffer</span>; x, y: <span class="hljs-type">Natural</span>): <span class="hljs-type">TerminalChar</span> <span class="hljs-meta">{.raises: [],
+    tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Index operator to read a character from the terminal buffer at the specified location. Returns nil if the location is outside of the extents of the terminal buffer.</div>
+      </div><div class="docs-entry" id="s-55f94800b73e">
+        <div><a href="#s-55f94800b73e">fill</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L964">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> fill(tb: <span class="hljs-keyword">var</span> <span class="hljs-type">TerminalBuffer</span>; x1, y1, x2, y2: <span class="hljs-type">Natural</span>; ch: <span class="hljs-type">string</span> = <span class="hljs-string">&quot; &quot;</span>) <span class="hljs-meta">{.
+    raises: [], tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Fills a rectangular area with the <code>ch</code> character using the current text attributes. The rectangle is clipped to the extends of the terminal buffer and the call can never fail.</div>
+      </div><div class="docs-entry" id="s-1852da7ab2f2">
+        <div><a href="#s-1852da7ab2f2">clear</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L980">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> clear(tb: <span class="hljs-keyword">var</span> <span class="hljs-type">TerminalBuffer</span>; ch: <span class="hljs-type">string</span> = <span class="hljs-string">&quot; &quot;</span>) <span class="hljs-meta">{.raises: [], tags: [],
+    forbids: [].}</span></code></pre>
+        <div class="docs-description">Clears the contents of the terminal buffer with the <code>ch</code> character using the <code>fgNone</code> and <code>bgNone</code> attributes.</div>
+      </div><div class="docs-entry" id="s-c0d38900c694">
+        <div><a href="#s-c0d38900c694">newTerminalBuffer</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L994">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newTerminalBuffer(width, height: <span class="hljs-type">Natural</span>): <span class="hljs-type">TerminalBuffer</span> <span class="hljs-meta">{.raises: [],
+    tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Creates a new terminal buffer of a fixed <code>width</code> and <code>height</code>.</div>
+      </div><div class="docs-entry" id="s-83ebdb9ce9fd">
+        <div><a href="#s-83ebdb9ce9fd">width</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1001">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> width(tb: <span class="hljs-type">TerminalBuffer</span>): <span class="hljs-type">Natural</span> <span class="hljs-meta">{.raises: [], tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Returns the width of the terminal buffer.</div>
+      </div><div class="docs-entry" id="s-a5ba0a1a71c0">
+        <div><a href="#s-a5ba0a1a71c0">height</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1005">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> height(tb: <span class="hljs-type">TerminalBuffer</span>): <span class="hljs-type">Natural</span> <span class="hljs-meta">{.raises: [], tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Returns the height of the terminal buffer.</div>
+      </div><div class="docs-entry" id="s-85fbee91459c">
+        <div><a href="#s-85fbee91459c">copyFrom</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1010">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> copyFrom(tb: <span class="hljs-keyword">var</span> <span class="hljs-type">TerminalBuffer</span>; src: <span class="hljs-type">TerminalBuffer</span>;
+              srcX, srcY, width, height: <span class="hljs-type">Natural</span>; destX, destY: <span class="hljs-type">Natural</span>;
+              transparency = <span class="hljs-literal">false</span>) <span class="hljs-meta">{.raises: [], tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Copies the contents of the <code>src</code> terminal buffer into this one. A rectangular area of dimension <code>width</code> and <code>height</code> is copied from the position <code>srcX</code> and <code>srcY</code> in the source buffer to the position <code>destX</code> and <code>destY</code> in this buffer.
+If the extents of the area to be copied lie outside the extents of the buffers, the copied area will be clipped to the available area (in other words, the call can never fail; in the worst case it just copies nothing).
+If <code>transparency</code> is <code><span class="hljs-literal">true</span></code>, white-space characters in the source buffer will not overwrite the contents of the target buffer (they&#39;re treated as transparent).</div>
+      </div><div class="docs-entry" id="s-1be3c5ca1356">
+        <div><a href="#s-1be3c5ca1356">copyFrom</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1041">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> copyFrom(tb: <span class="hljs-keyword">var</span> <span class="hljs-type">TerminalBuffer</span>; src: <span class="hljs-type">TerminalBuffer</span>; transparency = <span class="hljs-literal">false</span>) <span class="hljs-meta">{.
+    raises: [], tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Copies the full contents of the <code>src</code> terminal buffer into this one.
+If the extents of the source buffer is greater than the extents of the destination buffer, the copied area is clipped to the destination area.
+If <code>transparency</code> is <code><span class="hljs-literal">true</span></code>, white-space characters in the source buffer will not overwrite the contents of the target buffer (they&#39;re treated as transparent).</div>
+      </div><div class="docs-entry" id="s-2a47e1fbb759">
+        <div><a href="#s-2a47e1fbb759">newTerminalBufferFrom</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1052">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newTerminalBufferFrom(src: <span class="hljs-type">TerminalBuffer</span>): <span class="hljs-type">TerminalBuffer</span> <span class="hljs-meta">{.raises: [],
+    tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Creates a new terminal buffer with the dimensions of the <code>src</code> buffer and copies its contents into the new buffer.</div>
+      </div><div class="docs-entry" id="s-ac3ff0375bd0">
+        <div><a href="#s-ac3ff0375bd0">setCursorPos</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1060">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> setCursorPos(tb: <span class="hljs-keyword">var</span> <span class="hljs-type">TerminalBuffer</span>; x, y: <span class="hljs-type">Natural</span>) <span class="hljs-meta">{.raises: [], tags: [],
+    forbids: [].}</span></code></pre>
+        <div class="docs-description">Sets the current cursor position.</div>
+      </div><div class="docs-entry" id="s-a8449d1bd51d">
+        <div><a href="#s-a8449d1bd51d">setCursorXPos</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1065">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> setCursorXPos(tb: <span class="hljs-keyword">var</span> <span class="hljs-type">TerminalBuffer</span>; x: <span class="hljs-type">Natural</span>) <span class="hljs-meta">{.raises: [], tags: [],
+    forbids: [].}</span></code></pre>
+        <div class="docs-description">Sets the current X cursor position.</div>
+      </div><div class="docs-entry" id="s-11e1e1fa0043">
+        <div><a href="#s-11e1e1fa0043">setCursorYPos</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1069">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> setCursorYPos(tb: <span class="hljs-keyword">var</span> <span class="hljs-type">TerminalBuffer</span>; y: <span class="hljs-type">Natural</span>) <span class="hljs-meta">{.raises: [], tags: [],
+    forbids: [].}</span></code></pre>
+        <div class="docs-description">Sets the current Y cursor position.</div>
+      </div><div class="docs-entry" id="s-29630e24005a">
+        <div><a href="#s-29630e24005a">setBackgroundColor</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1073">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> setBackgroundColor(tb: <span class="hljs-keyword">var</span> <span class="hljs-type">TerminalBuffer</span>; bg: <span class="hljs-type">BackgroundColor</span>) <span class="hljs-meta">{.
+    raises: [], tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Sets the current background color.</div>
+      </div><div class="docs-entry" id="s-cd3a296ed505">
+        <div><a href="#s-cd3a296ed505">setForegroundColor</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1077">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> setForegroundColor(tb: <span class="hljs-keyword">var</span> <span class="hljs-type">TerminalBuffer</span>; fg: <span class="hljs-type">ForegroundColor</span>;
+                        bright: <span class="hljs-type">bool</span> = <span class="hljs-literal">false</span>) <span class="hljs-meta">{.raises: [], tags: [],
+    forbids: [].}</span></code></pre>
+        <div class="docs-description">Sets the current foreground color and the bright style flag.</div>
+      </div><div class="docs-entry" id="s-bd9e2803b9e7">
+        <div><a href="#s-bd9e2803b9e7">setStyle</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1086">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> setStyle(tb: <span class="hljs-keyword">var</span> <span class="hljs-type">TerminalBuffer</span>; style: <span class="hljs-type">set</span>[<span class="hljs-type">Style</span>]) <span class="hljs-meta">{.raises: [], tags: [],
+    forbids: [].}</span></code></pre>
+        <div class="docs-description">Sets the current style flags.</div>
+      </div><div class="docs-entry" id="s-14ec6a422a0a">
+        <div><a href="#s-14ec6a422a0a">getCursorPos</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1090">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> getCursorPos(tb: <span class="hljs-type">TerminalBuffer</span>): <span class="hljs-keyword">tuple</span>[x: <span class="hljs-type">Natural</span>, y: <span class="hljs-type">Natural</span>] <span class="hljs-meta">{.
+    raises: [], tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Returns the current cursor position.</div>
+      </div><div class="docs-entry" id="s-a9f56f011a78">
+        <div><a href="#s-a9f56f011a78">getCursorXPos</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1094">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> getCursorXPos(tb: <span class="hljs-type">TerminalBuffer</span>): <span class="hljs-type">Natural</span> <span class="hljs-meta">{.raises: [], tags: [],
+    forbids: [].}</span></code></pre>
+        <div class="docs-description">Returns the current X cursor position.</div>
+      </div><div class="docs-entry" id="s-bddfcbb22f5a">
+        <div><a href="#s-bddfcbb22f5a">getCursorYPos</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1098">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> getCursorYPos(tb: <span class="hljs-type">TerminalBuffer</span>): <span class="hljs-type">Natural</span> <span class="hljs-meta">{.raises: [], tags: [],
+    forbids: [].}</span></code></pre>
+        <div class="docs-description">Returns the current Y cursor position.</div>
+      </div><div class="docs-entry" id="s-4251fecdb0fd">
+        <div><a href="#s-4251fecdb0fd">getBackgroundColor</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1102">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> getBackgroundColor(tb: <span class="hljs-keyword">var</span> <span class="hljs-type">TerminalBuffer</span>): <span class="hljs-type">BackgroundColor</span> <span class="hljs-meta">{.raises: [],
+    tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Returns the current background color.</div>
+      </div><div class="docs-entry" id="s-ef3dabe8992d">
+        <div><a href="#s-ef3dabe8992d">getForegroundColor</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1106">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> getForegroundColor(tb: <span class="hljs-keyword">var</span> <span class="hljs-type">TerminalBuffer</span>): <span class="hljs-type">ForegroundColor</span> <span class="hljs-meta">{.raises: [],
+    tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Returns the current foreground color.</div>
+      </div><div class="docs-entry" id="s-5d96e1964746">
+        <div><a href="#s-5d96e1964746">getStyle</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1110">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> getStyle(tb: <span class="hljs-keyword">var</span> <span class="hljs-type">TerminalBuffer</span>): <span class="hljs-type">set</span>[<span class="hljs-type">Style</span>] <span class="hljs-meta">{.raises: [], tags: [],
+    forbids: [].}</span></code></pre>
+        <div class="docs-description">Returns the current style flags.</div>
+      </div><div class="docs-entry" id="s-147578cfbaf6">
+        <div><a href="#s-147578cfbaf6">resetAttributes</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1114">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> resetAttributes(tb: <span class="hljs-keyword">var</span> <span class="hljs-type">TerminalBuffer</span>) <span class="hljs-meta">{.raises: [], tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Resets the current text attributes to <code>bgNone</code>, <code>fgWhite</code> and clears all style flags.</div>
+      </div><div class="docs-entry" id="s-5295134bc168">
+        <div><a href="#s-5295134bc168">write</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1121">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> write(tb: <span class="hljs-keyword">var</span> <span class="hljs-type">TerminalBuffer</span>; x, y: <span class="hljs-type">Natural</span>; s: <span class="hljs-type">string</span>) <span class="hljs-meta">{.raises: [],
+    tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Writes <code>s</code> into the terminal buffer at the specified position using the current text attributes. Lines do not wrap and attempting to write outside the extents of the buffer will not raise an error; the output will be just cropped to the extents of the buffer.</div>
+      </div><div class="docs-entry" id="s-dc385242c2f0">
+        <div><a href="#s-dc385242c2f0">write</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1135">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> write(tb: <span class="hljs-keyword">var</span> <span class="hljs-type">TerminalBuffer</span>; s: <span class="hljs-type">string</span>) <span class="hljs-meta">{.raises: [], tags: [],
+    forbids: [].}</span></code></pre>
+        <div class="docs-description">Writes <code>s</code> into the terminal buffer at the current cursor position using the current text attributes.</div>
+      </div><div class="docs-entry" id="s-71872da76457">
+        <div><a href="#s-71872da76457">setDoubleBuffering</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1233">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> setDoubleBuffering(enabled: <span class="hljs-type">bool</span>) <span class="hljs-meta">{.raises: [], tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Enables or disables double buffering (enabled by default).</div>
+      </div><div class="docs-entry" id="s-76bd98571279">
+        <div><a href="#s-76bd98571279">hasDoubleBuffering</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1238">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> hasDoubleBuffering(): <span class="hljs-type">bool</span> <span class="hljs-meta">{.raises: [IllwillError], tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Returns <code><span class="hljs-literal">true</span></code> if double buffering is enabled.
+If the module is not intialised, <code><span class="hljs-type">IllwillError</span></code> is raised.</div>
+      </div><div class="docs-entry" id="s-f87393dfd49f">
+        <div><a href="#s-f87393dfd49f">display</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1245">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> display(tb: <span class="hljs-type">TerminalBuffer</span>) <span class="hljs-meta">{.raises: [IllwillError, IOError],
+                                   tags: [WriteIOEffect], forbids: [].}</span></code></pre>
+        <div class="docs-description">Outputs the contents of the terminal buffer to the actual terminal.
+If the module is not intialised, <code><span class="hljs-type">IllwillError</span></code> is raised.</div>
+      </div><div class="docs-entry" id="s-4568598f083d">
+        <div><a href="#s-4568598f083d">newBoxBuffer</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1368">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newBoxBuffer(width, height: <span class="hljs-type">Natural</span>): <span class="hljs-type">BoxBuffer</span> <span class="hljs-meta">{.raises: [], tags: [],
+    forbids: [].}</span></code></pre>
+        <div class="docs-description">Creates a new box buffer of a fixed <code>width</code> and <code>height</code>.</div>
+      </div><div class="docs-entry" id="s-2490c825266e">
+        <div><a href="#s-2490c825266e">width</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1375">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> width(bb: <span class="hljs-type">BoxBuffer</span>): <span class="hljs-type">Natural</span> <span class="hljs-meta">{.raises: [], tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Returns the width of the box buffer.</div>
+      </div><div class="docs-entry" id="s-fcb8e9339c6f">
+        <div><a href="#s-fcb8e9339c6f">height</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1379">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> height(bb: <span class="hljs-type">BoxBuffer</span>): <span class="hljs-type">Natural</span> <span class="hljs-meta">{.raises: [], tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Returns the height of the box buffer.</div>
+      </div><div class="docs-entry" id="s-0e7be43b197a">
+        <div><a href="#s-0e7be43b197a">copyFrom</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1391">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> copyFrom(bb: <span class="hljs-keyword">var</span> <span class="hljs-type">BoxBuffer</span>; src: <span class="hljs-type">BoxBuffer</span>;
+              srcX, srcY, width, height: <span class="hljs-type">Natural</span>; destX, destY: <span class="hljs-type">Natural</span>) <span class="hljs-meta">{.
+    raises: [], tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Copies the contents of the <code>src</code> box buffer into this one. A rectangular area of dimension <code>width</code> and <code>height</code> is copied from the position <code>srcX</code> and <code>srcY</code> in the source buffer to the position <code>destX</code> and <code>destY</code> in this buffer.
+If the extents of the area to be copied lie outside the extents of the buffers, the copied area will be clipped to the available area (in other words, the call can never fail; in the worst case it just copies nothing).</div>
+      </div><div class="docs-entry" id="s-61ee00fb34aa">
+        <div><a href="#s-61ee00fb34aa">copyFrom</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1416">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> copyFrom(bb: <span class="hljs-keyword">var</span> <span class="hljs-type">BoxBuffer</span>; src: <span class="hljs-type">BoxBuffer</span>) <span class="hljs-meta">{.raises: [], tags: [],
+    forbids: [].}</span></code></pre>
+        <div class="docs-description">Copies the full contents of the <code>src</code> box buffer into this one.
+If the extents of the source buffer is greater than the extents of the destination buffer, the copied area is clipped to the destination area.</div>
+      </div><div class="docs-entry" id="s-c299be551bc0">
+        <div><a href="#s-c299be551bc0">newBoxBufferFrom</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1423">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newBoxBufferFrom(src: <span class="hljs-type">BoxBuffer</span>): <span class="hljs-type">BoxBuffer</span> <span class="hljs-meta">{.raises: [], tags: [],
+    forbids: [].}</span></code></pre>
+        <div class="docs-description">Creates a new box buffer with the dimensions of the <code>src</code> buffer and copies its contents into the new buffer.</div>
+      </div><div class="docs-entry" id="s-c741acda66ee">
+        <div><a href="#s-c741acda66ee">drawHorizLine</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1430">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> drawHorizLine(bb: <span class="hljs-keyword">var</span> <span class="hljs-type">BoxBuffer</span>; x1, x2, y: <span class="hljs-type">Natural</span>;
+                   doubleStyle: <span class="hljs-type">bool</span> = <span class="hljs-literal">false</span>; connect: <span class="hljs-type">bool</span> = <span class="hljs-literal">true</span>) <span class="hljs-meta">{.
+    raises: [], tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Draws a horizontal line into the box buffer. Set <code>doubleStyle</code> to <code><span class="hljs-literal">true</span></code> to draw double lines. Set <code>connect</code> to <code><span class="hljs-literal">true</span></code> to connect overlapping lines.</div>
+      </div><div class="docs-entry" id="s-c7ae59b221cd">
+        <div><a href="#s-c7ae59b221cd">drawVertLine</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1461">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> drawVertLine(bb: <span class="hljs-keyword">var</span> <span class="hljs-type">BoxBuffer</span>; x, y1, y2: <span class="hljs-type">Natural</span>;
+                  doubleStyle: <span class="hljs-type">bool</span> = <span class="hljs-literal">false</span>; connect: <span class="hljs-type">bool</span> = <span class="hljs-literal">true</span>) <span class="hljs-meta">{.raises: [],
+    tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Draws a vertical line into the box buffer. Set <code>doubleStyle</code> to <code><span class="hljs-literal">true</span></code> to draw double lines. Set <code>connect</code> to <code><span class="hljs-literal">true</span></code> to connect overlapping lines.</div>
+      </div><div class="docs-entry" id="s-ee197e3f0a64">
+        <div><a href="#s-ee197e3f0a64">drawRect</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1491">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> drawRect(bb: <span class="hljs-keyword">var</span> <span class="hljs-type">BoxBuffer</span>; x1, y1, x2, y2: <span class="hljs-type">Natural</span>;
+              doubleStyle: <span class="hljs-type">bool</span> = <span class="hljs-literal">false</span>; connect: <span class="hljs-type">bool</span> = <span class="hljs-literal">true</span>) <span class="hljs-meta">{.raises: [],
+    tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Draws a rectangle into the box buffer. Set <code>doubleStyle</code> to <code><span class="hljs-literal">true</span></code> to draw double lines. Set <code>connect</code> to <code><span class="hljs-literal">true</span></code> to connect overlapping lines.</div>
+      </div><div class="docs-entry" id="s-67703b691fe3">
+        <div><a href="#s-67703b691fe3">write</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1525">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> write(tb: <span class="hljs-keyword">var</span> <span class="hljs-type">TerminalBuffer</span>; bb: <span class="hljs-keyword">var</span> <span class="hljs-type">BoxBuffer</span>) <span class="hljs-meta">{.raises: [], tags: [],
+    forbids: [].}</span></code></pre>
+        <div class="docs-description">Writes the contents of the box buffer into this terminal buffer with the current text attributes.</div>
+      </div><div class="docs-entry" id="s-ae8afe5bfd6c">
+        <div><a href="#s-ae8afe5bfd6c">drawHorizLine</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1637">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> drawHorizLine(tb: <span class="hljs-keyword">var</span> <span class="hljs-type">TerminalBuffer</span>; x1, x2, y: <span class="hljs-type">Natural</span>;
+                   doubleStyle: <span class="hljs-type">bool</span> = <span class="hljs-literal">false</span>) <span class="hljs-meta">{.raises: [], tags: [],
+    forbids: [].}</span></code></pre>
+        <div class="docs-description">Convenience method to draw a single horizontal line into a terminal buffer directly.</div>
+      </div><div class="docs-entry" id="s-22c3d830fc2b">
+        <div><a href="#s-22c3d830fc2b">drawVertLine</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1645">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> drawVertLine(tb: <span class="hljs-keyword">var</span> <span class="hljs-type">TerminalBuffer</span>; x, y1, y2: <span class="hljs-type">Natural</span>;
+                  doubleStyle: <span class="hljs-type">bool</span> = <span class="hljs-literal">false</span>) <span class="hljs-meta">{.raises: [], tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Convenience method to draw a single vertical line into a terminal buffer directly.</div>
+      </div><div class="docs-entry" id="s-a1fbf9d72d91">
+        <div><a href="#s-a1fbf9d72d91">drawRect</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1653">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> drawRect(tb: <span class="hljs-keyword">var</span> <span class="hljs-type">TerminalBuffer</span>; x1, y1, x2, y2: <span class="hljs-type">Natural</span>;
+              doubleStyle: <span class="hljs-type">bool</span> = <span class="hljs-literal">false</span>) <span class="hljs-meta">{.raises: [], tags: [], forbids: [].}</span></code></pre>
+        <div class="docs-description">Convenience method to draw a rectangle into a terminal buffer directly.</div>
+      </div></section><section id="kind-macro"><h2>Macros <small>1</small></h2>
+      <div class="docs-entry" id="s-4f2117881074">
+        <div><a href="#s-4f2117881074">write</a> <a href="https://github.com/johnnovak/illwill/blob/99a120f7f69868b94f5d35ce7e21dd12535de70c/illwill.nim#L1580">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">macro</span> write(tb: <span class="hljs-keyword">var</span> <span class="hljs-type">TerminalBuffer</span>; args: <span class="hljs-type">varargs</span>[typed]): untyped</code></pre>
+        <div class="docs-description">Special version of <code>write</code> that allows to intersperse text literals with set attribute commands.
+Example:
+
+<pre><code><span class="hljs-keyword">import</span> illwill
+
+illwillInit(fullscreen=<span class="hljs-literal">false</span>)
+
+<span class="hljs-keyword">var</span> tb = newTerminalBuffer(terminalWidth(), terminalHeight())
+
+tb.setForegroundColor(fgGreen)
+tb.setBackgroundColor(bgBlue)
+tb.write(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>, <span class="hljs-string">&quot;before&quot;</span>)
+
+tb.write(<span class="hljs-number">0</span>, <span class="hljs-number">11</span>, <span class="hljs-string">&quot;unchanged&quot;</span>, resetStyle, fgYellow, <span class="hljs-string">&quot;yellow&quot;</span>, bgRed, <span class="hljs-string">&quot;red bg&quot;</span>,
+                styleBlink, <span class="hljs-string">&quot;blink&quot;</span>, resetStyle, <span class="hljs-string">&quot;reset&quot;</span>)
+
+tb.write(<span class="hljs-number">0</span>, <span class="hljs-number">12</span>, <span class="hljs-string">&quot;after&quot;</span>)
+
+tb.display()
+
+illwillDeinit()</code></pre>
+This will output the following:
+1st row:<code>before</code> with blue background, green foreground and default style
+
+
+2nd row:<code>unchanged</code> with blue background, green foreground and default style
+<code>yellow</code> with default background, yellow foreground and default style
+<code>red bg</code> with red background, yellow foreground and default style
+<code>blink</code> with red background, yellow foreground and blink style (if supported by the terminal)
+<code>reset</code> with the default background and foreground and default style
+
+
+3rd row:<code>after</code> with the default background and foreground and default style</div>
+      </div></section>
+    </article></div></div>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

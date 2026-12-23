@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>threading/waitgroups · threading devel · Nim Directory</title>
+  <meta name="description" content="threading/waitgroups in threading devel. 5 API symbols, signatures and source links.">
+  <link rel="canonical" href="https://nimble.eu.org/docs/threading/devel/m-96e803f3971f.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="threading/waitgroups · threading devel · Nim Directory">
+  <meta property="og:description" content="threading/waitgroups in threading devel. 5 API symbols, signatures and source links.">
+  <meta property="og:url" content="https://nimble.eu.org/docs/threading/devel/m-96e803f3971f.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="threading/waitgroups · threading devel · Nim Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="threading/waitgroups · threading devel · Nim Directory">
+  <meta name="twitter:description" content="threading/waitgroups in threading devel. 5 API symbols, signatures and source links.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta name="twitter:image:alt" content="threading/waitgroups · threading devel · Nim Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
+    <div class="docs">
+    <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/threading/devel/">threading devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong></nav>
+      <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>1</small></li><li><a href="#kind-proc">Procedures</a><small>4</small></li></ul></nav>
+      <details><summary>All modules · 8</summary><ul class="docs-list"><li><a href="/docs/threading/devel/m-6827607d2ffd.html">threading/atomics</a></li><li><a href="/docs/threading/devel/m-051d23e4cea9.html">threading/barrier</a></li><li><a href="/docs/threading/devel/m-4f106f059e9b.html">threading/channels</a></li><li><a href="/docs/threading/devel/m-4db7df4f0388.html">threading/once</a></li><li><a href="/docs/threading/devel/m-77442d822f24.html">threading/rwlock</a></li><li><a href="/docs/threading/devel/m-28180ba31ed5.html">threading/semaphore</a></li><li><a href="/docs/threading/devel/m-ace0902c42e3.html">threading/smartptrs</a></li><li><a href="/docs/threading/devel/m-96e803f3971f.html">threading/waitgroups</a></li></ul></details>
+    </aside>
+    <article><h1>threading/waitgroups</h1><p>Source index · <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/waitgroups.nim">View source ↗</a></p>
+    
+    
+    <section id="kind-type"><h2>Types <small>1</small></h2>
+      <div class="docs-entry" id="s-abe10add5bb8">
+        <div><a href="#s-abe10add5bb8">WaitGroup</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/waitgroups.nim#L35">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">WaitGroup</span> = <span class="hljs-keyword">object</span></code></pre>
+        <div class="docs-description">A <code><span class="hljs-type">WaitGroup</span></code> is a synchronization object that can be used to <code>wait</code> until
+all workers have completed.</div>
+      </div></section><section id="kind-proc"><h2>Procedures <small>4</small></h2>
+      <div class="docs-entry" id="s-587ab976251b">
+        <div><a href="#s-587ab976251b">createWaitGroup</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/waitgroups.nim#L55">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> createWaitGroup(): <span class="hljs-type">WaitGroup</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-dce3493d50e2">
+        <div><a href="#s-dce3493d50e2">enter</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/waitgroups.nim#L60">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> enter(b: <span class="hljs-keyword">var</span> <span class="hljs-type">WaitGroup</span>; delta: <span class="hljs-type">Natural</span> = <span class="hljs-number">1</span>) <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Tells the <code><span class="hljs-type">WaitGroup</span></code> that one or more workers (the <code>delta</code> parameter says
+how many) &quot;entered&quot;, which means to increase the counter that counts how
+many workers to wait for.</div>
+      </div><div class="docs-entry" id="s-bf6a024398c9">
+        <div><a href="#s-bf6a024398c9">leave</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/waitgroups.nim#L68">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> leave(b: <span class="hljs-keyword">var</span> <span class="hljs-type">WaitGroup</span>) <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Tells the <code><span class="hljs-type">WaitGroup</span></code> that one worker has finished its task.</div>
+      </div><div class="docs-entry" id="s-14716f192f60">
+        <div><a href="#s-14716f192f60">wait</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/waitgroups.nim#L77">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> wait(b: <span class="hljs-keyword">var</span> <span class="hljs-type">WaitGroup</span>)</code></pre>
+        <div class="docs-description">Waits until all workers have completed.</div>
+      </div></section>
+    </article></div></div>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>
