@@ -1,0 +1,348 @@
+import assert from 'node:assert/strict';
+import { chromium } from 'playwright';
+import { spawn } from 'node:child_process';
+import { once } from 'node:events';
+
+// Run against built HTML, including our actual CSP, Pagefind WASM and local assets.
+const server = spawn('python3', ['-u', '-m', 'http.server', '0', '-b', '127.0.0.1', '-d', 'public']);
+const errors = [];
+let browser;
+try {
+  const [banner] = await once(server.stdout, 'data');
+  const baseURL = `http://127.0.0.1:${banner.toString().match(/port (\d+)/)[1]}`;
+  browser = await chromium.launch({ executablePath: process.env.CHROMIUM });
+  const page = await browser.newPage({ baseURL, colorScheme: 'light', hasTouch: true });
+  page.setDefaultTimeout(5000);
+  page.on('pageerror', error => errors.push(error.message));
+  page.on('console', message => { if (message.type() === 'error') errors.push(message.text()); });
+  await page.route('https://**', route => route.fulfill({ contentType: 'image/svg+xml', body:
+    '<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500"/>' }));
+  const $ = selector => page.locator(selector);
+  const fits = async () => assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, page.url());
+  await page.goto('/');
+  await $('.card').first().waitFor();
+  assert.equal(await $('.card').count(), 6);
+  assert.equal(await $('.card h2').first().innerText(), 'canvas');
+  assert.equal(await $('.card p img').count(), 0);
+  const homeFiles = await page.evaluate(() => performance.getEntriesByType('resource').map(r => new URL(r.name).pathname));
+  assert(homeFiles.includes('/js/initial.json'));
+  assert(!homeFiles.some(path => /packages\.json|stats\.json|previews\/|pagefind\/|fuse\.js/.test(path)));
+  assert(await $('#more').isHidden());
+  assert(await $('#highlights').isVisible());
+  assert.equal(await $('#highlights .ranking a').first().getAttribute('href'), '/pkg/canvas.html#releases');
+  await page.setViewportSize({ width: 320, height: 800 });
+  await $('label[for=rank-1]').tap();
+  assert.equal(await $('#highlights .ranking:visible a').first().getAttribute('href'), '/pkg/colors.html#used-by');
+  await fits();
+  await $('#highlights .rank-head a').tap();
+  await page.waitForURL('**/analytics.html');
+  assert.equal(await $('#analytics-link').getAttribute('aria-current'), 'page');
+  assert.equal(await $('.columns time').count(), 22);
+  assert.equal(await $('#downloads .ranking strong').first().textContent(), '160');
+  assert.equal(await $('.topics a').first().textContent(), 'graphics3');
+  await fits();
+  await $('#dependencies .ranking a').first().tap();
+  await page.waitForURL('**/pkg/colors.html#used-by');
+  assert(await $('#used-by').evaluate(el => el.open));
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await page.goto('/');
+  await $('.card').first().waitFor();
+  const first = $('.card').first();
+  // The text and the row's blank margin are native links, not JS redirects.
+  assert(await first.locator('.license, time').evaluateAll(fields => fields.length === 2 && fields.every(field => {
+    const { x, y, width, height } = field.getBoundingClientRect();
+    return document.elementFromPoint(x + width / 2, y + height / 2).closest('.package-link');
+  })));
+  // Observe after the site's handlers, without leaving the test server or
+  // relying on headless browsers opening background tabs.
+  async function checkNativeLink(selector, href, modifiers = []) {
+    await page.evaluate(() => window.addEventListener('click', event => {
+      window.linkClick = [event.target.closest('a')?.getAttribute('href'), event.defaultPrevented];
+      event.preventDefault();
+    }, { once: true }));
+    await first.locator(selector).click({ modifiers });
+    assert.deepEqual(await page.evaluate(() => window.linkClick), [href, false]);
+  }
+  await checkNativeLink('.repo', 'https://github.com/example/canvas');
+  await checkNativeLink('p', '/pkg/canvas.html', ['ControlOrMeta']);
+  await first.locator('.tag').first().click();
+  await page.waitForURL(/tag=web/);
+  await $('#active-tag').click();
+  await first.click({ position: { x: 8, y: 6 } });
+  await page.waitForURL('**/pkg/canvas.html');
+  await page.goBack();
+  await first.locator('.package-link').focus();
+  await page.keyboard.press('Enter');
+  await page.waitForURL('**/pkg/canvas.html');
+  await page.goto('/');
+  await $('.card').first().waitFor();
+  await page.keyboard.press('/');
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'search');
+  const search = $('#search');
+  assert.equal(await $('form[role=search] input[type=checkbox]').count(), 0);
+  await search.fill('canv');
+  assert(await $('#highlights').isHidden());
+  await $('#completions li').first().waitFor();
+  await search.press('ArrowDown');
+  assert.equal(await search.getAttribute('aria-activedescendant'), 'choice-0');
+  await search.press('Enter');
+  assert.equal(await search.inputValue(), 'canvas');
+  assert.equal(await $('#completions').isHidden(), true);
+  // Two same-name projects and a third package with the term only in its README.
+  await $('.card p mark').first().waitFor();
+  assert.equal(await $('#status').textContent(), '3 results');
+  assert.deepEqual(await $('.card h2').allTextContents(), ['canvas', 'canvas', 'colors']);
+  assert(!(await $('.card .excerpt').first().textContent()).startsWith('Utilities for working with colours'));
+  assert.equal(await $('.card .excerpt').first().locator('..').getAttribute('href'), '/pkg/colors.html#readme-usage');
+  await $('#nimony').click();
+  await $('.card').first().waitFor();
+  assert.equal(await $('.card').count(), 1);
+  assert.equal(await $('.package-link').getAttribute('href'), '/pkg/nimony~other~canvas.html');
+  await $('#all').click();
+  await $('.suggestions [data-tag=web]').click();
+  await $('.package-link').first().waitFor();
+  assert.equal(await $('.card').count(), 1);
+  await $('#active-tag').click();
+  await $('#sort').selectOption('stars');
+  await $('.card').nth(2).waitFor();
+  assert.deepEqual(await $('.card h2').allTextContents(), ['canvas', 'colors', 'canvas']);
+  assert.equal(await $('.package-link').first().getAttribute('href'), '/pkg/canvas.html');
+  await search.fill('rendering'); // The last tag: not joined to the previous tag.
+  await page.waitForURL(/rendering/);
+  await $('.card p mark').first().waitFor();
+  assert.equal(await $('.card p mark').first().textContent(), 'rendering');
+  // A README-only identifier inside a code example, including completion.
+  await search.fill('intentio');
+  await $('#completions li').filter({ hasText: 'intentionally' }).first().waitFor();
+  await search.press('ArrowDown');
+  await search.press('Enter');
+  assert.equal(await search.inputValue(), 'intentionally');
+  await page.waitForURL(/intentionally/);
+  assert.equal(new URL(page.url()).searchParams.has('full'), false);
+  await $('.card p mark').first().waitFor();
+  assert.equal(await $('.card p mark').first().textContent(), 'intentionally');
+  await page.reload();
+  await $('.card .excerpt').click();
+  await page.waitForURL(/pkg\/canvas.html/);
+  assert.equal(new URL(page.url()).hash, '#readme-quick-start');
+  assert.equal(await $('#cmd').inputValue(), 'nimble install canvas');
+  assert(await $('#use-nimble').isChecked());
+  assert(await $('#atlas-cmd').isHidden());
+  await $('#use-nimble').focus();
+  await page.keyboard.press('ArrowRight');
+  assert(await $('#atlas-cmd').isVisible());
+  await page.keyboard.press('ArrowLeft');
+  assert(await $('#cmd').isVisible());
+  assert.equal(await $('.readme script').count(), 0);
+  assert.equal(await $('.readme h2').count(), 1);
+  assert.equal(await $('.readme pre .hljs-keyword').first().textContent(), 'import');
+  assert.equal(await $('.project-links a').nth(1).getAttribute('href'), 'https://example.org/docs/');
+  assert.equal(await $('.related a').first().getAttribute('href'), '/pkg/colors.html');
+  for (const width of [1440, 900, 768, 390, 320]) {
+    await page.setViewportSize({ width, height: 800 });
+    await fits();
+    assert(await $('#cmd').isVisible());
+    assert(await $('.readme pre').evaluate(pre => pre.scrollWidth > pre.clientWidth));
+  }
+  assert(await $('.readme table').evaluate(el => el.scrollWidth > el.clientWidth));
+  assert.equal(await $('link[rel=canonical]').getAttribute('href'), 'https://nimble.eu.org/pkg/canvas.html');
+  assert.equal(await $('meta[property="og:description"]').getAttribute('content'), 'A lightweight 2D drawing library for the web & desktop.');
+  assert.equal(await $('meta[name="twitter:card"]').getAttribute('content'), 'summary_large_image');
+  assert.equal(await $('meta[property="og:image"]').getAttribute('content'), 'https://nimble.eu.org/previews/pkg/canvas.jpg');
+  assert.deepEqual(await page.evaluate(async () => {
+    const image = new Image();
+    image.src = '/previews/pkg/canvas.jpg';
+    await image.decode();
+    return [image.naturalWidth, image.naturalHeight];
+  }), [1200, 630]);
+  await $('.package-nav a[href="#activity"]').tap();
+  await $('#activity').waitFor();
+  assert(await $('#readme').isHidden());
+  assert.equal(await $('.chart rect').count(), 3);
+  await $('.chart summary').tap();
+  assert.deepEqual(await $('.chart dd').allTextContents(), ['14', '111', '8']);
+  await fits();
+  await $('.package-nav a[href="#releases"]').tap();
+  await $('#releases').waitFor();
+  assert.equal(await $('.download-summary strong').textContent(), '160');
+  assert.equal(await $('#releases meter, #releases progress').count(), 0);
+  assert.equal(await $('.split-chart circle').count(), 2);
+  assert.deepEqual(await $('.releases tbody td:last-child').allTextContents(), ['31.2%', '—', '68.8%']);
+  assert(await $('.releases time').first().isVisible());
+  await fits();
+  await page.goBack();
+  await $('#activity').waitFor();
+  await $('.package-nav a[href="#readme"]').tap();
+  await $('#readme').waitFor();
+  await page.context().grantPermissions(['clipboard-write', 'clipboard-read']);
+  await $('label[for=use-atlas]').tap();
+  assert(await $('#cmd').isHidden());
+  assert.equal(await $('#atlas-cmd').inputValue(), 'atlas use canvas');
+  await $('[data-copy="atlas-cmd"]').tap();
+  await page.getByText('Copied!', { exact: true }).waitFor();
+  assert.equal(await page.evaluate(() => navigator.clipboard.readText()), 'atlas use canvas');
+  await fits();
+  await page.goto('/pkg/colors.html');
+  assert(await $('#atlas-cmd').isVisible());
+  assert.equal(await $('#atlas-cmd').inputValue(), 'atlas use colors');
+  await $('#theme').tap();
+  await $('#menu').tap();
+  await $('#nimony-link').tap();
+  await $('.card').first().waitFor();
+  assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
+  assert.equal(await $('.card').count(), 3);
+  assert(await $('#highlights').isHidden());
+  await search.fill('grap');
+  await $('#completions li').filter({ hasText: 'Tag' }).first().tap();
+  await page.waitForURL(/tag=graphics/);
+  assert.equal(await $('.card').count(), 1);
+  await fits();
+  await $('.card p').tap();
+  await page.waitForURL('**/pkg/nimony~other~canvas.html');
+  assert.equal(await $('.metadata').evaluate(el => el.open), false);
+  await $('.metadata summary').tap();
+  assert(await $('.metadata dl').isVisible());
+  assert.equal(await $('#pnak-cmd').inputValue(), 'pnak fetch');
+  assert(await $('#pnak-cmd').isVisible());
+  assert.equal(await $('.install-choice, #atlas-cmd').count(), 0);
+  assert.equal(await $('#requirement').textContent(), 'requires "https://github.com/other/canvas#v1.8.0"');
+  assert.equal(await $('meta[property="og:image"]').getAttribute('content'), 'https://nimble.eu.org/previews/pkg/nimony~other~canvas.jpg');
+  assert.equal(await $('#activity').count(), 0);
+  await $('[data-copy="requirement"]').tap();
+  await page.getByText('Copied!', { exact: true }).waitFor();
+  assert.equal(await page.evaluate(() => navigator.clipboard.readText()), await $('#requirement').textContent());
+  await fits();
+  await page.goto('/pkg/canvas.html');
+  assert(await $('#use-atlas').isChecked());
+  await $('label[for=use-nimble]').tap();
+  await $('#copy').tap();
+  await page.getByText('Copied!', { exact: true }).waitFor();
+  assert.equal(await page.evaluate(() => navigator.clipboard.readText()), 'nimble install canvas');
+  await page.reload();
+  assert(await $('#cmd').isVisible());
+  // A Nimony tag alone does not establish that pnak can read the manifest.
+  await page.goto('/pkg/jsonlite.html');
+  assert.equal(await $('#cmd').inputValue(), 'nimble install jsonlite');
+  assert.equal(await $('#use-pnak, #requirement, #pnak-cmd').count(), 0);
+  await $('label[for=use-atlas]').tap();
+  assert.equal(await $('#atlas-cmd').inputValue(), 'atlas use jsonlite');
+  assert(await $('#atlas-cmd').isVisible());
+  await page.goto('/pkg/streams.html');
+  assert(await $('#atlas-cmd').isVisible());
+  assert(await $('#requirement').isHidden());
+  await $('label[for=use-pnak]').tap();
+  assert.equal(await $('#requirement').textContent(), 'requires "https://github.com/example/streams"');
+  assert.equal(await $('.command input:visible').inputValue(), 'pnak fetch');
+  await $('[data-copy="pnak-cmd"]').tap();
+  await page.getByText('Copied!', { exact: true }).waitFor();
+  assert.equal(await page.evaluate(() => navigator.clipboard.readText()), 'pnak fetch');
+  await fits();
+  await page.reload();
+  assert(await $('#use-pnak').isChecked());
+  await page.goto('/pkg/jsonlite.html');
+  assert(await $('#cmd').isVisible());
+  await page.goto('/?full=1&q=intentionally');
+  await $('.card p mark').waitFor();
+  assert.equal(await $('.card h2').textContent(), 'canvas');
+  await $('#nimony').click();
+  await page.getByText('No packages found.', { exact: false }).waitFor();
+  assert.equal(new URL(page.url()).searchParams.has('full'), false);
+  await page.goto('/?q=jsnlite'); // A typo still matches metadata.
+  await $('.package-link').first().waitFor();
+  assert.equal(await $('.card h2').first().innerText(), 'jsonlite');
+  await page.goto('/?q=colour');
+  await $('.package-link').first().waitFor();
+  assert.equal(await $('.card h2').first().innerText(), 'colors');
+  await $('#clear').click();
+  await fits();
+  assert.equal(await $('#all').evaluate(tab => {
+    const label = document.createRange();
+    label.selectNodeContents(tab.firstChild);
+    return label.getClientRects().length;
+  }), 1);
+  await $('#sort').selectOption('updated');
+  await fits();
+  await search.fill('zzzzzxxy');
+  await page.getByText('No packages found.', { exact: false }).waitFor();
+
+  // JSON and Pagefind can come from independent caches after a deployment.
+  const fixture = await (await page.request.get('/js/packages.json')).json();
+  const reordered = [...fixture];
+  [reordered[0], reordered[1]] = [reordered[1], reordered[0]];
+  await page.route('**/js/packages.json', route => route.fulfill({ json: reordered }), { times: 1 });
+  await page.goto('/?q=intentionally');
+  await $('.card').first().waitFor();
+  assert.deepEqual(await $('.card h2').allTextContents(), ['canvas']);
+  await $('.card p mark').waitFor();
+  assert.equal(await $('.package-link').getAttribute('href'), '/pkg/canvas.html#readme-quick-start');
+  // Same number of packages, different membership: fail closed, not by position.
+  const replaced = fixture.map(p => p.id === 'canvas' ? { ...p, id: 'other', name: 'other' } : p);
+  await page.route('**/js/packages.json', route => route.fulfill({ json: replaced }), { times: 1 });
+  await page.goto('/?q=intentionally');
+  await page.getByText('README search unavailable', { exact: false }).waitFor();
+  assert.equal(await $('.card').count(), 0);
+  await search.fill('colour');
+  await $('.card').first().waitFor();
+  assert.equal(await $('.card h2').first().textContent(), 'colors');
+  assert.match(await $('#status').textContent(), /README search unavailable/);
+
+  // A cancelled search can finish downloading packages.json after the initial
+  // page has already been restored. Neither collection may stop at its sentinel.
+  const catalog = Array.from({ length: 60 }, (_, i) => ({
+    id: `pkg${i}`, name: `pkg${i}`, stars: 60 - i, tags: [], nimony: i % 2 === 0,
+  }));
+  const groups = { all: catalog, nimony: catalog.filter(p => p.nimony) };
+  const initial = { all: groups.all.slice(0, 25), nimony: groups.nimony.slice(0, 25) };
+  await page.route('**/js/initial.json', route => route.fulfill({ json: initial }), { times: 2 });
+  for (const [collection, rows] of Object.entries(groups)) {
+    const gate = Promise.withResolvers();
+    await page.route('**/js/packages.json', async route => {
+      await gate.promise;
+      await route.fulfill({ json: catalog });
+    }, { times: 1 });
+    await page.goto(collection === 'all' ? '/' : '/?nimony=1');
+    await $('#more').waitFor();
+    const request = page.waitForRequest('**/js/packages.json');
+    await search.fill('pkg');
+    await request;
+    await $('#clear').click();
+    await $('#more').waitFor();
+    assert.equal(await $('.card').count(), 24);
+    const response = page.waitForResponse('**/js/packages.json');
+    gate.resolve();
+    await (await response).finished();
+    await $('#more').click();
+    await $('.card').nth(24).waitFor();
+    assert.equal(await $('.card').count(), Math.min(48, rows.length));
+    if (rows.length > 48) await $('#more').click();
+    assert.deepEqual(await $('.card h2').allTextContents(), rows.map(p => p.name));
+    assert(await $('#more').isHidden());
+  }
+
+  // A new top package displaces the 24th one between initial.json and Show more.
+  const updated = catalog.map(pkg => pkg.id === 'pkg58' ? { ...pkg, stars: 100 } : pkg);
+  await page.route('**/js/initial.json', route => route.fulfill({ json: initial }), { times: 2 });
+  await page.route('**/js/packages.json', route => route.fulfill({ json: updated }), { times: 2 });
+  for (const nimony of [false, true]) {
+    await page.goto(nimony ? '/?nimony=1' : '/');
+    const expected = updated.filter(pkg => !nimony || pkg.nimony).sort((a, b) => b.stars - a.stars);
+    await $('#more').click();
+    await $('.card').nth(24).waitFor();
+    if (expected.length > 48) await $('#more').click();
+    assert.deepEqual(await $('.card h2').allTextContents(), expected.map(p => p.name));
+    assert(await $('#more').isHidden());
+  }
+
+  await page.route('**/pagefind/pagefind.js', route => route.fulfill({
+    contentType: 'text/javascript', body: 'export function search() { throw new Error("Unavailable"); }',
+  }));
+  await page.goto('/?nimony=1&q=canvas');
+  await $('.package-link').first().waitFor();
+  assert.equal(await $('.package-link').getAttribute('href'), '/pkg/nimony~other~canvas.html');
+  assert.match(await $('#status').textContent(), /README search unavailable/);
+  assert.deepEqual(errors, []);
+  console.log('Search, autocomplete, package links and responsive layouts passed.');
+} finally {
+  await browser?.close();
+  server.kill();
+}

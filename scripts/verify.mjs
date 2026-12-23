@@ -1,0 +1,54 @@
+import assert from 'node:assert/strict';
+import { existsSync, readFileSync } from 'node:fs';
+import { catalogId } from './catalog.mjs';
+
+const origin = 'https://' + readFileSync('public/CNAME', 'utf8').trim();
+function checkPreview(html, page, image) {
+  assert(html.includes(`<link rel="canonical" href="${origin}${page}">`), page);
+  assert(html.includes(`<meta property="og:url" content="${origin}${page}">`), page);
+  assert(html.includes(`<meta property="og:image" content="${origin}${image}">`), page);
+  assert(html.includes(`<meta name="twitter:image" content="${origin}${image}">`), page);
+  assert(existsSync('public' + image), image);
+}
+checkPreview(readFileSync('public/index.html', 'utf8'), '/', '/previews/directory.jpg');
+checkPreview(readFileSync('public/about.html', 'utf8'), '/about.html', '/previews/directory.jpg');
+const analytics = readFileSync('public/analytics.html', 'utf8');
+checkPreview(analytics, '/analytics.html', '/previews/directory.jpg');
+const packages = JSON.parse(readFileSync('public/js/packages.json'));
+const initial = JSON.parse(readFileSync('public/js/initial.json'));
+const popular = packages.toSorted((a, b) => (b.stars ?? -1) - (a.stars ?? -1));
+assert.deepEqual(initial.all, popular.slice(0, 25), 'First page order does not match pagination');
+assert.deepEqual(initial.nimony, popular.filter(p => p.nimony).slice(0, 25));
+assert(Buffer.byteLength(JSON.stringify(initial)) < 64 * 1024, 'Initial package payload over 64 KiB');
+const ordered = packages.map(p => p.id).sort();
+const ids = new Map(ordered.map((id, i) => [id, i]));
+assert.equal(ids.size, packages.length, 'Duplicate package pages');
+assert.equal(initial.catalogId, catalogId(ordered), 'Inconsistent catalogue IDs');
+for (const page of [readFileSync('public/index.html', 'utf8'), analytics]) {
+  for (const [, id, section] of page.matchAll(/href="\/pkg\/([^"/]+)\.html#([^"]+)"/g)) {
+    assert(ids.has(id) && readFileSync(`public/pkg/${id}.html`, 'utf8').includes(`id="${section}"`), `Broken ranking: ${id}#${section}`);
+  }
+}
+
+const readmes = packages.filter(p => {
+  const html = readFileSync(`public/pkg/${p.id}.html`, 'utf8');
+  checkPreview(html, `/pkg/${p.id}.html`, `/previews/pkg/${p.id}.jpg`);
+  assert(html.includes(`data-pagefind-sort="catalog:${ids.get(p.id)}"`), `Wrong search position: ${p.id}`);
+  assert(html.includes(`data-pagefind-filter="catalogId:${initial.catalogId}"`), `Wrong search catalogue: ${p.id}`);
+  for (const [, target] of html.matchAll(/href="\/pkg\/([^"/]+)\.html"/g)) {
+    assert(ids.has(target), `Missing package link: ${p.id} -> ${target}`);
+  }
+  return !html.includes('No README preview available.');
+}).length;
+const nimony = packages.filter(p => p.nimony).length;
+const stats = packages.filter(p => p.stars != null).length;
+const { history, observed } = JSON.parse(readFileSync('public/stats.json'));
+console.log(`Verifying ${packages.length} packages, ${nimony} Nimony, ${stats} GitHub stats, ${observed} observed repositories, ${readmes} READMEs`);
+// Keep the last published site if a source failed or returned partial data.
+assert(packages.length >= 2000, 'Registry is incomplete');
+assert(nimony > 0, 'Missing Nimony projects');
+assert(observed > packages.length * 0.7, 'Too few repositories observed in this build');
+assert(Object.keys(history).length >= observed, 'Missing repository history');
+assert(stats >= packages.length * 0.75, 'GitHub metadata unavailable');
+assert(readmes >= packages.length * 0.65, 'Too many missing README previews');
+assert(existsSync('public/pagefind/pagefind-entry.json'), 'Missing full-text index');
