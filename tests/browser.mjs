@@ -30,7 +30,7 @@ try {
   assert.equal(await $('.card p img').count(), 0);
   const homeFiles = await page.evaluate(() => performance.getEntriesByType('resource').map(r => new URL(r.name).pathname));
   assert(homeFiles.includes('/js/initial.json'));
-  assert(!homeFiles.some(path => /packages\.json|stats\.json|previews\/|pagefind\/|fuse\.js/.test(path)));
+  assert(!homeFiles.some(path => /packages\.json|stats\.json|previews\/|pagefind\/|fuse\.js|highlight-nim\.js/.test(path)));
   assert(await $('#more').isHidden());
   assert(await $('#highlights').isVisible());
   assert.equal(await $('#highlights .ranking a').first().getAttribute('href'), '/pkg/canvas.html#releases');
@@ -295,6 +295,7 @@ try {
   await fits();
 
   await (await import('./compare-browser.mjs')).testCompare(page);
+  await (await import('./highlight-browser.mjs')).testHighlight(page);
 
   await page.goto('/analytics.html');
   await $('.ix-months .ix-chart').first().locator('a').first().click();
