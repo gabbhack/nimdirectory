@@ -2,16 +2,19 @@
 {% block styles %}<link rel="stylesheet" href="/css/insights.css">{% endblock %}
 {% block content %}
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-meta="pid:{{ pkg.id }}"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:{{ pkg.id }}"
            data-pagefind-sort="catalog:{{ position }}" data-pagefind-filter="catalogId:{{ catalogId }}">
     <div class="title-line">
-      <h1>{{ pkg.name }}</h1>
+      <h1 itemprop="name">{{ pkg.name }}</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      {% if pkg.url.len > 0 %}<link itemprop="codeRepository" href="{{ pkg.url }}">{% endif %}
       {% if pkg.version.len > 0 %}<span class="version">dev {{ pkg.version }}</span>{% endif %}
-      {% if pkg.nimony %}<a class="badge" href="/?nimony=1">Nimony · Nim 3</a>{% endif %}
+      {% if pkg.nimony %}<a class="badge" href="/nimony/">Nimony · Nim 3</a>{% endif %}
       {% if pkg.archived %}<span class="badge">Archived</span>{% endif %}
     </div>
-    <p>{{ pkg.description }}</p>
+    <p itemprop="description">{{ pkg.description }}</p>
     <div class="package-actions">
+      <button type="button" data-follow="{{ pkg.id }}" hidden>☆ Follow</button>
       <button type="button" data-compare="{{ pkg.id }}">Compare</button>
     </div>
     <div class="tags">
@@ -123,6 +126,7 @@
           <ul>{% for dep in pkg.dependents %}<li><a href="/pkg/{{ dep.id }}.html">{{ dep.text }}</a></li>{% endfor %}</ul>
         </details>
       {% endif %}
+      {{ panel["community"].getStr | safe }}
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">

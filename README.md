@@ -2,7 +2,7 @@
 
 [![Build](https://github.com/gabbhack/nimdirectory/actions/workflows/build.yml/badge.svg)](https://github.com/gabbhack/nimdirectory/actions/workflows/build.yml)
 
-A static package explorer for **Nim** and **[Nimony (Nim 3)](https://nimble.eu.org/?nimony=1)**. Built in Nim with Nimja, hosted on GitHub Pages. No database or search backend.
+A static package explorer for **Nim** and **[Nimony (Nim 3)](https://nimble.eu.org/nimony/)**. Built in Nim with Nimja, hosted on GitHub Pages. No database or search backend.
 
 - Press `/` to search packages, aliases, tags, authors, dependencies and READMEs (including code) together. Use ↑ / ↓ and Enter to complete a package, tag or identifier, or Esc to dismiss.
 - Search packages, symbols, examples and READMEs from the same field. Use the result links to switch views. Package relevance favors exact names and aliases, then matching tags, metadata, API symbols, README text and typo matches. Archived packages are ranked lower. Pagefind only indexes the README. A mismatched catalogue fingerprint disables its results while metadata remains searchable.
@@ -92,3 +92,17 @@ Alternatively, set `CHROMIUM` to the path of a local Chrome/Chromium executable 
 ## Ecosystem reports
 
 [Analytics](https://nimble.eu.org/analytics.html) covers registrations, releases, adoption, maintenance and growth. Browse [categories](https://nimble.eu.org/categories/), [repository owners](https://nimble.eu.org/author/), [compiler requirements](https://nimble.eu.org/compilers.html), [Nim Weekly](https://nimble.eu.org/weekly/) and [State of Nim](https://nimble.eu.org/years/). The reports use dated observations and label incomplete periods. See [data sources, metric definitions and local reproduction](ANALYTICS.md).
+
+## Browse and integrate
+
+[All packages](https://nimble.eu.org/packages/) provides an alphabetical directory without JavaScript. The [Nimony hub](https://nimble.eu.org/nimony/) collects projects, setup instructions, examples and changes in the catalogue. The [developer page](https://nimble.eu.org/developers/) links to JSON data, RSS and Atom feeds. Use the [versioned API and Nim client](API.md) to read package metadata, documentation and history. Open **README badges** on a package page to copy the Markdown for an SVG badge.
+
+### Following
+
+Choose **☆ Follow** on a package page. [Following](https://nimble.eu.org/following/) groups saved packages into collections and shows the last 20 distinct package pages visited. A notice on your next visit links to changed packages. Mark individual updates or the current list as seen.
+
+Updates compare published releases, pre-releases, Git tags, manifest versions and default-branch commits with the last acknowledged snapshot. When a commit ID is missing, comparison uses the latest commit date where available. Checks use the published catalogue, so changes appear after a build. No background polling or account is required.
+
+The browser stores your library and recent views in local storage. **Clear history** leaves subscriptions intact. **Export JSON** saves followed packages, their update snapshots and collections without browsing history. **Import JSON** merges packages and collection memberships while keeping local read positions. Export a copy before clearing site data or changing browsers.
+
+The browser requests one shared update index (`/js/follow.json`) when needed. It sends no subscription list. With no subscriptions, the home page requests neither the index nor any additional Following modules.

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
-import { spawn } from 'node:child_process';
+import { execFileSync, spawn } from 'node:child_process';
 import { once } from 'node:events';
 
 // Run against built HTML, including our actual CSP, Pagefind WASM and local assets.
@@ -10,9 +10,13 @@ let browser;
 try {
   const [banner] = await once(server.stdout, 'data');
   const baseURL = `http://127.0.0.1:${banner.toString().match(/port (\d+)/)[1]}`;
+  const pkg = JSON.parse(execFileSync('nim', ['r', '--hints:off', '-d:ssl', 'client/nimdirectory.nim', 'canvas', baseURL], { encoding: 'utf8' }));
+  assert.equal(pkg.id, 'canvas');
+  const consumers = await fetch(baseURL + '/api/v1/packages/canvas/dependents.json');
+  assert.equal(pkg.dependents, (await consumers.json()).length);
   browser = await chromium.launch({ executablePath: process.env.CHROMIUM });
-  const page = await browser.newPage({ baseURL, colorScheme: 'light', hasTouch: true });
-  page.setDefaultTimeout(5000);
+  const context = await browser.newContext({ baseURL, colorScheme: 'light', hasTouch: true });
+  const page = await context.newPage();
   page.on('pageerror', error => errors.push(error.message));
   page.on('console', message => { if (message.type() === 'error') errors.push(message.text()); });
   await page.route('https://**', route => route.fulfill({ contentType: 'image/svg+xml', body:
@@ -188,6 +192,8 @@ try {
   await $('#theme').tap();
   await $('#menu').tap();
   await $('#nimony-link').tap();
+  await page.waitForURL('**/nimony/');
+  await page.getByRole('link', {name:'Search Nimony'}).tap();
   await $('.card').first().waitFor();
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
   assert.equal(await $('.card').count(), 3);
@@ -300,6 +306,18 @@ try {
     await $('h1').first().waitFor();
     await fits();
   }
+
+  await (await import('./follow-browser.mjs')).testFollowing(page);
+  await page.goto('/pkg/canvas.html');
+  await $('.badges summary').click();
+  await $('[data-copy=badge-version]').click();
+  assert.match(await page.evaluate(() => navigator.clipboard.readText()), /badge\/canvas\/version\.svg/);
+  await page.goto('/versions/canvas/v1.2.0.html');
+  assert.equal(await $('h1').textContent(), 'canvas v1.2.0');
+  await page.goto('/packages/');
+  assert.equal(await $('.directory-list a').count(), 6);
+  await page.goto('/developers/');
+  await fits();
 
   // JSON and Pagefind can come from independent caches after a deployment.
   const fixture = await (await page.request.get('/js/packages.json')).json();
