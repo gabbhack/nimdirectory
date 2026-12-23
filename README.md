@@ -1,6 +1,72 @@
-nimble.directory is permanently inaccessible due to backend errors. This project does not use a backend. All packages from [packages.json](https://github.com/nim-lang/packages/blob/master/packages.json) are downloaded at [build stage](https://github.com/gabbhack/nimdirectory/blob/master/.github/workflows/build.yml), information from them is used to generate static html files. The search is performed using [Fuse.js](https://www.fusejs.io/).
+# [Nim Directory](https://nimble.eu.org/)
 
-The rebuild happens once a day. You can find build time at footer.
+[![Build](https://github.com/gabbhack/nimdirectory/actions/workflows/build.yml/badge.svg)](https://github.com/gabbhack/nimdirectory/actions/workflows/build.yml)
 
-Same projects:
-- [nimpkgs.dayl.in](https://nimpkgs.dayl.in)
+A static package explorer for **Nim** and **[Nimony (Nim 3)](https://nimble.eu.org/?nimony=1)**. Built in Nim with Nimja, hosted on GitHub Pages. No database or search backend.
+
+- Press `/` to search packages, aliases, tags, authors, dependencies and READMEs (including code) together. Use ↑ / ↓ and Enter to complete a package, tag or identifier, or Esc to dismiss.
+- Exact package names and aliases come first by relevance. [Pagefind](https://pagefind.app/) loads full-text results and excerpts on demand; [Fuse.js](https://www.fusejs.io/) adds typo-tolerant metadata matches and works even if the full-text index is unavailable. README matches link to the matching section when available. Pagefind and the catalogue share a fingerprint of sorted package IDs. If a browser receives incompatible versions during a deployment, search falls back to metadata rather than linking to the wrong package.
+- Filter by tag or Nimony, sort by stars, last commit or name, and share the resulting URL. Examples: [graphics](https://nimble.eu.org/?tag=graphics), [full-text search](https://nimble.eu.org/?q=drawText).
+- Package pages include installation instructions, repository and documentation links, versions, releases, GitHub stats, dependencies and reverse dependencies when available. They remain readable without JavaScript.
+- Choose **Nimble** (`nimble install <name>`) or **[Atlas](https://github.com/nim-lang/atlas)** (`atlas use <name>` in your project) on a registry package page. Your browser remembers the choice.
+
+## Data sources
+
+The [Nimble registry](https://github.com/nim-lang/packages/blob/master/packages.json) is authoritative for registered packages and aliases. To add or update one, [submit it upstream](https://github.com/nim-lang/packages/). As in `pnak search --nimony`, the Nimony collection uses `nimony` / `nim3` tags and GitHub topics. It also recognises `compiler = "nimony"` in manifests. Extra projects must be public, non-fork, non-archived Nim repositories with an identifiable root `.nimble` or `.nimk` file. They have separate URLs and no misleading Nimble install command. **Inclusion is not a compilation test.**
+
+The builder reads public files, never runs package scripts. Versions come from the default branch and may differ from the latest GitHub release. The parser reads literal top-level fields and `requires` calls only; computed, multiline and conditional values may be absent. Missing repositories still get a registry page. Markdown is converted to sanitised HTML at build time, with syntax highlighting, local anchors and links resolved against the original repository.
+
+For Nimony projects with a verified root `.nimble` manifest, **pnak** is available in addition to any registry installers. Put the suggested `requires` lines into your project’s `.nimble` and run `pnak fetch`. The directory qualifies bare dependencies from the same GitHub owner to disambiguate names. For `.nimk` projects it looks for a recent version tag that still contains a `.nimble` manifest. The tag and the default-branch version can differ.
+
+## Statistics and sharing
+
+The home page highlights downloads, rising projects and widely used dependencies. [Ecosystem analytics](https://nimble.eu.org/analytics.html) expands those rankings with release cadence, repository creation, dependency counts and popular tags. Everything is calculated at build time. Repository metrics deduplicate GitHub IDs; reverse dependencies count each direct consumer once, excluding the compiler.
+
+New projects (7–180 days old) are ranked by net stars gained in a week, falling back to average stars per week since creation. The download ranking uses 30 or 7 complete daily increments when available. Before then, it compares downloads of files from releases **published** in the last 90 days, not downloads observed in that time.
+
+- **Activity** combines public GitHub counts (stars, forks, issues and pull requests) and optional annual [GH Archive](https://www.gharchive.org/) `WatchEvent` aggregates via [ClickHouse](https://clickhouse.com/docs/getting-started/example-datasets/github). The latter count star additions, not net growth. Only completed years are shown, and previous repository names may be missing.
+- **Releases** shows published GitHub releases and uploaded file downloads. These are **not Nimble, Atlas or pnak installs**, clones, unique users or automatic source archives. Incomplete totals are suppressed. At most 166 releases and 40 assets per release are fetched per repository.
+- Builds keep 90 days of observations per GitHub repository ID in `public/stats.json`. Consecutive published UTC dates enable asset download deltas. Missing days stay blank and same-day builds replace the latest point. A temporarily unavailable repository keeps its unexpired history but does not count towards current collection coverage. Set `NIMDIR_HISTORY` to a previous snapshot file to reproduce this locally. The workflow loads the last published file from `gh-pages`, never a PR or test fixture.
+- Every package has a canonical URL, Open Graph and Twitter Card tags and a generated 1200×630 JPEG. `public/CNAME` determines the public origin. Preview images and the history file are not loaded by the UI. The default listing needs only `initial.json`; the full catalogue, Fuse and Pagefind load on demand.
+
+## Run locally
+
+Use **Nim 2.4.4**, Nimble and **Node.js 24 LTS** (24.2+). From the repository root:
+
+```sh
+npm ci --ignore-scripts
+nimble install -dy
+nimble setup -y
+NIMDIR_SOURCE=tests/packages.json nimble make
+python3 -m http.server 8000 --directory public
+```
+
+Open <http://localhost:8000/>. Serve `public/` at the site root over HTTP, not `file://`. Generated pages, fonts, search bundles and data are ignored by Git. The sample build needs no network after dependency installation.
+
+| Command | Data |
+| --- | --- |
+| `NIMDIR_GITHUB=1 nimble make` | Full catalogue and stats via authenticated [GitHub CLI](https://cli.github.com/) (`gh auth login` or `GH_TOKEN`). Reuses cached source blobs by ID. |
+| `nimble make` | Token-free fallback using GitLab GraphQL and raw files on other hosts; fewer stats and README previews, subject to rate limits. |
+| `NIMDIR_SOURCE=.cache/sources.json nimble make` | Rebuild offline from the last successful download. |
+
+## Source requests and rate limits
+
+GitLab.com needs **no token**. The builder batches public projects in GraphQL, prefetches common files on a cold build and checks cached files by Git blob ID on subsequent builds. Changed or unusual filenames, subdirectories and large trees can require extra queries. A `429` pauses only GitLab; the builder honours `Retry-After`, with at most two retries and two minutes of total waiting before falling back to available cached files.
+
+For shared runners that hit [GitLab.com rate limits](https://docs.gitlab.com/user/gitlab_com/rate_limits/#rate-limits-by-plan), optionally set `GITLAB_TOKEN` in the environment or as a **GitHub Actions repository secret**. Use an expiring [personal access token](https://docs.gitlab.com/user/profile/personal_access_tokens/) with only `read_api`, preferably from an account without private project access. The workflow only passes it to the full build on `master`, never to pull requests. Do not commit the token.
+
+GitHub GraphQL fetches metadata and file IDs for 30 packages at a time. Small sets of changed files ride along with the next batch; larger sets and additional release pages are queried separately to stay within GitHub's query limits.
+
+## Checks and deployment
+
+```sh
+npm test
+nim r tests/test_rankings.nim
+NIMDIR_SOURCE=tests/packages.json nimble make
+npx playwright install chromium --only-shell
+npm run test:browser
+```
+
+Alternatively, set `CHROMIUM` to the path of a local Chrome/Chromium executable and skip the browser download. Browser tests require Python 3 and the sample build. Use `node scripts/verify.mjs` **after a full build** to check coverage before publishing.
+
+[Build](.github/workflows/build.yml) runs checks on pull requests, builds the full site for same-repository PRs, and publishes **only from `master`** on push, manual dispatch or daily at 00:17 UTC. The verified site is attached to the run as `directory`. Only the separate deploy job can write `gh-pages`; it retains `public/CNAME`. GitHub may disable schedules after 60 days without repository activity; re-enable Build under Actions and select **Run workflow** to refresh immediately.

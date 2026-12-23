@@ -1,0 +1,56 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { enrichBatch, repository, sourceCache } from '../scripts/sources.mjs';
+
+const packages = n => Array.from({ length: n }, (_, i) => {
+  const url = `https://github.com/team/lib${i}`;
+  return { name: `lib${i}`, url, source: repository({ url }) };
+});
+const file = id => ({ name: 'README.md', type: 'blob', oid: id.toString(16).padStart(40, '0') });
+const meta = id => ({
+  visibility: 'PUBLIC', databaseId: id, nameWithOwner: `team/lib${id}`, createdAt: '2026-01-01',
+  issues: { totalCount: 0 }, pullRequests: { totalCount: 0 }, stargazerCount: id,
+  releases: { nodes: [], totalCount: 0, pageInfo: { hasNextPage: false } },
+  tree: { entries: [file(id)] },
+});
+const contents = id => ({ visibility: 'PUBLIC', databaseId: id, readme: { oid: file(id).oid, text: `# lib${id}` } });
+
+test('GitHub reads a few changed blobs in the next metadata query, keeping fresh stats and flushing the final batch', async () => {
+  const pkgs = packages(31);
+  const previous = sourceCache(pkgs.slice(1, 30).map((p, i) => ({ ...p, stars: 500, readme: { ...file(i + 1), text: 'cached' } })));
+  const calls = [];
+  await enrichBatch(pkgs, previous, async fields => {
+    calls.push(fields);
+    if (calls.length === 1) return Object.fromEntries(fields.map((_, i) => [`p${i}`, meta(i)]));
+    if (calls.length === 2) return { pfile0: contents(0), p0: meta(30) };
+    return { pfile0: contents(30) };
+  });
+  assert.deepEqual(calls.map(c => c.length), [30, 2, 1]);
+  assert.match(calls[1][0], /p0:repository\(owner:"team",name:"lib30"\)/);
+  assert.match(calls[1][1], /pfile0:repository\(owner:"team",name:"lib0"\)/);
+  assert(calls[2][0].includes(`object(oid:"${file(30).oid}")`));
+  assert.equal(pkgs[0].readme.text, '# lib0');
+  assert.equal(pkgs[1].readme.text, 'cached');
+  assert.equal(pkgs[1].stars, 1);
+  assert.equal(pkgs[30].readme.text, '# lib30');
+});
+
+test('GitHub isolates a cold file batch and rejects private, moved, mismatched and truncated results', async () => {
+  const pkgs = packages(31);
+  const calls = [];
+  await enrichBatch(pkgs, new Map(), async fields => {
+    calls.push(fields.length);
+    if (calls.length === 1) return Object.fromEntries(fields.map((_, i) => [`p${i}`, meta(i)]));
+    if (calls.length === 3) return { p0: null };
+    return {
+      pfile0: { ...contents(0), visibility: 'PRIVATE' },
+      pfile1: { ...contents(1), databaseId: 99 },
+      pfile2: { ...contents(2), readme: contents(3).readme },
+      pfile3: { ...contents(3), readme: { ...contents(3).readme, isTruncated: true } },
+      pfile4: contents(4),
+    };
+  });
+  assert.deepEqual(calls, [30, 30, 1]);
+  assert(pkgs.slice(0, 4).every(p => p.readme.text === undefined));
+  assert.equal(pkgs[4].readme.text, '# lib4');
+});

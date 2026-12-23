@@ -1,52 +1,81 @@
-import std/[
-  strformat,
-  times,
-  options,
-  os
-]
+import std/[algorithm, json, os, osproc, strutils, times, uri]
+import nimja
+import nimidirectory/[packages, analytics]
 
-import nimja/parser
+let origin = "https://" & readFile("public/CNAME").strip
+let directoryImage = origin & "/previews/directory.jpg"
+let today = now().utc
+let buildTime = today.format("yyyy-MM-dd HH:mm 'UTC'")
 
-import nimidirectory/packages
+proc boardList(board: Board, limit: int): string =
+  compileTemplateFile(getScriptDir() / "templates/ranking.nimja", escapeWith = htmlEscape)
 
-const
-  packagesURL = "https://raw.githubusercontent.com/nim-lang/packages/master/packages.json"
+proc ecosystemPage(count: int, data: Analytics): string =
+  let title = "Nim ecosystem · Nim Package Directory"
+  let canonical = origin & "/analytics.html"
+  let image = directoryImage
+  let description = "The Nim ecosystem in numbers: package rankings, new projects, release activity, downloads and the dependencies behind Nim libraries."
+  compileTemplateFile(getScriptDir() / "templates/analytics.nimja", escapeWith = htmlEscape)
 
-let
-  buildTime = $now().utc
-
-proc homePage(): string =
-  compileTemplateFile(getScriptDir() / "templates" / "home.nimja")
+proc homePage(count: int, data: Analytics): string =
+  let nimonyCount = data.nimony
+  let title = "Nim Package Directory"
+  let canonical = origin & "/"
+  let image = directoryImage
+  let description = "Search Nim and Nimony packages, READMEs and examples. Explore versions, dependencies and installation instructions."
+  compileTemplateFile(getScriptDir() / "templates/home.nimja", escapeWith = htmlEscape)
 
 proc aboutPage(): string =
-  compileTemplateFile(getScriptDir() / "templates" / "about.nimja")
+  let title = "About · Nim Package Directory"
+  let canonical = origin & "/about.html"
+  let image = directoryImage
+  let description = "How Nim Directory indexes packages, finds Nimony projects and collects repository statistics."
+  compileTemplateFile(getScriptDir() / "templates/about.nimja", escapeWith = htmlEscape)
 
-proc packagePage(package: Package): string =
-  compileTemplateFile(getScriptDir() / "templates" / "package.nimja")
+proc activityPanel(pkg: Package): string =
+  let stats = pkg.activity
+  let slices = releaseSplit(stats)
+  compileTemplateFile(getScriptDir() / "templates/activity.nimja", escapeWith = htmlEscape)
+
+proc packagePage(pkg: Package, position: int, catalogId: string): string =
+  let title = pkg.name & (if pkg.unlisted: " by " & pkg.owner & " · Nimony" else: "") & " · Nim Package Directory"
+  let canonical = origin & "/pkg/" & pkg.id & ".html"
+  let image = origin & "/previews/pkg/" & pkg.id & ".jpg"
+  let description = pkg.summary
+  let canPnak = pkg.nimony and pkg.pnakUrl.len > 0
+  compileTemplateFile(getScriptDir() / "templates/package.nimja", escapeWith = htmlEscape)
 
 proc main() =
-  let
-    packagesJson = getPackagesJson(packagesURL)
-    jsContent = readFile(getCurrentDir() / "public" / "js" / "app.js")
-    patchedJs = &"const packages = {packagesJson}\n{jsContent}"
-    publicDir = getCurrentDir() / "public" 
-    packageDir = getCurrentDir() / "public" / "pkg"
+  if execCmd("node scripts/prepare.mjs") != 0: quit("Could not prepare package data")
+  var packages = parsePackages(parseFile(".cache/catalog.json"))
+  if packages.len == 0: quit("No packages to publish")
 
-  var packages = parsePackagesJson(packagesJson)
+  const packageDir = "public/pkg"
+  removeDir(packageDir)
+  createDir(packageDir)
+  # Pagefind positions are canonical ASCII ID ranks, not registry positions.
+  packages.sort(proc(a, b: Package): int = cmp(a.id, b.id))
+  var index = newJArray()
+  for pkg in packages: index.add searchRecord(pkg)
+  writeFile("public/js/packages.json", $index)
+  if execCmd("node scripts/catalog.mjs") != 0: quit("Could not build the initial catalogue")
+  let catalogId = parseFile("public/js/initial.json")["catalogId"].getStr
+  let data = analyze(packages, today)
+  for position, pkg in packages:
+    writeFile(packageDir / pkg.id & ".html", packagePage(pkg, position, catalogId))
 
-  writeFile(publicDir / "js" / "app.js", patchedJs)
-  writeFile(publicDir / "index.html", homePage())
-  writeFile(publicDir / "about.html", aboutPage())
+  writeFile("public/index.html", homePage(packages.len, data))
+  writeFile("public/analytics.html", ecosystemPage(packages.len, data))
+  writeFile("public/about.html", aboutPage())
+  copyFile("node_modules/fuse.js/dist/fuse.basic.min.mjs", "public/js/fuse.js")
+  copyFile("node_modules/fuse.js/LICENSE", "public/js/fuse.LICENSE.txt")
+  createDir("public/fonts")
+  const inter = "node_modules/@fontsource-variable/inter"
+  copyFile(inter / "files/inter-latin-wght-normal.woff2", "public/fonts/inter.woff2")
+  copyFile(inter / "LICENSE", "public/fonts/LICENSE.txt")
+  if execCmd("node scripts/previews.mjs") != 0: quit("Failed to render link previews")
+  removeDir("public/pagefind")
+  if execCmd("npm run index") != 0: quit("Failed to build full-text index")
+  echo "Generated ", packages.len, " packages (", data.nimony, " Nimony), ", data.readmes, " READMEs."
 
-  putEnv("GIT_TERMINAL_PROMPT", "0")
-
-  createDir(publicDir / "pkg")
-
-  for package in packages.mitems:
-    if package.kind != Alias:
-      echo fmt"Processing `{package.name}`..."
-      processPackage(package)
-      writeFile(packageDir / package.name & ".html", packagePage(package))
-
-when isMainModule:
-  main()
+when isMainModule: main()
