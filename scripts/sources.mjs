@@ -4,13 +4,15 @@ import { execFile } from 'node:child_process';
 import { existsSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import { setTimeout as sleep } from 'node:timers/promises';
 
+import { cachedFiles, get, maxBytes, segment, sourceFiles } from './files.mjs';
+import { enrichGitlab } from './gitlab.mjs';
 import { collectReleases, readReleases, releasesQuery } from './releases.mjs';
+
+export { sourceFiles };
 
 const registry = 'https://raw.githubusercontent.com/nim-lang/packages/master/packages.json';
 const cache = '.cache/sources.json';
-const maxBytes = 512 * 1024;
 const topics = ['nimony', 'nim3'];
-const segment = /^[a-z\d_][a-z\d_.-]*$/i;
 
 export function webUrl(value) {
   try {
@@ -35,29 +37,11 @@ export function repository(pkg) {
   switch (host) {
     case 'github.com': return { url: base, repo, path, raw: `https://raw.githubusercontent.com/${repo}/HEAD/`, blob: `${base}/blob/HEAD/` };
     case 'git.sr.ht': return { url: base, path, raw: `${base}/blob/HEAD/`, blob: `${base}/tree/HEAD/item/` };
-    case 'gitlab.com': return { url: base, path, raw: `${base}/-/raw/HEAD/`, blob: `${base}/-/blob/HEAD/` };
+    case 'gitlab.com': return { url: base, gitlab: repo, path, raw: `${base}/-/raw/HEAD/`, blob: `${base}/-/blob/HEAD/` };
     case 'codeberg.org': return { url: base, path, raw: `${base}/raw/branch/main/`, blob: `${base}/src/branch/main/` };
     case 'bitbucket.org': return { url: base, path, raw: `${base}/raw/HEAD/`, blob: `${base}/src/HEAD/` };
     default: return { url: url.href };
   }
-}
-
-async function get(url, limit) {
-  const headers = {};
-  if (url.startsWith('https://api.github.com/') && process.env.GH_TOKEN) {
-    headers.Authorization = `Bearer ${process.env.GH_TOKEN}`;
-  }
-  const res = await fetch(url, { headers, signal: AbortSignal.timeout(15000), redirect: 'error' });
-  if (res.status === 404) return '';
-  if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
-  if (res.headers.get('content-type')?.startsWith('text/html')) throw new Error(`Not a raw file: ${url}`);
-  let body = '', bytes = 0;
-  for await (const chunk of res.body.pipeThrough(new TextDecoderStream())) {
-    bytes += Buffer.byteLength(chunk);
-    if (bytes > limit) throw new Error(`Too large: ${url}`);
-    body += chunk;
-  }
-  return body;
 }
 
 // pnak search --nimony looks for both topics. One repo may have both, or
@@ -125,29 +109,20 @@ function query(pkg, i, fields) {
   return `p${i}:repository(owner:"${owner}",name:"${name}"){visibility ${fields}}`;
 }
 
-function blob(field, oid) {
-  return `${field}:object(oid:"${oid}"){... on Blob{isTruncated text}}`;
-}
+const githubBatchSize = 30;
 
-export function sourceFiles(entries, name) {
-  const files = entries.filter(e => e.type === 'blob');
-  const manifests = files.filter(e => segment.test(e.name) && /\.(nimble|nimk)$/i.test(e.name));
-  const manifest = manifests.find(e => e.name.split('.').slice(0, -1).join('.').toLowerCase() === name.toLowerCase())
-    || (manifests.length === 1 ? manifests[0] : null);
-  const readme = files.find(e => /^readme\.(md|markdown|mdown)$/i.test(e.name))
-    || files.find(e => /^readme(\.(rst|txt))?$/i.test(e.name));
-  return { manifest, readme };
-}
-
-export async function enrichBatch(batch, previous, lookup = graphql) {
-  const data = await lookup(batch.map((pkg, i) => query(pkg, i, `
+function metadataQuery(batch) {
+  return batch.map((pkg, i) => query(pkg, i, `
     databaseId nameWithOwner createdAt stargazerCount forkCount isArchived latestRelease{tagName url}
     issues(states:OPEN){totalCount} pullRequests(states:OPEN){totalCount}
     ${releasesQuery(6)}
     defaultBranchRef{target{... on Commit{committedDate}}}
     tree:object(expression:"HEAD:${pkg.source.path.slice(0, -1)}"){... on Tree{entries{name oid type}}}
-  `)));
-  const requests = [], pending = [];
+  `));
+}
+
+function readMetadata(batch, previous, data) {
+  const pending = [];
   for (const [i, pkg] of batch.entries()) {
     const repo = data[`p${i}`];
     if (repo?.visibility !== 'PUBLIC') continue;
@@ -162,43 +137,79 @@ export async function enrichBatch(batch, previous, lookup = graphql) {
     };
     const files = sourceFiles(repo.tree?.entries || [], pkg.name);
     const old = previous.get(pkg.url);
-    const fields = [];
+    const missing = [];
     for (const [key, file] of Object.entries(files)) {
       if (!file) continue;
       pkg[key] = file;
       if (old?.[key]?.oid === file.oid && old[key].text != null) {
         file.text = old[key].text;
       } else {
-        fields.push(blob(key, file.oid));
-        pending.push({ i, file, key });
+        missing.push(key);
       }
     }
-    if (fields.length) requests.push(query(pkg, i, fields.join(' ')));
+    if (missing.length) pending.push({ pkg, missing });
   }
-  if (!requests.length) return;
-  const blobs = await lookup(requests);
-  for (const { i, file, key } of pending) {
-    const repo = blobs[`p${i}`];
-    const value = repo?.[key];
-    if (repo?.visibility === 'PUBLIC' && value?.text && !value.isTruncated && Buffer.byteLength(value.text) <= maxBytes) {
-      file.text = value.text;
+  return pending;
+}
+
+function blobQuery(pending) {
+  return pending.map(({ pkg, missing }, i) => query(pkg, `file${i}`, 'databaseId ' + missing.map(key =>
+    `${key}:object(oid:"${pkg[key].oid}"){... on Blob{oid isTruncated text}}`).join(' ')));
+}
+
+function readBlobs(pending, data) {
+  for (const [i, { pkg, missing }] of pending.entries()) {
+    const repo = data[`pfile${i}`];
+    if (repo?.visibility !== 'PUBLIC' || repo.databaseId !== pkg.github.id) continue;
+    for (const key of missing) {
+      const value = repo[key];
+      if (value?.oid === pkg[key].oid && value.text && !value.isTruncated && Buffer.byteLength(value.text) <= maxBytes) {
+        pkg[key].text = value.text;
+      }
     }
   }
 }
 
-async function enrichGithub(packages, previous) {
-  for (let i = 0; i < packages.length; i += 30) {
-    const batch = packages.slice(i, i + 30);
-    try {
-      await enrichBatch(batch, previous);
-    } catch (error) {
-      console.warn(`GitHub batch ${i}: ${error.message}`);
-      await sleep(2000);
-      // Retry transient failures once. Do not silently deploy an empty catalog.
-      await enrichBatch(batch, previous);
+// The first query discovers filenames and immutable OIDs. Fold a few changed
+// repositories into the next metadata query, but keep cold-cache reads separate
+// so a large README batch doesn't push a release query over GitHub's timeout.
+export async function enrichBatch(packages, previous, lookup = graphql) {
+  let pending = [];
+  for (let i = 0; i < packages.length; i += githubBatchSize) {
+    const batch = packages.slice(i, i + githubBatchSize);
+    const data = await lookup([...metadataQuery(batch), ...blobQuery(pending)], pending.length);
+    readBlobs(pending, data);
+    pending = readMetadata(batch, previous, data);
+    if (pending.length > 4 || (pending.length && i + batch.length === packages.length)) {
+      readBlobs(pending, await lookup(blobQuery(pending)));
+      pending = [];
     }
     if (i % 300 === 0) console.log(`GitHub: ${i + batch.length}/${packages.length}`);
   }
+}
+
+async function enrichGithub(packages, previous) {
+  let requests = 0;
+  async function fetchFields(fields) {
+    requests++;
+    return graphql(fields);
+  }
+  await enrichBatch(packages, previous, async (fields, combinedFiles) => {
+    try {
+      return await fetchFields(fields);
+    } catch (error) {
+      console.warn(`GitHub request ${requests}: ${error.message}`);
+      await sleep(2000);
+      // Retry transient failures once, splitting an oversized combined query.
+      // Never silently publish an empty catalogue.
+      if (combinedFiles) {
+        const meta = await fetchFields(fields.slice(0, -combinedFiles));
+        return { ...meta, ...await fetchFields(fields.slice(-combinedFiles)) };
+      }
+      return fetchFields(fields);
+    }
+  });
+  console.log(`GitHub: ${requests} metadata and source requests for ${packages.length} packages`);
   await extraMetadata(packages);
 }
 
@@ -209,20 +220,12 @@ export async function extraMetadata(packages) {
 }
 
 // Other supported forges and local builds without a GitHub token.
-export async function enrichRaw(packages, previous) {
-  const queue = packages.values();
-  let nextGitlabRequest = 0;
-  async function throttleGitlab() {
-    // Each worker reserves a separate slot; a per-worker delay still caused 429s.
-    const now = Date.now();
-    const slot = Math.max(now, nextGitlabRequest);
-    nextGitlabRequest = slot + 1300;
-    await sleep(slot - now);
-  }
+export async function enrichRaw(packages, previous, wait = sleep) {
+  const supported = packages.filter(p => p.source.raw && p.method === 'git' && segment.test(p.name));
+  const queue = supported.filter(p => !p.source.gitlab).values();
   async function worker() {
     for (const pkg of queue) {
       const { raw, path } = pkg.source;
-      if (!raw || pkg.method !== 'git' || !segment.test(pkg.name)) continue;
       const names = {
         manifest: pkg.nimony ? [`${pkg.name}.nimble`, `${pkg.name}.nimk`] : [`${pkg.name}.nimble`],
         readme: ['README.md', 'readme.md', 'README', 'readme'],
@@ -230,22 +233,20 @@ export async function enrichRaw(packages, previous) {
       try {
         for (const [key, choices] of Object.entries(names)) {
           for (const name of choices) {
-            if (raw.startsWith('https://gitlab.com/')) await throttleGitlab();
             const text = await get(raw + path + name, maxBytes);
             if (text) { pkg[key] = { name, text }; break; }
           }
         }
       } catch (err) {
         console.warn(`Unavailable source for ${pkg.name}: ${err.message}`);
-        const old = previous.get(pkg.url);
-        if (old) {
-          pkg.manifest ??= old.manifest;
-          pkg.readme ??= old.readme;
-        }
+        cachedFiles(pkg, previous.get(pkg.url));
       }
     }
   }
-  await Promise.all(Array.from({ length: 3 }, worker));
+  await Promise.all([
+    enrichGitlab(supported.filter(p => p.source.gitlab), previous, wait),
+    worker(), worker(), worker(),
+  ]);
 }
 
 export async function loadRegistry(previous = []) {
