@@ -74,3 +74,7 @@ npm run test:browser
 Alternatively, set `CHROMIUM` to the path of a local Chrome/Chromium executable and skip the browser download. Browser tests require Python 3 and the sample build. Use `node scripts/verify.mjs` **after a full build** to check coverage before publishing.
 
 [Build](.github/workflows/build.yml) runs checks on pull requests, builds the full site for same-repository PRs, and publishes **only from `master`** on push, manual dispatch or daily at 00:17 UTC. The verified site is attached to the run as `directory`. Only the separate deploy job can write `gh-pages`; it retains `public/CNAME`. GitHub may disable schedules after 60 days without repository activity; re-enable Build under Actions and select **Run workflow** to refresh immediately.
+
+## Documentation and API search
+
+[Browse the reference](https://nimble.eu.org/docs/) or look up a symbol, a module or a signature. The standard library is indexed locally. A separate [isolated worker](DOCUMENTATION.md) builds versioned package pages, compiler results, API diffs and coverage. The reference shows which data came from the compiler and which came from source analysis. An example link opens NimPlay with the selected revision. Package downloads and execution require separate user actions.

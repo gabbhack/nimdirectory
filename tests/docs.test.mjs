@@ -1,0 +1,162 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { tmpdir } from 'node:os';
+import { apiDiff, fromSource, fromJsondoc } from '../scripts/docs-data.mjs';
+import { buildDocs, coverage } from '../scripts/docs.mjs';
+import { containerOptions, limitRevision, projects } from '../scripts/docs-worker.mjs';
+import { searchSymbols } from '../public/js/docs-search.js';
+
+const path = 'src/util.nim';
+const code = `## A small example.
+type
+  Foo* = object ## Public type
+    field*: int
+proc hidden() = discard
+proc readValue*[T](s: string,
+                   fallback: T): JsonNode =
+  ## The public overload.
+  runnableExamples:
+    echo readValue("ok", 1)
+  discard
+proc readValue*(i: int): int = i
+let literal = """
+proc injected*() = discard
+"""
+#[
+proc commented*() = discard
+]#
+##[
+proc inDocs*() = discard
+]##
+`;
+
+test('source fallback preserves generic overloads, doc comments and examples', () => {
+  const mod = fromSource(path, code);
+  assert.deepEqual(mod.entries.map(e => e.name), ['Foo', 'readValue', 'readValue']);
+  assert.match(mod.entries[1].signature, /fallback: T\): JsonNode$/);
+  assert.equal(mod.example, 'echo readValue("ok", 1)');
+  assert.deepEqual(coverage(mod.entries), { documented: 2, coverage: 67 });
+  assert.equal(coverage([]).coverage, null);
+});
+
+test('JSON docs require a real source path and keep plain descriptions', () => {
+  const files = new Map([[path, code]]);
+  const record = { orig: '/src/' + path, entries: [
+    { type: 'skProc', name: 'readValue', line: 6, code: 'proc readValue()', description: '<em>Read</em> &amp; parse' },
+    { type: 'data', name: 'bad' },
+  ] };
+  const doc = fromJsondoc(record, files);
+  assert.equal(doc.entries.length, 1);
+  assert.equal(doc.entries[0].description, 'Read & parse');
+  assert.equal(fromJsondoc({ ...record, orig: '/src/../../etc/private.nim' }, files), undefined);
+  assert.equal(fromJsondoc({ ...record, orig: '/src/another.nim' }, files), undefined);
+});
+
+test('API diff preserves unchanged overloads before pairing signature changes', () => {
+  const before = { modules: [fromSource(path, code)], requires: ['nim >= 1.6'] };
+  const after = { modules: [fromSource(path, 'proc readValue*(x: float): int = 0\nproc readValue*(i: int): int = i\nconst newField* = 2')], requires: ['nim >= 2.0'] };
+  const diff = apiDiff(before, after);
+  assert.equal(diff.changed.length, 1);
+  assert.match(diff.changed[0][0].signature, /fallback/);
+  assert.equal(diff.removed.length, 1);
+  assert.equal(diff.added.length, 1);
+  assert.deepEqual(diff.newRequirements, ['nim >= 2.0']);
+  assert.deepEqual(diff.oldRequirements, ['nim >= 1.6']);
+});
+
+test('symbol search handles scopes, kinds, modules and signature fragments', () => {
+  const rows = fromSource(path, code).entries.map(e => ({ ...e, id: 'my_pkg', module: 'util' }));
+  assert.equal(searchSymbols(rows, 'myPkg::proc:read_value').length, 2);
+  assert.equal(searchSymbols(rows, 'other::readValue').length, 0);
+  assert.equal(searchSymbols(rows, 'type:Foo')[0].name, 'Foo');
+  assert.equal(searchSymbols(rows, 'module:util').length, 3);
+  assert.equal(searchSymbols(rows, 'string -> JsonNode').length, 1);
+});
+
+test('workers use read-only sources, no network and limited resources', () => {
+  const options = containerOptions('/tmp/source');
+  for (const flag of ['--read-only', '--network=none', '--cap-drop=ALL', '--user=65534:65534',
+    '--memory=512m', '--cpus=1', '--pids-limit=64', '--security-opt=no-new-privileges']) assert.ok(options.includes(flag));
+  assert.deepEqual(options.filter(f => f.startsWith('--volume')), ['--volume=/tmp/source:/src:ro']);
+  const pkg = { name: 'test', url: 'https://github.com/owner/test', manifest: { name: 'test.nimble' } };
+  assert.deepEqual(projects([pkg, { ...pkg, name: '../bad' }, { ...pkg, url: 'https://another.host/x/y' }]).map(p => p.id), ['test']);
+});
+
+test('static docs link versions and symbols, escape untrusted text and reject mismatched projects', async () => {
+  const cwd = process.cwd();
+  const root = mkdtempSync(join(tmpdir(), 'nimdir-doc-test-'));
+  try {
+    process.chdir(root);
+    mkdirSync('src');
+    mkdirSync('.cache');
+    writeFileSync('src/nimidirectory.nim', '');
+    writeFileSync('.cache/layout.html', '<title>@@title@@</title>@@content@@');
+    const versions = ['1.0.0', '2.0.0', 'devel'].map(version => ({
+      version, commit: 'a'.repeat(40), modules: [fromSource(path, code.replace('Public type', '<img onerror=bad>'))],
+      status: 'source', requires: [], builds: [],
+    }));
+    const std = { ...versions[0], version: '2.2.4', compiler: '2.2.4' };
+    writeFileSync('.cache/docs.json', JSON.stringify({ schema: 1, std, projects: [
+      { id: 'demo', repo: 'owner/test', versions }, { id: 'demo', repo: 'Owner/Test', versions }, { id: 'unrelated', repo: 'owner/test', versions },
+    ] }));
+    const pkg = { id: 'demo', name: 'demo', url: 'https://github.com/owner/test' };
+    const external = { id: 'unrelated', url: 'https://github.com/other/test', docs: 'https://example.org/' };
+    const packages = [pkg, external];
+    await buildDocs({ packages, byId: new Map(packages.map(p => [p.id, p])) });
+    assert.equal(pkg.docUrl, '/docs/demo/latest/');
+    assert.equal(pkg.coverage, 67);
+    assert.equal(external.docStatus, 'external');
+    const latest = readFileSync('public/docs/demo/latest/index.html', 'utf8');
+    assert.match(latest, /id="diff"/);
+    assert.match(latest, /\/docs\/demo\/devel\//);
+    const [page, anchor] = pkg.symbols[0].url.split('#');
+    assert.match(page, /^\/docs\/demo\/2\.0\.0\//);
+    const html = readFileSync('public' + page, 'utf8');
+    assert.ok(html.includes('id="' + anchor + '"'));
+    assert.ok(html.includes('blob/' + 'a'.repeat(40) + '/src/util.nim#L3'));
+    assert.match(html, /&lt;img onerror=bad&gt;/);
+    assert.doesNotMatch(html, /<img/);
+    const symbols = JSON.parse(readFileSync('public/js/symbols.json'));
+    assert.equal(symbols.filter(s => s.id === 'demo').length, 3);
+    const json = symbols.find(s => s.id === 'std' && s.name === 'parseJson');
+    assert.ok(json);
+    if (json.url.startsWith('/docs/std/2.4.4/')) {
+      assert.match(readFileSync('public' + json.url.split('#')[0], 'utf8'), /data-compiler="2.4.4"/);
+      const old = readFileSync('public/docs/std/2.2.4/index.html', 'utf8');
+      const moduleUrl = /href="(\/docs\/std\/2\.2\.4\/m-[a-f0-9]+\.html)"/.exec(old)[1];
+      assert.match(readFileSync('public' + moduleUrl, 'utf8'), /data-compiler="2.2.16">Open in NimPlay · Nim 2.2.16 \(nearest available version\)/);
+    }
+  } finally { process.chdir(cwd); rmSync(root, { force: true, recursive: true }); }
+});
+
+test('source coverage ignores hashes in literals and diffs exclude bodies but include exported fields', () => {
+  const revision = (body, type) => ({
+    modules: [fromSource(path, `const separator* = "##"
+proc compute*(a: int = abs(3)): int = ${body}
+type Widget* = object
+  label*: ${type}
+  internal: string
+`)], requires: [],
+  });
+  const a = revision('abs(a)', 'string');
+  const b = revision('abs(a + 1)', 'string');
+  const c = revision('abs(a + 1)', 'int');
+  const entries = a.modules[0].entries;
+  assert.equal(coverage(entries).coverage, 0);
+  assert.equal(entries[0].signature, 'const separator = "##"');
+  assert.equal(entries[1].signature, 'proc compute(a: int = abs(3)): int');
+  assert.doesNotMatch(entries[2].signature, /internal/);
+  assert.deepEqual(apiDiff(a, b).changed, []);
+  const diff = apiDiff(b, c);
+  assert.equal(diff.changed.length, 1);
+  assert.match(diff.changed[0][1].signature, /label\*: int/);
+});
+
+test('publishing limits do not turn a partial index into a measured coverage', () => {
+  const revision = limitRevision({ status: 'source', modules: [{ entries: Array(5001).fill({}) }] });
+  assert.equal(revision.status, 'failed');
+  assert.match(revision.diagnostic, /publishing limit/);
+  assert.deepEqual(revision.modules, []);
+});

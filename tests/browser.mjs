@@ -4,7 +4,7 @@ import { spawn } from 'node:child_process';
 import { once } from 'node:events';
 
 // Run against built HTML, including our actual CSP, Pagefind WASM and local assets.
-const server = spawn('python3', ['-u', '-m', 'http.server', '0', '-b', '127.0.0.1', '-d', 'public']);
+const server = spawn('python3', ['-u', '-m', 'http.server', '0', '-b', '127.0.0.1', '-d', 'public'], { stdio: ['ignore', 'pipe', 'ignore'] });
 const errors = [];
 let browser;
 try {
@@ -340,6 +340,15 @@ try {
   await $('.package-link').first().waitFor();
   assert.equal(await $('.package-link').getAttribute('href'), '/pkg/nimony~other~canvas.html');
   assert.match(await $('#status').textContent(), /README search unavailable/);
+  await page.goto('/docs/?q=parseJson');
+  await $('#docs-results a').first().waitFor();
+  assert.match(await $('#docs-results').textContent(), /parseJson/);
+  await $('#docs-results a').first().click();
+  await $('.docs-entry:target').waitFor();
+  await fits();
+  await page.goto('/docs/std/latest/');
+  await $('.docs-list a').first().waitFor();
+  await fits();
   assert.deepEqual(errors, []);
   console.log('Search, autocomplete, package links and responsive layouts passed.');
 } finally {
