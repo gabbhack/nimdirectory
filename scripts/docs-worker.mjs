@@ -56,13 +56,21 @@ function versions(repo) {
     .filter((rev, i, all) => validSha(rev.commit) && all.findIndex(r => r.version === rev.version) === i).slice(0, 3);
 }
 
+export function sourceBlobs(tree) {
+  // Both modes are regular Git files. We write their text without preserving permissions.
+  let blobs = tree.filter(file => (file.mode === '100644' || file.mode === '100755') && validSha(file.sha) && file.size <= 512 * 1024 &&
+    (modulePath.test(file.path) || /^\w[\w.-]*\.(nimble|nimk)$/.test(file.path)) &&
+    (!/^(?:test[s]?|example[s]?|benchmark[s]?|demo[s]?|vendor)\//i.test(file.path) || /^tests\/t\w+\.nim$/.test(file.path)));
+  const tooLarge = files => files.length > 500 || files.reduce((sum, file) => sum + file.size, 0) > size;
+  if (tooLarge(blobs)) blobs = blobs.filter(file => !file.path.startsWith('tests/'));
+  if (tooLarge(blobs)) throw Error('Source limit exceeded');
+  return blobs;
+}
+
 export function sources({ repo, name }, commit) {
   const response = api('repos/' + repo + '/git/trees/' + commit + '?recursive=1');
   if (response.truncated) throw Error('Truncated source tree');
-  const blobs = response.tree.filter(file => file.mode === '100644' && validSha(file.sha) && file.size <= 512 * 1024 &&
-    (modulePath.test(file.path) || /^\w[\w.-]*\.(nimble|nimk)$/.test(file.path)) &&
-    (!/^(?:test[s]?|example[s]?|benchmark[s]?|demo[s]?|vendor)\//i.test(file.path) || /^tests\/t\w+\.nim$/.test(file.path)));
-  if (blobs.length > 500 || blobs.reduce((sum, file) => sum + file.size, 0) > size) throw Error('Source limit exceeded');
+  const blobs = sourceBlobs(response.tree);
   const files = new Map();
   for (let offset = 0; offset < blobs.length; offset += 40) {
     const batch = blobs.slice(offset, offset + 40);
@@ -184,7 +192,7 @@ export function previousLibrary() {
 }
 
 // Older snapshots flattened code blocks and dropped indentation from doc comments.
-const extractionVersion = 2;
+const extractionVersion = 3;
 const usable = revision => (revision.status === 'full' || revision.status === 'source') &&
   revision.modules.some(mod => mod.entries.some(entry => entry.name && entry.signature));
 
