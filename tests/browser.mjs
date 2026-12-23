@@ -265,6 +265,28 @@ try {
   await search.fill('zzzzzxxy');
   await page.getByText('No packages found.', { exact: false }).waitFor();
 
+  await page.goto('/?q=tag%3Aweb+license%3AMIT+stars%3A%3E50');
+  await $('.card').first().waitFor();
+  assert.deepEqual(await $('.card h2').allTextContents(), ['canvas']);
+  await $('#nim-version').fill('2.4.4');
+  await $('#nim-version').blur();
+  await $('.compatibility').filter({ hasText: 'Meets declared requirements' }).first().waitFor();
+  await page.goto('/?q=intentionally&view=examples');
+  await $('.example').first().waitFor();
+  const play = new URL(await $('.example a[href^="https://nimplay.eu.org/"]').first().getAttribute('href'));
+  assert.equal(play.search, '');
+  const fragment = new URLSearchParams(play.hash.slice(1));
+  assert.equal(fragment.get('p'), 'canvas@v1.2.0');
+  assert.match(Buffer.from(fragment.get('b'), 'base64url').toString(), /import canvas/);
+  await page.goto('/imports/');
+  await $('#import-code').fill('import colour, std/strutils');
+  await $('#import-form button[type=submit]').click();
+  await $('#import-results table').waitFor();
+  assert.match(await $('#import-results').innerText(), /Standard library/);
+  assert.match(await $('#install-results').innerText(), /nimble install colors/);
+  await (await import('./discover-browser.mjs')).testDiscovery(page);
+  await fits();
+
   // JSON and Pagefind can come from independent caches after a deployment.
   const fixture = await (await page.request.get('/js/packages.json')).json();
   const reordered = [...fixture];

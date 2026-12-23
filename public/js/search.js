@@ -1,4 +1,6 @@
 import { autocomplete } from './autocomplete.js';
+import { compatibility, nimVersion, parseQuery, rankPackages, searchSymbols } from './discover-search.js';
+import { searchExamples } from './discover-examples.js';
 
 const $ = selector => document.querySelector(selector);
 const input = $('#search');
@@ -7,10 +9,18 @@ const status = $('#status');
 const results = $('#results');
 const more = $('#more');
 const activeTag = $('#active-tag');
+const filters = $('#filters');
+const fields = [...filters.elements].filter(field => field.name);
+const version = $('#nim-version');
+const compatible = $('#compatible');
+const tabs = $('#result-types');
+const labels = { packages: 'Packages', api: 'API', examples: 'Examples', readme: 'README' };
 const batchSize = 24;
 const number = new Intl.NumberFormat('en');
 let packages, fuse, matches, params, timer, hitMapRequest;
-let initialRequest, catalogRequest;
+let initialRequest, catalogRequest, symbolsRequest, examplesRequest;
+let view, term, byId, discover;
+let apiHits = new Map();
 // A cancelled search can populate the cache while matches still holds the first page.
 let showingInitial = false;
 let textHits = new Map();
@@ -25,7 +35,6 @@ const suggest = autocomplete(input, option => {
 function snippet(el, text) {
   // Render only the highlight boundaries, never HTML from the search index.
   const pieces = text.split(/<\/?mark>/);
-  const query = input.value.trim().toLowerCase();
   el.className = 'excerpt';
   el.replaceChildren();
   for (const [i, piece] of pieces.entries()) {
@@ -35,14 +44,14 @@ function snippet(el, text) {
       continue;
     }
     // Pagefind marks whole tokens, sometimes including function arguments.
-    const at = value.toLowerCase().indexOf(query);
+    const at = value.toLowerCase().indexOf(term);
     const mark = document.createElement('mark');
     if (at < 0) {
       mark.textContent = value;
       el.append(mark);
     } else {
-      mark.textContent = value.slice(at, at + query.length);
-      el.append(value.slice(0, at), mark, value.slice(at + query.length));
+      mark.textContent = value.slice(at, at + term.length);
+      el.append(value.slice(0, at), mark, value.slice(at + term.length));
     }
   }
 }
@@ -60,9 +69,42 @@ function card(pkg) {
     find('.stars span').textContent = number.format(pkg.stars);
     find('.stars').setAttribute('aria-label', `${pkg.stars} stars`);
   }
-  find('p').textContent = pkg.description || 'No description available.';
+  const description = find('p');
+  description.textContent = pkg.description || 'No description available.';
+  const matchedTag = pkg.tags.find(tag => tag.toLowerCase() === term);
+  if (matchedTag && !textHits.has(pkg)) {
+    const mark = document.createElement('mark');
+    mark.textContent = matchedTag;
+    description.append(' · #', mark);
+  }
+  if (view === 'readme') link.href = link.getAttribute('href') + '#readme';
+  const symbol = apiHits.get(pkg.id);
+  if (symbol && view === 'packages') {
+    const api = document.createElement('a');
+    api.textContent = symbol.kind + ' ' + symbol.name;
+    api.href = symbol.url;
+    find('.card-footer').prepend(api);
+  }
+  if (nimVersion.test(version.value)) {
+    const badge = find('.compatibility');
+    const state = compatibility(pkg, version.value);
+    badge.dataset.status = state;
+    badge.textContent = {
+      meets: 'Meets declared requirements', newer: 'Requires newer Nim',
+      outside: 'Outside declared range', unknown: 'Unknown requirements', nimony: 'Nimony',
+    }[state];
+    if (pkg.nimRequirement) badge.title = 'Requires Nim ' + pkg.nimRequirement;
+  }
+  if ($('#compare-link')) {
+    const compare = document.createElement('button');
+    compare.type = 'button';
+    compare.dataset.compare = pkg.id;
+    compare.textContent = 'Compare';
+    compare.setAttribute('aria-label', 'Compare ' + pkg.name);
+    find('.card-footer').append(compare);
+  }
   const tags = find('.tags');
-  if (pkg.nimony && params.get('nimony') !== '1') {
+  if (pkg.nimony && params.get('nimony') !== '1' && !nimVersion.test(version.value)) {
     const badge = document.createElement('a');
     badge.className = 'badge';
     badge.href = '/?nimony=1';
@@ -110,12 +152,13 @@ async function appendBatch(size = batchSize) {
   const current = revision;
   const start = results.childElementCount;
   const batch = matches.slice(start, start + size);
-  const term = input.value.trim().toLowerCase();
   const first = [];
   const cards = batch.map((pkg, i) => {
+    if (view === 'examples') return discover.exampleCard(pkg, byId.get(pkg.package));
+    if (view === 'api') return discover.symbolCard(pkg);
     const row = card(pkg);
     const hit = textHits.get(pkg);
-    if (!hit || pkg.name.toLowerCase().startsWith(term)) return row;
+    if (!hit || (view === 'packages' && pkg.name.toLowerCase().startsWith(term))) return row;
     async function excerpt() {
       if (current !== revision) return;
       try {
@@ -126,7 +169,7 @@ async function appendBatch(size = batchSize) {
           const anchor = fragment.sub_results?.[0]?.url.split('#')[1];
           if (anchor?.startsWith('readme-')) {
             const link = row.querySelector('.package-link');
-            link.href = link.getAttribute('href') + '#' + anchor;
+            link.href = link.getAttribute('href').split('#')[0] + '#' + anchor;
           }
         }
         return fragment;
@@ -149,7 +192,6 @@ async function appendBatch(size = batchSize) {
 // The catalogue and Pagefind may come from different deployments. Derive the
 // same key as the generator from the actual IDs, independent of JSON order.
 async function indexPackages(pagefind) {
-  const byId = new Map(packages.map(pkg => [pkg.id, pkg]));
   const ids = [...byId.keys()].sort();
   const bytes = new TextEncoder().encode(ids.join('\n'));
   const digest = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes));
@@ -173,19 +215,6 @@ async function textSearch(q) {
     hits.set(pkg, hit);
   }
   return hits;
-}
-
-function ranked(q, metadata, hits) {
-  const term = q.toLowerCase();
-  const exact = [], prefix = [];
-  for (const pkg of metadata) {
-    const name = pkg.name.toLowerCase();
-    if (name === term || pkg.aliases?.some(a => a.toLowerCase() === term)) exact.push(pkg);
-    else if (name.startsWith(term)) prefix.push(pkg);
-  }
-  // Keep the rank within each group. Both engines reference the same package
-  // objects, so same-name projects stay distinct while duplicate hits disappear.
-  return [...new Set([...exact, ...prefix, ...hits.keys(), ...metadata])];
 }
 
 // Pagefind highlights whole tokens (e.g. `drawText(x,`). Complete just the
@@ -241,21 +270,56 @@ async function load(file) {
 async function fullCatalog() {
   catalogRequest ??= load('packages');
   packages = await catalogRequest;
+  byId ??= new Map(packages.map(p => [p.id, p]));
   return packages;
+}
+
+function typeLinks(counts) {
+  tabs.hidden = false;
+  for (const a of tabs.querySelectorAll('a')) {
+    const type = a.dataset.view;
+    const url = new URLSearchParams(params);
+    if (type === 'packages') url.delete('view');
+    else url.set('view', type);
+    a.href = url.size ? '/?' + url : '/';
+    a.querySelector('span').textContent = '(' + number.format(counts[type]) + ')';
+    if (type === view) a.setAttribute('aria-current', 'page');
+    else a.removeAttribute('aria-current');
+  }
 }
 
 async function render(typing = false) {
   const current = ++revision;
-  const q = input.value.trim();
+  const raw = input.value.trim();
+  const { text: q, include, filtered: hasFilters } = parseQuery(raw, params);
+  term = q.toLowerCase();
+  const suggestNow = typing && raw === q && !['api', 'examples'].includes(params.get('view'));
+  view = Object.hasOwn(labels, params.get('view')) ? params.get('view') : 'packages';
+  results.setAttribute('aria-label', labels[view]);
+  more.textContent = 'Show more ' + (view === 'api' ? 'symbols' : labels[view].toLowerCase());
+  tabs.hidden = true;
+  sort.parentElement.hidden = view === 'api' || view === 'examples';
+  apiHits = new Map();
+  let active = 0;
+  for (const field of fields) {
+    const value = params.get(field.name);
+    if (field.type === 'checkbox') field.checked = value === '1';
+    else field.value = value || '';
+    if (value && field.name !== 'nimony') active++;
+  }
+  $('#filter-count').textContent = active ? ' (' + active + ')' : '';
+  compatible.checked = params.has('nim');
+  $('#version-filter').hidden = !nimVersion.test(version.value);
+  $('#version-hint').hidden = !version.value;
   const nimony = params.get('nimony') === '1';
   const tag = params.get('tag');
-  const filtered = Boolean(q || tag);
+  const filtered = Boolean(raw || tag || active || compatible.checked || view !== 'packages');
   const order = params.get('sort');
   sort.options[0].disabled = !q;
   sort.value = ['name', 'stars', 'updated'].includes(order) ? order : q ? 'relevance' : 'stars';
   $('#nimony-note').hidden = !nimony;
   const highlights = $('#highlights');
-  if (highlights) highlights.hidden = !!(q || tag || nimony || sort.value !== 'stars');
+  if (highlights) highlights.hidden = filtered || nimony || sort.value !== 'stars';
   document.documentElement.classList.remove('filtered');
   for (const id of ['all', 'nimony']) {
     if ((id === 'nimony') === nimony) $('#' + id).setAttribute('aria-current', 'page');
@@ -288,7 +352,9 @@ async function render(typing = false) {
       appendBatch();
       return;
     }
-    const [, library] = await Promise.all([fullCatalog(), q && !fuse ? import('./fuse.js') : null]);
+    const [, library, cards] = await Promise.all([fullCatalog(), q && !fuse ? import('./fuse.js') : null,
+      !discover && (view === 'api' || view === 'examples') ? import('./discover.js') : null]);
+    if (cards) discover = cards;
     if (current !== revision) return;
     if (library) {
       const Fuse = library.default;
@@ -307,36 +373,61 @@ async function render(typing = false) {
     return;
   }
   showingInitial = false;
-  const include = pkg => (!nimony || pkg.nimony) &&
-    (!tag || pkg.tags.some(t => t.toLowerCase() === tag.toLowerCase()));
+  const available = packages.filter(include);
   textHits = new Map();
-  let unavailable = false;
-  if (q) {
-    const searching = textSearch(q);
-    const metadata = fuse.search(q).map(hit => hit.item).filter(include);
-    if (typing && showSuggestions) suggest(completions(q, metadata));
-    status.textContent = 'Searching packages and READMEs…';
-    try {
-      const hits = await searching;
-      if (current !== revision) return;
-      textHits = hits;
-    } catch (error) {
-      if (current !== revision) return;
-      console.warn('Full-text search unavailable', error);
-      unavailable = true;
+  const warnings = [];
+  if (filtered) {
+    const allowed = new Set(available.map(p => p.id));
+    const metadata = q ? fuse.search(q).map(hit => hit.item).filter(include) : [];
+    if (q && suggestNow && showSuggestions) suggest(completions(q, metadata));
+    status.textContent = 'Searching…';
+    function fallback(label, value) {
+      return error => {
+        console.warn(label, error);
+        warnings.push(label);
+        return value;
+      };
     }
-    matches = ranked(q, metadata, textHits).filter(include);
-  } else {
-    matches = packages.filter(include);
-  }
-  if (sort.value === 'stars') matches.sort((a, b) => (b.stars ?? -1) - (a.stars ?? -1));
-  if (sort.value === 'updated') matches.sort((a, b) => (b.updated || '').localeCompare(a.updated || ''));
-  if (sort.value === 'name') matches.sort((a, b) => a.name.localeCompare(b.name, 'en'));
-  status.textContent = matches.length === 0 ? 'No packages found. Try a different search or tag.'
+    const searching = q ? textSearch(q).catch(fallback('README search unavailable', new Map())) : new Map();
+    // Package totals exclude the standard library, which has no package row.
+    const needSymbols = q || view === 'api' || !hasFilters;
+    const details = Promise.all([
+      needSymbols ? (symbolsRequest ??= load('symbols')).catch(fallback('API search unavailable', [])) : [],
+      q || view === 'examples' ? (examplesRequest ??= load('examples')).catch(fallback('Example search unavailable', [])) : [],
+    ]);
+    let loading = true;
+    details.then(() => { loading = false; });
+    const hits = await searching;
+    if (current !== revision) return;
+    textHits = new Map([...hits].filter(([p]) => p.readme && allowed.has(p.id)));
+    // Direct package matches stay ahead of the API and README groups.
+    if (loading && q && view === 'packages' && sort.value === 'relevance' && !warnings.length) {
+      const direct = rankPackages(q, available);
+      results.append(...direct.slice(0, batchSize).map(card));
+    }
+    const [symbols, examples] = await details;
+    if (current !== revision) return;
+    results.replaceChildren();
+    const std = !hasFilters;
+    const api = searchSymbols(symbols, q).filter(s => allowed.has(s.id) || std && s.id === 'std');
+    const snippets = searchExamples(examples, { q }).filter(row => allowed.has(row.package));
+    for (const sym of api) if (!apiHits.has(sym.id)) apiHits.set(sym.id, sym);
+    const readme = q ? [...textHits.keys()] : available.filter(p => p.readme);
+    const ranked = q ? rankPackages(q, available, metadata, api.map(sym => byId.get(sym.id)), readme) : available;
+    const counts = key => available.reduce((sum, p) => sum + (p[key] || 0), 0);
+    typeLinks({ packages: ranked.length, readme: readme.length,
+      examples: q || view === 'examples' ? snippets.length : counts('examples'),
+      api: needSymbols ? api.length : counts('symbols') });
+    matches = { packages: ranked, api, examples: snippets, readme }[view];
+  } else matches = available;
+  if (!sort.parentElement.hidden && sort.value === 'stars') matches.sort((a, b) => (b.stars ?? -1) - (a.stars ?? -1));
+  if (!sort.parentElement.hidden && sort.value === 'updated') matches.sort((a, b) => (b.updated || '').localeCompare(a.updated || ''));
+  if (!sort.parentElement.hidden && sort.value === 'name') matches.sort((a, b) => a.name.localeCompare(b.name, 'en'));
+  status.textContent = matches.length === 0 ? 'No ' + (view === 'api' ? 'API symbols' : labels[view].toLowerCase()) + ' found. Try a different search or tag.'
     : filtered ? `${number.format(matches.length)} result${matches.length === 1 ? '' : 's'}` : '';
-  if (unavailable) status.textContent += ' · README search unavailable. Showing package metadata only.';
+  if (warnings.length) status.textContent += ' · ' + warnings.join(' · ');
   const fragments = await appendBatch();
-  if (q && typing && showSuggestions && current === revision && !input.hasAttribute('aria-activedescendant')) {
+  if (q && suggestNow && showSuggestions && current === revision && !input.hasAttribute('aria-activedescendant')) {
     suggest(completions(q, matches, fragments));
   }
 }
@@ -360,6 +451,10 @@ function restore() {
   input.value = params.get('q') || '';
   // Old shared URLs used ?full=1 to opt into README search.
   params.delete('full');
+  version.value = params.get('nim') || '';
+  if (!version.value) {
+    try { version.value = localStorage.getItem('nimVersion') || ''; } catch { /* Optional storage. */ }
+  }
   render();
 }
 
@@ -389,10 +484,11 @@ document.addEventListener('keydown', event => {
 });
 document.addEventListener('click', event => {
   if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-  const a = event.target.closest('a[data-tag], #all, #nimony');
+  const a = event.target.closest('a[data-tag], #all, #nimony, a[data-view]');
   if (!a) return;
   event.preventDefault();
-  if (a.dataset.tag) {
+  if (a.dataset.view) update({ view: a.dataset.view === 'packages' ? '' : a.dataset.view });
+  else if (a.dataset.tag) {
     update({ tag: params.get('tag') === a.dataset.tag ? '' : a.dataset.tag });
     if (results.contains(a) || !a.isConnected) $('.toolbar').scrollIntoView();
   } else update({ nimony: a.id === 'nimony' ? '1' : '' });
@@ -400,9 +496,31 @@ document.addEventListener('click', event => {
 activeTag.addEventListener('click', () => update({ tag: '' }));
 $('#clear').addEventListener('click', () => {
   input.value = '';
-  update({ tag: '' });
+  const collection = params.get('nimony'), order = params.get('sort');
+  params = new URLSearchParams();
+  update({ nimony: collection, sort: order });
   input.focus();
 });
+filters.addEventListener('submit', event => {
+  event.preventDefault();
+  const data = new FormData(filters);
+  update(Object.fromEntries(fields.map(f => [f.name, data.get(f.name)?.trim()])));
+  $('#filter-panel').open = false;
+});
+filters.addEventListener('reset', event => {
+  event.preventDefault();
+  update(Object.fromEntries(fields.map(f => [f.name, ''])));
+});
+version.addEventListener('keydown', event => { if (event.key === 'Enter') version.blur(); });
+version.addEventListener('change', () => {
+  version.value = version.value.trim();
+  const valid = !version.value || nimVersion.test(version.value);
+  version.setCustomValidity(valid ? '' : 'Enter a Nim version such as 2.4.4.');
+  if (!version.reportValidity()) return;
+  try { localStorage.setItem('nimVersion', version.value); } catch { /* Optional storage. */ }
+  update({ nim: compatible.checked ? version.value : '' });
+});
+compatible.addEventListener('change', () => update({ nim: compatible.checked ? version.value : '' }));
 sort.addEventListener('change', () => update({ sort: sort.value === 'relevance' ? '' : sort.value }));
 more.addEventListener('click', async () => {
   const current = revision;
