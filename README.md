@@ -80,7 +80,7 @@ Alternatively, set `CHROMIUM` to the path of a local Chrome/Chromium executable 
 
 ## Documentation and API search
 
-[Browse the reference](https://nimble.eu.org/docs/) or look up a symbol, a module or a signature. The standard library is indexed locally. A separate [isolated worker](DOCUMENTATION.md) builds versioned package pages, compiler results, API diffs and coverage. The reference shows which data came from the compiler and which came from source analysis. An example link opens NimPlay with the selected revision. Package downloads and execution require separate user actions.
+[Browse library APIs](https://nimble.eu.org/docs/#packages) or search for a symbol, a module or a signature. Use a package name to narrow a search, for example [jsony::fromJson](https://nimble.eu.org/docs/?q=jsony%3A%3AfromJson). The standard library is indexed locally. A separate [isolated worker](DOCUMENTATION.md) builds versioned package pages, compiler results, API diffs and coverage. The reference shows which data came from the compiler and which came from source analysis. An example link opens NimPlay with the selected revision. Package downloads and execution require separate user actions.
 
 ## Compare, Nim Trends and Dependency Explorer
 
