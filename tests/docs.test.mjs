@@ -98,16 +98,23 @@ test('static docs link versions and symbols, escape untrusted text and reject mi
       status: 'source', requires: [], builds: [],
     }));
     const std = { ...versions[0], version: '2.2.4', compiler: '2.2.4' };
+    const failed = { ...versions[0], status: 'failed', modules: [], diagnostic: 'No exports' };
     writeFileSync('.cache/docs.json', JSON.stringify({ schema: 1, std, projects: [
+      { id: 'empty', repo: 'owner/empty', versions: [failed] },
       { id: 'demo', repo: 'owner/test', versions }, { id: 'demo', repo: 'Owner/Test', versions }, { id: 'unrelated', repo: 'owner/test', versions },
     ] }));
     const pkg = { id: 'demo', name: 'demo', url: 'https://github.com/owner/test' };
     const external = { id: 'unrelated', url: 'https://github.com/other/test', docs: 'https://example.org/' };
-    const packages = [pkg, external];
+    const packages = [pkg, external, { id: 'empty', name: 'empty', url: 'https://github.com/owner/empty' }];
     await buildDocs({ packages, byId: new Map(packages.map(p => [p.id, p])) });
     assert.equal(pkg.docUrl, '/docs/demo/latest/');
     assert.equal(pkg.coverage, 67);
     assert.equal(external.docStatus, 'external');
+    const index = readFileSync('public/docs/index.html', 'utf8');
+    assert.match(index, /href="\/docs\/demo\/latest\/"/);
+    assert.match(index, /Build diagnostics[\s\S]*href="\/docs\/empty\/latest\/"/);
+    assert.doesNotMatch(index.split('Build diagnostics')[0], /\/docs\/empty\//);
+    assert.match(index, /External documentation[\s\S]*href="https:\/\/example.org\//);
     const latest = readFileSync('public/docs/demo/latest/index.html', 'utf8');
     assert.match(latest, /id="diff"/);
     assert.match(latest, /\/docs\/demo\/devel\//);

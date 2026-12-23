@@ -32,6 +32,24 @@ for (const page of [readFileSync('public/index.html', 'utf8'), analytics]) {
 
 const api = JSON.parse(readFileSync('public/api/v1/packages.json'));
 assert.deepEqual(api.map(p => p.id).sort(), ordered, 'API and catalogue disagree');
+const hosted = api.filter(p => p.id !== 'std' && (p.docStatus === 'full' || p.docStatus === 'source'));
+assert(hosted.length, 'Missing hosted package documentation');
+const docsIndex = readFileSync('public/docs/index.html', 'utf8');
+const samples = new Map();
+for (const symbol of JSON.parse(readFileSync('public/js/symbols.json'))) {
+  if (symbol.name && symbol.signature) samples.set(symbol.id, symbol.url);
+}
+// Follow one indexed symbol per hosted package from the directory to its declaration.
+for (const { id, docs } of hosted) {
+  assert.equal(docs, `/docs/${id}/latest/`);
+  assert(docsIndex.includes(`href="${docs}"`), `Missing documentation link for ${id}`);
+  const url = samples.get(id);
+  assert(url?.startsWith(`/docs/${id}/`), `Missing API symbols for ${id}`);
+  const [page, anchor] = url.split('#');
+  const overview = readFileSync('public' + docs + 'index.html', 'utf8');
+  assert(overview.includes(`href="${page}"`), `Missing module link for ${id}`);
+  assert(anchor && readFileSync('public' + page, 'utf8').includes(`id="${anchor}"`), `Broken API symbol: ${url}`);
+}
 assert(existsSync('public/sitemap.xml') && existsSync('public/robots.txt'), 'Missing sitemap or robots file');
 for (const p of api) {
   const path = 'public/api/v1/packages/' + p.id;

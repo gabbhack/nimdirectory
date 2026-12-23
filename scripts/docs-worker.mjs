@@ -37,7 +37,7 @@ export function projects(packages) {
   }
   const score = project => (used.get(project.name.toLowerCase()) || 0) + Math.sqrt(project.stars);
   const rank = (a, b) => score(b) - score(a) || a.id.localeCompare(b.id);
-  return library.sort(rank).slice(0, 24).concat(nimony.sort((a, b) => b.stars - a.stars || a.id.localeCompare(b.id)).slice(0, 3));
+  return library.sort(rank).slice(0, 45).concat(nimony.sort((a, b) => b.stars - a.stars || a.id.localeCompare(b.id)).slice(0, 5));
 }
 
 function query(repo, fields) {
@@ -183,6 +183,41 @@ export function previousLibrary() {
   return { version, commit, compiler: version, status: 'source', modules, requires: [], builds: [] };
 }
 
+const usable = revision => (revision.status === 'full' || revision.status === 'source') &&
+  revision.modules.some(mod => mod.entries.some(entry => entry.name && entry.signature));
+
+export function updateDocumentation(cache, scheduled, lookup = versions,
+    build = (project, rev) => buildVersion(rev, sources(project, rev.commit))) {
+  let checked = 0, attempted = 0, successful = 0;
+  for (const project of scheduled) {
+    try {
+      const planned = lookup(project.repo);
+      let record = cache.projects.find(p => p.id === project.id && p.repo.toLowerCase() === project.repo.toLowerCase());
+      if (!record) { record = { ...project, versions: [] }; cache.projects.push(record); }
+      for (const rev of planned) {
+        const old = record.versions.find(version => version.version === rev.version);
+        if (old?.commit === rev.commit) continue;
+        attempted++;
+        const ready = record.versions.find(version => version.commit === rev.commit);
+        const result = ready ? { ...ready, version: rev.version } : build(project, rev);
+        console.log(project.id, rev.version, rev.commit.slice(0, 10), result.status, result.modules.length, 'modules');
+        if (usable(result)) successful++;
+        else if (old && usable(old)) {
+          old.failure = { commit: rev.commit, diagnostic: result.diagnostic };
+          continue;
+        }
+        record.versions = [result, ...record.versions.filter(v => v.version !== rev.version)];
+      }
+      checked++;
+    } catch (error) {
+      console.warn('Skipped ' + project.id + ' (' + error.message.split('\n')[0].slice(0, 120) + ')');
+    }
+  }
+  if (!checked && !successful) throw Error('Could not check any documentation projects');
+  if (!cache.projects.some(p => p.id !== 'std' && p.versions.some(usable))) throw Error('No usable package documentation');
+  return { successful, attempted };
+}
+
 if (import.meta.main) {
   const file = '.cache/docs.json';
   const cache = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : { schema: 1, projects: [] };
@@ -191,33 +226,8 @@ if (import.meta.main) {
   if (!scheduled.length || cache.schema !== 1) throw Error('Invalid inputs to docs build');
   for (const compiler of Object.keys(images)) execFileSync('docker', ['pull', image(compiler)], { stdio: 'inherit', env: dockerEnv });
   cache.std ??= previousLibrary();
-  let checked = 0, attempted = 0, completed = 0;
-  for (const project of scheduled) {
-    try {
-      const planned = versions(project.repo);
-      checked++;
-      let record = cache.projects.find(p => p.id === project.id && p.repo.toLowerCase() === project.repo.toLowerCase());
-      if (!record) { record = { ...project, versions: [] }; cache.projects.push(record); }
-      for (const rev of planned) {
-        const old = record.versions.find(version => version.version === rev.version);
-        if (old?.commit === rev.commit) continue;
-        attempted++;
-        const ready = record.versions.find(version => version.commit === rev.commit);
-        const result = ready ? { ...ready, version: rev.version } : buildVersion(rev, sources(project, rev.commit));
-        console.log(project.id, rev.version, rev.commit.slice(0, 10), result.status, result.modules.length, 'modules');
-        completed++;
-        if (result.status === 'failed' && old && old.status !== 'failed') {
-          old.failure = { commit: rev.commit, diagnostic: result.diagnostic };
-          continue;
-        }
-        record.versions = [result, ...record.versions.filter(v => v.version !== rev.version)];
-      }
-    } catch (error) {
-      console.warn('Skipped ' + project.id + ' (' + error.message.split('\n')[0].slice(0, 120) + ')');
-    }
-  }
-  if (!checked || (!completed && attempted) || !cache.projects.some(p => p.versions.length)) throw Error('No successful documentation updates');
-  console.log('Documentation updates', completed, '/', attempted);
+  const { successful, attempted } = updateDocumentation(cache, scheduled);
+  console.log('Documentation updates', successful, '/', attempted);
   writeFileSync(file + '.tmp', JSON.stringify(cache));
   renameSync(file + '.tmp', file);
 }
