@@ -84,6 +84,7 @@ proc main() =
   const inter = "node_modules/@fontsource-variable/inter"
   copyFile(inter / "files/inter-latin-wght-normal.woff2", "public/fonts/inter.woff2")
   copyFile(inter / "LICENSE", "public/fonts/LICENSE.txt")
+  if execCmd("node scripts/browse.mjs") != 0: quit("Failed to generate sitemap")
   if execCmd("node scripts/previews.mjs") != 0: quit("Failed to render link previews")
   removeDir("public/pagefind")
   if execCmd("npm run index") != 0: quit("Failed to build full-text index")

@@ -1,0 +1,50 @@
+# Nim Directory API v1
+
+The [developer page](https://nimble.eu.org/developers/) links to the current snapshot. Read UTF-8 JSON with a regular HTTP GET. The base URL is `https://nimble.eu.org/api/v1/`. The files refresh with each successful directory deployment. No account, API key, pagination or query language is required.
+
+```sh
+curl -fsS https://nimble.eu.org/api/v1/packages/pixie.json
+nim c -d:ssl -r client/nimdirectory.nim pixie
+```
+
+The [Nim client](client/nimdirectory.nim) exports `packageInfo(id, origin)` and returns a `JsonNode`. The optional origin defaults to `https://nimble.eu.org`. For a local build, pass e.g. `http://127.0.0.1:8000` as the second argument. Network, HTTP and JSON errors propagate to the caller.
+
+## Discover resources
+
+| Path | Response |
+| --- | --- |
+| `packages.json` | Array of package summaries. Use the exact case-sensitive `id` to construct paths. Names and aliases can be ambiguous. |
+| `tags.json`, `authors.json` | Arrays of categories and repository owners. Each row has `name`, `slug`, `url`, a `packages` array of IDs and counts for `repositories`, `active90`, `active365`, `stars`, `dependents` and `influence`. An owner may have a `firstSeen` date. |
+| `authors/<slug>.json` | One owner record. Take the slug from the index, including for non-GitHub owners. |
+| `analytics.json` | Object with UTC `day`, collection `coverage`, aggregate `periods`, `registry` history, release `months` and `compilers`. See [metric definitions](ANALYTICS.md). |
+
+A summary includes identity (`id`, `name`, `aliases`), text (`description`, `license`, `tags`), origin (`repository`, `owner`, `registered`), flags (`unlisted`, `archived`, `nimony`, `hasManifest`), `updated`, `stars`, development `version`, stable release tag `stable`, declared `requiresNim`, `docs`, `docStatus`, percentage `coverage` and counts of `examples` and direct `dependents`. `nimony` records declared support. Repository owners can differ from manifest authors.
+
+## Read a package
+
+Use `packages/<id>.json` for a summary plus `author`, `platforms`, `kind`, `commit`, the `manifest` URL, literal `requires` strings and the `builds` array. A build identifies its version, commit, compiler and platform. Treat `docs`, `compiled` and `tests` separately. A missing result means the step was not observed. Documentation status can be `full`, `source`, `failed`, `external` or `unavailable`. [Documentation coverage and build limitations](DOCUMENTATION.md) explain the scope.
+
+Each of the following files lives under `packages/<id>/`.
+
+| File | Shape |
+| --- | --- |
+| `versions.json` | Object with `development`, `stable`, `prerelease`, latest `tag`, `pnakTag`, `docs` and `releases`. Documentation entries have version, commit, URL, status and coverage. Releases include a tag, date, pre-release flag and optional URL and asset downloads. |
+| `dependencies.json` | Array of direct requirement records. Keep the original `text` when a target `id` could not be resolved. This list can include the compiler. |
+| `dependents.json` | Array of direct consumer records identified by `id`. Compiler constraints are excluded. |
+| `examples.json` | README examples with `id`, `package`, `code`, `imports` and a relative `url`. Treat the code as untrusted input. |
+| `symbols.json` | Latest indexed symbols with package `id`, `name`, `kind`, `module`, `signature` and relative `url`. An empty index does not establish the absence of an API. |
+| `statistics.json` | Snapshot with `day`, `repositoryId`, `adoption`, `points`, `monthly`, `weekly`, sampled `maintenance` and `package` history. |
+
+Dates are UTC `YYYY-MM-DD`. Daily `points` and older `monthly` rows contain `[date, stars, asset downloads during period, forks]`. Repository `weekly` rows contain `[date, open issues, open pull requests]`. Within `package`, `weekly` rows contain `[date, direct dependents, active repositories, outside owners, method]` and `graph` rows contain `[date, resolved dependency IDs, method]`. Compare growth only within the same extraction method. Asset downloads measure GitHub release files. Package installation counts are unavailable.
+
+Expect missing fields, nulls and empty strings for unavailable metadata. A missing resource can return an HTML 404 page. Check the HTTP status before decoding. Resolve root-relative URLs against the site origin. Consumers should tolerate additional fields and cache responses between publications.
+
+## Feeds and badges
+
+Append `.xml` for RSS or `.atom.xml` for Atom to `/feed`, `/feed/packages`, `/feed/releases`, `/feed/nimony` or `/feed/weekly`. Use `/feed/pkg/<id>`, `/feed/tag/<slug>` and `/feed/author/<slug>` for a subscription to one package, category or repository owner. A feed contains up to 40 recent entries.
+
+Package pages provide copyable Markdown for `/badge/<id>/<metric>.svg`. Metrics are `version`, `used`, `nim`, `docs`, `coverage`, `dependencies` and `builds`. The build badge only lists compilers with a successful compilation at the current commit.
+
+```markdown
+[![Nim Directory](https://nimble.eu.org/badge/jsony/version.svg)](https://nimble.eu.org/pkg/jsony.html)
+```
