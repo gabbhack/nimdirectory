@@ -28,7 +28,8 @@ export function sourceFiles(entries, name) {
   const files = entries.filter(e => e.type === 'blob');
   const manifests = files.filter(e => segment.test(e.name) && /\.(nimble|nimk)$/i.test(e.name));
   const manifest = manifests.find(e => e.name.split('.').slice(0, -1).join('.').toLowerCase() === name.toLowerCase())
-    || (manifests.length === 1 ? manifests[0] : null);
+    || (manifests.length === 1 ? manifests[0] : null)
+    || (!manifests.length && files.find(e => e.name === '.nimble')) || null;
   const readme = files.find(e => /^readme\.(md|markdown|mdown)$/i.test(e.name))
     || files.find(e => /^readme(\.(rst|txt))?$/i.test(e.name));
   return { manifest, readme };
