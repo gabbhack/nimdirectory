@@ -29,6 +29,18 @@ export async function testDiscovery(page) {
   const url = new URL(await page.locator('#install-results a').getAttribute('href'));
   const project = new URLSearchParams(url.hash.slice(1));
   assert.equal(url.origin, 'https://nimplay.eu.org');
+  assert.equal(url.search, '?links=2');
   assert.match(project.get('p'), /^colors,canvas@v1\.2\.0$/);
   assert.equal(Buffer.from(project.get('b'), 'base64url').toString(), 'import "colour"\nimport "canvas"\n\necho "Ready"\n');
+  const ref = '544515d3f66d213d4044cf1de7d8582eb0c656da';
+  const code = 'import canvas\necho "λ"\n';
+  const link = await page.evaluate(async ({ ref, code }) => {
+    const { playUrl } = await import('/js/play.js');
+    return playUrl(code, ['canvas'], ref);
+  }, { ref, code });
+  const pinned = new URL(link);
+  assert.equal(pinned.origin + pinned.pathname + pinned.search, 'https://nimplay.eu.org/?links=2');
+  const params = new URLSearchParams(pinned.hash.slice(1));
+  assert.equal(params.get('p'), 'canvas@' + ref);
+  assert.equal(Buffer.from(params.get('b'), 'base64url').toString(), code);
 }
