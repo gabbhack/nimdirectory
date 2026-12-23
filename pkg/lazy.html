@@ -1,265 +1,414 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>lazy · Nim Package Directory</title>
+  <meta name="description" content="Iterator library for Nim">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/lazy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="lazy · Nim Package Directory">
+  <meta property="og:description" content="Iterator library for Nim">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/lazy.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/lazy.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="lazy · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="lazy · Nim Package Directory">
+  <meta name="twitter:description" content="Iterator library for Nim">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/lazy.jpg">
+  <meta name="twitter:image:alt" content="lazy · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">lazy</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">iterator</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">lazy list</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Iterator library for Nim</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install lazy" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:lazy"
+           data-pagefind-sort="catalog:1194" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">lazy</h1>
+      <span class="version">0.1.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Iterator library for Nim</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=iterator">iterator</a>
+      
+        <a class="tag" href="/?tag=lazy+list">lazy list</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>nimLazy</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use lazy">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install lazy">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/petermora/nimLazy">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Peter Mora</dd>
+          <dt>Owner</dt> <dd>petermora</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2016-02-20</dd>
+          <dt>Stars</dt> <dd>38</dd>
+          
+          <dt>Forks</dt> <dd>3</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/petermora/nimLazy/blob/HEAD/lazy.nimble">lazy.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/petermora/nimLazy/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/petermora/nimLazy/stargazers">38</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/petermora/nimLazy/forks">3</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/petermora/nimLazy/issues">4</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/petermora/nimLazy/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2015-05-30. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 17</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 90 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 17. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2015: 17</title></rect>
+        
+          <rect x="11" y="71" width="8" height="29"><title>2016: 5</title></rect>
+        
+          <rect x="21" y="76" width="8" height="24"><title>2017: 4</title></rect>
+        
+          <rect x="31" y="59" width="8" height="41"><title>2018: 7</title></rect>
+        
+          <rect x="41" y="76" width="8" height="24"><title>2019: 4</title></rect>
+        
+          <rect x="51" y="88" width="8" height="12"><title>2020: 2</title></rect>
+        
+          <rect x="61" y="94" width="8" height="6"><title>2021: 1</title></rect>
+        
+          <rect x="71" y="82" width="8" height="18"><title>2022: 3</title></rect>
+        
+          <rect x="81" y="88" width="8" height="12"><title>2023: 2</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2015</span><span>2023</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2015</dt><dd>17</dd><dt>2016</dt><dd>5</dd><dt>2017</dt><dd>4</dd><dt>2018</dt><dd>7</dd><dt>2019</dt><dd>4</dd><dt>2020</dt><dd>2</dd><dt>2021</dt><dd>1</dd><dt>2022</dt><dd>3</dd><dt>2023</dt><dd>2</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-nimlazy">nimLazy</h1>
 <p>Iterator library for Nim.</p>
-<h1>Tutorial</h1>
-<p>Ok, Bud. We&apos;re gonna take this nice and slow.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">lazy</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">count</span>(<span class="num">5</span>,<span class="num">10</span>)</div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[5, 6, 7, 8, 9])</span></div></div>  </code></pre>
+<h1 id="readme-tutorial">Tutorial</h1>
+<p>Ok, Bud. We're gonna take this nice and slow.</p>
+<pre><code><span class="hljs-keyword">import</span> lazy
+echo count(<span class="hljs-number">5</span>,<span class="hljs-number">10</span>)
+<span class="hljs-comment">#toIter(@[5, 6, 7, 8, 9])</span></code></pre>
 <p>The function count() returns an iterator:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">x</span> <span class="kwd">in</span> <span class="ide">count</span>(<span class="num">5</span>,<span class="num">10</span>):</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">x</span></div></div><div class="line"><div class="line-content"><span class="com">#5</span></div></div><div class="line"><div class="line-content"><span class="com">#6</span></div></div><div class="line"><div class="line-content"><span class="com">#7</span></div></div><div class="line"><div class="line-content"><span class="com">#8</span></div></div><div class="line"><div class="line-content"><span class="com">#9</span></div></div>  </code></pre>
-<p>We can take the iterator&apos;s first 3 elements, length, reverse, last item
+<pre><code><span class="hljs-keyword">for</span> x <span class="hljs-keyword">in</span> count(<span class="hljs-number">5</span>,<span class="hljs-number">10</span>):
+  echo x
+<span class="hljs-comment">#5</span>
+<span class="hljs-comment">#6</span>
+<span class="hljs-comment">#7</span>
+<span class="hljs-comment">#8</span>
+<span class="hljs-comment">#9</span></code></pre>
+<p>We can take the iterator's first 3 elements, length, reverse, last item 
 and convert it to seq. We can also drop the last element:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">count</span>(<span class="num">5</span>,<span class="num">10</span>)<span class="op">.</span><span class="ide">take</span>(<span class="num">3</span>)</div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[5, 6, 7])</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">count</span>(<span class="num">5</span>,<span class="num">10</span>)<span class="op">.</span><span class="ide">len</span></div></div><div class="line"><div class="line-content"><span class="com">#5</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">count</span>(<span class="num">5</span>,<span class="num">10</span>)<span class="op">.</span><span class="ide">reverse</span></div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[9, 8, 7, 6, 5])</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">count</span>(<span class="num">5</span>,<span class="num">10</span>)<span class="op">.</span><span class="ide">last</span></div></div><div class="line"><div class="line-content"><span class="com">#9</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">count</span>(<span class="num">5</span>,<span class="num">10</span>)<span class="op">.</span><span class="ide">toSeq</span></div></div><div class="line"><div class="line-content"><span class="com">#@[5, 6, 7, 8, 9]</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">count</span>(<span class="num">5</span>,<span class="num">10</span>)<span class="op">.</span><span class="ide">drop</span>(<span class="num">1</span>)</div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[6, 7, 8, 9])</span></div></div>  </code></pre>
-<p>We can start counting from 5 without stopping. Don&apos;t call len, reverse or last
+<pre><code>echo count(<span class="hljs-number">5</span>,<span class="hljs-number">10</span>).take(<span class="hljs-number">3</span>)
+<span class="hljs-comment">#toIter(@[5, 6, 7])</span>
+
+echo count(<span class="hljs-number">5</span>,<span class="hljs-number">10</span>).len
+<span class="hljs-comment">#5</span>
+
+echo count(<span class="hljs-number">5</span>,<span class="hljs-number">10</span>).reverse
+<span class="hljs-comment">#toIter(@[9, 8, 7, 6, 5])</span>
+
+echo count(<span class="hljs-number">5</span>,<span class="hljs-number">10</span>).last
+<span class="hljs-comment">#9</span>
+
+echo count(<span class="hljs-number">5</span>,<span class="hljs-number">10</span>).toSeq
+<span class="hljs-comment">#@[5, 6, 7, 8, 9]</span>
+
+echo count(<span class="hljs-number">5</span>,<span class="hljs-number">10</span>).drop(<span class="hljs-number">1</span>)
+<span class="hljs-comment">#toIter(@[6, 7, 8, 9])</span></code></pre>
+<p>We can start counting from 5 without stopping. Don't call len, reverse or last 
 on this, they will run forever (but dropping the first or the last element works fine).
 The echo is limited to 10 values.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">count</span>(<span class="num">5</span>)</div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[5, 6, 7, 8, 9, 10, 11, 12, 13, 14, ...])</span></div></div>  </code></pre>
-<p>+1 function is boring, let&apos;s do *2. Iterate gives us x; f(x); f(f(x)); ...</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">iterate</span>(<span class="kwd">proc</span>(<span class="ide">x</span>: <span class="ide">int</span>): <span class="ide">int</span> <span class="op">=</span> <span class="num">2</span><span class="op">*</span><span class="ide">x</span>, <span class="num">1</span>)</div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[1, 2, 4, 8, 16, 32, 64, 128, 256, 512, ...])</span></div></div>  </code></pre>
-<p>It takes so much time to write types, so I&apos;ll ignore them if it&apos;s possible.
+<pre><code>echo count(<span class="hljs-number">5</span>)
+<span class="hljs-comment">#toIter(@[5, 6, 7, 8, 9, 10, 11, 12, 13, 14, ...])</span></code></pre>
+<p>+1 function is boring, let's do *2. Iterate gives us x; f(x); f(f(x)); ...</p>
+<pre><code>echo iterate(<span class="hljs-keyword">proc</span>(x: <span class="hljs-type">int</span>): <span class="hljs-type">int</span> = <span class="hljs-number">2</span>*x, <span class="hljs-number">1</span>)
+<span class="hljs-comment">#toIter(@[1, 2, 4, 8, 16, 32, 64, 128, 256, 512, ...])</span></code></pre>
+<p>It takes so much time to write types, so I'll ignore them if it's possible. 
 In functions like iterateIt, mapIt, filterIt, ... the variable is always <strong>it</strong>:
 Types are checked at compile-time.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">iterateIt</span>(<span class="num">10</span><span class="op">*</span><span class="ide">it</span>, <span class="num">1</span>)</div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[1, 10, 100, 1000, 10000, 100000, 1000000, 10000000, 100000000, 1000000000, ...])</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">iterateIt</span>(<span class="str">&quot;a&quot;</span> <span class="op">&amp;</span> <span class="ide">it</span>, <span class="str">&quot;&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[, a, aa, aaa, aaaa, aaaaa, aaaaaa, aaaaaaa, aaaaaaaa, aaaaaaaaa, ...])</span></div></div>  </code></pre>
+<pre><code>echo iterateIt(<span class="hljs-number">10</span>*it, <span class="hljs-number">1</span>)
+<span class="hljs-comment">#toIter(@[1, 10, 100, 1000, 10000, 100000, 1000000, 10000000, 100000000, 1000000000, ...])</span>
+
+echo iterateIt(<span class="hljs-string">"a"</span> &amp; it, <span class="hljs-string">""</span>)
+<span class="hljs-comment">#toIter(@[, a, aa, aaa, aaaa, aaaaa, aaaaaa, aaaaaaa, aaaaaaaa, aaaaaaaaa, ...])</span></code></pre>
 <p>The Collatz conjecture states that if we take a positive integer (like 10
-in the example below)
+in the example below) 
 as a starting point, then the following series (half when even, 3*n+1 when odd) always reaches 1.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">iterateIt</span>(<span class="kwd">if</span> <span class="ide">it</span> <span class="kwd">mod</span> <span class="num">2</span> <span class="op">==</span> <span class="num">1</span>: <span class="num">3</span><span class="op">*</span><span class="ide">it</span><span class="op">+</span><span class="num">1</span> <span class="kwd">else</span>: <span class="ide">it</span> <span class="kwd">div</span> <span class="num">2</span>, <span class="num">10</span>)</div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[10, 5, 16, 8, 4, 2, 1, 4, 2, 1, ...])</span></div></div>  </code></pre>
-<p>In addition to <strong>it</strong>, we can use <strong>idx</strong> as well, it contains the index. Since
+<pre><code>echo iterateIt(<span class="hljs-keyword">if</span> it <span class="hljs-keyword">mod</span> <span class="hljs-number">2</span> == <span class="hljs-number">1</span>: <span class="hljs-number">3</span>*it+<span class="hljs-number">1</span> <span class="hljs-keyword">else</span>: it <span class="hljs-keyword">div</span> <span class="hljs-number">2</span>, <span class="hljs-number">10</span>)
+<span class="hljs-comment">#toIter(@[10, 5, 16, 8, 4, 2, 1, 4, 2, 1, ...])</span></code></pre>
+<p>In addition to <strong>it</strong>, we can use <strong>idx</strong> as well, it contains the index. Since 
 x^2 = (x-1)^2 + 2*x - 1, the square numbers are:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">iterateIt</span>(<span class="ide">it</span> <span class="op">+</span> <span class="num">2</span><span class="op">*</span><span class="ide">idx</span> <span class="op">-</span> <span class="num">1</span>, <span class="num">0</span>)</div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[0, 1, 4, 9, 16, 25, 36, 49, 64, 81, ...])</span></div></div>  </code></pre>
+<pre><code>echo iterateIt(it + <span class="hljs-number">2</span>*idx - <span class="hljs-number">1</span>, <span class="hljs-number">0</span>)
+<span class="hljs-comment">#toIter(@[0, 1, 4, 9, 16, 25, 36, 49, 64, 81, ...])</span></code></pre>
 <p>There is an iterator version for +,-,*,/,div,mod,==,&lt;,&lt;=,&lt;%,&lt;=%,min,max, so
 the square numbers are really just:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">count</span>(<span class="num">0</span>) <span class="op">*</span> <span class="ide">count</span>(<span class="num">0</span>)</div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[0, 1, 4, 9, 16, 25, 36, 49, 64, 81, ...])</span></div></div>  </code></pre>
+<pre><code>echo count(<span class="hljs-number">0</span>) * count(<span class="hljs-number">0</span>)
+<span class="hljs-comment">#toIter(@[0, 1, 4, 9, 16, 25, 36, 49, 64, 81, ...])</span></code></pre>
 <p>For these operators the first or the second parameter can be an interator,
-or both. You can use the library&apos;s template to prepare your functions for
+or both. You can use the library's template to prepare your functions for
 iterators. There are several ways to start counting from 5:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">count</span>(<span class="num">5</span>)</div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[5, 6, 7, 8, 9, 10, 11, 12, 13, 14, ...])</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">count</span>(<span class="num">0</span>) <span class="op">+</span> <span class="num">5</span></div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[5, 6, 7, 8, 9, 10, 11, 12, 13, 14, ...])</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">count</span>(<span class="num">0</span>) <span class="op">+</span> <span class="ide">repeat</span>(<span class="num">5</span>)</div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[5, 6, 7, 8, 9, 10, 11, 12, 13, 14, ...])</span></div></div>  </code></pre>
+<pre><code>echo count(<span class="hljs-number">5</span>)
+<span class="hljs-comment">#toIter(@[5, 6, 7, 8, 9, 10, 11, 12, 13, 14, ...])</span>
+
+echo count(<span class="hljs-number">0</span>) + <span class="hljs-number">5</span>
+<span class="hljs-comment">#toIter(@[5, 6, 7, 8, 9, 10, 11, 12, 13, 14, ...])</span>
+
+echo count(<span class="hljs-number">0</span>) + repeat(<span class="hljs-number">5</span>)
+<span class="hljs-comment">#toIter(@[5, 6, 7, 8, 9, 10, 11, 12, 13, 14, ...])</span></code></pre>
 <p>The &amp; symbol is used for concatenation of strings, and not the iterators
 themselves. If one of the iterators has fewer values, then the output
 truncated:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">toIter</span>(<span class="op">@</span>[<span class="str">&quot;a&quot;</span>, <span class="str">&quot;b&quot;</span>, <span class="str">&quot;c&quot;</span>]) <span class="op">&amp;</span> <span class="ide">count</span>(<span class="num">1</span>)<span class="op">.</span><span class="ide">mapIt</span>(<span class="op">$</span><span class="ide">it</span>)</div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[a1, b2, c3])</span></div></div>  </code></pre>
+<pre><code>echo toIter(@[<span class="hljs-string">"a"</span>, <span class="hljs-string">"b"</span>, <span class="hljs-string">"c"</span>]) &amp; count(<span class="hljs-number">1</span>).mapIt($it)
+<span class="hljs-comment">#toIter(@[a1, b2, c3])</span></code></pre>
 <p>We can cycle the shorter to have an infinite list:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">toIter</span>(<span class="op">@</span>[<span class="str">&quot;a&quot;</span>, <span class="str">&quot;b&quot;</span>, <span class="str">&quot;c&quot;</span>])<span class="op">.</span><span class="ide">cycle</span>() <span class="op">&amp;</span> <span class="ide">count</span>(<span class="num">1</span>)<span class="op">.</span><span class="ide">mapIt</span>(<span class="op">$</span><span class="ide">it</span>)</div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[a1, b2, c3, a4, b5, c6, a7, b8, c9, a10, ...])</span></div></div>  </code></pre>
-<p>We have iterateKV, mapKV, filterKV, ... functions which takes iterators of
-key-value (k,v) pairs. Let&apos;s swap keys and values in my ranking of foods:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">tables</span></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">fruitsOrder</span> <span class="op">=</span> <span class="ide">initTable</span>[<span class="ide">string</span>, <span class="ide">int</span>]()</div></div><div class="line"><div class="line-content"><span class="ide">fruitsOrder</span>[<span class="str">&quot;banana&quot;</span>] <span class="op">=</span> <span class="num">2</span></div></div><div class="line"><div class="line-content"><span class="ide">fruitsOrder</span>[<span class="str">&quot;apple&quot;</span>] <span class="op">=</span> <span class="num">3</span></div></div><div class="line"><div class="line-content"><span class="ide">fruitsOrder</span>[<span class="str">&quot;kiwi&quot;</span>] <span class="op">=</span> <span class="num">1</span></div></div><div class="line"><div class="line-content"><span class="ide">fruitsOrder</span>[<span class="str">&quot;mango&quot;</span>] <span class="op">=</span> <span class="num">1</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">fruitsOrder</span><span class="op">.</span><span class="ide">toIter</span><span class="op">.</span><span class="ide">mapKV</span>((<span class="ide">v</span>,<span class="ide">k</span>))<span class="op">.</span><span class="ide">toTable</span>()</div></div><div class="line"><div class="line-content"><span class="com">#{1: mango, 2: banana, 3: apple}</span></div></div>  </code></pre>
-<p>It is my mistake that kiwi and mango got the same ranking and &quot;mango&quot; overrides
-&quot;kiwi&quot;. Let&apos;s fix this. The toTableAB calls the given function where
+<pre><code>echo toIter(@[<span class="hljs-string">"a"</span>, <span class="hljs-string">"b"</span>, <span class="hljs-string">"c"</span>]).cycle() &amp; count(<span class="hljs-number">1</span>).mapIt($it)
+<span class="hljs-comment">#toIter(@[a1, b2, c3, a4, b5, c6, a7, b8, c9, a10, ...])</span></code></pre>
+<p>We have iterateKV, mapKV, filterKV, ... functions which takes iterators of 
+key-value (k,v) pairs. Let's swap keys and values in my ranking of foods:</p>
+<pre><code><span class="hljs-keyword">import</span> tables
+<span class="hljs-keyword">var</span> fruitsOrder = initTable[<span class="hljs-type">string</span>, <span class="hljs-type">int</span>]()
+fruitsOrder[<span class="hljs-string">"banana"</span>] = <span class="hljs-number">2</span>
+fruitsOrder[<span class="hljs-string">"apple"</span>] = <span class="hljs-number">3</span>
+fruitsOrder[<span class="hljs-string">"kiwi"</span>] = <span class="hljs-number">1</span>
+fruitsOrder[<span class="hljs-string">"mango"</span>] = <span class="hljs-number">1</span>
+echo fruitsOrder.toIter.mapKV((v,k)).toTable()
+<span class="hljs-comment">#{1: mango, 2: banana, 3: apple}</span></code></pre>
+<p>It is my mistake that kiwi and mango got the same ranking and "mango" overrides
+"kiwi". Let's fix this. The toTableAB calls the given function where
 <strong>a</strong> is the accumulation variable and <strong>b</strong> is the new item:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">fruitsOrder</span><span class="op">.</span><span class="ide">toIter</span><span class="op">.</span><span class="ide">mapKV</span>((<span class="ide">v</span>,<span class="ide">k</span>))<span class="op">.</span><span class="ide">toTableAB</span>(<span class="ide">a</span> <span class="op">&amp;</span> <span class="str">&quot;, &quot;</span> <span class="op">&amp;</span> <span class="ide">b</span>)</div></div><div class="line"><div class="line-content"><span class="com">#{1: kiwi, mango, 2: banana, 3: apple}</span></div></div>  </code></pre>
+<pre><code>echo fruitsOrder.toIter.mapKV((v,k)).toTableAB(a &amp; <span class="hljs-string">", "</span> &amp; b)
+<span class="hljs-comment">#{1: kiwi, mango, 2: banana, 3: apple}</span></code></pre>
 <p>There are two other functions with this AB syntax: foldAB, foldListAB. The
 usual example for foldAB is the sum:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">count</span>(<span class="num">1</span>,<span class="num">10</span>, <span class="ide">includeLast</span><span class="op">=</span><span class="ide">true</span>)<span class="op">.</span><span class="ide">foldAB</span>(<span class="ide">a</span><span class="op">+</span><span class="ide">b</span>)</div></div><div class="line"><div class="line-content"><span class="com">#55</span></div></div>  </code></pre>
+<pre><code>echo count(<span class="hljs-number">1</span>,<span class="hljs-number">10</span>, includeLast=<span class="hljs-literal">true</span>).foldAB(a+b)
+<span class="hljs-comment">#55</span></code></pre>
 <p>The maximum values in a sequence we have seen so far:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">toIter</span>(<span class="op">@</span>[<span class="num">4</span>,<span class="num">7</span>,<span class="num">6</span>,<span class="num">5</span>,<span class="num">9</span>,<span class="num">2</span>])<span class="op">.</span><span class="ide">foldListAB</span>(<span class="kwd">if</span> <span class="ide">a</span><span class="op">&gt;</span><span class="ide">b</span>: <span class="ide">a</span> <span class="kwd">else</span>: <span class="ide">b</span>)</div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[4, 7, 7, 7, 9, 9])</span></div></div>  </code></pre>
-<p>IterateKV supposed to create key-value pairs, but it will just do fine for
+<pre><code>echo toIter(@[<span class="hljs-number">4</span>,<span class="hljs-number">7</span>,<span class="hljs-number">6</span>,<span class="hljs-number">5</span>,<span class="hljs-number">9</span>,<span class="hljs-number">2</span>]).foldListAB(<span class="hljs-keyword">if</span> a&gt;b: a <span class="hljs-keyword">else</span>: b)
+<span class="hljs-comment">#toIter(@[4, 7, 7, 7, 9, 9])</span></code></pre>
+<p>IterateKV supposed to create key-value pairs, but it will just do fine for 
 generating the Fibonacci sequence:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">iterateKV</span>((<span class="ide">v</span>, <span class="ide">k</span><span class="op">+</span><span class="ide">v</span>), (<span class="num">1</span>,<span class="num">1</span>))<span class="op">.</span><span class="ide">mapKV</span>(<span class="ide">k</span>)</div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[1, 1, 2, 3, 5, 8, 13, 21, 34, 55, ...])</span></div></div>  </code></pre>
+<pre><code>echo iterateKV((v, k+v), (<span class="hljs-number">1</span>,<span class="hljs-number">1</span>)).mapKV(k)
+<span class="hljs-comment">#toIter(@[1, 1, 2, 3, 5, 8, 13, 21, 34, 55, ...])</span></code></pre>
 <p>This might be a little tricky inside, so let me print the inner values:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">iterateKV</span>((<span class="ide">v</span>, <span class="ide">k</span><span class="op">+</span><span class="ide">v</span>), (<span class="num">1</span>,<span class="num">1</span>))<span class="op">.</span><span class="ide">print</span>(<span class="str">&quot;just after iterateKV&quot;</span>)<span class="op">.</span><span class="ide">mapKV</span>(<span class="ide">k</span>)</div></div><div class="line"><div class="line-content"><span class="com">#DEBUG: &quot;just after iterateKV&quot; @github.nim(88): (Field0: 1, Field1: 1)</span></div></div><div class="line"><div class="line-content"><span class="com">#DEBUG: &quot;just after iterateKV&quot; @github.nim(88): (Field0: 1, Field1: 2)</span></div></div><div class="line"><div class="line-content"><span class="com">#DEBUG: &quot;just after iterateKV&quot; @github.nim(88): (Field0: 2, Field1: 3)</span></div></div><div class="line"><div class="line-content"><span class="com">#DEBUG: &quot;just after iterateKV&quot; @github.nim(88): (Field0: 3, Field1: 5)</span></div></div><div class="line"><div class="line-content"><span class="com">#DEBUG: &quot;just after iterateKV&quot; @github.nim(88): (Field0: 5, Field1: 8)</span></div></div><div class="line"><div class="line-content"><span class="com">#DEBUG: &quot;just after iterateKV&quot; @github.nim(88): (Field0: 8, Field1: 13)</span></div></div><div class="line"><div class="line-content"><span class="com">#DEBUG: &quot;just after iterateKV&quot; @github.nim(88): (Field0: 13, Field1: 21)</span></div></div><div class="line"><div class="line-content"><span class="com">#DEBUG: &quot;just after iterateKV&quot; @github.nim(88): (Field0: 21, Field1: 34)</span></div></div><div class="line"><div class="line-content"><span class="com">#DEBUG: &quot;just after iterateKV&quot; @github.nim(88): (Field0: 34, Field1: 55)</span></div></div><div class="line"><div class="line-content"><span class="com">#DEBUG: &quot;just after iterateKV&quot; @github.nim(88): (Field0: 55, Field1: 89)</span></div></div><div class="line"><div class="line-content"><span class="com">#DEBUG: &quot;just after iterateKV&quot; @github.nim(88): (Field0: 89, Field1: 144)</span></div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[1, 1, 2, 3, 5, 8, 13, 21, 34, 55, ...])</span></div></div>  </code></pre>
+<pre><code>echo iterateKV((v, k+v), (<span class="hljs-number">1</span>,<span class="hljs-number">1</span>)).print(<span class="hljs-string">"just after iterateKV"</span>).mapKV(k)
+<span class="hljs-comment">#DE<span class="hljs-doctag">BUG:</span> "just after iterateKV" @github.nim(88): (Field0: 1, Field1: 1)</span>
+<span class="hljs-comment">#DE<span class="hljs-doctag">BUG:</span> "just after iterateKV" @github.nim(88): (Field0: 1, Field1: 2)</span>
+<span class="hljs-comment">#DE<span class="hljs-doctag">BUG:</span> "just after iterateKV" @github.nim(88): (Field0: 2, Field1: 3)</span>
+<span class="hljs-comment">#DE<span class="hljs-doctag">BUG:</span> "just after iterateKV" @github.nim(88): (Field0: 3, Field1: 5)</span>
+<span class="hljs-comment">#DE<span class="hljs-doctag">BUG:</span> "just after iterateKV" @github.nim(88): (Field0: 5, Field1: 8)</span>
+<span class="hljs-comment">#DE<span class="hljs-doctag">BUG:</span> "just after iterateKV" @github.nim(88): (Field0: 8, Field1: 13)</span>
+<span class="hljs-comment">#DE<span class="hljs-doctag">BUG:</span> "just after iterateKV" @github.nim(88): (Field0: 13, Field1: 21)</span>
+<span class="hljs-comment">#DE<span class="hljs-doctag">BUG:</span> "just after iterateKV" @github.nim(88): (Field0: 21, Field1: 34)</span>
+<span class="hljs-comment">#DE<span class="hljs-doctag">BUG:</span> "just after iterateKV" @github.nim(88): (Field0: 34, Field1: 55)</span>
+<span class="hljs-comment">#DE<span class="hljs-doctag">BUG:</span> "just after iterateKV" @github.nim(88): (Field0: 55, Field1: 89)</span>
+<span class="hljs-comment">#DE<span class="hljs-doctag">BUG:</span> "just after iterateKV" @github.nim(88): (Field0: 89, Field1: 144)</span>
+<span class="hljs-comment">#toIter(@[1, 1, 2, 3, 5, 8, 13, 21, 34, 55, ...])</span></code></pre>
 <p>The list of primes can be given by filtering out all the multiples of the primes from count(2)
 which we have already found:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">sieve</span>(<span class="ide">iter</span>: <span class="kwd">iterator</span>(): <span class="ide">int</span>): <span class="kwd">iterator</span>(): <span class="ide">int</span><span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">result</span> <span class="op">=</span> <span class="kwd">iterator</span>(): <span class="ide">int</span> {<span class="op">.</span><span class="ide">closure</span><span class="op">.</span>}<span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">var</span> <span class="ide">first</span> <span class="op">=</span> <span class="ide">iter</span>()</div></div><div class="line"><div class="line-content">    <span class="kwd">yield</span> <span class="ide">first</span></div></div><div class="line"><div class="line-content">    <span class="ide">sieve</span>(<span class="ide">iter</span><span class="op">.</span><span class="ide">filterIt</span>(<span class="ide">it</span> <span class="kwd">mod</span> <span class="ide">first</span> <span class="op">!=</span> <span class="num">0</span>))<span class="op">.</span><span class="ide">yieldAll</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">sieve</span>(<span class="ide">count</span>(<span class="num">2</span>))</div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[2, 3, 5, 7, 11, 13, 17, 19, 23, 29, ...])</span></div></div>  </code></pre>
-<p>Partition(2) creates pairs (its cheating, it uses a macro, this parameter
+<pre><code><span class="hljs-keyword">proc</span> sieve(iter: <span class="hljs-keyword">iterator</span>(): <span class="hljs-type">int</span>): <span class="hljs-keyword">iterator</span>(): <span class="hljs-type">int</span>=
+  <span class="hljs-built_in">result</span> = <span class="hljs-keyword">iterator</span>(): <span class="hljs-type">int</span> <span class="hljs-meta">{.closure.}</span>=
+    <span class="hljs-keyword">var</span> first = iter()
+    <span class="hljs-keyword">yield</span> first
+    sieve(iter.filterIt(it <span class="hljs-keyword">mod</span> first != <span class="hljs-number">0</span>)).yieldAll
+echo sieve(count(<span class="hljs-number">2</span>))
+<span class="hljs-comment">#toIter(@[2, 3, 5, 7, 11, 13, 17, 19, 23, 29, ...])</span></code></pre>
+<p>Partition(2) creates pairs (its cheating, it uses a macro, this parameter 
 2 has to be known
-at compile time). It will skip the last item if the list is finite
+at compile time). It will skip the last item if the list is finite 
 and has odd number of elements.
 With step=1 we can force to step only one instead of two:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">toIter</span>(<span class="op">@</span>[<span class="str">&quot;A&quot;</span>,<span class="str">&quot;B&quot;</span>,<span class="str">&quot;C&quot;</span>,<span class="str">&quot;D&quot;</span>,<span class="str">&quot;E&quot;</span>])<span class="op">.</span><span class="ide">partition</span>(<span class="num">2</span>)</div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[(Field0: A, Field1: B), (Field0: C, Field1: D)])</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">toIter</span>(<span class="op">@</span>[<span class="str">&quot;A&quot;</span>,<span class="str">&quot;B&quot;</span>,<span class="str">&quot;C&quot;</span>,<span class="str">&quot;D&quot;</span>,<span class="str">&quot;E&quot;</span>])<span class="op">.</span><span class="ide">partition</span>(<span class="num">2</span>,<span class="ide">step</span><span class="op">=</span><span class="num">1</span>)</div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[(Field0: A, Field1: B), (Field0: B, Field1: C), (Field0: C, Field1: D), (Field0: D, Field1: E)])</span></div></div>  </code></pre>
+<pre><code>echo toIter(@[<span class="hljs-string">"A"</span>,<span class="hljs-string">"B"</span>,<span class="hljs-string">"C"</span>,<span class="hljs-string">"D"</span>,<span class="hljs-string">"E"</span>]).partition(<span class="hljs-number">2</span>)
+<span class="hljs-comment">#toIter(@[(Field0: A, Field1: B), (Field0: C, Field1: D)])</span>
+
+echo toIter(@[<span class="hljs-string">"A"</span>,<span class="hljs-string">"B"</span>,<span class="hljs-string">"C"</span>,<span class="hljs-string">"D"</span>,<span class="hljs-string">"E"</span>]).partition(<span class="hljs-number">2</span>,step=<span class="hljs-number">1</span>)
+<span class="hljs-comment">#toIter(@[(Field0: A, Field1: B), (Field0: B, Field1: C), (Field0: C, Field1: D), (Field0: D, Field1: E)])</span></code></pre>
 <p>We have all the bricks to print the first 10 twin primes:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">sieve</span>(<span class="ide">count</span>(<span class="num">2</span>))<span class="op">.</span><span class="ide">partition</span>(<span class="num">2</span>,<span class="num">1</span>)<span class="op">.</span><span class="ide">filterKV</span>(<span class="ide">k</span><span class="op">+</span><span class="num">2</span><span class="op">==</span><span class="ide">v</span>)<span class="op">.</span><span class="ide">take</span>(<span class="num">10</span>)<span class="op">.</span></div></div><div class="line"><div class="line-content">  <span class="ide">mapKV</span>(<span class="str">&quot;twin primes #&quot;</span> <span class="op">&amp;</span> <span class="op">$</span>(<span class="ide">idx</span><span class="op">+</span><span class="num">1</span>) <span class="op">&amp;</span> <span class="str">&quot;: &quot;</span> <span class="op">&amp;</span> <span class="op">$</span><span class="ide">k</span> <span class="op">&amp;</span> <span class="str">&quot;, &quot;</span> <span class="op">&amp;</span> <span class="op">$</span><span class="ide">v</span>)<span class="op">.</span><span class="ide">foldAB</span>(<span class="ide">a</span><span class="op">&amp;</span><span class="str">&quot;</span>\n<span class="str">&quot;</span><span class="op">&amp;</span><span class="ide">b</span>)</div></div><div class="line"><div class="line-content"><span class="com">#twin primes #1: 3, 5</span></div></div><div class="line"><div class="line-content"><span class="com">#twin primes #2: 5, 7</span></div></div><div class="line"><div class="line-content"><span class="com">#twin primes #3: 11, 13</span></div></div><div class="line"><div class="line-content"><span class="com">#twin primes #4: 17, 19</span></div></div><div class="line"><div class="line-content"><span class="com">#twin primes #5: 29, 31</span></div></div><div class="line"><div class="line-content"><span class="com">#twin primes #6: 41, 43</span></div></div><div class="line"><div class="line-content"><span class="com">#twin primes #7: 59, 61</span></div></div><div class="line"><div class="line-content"><span class="com">#twin primes #8: 71, 73</span></div></div><div class="line"><div class="line-content"><span class="com">#twin primes #9: 101, 103</span></div></div><div class="line"><div class="line-content"><span class="com">#twin primes #10: 107, 109</span></div></div>  </code></pre>
+<pre><code>echo sieve(count(<span class="hljs-number">2</span>)).partition(<span class="hljs-number">2</span>,<span class="hljs-number">1</span>).filterKV(k+<span class="hljs-number">2</span>==v).take(<span class="hljs-number">10</span>).
+  mapKV(<span class="hljs-string">"twin primes #"</span> &amp; $(idx+<span class="hljs-number">1</span>) &amp; <span class="hljs-string">": "</span> &amp; $k &amp; <span class="hljs-string">", "</span> &amp; $v).foldAB(a&amp;<span class="hljs-string">"\n"</span>&amp;b)
+<span class="hljs-comment">#twin primes #1: 3, 5</span>
+<span class="hljs-comment">#twin primes #2: 5, 7</span>
+<span class="hljs-comment">#twin primes #3: 11, 13</span>
+<span class="hljs-comment">#twin primes #4: 17, 19</span>
+<span class="hljs-comment">#twin primes #5: 29, 31</span>
+<span class="hljs-comment">#twin primes #6: 41, 43</span>
+<span class="hljs-comment">#twin primes #7: 59, 61</span>
+<span class="hljs-comment">#twin primes #8: 71, 73</span>
+<span class="hljs-comment">#twin primes #9: 101, 103</span>
+<span class="hljs-comment">#twin primes #10: 107, 109</span></code></pre>
 <p>We can define partitions using a function. Each time the function returns
-a new value, a new partition starts. Let&apos;s count how many numbers exitst with
+a new value, a new partition starts. Let's count how many numbers exitst with
 1, 2 and 3 digits:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">count</span>(<span class="num">0</span>)<span class="op">.</span><span class="ide">partitionByIt</span>((<span class="op">$</span><span class="ide">it</span>)<span class="op">.</span><span class="ide">len</span>)<span class="op">.</span></div></div><div class="line"><div class="line-content">  <span class="ide">mapKV</span>(<span class="str">&quot;there are &quot;</span><span class="op">&amp;</span> <span class="op">$</span><span class="ide">v</span><span class="op">.</span><span class="ide">len</span> <span class="op">&amp;</span> <span class="str">&quot; numbers with &quot;</span> <span class="op">&amp;</span> <span class="op">$</span><span class="ide">k</span> <span class="op">&amp;</span> <span class="str">&quot; digit(s)&quot;</span>)<span class="op">.</span><span class="ide">take</span>(<span class="num">3</span>)<span class="op">.</span></div></div><div class="line"><div class="line-content">  <span class="ide">foldAB</span>(<span class="ide">a</span><span class="op">&amp;</span><span class="str">&quot;</span>\n<span class="str">&quot;</span><span class="op">&amp;</span><span class="ide">b</span>)</div></div><div class="line"><div class="line-content"><span class="com">#there are 10 numbers with 1 digit(s)</span></div></div><div class="line"><div class="line-content"><span class="com">#there are 90 numbers with 2 digit(s)</span></div></div><div class="line"><div class="line-content"><span class="com">#there are 900 numbers with 3 digit(s)</span></div></div>  </code></pre>
-<p>Let&apos;s do some more advanced stuff. And iterator can be saved to a variable.
-Once we call it, the first value is gone forever.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">fromZero</span> <span class="op">=</span> <span class="ide">count</span>(<span class="num">0</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">onlyLargerThan10</span> <span class="op">=</span> <span class="ide">fromZero</span><span class="op">.</span><span class="ide">filterIt</span>(<span class="ide">it</span><span class="op">&gt;</span><span class="num">10</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">onlyLargerThan10</span>()</div></div><div class="line"><div class="line-content"><span class="com">#11</span></div></div>  </code></pre>
+<pre><code>echo count(<span class="hljs-number">0</span>).partitionByIt(($it).len).
+  mapKV(<span class="hljs-string">"there are "</span>&amp; $v.len &amp; <span class="hljs-string">" numbers with "</span> &amp; $k &amp; <span class="hljs-string">" digit(s)"</span>).take(<span class="hljs-number">3</span>).
+  foldAB(a&amp;<span class="hljs-string">"\n"</span>&amp;b)
+<span class="hljs-comment">#there are 10 numbers with 1 digit(s)</span>
+<span class="hljs-comment">#there are 90 numbers with 2 digit(s)</span>
+<span class="hljs-comment">#there are 900 numbers with 3 digit(s)</span></code></pre>
+<p>Let's do some more advanced stuff. And iterator can be saved to a variable.
+Once we call it, the first value is gone forever. </p>
+<pre><code><span class="hljs-keyword">var</span> fromZero = count(<span class="hljs-number">0</span>)
+<span class="hljs-keyword">var</span> onlyLargerThan10 = fromZero.filterIt(it&gt;<span class="hljs-number">10</span>)
+echo onlyLargerThan10()
+<span class="hljs-comment">#11</span></code></pre>
 <p>At this point fromZero() will return 12:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">fromZero</span>()</div></div><div class="line"><div class="line-content"><span class="com">#12</span></div></div>  </code></pre>
+<pre><code>echo fromZero()
+<span class="hljs-comment">#12</span></code></pre>
 <p>And onlyLargerThan10() will return 13:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">onlyLargerThan10</span>()</div></div><div class="line"><div class="line-content"><span class="com">#13</span></div></div>  </code></pre>
+<pre><code>echo onlyLargerThan10()
+<span class="hljs-comment">#13</span></code></pre>
 <p>We could have made them independent by calling <em>copy()</em>:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">indFromZero</span> <span class="op">=</span> <span class="ide">count</span>(<span class="num">0</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">indOnlyLargerThan10</span> <span class="op">=</span> <span class="ide">indFromZero</span><span class="op">.</span><span class="ide">copy</span><span class="op">.</span><span class="ide">filterIt</span>(<span class="ide">it</span><span class="op">&gt;</span><span class="num">10</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">indOnlyLargerThan10</span>()</div></div><div class="line"><div class="line-content"><span class="com">#11</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">indFromZero</span>()</div></div><div class="line"><div class="line-content"><span class="com">#0</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">var</span> indFromZero = count(<span class="hljs-number">0</span>)
+<span class="hljs-keyword">var</span> indOnlyLargerThan10 = indFromZero.copy.filterIt(it&gt;<span class="hljs-number">10</span>)
+echo indOnlyLargerThan10()
+<span class="hljs-comment">#11</span>
+
+echo indFromZero()
+<span class="hljs-comment">#0</span></code></pre>
 <p>The copy() function uses deepCopy().
 Printing an iterator with echo calls
 $, which creates a deepCopy of the object without modifying it.
 We have peek(), peekList(), $, [] and
-hasNext() functions, which doesn&apos;t modify their iterator parameter, but copies instead.
+hasNext() functions, which doesn't modify their iterator parameter, but copies instead.
 We can use [] get values:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">countFromZero</span> <span class="op">=</span> <span class="ide">count</span>(<span class="num">0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">countFromZero</span>[<span class="num">100</span>]</div></div><div class="line"><div class="line-content"><span class="com">#100</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">countFromZero</span>[<span class="num">200</span>]</div></div><div class="line"><div class="line-content"><span class="com">#200</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">var</span> countFromZero = count(<span class="hljs-number">0</span>)
+echo countFromZero[<span class="hljs-number">100</span>]
+<span class="hljs-comment">#100</span>
+
+echo countFromZero[<span class="hljs-number">200</span>]
+<span class="hljs-comment">#200</span></code></pre>
 <p>And []= to override them:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">countFromZero</span>[<span class="num">3</span>] <span class="op">=</span> <span class="num">99</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">countFromZero</span></div></div><div class="line"><div class="line-content"><span class="op">@</span><span class="ide">toIter</span>([<span class="num">0</span>, <span class="num">1</span>, <span class="num">2</span>, <span class="num">99</span>, <span class="num">4</span>, <span class="num">5</span>, <span class="num">6</span>, <span class="num">7</span>, <span class="num">8</span>, <span class="num">9</span>, <span class="op">...</span>])</div></div>  </code></pre>
+<pre><code>countFromZero[<span class="hljs-number">3</span>] = <span class="hljs-number">99</span>
+echo countFromZero
+@toIter([<span class="hljs-number">0</span>, <span class="hljs-number">1</span>, <span class="hljs-number">2</span>, <span class="hljs-number">99</span>, <span class="hljs-number">4</span>, <span class="hljs-number">5</span>, <span class="hljs-number">6</span>, <span class="hljs-number">7</span>, <span class="hljs-number">8</span>, <span class="hljs-number">9</span>, ...])</code></pre>
 <p>The []= syntax also accepts iterator of bool. The selector iterator is copied
 with deepCopy in order to have independence:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">countFromZero</span>[<span class="ide">countFromZero</span> <span class="op">&lt;</span> <span class="num">5</span>] <span class="op">=</span> <span class="op">-</span><span class="num">5</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">countFromZero</span></div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[-5, -5, -5, 99, -5, 5, 6, 7, 8, 9, ...])</span></div></div>  </code></pre>
-<p>The os module has an iterator for listing files called walkFiles(). We can&apos;t
-copy the iterator itself to a value, so let&apos;s wrap it, then filter for only &quot;.nim&quot; files:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">os</span>, <span class="ide">strutils</span></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">ourWalkFiles</span> <span class="op">=</span> <span class="ide">wrapIter</span>(<span class="ide">walkFiles</span>(<span class="str">&quot;*&quot;</span>))</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">ourWalkFiles</span><span class="op">.</span><span class="ide">filterIt</span>(<span class="str">&quot;.nim&quot;</span> <span class="kwd">in</span> <span class="ide">it</span>)</div></div><div class="line"><div class="line-content"><span class="com">#toIter(@[github.nim, lazy.nimble, misc.nim])</span></div></div>  </code></pre>
-<h1>Documentation</h1>
-<p>  <a href="https://rawgit.com/petermora/nimLazy/master/doc/lazy.html">Generated html</a></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<pre><code>countFromZero[countFromZero &lt; <span class="hljs-number">5</span>] = -<span class="hljs-number">5</span>
+echo countFromZero
+<span class="hljs-comment">#toIter(@[-5, -5, -5, 99, -5, 5, 6, 7, 8, 9, ...])</span></code></pre>
+<p>The os module has an iterator for listing files called walkFiles(). We can't
+copy the iterator itself to a value, so let's wrap it, then filter for only ".nim" files:</p>
+<pre><code><span class="hljs-keyword">import</span> os, strutils
+<span class="hljs-keyword">var</span> ourWalkFiles = wrapIter(walkFiles(<span class="hljs-string">"*"</span>))
+echo ourWalkFiles.filterIt(<span class="hljs-string">".nim"</span> <span class="hljs-keyword">in</span> it)
+<span class="hljs-comment">#toIter(@[github.nim, lazy.nimble, misc.nim])</span></code></pre>
+<h1 id="readme-documentation">Documentation</h1>
+<p><a href="https://rawgit.com/petermora/nimLazy/master/doc/lazy.html">Generated html</a></p>
 
-                
-                    <p> <a href="https://github.com/petermora/nimLazy">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

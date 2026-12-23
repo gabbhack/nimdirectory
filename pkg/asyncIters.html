@@ -1,173 +1,450 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>asyncIters · Nim Package Directory</title>
+  <meta name="description" content="Async iterators. Able to both await futures and yield values">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/asyncIters.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="asyncIters · Nim Package Directory">
+  <meta property="og:description" content="Async iterators. Able to both await futures and yield values">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/asyncIters.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/asyncIters.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="asyncIters · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="asyncIters · Nim Package Directory">
+  <meta name="twitter:description" content="Async iterators. Able to both await futures and yield values">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/asyncIters.jpg">
+  <meta name="twitter:image:alt" content="asyncIters · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">asyncIters</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">async</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">iterator</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">macros</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">sugar</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">syntax</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Async iterators. Able to both await futures and yield values</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install asyncIters" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:asyncIters"
+           data-pagefind-sort="catalog:141" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">asyncIters</h1>
+      <span class="version">2.0.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Async iterators. Able to both await futures and yield values</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=async">async</a>
+      
+        <a class="tag" href="/?tag=iterator">iterator</a>
+      
+        <a class="tag" href="/?tag=macros">macros</a>
+      
+        <a class="tag" href="/?tag=sugar">sugar</a>
+      
+        <a class="tag" href="/?tag=syntax">syntax</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <p class="no-readme"><i>The package README is not present or from an unsupported forge.</i></p>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
-
-                
-
-                
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use asyncIters">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
             </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install asyncIters">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/SirNickolas/asyncIters-Nim">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          <a href="https://sirnickolas.github.io/asyncIters-Nim/asyncIters">Documentation <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
         </div>
-    </div>
-</div>
-</div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Nickolay Bukreyev</dd>
+          <dt>Owner</dt> <dd>SirNickolas</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2025-07-27</dd>
+          <dt>Stars</dt> <dd>15</dd>
+          
+          <dt>Forks</dt> <dd>1</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/SirNickolas/asyncIters-Nim/releases/tag/v1.3.0">v1.3.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/SirNickolas/asyncIters-Nim/blob/HEAD/asyncIters.nimble">asyncIters.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>9</span></a>
+        
+        <a href="https://github.com/SirNickolas/asyncIters-Nim/blob/HEAD/Readme.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/SirNickolas/asyncIters-Nim/stargazers">15</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/SirNickolas/asyncIters-Nim/forks">1</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/SirNickolas/asyncIters-Nim/issues">2</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/SirNickolas/asyncIters-Nim/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2023-03-02. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 11</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 20 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 11. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2023: 11</title></rect>
+        
+          <rect x="11" y="73" width="8" height="27"><title>2024: 3</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2023</span><span>2024</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2023</dt><dd>11</dd><dt>2024</dt><dd>3</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/SirNickolas/asyncIters-Nim/releases/tag/v1.3.0">v1.3.0</a><time datetime="2024-03-14">2024-03-14</time></td>
+          <td>2024-03-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SirNickolas/asyncIters-Nim/releases/tag/v1.2.5">v1.2.5</a><time datetime="2024-03-14">2024-03-14</time></td>
+          <td>2024-03-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SirNickolas/asyncIters-Nim/releases/tag/v1.2.4">v1.2.4</a><time datetime="2023-08-12">2023-08-12</time></td>
+          <td>2023-08-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SirNickolas/asyncIters-Nim/releases/tag/v1.2.3">v1.2.3</a><time datetime="2023-07-09">2023-07-09</time></td>
+          <td>2023-07-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SirNickolas/asyncIters-Nim/releases/tag/v1.2.2">v1.2.2</a><time datetime="2023-03-28">2023-03-28</time></td>
+          <td>2023-03-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SirNickolas/asyncIters-Nim/releases/tag/v1.2.1">v1.2.1</a><time datetime="2023-03-11">2023-03-11</time></td>
+          <td>2023-03-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SirNickolas/asyncIters-Nim/releases/tag/v1.2.0">v1.2.0</a><time datetime="2023-03-11">2023-03-11</time></td>
+          <td>2023-03-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SirNickolas/asyncIters-Nim/releases/tag/v1.1.0">v1.1.0</a><time datetime="2023-03-09">2023-03-09</time></td>
+          <td>2023-03-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SirNickolas/asyncIters-Nim/releases/tag/v1.0.0">v1.0.0</a><time datetime="2023-03-08">2023-03-08</time></td>
+          <td>2023-03-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/SirNickolas/asyncIters-Nim/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-async-iterators-for-nim">Async iterators for Nim</h1>
+<pre><code><span class="hljs-keyword">from</span>   std/asyncdispatch <span class="hljs-keyword">import</span> sleepAsync, waitFor
+<span class="hljs-keyword">import</span> asyncIters <span class="hljs-comment"># Imports `async`, `await`, and `std/asyncfutures` as well.</span>
+
+<span class="hljs-keyword">func</span> countUpAsync(a, b: <span class="hljs-type">int</span>): <span class="hljs-type">AsyncIterator</span>[<span class="hljs-type">int</span>] =
+  <span class="hljs-keyword">iterator</span> countUpAsync: <span class="hljs-type">Future</span>[<span class="hljs-type">int</span>] <span class="hljs-meta">{.asyncIter.}</span> =
+    <span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> a .. b:
+      echo <span class="hljs-string">"Generating..."</span>
+      await sleepAsync <span class="hljs-number">50</span> <span class="hljs-comment"># You can await.</span>
+      yieldAsync i        <span class="hljs-comment"># And you can yield.</span>
+
+  <span class="hljs-built_in">result</span> = countUpAsync
+
+<span class="hljs-keyword">proc</span> test <span class="hljs-meta">{.async.}</span> =
+  <span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> awaitIter countUpAsync(<span class="hljs-number">1</span>, <span class="hljs-number">5</span>):
+    echo <span class="hljs-string">"Received "</span>, i
+    await sleepAsync <span class="hljs-number">150</span>
+
+waitFor test()</code></pre>
+<p><a href="https://sirnickolas.github.io/asyncIters-Nim/asyncIters">API documentation</a></p>
+<p><code>yieldAsync</code> passes values back to the caller. Sadly, we could not use the obvious <code>yield</code> keyword
+because it is reserved in async procedures to mean, “wait for a future to finish but do not perform
+error handling.”</p>
+<p><code>yieldAsyncFrom</code> allows to delegate iteration to another async iterator. It is semantically
+equivalent to<br /><code>for x in awaitIter another: yieldAsync x</code> but is more efficient. Example:</p>
+<pre><code><span class="hljs-keyword">func</span> countUpAsync(a, b: <span class="hljs-type">int</span>; step = <span class="hljs-number">1</span>): <span class="hljs-type">auto</span> =
+  <span class="hljs-built_in">result</span> = <span class="hljs-keyword">iterator</span>: <span class="hljs-type">Future</span>[<span class="hljs-type">int</span>] <span class="hljs-meta">{.asyncIter.}</span> =
+    <span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> countUp(a, b, step):
+      yieldAsync i
+
+<span class="hljs-keyword">func</span> evensAndOdds(a, b: <span class="hljs-type">int</span>): <span class="hljs-type">auto</span> =
+  <span class="hljs-keyword">let</span> evens = countUpAsync(a, b, <span class="hljs-number">2</span>)
+  <span class="hljs-keyword">let</span> odds  = countUpAsync(a + <span class="hljs-number">1</span>, b, <span class="hljs-number">2</span>)
+  <span class="hljs-built_in">result</span> = <span class="hljs-keyword">iterator</span>: <span class="hljs-type">Future</span>[<span class="hljs-type">int</span>] <span class="hljs-meta">{.asyncIter.}</span> =
+    yieldAsyncFrom evens
+    yieldAsyncFrom odds
+
+<span class="hljs-keyword">proc</span> test <span class="hljs-meta">{.async.}</span> =
+  <span class="hljs-keyword">for</span> x <span class="hljs-keyword">in</span> awaitIter evensAndOdds(<span class="hljs-number">0</span>, <span class="hljs-number">9</span>):
+    echo x <span class="hljs-comment"># =&gt; 0 2 4 6 8 1 3 5 7 9</span></code></pre>
+<h2 id="readme-asynciters-vs-asyncstreams"><code>asyncIters</code> vs <code>asyncstreams</code></h2>
+<p><a href="https://nim-lang.org/docs/asyncstreams.html"><code>std/asyncstreams</code></a> may look similar to this library, but they solve different
+problems. Async procedures communicating via a <code>FutureStream</code> run as independently as possible.
+Sometimes this is the right thing, but sometimes you want finer control. For example, a consumer
+might decide to abort iteration, and it would like to stop the producer as well. Moreover, it is
+important to stop it immediately so that no extraneous data is produced. In this case,
+<code>FutureStream</code> is a bad solution. On the other hand, <code>asyncIters</code> were designed with this scenario
+in mind.</p>
+<h2 id="readme-using-with-chronosasyncloop">Using with <code>chronos/asyncloop</code></h2>
+<p>This library is mostly compatible with <a href="https://github.com/status-im/nim-chronos">Chronos</a>, with a single exception. You cannot <code>return</code>
+from an <code>awaitIter</code> loop — it produces a compilation error. As a workaround, consider assigning
+to <code>result</code> and <code>break</code>ing from the loop. (Hint: you can wrap the whole body of your procedure
+in a <a href="https://nim-lang.org/docs/manual.html#statements-and-expressions-block-statement">labeled</a> <code>block</code> statement and break out of it.)</p>
+<p>Upstream issue: <a href="https://github.com/status-im/nim-chronos/issues/368">status-im/nim-chronos#368</a>.</p>
+<p>For Chronos <strong>4.x</strong>, you need to pass <code>-d=chronosHandleException</code> flag to the compiler. It is
+a temporary workaround; this will be dealt with in a future version of <code>asyncIters</code>.</p>
+<p>And if you are using Chronos with Nim <strong>1.x</strong>, there’s one more gotcha to be aware of:</p>
+<details>
+You cannot use the pragma syntax with `asyncIter`.<pre><code><span class="hljs-comment"># These don't work.</span>
+<span class="hljs-keyword">iterator</span> myIter: <span class="hljs-type">Future</span>[<span class="hljs-type">int</span>] <span class="hljs-meta">{.asyncIter.}</span> =
+  <span class="hljs-keyword">discard</span>
+
+<span class="hljs-keyword">let</span> myAnonIter = <span class="hljs-keyword">iterator</span>: <span class="hljs-type">Future</span>[<span class="hljs-type">int</span>] <span class="hljs-meta">{.asyncIter.}</span> =
+  <span class="hljs-keyword">discard</span>
+
+<span class="hljs-comment"># Use these instead:</span>
+asyncIter:
+  <span class="hljs-keyword">iterator</span> myIter: <span class="hljs-type">Future</span>[<span class="hljs-type">int</span>] =
+    <span class="hljs-keyword">discard</span>
+
+<span class="hljs-keyword">let</span> myAnonIter = asyncIter(<span class="hljs-keyword">iterator</span>: <span class="hljs-type">Future</span>[<span class="hljs-type">int</span>] =
+  <span class="hljs-keyword">discard</span>
+)</code></pre>
+<p>That was a compiler bug: <a href="https://github.com/status-im/nim-chronos/issues/367">status-im/nim-chronos#367</a>.</p>
+</details><h2 id="readme-how-it-works">How it works</h2>
+<p><code>asyncIter</code> transforms the iterator definition to an async proc (which, ironically, will be
+eventually transformed by <code>{.async.}</code> back to an iterator):</p>
+<pre><code><span class="hljs-keyword">iterator</span> countToTen: <span class="hljs-type">Future</span>[<span class="hljs-type">int</span>] <span class="hljs-meta">{.asyncIter.}</span> =
+  <span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> ..&lt; <span class="hljs-number">10</span>:
+    yieldAsync i
+
+<span class="hljs-comment"># =&gt;</span>
+
+<span class="hljs-keyword">proc</span> countToTen(body: <span class="hljs-keyword">proc</span> (item: <span class="hljs-type">int</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">uint32</span>] <span class="hljs-meta">{.gcSafe.}</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">uint32</span>] <span class="hljs-meta">{.async.}</span> =
+  <span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> ..&lt; <span class="hljs-number">10</span>:
+    <span class="hljs-keyword">if</span> (<span class="hljs-keyword">let</span> ret = await body i; ret != <span class="hljs-number">0'u32</span>):
+      <span class="hljs-keyword">return</span> ret</code></pre>
+<p><code>awaitIter</code> transforms the loop to an async proc as well (loop variables become procedure’s
+parameters) and calls the provided iterator with it:</p>
+<pre><code><span class="hljs-keyword">for</span> item <span class="hljs-keyword">in</span> awaitIter countToTen:
+  echo item
+
+<span class="hljs-comment"># =&gt;</span>
+
+<span class="hljs-keyword">proc</span> asyncForBody(item: <span class="hljs-type">int</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">uint32</span>] <span class="hljs-meta">{.async.}</span> =
+  echo item
+
+<span class="hljs-keyword">discard</span> await countToTen asyncForBody</code></pre>
+<h3 id="readme-what-are-futureuint32-for">What are <code>Future[uint32]</code> for?</h3>
+<p>For supporting <code>break</code> and <code>return</code>. A more complex example:</p>
+<pre><code><span class="hljs-keyword">block</span> blk:
+  <span class="hljs-keyword">for</span> item <span class="hljs-keyword">in</span> awaitIter countToTen:
+    <span class="hljs-keyword">break</span>
+    <span class="hljs-keyword">break</span> blk
+    <span class="hljs-keyword">return</span> item
+
+<span class="hljs-comment"># =&gt;</span>
+
+<span class="hljs-keyword">block</span> blk:
+  <span class="hljs-keyword">proc</span> asyncForBody(item: <span class="hljs-type">int</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">uint32</span>] <span class="hljs-meta">{.async.}</span> =
+    <span class="hljs-keyword">return</span> <span class="hljs-number">1'u32</span> <span class="hljs-comment"># `break`</span>
+    <span class="hljs-keyword">return</span> <span class="hljs-number">3'u32</span> <span class="hljs-comment"># `break blk`</span>
+    complete retFuture, item <span class="hljs-comment"># It is the future of the *outer* proc.</span>
+    <span class="hljs-keyword">return</span> <span class="hljs-number">2'u32</span> <span class="hljs-comment"># `return item`</span>
+
+  <span class="hljs-keyword">let</span> ret = await countToTen asyncForBody
+  <span class="hljs-comment"># Recall that `countToTen` stops iteration upon receiving a non-zero.</span>
+  <span class="hljs-keyword">case</span> ret:
+    <span class="hljs-keyword">of</span> <span class="hljs-number">0'u32</span>, <span class="hljs-number">1'u32</span>:
+      <span class="hljs-keyword">discard</span>
+    <span class="hljs-keyword">of</span> <span class="hljs-number">2'u32</span>:
+      <span class="hljs-keyword">return</span> <span class="hljs-keyword">nil</span> <span class="hljs-comment"># This is actually generated by `{.async.}`; we just reattach it here.</span>
+    <span class="hljs-keyword">else</span>:
+      <span class="hljs-keyword">break</span> blk</code></pre>
+<p>If you are curious, the idea of this transformation originates from the <a href="https://dlang.org/spec/statement.html#foreach_over_struct_and_classes">D language</a>.</p>
+<h2 id="readme-limitations">Limitations</h2>
+<ol>
+<li><p>With regular Nim iterators, you supply arguments on each step:</p>
+<pre><code><span class="hljs-comment"># Not async.</span>
+<span class="hljs-keyword">iterator</span> double(n: <span class="hljs-type">int</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.closure.}</span> = <span class="hljs-comment"># `{.inline.}` works too.</span>
+  <span class="hljs-keyword">while</span> <span class="hljs-literal">true</span>:
+    <span class="hljs-keyword">yield</span> n <span class="hljs-keyword">shl</span> <span class="hljs-number">1</span>
+
+<span class="hljs-keyword">var</span> prev = <span class="hljs-number">0</span>
+<span class="hljs-keyword">for</span> cur <span class="hljs-keyword">in</span> double prev + <span class="hljs-number">1</span>:
+  echo cur
+  <span class="hljs-keyword">if</span> cur &gt; <span class="hljs-number">100</span>:
+    <span class="hljs-keyword">break</span>
+  prev = cur
+<span class="hljs-comment"># =&gt; 2 6 14 30 62 126</span></code></pre>
+<p>Generators in Python and JavaScript (both sync and async) work the same: you can pass data both
+in and out. They just use a different syntax:</p>
+<pre><code><span class="hljs-keyword">def</span> <span class="hljs-title">double</span>(<span class="hljs-params">n</span>):
+    <span class="hljs-keyword">while</span> <span class="hljs-literal">True</span>:
+        n = <span class="hljs-keyword">yield</span> n &lt;&lt; <span class="hljs-number">1</span>
+
+g = double(<span class="hljs-number">1</span>)
+cur = <span class="hljs-built_in">next</span>(g)
+<span class="hljs-keyword">while</span> <span class="hljs-literal">True</span>:
+    <span class="hljs-built_in">print</span>(cur)
+    <span class="hljs-keyword">if</span> cur &gt; <span class="hljs-number">100</span>:
+        <span class="hljs-keyword">break</span>
+    cur = g.<span class="hljs-title">send</span>(cur + <span class="hljs-number">1</span>)</code></pre>
+<p>Unfortunately, async iterators implemented in this library do not support such usage pattern.
+Parameterized iterators are not allowed. You can provide arguments only at the start, before
+iteration begins, by wrapping the iterator in a closure (see the synopsis for an example).
+I’d like to add this feature, but it requires reimplementing <a href="https://github.com/nim-lang/Nim/blob/version-1-6/lib/pure/asyncmacro.nim"><code>asyncdispatch.async</code></a>
+from scratch — that’s an interesting task, but not today, sorry.</p>
+</li>
+<li><p>In regular <code>{.async.}</code> procedures, you must not invoke templates or macros that contain
+a <code>return</code> statement:</p>
+<pre><code><span class="hljs-keyword">template</span> returnIfNegative(x: <span class="hljs-type">int</span>) =
+  <span class="hljs-keyword">if</span> x &lt; <span class="hljs-number">0</span>:
+    <span class="hljs-keyword">return</span>
+
+<span class="hljs-keyword">proc</span> process(x: <span class="hljs-type">int</span>) <span class="hljs-meta">{.async.}</span> =
+  returnIfNegative x <span class="hljs-comment"># WRONG.</span></code></pre>
+<p>With async iterators, this restriction goes further:</p>
+<ol>
+<li>You must not <em>indirectly</em> (i.e., via a template) invoke <code>return</code>, <code>break</code>, or <code>continue</code>
+from inside an <code>awaitIter</code> loop body.</li>
+<li>You must not <em>indirectly</em> access the <code>result</code> implicit variable from inside an <code>awaitIter</code>
+loop body.</li>
+</ol>
+</li>
+<li><p><code>awaitIter</code> is always tied to a <code>for</code> loop. I.e., you cannot pull a single value from
+an iterator; you can only run through all values it is going to produce. However, <code>break</code>ing
+is allowed, as well as iterating multiple times, so you can work around it.</p>
+</li>
+<li><p><a href="https://nim-lang.org/docs/asyncdispatch.html#multisync.m,untyped"><code>multisyncIter</code></a> is not currently implemented.</p>
+</li>
+</ol>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

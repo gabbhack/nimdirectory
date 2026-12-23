@@ -1,394 +1,483 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>implot · Nim Package Directory</title>
+  <meta name="description" content="Nim binding for ImPlot (CImPlot/ImGui/CImGui)">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/implot.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="implot · Nim Package Directory">
+  <meta property="og:description" content="Nim binding for ImPlot (CImPlot/ImGui/CImGui)">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/implot.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/implot.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="implot · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="implot · Nim Package Directory">
+  <meta name="twitter:description" content="Nim binding for ImPlot (CImPlot/ImGui/CImGui)">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/implot.jpg">
+  <meta name="twitter:image:alt" content="implot · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">implot</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">imgui</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">nimgl</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">implot</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">plot</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">gui</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">graph</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">glfw</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">opengl</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">cimgui</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Nim binding for ImPlot (CImPlot/ImGui/CImGui)</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install implot" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:implot"
+           data-pagefind-sort="catalog:1038" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">implot</h1>
+      <span class="version">1.2.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Nim binding for ImPlot (CImPlot/ImGui/CImGui)</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=imgui">imgui</a>
+      
+        <a class="tag" href="/?tag=nimgl">nimgl</a>
+      
+        <a class="tag" href="/?tag=implot">implot</a>
+      
+        <a class="tag" href="/?tag=plot">plot</a>
+      
+        <a class="tag" href="/?tag=gui">gui</a>
+      
+        <a class="tag" href="/?tag=graph">graph</a>
+      
+        <a class="tag" href="/?tag=glfw">glfw</a>
+      
+        <a class="tag" href="/?tag=opengl">opengl</a>
+      
+        <a class="tag" href="/?tag=cimgui">cimgui</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><!--  START doctoc generated TOC please keep comment here to allow auto update  -->
-<!--  DON&apos;T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE  -->
-<ul>
-<li>  <a href="#nim-implot-binding">Nim ImPlot binding</a></li>
-<li>  <a href="#direct-nimble-install-from-web">Direct nimble install from Web</a></li>
-<li>  <a href="#runing-all-demo-programs">Runing all demo programs</a></li>
-<li>  <a href="#compiling-application">Compiling application</a></li>
-<li>  <a href="#notice-compilation-options">Notice: Compilation options</a></li>
-<li>  <a href="#generating-implot-bindings-for-development">Generating ImPlot bindings for development</a></li>
-<li>  <a href="#development">Development</a></li>
-<li>  <a href="#tools-info">Tools info</a></li>
-<li><a href="#example-gallery-written-in-nim-language">Example gallery written in Nim language</a>
-<ul>
-<li><a href="#plots">Plots</a>
-<ul>
-<li>  <a href="#lineplotsnim">LinePlots.nim</a></li>
-<li>  <a href="#filledlineplotsnim">FilledLinePlots.nim</a></li>
-<li>  <a href="#shadedplotsnim">ShadedPlots.nim</a></li>
-<li>  <a href="#scatterplotsnim">ScatterPlots.nim</a></li>
-<li>  <a href="#realtimeplotsnim">RealTimePlots.nim</a></li>
-<li>  <a href="#stairstepplotsnim">StairstepPlots.nim</a></li>
-<li>  <a href="#bargroupsnim">BarGroups.nim</a></li>
-<li>  <a href="#barplotsnim">BarPlots.nim</a></li>
-<li>  <a href="#barstacksnim">BarStacks.nim</a></li>
-<li>  <a href="#errorbarsnim">ErrorBars.nim</a></li>
-<li>  <a href="#stemplotsnim">StemPlots.nim</a></li>
-<li>  <a href="#infinitelinesnim">InfiniteLines.nim</a></li>
-<li>  <a href="#piechartsnim">PieCharts.nim</a></li>
-<li>  <a href="#heatmapsnim">HeatMaps.nim</a></li>
-<li>  <a href="#histogramnim">Histogram.nim</a></li>
-<li>  <a href="#digitalplotsnim">DigitalPlots.nim</a></li>
-<li>  <a href="#imagesnim">Images.nim</a></li>
-<li>  <a href="#markersandtextnim">MarkersAndText.nim</a></li>
-<li>  <a href="#nanvaluesnim">NaNValues.nim</a></li>
-</ul>
-</li>
-<li><a href="#subplots">Subplots</a>
-<ul>
-<li>  <a href="#tablesnim">Tables.nim</a></li>
-<li>  <a href="#itemsharingnim">ItemSharing.nim</a></li>
-</ul>
-</li>
-<li><a href="#axes">Axes</a>
-<ul>
-<li>  <a href="#logscalenim">LogScale.nim</a></li>
-<li>  <a href="#multipleaxesnim">MultipleAxes.nim</a></li>
-</ul>
-</li>
-<li><a href="#tools">Tools</a>
-<ul>
-<li>  <a href="#offsetandstridenim">OffsetAndStride.nim</a></li>
-<li>  <a href="#dragrectsnim">DragRects.nim</a></li>
-<li>  <a href="#draganddropnim">DragAndDrop.nim</a></li>
-</ul>
-</li>
-<li><a href="#custom">Custom</a>
-<ul>
-<li>  <a href="#customdataandgettersnim">CustomDataAndGetters.nim</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-<!--  END doctoc generated TOC please keep comment here to allow auto update  -->
-<h3>Nim ImPlot binding</h3>
-<hr />
-<p><a href="https://github.com/epezent/implot">ImPlot</a> is an immediate mode, GPU accelerated plotting library for <a href="https://github.com/ocornut/imgui">Dear ImGui</a>.</p>
-<ol>
-<li>This project uses the modified generator that derived from the achievement of <a href="https://github.com/nimgl/imgui">Nimgl/imgui</a> and <a href="https://github.com/daniel-j/nimgl-imgui">nimgl-imgui</a>(forked).</li>
-<li>This project also uses ImGui library (<a href="https://github.com/dinau/nimgl-imgui">nim-imgui (ImGui v1.89.9 latest)</a>) derived from <a href="https://github.com/nimgl/imgui">Nimgl/imgui</a> and <a href="https://github.com/daniel-j/nimgl-imgui">nimgl-imgui</a>(forked).</li>
-<li>Also have used <a href="https://github.com/cimgui/cimgui">CImGui library</a></li>
-</ol>
-<h3>Direct nimble install from Web</h3>
-<hr />
-<pre>  <code class="language-sh">nimble install https://github.com/dinau/nim_implot
-</code></pre>
-<h3>Runing all demo programs</h3>
-<hr />
-<pre>  <code class="language-bash">git clone --recursive https://github.com/dinau/nim_implot
-cd nim_implot
-nimble test
-</code></pre>
-<p>Test source: <a href="examples/demo">examples/demo</a></p>
-<h3>Compiling application</h3>
-<hr />
-<p>It has to be used <strong>cpp</strong> backend at compilation for example,</p>
-<pre>  <code class="language-sh">pwd
-nim_implot
-cd examples/demo
-nim cpp -r ImPlotDemo.nim 
-</code></pre>
-<p><strong>Note</strong>: <strong>C</strong> backend is not supported.</p>
-<h3>Notice: Compilation options</h3>
-<hr />
-<p>If demo programs crash, please try to specify compilation option<br />
-<code>--mm:refc</code> instead of <code>--mm:arc</code> or <code>--mm:orc</code>,<br />
-especially if you use Nim-2.00, try to specify <code>--mm:refc</code>.<br />
-These are TODO at this moment.</p>
-<h3>Generating ImPlot bindings for development</h3>
-<hr />
-<pre>  <code class="language-bash">pwd
-nim_implot
-nimble gen
-</code></pre>
-<p>Genarated file: <a href="src/implot.nim">src/implot.nim</a></p>
-<h3>Development</h3>
-<hr />
-<p>It is currently being developed and tested on</p>
-<ul>
-<li>
-<p>Windows 10</p>
-</li>
-<li>
-<p>(Debian 12 Bookworm)</p>
-<pre>  <code class="language-sh">$ sudo apt install xorg-dev libopengl-dev libgl1-mesa-dev
-</code></pre>
-</li>
-</ul>
-<h3>Tools info</h3>
-<hr />
-<ul>
-<li>Windows10
-<ul>
-<li>Nim Compiler Version 1.6.14</li>
-<li>gcc.exe (Rev2, Built by MSYS2 project) 13.2.0</li>
-</ul>
-</li>
-<li>Debian 12 Bookworm
-<ul>
-<li>Nim Compiler Version 1.6.14</li>
-<li>gcc (Debian 12.2.0-14) 12.2.0</li>
-</ul>
-</li>
-</ul>
-<h3>Example gallery written in Nim language</h3>
-<hr />
-<p><strong>Now all demo (over 50) programs have been implemented in Nim language</strong> (2023/10),<br />
-(Orignal demo program is here <a href="https://github.com/epezent/implot/blob/master/implot_demo.cpp">implot_demo.cpp</a>, (C++))<br />
-below images are part of them.</p>
-<h4>Plots</h4>
-<hr />
-<h5>  <a href="examples/demo/plots/LinePlots.nim">LinePlots.nim</a></h5>
-<p>  <img src="img/LinePlots.png" style="max-width: 100%;" alt="alt" /></p>
-<h5>  <a href="examples/demo/plots/FilledLinePlots.nim">FilledLinePlots.nim</a></h5>
-<p>  <img src="img/FilledLinePlots.png" style="max-width: 100%;" alt="alt" /></p>
-<h5>  <a href="examples/demo/plots/ShadedPlots.nim">ShadedPlots.nim</a></h5>
-<p>  <img src="img/ShadedPlots.png" style="max-width: 100%;" alt="alt" /></p>
-<h5>  <a href="examples/demo/plots/ScatterPlots.nim">ScatterPlots.nim</a></h5>
-<p>  <img src="img/ScatterPlots.png" style="max-width: 100%;" alt="alt" /></p>
-<h5>  <a href="examples/demo/plots/RealTimePlots.nim">RealTimePlots.nim</a></h5>
-<p>  <img src="img/RealTimePlots.png" style="max-width: 100%;" alt="alt" /></p>
-<h5>  <a href="examples/demo/plots/StairstepPlots.nim">StairstepPlots.nim</a></h5>
-<p>  <img src="img/StairstepPlots.png" style="max-width: 100%;" alt="alt" /></p>
-<h5>  <a href="examples/demo/plots/BarGroups.nim">BarGroups.nim</a></h5>
-<p>  <img src="img/BarGroups.png" style="max-width: 100%;" alt="alt" /></p>
-<h5>  <a href="examples/demo/plots/BarPlots.nim">BarPlots.nim</a></h5>
-<p>  <img src="img/BarPlots.png" style="max-width: 100%;" alt="alt" /></p>
-<h5>  <a href="examples/demo/plots/BarStacks.nim">BarStacks.nim</a></h5>
-<p>  <img src="img/BarStacks.png" style="max-width: 100%;" alt="alt" /></p>
-<h5>  <a href="examples/demo/plots/ErrorBars.nim">ErrorBars.nim</a></h5>
-<p>  <img src="img/ErrorBars.png" style="max-width: 100%;" alt="alt" /></p>
-<h5>  <a href="examples/demo/plots/StemPlots.nim">StemPlots.nim</a></h5>
-<p>  <img src="img/StemPlots.png" style="max-width: 100%;" alt="alt" /></p>
-<h5>  <a href="examples/demo/plots/InfiniteLines.nim">InfiniteLines.nim</a></h5>
-<p>  <img src="img/InfiniteLines.png" style="max-width: 100%;" alt="alt" /></p>
-<h5>  <a href="examples/demo/plots/PieCharts.nim">PieCharts.nim</a></h5>
-<p>  <img src="img/PieCharts.png" style="max-width: 100%;" alt="alt" /></p>
-<h5>  <a href="examples/demo/plots/HeatMaps.nim">HeatMaps.nim</a></h5>
-<p>  <img src="img/HeatMaps.png" style="max-width: 100%;" alt="alt" /></p>
-<h5>  <a href="examples/demo/plots/Histogram.nim">Histogram.nim</a></h5>
-<p>  <img src="img/Histogram.png" style="max-width: 100%;" alt="alt" /></p>
-<h5>  <a href="examples/demo/plots/DigitalPlots.nim">DigitalPlots.nim</a></h5>
-<p>  <img src="img/DigitalPlots.png" style="max-width: 100%;" alt="alt" /></p>
-<h5>  <a href="examples/demo/plots/Images.nim">Images.nim</a></h5>
-<p>  <img src="img/Images.png" style="max-width: 100%;" alt="alt" /></p>
-<h5>  <a href="examples/demo/plots/MarkersAndText.nim">MarkersAndText.nim</a></h5>
-<p>  <img src="img/MarkersAndText.png" style="max-width: 100%;" alt="alt" /></p>
-<h5>  <a href="examples/demo/plots/NaNValues.nim">NaNValues.nim</a></h5>
-<p>  <img src="img/NaNValues.png" style="max-width: 100%;" alt="alt" /></p>
-<h4>Subplots</h4>
-<hr />
-<h5>  <a href="examples/demo/subplots/Tables.nim">Tables.nim</a></h5>
-<p>  <img src="img/Tables.png" style="max-width: 100%;" alt="alt" /></p>
-<h5>  <a href="examples/demo/subplots/ItemSharing.nim">ItemSharing.nim</a></h5>
-<p>  <img src="img/ItemSharing.png" style="max-width: 100%;" alt="alt" /></p>
-<h4>Axes</h4>
-<hr />
-<h5>  <a href="examples/demo/axes/LogScale.nim">LogScale.nim</a></h5>
-<p>  <img src="img/LogScale.png" style="max-width: 100%;" alt="alt" /></p>
-<h5>  <a href="examples/demo/axes/MultipleAxes.nim">MultipleAxes.nim</a></h5>
-<p>  <img src="img/MultipleAxes.png" style="max-width: 100%;" alt="alt" /></p>
-<h4>Tools</h4>
-<hr />
-<h5>  <a href="examples/demo/tools/OffsetAndStride.nim">OffsetAndStride.nim</a></h5>
-<p>  <img src="img/OffsetAndStride.png" style="max-width: 100%;" alt="alt" /></p>
-<h5>  <a href="examples/demo/tools/DragRects.nim">DragRects.nim</a></h5>
-<p>  <img src="img/DragRects.png" style="max-width: 100%;" alt="alt" /></p>
-<h5>  <a href="examples/demo/tools/DragAndDrop.nim">DragAndDrop.nim</a></h5>
-<p>  <img src="img/DragAndDrop.png" style="max-width: 100%;" alt="alt" /></p>
-<h4>Custom</h4>
-<hr />
-<h5>  <a href="examples/demo/custom/CustomDataAndGetters.nim">CustomDataAndGetters.nim</a></h5>
-<p>  <img src="img/CustomDataAndGetters.png" style="max-width: 100%;" alt="alt" /></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT License
-                    </p>
-                
-
-                
-                    <p> <a href="https://github.com/dinau/nim_implot">Project website</a> </p>
-                
-
-                
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use implot">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
             </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install implot">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/dinau/nim_implot">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
         </div>
-    </div>
-</div>
-</div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>dinau</dd>
+          <dt>Owner</dt> <dd>dinau</dd>
+          <dt>License</dt> <dd>MIT License</dd>
+          <dt>Last commit</dt> <dd>2026-11-08</dd>
+          <dt>Stars</dt> <dd>27</dd>
+          
+          <dt>Forks</dt> <dd>1</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/dinau/nim_implot/blob/HEAD/implot.nimble">implot.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (3)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.2.10</a></li>
+            
+              <li>https://github.com/nimgl/imgui == 1.93.1</li>
+            
+              <li><a href="/pkg/nimgl.html">nimgl &gt;= 1.3.2</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/dinau/nim_implot/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/dinau/nim_implot/stargazers">27</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/dinau/nim_implot/forks">1</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/dinau/nim_implot/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/dinau/nim_implot/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2023-09-13. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 18</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 30 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 18. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2023: 18</title></rect>
+        
+          <rect x="11" y="72" width="8" height="28"><title>2024: 5</title></rect>
+        
+          <rect x="21" y="94" width="8" height="6"><title>2025: 1</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2023</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2023</dt><dd>18</dd><dt>2024</dt><dd>5</dd><dt>2025</dt><dd>1</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          
+<ul>
+<li><a href="#readme-nim-implot-binding">Nim ImPlot binding</a></li>
+<li><a href="#readme-prerequisites">Prerequisites</a></li>
+<li><a href="#readme-nimble-install">Nimble install</a></li>
+<li><a href="#readme-running-demo-programs">Running demo programs</a></li>
+<li><a href="#readme-compiling-application">Compiling application</a></li>
+<li><a href="#readme-notice-compilation-options">Notice: Compilation options</a></li>
+<li><a href="#readme-generating-implot-bindings-for-development">Generating ImPlot bindings for development</a></li>
+<li><a href="#readme-nim-version">Nim version</a></li>
+<li><a href="#readme-example-gallery-written-in-nim-language">Example gallery written in Nim language</a><ul>
+<li><a href="#readme-plots">Plots</a><ul>
+<li><a href="#readme-lineplotsnim">LinePlots.nim</a></li>
+<li><a href="#readme-filledlineplotsnim">FilledLinePlots.nim</a></li>
+<li><a href="#readme-shadedplotsnim">ShadedPlots.nim</a></li>
+<li><a href="#readme-scatterplotsnim">ScatterPlots.nim</a></li>
+<li><a href="#readme-realtimeplotsnim">RealtimePlots.nim</a></li>
+<li><a href="#readme-stairstepplotsnim">StairstepPlots.nim</a></li>
+<li><a href="#readme-bargroupsnim">BarGroups.nim</a></li>
+<li><a href="#readme-barplotsnim">BarPlots.nim</a></li>
+<li><a href="#readme-barstacksnim">BarStacks.nim</a></li>
+<li><a href="#readme-errorbarsnim">ErrorBars.nim</a></li>
+<li><a href="#readme-stemplotsnim">StemPlots.nim</a></li>
+<li><a href="#readme-infinitelinesnim">InfiniteLines.nim</a></li>
+<li><a href="#readme-piechartsnim">PieCharts.nim</a></li>
+<li><a href="#readme-heatmapsnim">HeatMaps.nim</a></li>
+<li><a href="#readme-histogramnim">Histogram.nim</a></li>
+<li><a href="#readme-digitalplotsnim">DigitalPlots.nim</a></li>
+<li><a href="#readme-imagesnim">Images.nim</a></li>
+<li><a href="#readme-markersandtextnim">MarkersAndText.nim</a></li>
+<li><a href="#readme-nanvaluesnim">NaNValues.nim</a></li>
+<li><a href="#readme-perindexcolorsnim">PerIndexColors.nim</a></li>
+</ul>
+</li>
+<li><a href="#readme-subplots">Subplots</a><ul>
+<li><a href="#readme-tablesnim">Tables.nim</a></li>
+<li><a href="#readme-itemsharingnim">ItemSharing.nim</a></li>
+</ul>
+</li>
+<li><a href="#readme-axes">Axes</a><ul>
+<li><a href="#readme-logscalenim">LogScale.nim</a></li>
+<li><a href="#readme-multipleaxesnim">MultipleAxes.nim</a></li>
+</ul>
+</li>
+<li><a href="#readme-tools">Tools</a><ul>
+<li><a href="#readme-offsetandstridenim">OffsetAndStride.nim</a></li>
+<li><a href="#readme-dragrectsnim">DragRects.nim</a></li>
+<li><a href="#readme-draganddropnim">DragAndDrop.nim</a></li>
+</ul>
+</li>
+<li><a href="#readme-custom">Custom</a><ul>
+<li><a href="#readme-customdataandgettersnim">CustomDataAndGetters.nim</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="#readme-other-imgui--cimgui-project">Other ImGui / CImGui project</a></li>
+<li><a href="#readme-sdl-game-tutorial-platfromer">SDL game tutorial Platfromer</a></li>
+</ul>
+<h3 id="readme-nim-implot-binding">Nim ImPlot binding</h3>
+<hr />
+<p>Updated ImPlot / CImPlot (2026/11/08).</p>
+<p><a href="https://github.com/epezent/implot">ImPlot </a> is an immediate mode, GPU accelerated plotting library for <a href="https://github.com/ocornut/imgui">Dear ImGui</a>.</p>
+<p>This project uses the modified generator that derived from the achievement of <a href="https://github.com/nimgl/imgui">Nimgl/imgui</a>.</p>
+<h3 id="readme-prerequisites">Prerequisites</h3>
+<hr />
+<ul>
+<li><p>Windows11 or later<br />MSys2/MinGW basic commands (make, rm, cp, strip ...)</p>
+<pre><code>pacman <span class="hljs-attr">-S</span> make mingw-w64-ucrt-x86_64-{gcc,glfw}</code></pre>
+</li>
+<li><p>Linux Debian13 Trixie (and Ubuntu families)</p>
+<pre><code><span class="hljs-built_in">sudo</span> apt install make git gcc g++  
+<span class="hljs-built_in">sudo</span> apt install lib{opengl-dev,gl1-mesa-dev,glfw3-dev,xcursor-dev,xinerama-dev,xi-dev} </code></pre>
+<ul>
+<li><p>Install nim (If you'd like to install Nim compiler)</p>
+<pre><code>curl https://nim-lang.org/choosenim/init.sh <span class="hljs-attr">-sSf</span> | sh</code></pre>
+<p>You must now ensure that the Nimble bin dir is in your PATH.<br />Place the following line in the ~/.profile or ~/.bashrc file.<br /><code>export PATH=/home/username/.nimble/bin:$PATH</code></p>
+</li>
+</ul>
+</li>
+</ul>
+<h3 id="readme-nimble-install">Nimble install</h3>
+<hr />
+<pre><code>nimble uninstall implot   <span class="hljs-comment"># Remove old version if exists</span>
+nimble install implot</code></pre>
+<h3 id="readme-running-demo-programs">Running demo programs</h3>
+<hr />
+<pre><code>git <span class="hljs-built_in">clone</span> https://github.com/dinau/nim_implot
+<span class="hljs-built_in">cd</span> nim_implot
+make run</code></pre>
+<p>Demo source: <a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo">examples/demo</a></p>
+<h3 id="readme-compiling-application">Compiling application</h3>
+<hr />
+<p>The <strong>cpp</strong> backend is required. From the repository root, build and run the demo with:</p>
+<pre><code>make run</code></pre>
+<p>To compile and run it directly:</p>
+<pre><code><span class="hljs-built_in">cd</span> examples/demo
+nim cpp <span class="hljs-attr">-r</span> ImPlotDemo.nim</code></pre>
+<p><strong>Note</strong>: <strong>C</strong> backend is not supported.</p>
+<h3 id="readme-notice-compilation-options">Notice: Compilation options</h3>
+<hr />
+<p>If demo programs crash, please try to specify compilation option<br /><code>--mm:refc</code> instead of <code>--mm:arc</code> or <code>--mm:orc</code>,<br />especially if you use Nim-2.00, try to specify <code>--mm:refc</code>.<br />These are TODO at this moment.</p>
+<h3 id="readme-generating-implot-bindings-for-development">Generating ImPlot bindings for development</h3>
+<hr />
+<pre><code>nimble gen</code></pre>
+<p>This command generates <a href="https://github.com/dinau/nim_implot/blob/HEAD/src/implot.nim">src/implot.nim</a> from the JSON files in <code>src/implot/private/cimplot/generator/output</code>.</p>
+<p>Any existing changes to <code>src/implot.nim</code> will be overwritten.</p>
+<h3 id="readme-nim-version">Nim version</h3>
+<hr />
+<p>The package requires Nim 2.2.8 or later. The current development environment uses Nim 2.2.14.</p>
+<h3 id="readme-example-gallery-written-in-nim-language">Example gallery written in Nim language</h3>
+<hr />
+<p>The demo application includes more than 50 examples. Selected examples are shown below.
+The original C++ demo is <a href="https://github.com/epezent/implot/blob/master/implot_demo.cpp">implot_demo.cpp</a>.</p>
+<h4 id="readme-plots">Plots</h4>
+<hr />
+<h5 id="readme-lineplotsnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/plots/LinePlots.nim">LinePlots.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/LinePlots.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-filledlineplotsnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/plots/FilledLinePlots.nim">FilledLinePlots.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/FilledLinePlots.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-shadedplotsnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/plots/ShadedPlots.nim">ShadedPlots.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/ShadedPlots.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-scatterplotsnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/plots/ScatterPlots.nim">ScatterPlots.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/ScatterPlots.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-realtimeplotsnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/plots/RealtimePlots.nim">RealtimePlots.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/RealTimePlots.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-stairstepplotsnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/plots/StairstepPlots.nim">StairstepPlots.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/StairstepPlots.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-bargroupsnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/plots/BarGroups.nim">BarGroups.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/BarGroups.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-barplotsnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/plots/BarPlots.nim">BarPlots.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/BarPlots.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-barstacksnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/plots/BarStacks.nim">BarStacks.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/BarStacks.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-errorbarsnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/plots/ErrorBars.nim">ErrorBars.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/ErrorBars.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-stemplotsnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/plots/StemPlots.nim">StemPlots.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/StemPlots.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-infinitelinesnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/plots/InfiniteLines.nim">InfiniteLines.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/InfiniteLines.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-piechartsnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/plots/PieCharts.nim">PieCharts.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/PieCharts.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-heatmapsnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/plots/HeatMaps.nim">HeatMaps.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/HeatMaps.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-histogramnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/plots/Histogram.nim">Histogram.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/Histogram.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-digitalplotsnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/plots/DigitalPlots.nim">DigitalPlots.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/DigitalPlots.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-imagesnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/plots/Images.nim">Images.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/Images.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-markersandtextnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/plots/MarkersAndText.nim">MarkersAndText.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/MarkersAndText.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-nanvaluesnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/plots/NaNValues.nim">NaNValues.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/NaNValues.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-perindexcolorsnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/plots/PerIndexColors.nim">PerIndexColors.nim</a></h5>
+<h4 id="readme-subplots">Subplots</h4>
+<hr />
+<h5 id="readme-tablesnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/subplots/Tables.nim">Tables.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/Tables.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-itemsharingnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/subplots/ItemSharing.nim">ItemSharing.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/ItemSharing.png" alt="alt" loading="lazy" />  </p>
+<h4 id="readme-axes">Axes</h4>
+<hr />
+<h5 id="readme-logscalenim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/axes/LogScale.nim">LogScale.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/LogScale.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-multipleaxesnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/axes/MultipleAxes.nim">MultipleAxes.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/MultipleAxes.png" alt="alt" loading="lazy" />  </p>
+<h4 id="readme-tools">Tools</h4>
+<hr />
+<h5 id="readme-offsetandstridenim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/tools/OffsetAndStride.nim">OffsetAndStride.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/OffsetAndStride.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-dragrectsnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/tools/DragRects.nim">DragRects.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/DragRects.png" alt="alt" loading="lazy" />  </p>
+<h5 id="readme-draganddropnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/tools/DragAndDrop.nim">DragAndDrop.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/DragAndDrop.png" alt="alt" loading="lazy" />  </p>
+<h4 id="readme-custom">Custom</h4>
+<hr />
+<h5 id="readme-customdataandgettersnim"><a href="https://github.com/dinau/nim_implot/blob/HEAD/examples/demo/custom/CustomDataAndGetters.nim">CustomDataAndGetters.nim</a></h5>
+<p><img src="https://raw.githubusercontent.com/dinau/nim_implot/HEAD/img/CustomDataAndGetters.png" alt="alt" loading="lazy" />  </p>
+<h3 id="readme-other-imgui--cimgui-project">Other ImGui / CImGui project</h3>
+<hr />
+<table>
+<thead>
+<tr>
+<th align="right">Language</th>
+<th align="center"></th>
+<th align="center">Project</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right"><strong>Lua</strong></td>
+<td align="center">Script</td>
+<td align="center"><a href="https://github.com/dinau/luajitImGui">LuaJITImGui</a></td>
+</tr>
+<tr>
+<td align="right"><strong>NeLua</strong></td>
+<td align="center">Compiler</td>
+<td align="center"><a href="https://github.com/dinau/neluaImGui">NeLuaImGui</a>, <a href="https://github.com/dinau/neluaImGui2">NeLuaImGui2</a></td>
+</tr>
+<tr>
+<td align="right"><strong>Nim</strong></td>
+<td align="center">Compiler</td>
+<td align="center"><a href="https://github.com/dinau/imguin">ImGuin</a>, <a href="https://github.com/dinau/nimgl_test">Nimgl_test</a>, <a href="https://github.com/dinau/nim_implot">Nim_implot</a></td>
+</tr>
+<tr>
+<td align="right"><strong>Python</strong></td>
+<td align="center">Script</td>
+<td align="center"><a href="https://github.com/dinau/DearPyGui32/tree/win32">DearPyGui for 32bit WindowsOS Binary</a></td>
+</tr>
+<tr>
+<td align="right"><strong>Ruby</strong></td>
+<td align="center">Script</td>
+<td align="center"><a href="https://github.com/dinau/igruby_examples">igRuby_Examples</a></td>
+</tr>
+<tr>
+<td align="right"><strong>Zig</strong>, C lang.</td>
+<td align="center">Compiler</td>
+<td align="center"><a href="https://github.com/dinau/dear_bindings_build">Dear_Bindings_Build</a></td>
+</tr>
+<tr>
+<td align="right"><strong>Zig</strong></td>
+<td align="center">Compiler</td>
+<td align="center"><a href="https://github.com/dinau/imguinz">ImGuinZ</a></td>
+</tr>
+</tbody></table>
+<h3 id="readme-sdl-game-tutorial-platfromer">SDL game tutorial Platfromer</h3>
+<hr />
+<p><img src="https://github.com/dinau/nelua-platformer/raw/main/img/platformer-nelua-sdl2.gif" alt="ald" loading="lazy" /></p>
+<table>
+<thead>
+<tr>
+<th align="right">Language</th>
+<th align="center"></th>
+<th align="center">SDL</th>
+<th align="center">Project</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right"><strong>LuaJIT</strong></td>
+<td align="center">Script</td>
+<td align="center">SDL2</td>
+<td align="center"><a href="https://github.com/dinau/luajit-platformer">LuaJIT-Platformer</a></td>
+</tr>
+<tr>
+<td align="right"><strong>Nelua</strong></td>
+<td align="center">Compiler</td>
+<td align="center">SDL2</td>
+<td align="center"><a href="https://github.com/dinau/nelua-platformer">NeLua-Platformer</a></td>
+</tr>
+<tr>
+<td align="right"><strong>Nim</strong></td>
+<td align="center">Compiler</td>
+<td align="center">SDL3 / SDL2</td>
+<td align="center"><a href="https://github.com/def-/nim-platformer">Nim-Platformer-sdl2</a>/ <a href="https://github.com/dinau/sdl3_nim/tree/main/examples/platformer">Nim-Platformer-sdl3</a></td>
+</tr>
+<tr>
+<td align="right"><strong>Ruby</strong></td>
+<td align="center">Script</td>
+<td align="center">SDL3</td>
+<td align="center"><a href="https://github.com/dinau/ruby-platformer">Ruby-Platformer</a></td>
+</tr>
+<tr>
+<td align="right"><strong>Zig</strong></td>
+<td align="center">Compiler</td>
+<td align="center">SDL3 / SDL2</td>
+<td align="center"><a href="https://github.com/dinau/zig-platformer">Zig-Platformer</a></td>
+</tr>
+</tbody></table>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

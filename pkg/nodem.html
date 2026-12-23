@@ -1,183 +1,376 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>nodem · Nim Package Directory</title>
+  <meta name="description" content="Call remote Nim functions as if it&#39;s local">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/nodem.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="nodem · Nim Package Directory">
+  <meta property="og:description" content="Call remote Nim functions as if it&#39;s local">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/nodem.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nodem.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="nodem · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="nodem · Nim Package Directory">
+  <meta name="twitter:description" content="Call remote Nim functions as if it&#39;s local">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nodem.jpg">
+  <meta name="twitter:image:alt" content="nodem · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">nodem</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">net</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">network</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">rpc</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">messaging</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">distributed</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">tcp</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">http</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Call remote Nim functions as if it's local</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install nodem" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nodem"
+           data-pagefind-sort="catalog:1916" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">nodem</h1>
+      <span class="version">1.4.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Call remote Nim functions as if it&#39;s local</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=net">net</a>
+      
+        <a class="tag" href="/?tag=network">network</a>
+      
+        <a class="tag" href="/?tag=rpc">rpc</a>
+      
+        <a class="tag" href="/?tag=messaging">messaging</a>
+      
+        <a class="tag" href="/?tag=distributed">distributed</a>
+      
+        <a class="tag" href="/?tag=tcp">tcp</a>
+      
+        <a class="tag" href="/?tag=http">http</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <p class="no-readme"><i>The package README is not present or from an unsupported forge.</i></p>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
-
-                
-                    <p> <a href="https://github.com/al6x/nim/tree/main/nodem">Project website</a> </p>
-                
-
-                
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use nodem">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
             </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install nodem">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/al6x/nim">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          <a href="https://github.com/al6x/nim/tree/main/nodem">Website <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
         </div>
-    </div>
-</div>
-</div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Alex Craft https://github.com/al6x</dd>
+          <dt>Owner</dt> <dd>al6x</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2023-07-11</dd>
+          <dt>Stars</dt> <dd>63</dd>
+          
+          <dt>Forks</dt> <dd>6</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/al6x/nim/blob/HEAD/nodem/nodem.nimble">nodem.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.4.2</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/al6x/nim/blob/HEAD/nodem/readme.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/al6x/nim/stargazers">63</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/al6x/nim/forks">6</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/al6x/nim/issues">1</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/al6x/nim/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2020-12-20. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 31</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 40 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 31. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2021: 31</title></rect>
+        
+          <rect x="11" y="81" width="8" height="19"><title>2022: 6</title></rect>
+        
+          <rect x="21" y="6" width="8" height="94"><title>2023: 29</title></rect>
+        
+          <rect x="31" y="84" width="8" height="16"><title>2024: 5</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2021</span><span>2024</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2021</dt><dd>31</dd><dt>2022</dt><dd>6</dd><dt>2023</dt><dd>29</dd><dt>2024</dt><dd>5</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-call-remote-function-as-local">Call remote function as local</h1>
+<p>Video Demo <a href="https://youtu.be/FktqYymIeoo">RPC in 10 and REST API in 5 lines of Nim, 3min</a></p>
+<pre><code>nimble install nodem
+</code></pre>
+<p>Made by <a href="http://al6x.com/">al6x</a>, I do Statstics, Visualization, Finance</p>
+<h1 id="readme-rpc-in-10-lines-of-nim">RPC in 10 lines of Nim</h1>
+<p>Exporting some functions as available over network:</p>
+<pre><code><span class="hljs-keyword">import</span> nodem
+
+<span class="hljs-keyword">proc</span> plus(_: <span class="hljs-type">Node</span>, a, b: <span class="hljs-type">float</span>): <span class="hljs-type">float</span> <span class="hljs-meta">{.nexport.}</span> = a + b
+
+<span class="hljs-string">node"server"</span>.run_forever</code></pre>
+<p>And calling it from another process:</p>
+<pre><code><span class="hljs-keyword">import</span> nodem
+
+<span class="hljs-keyword">proc</span> plus*(node: <span class="hljs-type">Node</span>, a: <span class="hljs-type">float</span>, b: <span class="hljs-type">float</span>): <span class="hljs-type">float</span> <span class="hljs-meta">{.nimport.}</span> = <span class="hljs-keyword">discard</span>
+
+echo <span class="hljs-string">node"server"</span>.plus(<span class="hljs-number">3</span>, <span class="hljs-number">2</span>)
+<span class="hljs-comment"># =&gt; 5</span></code></pre>
+<p>Connect/disconnect/reconnect handled automatically. Also, the client functions could be auto-generated,
+making the client code even shorter. See <code>examples/rpc_in_10_lines</code>.</p>
+<h1 id="readme-rest-api-in-5-lines-of-nim">REST API in 5 lines of Nim</h1>
+<pre><code><span class="hljs-keyword">import</span> nodem, nodem/httpm
+
+<span class="hljs-keyword">proc</span> plus(_: <span class="hljs-type">Node</span>, a, b: <span class="hljs-type">float</span>): <span class="hljs-type">float</span> <span class="hljs-meta">{.nexport.}</span> = a + b
+
+run_rest_forever(<span class="hljs-string">"http://localhost:8000"</span>, <span class="hljs-literal">true</span>)
+
+<span class="hljs-comment"># curl http://localhost:8000/plus/1?b=2</span>
+<span class="hljs-comment">#</span>
+<span class="hljs-comment"># =&gt; {"is_error":false,"result":3.0}</span>
+<span class="hljs-comment">#</span>
+<span class="hljs-comment"># - Arguments auto casted to correct types.</span>
+<span class="hljs-comment"># - Both positional and named arguments supported.</span></code></pre>
+<p>See <code>examples/web_server_in_5_lines</code>. Note, [todo] the HTTP Client API could be auto-generated in TypeScript.</p>
+<h1 id="readme-math-example">Math example</h1>
+<p>Exporting some functions as available over network:</p>
+<pre><code><span class="hljs-keyword">import</span> nodem, nodem/generatem
+
+<span class="hljs-keyword">proc</span> pi(_: <span class="hljs-type">Node</span>): <span class="hljs-type">float</span> <span class="hljs-meta">{.nexport.}</span> = <span class="hljs-number">3</span>.<span class="hljs-number">14</span>
+
+<span class="hljs-keyword">proc</span> multiply(_: <span class="hljs-type">Node</span>, a, b: <span class="hljs-type">float</span>): <span class="hljs-type">float</span> <span class="hljs-meta">{.nexport.}</span> = a * b
+<span class="hljs-keyword">proc</span> multiply(_: <span class="hljs-type">Node</span>, a, b: <span class="hljs-type">string</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.nexport.}</span> = a &amp; b <span class="hljs-comment"># Multi dispatch supported</span>
+
+<span class="hljs-keyword">proc</span> plus(_: <span class="hljs-type">Node</span>, x, y: <span class="hljs-type">float</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">float</span>] <span class="hljs-meta">{.async, nexport.}</span> = <span class="hljs-keyword">return</span> x + y <span class="hljs-comment"># Async supported</span>
+
+<span class="hljs-keyword">if</span> is_main_module:
+  <span class="hljs-keyword">let</span> math = <span class="hljs-string">node"math"</span>
+  <span class="hljs-comment"># math.define "http://localhost:8000" # Optional, will be auto-set</span>
+
+  generate_nimports <span class="hljs-string">"./nodem/examples/math/mathi.nim"</span> <span class="hljs-comment"># Optional</span>
+
+  spawn_async math.run
+  spawn_async run_rest(<span class="hljs-string">"http://localhost:8000/math"</span>, <span class="hljs-literal">true</span>) <span class="hljs-comment"># Optional, for HTTP</span>
+
+  echo <span class="hljs-string">"math node started"</span>
+  run_forever()</code></pre>
+<p>And calling it from another process:</p>
+<pre><code><span class="hljs-keyword">include</span> ./mathi
+
+<span class="hljs-keyword">let</span> math = <span class="hljs-string">node"math"</span>
+
+echo math.multiply(math.pi(), <span class="hljs-number">2</span>)
+<span class="hljs-comment"># =&gt; 6.28</span>
+
+echo math.multiply(<span class="hljs-string">"A"</span>, <span class="hljs-string">"x"</span>)
+<span class="hljs-comment"># =&gt; Ax</span>
+
+echo wait_for math.plus(<span class="hljs-number">1</span>, <span class="hljs-number">2</span>)
+<span class="hljs-comment"># =&gt; 3</span>
+
+<span class="hljs-comment"># math.define "tcp://localhost:4000" # optional, will be auto-set</span></code></pre>
+<p>Or calling via HTTP, [todo] with auto-generated TypeScript/LangXXX client functions</p>
+<pre><code>curl http://localhost:8000/math/plus/1?y=2
+<span class="hljs-built_in">echo</span>
+
+<span class="hljs-comment"># =&gt; {"is_error":false,"result":3}</span>
+<span class="hljs-comment">#</span>
+<span class="hljs-comment"># - Arguments auto casted to correct types.</span>
+<span class="hljs-comment"># - Both positional and named arguments supported.</span>
+
+curl http://localhost:8000/math/plus/1/a
+<span class="hljs-built_in">echo</span>
+
+<span class="hljs-comment"># = {"is_error":true,"message":"invalid float: a"}</span>
+
+<span class="hljs-comment"># Also available as POST with JSON</span>
+
+curl \
+<span class="hljs-attr">--request</span> POST \
+<span class="hljs-attr">--data</span> <span class="hljs-string">'{"x": 1, "y": 2}'</span> \
+http://localhost:8000/math/plus
+<span class="hljs-built_in">echo</span>
+
+<span class="hljs-comment"># =&gt; {"is_error":false,"result":3.0}</span></code></pre>
+<p>see <code>examples/math</code>.</p>
+<h1 id="readme-redis-in-100-lines">Redis in 100 lines</h1>
+<p>See <code>examples/redis</code></p>
+<h1 id="readme-async-example">Async example</h1>
+<p>[TODO] outdated, needs to be updated.</p>
+<p>For nodes working as both client and server simultaneously with nested, circular calls check <code>examples/greeting</code>.</p>
+<p>While async is faster, and in some cases very much faster, in many cases it's not give much speed improvements
+and only adds more complexity. If in doubt, it's better to avoid it, and use it only for special cases,
+when you know that it's really needed.</p>
+<h1 id="readme-messaging-example">Messaging example</h1>
+<p>The underlying network transport provided by <code>nodem/netm</code>, tiny Erlang-like networking messaging. It could be
+useful when RPC is not needed and sending just messages is enough, there's example at the end of the file.</p>
+<h1 id="readme-features">Features</h1>
+<ul>
+<li><strong>Call remote function as local</strong>, with multi-dispatch, exceptions, async support.</li>
+<li>There's <strong>no server or client</strong>, every node is both server and client. No RPC, just nexport/nimport.</li>
+<li><strong>Use names</strong> like <code>red_node</code> or <code>math</code>, avoid explicit URLs <code>tcp://localhost:6000</code>, like IoC.</li>
+<li><strong>No connections</strong>, managed automatically, connect, re-connect, disconnected if not used.</li>
+<li>Is <strong>fast</strong> as async-IO used.</li>
+<li>Is <strong>fast for sync functions too</strong>, as they also use async-IO underneath, see note below.</li>
+<li><strong>Clean error messages</strong>, without huge async stack traces.</li>
+<li>REST API and Browser support, function could be called via REST API, [todo] with auto-generated TypeScript API.</li>
+<li>With async calls possible <strong>simultaneous, nested, circular calls</strong> like <code>a -&gt; b -&gt; a</code>.</li>
+<li>REST API for React.JS / Karax, no need to define REST API and routes explicitly.</li>
+</ul>
+<p>Nexported functions both sync and async always use async-IO and never block the network. This makes it
+possible to build fast in-memory servers like Redis, having both simple sync functions with clean error
+messages and fast IO.</p>
+<p>Nimported functions use async IO only if they are async.</p>
+<p>Design inspired by <strong>Erlang Actors</strong>.</p>
+<p><strong>HTTP Features:</strong></p>
+<ul>
+<li><strong>Auto-routing</strong> <code>/fn/a/b</code> -&gt; <code>fn(a, b)</code>, no need for router.</li>
+<li>Both <strong>positional and named arguments</strong> supported <code>/fn/a/b</code>, or <code>/fn?a=a&amp;b=b</code> or <code>/fn/a?b=b</code>.</li>
+<li><strong>Auto-parsing</strong> from <code>querystring</code> stirng into correct argument types.</li>
+<li>By default only POST allowed, GET needs to be explicitly enabled, for security reasons.</li>
+<li>Is <strong>fast</strong>, as async HTTP server is used.</li>
+</ul>
+<p><strong>Other features:</strong></p>
+<ul>
+<li>Match Client and Server Functions via functions declaration file.</li>
+<li>Generate Nim Client from Nim Server.</li>
+<li>Generate Nim Client Function for Java/Node/Elixir REST API with <code>nimport</code>.</li>
+<li>[todo] Generate TypeScript/Java/Node/Elixir Client functions from Nim Server.</li>
+<li>Auto-versioning, signature of remote functions validated to match the local function, via <code>full_name</code>.</li>
+<li>Idempotent timeouts, waiting for node to get running.</li>
+</ul>
+<h1 id="readme-performance">Performance</h1>
+<p>The main use case is tens or hundreds of nodes in local network exchanging lots of small messages.</p>
+<p>Current limitations and possible areas for improvements:</p>
+<ul>
+<li>Messages passed by copying, could be improved with move semantics.</li>
+<li>std/json used for serialisation, faster serialization could be used.</li>
+<li>Two TCP sockets used for communication, it's possible to use only one, but it would complicate the
+implementation, and it shouldn't matter, as there are only couple of hundreds of nodes not thousands.</li>
+</ul>
+<h1 id="readme-todo">TODO</h1>
+<ul>
+<li>[low] Reuse client connections</li>
+<li>[low] Generate TypeScript client API from Nim nexport functions.</li>
+<li>[low] Add support for defaults.</li>
+<li>[low] Manager to start/restart</li>
+<li>[low] Make server more robust against too many files opened.</li>
+</ul>
+<h1 id="readme-notes">Notes</h1>
+<ul>
+<li>Serialization <a href="https://github.com/treeform/jsony">https://github.com/treeform/jsony</a> <a href="https://github.com/disruptek/frosty">https://github.com/disruptek/frosty</a>
+<a href="https://github.com/treeform/flatty">https://github.com/treeform/flatty</a></li>
+</ul>
+<h1 id="readme-license">License</h1>
+<p>MIT</p>
+<p>Please keep "Initial version made by <a href="http://al6x.com/">http://al6x.com</a>" line in readme if you fork it.</p>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

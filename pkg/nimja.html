@@ -1,149 +1,280 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>nimja · Nim Package Directory</title>
+  <meta name="description" content="typed and compiled template engine inspired by jinja2, twig and onionhammer/nim-templates for Nim">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/nimja.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="nimja · Nim Package Directory">
+  <meta property="og:description" content="typed and compiled template engine inspired by jinja2, twig and onionhammer/nim-templates for Nim">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/nimja.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nimja.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="nimja · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="nimja · Nim Package Directory">
+  <meta name="twitter:description" content="typed and compiled template engine inspired by jinja2, twig and onionhammer/nim-templates for Nim">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nimja.jpg">
+  <meta name="twitter:image:alt" content="nimja · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">nimja</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">template</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">web</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">compiled</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">typed</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">jinja2</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">twig</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">typed and compiled template engine inspired by jinja2, twig and onionhammer/nim-templates for Nim</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install nimja" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nimja"
+           data-pagefind-sort="catalog:1719" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">nimja</h1>
+      <span class="version">0.11.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>typed and compiled template engine inspired by jinja2, twig and onionhammer/nim-templates for Nim</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=template">template</a>
+      
+        <a class="tag" href="/?tag=web">web</a>
+      
+        <a class="tag" href="/?tag=compiled">compiled</a>
+      
+        <a class="tag" href="/?tag=typed">typed</a>
+      
+        <a class="tag" href="/?tag=jinja2">jinja2</a>
+      
+        <a class="tag" href="/?tag=twig">twig</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Nimja Template Engine</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use nimja">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install nimja">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/enthus1ast/nimja">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>David Krause</dd>
+          <dt>Owner</dt> <dd>enthus1ast</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-11-04</dd>
+          <dt>Stars</dt> <dd>224</dd>
+          
+          <dt>Forks</dt> <dd>15</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/enthus1ast/nimja/blob/HEAD/nimja.nimble">nimja.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.4.8</a></li>
+            
+              <li><a href="/pkg/nimsimd.html">nimsimd &gt;= 1.2.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (6)</summary>
+          <ul><li><a href="/pkg/jobscheduler.html">jobscheduler</a></li><li><a href="/pkg/snorlogue.html">snorlogue</a></li><li><a href="/pkg/happyx.html">happyx</a></li><li><a href="/pkg/nimppt.html">nimppt</a></li><li><a href="/pkg/note.html">note</a></li><li><a href="/pkg/formatja.html">formatja</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/enthus1ast/nimja/blob/HEAD/readme.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/enthus1ast/nimja/stargazers">224</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/enthus1ast/nimja/forks">15</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/enthus1ast/nimja/issues">5</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/enthus1ast/nimja/pulls">1</a></dd></div>
+  </dl>
+  <p>Repository created 2021-08-08. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 67</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 50 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 67. Values below.">
+        
+          <rect x="1" y="21" width="8" height="79"><title>2021: 53</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2022: 67</title></rect>
+        
+          <rect x="21" y="46" width="8" height="54"><title>2023: 36</title></rect>
+        
+          <rect x="31" y="57" width="8" height="43"><title>2024: 29</title></rect>
+        
+          <rect x="41" y="73" width="8" height="27"><title>2025: 18</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2021</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2021</dt><dd>53</dd><dt>2022</dt><dd>67</dd><dt>2023</dt><dd>36</dd><dt>2024</dt><dd>29</dd><dt>2025</dt><dd>18</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-nimja-template-engine">Nimja Template Engine</h1>
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/13794470/133277541-01de699e-9699-4d8f-b65c-595bc309a1ee.png" style="max-width: 100%;" />
-</p>
-<p>typed and compiled template engine inspired by <a href="https://jinja.palletsprojects.com/">jinja2</a>, <a href="https://twig.symfony.com/">twig</a> and <a href="https://github.com/onionhammer/nim-templates">onionhammer/nim-templates</a> for Nim.</p>
-<h1>FEATURES</h1>
-<p>  <a href="https://github.com/enthus1ast/nimja/actions/workflows/test.yml">    <img src="https://github.com/enthus1ast/nimja/actions/workflows/test.yml/badge.svg" style="max-width: 100%;" alt="test" />  </a></p>
+  <img src="https://user-images.githubusercontent.com/13794470/133277541-01de699e-9699-4d8f-b65c-595bc309a1ee.png" loading="lazy" />
+</p><p>typed and compiled template engine inspired by <a href="https://jinja.palletsprojects.com/">jinja2</a>, <a href="https://twig.symfony.com/">twig</a> and <a href="https://github.com/onionhammer/nim-templates">onionhammer/nim-templates</a> for Nim.</p>
+<p><a href="https://donate.stripe.com/8wMdUqd7ieGdfYIbII">Support Nimja / Buy me a coffie 💌</a></p>
+<h1 id="readme-features">FEATURES</h1>
+<p><a href="https://github.com/enthus1ast/nimja/actions/workflows/test.yml"><img src="https://github.com/enthus1ast/nimja/actions/workflows/test.yml/badge.svg" alt="test" loading="lazy" /></a></p>
 <ul>
-<li>compiled</li>
-<li>statically typed</li>
-<li>extends (a master template)</li>
-<li>control structures (if elif else / case / for / while)</li>
-<li>import other templates</li>
-<li>most nim code is valid in the templates</li>
-<li>very fast:</li>
+<li><p>compiled</p>
+</li>
+<li><p>statically typed</p>
+</li>
+<li><p>extends (a master template)</p>
+</li>
+<li><p>control structures (if elif else / case / for / while)</p>
+</li>
+<li><p>import other templates</p>
+</li>
+<li><p>most nim code is valid in the templates
+DOCUMENTATION
+=============</p>
+</li>
+<li><p>this readme</p>
+</li>
+<li><p><a href="https://enthus1ast.github.io/nimja/nimja.html">generated nim docs</a></p>
+</li>
+<li><p><a href="https://blog.code0.xyz/posts/nimja/">my blogpost about Nimja</a></p>
+</li>
 </ul>
-<pre>  <code># https://github.com/enthus1ast/dekao/blob/master/bench.nim
-# nim c --gc:arc -d:release -d:danger -d:lto --opt:speed -r bench.nim
-name ................. min time  avg time  std dv   runs
-dekao ................ 0.105 ms  0.117 ms  ±0.013  x1000
-karax ................ 0.126 ms  0.132 ms  ±0.008  x1000
-htmlgen .............. 0.021 ms  0.023 ms  ±0.004  x1000
-nimja ................ 0.016 ms  0.017 ms  ±0.001  x1000 &lt;--
-nimja iterator ....... 0.008 ms  0.009 ms  ±0.001  x1000 &lt;--
-scf .................. 0.023 ms  0.024 ms  ±0.003  x1000
-nim-mustache ......... 0.745 ms  0.790 ms  ±0.056  x1000
-</code></pre>
-<h1>DOCUMENTATION</h1>
+<h1 id="readme-motivating-example">MOTIVATING EXAMPLE</h1>
 <ul>
-<li>this readme</li>
-<li>  <a href="https://enthus1ast.github.io/nimja/nimja.html">generated nim docs</a></li>
-<li>  <a href="https://blog.code0.xyz/posts/nimja/">my blogpost about Nimja</a></li>
-</ul>
-<h1>MOTIVATING EXAMPLE</h1>
-<ul>
-<li>  <a href="https://github.com/enthus1ast/nimja/tree/master/examples/fromReadme">this example is in the example folder</a></li>
-<li>  <a href="https://github.com/enthus1ast/nimja/tree/master/examples/prologue">and a more complete prologue and jester example</a></li>
-<li>  <a href="https://github.com/enthus1ast/nimja/tree/master/examples/dynlib">an example howto load templates from a shared library (dll, so)</a></li>
+<li><a href="https://github.com/enthus1ast/nimja/tree/master/examples/fromReadme">this example is in the example folder</a></li>
+<li><a href="https://github.com/enthus1ast/nimja/tree/master/examples/prologue">and a more complete prologue example</a></li>
+<li><a href="https://github.com/enthus1ast/nimja/tree/master/examples/dynlib">an example howto load templates from a shared library (dll, so)</a></li>
 </ul>
 <p>server.nim</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">asynchttpserver</span>, <span class="ide">asyncdispatch</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nimja</span><span class="op">/</span><span class="ide">parser</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">os</span>, <span class="ide">random</span> <span class="com"># os and random are later used in the templates, so imported here</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">  <span class="ide">User</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">name</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">    <span class="ide">lastname</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">    <span class="ide">age</span>: <span class="ide">int</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">renderIndex</span>(<span class="ide">title</span>: <span class="ide">string</span>, <span class="ide">users</span>: <span class="ide">seq</span>[<span class="ide">User</span>]): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="com">## the `index.nimja` template is transformed to nim code.</span></div></div><div class="line"><div class="line-content">  <span class="com">## so it can access all variables like `title` and `users`</span></div></div><div class="line"><div class="line-content">  <span class="com">## the return variable could be `string` or `Rope` or</span></div></div><div class="line"><div class="line-content">  <span class="com">## anything which has a `&amp;=`(obj: YourObj, str: string) proc.</span></div></div><div class="line"><div class="line-content">  <span class="ide">compileTemplateFile</span>(<span class="str">&quot;index.nimja&quot;</span>, <span class="ide">baseDir</span> <span class="op">=</span> <span class="ide">getScriptDir</span>())</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">main</span> {<span class="op">.</span><span class="ide">async</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">server</span> <span class="op">=</span> <span class="ide">newAsyncHttpServer</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="kwd">proc</span> <span class="ide">cb</span>(<span class="ide">req</span>: <span class="ide">Request</span>) {<span class="op">.</span><span class="ide">async</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="com"># in the templates we can later loop trough this sequence</span></div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> <span class="ide">users</span>: <span class="ide">seq</span>[<span class="ide">User</span>] <span class="op">=</span> <span class="op">@</span>[</div></div><div class="line"><div class="line-content">      <span class="ide">User</span>(<span class="ide">name</span>: <span class="str">&quot;Katja&quot;</span>, <span class="ide">lastname</span>: <span class="str">&quot;Kopylevych&quot;</span>, <span class="ide">age</span>: <span class="num">32</span>),</div></div><div class="line"><div class="line-content">      <span class="ide">User</span>(<span class="ide">name</span>: <span class="str">&quot;David&quot;</span>, <span class="ide">lastname</span>: <span class="str">&quot;Krause&quot;</span>, <span class="ide">age</span>: <span class="num">32</span>),</div></div><div class="line"><div class="line-content">    ]</div></div><div class="line"><div class="line-content">    <span class="ide">await</span> <span class="ide">req</span><span class="op">.</span><span class="ide">respond</span>(<span class="ide">Http200</span>, <span class="ide">renderIndex</span>(<span class="str">&quot;index&quot;</span>, <span class="ide">users</span>))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">server</span><span class="op">.</span><span class="ide">listen</span> <span class="ide">Port</span>(<span class="num">8080</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">while</span> <span class="ide">true</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> <span class="ide">server</span><span class="op">.</span><span class="ide">shouldAcceptRequest</span>():</div></div><div class="line"><div class="line-content">      <span class="ide">await</span> <span class="ide">server</span><span class="op">.</span><span class="ide">acceptRequest</span>(<span class="ide">cb</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">poll</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">asyncCheck</span> <span class="ide">main</span>()</div></div><div class="line"><div class="line-content"><span class="ide">runForever</span>()</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> asynchttpserver, asyncdispatch
+<span class="hljs-keyword">import</span> nimja/parser
+<span class="hljs-keyword">import</span> os, random <span class="hljs-comment"># os and random are later used in the templates, so imported here</span>
+
+<span class="hljs-keyword">type</span>
+  <span class="hljs-type">User</span> = <span class="hljs-keyword">object</span>
+    name: <span class="hljs-type">string</span>
+    lastname: <span class="hljs-type">string</span>
+    age: <span class="hljs-type">int</span>
+
+<span class="hljs-keyword">proc</span> renderIndex(title: <span class="hljs-type">string</span>, users: <span class="hljs-type">seq</span>[<span class="hljs-type">User</span>]): <span class="hljs-type">string</span> =
+  <span class="hljs-comment">## the `index.nimja` template is transformed to nim code.</span>
+  <span class="hljs-comment">## so it can access all variables like `title` and `users`</span>
+  <span class="hljs-comment">## the return variable could be `string` or `Rope` or</span>
+  <span class="hljs-comment">## anything which has a `&amp;=`(obj: YourObj, str: string) proc.</span>
+  compileTemplateFile(<span class="hljs-string">"index.nimja"</span>, baseDir = getScriptDir())
+
+<span class="hljs-keyword">proc</span> main <span class="hljs-meta">{.async.}</span> =
+  <span class="hljs-keyword">var</span> server = newAsyncHttpServer()
+
+  <span class="hljs-keyword">proc</span> cb(req: <span class="hljs-type">Request</span>) <span class="hljs-meta">{.async.}</span> =
+
+    <span class="hljs-comment"># in the templates we can later loop trough this sequence</span>
+    <span class="hljs-keyword">let</span> users: <span class="hljs-type">seq</span>[<span class="hljs-type">User</span>] = @[
+      <span class="hljs-type">User</span>(name: <span class="hljs-string">"Katja"</span>, lastname: <span class="hljs-string">"Kopylevych"</span>, age: <span class="hljs-number">32</span>),
+      <span class="hljs-type">User</span>(name: <span class="hljs-string">"David"</span>, lastname: <span class="hljs-string">"Krause"</span>, age: <span class="hljs-number">32</span>),
+    ]
+    await req.respond(<span class="hljs-type">Http200</span>, renderIndex(<span class="hljs-string">"index"</span>, users))
+
+  server.listen <span class="hljs-type">Port</span>(<span class="hljs-number">8080</span>)
+  <span class="hljs-keyword">while</span> <span class="hljs-literal">true</span>:
+    <span class="hljs-keyword">if</span> server.shouldAcceptRequest():
+      await server.acceptRequest(cb)
+    <span class="hljs-keyword">else</span>:
+      poll()
+
+asyncCheck main()
+runForever()</code></pre>
 <p>index.nimja:</p>
-<pre>  <code class="language-twig">{% extends partials/_master.nimja%}
-{#
-  extends uses the master.nimja template as the &quot;base&quot;.
+<pre><code><span class="hljs-template-tag">{%</span> <span class="hljs-name">extends</span> partials/_master.nimja<span class="hljs-template-tag">%}</span><span>
+</span><span class="hljs-comment">{#
+  extends uses the master.nimja template as the "base".
   All the `block`s that are defined in the master.nimja are filled
   with blocks from this template.
 
@@ -152,109 +283,113 @@ nim-mustache ......... 0.745 ms  0.790 ms  ±0.056  x1000
   blocks can have arbitrary names
 
   extend must be the first token in the template,
-  only comments `{# Some foo #}` and strings are permitted to come before it.
+  only comments `{# Some foo #}</span><span>` and strings are permitted to come before it.
 #}
 
 
-{% block content %}
-  {# A random loop to show off. #}
-  {# Data is defined here for demo purpose, but could come frome database etc.. #}
-  &lt;h1&gt;Random links&lt;/h1&gt;
-  {% const links = [
-    (title: &quot;google&quot;, target: &quot;https://google.de&quot;),
-    (title: &quot;fefe&quot;, target: &quot;https://blog.fefe.de&quot;)]
-  %}
-  {% for (ii, item) in links.pairs() %}
-    {{ii}} &lt;a href=&quot;{{item.target}}&quot;&gt;This is a link to: {{item.title}}&lt;/a&gt;&lt;br&gt;
-  {% endfor %}
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">block</span> content <span class="hljs-template-tag">%}</span><span>
+  </span><span class="hljs-comment">{# A random loop to show off. #}</span><span>
+  </span><span class="hljs-comment">{# Data is defined here for demo purpose, but could come frome database etc.. #}</span><span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">h1</span>&gt;</span>Random links<span class="hljs-tag">&lt;/<span class="hljs-name">h1</span>&gt;</span>
+  </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">const</span> links = [
+    (title: <span class="hljs-string">"google"</span>, target: <span class="hljs-string">"https://google.de"</span>),
+    (title: <span class="hljs-string">"fefe"</span>, target: <span class="hljs-string">"https://blog.fefe.de"</span>)]
+  <span class="hljs-template-tag">%}</span><span>
+  </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">for</span> (ii, item) <span class="hljs-keyword">in</span> links.pairs() <span class="hljs-template-tag">%}</span><span>
+    </span><span class="hljs-template-variable">{{ii}}</span><span> <span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"</span></span></span><span class="hljs-template-variable">{{item.target}}</span><span><span class="hljs-tag"><span class="hljs-string">"</span>&gt;</span>This is a link to: </span><span class="hljs-template-variable">{{item.title}}</span><span><span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">br</span>&gt;</span>
+  </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endfor</span> <span class="hljs-template-tag">%}</span><span>
 
-  &lt;h1&gt;Members&lt;/h1&gt;
-    {# `users` was a param to the `renderIndex` proc #}
-    {% for (idx, user) in users.pairs %}
-        &lt;a href=&quot;/users/{{idx}}&quot;&gt;{% importnimja &quot;./partials/_user.nimja&quot; %}&lt;/a&gt;&lt;br&gt;
-    {% endfor %}
-{% endblock %}
+  <span class="hljs-tag">&lt;<span class="hljs-name">h1</span>&gt;</span>Members<span class="hljs-tag">&lt;/<span class="hljs-name">h1</span>&gt;</span>
+    </span><span class="hljs-comment">{# `users` was a param to the `renderIndex` proc #}</span><span>
+    </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">for</span> (idx, user) <span class="hljs-keyword">in</span> users.pairs <span class="hljs-template-tag">%}</span><span>
+        <span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"/users/</span></span></span><span class="hljs-template-variable">{{idx}}</span><span><span class="hljs-tag"><span class="hljs-string">"</span>&gt;</span></span><span class="hljs-template-tag">{%</span> <span class="hljs-name">import</span>nimja <span class="hljs-string">"./partials/_user.nimja"</span> <span class="hljs-template-tag">%}</span><span><span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">br</span>&gt;</span>
+    </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endfor</span> <span class="hljs-template-tag">%}</span><span>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endblock</span> <span class="hljs-template-tag">%}</span><span>
 
-{% block footer %}
-  {#
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">block</span> footer <span class="hljs-template-tag">%}</span><span>
+  </span><span class="hljs-comment">{#
     we can call arbitraty nim code in the templates.
     Here we pick a random user from users.
-  #}
-  {% var user = users.sample() %}
+  #}</span><span>
+  </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">var</span> user = users.sample() <span class="hljs-template-tag">%}</span><span>
 
-  {#
+  </span><span class="hljs-comment">{#
     imported templates have access to all variables declared in the parent.
-    So `user` is usable in &quot;./partials/user.nimja&quot;
-  #}
-  This INDEX was presented by.... {% importnimja &quot;./partials/_user.nimja&quot; %}
-{% endblock footer %} {# the &apos;footer&apos; in endblock is completely optional #}
-</code></pre>
-<p>master.nimja</p>
-<pre>  <code class="language-twig">{#
+    So `user` is usable in "./partials/user.nimja"
+  #}</span><span>
+  This INDEX was presented by.... </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">import</span>nimja <span class="hljs-string">"./partials/_user.nimja"</span> <span class="hljs-template-tag">%}</span><span>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endblock</span> footer <span class="hljs-template-tag">%}</span><span> </span><span class="hljs-comment">{# the 'footer' in endblock is completely optional #}</span></code></pre>
+<p>partials/_master.nimja</p>
+<pre><code><span class="hljs-comment">{#
 
   This template is later expanded from the index.nimja template.
   All blocks are filled by the blocks from index.nimja
 
   Variables are also useable.
- #}
-&lt;html&gt;
-&lt;head&gt;
-  &lt;title&gt;{{title}}&lt;/title&gt;
-&lt;/head&gt;
-&lt;body&gt;
+ #}</span><span>
+<span class="hljs-tag">&lt;<span class="hljs-name">html</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">head</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">title</span>&gt;</span></span><span class="hljs-template-variable">{{title}}</span><span><span class="hljs-tag">&lt;/<span class="hljs-name">title</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">head</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
 
-&lt;style&gt;
-body {
-  background-color: aqua;
-  color: red;
+<span class="hljs-tag">&lt;<span class="hljs-name">style</span>&gt;</span><span>
+<span class="hljs-selector-tag">body</span> {
+  <span class="hljs-attribute">background-color</span>: aqua;
+  <span class="hljs-attribute">color</span>: red;
 }
-&lt;/style&gt;
+</span><span class="hljs-tag">&lt;/<span class="hljs-name">style</span>&gt;</span>
 
-{# The master can declare a variable that is later visible in the child template #}
-{% var aVarFromMaster = &quot;aVarFromMaster&quot; %}
+</span><span class="hljs-comment">{# The master can declare a variable that is later visible in the child template #}</span><span>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">var</span> aVarFromMaster = <span class="hljs-string">"aVarFromMaster"</span> <span class="hljs-template-tag">%}</span><span>
 
-{# We import templates to keep the master small #}
-{% importnimja &quot;partials/_menu.nimja&quot; %}
+</span><span class="hljs-comment">{# We import templates to keep the master small #}</span><span>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">import</span>nimja <span class="hljs-string">"partials/_menu.nimja"</span> <span class="hljs-template-tag">%}</span><span>
 
-&lt;h1&gt;{{title}}&lt;/h1&gt;
+<span class="hljs-tag">&lt;<span class="hljs-name">h1</span>&gt;</span></span><span class="hljs-template-variable">{{title}}</span><span><span class="hljs-tag">&lt;/<span class="hljs-name">h1</span>&gt;</span>
 
-{# This block is filled from the child templates #}
-{%block content%}{%endblock%}
+</span><span class="hljs-comment">{# This block is filled from the child templates #}</span><span>
+</span><span class="hljs-template-tag">{%</span><span class="hljs-name">block</span> content<span class="hljs-template-tag">%}</span><span class="hljs-template-tag">{%</span><span class="hljs-name">endblock</span><span class="hljs-template-tag">%}</span><span>
 
 
-{#
+</span><span class="hljs-comment">{#
   If the block contains content and is NOT overwritten later.
   The content from the master is rendered
-#}
-{% block onlyMasterBlock %}Only Master Block{% endblock %}
+#}</span><span>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">block</span> onlyMasterBlock <span class="hljs-template-tag">%}</span><span>Only Master Block</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endblock</span> <span class="hljs-template-tag">%}</span><span>
 
-&lt;footer&gt;
-  {% block footer %}{% endblock %}
-&lt;/footer&gt;
+<span class="hljs-tag">&lt;<span class="hljs-name">footer</span>&gt;</span>
+  </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">block</span> footer <span class="hljs-template-tag">%}</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endblock</span> <span class="hljs-template-tag">%}</span><span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">footer</span>&gt;</span>
 
-&lt;/body&gt;
-&lt;/html&gt;
-</code></pre>
+<span class="hljs-tag">&lt;/<span class="hljs-name">body</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">html</span>&gt;</span></span></code></pre>
 <p>partials/_menu.nimja:</p>
-<pre>  <code class="language-twig">&lt;a href=&quot;/&quot;&gt;index&lt;/a&gt;
-</code></pre>
+<pre><code><span><span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"/"</span>&gt;</span>index<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span></span></code></pre>
 <p>partials/_user.nimja:</p>
-<pre>  <code class="language-twig">User: {{user.name}} {{user.lastname}} age: {{user.age}}
+<pre><code><span>User: </span><span class="hljs-template-variable">{{user.name}}</span><span> </span><span class="hljs-template-variable">{{user.lastname}}</span><span> age: </span><span class="hljs-template-variable">{{user.age}}</span></code></pre>
+<h1 id="readme-basic-syntax">Basic Syntax</h1>
+<pre><code>template              ---&gt; Nim code
+{{ myObj.myVar }}     ---&gt; $(myObj.myVar)
+{% myExpression.inc() %}  ---&gt; myExpression.inc()
+{# a comment #}       ---&gt; (stripped)
 </code></pre>
-<h1>Basic Syntax</h1>
-<ul>
-<li><code>{{ myObj.myVar }}</code> --transformed-to---&gt;  <code>$(myObj.myVar)</code></li>
-<li>{% myExpression.inc() %} --transformed-to---&gt; <code>myExpression.inc()</code></li>
-<li>{# a comment #}</li>
-</ul>
-<h1>How?</h1>
+<h1 id="readme-how">How?</h1>
 <p>nimja transforms templates to nim code on compilation,
 so you can write arbitrary nim code.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">foo</span>(<span class="ide">ss</span>: <span class="ide">string</span>, <span class="ide">ii</span>: <span class="ide">int</span>): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">compileTemplateStr</span>(</div></div><div class="line"><div class="line-content">    """example{% if ii == 1%}{{ss}}{%endif%}{% var myvar = 1 %}{% myvar.inc %}"""</div></div><div class="line"><div class="line-content">  )</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> foo(ss: <span class="hljs-type">string</span>, ii: <span class="hljs-type">int</span>): <span class="hljs-type">string</span> =
+  compileTemplateStr(
+    <span class="hljs-string">"""example{% if ii == 1%}{{ss}}{%endif%}{% var myvar = 1 %}{% myvar.inc %}"""</span>
+  )</code></pre>
 <p>is transformed to:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">foo</span>(<span class="ide">ss</span>: <span class="ide">string</span>; <span class="ide">ii</span>: <span class="ide">int</span>): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">result</span> <span class="op">&amp;=</span> <span class="str">&quot;example&quot;</span></div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> <span class="ide">ii</span> <span class="op">==</span> <span class="num">1</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">result</span> <span class="op">&amp;=</span> <span class="ide">ss</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">myvar</span> <span class="op">=</span> <span class="num">1</span></div></div><div class="line"><div class="line-content">  <span class="ide">inc</span>(<span class="ide">myvar</span>, <span class="num">1</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> foo(ss: <span class="hljs-type">string</span>; ii: <span class="hljs-type">int</span>): <span class="hljs-type">string</span> =
+  <span class="hljs-built_in">result</span> &amp;= <span class="hljs-string">"example"</span>
+  <span class="hljs-keyword">if</span> ii == <span class="hljs-number">1</span>:
+    <span class="hljs-built_in">result</span> &amp;= ss
+  <span class="hljs-keyword">var</span> myvar = <span class="hljs-number">1</span>
+  inc(myvar, <span class="hljs-number">1</span>)</code></pre>
 <p>this means you have the full power of nim in your templates.</p>
-<h1>USAGE</h1>
+<h1 id="readme-usage">USAGE</h1>
 <p>there are only three relevant procedures:</p>
 <ul>
 <li><code>compileTemplateStr(str: string)</code>
@@ -264,10 +399,13 @@ compiles the content of a file to nim ast</li>
 <li><code>getScriptDir()</code>
 returns the path to your current project, on compiletime.</li>
 </ul>
-<h2>compileTemplateFile</h2>
+<h2 id="readme-compiletemplatefile">compileTemplateFile</h2>
 <p><code>compileTemplateFile</code> transforms the given file into the nim code.
 you should use it like so:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">os</span> <span class="com"># for `/`</span></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myRenderProc</span>(<span class="ide">someParam</span>: <span class="ide">string</span>): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">compileTemplateFile</span>(<span class="str">&quot;myFile.html&quot;</span>, <span class="ide">baseDir</span> <span class="op">=</span> <span class="ide">getScriptDir</span>())</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">myRenderProc</span>(<span class="str">&quot;test123&quot;</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> myRenderProc(someParam: <span class="hljs-type">string</span>): <span class="hljs-type">string</span> =
+  compileTemplateFile(<span class="hljs-string">"myFile.html"</span>, baseDir = getScriptDir())
+
+echo myRenderProc(<span class="hljs-string">"test123"</span>)</code></pre>
 <p><code>compileTemplateFile</code> can also generate an iterator body, for details look at the
 iteratior section.</p>
 <p><code>compileTemplateFile</code> (also <code>compileTemplateString</code>) generates the body of a proc/iterator so it generates
@@ -275,13 +413,16 @@ assign calls to a variable. The default is <code>result</code>.
 If you want it to use another variable set it in <code>varname</code></p>
 <p>also look at:</p>
 <ul>
-<li><a href="#tmpls--tmplf">tmplf</a> (inline version of this)</li>
-<li>  <a href="#tmpls--tmplf">tmpls</a></li>
-<li>  <a href="#compiletemplatestr">compileTemplateStr</a></li>
+<li><a href="#readme-tmpls--tmplf">tmplf</a> (inline version of this)</li>
+<li><a href="#readme-tmpls--tmplf">tmpls</a></li>
+<li><a href="#readme-compiletemplatestr">compileTemplateStr</a></li>
 </ul>
-<h2>compileTemplateStr</h2>
+<h2 id="readme-compiletemplatestr">compileTemplateStr</h2>
 <p><code>compileTemplateStr</code> compiles the given string into nim code.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myRenderProc</span>(<span class="ide">someParam</span>: <span class="ide">string</span>): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">compileTemplateStr</span>(<span class="str">&quot;some nimja code {{someParam}}&quot;</span>, <span class="ide">baseDir</span> <span class="op">=</span> <span class="ide">getScriptDir</span>())</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">myRenderProc</span>(<span class="str">&quot;test123&quot;</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> myRenderProc(someParam: <span class="hljs-type">string</span>): <span class="hljs-type">string</span> =
+  compileTemplateStr(<span class="hljs-string">"some nimja code {{someParam}}"</span>, baseDir = getScriptDir())
+
+echo myRenderProc(<span class="hljs-string">"test123"</span>)</code></pre>
 <p><code>compileTemplateStr</code> can also generate an iterator body, for details look at the
 iteratior section.</p>
 <p><code>compileTemplateString</code> (also <code>compileTemplateFile</code>) generates the body of a proc/iterator so it generates
@@ -289,471 +430,509 @@ assign calls to a variable. The default is <code>result</code>.
 If you want it to use another variable set it in <code>varname</code></p>
 <p><code>baseDir</code> is needed when you want to import/extend templates!</p>
 <p>A context can be supplied to the <code>compileTemplateString</code> (also <code>compileTemplateFile</code>), to override variable names:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">block</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">Rax</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">      <span class="ide">aa</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">      <span class="ide">bb</span>: <span class="ide">float</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">rax</span> <span class="op">=</span> <span class="ide">Rax</span>(<span class="ide">aa</span>: <span class="str">&quot;aaaa&quot;</span>, <span class="ide">bb</span>: <span class="num">13.37</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">foo</span> <span class="op">=</span> <span class="num">123</span></div></div><div class="line"><div class="line-content">  <span class="kwd">proc</span> <span class="ide">render</span>(): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">compileTemplateString</span>(<span class="str">&quot;{{node.bb}}{{baa}}&quot;</span>, {<span class="ide">node</span>: <span class="ide">rax</span>, <span class="ide">baa</span>: <span class="ide">foo</span>})</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">block</span>:
+  <span class="hljs-keyword">type</span>
+    <span class="hljs-type">Rax</span> = <span class="hljs-keyword">object</span>
+      aa: <span class="hljs-type">string</span>
+      bb: <span class="hljs-type">float</span>
+  <span class="hljs-keyword">var</span> rax = <span class="hljs-type">Rax</span>(aa: <span class="hljs-string">"aaaa"</span>, bb: <span class="hljs-number">13</span>.<span class="hljs-number">37</span>)
+  <span class="hljs-keyword">var</span> foo = <span class="hljs-number">123</span>
+  <span class="hljs-keyword">proc</span> render(): <span class="hljs-type">string</span> =
+    compileTemplateString(<span class="hljs-string">"{{node.bb}}{{baa}}"</span>, context = {node: rax, baa: foo})</code></pre>
 <p>Please note, currently the context <strong>cannot be</strong> procs/funcs etc.</p>
 <p>also look at:</p>
 <ul>
-<li><a href="#tmpls--tmplf">tmpls</a> (inline version of this)</li>
-<li>  <a href="#tmpls--tmplf">tmplf</a></li>
-<li>  <a href="#compiletemplatefile">compileTemplateFile</a></li>
+<li><a href="#readme-tmpls--tmplf">tmpls</a> (inline version of this)</li>
+<li><a href="#readme-tmpls--tmplf">tmplf</a></li>
+<li><a href="#readme-compiletemplatefile">compileTemplateFile</a></li>
 </ul>
-<h2>if / elif / else</h2>
-<pre>  <code class="language-twig">{% if aa == 1 %}
+<h2 id="readme-if--elif--else">if / elif / else</h2>
+<pre><code><span class="hljs-template-tag">{%</span> <span class="hljs-name">if</span> aa == <span class="hljs-number">1</span> <span class="hljs-template-tag">%}</span><span>
   aa is: one
-{% elif aa == 2 %}
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">elif</span> aa == <span class="hljs-number">2</span> <span class="hljs-template-tag">%}</span><span>
   aa is: two
-{% else %}
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">else</span> <span class="hljs-template-tag">%}</span><span>
   aa is something else
-{% endif %}
-</code></pre>
-<h2>when / elif / else</h2>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endif</span> <span class="hljs-template-tag">%}</span></code></pre>
+<h2 id="readme-when--elif--else">when / elif / else</h2>
 <p><code>when</code> is the compile time if statement.
 It has the same semantic than if</p>
-<pre>  <code class="language-twig">{% when declared(isDeclared) %}
+<pre><code><span class="hljs-template-tag">{%</span> <span class="hljs-name">when</span> declared(isDeclared) <span class="hljs-template-tag">%}</span><span>
   isDeclared
-{% elif true == true %}
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">elif</span> true == true <span class="hljs-template-tag">%}</span><span>
   true
-{% else %}
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">else</span> <span class="hljs-template-tag">%}</span><span>
   something else
-{% endwhen %}
-</code></pre>
-<h2>case / of / else</h2>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endwhen</span> <span class="hljs-template-tag">%}</span></code></pre>
+<h2 id="readme-case--of--else">case / of / else</h2>
 <p>(Since Nimja 0.8.1)</p>
 <p><code>case</code> has the same semantic as the <a href="https://nim-lang.org/docs/tut1.html#control-flow-statements-case-statement">nim case statement</a>.
 Use <code>case</code> for example if you want to make sure that all cases are handled.
 If not all cases are covered, an error is generated.</p>
-<pre>  <code class="language-twig">{%- case str -%}
-{%- of &quot;foo&quot; -%}
+<pre><code><span class="hljs-template-tag">{%</span> <span class="hljs-name">case</span> str <span class="hljs-template-tag">%}</span><span>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">of</span> <span class="hljs-string">"foo"</span> <span class="hljs-template-tag">%}</span><span>
   foo
-{%- of &quot;baa&quot; -%}
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">of</span> <span class="hljs-string">"baa"</span> <span class="hljs-template-tag">%}</span><span>
   baa
-{%- of &quot;baz&quot; -%}
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">of</span> <span class="hljs-string">"baz"</span> <span class="hljs-template-tag">%}</span><span>
   baz
-{%- else -%}
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">else</span> <span class="hljs-template-tag">%}</span><span>
   nothing
-{%- endcase -%}
-</code></pre>
-<h2>tmpls / tmplf</h2>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endcase</span> <span class="hljs-template-tag">%}</span></code></pre>
+<h2 id="readme-tmpls--tmplf">tmpls / tmplf</h2>
 <p><code>compileTemplateStr</code> and <code>compileTemplateFile</code> both need a surrounding proc.
 <code>tmpls</code> (template str) and <code>tmplf</code> (template file) are a shorthand for these
 situations where you want to inline a render call.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">leet</span> <span class="op">=</span> <span class="num">1337</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">tmpls</span>(<span class="str">&quot;foo {{leet}}&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">tmplf</span>(<span class="str">&quot;templates&quot;</span> <span class="op">/</span> <span class="str">&quot;myfile.nimja&quot;</span>, <span class="ide">baseDir</span> <span class="op">=</span> <span class="ide">getScriptDir</span>())</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span> leet = <span class="hljs-number">1337</span>
+echo tmpls(<span class="hljs-string">"foo {{leet}}"</span>)
+echo tmplf(<span class="hljs-string">"templates"</span> / <span class="hljs-string">"myfile.nimja"</span>, baseDir = getScriptDir())</code></pre>
 <p>A context can be supplied to the template, to override variable names:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">block</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">Rax</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">      <span class="ide">aa</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">      <span class="ide">bb</span>: <span class="ide">float</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">rax</span> <span class="op">=</span> <span class="ide">Rax</span>(<span class="ide">aa</span>: <span class="str">&quot;aaaa&quot;</span>, <span class="ide">bb</span>: <span class="num">13.37</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">foo</span> <span class="op">=</span> <span class="num">123</span></div></div><div class="line"><div class="line-content">  <span class="ide">tmpls</span>(<span class="str">&quot;{{node.bb}}{{baa}}&quot;</span>, {<span class="ide">node</span>: <span class="ide">rax</span>, <span class="ide">baa</span>: <span class="ide">foo</span>})</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">block</span>:
+  <span class="hljs-keyword">type</span>
+    <span class="hljs-type">Rax</span> = <span class="hljs-keyword">object</span>
+      aa: <span class="hljs-type">string</span>
+      bb: <span class="hljs-type">float</span>
+  <span class="hljs-keyword">var</span> rax = <span class="hljs-type">Rax</span>(aa: <span class="hljs-string">"aaaa"</span>, bb: <span class="hljs-number">13</span>.<span class="hljs-number">37</span>)
+  <span class="hljs-keyword">var</span> foo = <span class="hljs-number">123</span>
+  tmpls(<span class="hljs-string">"{{node.bb}}{{baa}}"</span>, context = {node: rax, baa: foo})</code></pre>
 <p>Please note, currently the context <strong>cannot be</strong> procs/funcs etc.</p>
-<h2>for</h2>
-<pre>  <code class="language-twig">{% for (cnt, elem) in @[&quot;foo&quot;, &quot;baa&quot;, &quot;baz&quot;].pairs() %}
-  {{cnt}} -&gt; {{elem}}
-{% endfor %}
-</code></pre>
-<pre>  <code class="language-twig">{% for elem in someObj.someIter() %}
-  {# `elem` is accessible from the &quot;some/template.nimja&quot; #}
-  {# see importnimja section for more info #}
-  {% importnimja &quot;some/template.nimja&quot; %}
-{% endfor %}
-</code></pre>
-<h2>while</h2>
-<pre>  <code class="language-twig">{% while isTrue() %}
+<h2 id="readme-for">for</h2>
+<pre><code><span class="hljs-template-tag">{%</span> <span class="hljs-name">for</span> (cnt, elem) <span class="hljs-keyword">in</span> @[<span class="hljs-string">"foo"</span>, <span class="hljs-string">"baa"</span>, <span class="hljs-string">"baz"</span>].pairs() <span class="hljs-template-tag">%}</span><span>
+  </span><span class="hljs-template-variable">{{cnt}}</span><span> -&gt; </span><span class="hljs-template-variable">{{elem}}</span><span>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endfor</span> <span class="hljs-template-tag">%}</span></code></pre>
+<pre><code><span class="hljs-template-tag">{%</span> <span class="hljs-name">for</span> elem <span class="hljs-keyword">in</span> someObj.someIter() <span class="hljs-template-tag">%}</span><span>
+  </span><span class="hljs-comment">{# `elem` is accessible from the "some/template.nimja" #}</span><span>
+  </span><span class="hljs-comment">{# see importnimja section for more info #}</span><span>
+  </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">import</span>nimja <span class="hljs-string">"some/template.nimja"</span> <span class="hljs-template-tag">%}</span><span>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endfor</span> <span class="hljs-template-tag">%}</span></code></pre>
+<h2 id="readme-while">while</h2>
+<pre><code><span class="hljs-template-tag">{%</span> <span class="hljs-name">while</span> isTrue() <span class="hljs-template-tag">%}</span><span>
   still true
-{% endwhile %}
-</code></pre>
-<pre>  <code class="language-twig">{% var idx = 0 %}
-{% while idx &lt; 10 %}
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endwhile</span> <span class="hljs-template-tag">%}</span></code></pre>
+<pre><code><span class="hljs-template-tag">{%</span> <span class="hljs-name">var</span> idx = 0 <span class="hljs-template-tag">%}</span><span>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">while</span> idx &lt; <span class="hljs-number">10</span> <span class="hljs-template-tag">%}</span><span>
   still true
-  {% idx.inc %}
-{% endwhile %}
-</code></pre>
-<h2>comments</h2>
-<pre>  <code class="language-twig">{# single line comment #}
-{#
+  </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">idx</span>.inc <span class="hljs-template-tag">%}</span><span>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endwhile</span> <span class="hljs-template-tag">%}</span></code></pre>
+<h2 id="readme-comments">comments</h2>
+<pre><code><span class="hljs-comment">{# single line comment #}</span><span>
+</span><span class="hljs-comment">{#
   multi
   line
   comment
-#}
-{# {% var idx = 0 %} #}
-</code></pre>
-<h2>&quot;to string&quot; / output</h2>
+#}</span><span>
+</span><span class="hljs-comment">{# {% var idx = 0 %} #}</span></code></pre>
+<h2 id="readme-to-string--output">"to string" / output</h2>
 <p>declare your own <code>$</code> before you call
 <code>compileTemplateStr()</code> or <code>compileTemplateFile()</code>
 for your custom objects.
 For complex types it is recommend to use the method described in the <code>importnimja</code> section.</p>
-<pre>  <code class="language-twig">{{myVar}}
-{{someProc()}}
-</code></pre>
-<h2>importnimja</h2>
+<pre><code><span class="hljs-template-variable">{{myVar}}</span><span>
+</span><span class="hljs-template-variable">{{someProc()}}</span></code></pre>
+<h2 id="readme-importnimja">importnimja</h2>
 <p>import the content of another template.
 The imported template has access to the parents variables.
-So it&apos;s a valid strategy to have a &quot;partial&quot; template that for example
+So it's a valid strategy to have a "partial" template that for example
 can render an object or a defined type.
 Then include the template wherever you need it:</p>
 <p>best practice is to have a <code>partials</code> folder,
-and every partial template begins with an underscore &quot;_&quot;
+and every partial template begins with an underscore "_"
 all templates are partial that do not extend another
 template and therefore can be included.</p>
 <p>This way you create reusable template blocks to use all over your webpage.</p>
-<p>(Since Nimja 0.9.0) If you import other templates, make sure to use the <code>baseDir</code> param with
+<p>(Since Nimja 0.9.0) If you import other templates, make sure to use the <code>baseDir</code> param with 
 <code>tmpls</code>, <code>tmplf</code>, <code>compileTemplateString</code> and <code>compileTemplateFile</code>.</p>
-<p>(Since Nimja 0.10.0) You can also use the <a href="#template-fragments">template fragment</a> feature.</p>
+<p>(Since Nimja 0.10.0) You can also use the <a href="#readme-template-fragments">template fragment</a> feature.</p>
+<p>The syntax is:</p>
+<pre><code>{% importnimja "path/to/file.nimja" %}
+{% importnimja "path/to/file.nimja" "theBlockToRender" %}
+{% importnimja "path/to/file.nimja" {user: theUser} %}
+{% importnimja "path/to/file.nimja" "theBlockToRender" {user: theUser} %}
+</code></pre>
+<p>The optional <code>"theBlockToRender"</code> (Since Nimja 0.10.0) renders only that
+<code>{% block %}</code> of the imported template.</p>
+<p>The optional <code>{name: value}</code> context makes <code>{{ name }}</code> inside the imported
+template resolve to <code>value</code> from the importing template (the line above makes
+<code>{{ user }}</code> resolve to <code>theUser</code>). The names are scoped to the imported
+template, so they do not leak into the rest of the parent template. As with the
+<code>context</code> of the compile procs, the values must be variables; procs/funcs are
+not supported yet.</p>
+<p>Do not use the same name for the context key and the parent variable
+(<code>{x: x}</code> creates a self referential alias); use the name the imported template
+expects, e.g. <code>{user: theUser}</code>.</p>
 <p>partials/_user.nimja:</p>
-<pre>  <code class="language-twig">&lt;div class=&quot;col-3&quot;&gt;
-  &lt;h2&gt;{{user.name}}&lt;/h2&gt;
-  &lt;ul&gt;
-    &lt;li&gt;Age: {{user.age}}&lt;/li&gt;
-    &lt;li&gt;Lastname: {{user.lastname}}&lt;/li&gt;
-  &lt;/ul&gt;
-&lt;/div&gt;
-</code></pre>
+<pre><code><span><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"col-3"</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">h2</span>&gt;</span></span><span class="hljs-template-variable">{{user.name}}</span><span><span class="hljs-tag">&lt;/<span class="hljs-name">h2</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">ul</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>Age: </span><span class="hljs-template-variable">{{user.age}}</span><span><span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>Lastname: </span><span class="hljs-template-variable">{{user.lastname}}</span><span><span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+  <span class="hljs-tag">&lt;/<span class="hljs-name">ul</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></span></code></pre>
 <p>partials/_users.nimja:</p>
-<pre>  <code class="language-twig">&lt;div class=&quot;row&quot;&gt;
-  {% for user in users: %}
-    {% importnimja &quot;partials/_user.nimja&quot; %}
-  {% endfor %}
-&lt;/div&gt;
-</code></pre>
-<h2>extends</h2>
+<pre><code><span><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"row"</span>&gt;</span>
+  </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">for</span> user <span class="hljs-keyword">in</span> users: <span class="hljs-template-tag">%}</span><span>
+    </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">import</span>nimja <span class="hljs-string">"partials/_user.nimja"</span> <span class="hljs-template-tag">%}</span><span>
+  </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endfor</span> <span class="hljs-template-tag">%}</span><span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></span></code></pre>
+<h2 id="readme-extends">extends</h2>
 <p>a child template can extend a master template.
 So that placeholder blocks in the master are filled
 with content from the child.</p>
-<p>Basically the rendered template chooses its &quot;sourrounding&quot; template.</p>
-<p>(Since Nimja 0.9.0) If you extend other templates, make sure to use the <code>baseDir</code> param with
+<p>Basically the rendered template chooses its "sourrounding" template.</p>
+<p>(Since Nimja 0.9.0) If you extend other templates, make sure to use the <code>baseDir</code> param with 
 <code>tmpls</code>, <code>tmplf</code>, <code>compileTemplateString</code> and <code>compileTemplateFile</code>.</p>
 <p>partials/_master.nimja</p>
-<pre>  <code class="language-twig">&lt;html&gt;
-&lt;body&gt;
+<pre><code><span><span class="hljs-tag">&lt;<span class="hljs-name">html</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
 A lot of boilerplate
-{% block content %}{% endblock %}
-&lt;hr&gt;
-{% block footer %}{% endblock %}
-&lt;/body&gt;
-&lt;/html&gt;
-</code></pre>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">block</span> content <span class="hljs-template-tag">%}</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endblock</span> <span class="hljs-template-tag">%}</span><span>
+<span class="hljs-tag">&lt;<span class="hljs-name">hr</span>&gt;</span>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">block</span> footer <span class="hljs-template-tag">%}</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endblock</span> <span class="hljs-template-tag">%}</span><span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">body</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">html</span>&gt;</span></span></code></pre>
 <p>child.nimja</p>
-<pre>  <code>{% extends &quot;partials/_master.nimja&quot; %}
+<pre><code>{% extends "partials/_master.nimja" %}
 {% block content %}I AM CONTENT{% endblock %}
 {% block footer %}...The footer..{% endblock %}
 </code></pre>
 <p>if the child.nimja is compiled then rendered like so:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">renderChild</span>(): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">compileTemplateFile</span>(<span class="str">&quot;child.nimja&quot;</span>, <span class="ide">baseDir</span> <span class="op">=</span> <span class="ide">getScriptDir</span>())</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">renderChild</span>()</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> renderChild(): <span class="hljs-type">string</span> =
+  compileTemplateFile(<span class="hljs-string">"child.nimja"</span>, baseDir = getScriptDir())
+
+echo renderChild()</code></pre>
 <p>output:</p>
-<pre>  <code class="language-html">&lt;html&gt;
-&lt;body&gt;
+<pre><code><span class="hljs-tag">&lt;<span class="hljs-name">html</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
 A lot of boilerplate
 I AM CONTENT
-&lt;hr&gt;
+<span class="hljs-tag">&lt;<span class="hljs-name">hr</span>&gt;</span>
 ...The footer..
-&lt;/body&gt;
-&lt;/html&gt;
-</code></pre>
-<h2>scope</h2>
+<span class="hljs-tag">&lt;/<span class="hljs-name">body</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">html</span>&gt;</span></code></pre>
+<h2 id="readme-scope">scope</h2>
 <p>A <code>scope</code> has the same semantic as a nim block.
 Variables declared inside a scope are not visible
 on the outside. You can use this for code hygiene.</p>
-<pre>  <code class="language-twig">{% scope %}
-  {% let httpMethod = &quot;POST&quot; %}
-  {{ httpMethod }}
-{% endscope %}
-{# httpMethod is not accesible any more, you can define it again. #}
-{% let httpMethod = &quot;FOO&quot; %}
-{{ httpMethod }}
-</code></pre>
+<pre><code><span class="hljs-template-tag">{%</span> <span class="hljs-name">scope</span> <span class="hljs-template-tag">%}</span><span>
+  </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">let</span> httpMethod = <span class="hljs-string">"POST"</span> <span class="hljs-template-tag">%}</span><span>
+  </span><span class="hljs-template-variable">{{ httpMethod }}</span><span>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endscope</span> <span class="hljs-template-tag">%}</span><span>
+</span><span class="hljs-comment">{# httpMethod is not accesible any more, you can define it again. #}</span><span>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">let</span> httpMethod = <span class="hljs-string">"FOO"</span> <span class="hljs-template-tag">%}</span><span>
+</span><span class="hljs-template-variable">{{ httpMethod }}</span></code></pre>
 <p>You can break out of a named scope prematurely</p>
-<pre>  <code>{%- scope foo -%}
+<pre><code>{%- scope foo -%}
   foo
   {%- break foo -%}
   baa
 {%- endscope -%}
 </code></pre>
-<p>in this case only &quot;foo&quot; is printed.</p>
-<h1><code>self</code> variable</h1>
+<p>in this case only "foo" is printed.</p>
+<h1 id="readme-self-variable"><code>self</code> variable</h1>
 <p>Jinja describes them like so, we can do the same:</p>
-<p>You can&apos;t define multiple {% block %} tags with the same name in the same template.
-This limitation exists because a block tag works in &quot;both&quot; directions.
-That is, a block tag doesn&apos;t just provide a placeholder to fill - it also defines the content that fills the placeholder in the parent.
-If there were two similarly-named {% block %} tags in a template, that template&apos;s parent wouldn&apos;t know which one of the blocks content to use.</p>
+<p>You can't define multiple {% block %} tags with the same name in the same template.
+This limitation exists because a block tag works in "both" directions.
+That is, a block tag doesn't just provide a placeholder to fill - it also defines the content that fills the placeholder in the parent.
+If there were two similarly-named {% block %} tags in a template, that template's parent wouldn't know which one of the blocks content to use.</p>
 <p>If you want to print a block multiple times, you can, however, use the special self variable and call the block with that name:</p>
-<pre>  <code class="language-twig">&lt;title&gt;{% block title %}{% endblock %}&lt;/title&gt;
-&lt;h1&gt;{{ self.title }}&lt;/h1&gt;
-{% block body %}{% endblock %}
-</code></pre>
+<pre><code><span><span class="hljs-tag">&lt;<span class="hljs-name">title</span>&gt;</span></span><span class="hljs-template-tag">{%</span> <span class="hljs-name">block</span> title <span class="hljs-template-tag">%}</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endblock</span> <span class="hljs-template-tag">%}</span><span><span class="hljs-tag">&lt;/<span class="hljs-name">title</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">h1</span>&gt;</span></span><span class="hljs-template-variable">{{ self.title }}</span><span><span class="hljs-tag">&lt;/<span class="hljs-name">h1</span>&gt;</span>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">block</span> body <span class="hljs-template-tag">%}</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endblock</span> <span class="hljs-template-tag">%}</span></code></pre>
 <p>To change the <code>specialSelf</code> variable name compile with eg.:</p>
-<pre>  <code>nim c -d:specialSelf=&quot;blocks.&quot; file.nim
+<pre><code>nim c -d:specialSelf="blocks." file.nim
 </code></pre>
-<h1>procedures (macro)</h1>
+<h1 id="readme-procedures-macro">procedures (macro)</h1>
 <p>Procedures can be defined like so:</p>
-<pre>  <code class="language-twig">{% proc foo(): string = %}
+<pre><code><span class="hljs-template-tag">{%</span> <span class="hljs-name">proc</span> foo(): string = <span class="hljs-template-tag">%}</span><span>
   baa
-{% endproc %}
-{{ foo() }}
-</code></pre>
-<pre>  <code class="language-twig">{% proc input(name: string, value=&quot;&quot;, ttype=&quot;text&quot;): string = %}
-    &lt;input type=&quot;{{ ttype }}&quot; value=&quot;{{ value }}&quot; name=&quot;{{ name }}&quot;&gt;
-{% endproc %}
-{{ input(&quot;name&quot;, &quot;value&quot;, ttype=&quot;text&quot;) }}
-</code></pre>
-<p>Func&apos;s have the same semantic as nim funcs, they are not allowed to have a side effect.</p>
-<pre>  <code class="language-twig">{% func foo(): string = %}
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endproc</span> <span class="hljs-template-tag">%}</span><span>
+</span><span class="hljs-template-variable">{{ foo() }}</span></code></pre>
+<pre><code><span class="hljs-template-tag">{%</span> <span class="hljs-name">proc</span> input(name: string, value=<span class="hljs-string">""</span>, ttype=<span class="hljs-string">"text"</span>): string = <span class="hljs-template-tag">%}</span><span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">input</span> <span class="hljs-attr">type</span>=<span class="hljs-string">"</span></span></span><span class="hljs-template-variable">{{ ttype }}</span><span><span class="hljs-tag"><span class="hljs-string">"</span> <span class="hljs-attr">value</span>=<span class="hljs-string">"</span></span></span><span class="hljs-template-variable">{{ value }}</span><span><span class="hljs-tag"><span class="hljs-string">"</span> <span class="hljs-attr">name</span>=<span class="hljs-string">"</span></span></span><span class="hljs-template-variable">{{ name }}</span><span><span class="hljs-tag"><span class="hljs-string">"</span>&gt;</span>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endproc</span> <span class="hljs-template-tag">%}</span><span>
+</span><span class="hljs-template-variable">{{ input(<span class="hljs-string">"name"</span>, <span class="hljs-string">"value"</span>, ttype=<span class="hljs-string">"text"</span>) }}</span></code></pre>
+<p>Func's have the same semantic as nim funcs, they are not allowed to have a side effect.</p>
+<pre><code><span class="hljs-template-tag">{%</span> <span class="hljs-name">func</span> foo(): string = <span class="hljs-template-tag">%}</span><span>
   baa
-{% endfunc %}
-{{ foo() }}
-</code></pre>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endfunc</span> <span class="hljs-template-tag">%}</span><span>
+</span><span class="hljs-template-variable">{{ foo() }}</span></code></pre>
 <p><code>macro</code> is an alias for <code>proc</code></p>
-<pre>  <code class="language-twig">{% macro textarea(name, value=&quot;&quot;, rows=10, cols=40): string = %}
-    &lt;textarea name=&quot;{{ name }}&quot; rows=&quot;{{ rows }}&quot; cols=&quot;{{ cols
-        }}&quot;&gt;{{ value }}&lt;/textarea&gt;
-{% endmacro %}
-{{ textarea(&quot;name&quot;, &quot;value&quot;) }}
-</code></pre>
+<pre><code><span class="hljs-template-tag">{%</span> <span class="hljs-name">macro</span> textarea(name, value=<span class="hljs-string">""</span>, rows=<span class="hljs-number">10</span>, cols=<span class="hljs-number">40</span>): string = <span class="hljs-template-tag">%}</span><span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">textarea</span> <span class="hljs-attr">name</span>=<span class="hljs-string">"</span></span></span><span class="hljs-template-variable">{{ name }}</span><span><span class="hljs-tag"><span class="hljs-string">"</span> <span class="hljs-attr">rows</span>=<span class="hljs-string">"</span></span></span><span class="hljs-template-variable">{{ rows }}</span><span><span class="hljs-tag"><span class="hljs-string">"</span> <span class="hljs-attr">cols</span>=<span class="hljs-string">"</span></span></span><span class="hljs-template-variable">{{ cols
+        }}</span><span><span class="hljs-tag"><span class="hljs-string">"</span>&gt;</span></span><span class="hljs-template-variable">{{ value }}</span><span><span class="hljs-tag">&lt;/<span class="hljs-name">textarea</span>&gt;</span>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endmacro</span> <span class="hljs-template-tag">%}</span><span>
+</span><span class="hljs-template-variable">{{ textarea(<span class="hljs-string">"name"</span>, <span class="hljs-string">"value"</span>) }}</span></code></pre>
 <p>for <code>{{func}}</code> <code>{{proc}}</code> and <code>{{macro}}</code> either the <code>{{end}}</code> tag or
 the <code>{{endfunc}}</code> <code>{{endproc}}</code> <code>{{endmacro}}</code> are valid closing tags.</p>
-<h2>Importing func/proc/macro from a file</h2>
+<h2 id="readme-importing-funcprocmacro-from-a-file">Importing func/proc/macro from a file</h2>
 <p>Importing works like any other ordinary Nimja templates with <code>ìmportnimja</code>.
-Good practice is to define procs with the &quot;whitespacecontrol&quot;:</p>
+Good practice is to define procs with the "whitespacecontrol":</p>
 <p>myMacros.nimja</p>
-<pre>  <code>{%- proc foo(): string = %}foo{% end -%}
+<pre><code>{%- proc foo(): string = %}foo{% end -%}
 {%- proc baa(): string = %}baa{% end -%}
 </code></pre>
 <p>myTemplate.nimja</p>
-<pre>  <code>{% importnimja &quot;myMacros.nimja&quot; %}
+<pre><code>{% importnimja "myMacros.nimja" %}
 </code></pre>
 <p>When a template <code>extends</code> another template, <code>importnimja</code> statements must be
 in a <code>block</code> they cannot stand on their own.
-It might be a good idea to import these &quot;library templates&quot; in
+It might be a good idea to import these "library templates" in
 the extended template (eg.: master.nimja).</p>
-<h1>Iterator</h1>
+<h1 id="readme-iterator">Iterator</h1>
 <p>Expanded template bodies can also be created as an iterator,
 therefore the generated strings are not concatenated to the result
-<code>result &amp;= &quot;my string&quot;</code> but are yielded.</p>
+<code>result &amp;= "my string"</code> but are yielded.</p>
 <p>This could be used for streaming templates, or to save memory when a big template is rendered and the http server can send data in chunks:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">iterator</span> <span class="ide">yourIter</span>(<span class="ide">yourParams</span>: <span class="ide">bool</span>): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">compileTemplateString</span>(<span class="str">&quot;{%for idx in 0 .. 100%}{{idx}}{%endfor%}&quot;</span>, <span class="ide">iter</span> <span class="op">=</span> <span class="ide">true</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">elem</span> <span class="kwd">in</span> <span class="ide">yourIter</span>(<span class="ide">true</span>):</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">elem</span></div></div>  </code></pre>
-<h1>Whitespace Control</h1>
-<pre>  <code class="language-twig">###############
-{% if true %}
-  &lt;li&gt;   {{foo}}   &lt;/li&gt;
-{% endif %}
-###############
-</code></pre>
+<pre><code><span class="hljs-keyword">iterator</span> yourIter(yourParams: <span class="hljs-type">bool</span>): <span class="hljs-type">string</span> =
+  compileTemplateString(<span class="hljs-string">"{%for idx in 0 .. 100%}{{idx}}{%endfor%}"</span>, iter = <span class="hljs-literal">true</span>)
+
+<span class="hljs-keyword">for</span> elem <span class="hljs-keyword">in</span> yourIter(<span class="hljs-literal">true</span>):
+  echo elem</code></pre>
+<h1 id="readme-whitespace-control">Whitespace Control</h1>
+<pre><code><span>###############
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">if</span> true <span class="hljs-template-tag">%}</span><span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>   </span><span class="hljs-template-variable">{{foo}}</span><span>   <span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endif</span> <span class="hljs-template-tag">%}</span><span>
+###############</span></code></pre>
 <p>is expanded to:</p>
-<pre>  <code class="language-html">###############
+<pre><code>###############
 
-  &lt;li&gt;   FOO   &lt;/li&gt;
+  <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>   FOO   <span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
 
-###############
-</code></pre>
+###############</code></pre>
 <p>the nimja template control statements leave their newline and whitespace when rendered.
-To fix this you can annotate them with &quot;-&quot;:</p>
-<pre>  <code class="language-twig">###############
-{% if true -%}
-  &lt;li&gt;   {{-foo-}}   &lt;/li&gt;
+To fix this you can annotate them with "-":</p>
+<pre><code><span>###############
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">if</span> true -<span class="hljs-template-tag">%}</span><span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>   </span><span class="hljs-template-variable">{{-foo-}}</span><span>   <span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
 {%- endif %}
-###############
-</code></pre>
-<pre>  <code class="language-html">###############
-&lt;li&gt;FOO&lt;/li&gt;
-###############
-</code></pre>
-<h1>Template Fragments</h1>
+###############</span></code></pre>
+<pre><code>###############
+<span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>FOO<span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+###############</code></pre>
+<h1 id="readme-template-fragments">Template Fragments</h1>
 <p>(Since Nimja 0.10.0)</p>
 <p>All the render procs (<code>tmpls</code>, <code>tmplf</code>, <code>compileTemplateString</code> and <code>compileTemplateFile</code>).
 Have a parameter <code>blockToRender</code>.</p>
-<pre>  <code>proc render(): string =
-    compileTemplateStr(&quot;not rendered{% block foo %}foo{% endblock %}&quot;, 
-        blockToRender = &quot;foo&quot;, baseDir = getScriptDir())
+<pre><code>proc render(): string =
+    compileTemplateStr("not rendered{% block foo %}foo{% endblock %}", 
+        blockToRender = "foo", baseDir = getScriptDir())
 
-tmpls(&quot;not rendered{% block foo %}foo{% endblock %}&quot;, blockToRender = &quot;foo&quot;, baseDir = getScriptDir())
+tmpls("not rendered{% block foo %}foo{% endblock %}", blockToRender = "foo", baseDir = getScriptDir())
 
 
 proc render(): string =
-    compileTemplateFile(&quot;template.nimja&quot;, 
-        blockToRender = &quot;foo&quot;, baseDir = getScriptDir())
+    compileTemplateFile("template.nimja", 
+        blockToRender = "foo", baseDir = getScriptDir())
 
-tmplf(&quot;template.nimja&quot;, blockToRender = &quot;foo&quot;, baseDir = getScriptDir())
+tmplf("template.nimja", blockToRender = "foo", baseDir = getScriptDir())
 
 </code></pre>
 <p>If set only this block of a larger template is rendered.</p>
 <p>Imagine this example where we use htmx:</p>
 <p>page.nimja</p>
-<pre>  <code class="language-twig">&lt;html&gt;
-    &lt;header&gt;
-        &lt;script src=&quot;https://unpkg.com/htmx.org@2.0.2&quot;&gt;&lt;/script&gt;
-    &lt;/header&gt;
-    &lt;body&gt;
-        {% block content %}
-            &lt;h1&gt;Hello&lt;/h1&gt;
-            {% block button %}
-              &lt;div id=&quot;buttons&quot;&gt;
-                &lt;button hx-post=&quot;/clicked/up&quot; hx-target=&quot;#buttons&quot; hx-swap=&quot;outerHTML&quot; {% if button == 10%}disabled{% endif %} &gt;
-                  UP Click Me {{button}}
-                &lt;/button&gt;
-                {%- if button == 10%}you klicked enough!!{% endif -%}
-              &lt;/div&gt;
-            {% endblock %}
-        {% endblock %}
-    &lt;/body&gt;
-&lt;/html&gt;
-</code></pre>
+<pre><code><span><span class="hljs-tag">&lt;<span class="hljs-name">html</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">header</span>&gt;</span>
+        <span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">"https://unpkg.com/htmx.org@2.0.2"</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+    <span class="hljs-tag">&lt;/<span class="hljs-name">header</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
+        </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">block</span> content <span class="hljs-template-tag">%}</span><span>
+            <span class="hljs-tag">&lt;<span class="hljs-name">h1</span>&gt;</span>Hello<span class="hljs-tag">&lt;/<span class="hljs-name">h1</span>&gt;</span>
+            </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">block</span> button <span class="hljs-template-tag">%}</span><span>
+              <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"buttons"</span>&gt;</span>
+                <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">hx-post</span>=<span class="hljs-string">"/clicked/up"</span> <span class="hljs-attr">hx-target</span>=<span class="hljs-string">"#buttons"</span> <span class="hljs-attr">hx-swap</span>=<span class="hljs-string">"outerHTML"</span> </span></span><span class="hljs-template-tag">{%</span> <span class="hljs-name">if</span> button == <span class="hljs-number">10</span><span class="hljs-template-tag">%}</span><span><span class="hljs-tag"><span class="hljs-attr">disabled</span></span></span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endif</span> <span class="hljs-template-tag">%}</span><span><span class="hljs-tag"> &gt;</span>
+                  UP Click Me </span><span class="hljs-template-variable">{{button}}</span><span>
+                <span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+                {%- if button == 10%}you klicked enough!!</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endif</span> -<span class="hljs-template-tag">%}</span><span>
+              <span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+            </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endblock</span> <span class="hljs-template-tag">%}</span><span>
+        </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endblock</span> <span class="hljs-template-tag">%}</span><span>
+    <span class="hljs-tag">&lt;/<span class="hljs-name">body</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">html</span>&gt;</span></span></code></pre>
 <p>When you render the whole page, everything is rendered.
 Good for the first visit of the site.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">tmplf</span>(<span class="str">&quot;page.nimja&quot;</span>, <span class="ide">baseDir</span> <span class="op">=</span> <span class="ide">getScriptDir</span>())</div></div>  </code></pre>
-<p>When you later want to update the button with htmx, you need only the &quot;block button&quot;</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">tmplf</span>(<span class="str">&quot;page.nimja&quot;</span>, <span class="ide">blockToRender</span> <span class="op">=</span> <span class="str">&quot;button&quot;</span> <span class="ide">baseDir</span> <span class="op">=</span> <span class="ide">getScriptDir</span>())</div></div>  </code></pre>
+<pre><code>tmplf(<span class="hljs-string">"page.nimja"</span>, baseDir = getScriptDir())</code></pre>
+<p>When you later want to update the button with htmx, you need only the "block button"</p>
+<pre><code>tmplf(<span class="hljs-string">"page.nimja"</span>, blockToRender = <span class="hljs-string">"button"</span>, baseDir = getScriptDir())</code></pre>
 <p>then only this part is rendered:</p>
-<pre>  <code class="language-twig">{% block button %}
-  &lt;div id=&quot;buttons&quot;&gt;
-    &lt;button hx-post=&quot;/clicked/up&quot; hx-target=&quot;#buttons&quot; hx-swap=&quot;outerHTML&quot; {% if button == 10%}disabled{% endif %} &gt;
-      UP Click Me {{button}}
-    &lt;/button&gt;
-    {%- if button == 10%}you klicked enough!!{% endif -%}
-  &lt;/div&gt;
-{% endblock %} 
-</code></pre>
+<pre><code><span class="hljs-template-tag">{%</span> <span class="hljs-name">block</span> button <span class="hljs-template-tag">%}</span><span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"buttons"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">hx-post</span>=<span class="hljs-string">"/clicked/up"</span> <span class="hljs-attr">hx-target</span>=<span class="hljs-string">"#buttons"</span> <span class="hljs-attr">hx-swap</span>=<span class="hljs-string">"outerHTML"</span> </span></span><span class="hljs-template-tag">{%</span> <span class="hljs-name">if</span> button == <span class="hljs-number">10</span><span class="hljs-template-tag">%}</span><span><span class="hljs-tag"><span class="hljs-attr">disabled</span></span></span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endif</span> <span class="hljs-template-tag">%}</span><span><span class="hljs-tag"> &gt;</span>
+      UP Click Me </span><span class="hljs-template-variable">{{button}}</span><span>
+    <span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+    {%- if button == 10%}you klicked enough!!</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endif</span> -<span class="hljs-template-tag">%}</span><span>
+  <span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endblock</span> <span class="hljs-template-tag">%}</span><span> </span></code></pre>
 <p>You can also use this to get rid of some of your partials templates.
 For example, with this you can combine partials and extended templates:</p>
 <p>user.nimja</p>
-<pre>  <code class="language-twig">{% extends partials/_base.nimja %}
-{% block content %}
+<pre><code><span class="hljs-template-tag">{%</span> <span class="hljs-name">extends</span> partials/_base.nimja <span class="hljs-template-tag">%}</span><span>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">block</span> content <span class="hljs-template-tag">%}</span><span>
     Information about the user.
 
-    {% block user %}
-        &lt;div id=&quot;user&quot;&gt;
-            {{user.firstName}}
-            {{user.lastName}}
-        &lt;/div&gt;
-    {% endblock %}
+    </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">block</span> user <span class="hljs-template-tag">%}</span><span>
+        <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"user"</span>&gt;</span>
+            </span><span class="hljs-template-variable">{{user.firstName}}</span><span>
+            </span><span class="hljs-template-variable">{{user.lastName}}</span><span>
+        <span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+    </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endblock</span> <span class="hljs-template-tag">%}</span><span>
 
-    also visit &lt;a href=&quot;/users/&quot;&gt;other user&lt;/a&gt;!
-{% endblock %}
-</code></pre>
-<p>So a &quot;users detail page&quot; would render the whole thing.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">tmplf</span>(<span class="str">&quot;user.nimja&quot;</span>, <span class="ide">baseDir</span> <span class="op">=</span> <span class="ide">getScriptDir</span>())</div></div>  </code></pre>
+    also visit <span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"/users/"</span>&gt;</span>other user<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span>!
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endblock</span> <span class="hljs-template-tag">%}</span></code></pre>
+<p>So a "users detail page" would render the whole thing.</p>
+<pre><code>tmplf(<span class="hljs-string">"user.nimja"</span>, baseDir = getScriptDir())</code></pre>
 <p>But if you want to display a user somewhere else, you can just render the <code>user</code> block:</p>
 <p>userlist.nimja</p>
-<pre>  <code class="language-twig">&lt;ul&gt;
-    {% for user in db.getUsers %}
-        &lt;li&gt;
-            {% importnimja &quot;user.nimja&quot; &quot;user&quot; %}
-        &lt;/li&gt;
-    {% endfor %}
-&lt;/ul&gt;
-</code></pre>
-<h1>Nimjautils</h1>
+<pre><code><span><span class="hljs-tag">&lt;<span class="hljs-name">ul</span>&gt;</span>
+    </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">for</span> user <span class="hljs-keyword">in</span> db.getUsers <span class="hljs-template-tag">%}</span><span>
+        <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>
+            </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">import</span>nimja <span class="hljs-string">"user.nimja"</span> <span class="hljs-string">"user"</span> <span class="hljs-template-tag">%}</span><span>
+        <span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+    </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endfor</span> <span class="hljs-template-tag">%}</span><span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">ul</span>&gt;</span></span></code></pre>
+<h1 id="readme-html-escaping--auto-escaping">HTML escaping / auto escaping</h1>
+<p>By default Nimja does <strong>not</strong> escape variables, so be careful with
+user supplied data (XSS). You can escape individual variables with the
+<code>e</code> alias or the <code>htmlEscape</code> filter:</p>
+<pre><code><span class="hljs-template-variable">{{ someUnsafeHTML<span class="hljs-punctuation">|</span>e }}</span></code></pre>
+<p>To escape every <code>{{ ... }}</code> variable of a template, pass the escaping proc as
+<code>escapeWith</code>. Use the built in <code>htmlEscape</code> for HTML:</p>
+<pre><code><span class="hljs-keyword">proc</span> renderPage(): <span class="hljs-type">string</span> =
+  <span class="hljs-keyword">let</span> someUnsafeHTML = <span class="hljs-string">"This contains &lt;b&gt;HTML&lt;/b&gt;"</span>
+  compileTemplateStr(<span class="hljs-string">"&lt;p&gt;{{ someUnsafeHTML }}&lt;/p&gt;"</span>, escapeWith = htmlEscape)</code></pre>
+<p>You can bypass escaping for a single variable with the <code>safe</code> filter
+(for trusted markup):</p>
+<pre><code><span class="hljs-template-variable">{{ trustedMarkup<span class="hljs-punctuation">|</span>safe }}</span></code></pre>
+<p><code>htmlEscape</code> is idempotent, so <code>{{ x|e }}</code> is safe to combine with
+<code>escapeWith = htmlEscape</code> (it will not be escaped twice).</p>
+<h2 id="readme-escaping-something-else">Escaping something else</h2>
+<p>The escaping proc is not tied to HTML. Pass any proc that turns a value into a
+string (or into a type with a borrowed <code>add</code>/<code>$</code>) to escape for another
+target, e.g. URLs, JS or shell:</p>
+<pre><code><span class="hljs-keyword">proc</span> urlEscape(s: <span class="hljs-type">string</span>): <span class="hljs-type">string</span> = ...
+
+<span class="hljs-keyword">proc</span> renderQuery(search: <span class="hljs-type">string</span>): <span class="hljs-type">string</span> =
+  compileTemplateStr(<span class="hljs-string">"q={{ search }}"</span>, escapeWith = urlEscape)</code></pre>
+<p><code>escapeWith</code> works with <code>compileTemplateStr</code>, <code>compileTemplateFile</code>, <code>tmpls</code>
+and <code>tmplf</code>. The built in escaping lives in <code>nimja/escaping</code> (<code>HTMLSafeStr</code>,
+<code>htmlEscape</code>, <code>safe</code>, <code>e</code>).</p>
+<h1 id="readme-nimjautils">Nimjautils</h1>
 <p>The optional <code>nimjautils</code> module, implements some convenient procedures.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nimja</span><span class="op">/</span><span class="ide">nimjautils</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> nimja/nimjautils</code></pre>
 <p>Mainly:</p>
-<h2>Loop variable/iterator</h2>
+<h2 id="readme-loop-variableiterator">Loop variable/iterator</h2>
 <p>yields a <code>Loop</code> object with every item.
 Inside the loop body you have access to the following fields.
 Unlike jinja2 or twig where the loop variable is implicitly bound and available, we must use the <code>loop()</code> iterator explicity.</p>
-<pre>  <code class="language-twig">{% for (loop, row) in rows.loop() %}
-    {{ loop.index0 }} {# which elemen (start from 0) #}
-    {{ loop.index }} {# which element (start from 1) #}
-    {{ loop.revindex0 }} {# which element, counted from the end (last one is 0) #}
-    {{ loop.revindex }} {# which element, counted from the end (last one is 1) #}
-    {{ loop.length }} {# the length of the seq, (same as mySeq.len()) #}
-    {% if loop.first %}The first item{% endif %} {# if this is the first loop iteration #}
-    {% if loop.last %}The last item{% endif %} {# if this is the last loop iteration #}
-    {% if loop.previtem.isSome() %}{{ loop.previtem.get() }}{% endif %} {# get the item from the last loop iteration #}
-    {% if loop.nextitem.isSome() %}{{ loop.nextitem.get() }}{% endif %} {# get the item from the next loop iteration #}
-    &lt;li class=&quot;{{ loop.cycle(@[&quot;odd&quot;, &quot;even&quot;]) }}&quot;&gt;{{row}}&lt;/li&gt;
-{% endfor %}
-</code></pre>
-<p><del>however, the element you iterate over must match the Concept `Loopable`.</del> https://github.com/enthus1ast/nimja/issues/23
+<pre><code><span class="hljs-template-tag">{%</span> <span class="hljs-name">for</span> (loop, row) <span class="hljs-keyword">in</span> rows.loop() <span class="hljs-template-tag">%}</span><span>
+    </span><span class="hljs-template-variable">{{ loop.index<span class="hljs-number">0</span> }}</span><span> </span><span class="hljs-comment">{# which elemen (start from 0) #}</span><span>
+    </span><span class="hljs-template-variable">{{ loop.index }}</span><span> </span><span class="hljs-comment">{# which element (start from 1) #}</span><span>
+    </span><span class="hljs-template-variable">{{ loop.revindex<span class="hljs-number">0</span> }}</span><span> </span><span class="hljs-comment">{# which element, counted from the end (last one is 0) #}</span><span>
+    </span><span class="hljs-template-variable">{{ loop.revindex }}</span><span> </span><span class="hljs-comment">{# which element, counted from the end (last one is 1) #}</span><span>
+    </span><span class="hljs-template-variable">{{ loop.length }}</span><span> </span><span class="hljs-comment">{# the length of the seq, (same as mySeq.len()) #}</span><span>
+    </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">if</span> loop.first <span class="hljs-template-tag">%}</span><span>The first item</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endif</span> <span class="hljs-template-tag">%}</span><span> </span><span class="hljs-comment">{# if this is the first loop iteration #}</span><span>
+    </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">if</span> loop.last <span class="hljs-template-tag">%}</span><span>The last item</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endif</span> <span class="hljs-template-tag">%}</span><span> </span><span class="hljs-comment">{# if this is the last loop iteration #}</span><span>
+    </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">if</span> loop.previtem.isSome() <span class="hljs-template-tag">%}</span><span class="hljs-template-variable">{{ loop.previtem.get() }}</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endif</span> <span class="hljs-template-tag">%}</span><span> </span><span class="hljs-comment">{# get the item from the last loop iteration #}</span><span>
+    </span><span class="hljs-template-tag">{%</span> <span class="hljs-name">if</span> loop.nextitem.isSome() <span class="hljs-template-tag">%}</span><span class="hljs-template-variable">{{ loop.nextitem.get() }}</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endif</span> <span class="hljs-template-tag">%}</span><span> </span><span class="hljs-comment">{# get the item from the next loop iteration #}</span><span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">li</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"</span></span></span><span class="hljs-template-variable">{{ loop.cycle(@[<span class="hljs-string">"odd"</span>, <span class="hljs-string">"even"</span>]) }}</span><span><span class="hljs-tag"><span class="hljs-string">"</span>&gt;</span></span><span class="hljs-template-variable">{{row}}</span><span><span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endfor</span> <span class="hljs-template-tag">%}</span></code></pre>
+<p><del>however, the element you iterate over must match the Concept <code>Loopable</code>.</del> <a href="https://github.com/enthus1ast/nimja/issues/23">https://github.com/enthus1ast/nimja/issues/23</a>
 This means you can propably not use <code>loop()</code> with an iterator, since they do not have a <code>len()</code> and <code>[]</code></p>
-<h2>Cycle</h2>
+<h2 id="readme-cycle">Cycle</h2>
 <p>within a loop you can cycle through elements:</p>
-<pre>  <code class="language-twig">{% for (loop, row) in rows.loop() %}
-    &lt;li class=&quot;{{ loop.cycle(@[&quot;odd&quot;, &quot;even&quot;]) }}&quot;&gt;{{ row }}&lt;/li&gt;
-{% endfor %}
-</code></pre>
-<h2>&apos;~&apos; (tilde)</h2>
+<pre><code><span class="hljs-template-tag">{%</span> <span class="hljs-name">for</span> (loop, row) <span class="hljs-keyword">in</span> rows.loop() <span class="hljs-template-tag">%}</span><span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">li</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"</span></span></span><span class="hljs-template-variable">{{ loop.cycle(@[<span class="hljs-string">"odd"</span>, <span class="hljs-string">"even"</span>]) }}</span><span><span class="hljs-tag"><span class="hljs-string">"</span>&gt;</span></span><span class="hljs-template-variable">{{ row }}</span><span><span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+</span><span class="hljs-template-tag">{%</span> <span class="hljs-name">endfor</span> <span class="hljs-template-tag">%}</span></code></pre>
+<h2 id="readme--tilde">'~' (tilde)</h2>
 <p>Converts all operands into strings and concatenates them.
 like: <code>$aa &amp; $bb</code></p>
-<pre>  <code class="language-twig">{{ &quot;Hello &quot; ~ name ~ &quot;!&quot; }}
-</code></pre>
-<p>would return (assuming name is set to &apos;Nim&apos;) Hello Nim!.</p>
-<h2>includeRaw</h2>
+<pre><code><span class="hljs-template-variable">{{ <span class="hljs-string">"Hello "</span> ~ name ~ <span class="hljs-string">"!"</span> }}</span></code></pre>
+<p>would return (assuming name is set to 'Nim') Hello Nim!.</p>
+<h2 id="readme-includeraw">includeRaw</h2>
 <p>Includes the content of a file literally without any parsing
 Good for documentation etc..</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">test</span>(): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">path</span> <span class="op">=</span> (<span class="str">&quot;tests/basic&quot;</span> <span class="op">/</span> <span class="str">&quot;includeRawT.txt&quot;</span>, <span class="ide">baseDir</span> <span class="op">=</span> <span class="ide">getScriptDir</span>())</div></div><div class="line"><div class="line-content">  <span class="ide">compileTemplateStr</span>("""pre{{ includeRaw(path) }}suf""")</div></div>  </code></pre>
-<h2>raw strings</h2>
+<pre><code><span class="hljs-keyword">proc</span> test(): <span class="hljs-type">string</span> =
+  <span class="hljs-keyword">let</span> path = (<span class="hljs-string">"tests/basic"</span> / <span class="hljs-string">"includeRawT.txt"</span>, baseDir = getScriptDir())
+  compileTemplateStr(<span class="hljs-string">"""pre{{ includeRaw(path) }}suf"""</span>)</code></pre>
+<h2 id="readme-raw-strings">raw strings</h2>
 <p>to include raw strings, or nimja code itself to a template (for documentation purpose),
-you could use this construct <code>{{&quot;raw code&quot;}}</code></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">foo</span>(): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">compileTemplateStr</span>("""
+you could use this construct <code>{{"raw code"}}</code></p>
+<pre><code><span class="hljs-keyword">proc</span> foo(): <span class="hljs-type">string</span> =
+  compileTemplateStr(<span class="hljs-string">"""
     foo {{"{%if true%}baa{%endif%}"}}
-  """)</div></div>  </code></pre>
+  """</span>)</code></pre>
 <p>this would then be rendered like so:</p>
-<pre>  <code>foo {%if true%}baa{%endif%}
+<pre><code>foo {%if true%}baa{%endif%}
 </code></pre>
-<h2>includeRawStatic</h2>
+<h2 id="readme-includerawstatic">includeRawStatic</h2>
 <p>Includes the content of a file literally without any parsing, on compiletime.
 This means it is included into the executable.</p>
-<h2>includeStaticAsDataurl</h2>
+<h2 id="readme-includestaticasdataurl">includeStaticAsDataurl</h2>
 <p>Includes the content of a file on compile time, it is converted to a data url.
 Eg:</p>
-<pre>  <code class="language-html">  &lt;img src=&quot;{{includeStaticAsDataurl(getScriptDir() / &quot;logo.jpg&quot;)}}&quot;&gt;
-</code></pre>
+<pre><code>  <span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">"{{includeStaticAsDataurl(getScriptDir() / "</span><span class="hljs-attr">logo.jpg</span>")}}"&gt;</span></code></pre>
 <p>is transformed to:</p>
-<pre>  <code class="language-html">  &lt;img src=&quot;data:image/jpeg;charset=utf-8;base64,/9j/4AAQSkZJRg...&quot;/&gt;
-</code></pre>
-<h2>truncate</h2>
-<p>truncates a string to &quot;num&quot; characters.
+<pre><code>  <span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">"data:image/jpeg;charset=utf-8;base64,/9j/4AAQSkZJRg..."</span>/&gt;</span></code></pre>
+<h2 id="readme-truncate">truncate</h2>
+<p>truncates a string to "num" characters.
 when the string was truncated it appends the <code>suf</code> to the text.
 if <code>preserveWords</code> is true it will not cut words in half but
 the output string could be shorter than <code>num</code> characters.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">truncate</span><span class="op">*</span>(<span class="ide">str</span>: <span class="ide">string</span>, <span class="ide">num</span>: <span class="ide">Natural</span>, <span class="ide">preserveWords</span> <span class="op">=</span> <span class="ide">true</span>, <span class="ide">suf</span> <span class="op">=</span> <span class="str">&quot;...&quot;</span>): <span class="ide">string</span></div></div>  </code></pre>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">lorem</span> <span class="op">=</span> <span class="str">&quot;Lorem ipsum, dolor sit amet consectetur adipisicing elit. Rem voluptates odio tempore voluptas beatae eum consequatur laudantium totam. Delectus fuga eveniet ab cum nulla aperiam iste ducimus odio fugit voluptas.&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">test</span>(<span class="ide">lorem</span>: <span class="ide">string</span>): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">compileTemplateStr</span>(<span class="str">&quot;{{lorem.truncate(65)}}&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">assert</span> <span class="ide">test</span>(<span class="ide">lorem</span>) <span class="op">==</span> <span class="str">&quot;Lorem ipsum, dolor sit amet consectetur adipisicing elit. Rem...&quot;</span></div></div>  </code></pre>
-<h2>nl2br</h2>
+<pre><code><span class="hljs-keyword">proc</span> truncate*(str: <span class="hljs-type">string</span>, num: <span class="hljs-type">Natural</span>, preserveWords = <span class="hljs-literal">true</span>, suf = <span class="hljs-string">"..."</span>): <span class="hljs-type">string</span></code></pre>
+<pre><code><span class="hljs-keyword">let</span> lorem = <span class="hljs-string">"Lorem ipsum, dolor sit amet consectetur adipisicing elit. Rem voluptates odio tempore voluptas beatae eum consequatur laudantium totam. Delectus fuga eveniet ab cum nulla aperiam iste ducimus odio fugit voluptas."</span>
+
+<span class="hljs-keyword">proc</span> test(lorem: <span class="hljs-type">string</span>): <span class="hljs-type">string</span> =
+  compileTemplateStr(<span class="hljs-string">"{{lorem.truncate(65)}}"</span>)
+assert test(lorem) == <span class="hljs-string">"Lorem ipsum, dolor sit amet consectetur adipisicing elit. Rem..."</span></code></pre>
+<h2 id="readme-nl2br">nl2br</h2>
 <p>Converts newline to <code>&lt;br&gt;</code>.
 If keepNL == true, the one <code>\n</code> is replaced by <code>&lt;br&gt;\n</code> thus keeping the newlines.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">func</span> <span class="ide">nl2br</span><span class="op">*</span>(<span class="ide">str</span>: <span class="ide">string</span>, <span class="ide">keepNl</span> <span class="op">=</span> <span class="ide">true</span>): <span class="ide">string</span> <span class="op">=</span></div></div>  </code></pre>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">assert</span> <span class="str">&quot;foo</span>\n<span class="str">baa&quot;</span><span class="op">.</span><span class="ide">nl2br</span> <span class="op">==</span> <span class="str">&quot;foo&lt;br&gt;</span>\n<span class="str">baa&quot;</span></div></div>  </code></pre>
-<h2>spaceless</h2>
+<pre><code><span class="hljs-keyword">func</span> nl2br*(str: <span class="hljs-type">string</span>, keepNl = <span class="hljs-literal">true</span>): <span class="hljs-type">string</span> =</code></pre>
+<pre><code>assert <span class="hljs-string">"foo\nbaa"</span>.nl2br == <span class="hljs-string">"foo&lt;br&gt;\nbaa"</span></code></pre>
+<h2 id="readme-spaceless">spaceless</h2>
 <p>Removes unneeded whitespaces between html tags,
 warning, this is NOT smart. So it will destroy <code>&lt;textarea&gt;</code> and <code>&lt;pre&gt;</code> content!</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">check</span> <span class="str">&quot;&lt;foo&gt;</span>\n\n<span class="str">baa  &lt;/foo&gt;&quot;</span><span class="op">.</span><span class="ide">spaceless</span> <span class="op">==</span> <span class="str">&quot;&lt;foo&gt; baa &lt;/foo&gt;&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">check</span> <span class="str">&quot;&lt;foo tag=&apos;tag tag&apos;&gt;</span>\n\n<span class="str">baa  &lt;/foo&gt;&quot;</span><span class="op">.</span><span class="ide">spaceless</span> <span class="op">==</span> <span class="str">&quot;&lt;foo tag=&apos;tag tag&apos;&gt; baa &lt;/foo&gt;&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">check</span> <span class="str">&quot;&lt;foo&gt;baa  baz&lt;/foo&gt;&quot;</span><span class="op">.</span><span class="ide">spaceless</span> <span class="op">==</span> <span class="str">&quot;&lt;foo&gt;baa baz&lt;/foo&gt;&quot;</span></div></div>  </code></pre>
-<h2>slugify</h2>
+<pre><code>  check <span class="hljs-string">"&lt;foo&gt;\n\nbaa  &lt;/foo&gt;"</span>.spaceless == <span class="hljs-string">"&lt;foo&gt; baa &lt;/foo&gt;"</span>
+  check <span class="hljs-string">"&lt;foo tag='tag tag'&gt;\n\nbaa  &lt;/foo&gt;"</span>.spaceless == <span class="hljs-string">"&lt;foo tag='tag tag'&gt; baa &lt;/foo&gt;"</span>
+  check <span class="hljs-string">"&lt;foo&gt;baa  baz&lt;/foo&gt;"</span>.spaceless == <span class="hljs-string">"&lt;foo&gt;baa baz&lt;/foo&gt;"</span></code></pre>
+<h2 id="readme-slugify">slugify</h2>
 <p>converts any string to an url friendly one.
 Removes any special chars and replaces non ASCII runes to their ASCII representation.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">slugify</span>(<span class="str">&quot;Lession learned german umlauts: öüä&quot;</span>)</div></div>  </code></pre>
+<pre><code>slugify(<span class="hljs-string">"Lession learned german umlauts: öüä"</span>)</code></pre>
 <p>will output:</p>
-<p>  <code>lession-learned-german-umlauts-oua</code></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">allowedCharsInSlug</span> <span class="op">=</span> <span class="ide">Letters</span> <span class="op">+</span> <span class="ide">Digits</span></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">slugify</span><span class="op">*</span>(<span class="ide">str</span>: <span class="ide">string</span>, <span class="ide">sperator</span> <span class="op">=</span> <span class="str">&quot;-&quot;</span>, <span class="ide">allowedChars</span> <span class="op">=</span> <span class="ide">allowedCharsInSlug</span>): <span class="ide">string</span> <span class="op">=</span></div></div>  </code></pre>
-<h2>shorthand if <code>?</code></h2>
+<p><code>lession-learned-german-umlauts-oua</code></p>
+<pre><code><span class="hljs-keyword">let</span> allowedCharsInSlug = <span class="hljs-type">Letters</span> + <span class="hljs-type">Digits</span>
+<span class="hljs-keyword">proc</span> slugify*(str: <span class="hljs-type">string</span>, sperator = <span class="hljs-string">"-"</span>, allowedChars = allowedCharsInSlug): <span class="hljs-type">string</span> =</code></pre>
+<h2 id="readme-shorthand-if-">shorthand if <code>?</code></h2>
 <p>a shorthand for a condition, this could be used for example
 to toggle html classes:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">foo</span>(<span class="ide">isDisabled</span>: <span class="ide">bool</span>): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">compileTemplateStr</span>("""{% ?isDisabled: "disabled" %}""")</div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="str">&quot;disabled&quot;</span> <span class="op">==</span> <span class="ide">foo</span>(<span class="ide">true</span>)</div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="str">&quot;&quot;</span> <span class="op">==</span> <span class="ide">foo</span>(<span class="ide">false</span>)</div></div>  </code></pre>
-<table>
-<thead>
-<tr>
-<th>filter <code>|</code></th>
-</tr>
-</thead>
-<thead>
-<tr>
-<th>filter <code>|</code></th>
-</tr>
-</thead></table>
+<pre><code><span class="hljs-keyword">proc</span> foo(isDisabled: <span class="hljs-type">bool</span>): <span class="hljs-type">string</span> =
+  compileTemplateStr(<span class="hljs-string">"""{% ?isDisabled: "disabled" %}"""</span>)
+check <span class="hljs-string">"disabled"</span> == foo(<span class="hljs-literal">true</span>)
+check <span class="hljs-string">""</span> == foo(<span class="hljs-literal">false</span>)</code></pre>
+<h2 id="readme-filter-">filter <code>|</code></h2>
 <p><code>a | b</code> is an alias to <code>a.b</code> this is often used in other template engines.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">foo</span>(): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">compileTemplateStr</span>("""{{"foo baa baz" | slugify}}""")</div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="ide">foo</span>() <span class="op">==</span> <span class="str">&quot;foo-baa-baz&quot;</span></div></div>  </code></pre>
-<h2>Want to hack?</h2>
+<pre><code><span class="hljs-keyword">proc</span> foo(): <span class="hljs-type">string</span> =
+  compileTemplateStr(<span class="hljs-string">"""{{"foo baa baz" | slugify}}"""</span>)
+check foo() == <span class="hljs-string">"foo-baa-baz"</span></code></pre>
+<h2 id="readme-want-to-hack">Want to hack?</h2>
 <blockquote>
 <p>if you need more utils in nimjautils, please PR!
 they should all be quite easy to implement,
 so they make up a good first issue/pull request!</p>
 <p>a good inspiration WHAT to hack is jinja and twig filters.</p>
 </blockquote>
-<h1>Compile / Use</h1>
+<h1 id="readme-compile--use">Compile / Use</h1>
 <p>This is a COMPILED template engine.
 This means you must <em>recompile</em> your application
 for every change you do in the templates!</p>
-<p><del>_Automatic recompilation / hot code reloading / dynamic execution is a [planned feature](https://github.com/enthus1ast/nimja/issues/6)._</del> see the
+<p><del><em>Automatic recompilation / hot code reloading / dynamic execution is a <a href="https://github.com/enthus1ast/nimja/issues/6">planned feature</a>.</em></del> see the
 <code>Automatic Recompilation / Hot Code Reloading (hcr)</code> section</p>
-<pre>  <code class="language-bash">nim c -r yourfile.nim
-</code></pre>
+<pre><code>nim c <span class="hljs-attr">-r</span> yourfile.nim</code></pre>
 <p>sometimes, nim does not catch changes to template files.
-Then compile with &quot;-f&quot; (force)</p>
-<pre>  <code class="language-bash">nim c -f -r  yourfile.nim
-</code></pre>
-<h1>Automatic Recompilation / Hot Code Reloading (hcr)</h1>
+Then compile with "-f" (force)</p>
+<pre><code>nim c <span class="hljs-attr">-f</span> <span class="hljs-attr">-r</span>  yourfile.nim</code></pre>
+<h1 id="readme-automatic-recompilation--hot-code-reloading-hcr">Automatic Recompilation / Hot Code Reloading (hcr)</h1>
 <p>(Still an experimental feature, help wanted.)
 Automatic Recompilation enables you to change your templates and without
 recompiling your application, see the changes lives.</p>
@@ -772,103 +951,186 @@ this file is then compiled to a shared lib and loaded by your host.</p>
 and compile the shared library for release, it should be very fast as well.</p>
 <p>Below is a minimal example, <a href="https://github.com/enthus1ast/nimja/tree/master/examples/hcr">a more complete example is in the example folder</a></p>
 <p>Minimal example:</p>
-<p>  <code>host.nim</code></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com"># this is the file that eg. implements your webserver and loads</span></div></div><div class="line"><div class="line-content"><span class="com"># the templates as a shared lib.</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nimja</span><span class="op">/</span><span class="ide">hcrutils</span> <span class="com"># Nimja&apos;s hot code reloading utilities</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">jester</span>, <span class="ide">os</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># We watch the templates folder for change (and also tmpls.nim implicitly)</span></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">cw</span> <span class="op">=</span> <span class="ide">newChangeWatcher</span>(<span class="op">@</span>[<span class="ide">getAppDir</span>() <span class="op">/</span> <span class="str">&quot;templates/&quot;</span>])</div></div><div class="line"><div class="line-content"><span class="ide">asyncCheck</span> <span class="ide">cw</span><span class="op">.</span><span class="ide">recompile</span>() <span class="com"># if a change is detected we recompile tmpls.nim</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="com"># You must declare the proc definition from your tmpls.nim here as well.</span></div></div><div class="line"><div class="line-content">    <span class="ide">ProcNoParam</span> <span class="op">=</span> <span class="kwd">proc</span> (): <span class="ide">string</span> {<span class="op">.</span><span class="ide">gcsafe</span>, <span class="ide">stdcall</span><span class="op">.</span>}</div></div><div class="line"><div class="line-content">    <span class="ide">ProcId</span> <span class="op">=</span> <span class="kwd">proc</span> (<span class="ide">id</span>: <span class="ide">string</span>): <span class="ide">string</span> {<span class="op">.</span><span class="ide">gcsafe</span>, <span class="ide">stdcall</span><span class="op">.</span>}</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">routes</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">get</span> <span class="str">&quot;/&quot;</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">resp</span> <span class="ide">dyn</span>(<span class="ide">ProcNoParam</span>, <span class="str">&quot;index&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">get</span> <span class="str">&quot;/id/@id&quot;</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">resp</span> <span class="ide">dyn</span>(<span class="ide">ProcId</span>, <span class="str">&quot;detail&quot;</span>, <span class="op">@</span><span class="str">&quot;id&quot;</span>)</div></div>  </code></pre>
-<p>  <code>tmpls.nim</code></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com"># this file contains you render functions</span></div></div><div class="line"><div class="line-content"><span class="com"># is compiled to a shared lib and loaded by your host application</span></div></div><div class="line"><div class="line-content"><span class="com"># to keep compilation fast, use this file only for templates.</span></div></div><div class="line"><div class="line-content"><span class="com"># this file is also watched by the filewatcher.</span></div></div><div class="line"><div class="line-content"><span class="com"># It can also be changed dynamically!</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nimja</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">os</span> <span class="com"># for `/`</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">index</span><span class="op">*</span>(): <span class="ide">string</span> {<span class="op">.</span><span class="ide">exportc</span>, <span class="ide">dynlib</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">foos</span> <span class="op">=</span>  <span class="num">1351</span> <span class="com"># change me i&apos;m dynamic :)</span></div></div><div class="line"><div class="line-content">  <span class="ide">compileTemplateFile</span>(<span class="str">&quot;templates/index.nimja&quot;</span>, <span class="ide">baseDir</span> <span class="op">=</span> <span class="ide">getScriptDir</span>())</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">detail</span><span class="op">*</span>(<span class="ide">id</span>: <span class="ide">string</span>): <span class="ide">string</span> {<span class="op">.</span><span class="ide">exportc</span>, <span class="ide">dynlib</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">compileTemplateFile</span>(<span class="str">&quot;templates/detail.nimja&quot;</span>, <span class="ide">baseDir</span> <span class="op">=</span> <span class="ide">getScriptDir</span>())</div></div>  </code></pre>
-<p>  <code>templates/</code></p>
-<p>  <code>templates/partials/_master.nimja</code></p>
-<pre>  <code class="language-html">&lt;head&gt;
-  &lt;title&gt;Hello, world!&lt;/title&gt;
-&lt;/head&gt;
-&lt;body&gt;
-  &lt;h1&gt;&lt;a href=&quot;/&quot;&gt;Nimja dynamic test&lt;/a&gt;&lt;/h1&gt;
-  &lt;div&gt;
-    {% block content %}{% endblock %}
-  &lt;/div&gt;
-  &lt;/body&gt;
-&lt;/html&gt;
+<p><code>host.nim</code></p>
+<pre><code><span class="hljs-comment"># this is the file that eg. implements your webserver and loads</span>
+<span class="hljs-comment"># the templates as a shared lib.</span>
+<span class="hljs-keyword">import</span> nimja/hcrutils <span class="hljs-comment"># Nimja's hot code reloading utilities</span>
+<span class="hljs-keyword">import</span> asyncdispatch, os
+
+<span class="hljs-comment"># We watch the templates folder for change (and also tmpls.nim implicitly)</span>
+<span class="hljs-keyword">var</span> cw = newChangeWatcher(@[getAppDir() / <span class="hljs-string">"templates/"</span>])
+asyncCheck cw.recompile() <span class="hljs-comment"># if a change is detected we recompile tmpls.nim</span>
+
+<span class="hljs-keyword">type</span>
+    <span class="hljs-comment"># You must declare the proc definition from your tmpls.nim here as well.</span>
+    <span class="hljs-type">ProcNoParam</span> = <span class="hljs-keyword">proc</span> (): <span class="hljs-type">string</span> <span class="hljs-meta">{.gcsafe, stdcall.}</span>
+    <span class="hljs-type">ProcId</span> = <span class="hljs-keyword">proc</span> (id: <span class="hljs-type">string</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.gcsafe, stdcall.}</span>
+
+<span class="hljs-comment"># `dyn` declares `procptr` in the calling scope, so each call needs its own</span>
+<span class="hljs-comment"># `block`. In a real application you would call `dyn` from your webserver's</span>
+<span class="hljs-comment"># request handlers (asynchttpserver, prologue, ...).</span>
+<span class="hljs-keyword">block</span>: echo dyn(<span class="hljs-type">ProcNoParam</span>, <span class="hljs-string">"index"</span>)
+<span class="hljs-keyword">block</span>: echo dyn(<span class="hljs-type">ProcId</span>, <span class="hljs-string">"detail"</span>, <span class="hljs-string">"123"</span>)
+
+waitFor sleepAsync(<span class="hljs-number">2_000</span>) <span class="hljs-comment"># keep the process alive so the watcher can reload</span></code></pre>
+<p><code>tmpls.nim</code></p>
+<pre><code><span class="hljs-comment"># this file contains you render functions</span>
+<span class="hljs-comment"># is compiled to a shared lib and loaded by your host application</span>
+<span class="hljs-comment"># to keep compilation fast, use this file only for templates.</span>
+<span class="hljs-comment"># this file is also watched by the filewatcher.</span>
+<span class="hljs-comment"># It can also be changed dynamically!</span>
+<span class="hljs-keyword">import</span> nimja
+<span class="hljs-keyword">import</span> os <span class="hljs-comment"># for `/`</span>
+
+<span class="hljs-keyword">proc</span> index*(): <span class="hljs-type">string</span> <span class="hljs-meta">{.exportc, dynlib.}</span> =
+  <span class="hljs-keyword">var</span> foos =  <span class="hljs-number">1351</span> <span class="hljs-comment"># change me i'm dynamic :)</span>
+  compileTemplateFile(<span class="hljs-string">"templates/index.nimja"</span>, baseDir = getScriptDir())
+
+<span class="hljs-keyword">proc</span> detail*(id: <span class="hljs-type">string</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.exportc, dynlib.}</span> =
+  compileTemplateFile(<span class="hljs-string">"templates/detail.nimja"</span>, baseDir = getScriptDir())
+
 </code></pre>
-<p>  <code>templates/index.nimja</code></p>
-<pre>  <code class="language-html">{% extends &quot;templates/partials/_master.nimja&quot; %}
+<p><code>templates/</code></p>
+<p><code>templates/partials/_master.nimja</code></p>
+<pre><code><span class="hljs-tag">&lt;<span class="hljs-name">head</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">title</span>&gt;</span>Hello, world!<span class="hljs-tag">&lt;/<span class="hljs-name">title</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">head</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">h1</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"/"</span>&gt;</span>Nimja dynamic test<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">h1</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">div</span>&gt;</span>
+    {% block content %}{% endblock %}
+  <span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+  <span class="hljs-tag">&lt;/<span class="hljs-name">body</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">html</span>&gt;</span></code></pre>
+<p><code>templates/index.nimja</code></p>
+<pre><code>{% extends "templates/partials/_master.nimja" %}
 {% block content %}
 
-&lt;h1&gt;Hello, world! {{foos}}&lt;/h1&gt;
+<span class="hljs-tag">&lt;<span class="hljs-name">h1</span>&gt;</span>Hello, world! {{foos}}<span class="hljs-tag">&lt;/<span class="hljs-name">h1</span>&gt;</span>
 
 index
 
 {% for idx in 0..100 %}
-  &lt;a href=&quot;/id/{{idx}}&quot;&gt;{{idx}}&lt;/a&gt;
+  <span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"/id/{{idx}}"</span>&gt;</span>{{idx}}<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span>
 {%- endfor %}
 
 {% endblock %}
 
 </code></pre>
-<p>  <code>templates/detail.nimja</code></p>
-<pre>  <code class="language-html">{% extends &quot;templates/partials/_master.nimja&quot; %}
+<p><code>templates/detail.nimja</code></p>
+<pre><code>{% extends "templates/partials/_master.nimja" %}
 {% block content %}
 detail
-&lt;a href=&quot;/id/{{id}}&quot;&gt;{{id}}&lt;/a&gt;
+<span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"/id/{{id}}"</span>&gt;</span>{{id}}<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span>
 {% endblock %}
 
 </code></pre>
 <p>you can now change any of the templates or the <code>tmpls.nim</code>
 files.
 Later if you wanna go live, comment out the</p>
-<pre>  <code>asyncCheck cw.recompile() # if a change is detected we recompile tmpls.nim
+<pre><code>asyncCheck cw.recompile() # if a change is detected we recompile tmpls.nim
 </code></pre>
 <p>line.</p>
-<h1>Nimja Template VSCode Syntax Color Formatting</h1>
+<h1 id="readme-nimja-template-vscode-syntax-color-formatting">Nimja Template VSCode Syntax Color Formatting</h1>
 <p>If you are using VSCode to develop your nim app,
 you can still associate nimja template files for color syntax and formating with vscode as an html file.
 Add this segment to your settings.json in vscode:</p>
-<pre>  <code class="language-json">  &quot;files.associations&quot;: {
-    &quot;*.nwt&quot;: &quot;html&quot;, // Nimja deprecated templates
-    &quot;*.nimja&quot;: &quot;html&quot;, // Nimja new templates
-  },
-</code></pre>
-<h1>Debugging</h1>
-<pre>  <code class="language-bash">nim c -d:dumpNwtAst -r yourfile.nim # &lt;-- dump NwtAst
-nim c -d:dumpNwtAstPretty -r yourfile.nim # &lt;-- dump NwtAst as pretty json
-nim c -d:nwtCacheOff -r yourfile.nim   # &lt;-- disables the NwtNode cache
-nim c -d:noPreallocatedString -r yourfile # &lt;-- do not preallocate the output string
-nim c -d:noCondenseStrings -r yourfile.nim # &lt;-- disables string condense see #12
-nim c -d:dumpNwtMacro -r yourfile.nim # &lt;-- dump generated Nim macros
-</code></pre>
-<h1>Changelog</h1>
-<h2>TODO</h2>
+<pre><code>  <span class="hljs-attr">"files.associations"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"*.nwt"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"html"</span><span class="hljs-punctuation">,</span> <span class="hljs-comment">// Nimja deprecated templates</span>
+    <span class="hljs-attr">"*.nimja"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"html"</span><span class="hljs-punctuation">,</span> <span class="hljs-comment">// Nimja new templates</span>
+  <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span></code></pre>
+<h1 id="readme-debugging">Debugging</h1>
+<pre><code>nim c <span class="hljs-attr">-d</span>:dumpNwtAst <span class="hljs-attr">-r</span> yourfile.nim <span class="hljs-comment"># &lt;-- dump NwtAst</span>
+nim c <span class="hljs-attr">-d</span>:dumpNwtAstPretty <span class="hljs-attr">-r</span> yourfile.nim <span class="hljs-comment"># &lt;-- dump NwtAst as pretty json</span>
+nim c <span class="hljs-attr">-d</span>:nwtCacheOff <span class="hljs-attr">-r</span> yourfile.nim   <span class="hljs-comment"># &lt;-- disables the NwtNode cache</span>
+nim c <span class="hljs-attr">-d</span>:noPreallocatedString <span class="hljs-attr">-r</span> yourfile <span class="hljs-comment"># &lt;-- do not preallocate the output string</span>
+nim c <span class="hljs-attr">-d</span>:noCondenseStrings <span class="hljs-attr">-r</span> yourfile.nim <span class="hljs-comment"># &lt;-- disables string condense see #12</span>
+nim c <span class="hljs-attr">-d</span>:dumpNwtMacro <span class="hljs-attr">-r</span> yourfile.nim <span class="hljs-comment"># &lt;-- dump generated Nim macros</span></code></pre>
+<h1 id="readme-changelog">Changelog</h1>
+<h2 id="readme-todo">TODO</h2>
 <ul>
-<li>0.?.?
+<li>0.?.?</li>
+</ul>
+<h2 id="readme-done">DONE</h2>
 <ul>
-<li>Added context to <code>importnimja</code></li>
+<li>0.11.0<ul>
+<li>JavaScript/NimScript backend: the hot paths fall back to safe scalar code
+(no <code>copyMem</code>/<code>unsafeAddr</code>) when compiled with <code>-d:js</code> or for NimScript
+(#118). <code>loop.previtem</code>/<code>loop.nextitem</code> return <code>none</code> on JS, because the
+borrowed <code>src</code> pointer does not exist there.</li>
+<li>Added the <code>nimble testsJs</code> task (<code>nim js -r tests/basic/test_js.nim</code>).</li>
+<li>Readme fixes (removed a stale benchmark block, corrected the
+<code>compileTemplateFile</code> and <code>case</code>/<code>of</code> examples).</li>
 </ul>
 </li>
+<li>0.10.4<ul>
+<li><code>importnimja</code> accepts a <code>{name: value}</code> context so the imported template
+can use a variable under a different name, e.g.
+<code>{% importnimja "x.nimja" {user: theUser} %}</code> (#81).</li>
+<li>Fixed <code>self.&lt;block&gt;</code> resolving to the last-registered block when a block
+name was used by multiple templates in the same project; <code>self.&lt;block&gt;</code> is
+now bound per <code>compile</code> invocation (#107).</li>
+<li>Added whitespace control for comments: <code>{#- ... -#}</code> now strips whitespace
+like <code>{%- ... -%}</code> and <code>{{- ... -}}</code>.</li>
+<li>Lexer: an unterminated triple-quoted string now raises a clear error
+instead of swallowing the closing <code>}}</code>.</li>
+<li>Lexer: escaped quotes inside a quoted string (<code>{{ "a\"b" }}</code>) are kept
+intact instead of ending the string early.</li>
+<li>Parser: a lone whitespace control char (<code>{{-}}</code>) no longer crashes the
+compiler; empty variable bodies raise a clear error.</li>
+<li>Parser: unbalanced <code>when</code> and <code>block</code> blocks are now reported
+(<code>errorOnUnevenBlocks</code> previously skipped both).</li>
+<li>Parser: circular/self <code>extends</code> is detected instead of recursing until the
+VM call depth is exceeded.</li>
+<li>Parser: undefined <code>self.</code> blocks, unknown <code>blockToRender</code> values and
+stray/misplaced tags now report a clear error instead of a confusing Nim
+error, an internal <code>[SS] NOT IMPL</code> dump, or <code>quit()</code>.</li>
+<li>Removed leftover compile-time debug output when importing templates.</li>
+<li><code>cycle()</code> with an empty sequence now raises instead of dividing by zero.</li>
+<li>Readme: fixed the <code>context</code> and <code>importnimja</code> examples.</li>
+<li>Performance: strings spliced in by <code>self.&lt;block&gt;</code> are condensed into the
+surrounding literal (fewer runtime <code>&amp;=</code> calls), and the output
+pre-allocation size is computed from the final node tree (no more
+<code>newStringOfCap(0)</code> on cache hits).</li>
+<li>Added render benchmarks in <code>bench/</code> (<code>nimble bench</code>).</li>
+<li>Template errors now report the template <strong>file, line and column</strong>
+(e.g. <code>path/page.nimja(3, 5) Error: ...</code>), with no runtime cost.</li>
+<li>Fixed multi-variable <code>for</code> loops (e.g. <code>{% for name, val in fieldPairs(x) %}</code>)
+where the iterator expression was overwritten by the loop body (#86).</li>
+<li>Added HTML escaping: the <code>{{ x|e }}</code> / <code>{{ x|htmlEscape }}</code> and
+<code>{{ x|safe }}</code> filters, plus an <code>escapeWith</code> proc option for
+<code>compileTemplateStr</code>, <code>compileTemplateFile</code>, <code>tmpls</code> and <code>tmplf</code>
+(<code>escapeWith = htmlEscape</code> for HTML, any proc for URL/JS/...).</li>
+<li>Fixed <code>compileTemplateStr</code> with a <code>const</code> string argument: it compiled the
+identifier name instead of the const's value. Non-literal/const string
+arguments now raise a clear error instead of compiling the name.</li>
+<li>Performance: compile-time constant variables in <code>{{ ... }}</code> are folded
+into a single string block when the whole string/variable run is static
+(issue #53); in mixed runs each const is still folded with its preceding
+literal. Literal variables (<code>{{"x"}}</code>, <code>{{42}}</code>) are folded too.
+Template <code>proc</code>/<code>func</code> bodies with a long static body also preallocate
+their result now. See <code>const-folding.md</code>.</li>
 </ul>
-<h2>DONE</h2>
-<ul>
-<li>0.10.0
-<ul>
+</li>
+<li>0.10.0<ul>
 <li>Possible Breaking Change.</li>
-<li><a href="#template-fragments">Template fragments</a> (good for htmx); Render specific blocks from a template all procs (<code>tmpls</code>, <code>tmplf</code>, <code>compileTemplateString</code> and <code>compileTemplateFile</code>) got a &quot;blockToRender&quot; parameter, when set, only the given block is rendered.</li>
+<li><a href="#readme-template-fragments">Template fragments</a> (good for htmx); Render specific blocks from a template all procs (<code>tmpls</code>, <code>tmplf</code>, <code>compileTemplateString</code> and <code>compileTemplateFile</code>) got a "blockToRender" parameter, when set, only the given block is rendered.</li>
 </ul>
 </li>
-<li>0.9.0
-<ul>
+<li>0.9.0<ul>
 <li>BREAKING CHANGE!</li>
 <li>in order to fix #15 &amp; #89 and to enable nimja components imported from other modules,
-all proc (<code>tmpls</code>, <code>tmplf</code>, <code>compileTemplateString</code> and <code>compileTemplateFile</code>) got a <code>baseDir</code> param:
-<pre>  <code>    compileTemplateStr(&quot;&quot;&quot;{{importnimja &quot;some/template.nimja&quot;}}&quot;&quot;&quot;, baseDir = getScriptDir())
-    tmpls(&quot;&quot;&quot;{{importnimja &quot;some/template.nimja&quot;}}&quot;&quot;&quot;, baseDir = getScriptDir())
-    compileTemplateFile(&quot;some/template.nimja&quot;, baseDir = getScriptDir())
-    tmpls(&quot;some/template.nimja&quot;, baseDir = getScriptDir())
+all proc (<code>tmpls</code>, <code>tmplf</code>, <code>compileTemplateString</code> and <code>compileTemplateFile</code>) got a <code>baseDir</code> param:<pre><code>    compileTemplateStr("""{% importnimja "some/template.nimja" %}""", baseDir = getScriptDir())
+    tmpls("""{% importnimja "some/template.nimja" %}""", baseDir = getScriptDir())
+    compileTemplateFile("some/template.nimja", baseDir = getScriptDir())
+    tmpls("some/template.nimja", baseDir = getScriptDir())
 </code></pre>
-The use of <code>tmplf(getScriptDir() / &quot;foo.nimja&quot;)</code> is discourage, use  <code>tmplf(&quot;foo.nimja&quot;, baseDir = getScriptDir())</code> instead.
-The old way could still work in some cirumstances though.
+The use of <code>tmplf(getScriptDir() / "foo.nimja")</code> is discourage, use  <code>tmplf("foo.nimja", baseDir = getScriptDir())</code> instead. 
+The old way could still work in some cirumstances though. 
 But its neccesary if you plan to import your nimja template code into other code.</li>
 </ul>
 </li>
-<li>0.8.7
-<ul>
+<li>0.8.7<ul>
 <li>Removed unused <code>NImport</code>.</li>
 <li>Error on uneven <code>when</code> blocks.</li>
 </ul>
@@ -879,8 +1141,7 @@ But its neccesary if you plan to import your nimja template code into other code
 <li>0.8.3 Added <code>scope</code> and <code>endscope</code></li>
 <li>0.8.2 Readme fixes and tests for <code>break</code> and <code>continue</code> for the for loop</li>
 <li>0.8.1 Added <code>case</code> <code>of</code> and <code>endcase</code></li>
-<li>0.8.0
-<ul>
+<li>0.8.0<ul>
 <li>Breaking change!</li>
 <li>Changed context to template syntax context = {foo: baa}</li>
 <li>Added context to <code>compileTemplateStr</code> and <code>compileTemplateFile</code></li>
@@ -889,7 +1150,7 @@ But its neccesary if you plan to import your nimja template code into other code
 <li>0.7.0 Added context to <code>tmpls</code> and <code>tmplf</code></li>
 <li>0.6.9 Added <code>when</code> compile time if</li>
 <li>0.6.8 Added <code>importnimja</code> deprecated <code>importnwt</code> (importnwt is still valid for now)</li>
-<li>0.6.7 Removed the &quot;.nwt&quot; extention everywhere, we go with &quot;.nimja&quot; now.</li>
+<li>0.6.7 Removed the ".nwt" extention everywhere, we go with ".nimja" now.</li>
 <li>0.6.6 Preallocate the minimal known output length if <code>result</code> is string.</li>
 <li>0.6.5 Condense strings of extended templates (less assigns -&gt; better runtime performance).</li>
 <li>0.6.1 No codegen for empty string nodes after whitespaceControl.</li>
@@ -899,81 +1160,20 @@ But its neccesary if you plan to import your nimja template code into other code
 <li>0.5.0 Added hot code reloading.</li>
 <li>0.4.2 Added <code>includeRawStatic</code> and <code>includeStaticAsDataurl</code></li>
 </ul>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/enthus1ast/nimja">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

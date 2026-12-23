@@ -1,146 +1,306 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>nanim · Nim Package Directory</title>
+  <meta name="description" content="Create smooth GPU-accelerated animations that can be previewed live or rendered to videos.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/nanim.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="nanim · Nim Package Directory">
+  <meta property="og:description" content="Create smooth GPU-accelerated animations that can be previewed live or rendered to videos.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/nanim.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nanim.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="nanim · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="nanim · Nim Package Directory">
+  <meta name="twitter:description" content="Create smooth GPU-accelerated animations that can be previewed live or rendered to videos.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nanim.jpg">
+  <meta name="twitter:image:alt" content="nanim · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">nanim</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">animation</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">motion-graphics</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">opengl</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">nanovg</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">framework</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">2D</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Create smooth GPU-accelerated animations that can be previewed live or rendered to videos.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install nanim" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nanim"
+           data-pagefind-sort="catalog:1470" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">nanim</h1>
+      <span class="version">0.3.3</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Create smooth GPU-accelerated animations that can be previewed live or rendered to videos.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=animation">animation</a>
+      
+        <a class="tag" href="/?tag=motion-graphics">motion-graphics</a>
+      
+        <a class="tag" href="/?tag=opengl">opengl</a>
+      
+        <a class="tag" href="/?tag=nanovg">nanovg</a>
+      
+        <a class="tag" href="/?tag=framework">framework</a>
+      
+        <a class="tag" href="/?tag=2D">2D</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1 align="center">Nanim</h1>
-<p align="center">&quot;Totally not <a href="https://github.com/3b1b/manim/">manim</a> in nim&quot; - Erik</p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use nanim">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install nanim">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/ErikWDev/nanim">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>EriKWDev</dd>
+          <dt>Owner</dt> <dd>ErikWDev</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2022-03-20</dd>
+          <dt>Stars</dt> <dd>125</dd>
+          
+          <dt>Forks</dt> <dd>5</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/ErikWDev/nanim/blob/HEAD/nanim.nimble">nanim.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (6)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.4.2</a></li>
+            
+              <li><a href="/pkg/staticglfw.html">staticglfw &gt;= 4.1.3</a></li>
+            
+              <li><a href="/pkg/glm.html">glm &gt;= 1.1.0</a></li>
+            
+              <li><a href="/pkg/nanovg.html">nanovg &gt;= 0.3.2</a></li>
+            
+              <li><a href="/pkg/rainbow.html">rainbow &gt;= 0.2.0</a></li>
+            
+              <li><a href="/pkg/stb_image.html">stb_image &gt;= 1.2</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/ErikWDev/nanim/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/ErikWDev/nanim/stargazers">125</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/ErikWDev/nanim/forks">5</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/ErikWDev/nanim/issues">11</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/ErikWDev/nanim/pulls">1</a></dd></div>
+  </dl>
+  <p>Repository created 2021-03-22. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+  <p>No historical observations available yet.</p>
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1>Nanim</h1>
+<p align="center">"Totally not <a href="https://github.com/3b1b/manim/">manim</a> in nim" - Erik</p>
 <p align="center">
-  <img src="https://github.com/EriKWDev/nanim/actions/workflows/unittests.yaml/badge.svg?branch=main" style="max-width: 100%;" />
-  <img src="https://github.com/EriKWDev/nanim/actions/workflows/unittests_devel.yaml/badge.svg?branch=main" style="max-width: 100%;" />
-</p>
-<p align="center">
+  <img src="https://github.com/EriKWDev/nanim/actions/workflows/unittests.yaml/badge.svg?branch=main" loading="lazy" />
+  <img src="https://github.com/EriKWDev/nanim/actions/workflows/unittests_devel.yaml/badge.svg?branch=main" loading="lazy" />
+</p><p align="center">
   Tested and works on:<br />Linux | Windows | MacOS
-</p>
-<h3>About</h3>
+</p><h3 id="readme-about">About</h3>
 <p>Nanim is an easy-to-use framework to create smooth GPU-accelerated animations that can be previewed live inside a glfw window and, when ready, rendered to videos at an arbitrary resolution and framerate.</p>
-<h3>What can be done using Nanim?</h3>
+<h3 id="readme-what-can-be-done-using-nanim">What can be done using Nanim?</h3>
 <p>I have a series of animations made using nanim posted to my <a href="https://www.instagram.com/erikwdev/">Instagram Page</a>. Some of them include:</p>
 <table>
 <thead>
 <tr>
-<th>  <img src="https://user-images.githubusercontent.com/19771356/116243662-74530500-a767-11eb-8e0f-214a2034266e.gif" style="max-width: 100%;" alt="Bricks" /></th>
-<th>  <img src="https://user-images.githubusercontent.com/19771356/116243464-4372d000-a767-11eb-88d9-449110c1a8a2.gif" style="max-width: 100%;" alt="Triangle Ball" /></th>
-<th>  <img src="https://user-images.githubusercontent.com/19771356/116243885-b3815600-a767-11eb-9055-e763dd54515a.gif" style="max-width: 100%;" alt="Dot Attack" /></th>
+<th><img src="https://user-images.githubusercontent.com/19771356/116243662-74530500-a767-11eb-8e0f-214a2034266e.gif" alt="Bricks" loading="lazy" /></th>
+<th><img src="https://user-images.githubusercontent.com/19771356/116243464-4372d000-a767-11eb-88d9-449110c1a8a2.gif" alt="Triangle Ball" loading="lazy" /></th>
+<th><img src="https://user-images.githubusercontent.com/19771356/116243885-b3815600-a767-11eb-9055-e763dd54515a.gif" alt="Dot Attack" loading="lazy" /></th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td>  <img src="https://user-images.githubusercontent.com/19771356/116244643-6782e100-a768-11eb-99c4-b0be68d89051.gif" style="max-width: 100%;" alt="Lots o' dots" /></td>
-<td>  <img src="https://user-images.githubusercontent.com/19771356/116244886-a2851480-a768-11eb-9d30-fb2295cbe490.gif" style="max-width: 100%;" alt="Daily Art" /></td>
-<td>  <img src="https://user-images.githubusercontent.com/19771356/116245061-d6f8d080-a768-11eb-9c2e-9ce443083a37.gif" style="max-width: 100%;" alt="Web" /></td>
-</tr></tbody></table>
+<tbody><tr>
+<td><img src="https://user-images.githubusercontent.com/19771356/116244643-6782e100-a768-11eb-99c4-b0be68d89051.gif" alt="Lots o' dots" loading="lazy" /></td>
+<td><img src="https://user-images.githubusercontent.com/19771356/116244886-a2851480-a768-11eb-9d30-fb2295cbe490.gif" alt="Daily Art" loading="lazy" /></td>
+<td><img src="https://user-images.githubusercontent.com/19771356/116245061-d6f8d080-a768-11eb-9c2e-9ce443083a37.gif" alt="Web" loading="lazy" /></td>
+</tr>
+</tbody></table>
 <p>I also post art to my <a href="https://opensea.io/accounts/ErikWDev">OpenSea Page</a> where they can be bought as NFT:s.</p>
-<h3>Installation</h3>
-<h3>From directory</h3>
+<h3 id="readme-installation">Installation</h3>
+<h3 id="readme-from-directory">From directory</h3>
 <p>Simply do <code>nimble install nanim</code></p>
-<h3>From Source</h3>
+<h3 id="readme-from-source">From Source</h3>
 <p>do <code>git clone git@github.com:EriKWDev/nanim.git --depth=1</code>, <code>cd nanim</code> and finally <code>nimble install</code>. Once installed, you can add the optional dependency ffmpeg. For debian/ubuntu that would be <code>sudo apt install ffmpeg</code>. This allows you to render your animations to videos using <code>--render</code>.</p>
 <p>Run one of the examples using <code>nim c -r examples/example_001.nim --size:700 --debug:false</code>!</p>
-<h3>Usage</h3>
+<h3 id="readme-usage">Usage</h3>
 <p>Create a normal nim program where you create a Nanim Scene. This scene will carry the state of all animations and entities. This is what the bare minimum looks like:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nanim</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">testScene</span>(): <span class="ide">Scene</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">scene</span> <span class="op">=</span> <span class="ide">newScene</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="kwd">return</span> <span class="ide">scene</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">when</span> <span class="ide">isMainModule</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">render</span>(<span class="ide">testScene</span>)</div></div>  </code></pre>
-<p>But that&apos;s not very fun! Let&apos;s add some animation! Here is what a simple scene might look like:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com"># example.nim</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nanim</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">testScene</span>(): <span class="ide">Scene</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="com"># Creates a scene-state</span></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">scene</span> <span class="op">=</span> <span class="ide">newScene</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># You can load some nice colors from a palette on coolors.co!</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">colors</span> <span class="op">=</span> <span class="ide">colorsFromCoolors</span>(<span class="str">&quot;https://coolors.co/33658a-86bbd8-758e4f-f6ae2d-f26419&quot;</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">scene</span><span class="op">.</span><span class="ide">randomize</span>() <span class="com"># randomize the seed of the scene</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">colors</span><span class="op">.</span><span class="ide">shuffle</span>()</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">bg</span> <span class="op">=</span> <span class="ide">colors</span>[<span class="num">0</span>]</div></div><div class="line"><div class="line-content">  <span class="ide">colors</span><span class="op">.</span><span class="ide">del</span>(<span class="num">0</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">scene</span><span class="op">.</span><span class="ide">setBackgroundColor</span>(<span class="ide">bg</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># We can have text too! You have to put your TTF-fonts in a &apos;fonts&apos; directory</span></div></div><div class="line"><div class="line-content">  <span class="com"># next to the binary. &apos;Montserrat-Thin.ttf&apos; will be known as &apos;montserrat-thin&apos;</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span></div></div><div class="line"><div class="line-content">    <span class="ide">text</span> <span class="op">=</span> <span class="ide">newText</span>(<span class="str">&quot;Hello, World!&quot;</span>, <span class="ide">font</span><span class="op">=</span><span class="str">&quot;montserrat-thin&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">rect</span> <span class="op">=</span> <span class="ide">newSquare</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># We must add our entities to the scene in order for them to be drawn</span></div></div><div class="line"><div class="line-content">  <span class="ide">scene</span><span class="op">.</span><span class="ide">add</span>(<span class="ide">rect</span>, <span class="ide">text</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># Set some colors!</span></div></div><div class="line"><div class="line-content">  <span class="ide">text</span><span class="op">.</span><span class="ide">fill</span>(<span class="ide">colors</span>[<span class="num">1</span>])</div></div><div class="line"><div class="line-content">  <span class="ide">rect</span><span class="op">.</span><span class="ide">fill</span>(<span class="ide">colors</span>[<span class="num">2</span>])</div></div><div class="line"><div class="line-content">  <span class="ide">rect</span><span class="op">.</span><span class="ide">stroke</span>(<span class="ide">colors</span>[<span class="num">3</span>], <span class="num">4.0</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># By discarding tweens, we can &quot;set&quot; values without animating the change</span></div></div><div class="line"><div class="line-content">  <span class="kwd">discard</span> <span class="ide">text</span><span class="op">.</span><span class="ide">move</span>(<span class="num">150</span>, <span class="num">150</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">scene</span><span class="op">.</span><span class="ide">wait</span>(<span class="num">500</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">scene</span><span class="op">.</span><span class="ide">showAllEntities</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">scene</span><span class="op">.</span><span class="ide">wait</span>(<span class="num">500</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># scene.play() and scene.animate() animates any number of tweens and</span></div></div><div class="line"><div class="line-content">  <span class="com"># can be used interchangeably</span></div></div><div class="line"><div class="line-content">  <span class="ide">scene</span><span class="op">.</span><span class="ide">play</span>(<span class="ide">text</span><span class="op">.</span><span class="ide">move</span>(<span class="num">500</span>, <span class="num">500</span>),</div></div><div class="line"><div class="line-content">             <span class="ide">rect</span><span class="op">.</span><span class="ide">move</span>(<span class="num">100</span>, <span class="num">500</span>),</div></div><div class="line"><div class="line-content">             <span class="ide">rect</span><span class="op">.</span><span class="ide">rotate</span>(<span class="num">45</span>))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">scene</span><span class="op">.</span><span class="ide">animate</span>(<span class="ide">rect</span><span class="op">.</span><span class="ide">pscale</span>(<span class="num">3</span>))</div></div><div class="line"><div class="line-content">  <span class="ide">scene</span><span class="op">.</span><span class="ide">play</span>(<span class="ide">rect</span><span class="op">.</span><span class="ide">setTension</span>(<span class="num">0.6</span>))</div></div><div class="line"><div class="line-content">  <span class="ide">scene</span><span class="op">.</span><span class="ide">wait</span>(<span class="num">500</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">scene</span><span class="op">.</span><span class="ide">play</span>(<span class="ide">rect</span><span class="op">.</span><span class="ide">pscale</span>(<span class="num">1</span><span class="op">/</span><span class="num">3</span>))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">scene</span><span class="op">.</span><span class="ide">play</span>(<span class="ide">rect</span><span class="op">.</span><span class="ide">setTension</span>(<span class="num">0</span>),</div></div><div class="line"><div class="line-content">             <span class="ide">rect</span><span class="op">.</span><span class="ide">rotate</span>(<span class="num">360</span><span class="op">*</span><span class="num">2</span>),</div></div><div class="line"><div class="line-content">             <span class="ide">rect</span><span class="op">.</span><span class="ide">pscale</span>(<span class="num">4</span>))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">scene</span><span class="op">.</span><span class="ide">wait</span>(<span class="num">500</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">scene</span><span class="op">.</span><span class="ide">play</span>(<span class="ide">rect</span><span class="op">.</span><span class="ide">move</span>(<span class="num">600</span>), <span class="ide">rect</span><span class="op">.</span><span class="ide">setCornerRadius</span>(<span class="num">30</span>))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># Want to repeat an animation? Simply add a loop!</span></div></div><div class="line"><div class="line-content">  <span class="kwd">for</span> <span class="ide">i</span> <span class="kwd">in</span> <span class="num">0.</span><span class="op">.</span><span class="num">5</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">scene</span><span class="op">.</span><span class="ide">play</span>(<span class="ide">rect</span><span class="op">.</span><span class="ide">move</span>(<span class="op">-</span><span class="num">20</span>),</div></div><div class="line"><div class="line-content">               <span class="ide">rect</span><span class="op">.</span><span class="ide">rotate</span>(<span class="op">-</span><span class="num">300</span>),</div></div><div class="line"><div class="line-content">               <span class="ide">rect</span><span class="op">.</span><span class="ide">pscale</span>(<span class="kwd">if</span> <span class="ide">i</span> <span class="kwd">mod</span> <span class="num">2</span> <span class="op">==</span> <span class="num">0</span>: <span class="num">1.0</span><span class="op">/</span><span class="num">10.0</span> <span class="kwd">else</span>: <span class="num">10.0</span>))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">scene</span><span class="op">.</span><span class="ide">wait</span>(<span class="num">500</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># ..and finally return our scene. Scenes don&apos;t have to be created inside a proc/func like</span></div></div><div class="line"><div class="line-content">  <span class="com"># this one, but it helps a lot when we want to combine multiple scenes in the future, so</span></div></div><div class="line"><div class="line-content">  <span class="com"># it should be considered &quot;best practice&quot;.</span></div></div><div class="line"><div class="line-content">  <span class="kwd">return</span> <span class="ide">scene</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">when</span> <span class="ide">isMainModule</span>:</div></div><div class="line"><div class="line-content">  <span class="com"># Finally, call render to render our scene.</span></div></div><div class="line"><div class="line-content">  <span class="com"># render(testScene()) works as well.</span></div></div><div class="line"><div class="line-content">  <span class="ide">render</span>(<span class="ide">testScene</span>)</div></div>  </code></pre>
-<p>The scenes can then be run by simply compiling the file like so: <code>nim c -r &lt;file_containing_scene&gt;.nim</code>. Once your scene is compiled, you can run it either in &quot;live&quot; mode (default), which opens a window and renders the scene in realtime where you can scrub around with your mouse and resize the window at will. That, or you can render it to a video by supplying <code>--render</code> with a specified <code>--size:&lt;size&gt;</code> after. (Make Sure <code>ffmpeg</code> is installed for this to work!).</p>
+<pre><code><span class="hljs-keyword">import</span> nanim
+
+
+<span class="hljs-keyword">proc</span> testScene(): <span class="hljs-type">Scene</span> =
+  <span class="hljs-keyword">let</span> scene = newScene()
+
+  <span class="hljs-keyword">return</span> scene
+
+
+<span class="hljs-keyword">when</span> isMainModule:
+  render(testScene)</code></pre>
+<p>But that's not very fun! Let's add some animation! Here is what a simple scene might look like:</p>
+<pre><code><span class="hljs-comment"># example.nim</span>
+
+<span class="hljs-keyword">import</span> nanim
+
+<span class="hljs-keyword">proc</span> testScene(): <span class="hljs-type">Scene</span> =
+  <span class="hljs-comment"># Creates a scene-state</span>
+  <span class="hljs-keyword">let</span> scene = newScene()
+
+  <span class="hljs-comment"># You can load some nice colors from a palette on coolors.co!</span>
+  <span class="hljs-keyword">var</span> colors = colorsFromCoolors(<span class="hljs-string">"https://coolors.co/33658a-86bbd8-758e4f-f6ae2d-f26419"</span>)
+  scene.randomize() <span class="hljs-comment"># randomize the seed of the scene</span>
+
+  colors.shuffle()
+  <span class="hljs-keyword">let</span> bg = colors[<span class="hljs-number">0</span>]
+  colors.del(<span class="hljs-number">0</span>)
+  scene.setBackgroundColor(bg)
+
+  <span class="hljs-comment"># We can have text too! You have to put your TTF-fonts in a 'fonts' directory</span>
+  <span class="hljs-comment"># next to the binary. 'Montserrat-Thin.ttf' will be known as 'montserrat-thin'</span>
+  <span class="hljs-keyword">var</span>
+    text = newText(<span class="hljs-string">"Hello, World!"</span>, font=<span class="hljs-string">"montserrat-thin"</span>)
+    rect = newSquare()
+
+  <span class="hljs-comment"># We must add our entities to the scene in order for them to be drawn</span>
+  scene.add(rect, text)
+
+  <span class="hljs-comment"># Set some colors!</span>
+  text.fill(colors[<span class="hljs-number">1</span>])
+  rect.fill(colors[<span class="hljs-number">2</span>])
+  rect.stroke(colors[<span class="hljs-number">3</span>], <span class="hljs-number">4</span>.<span class="hljs-number">0</span>)
+
+  <span class="hljs-comment"># By discarding tweens, we can "set" values without animating the change</span>
+  <span class="hljs-keyword">discard</span> text.move(<span class="hljs-number">150</span>, <span class="hljs-number">150</span>)
+
+  scene.wait(<span class="hljs-number">500</span>)
+  scene.showAllEntities()
+  scene.wait(<span class="hljs-number">500</span>)
+
+  <span class="hljs-comment"># scene.play() and scene.animate() animates any number of tweens and</span>
+  <span class="hljs-comment"># can be used interchangeably</span>
+  scene.play(text.move(<span class="hljs-number">500</span>, <span class="hljs-number">500</span>),
+             rect.move(<span class="hljs-number">100</span>, <span class="hljs-number">500</span>),
+             rect.rotate(<span class="hljs-number">45</span>))
+
+  scene.animate(rect.pscale(<span class="hljs-number">3</span>))
+  scene.play(rect.setTension(<span class="hljs-number">0</span>.<span class="hljs-number">6</span>))
+  scene.wait(<span class="hljs-number">500</span>)
+
+  scene.play(rect.pscale(<span class="hljs-number">1</span>/<span class="hljs-number">3</span>))
+
+  scene.play(rect.setTension(<span class="hljs-number">0</span>),
+             rect.rotate(<span class="hljs-number">360</span>*<span class="hljs-number">2</span>),
+             rect.pscale(<span class="hljs-number">4</span>))
+
+  scene.wait(<span class="hljs-number">500</span>)
+  scene.play(rect.move(<span class="hljs-number">600</span>), rect.setCornerRadius(<span class="hljs-number">30</span>))
+
+  <span class="hljs-comment"># Want to repeat an animation? Simply add a loop!</span>
+  <span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span>..<span class="hljs-number">5</span>:
+    scene.play(rect.move(-<span class="hljs-number">20</span>),
+               rect.rotate(-<span class="hljs-number">300</span>),
+               rect.pscale(<span class="hljs-keyword">if</span> i <span class="hljs-keyword">mod</span> <span class="hljs-number">2</span> == <span class="hljs-number">0</span>: <span class="hljs-number">1</span>.<span class="hljs-number">0</span>/<span class="hljs-number">10</span>.<span class="hljs-number">0</span> <span class="hljs-keyword">else</span>: <span class="hljs-number">10</span>.<span class="hljs-number">0</span>))
+
+  scene.wait(<span class="hljs-number">500</span>)
+
+  <span class="hljs-comment"># ..and finally return our scene. Scenes don't have to be created inside a proc/func like</span>
+  <span class="hljs-comment"># this one, but it helps a lot when we want to combine multiple scenes in the future, so</span>
+  <span class="hljs-comment"># it should be considered "best practice".</span>
+  <span class="hljs-keyword">return</span> scene
+
+
+<span class="hljs-keyword">when</span> isMainModule:
+  <span class="hljs-comment"># Finally, call render to render our scene.</span>
+  <span class="hljs-comment"># render(testScene()) works as well.</span>
+  render(testScene)</code></pre>
+<p>The scenes can then be run by simply compiling the file like so: <code>nim c -r &lt;file_containing_scene&gt;.nim</code>. Once your scene is compiled, you can run it either in "live" mode (default), which opens a window and renders the scene in realtime where you can scrub around with your mouse and resize the window at will. That, or you can render it to a video by supplying <code>--render</code> with a specified <code>--size:&lt;size&gt;</code> after. (Make Sure <code>ffmpeg</code> is installed for this to work!).</p>
 <p>Here are all the options (keep in mind that it is the last option(s) supplied that takes priority over others):</p>
-<pre>  <code>Options:
+<pre><code>Options:
   -v, --video, --render
     Enables video rendering mode. Will output video to renders/&lt;name&gt;.mp4
   --gif
@@ -171,93 +331,32 @@
   --fps:FPS, --rate:FPS
     Sets the desired framerate to FPS
   --debug:true|false
-    Enables debug mode which will visualize the scene&apos;s tracks.
+    Enables debug mode which will visualize the scene's tracks.
     Default behaviour is to show the visualization in live mode
     but not in render mode.
 </code></pre>
 <p>Remember that the rendering to video requires <a href="https://www.ffmpeg.org/">FFMpeg</a> to be installed and available in your <code>PATH</code>.</p>
-<h3>Legal</h3>
+<h3 id="readme-legal">Legal</h3>
 <ul>
-<li>The majority<a href="Some">1</a> of the source for this project is released under the MIT license. See the <code>LICENSE</code> file for details on what this means for distribution. All source currently in this repository is free.</li>
-<li>The Montserrat font families used in the examples in the <code>examples/fonts</code> directory are used under the OFL and are subject to copyright by The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat). See <code>examples/fonts/OFL.txt</code></li>
-<li>This project has no association with 3b1b nor ManimCommunity&apos;s <code>manim</code>, but is indeed inspired by it.</li>
+<li>The majority[1] of the source for this project is released under the MIT license. See the <code>LICENSE</code> file for details on what this means for distribution. All source currently in this repository is free.</li>
+<li>The Montserrat font families used in the examples in the <code>examples/fonts</code> directory are used under the OFL and are subject to copyright by The Montserrat Project Authors (<a href="https://github.com/JulietaUla/Montserrat">https://github.com/JulietaUla/Montserrat</a>). See <code>examples/fonts/OFL.txt</code></li>
+<li>This project has no association with 3b1b nor ManimCommunity's <code>manim</code>, but is indeed inspired by it.</li>
 </ul>
-<p>files, like artwork and special entities, are not made public currently. This might change in the future.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<p>[1]: Some files, like artwork and special entities, are not made public currently. This might change in the future.</p>
 
-                
-                    <p> <a href="https://github.com/ErikWDev/nanim/">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

@@ -1,167 +1,328 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>ethers · Nim Package Directory</title>
+  <meta name="description" content="Port of ethers.js to Nim">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/ethers.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="ethers · Nim Package Directory">
+  <meta property="og:description" content="Port of ethers.js to Nim">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/ethers.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/ethers.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ethers · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ethers · Nim Package Directory">
+  <meta name="twitter:description" content="Port of ethers.js to Nim">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/ethers.jpg">
+  <meta name="twitter:image:alt" content="ethers · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">ethers</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">ethereum</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">web3</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Port of ethers.js to Nim</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install ethers" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:ethers"
+           data-pagefind-sort="catalog:683" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">ethers</h1>
+      <span class="version">2.1.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Port of ethers.js to Nim</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=ethereum">ethereum</a>
+      
+        <a class="tag" href="/?tag=web3">web3</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <p class="no-readme"><i>The package README is not present or from an unsupported forge.</i></p>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        Apache License 2.0
-                    </p>
-                
-
-                
-                    <p> <a href="https://github.com/status-im/nim-ethers">Project website</a> </p>
-                
-
-                
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use ethers">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
             </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install ethers">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/status-im/nim-ethers">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
         </div>
-    </div>
-</div>
-</div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Nim Ethers Authors</dd>
+          <dt>Owner</dt> <dd>status-im</dd>
+          <dt>License</dt> <dd>Apache License 2.0</dd>
+          <dt>Last commit</dt> <dd>2025-12-13</dd>
+          <dt>Stars</dt> <dd>7</dd>
+          
+          <dt>Forks</dt> <dd>4</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/status-im/nim-ethers/blob/HEAD/ethers.nimble">ethers.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (10)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.14</a></li>
+            
+              <li><a href="/pkg/chronicles.html">chronicles &gt;= 0.10.3 &amp; &lt; 0.13.0</a></li>
+            
+              <li><a href="/pkg/chronos.html">chronos &gt;= 4.0.4 &amp; &lt; 4.1.0</a></li>
+            
+              <li><a href="/pkg/contractabi.html">contractabi &gt;= 0.7.2 &amp; &lt; 0.8.0</a></li>
+            
+              <li><a href="/pkg/questionable.html">questionable &gt;= 0.10.2 &amp; &lt; 0.11.0</a></li>
+            
+              <li><a href="/pkg/json_rpc.html">json_rpc &gt;= 0.5.0 &amp; &lt; 0.6.0</a></li>
+            
+              <li><a href="/pkg/serde.html">serde &gt;= 1.2.1 &amp; &lt; 1.3.0</a></li>
+            
+              <li><a href="/pkg/stint.html">stint &gt;= 0.8.1 &amp; &lt; 0.9.0</a></li>
+            
+              <li><a href="/pkg/stew.html">stew &gt;= 0.2.0</a></li>
+            
+              <li><a href="/pkg/eth.html">eth &gt;= 0.6.0 &amp; &lt; 0.10.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/status-im/nim-ethers/blob/HEAD/Readme.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/status-im/nim-ethers/stargazers">7</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/status-im/nim-ethers/forks">4</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/status-im/nim-ethers/issues">10</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/status-im/nim-ethers/pulls">2</a></dd></div>
+  </dl>
+  <p>Repository created 2022-01-26. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+  <p>No historical observations available yet.</p>
+</section>
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-nim-ethers">Nim Ethers</h1>
+<p>A port of the <a href="https://docs.ethers.io/">ethers.js</a> library to Nim. Allows you to connect to an
+Ethereum node.</p>
+<p>This is very much a work in progress; expect to see many things that are
+incomplete or wrong. Use at your own risk.</p>
+<h2 id="readme-installation">Installation</h2>
+<p>Use the <a href="https://github.com/nim-lang/nimble">Nimble</a> package manager to add <code>ethers</code> to an existing
+project. Add the following to its .nimble file:</p>
+<pre><code>requires <span class="hljs-string">"ethers &gt;= 2.0.0 &amp; &lt; 3.0.0"</span></code></pre>
+<p>To avoid conflicts with previous versions of <code>contractabi</code>, use the following command to install dependencies:</p>
+<pre><code>nimble install <span class="hljs-attr">--maximumtaggedversions</span>=2</code></pre>
+<h2 id="readme-usage">Usage</h2>
+<p>To connect to an Ethereum node, you require a <code>Provider</code>. Currently, only a
+JSON-RPC provider is supported:</p>
+<pre><code><span class="hljs-keyword">import</span> ethers
+<span class="hljs-keyword">import</span> chronos
+
+<span class="hljs-keyword">let</span> provider = <span class="hljs-type">JsonRpcProvider</span>.new(<span class="hljs-string">"ws://localhost:8545"</span>)
+<span class="hljs-keyword">let</span> accounts = await provider.listAccounts()</code></pre>
+<p>To interact with a smart contract, you need to define the contract functions in
+Nim. For example, to interact with an ERC20 token, you could define the
+following:</p>
+<pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Erc20</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">Contract</span>
+
+<span class="hljs-keyword">proc</span> totalSupply(token: <span class="hljs-type">Erc20</span>): <span class="hljs-type">UInt256</span> <span class="hljs-meta">{.contract, view.}</span>
+<span class="hljs-keyword">proc</span> balanceOf(token: <span class="hljs-type">Erc20</span>, account: <span class="hljs-type">Address</span>): <span class="hljs-type">UInt256</span> <span class="hljs-meta">{.contract, view.}</span>
+<span class="hljs-keyword">proc</span> transfer(token: <span class="hljs-type">Erc20</span>, recipient: <span class="hljs-type">Address</span>, amount: <span class="hljs-type">UInt256</span>) <span class="hljs-meta">{.contract.}</span>
+<span class="hljs-keyword">proc</span> allowance(token: <span class="hljs-type">Erc20</span>, owner, spender: <span class="hljs-type">Address</span>): <span class="hljs-type">UInt256</span> <span class="hljs-meta">{.contract, view.}</span>
+<span class="hljs-keyword">proc</span> approve(token: <span class="hljs-type">Erc20</span>, spender: <span class="hljs-type">Address</span>, amount: <span class="hljs-type">UInt256</span>) <span class="hljs-meta">{.contract.}</span>
+<span class="hljs-keyword">proc</span> transferFrom(token: <span class="hljs-type">Erc20</span>, sender, recipient: <span class="hljs-type">Address</span>, amount: <span class="hljs-type">UInt256</span>) <span class="hljs-meta">{.contract.}</span></code></pre>
+<p>Notice how some functions are annotated with a <code>{.view.}</code> pragma. This indicates
+that the function does not modify the blockchain. See also the Solidity
+documentation on <a href="https://docs.soliditylang.org/en/v0.8.11/contracts.html#state-mutability">state mutability</a></p>
+<p>Now that you've defined the contract interface, you can create an instance of
+it using its deployed address:</p>
+<pre><code><span class="hljs-keyword">let</span> address = <span class="hljs-type">Address</span>.init(<span class="hljs-string">"0x....."</span>)
+<span class="hljs-keyword">let</span> token = <span class="hljs-type">Erc20</span>.new(address, provider)</code></pre>
+<p>The functions that you defined earlier can now be called asynchronously:</p>
+<pre><code><span class="hljs-keyword">let</span> supply = await token.totalSupply()
+<span class="hljs-keyword">let</span> balance = await token.balanceOf(accounts[<span class="hljs-number">0</span>])</code></pre>
+<p>These invocations do not yet change the state of the blockchain, even when we
+invoke those functions that lack a <code>{.view.}</code> pragma. To allow these changes to
+happen, we require an instance of a <code>Signer</code> first.</p>
+<p>For example, to use the 4th account on the Ethereum node to sign transactions,
+you'd instantiate the signer as follows:</p>
+<pre><code><span class="hljs-keyword">let</span> signer = provider.getSigner(accounts[<span class="hljs-number">3</span>])</code></pre>
+<p>And then connect the contract and signer:</p>
+<pre><code><span class="hljs-keyword">let</span> writableToken = token.connect(signer)</code></pre>
+<p>This allows you to make changes to the state of the blockchain:</p>
+<pre><code>await writableToken.transfer(accounts[<span class="hljs-number">7</span>], <span class="hljs-number">42</span>.u256)</code></pre>
+<p>Which transfers 42 tokens from account 3 to account 7</p>
+<p>And lastly, don't forget to close the provider when you're done:</p>
+<pre><code>await provider.close()</code></pre>
+<h2 id="readme-events">Events</h2>
+<p>You can subscribe to events that are emitted by a smart contract. For instance,
+to get notified about token transfers you define the <code>Transfer</code> event:</p>
+<pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Transfer</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">Event</span>
+  sender <span class="hljs-meta">{.indexed.}</span>: <span class="hljs-type">Address</span>
+  receiver <span class="hljs-meta">{.indexed.}</span>: <span class="hljs-type">Address</span>
+  value: <span class="hljs-type">UInt256</span></code></pre>
+<p>Notice that <code>Transfer</code> inherits from <code>Event</code>, and that some event parameters are
+marked with <code>{.indexed.}</code> to match the definition in Solidity.</p>
+<p>Note that valid types of indexed parameters are:</p>
+<pre><code><span class="hljs-type">uint8</span> | <span class="hljs-type">uint16</span> | <span class="hljs-type">uint32</span> | <span class="hljs-type">uint64</span> | <span class="hljs-type">UInt256</span> | <span class="hljs-type">UInt128</span> |
+<span class="hljs-type">int8</span> | <span class="hljs-type">int16</span> | <span class="hljs-type">int32</span> | <span class="hljs-type">int64</span> | <span class="hljs-type">Int256</span> | <span class="hljs-type">Int128</span> |
+<span class="hljs-type">bool</span> | <span class="hljs-type">Address</span> | <span class="hljs-type">array</span>[ <span class="hljs-number">1</span>..<span class="hljs-number">32</span>, byte]</code></pre>
+<p>Distinct types of valid types are also supported for indexed fields, eg:</p>
+<pre><code><span class="hljs-keyword">type</span>
+  <span class="hljs-type">DistinctAlias</span> = <span class="hljs-keyword">distinct</span> <span class="hljs-type">array</span>[<span class="hljs-number">32</span>, byte]
+  <span class="hljs-type">MyEvent</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">Event</span>
+    a <span class="hljs-meta">{.indexed.}</span>: <span class="hljs-type">DistinctAlias</span>
+    b: <span class="hljs-type">DistinctAlias</span> <span class="hljs-comment"># also allowed for non-indexed fields</span></code></pre>
+<p>You can now subscribe to Transfer events by calling <code>subscribe</code> on the contract
+instance.</p>
+<pre><code><span class="hljs-keyword">proc</span> handleTransfer(transferResult: ?!<span class="hljs-type">Transfer</span>) =
+  <span class="hljs-keyword">if</span> transferResult.isOk:
+    echo <span class="hljs-string">"received transfer: "</span>, transferResult.value
+  <span class="hljs-keyword">else</span>:
+    echo <span class="hljs-string">"error during transfer: "</span>, transferResult.error.msg
+
+<span class="hljs-keyword">let</span> subscription = await token.subscribe(<span class="hljs-type">Transfer</span>, handleTransfer)</code></pre>
+<p>When a Transfer event is emitted, the <code>handleTransfer</code> proc that you just
+defined will be called with a <a href="https://github.com/arnetheduck/nim-results">Result</a> type
+which contains the event value.</p>
+<p>In case there is some underlying error in the event subscription, the handler will
+be called as well, but the Result will contain error instead, so do proper error
+management in your handlers.</p>
+<p>When you're no longer interested in these events, you can unsubscribe:</p>
+<pre><code>await subscription.unsubscribe()</code></pre>
+<h2 id="readme-custom-errors">Custom errors</h2>
+<p>Solidity's <a href="https://docs.soliditylang.org/en/v0.8.25/contracts.html#errors-and-the-revert-statement">custom errors</a> are supported. To use them, you declare their type
+and indicate in which contract functions they can occur. For instance, this is
+how you would define the "InsufficientBalance" error to match the definition in
+<a href="https://soliditylang.org/blog/2021/04/21/custom-errors/">this Solidity example</a>:</p>
+<pre><code><span class="hljs-keyword">type</span>
+  <span class="hljs-type">InsufficientBalance</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">SolidityError</span>
+    arguments: <span class="hljs-keyword">tuple</span>[available: <span class="hljs-type">UInt256</span>, required: <span class="hljs-type">UInt256</span>]</code></pre>
+<p>Notice that <code>InsufficientBalance</code> inherits from <code>SoldityError</code>, and that it has
+an <code>arguments</code> tuple whose fields match the definition in Solidity.</p>
+<p>You can use the <code>{.errors.}</code> pragma to declare that this error may occur in a
+contract function:</p>
+<pre><code><span class="hljs-keyword">proc</span> transfer*(token: <span class="hljs-type">Erc20Token</span>, recipient: <span class="hljs-type">Address</span>, amount: <span class="hljs-type">UInt256</span>)
+  <span class="hljs-meta">{.contract, errors:[InsufficientBalance].}</span></code></pre>
+<p>This allows you to write error handling code for the <code>transfer</code> function like
+this:</p>
+<pre><code><span class="hljs-keyword">try</span>:
+  await token.transfer(recipient, <span class="hljs-number">100</span>.u256)
+<span class="hljs-keyword">except</span> <span class="hljs-type">InsufficientBalance</span> <span class="hljs-keyword">as</span> error:
+  echo <span class="hljs-string">"insufficient balance"</span>
+  echo <span class="hljs-string">"available balance: "</span>, error.arguments.available
+  echo <span class="hljs-string">"required balance: "</span>, error.arguments.required</code></pre>
+<h2 id="readme-utilities">Utilities</h2>
+<p>This library ships with some optional modules that provides convenience utilities for you such as:</p>
+<ul>
+<li><code>ethers/erc20</code> module provides you with ERC20 token implementation and its events</li>
+</ul>
+<h2 id="readme-hardhat-websockets-workaround">Hardhat websockets workaround</h2>
+<p>If you're working with Hardhat, you might encounter an issue where <a href="https://github.com/NomicFoundation/hardhat/issues/2053">websocket subscriptions stop working after 5 minutes</a>.</p>
+<p>This library provides a workaround using the compile time <code>ws_resubscribe</code> symbol. When this symbol is defined and set to a value greater than 0, websocket subscriptions will automatically resubscribe after the amount of time (in seconds) specified. The recommended value is 240 seconds (4 minutes), eg <code>--define:ws_resubscribe=240</code>.</p>
+<h2 id="readme-contribution">Contribution</h2>
+<p>If you want to run the tests, then before running <code>nimble test</code>, you have to
+have installed NodeJS and started a testing node:</p>
+<pre><code><span class="hljs-meta">$ </span><span><span class="hljs-built_in">cd</span> testnode</span>
+<span class="hljs-meta">$ </span><span>npm ci</span>
+<span class="hljs-meta">$ </span><span>npm start</span></code></pre>
+<p>If you need to use different port for the RPC node, then you can start with <code>npm start -- --port 1111</code> and
+then run the tests with <code>ETHERS_TEST_PROVIDER=1111 nimble test</code>.</p>
+<h2 id="readme-thanks">Thanks</h2>
+<p>This library is inspired by the great work done by the <a href="https://docs.ethers.io/">ethers.js</a> (no
+affiliation) and <a href="https://github.com/status-im/nim-web3">nim-web3</a> developers.</p>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

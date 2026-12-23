@@ -1,122 +1,267 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>weave · Nim Package Directory</title>
+  <meta name="description" content="a state-of-the-art multithreading runtime">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/weave.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="weave · Nim Package Directory">
+  <meta property="og:description" content="a state-of-the-art multithreading runtime">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/weave.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/weave.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="weave · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="weave · Nim Package Directory">
+  <meta name="twitter:description" content="a state-of-the-art multithreading runtime">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/weave.jpg">
+  <meta name="twitter:image:alt" content="weave · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">weave</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">multithreading</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">parallelism</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">task-scheduler</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">scheduler</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">runtime</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">task-parallelism</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">data-parallelism</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">threadpool</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">a state-of-the-art multithreading runtime</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install weave" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:weave"
+           data-pagefind-sort="catalog:2924" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">weave</h1>
+      <span class="version">0.4.10</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>a state-of-the-art multithreading runtime</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=multithreading">multithreading</a>
+      
+        <a class="tag" href="/?tag=parallelism">parallelism</a>
+      
+        <a class="tag" href="/?tag=task-scheduler">task-scheduler</a>
+      
+        <a class="tag" href="/?tag=scheduler">scheduler</a>
+      
+        <a class="tag" href="/?tag=runtime">runtime</a>
+      
+        <a class="tag" href="/?tag=task-parallelism">task-parallelism</a>
+      
+        <a class="tag" href="/?tag=data-parallelism">data-parallelism</a>
+      
+        <a class="tag" href="/?tag=threadpool">threadpool</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Weave, a state-of-the-art multithreading runtime</h1>
-<p><a href="https://github.com/mratsim/weave/actions?query=workflow%3A%22Weave+CI%22+branch%3Amaster">  <img src="https://github.com/mratsim/weave/workflows/Weave%20CI/badge.svg" style="max-width: 100%;" alt="Github Actions CI" /></a><br />
-<a href="https://opensource.org/licenses/Apache-2.0">  <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" style="max-width: 100%;" alt="License: Apache" /></a>
-<a href="https://opensource.org/licenses/MIT">  <img src="https://img.shields.io/badge/License-MIT-blue.svg" style="max-width: 100%;" alt="License: MIT" /></a>
-<img src="https://img.shields.io/badge/stability-experimental-orange.svg" style="max-width: 100%;" alt="Stability: experimental" /></p>
-<p><em>&quot;Good artists borrow, great artists steal.&quot;</em> -- Pablo Picasso</p>
-<p>Weave (codenamed &quot;Project Picasso&quot;) is a multithreading runtime for the <a href="https://nim-lang.org/">Nim programming language</a>.</p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use weave">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install weave">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/mratsim/weave">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Mamy André-Ratsimbazafy</dd>
+          <dt>Owner</dt> <dd>mratsim</dd>
+          <dt>License</dt> <dd>MIT or Apache License 2.0</dd>
+          <dt>Last commit</dt> <dd>2023-12-09</dd>
+          <dt>Stars</dt> <dd>588</dd>
+          
+          <dt>Forks</dt> <dd>22</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/mratsim/weave/releases/tag/v0.4.10">v0.4.10</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/mratsim/weave/blob/HEAD/weave.nimble">weave.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.2.0</a></li>
+            
+              <li><a href="/pkg/synthesis.html">synthesis</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (3)</summary>
+          <ul><li><a href="/pkg/noptics.html">noptics</a></li><li><a href="/pkg/nmostr.html">nmostr</a></li><li><a href="/pkg/ferusgfx.html">ferusgfx</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>5</span></a>
+        
+        <a href="https://github.com/mratsim/weave/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/mratsim/weave/stargazers">588</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/mratsim/weave/forks">22</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/mratsim/weave/issues">43</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/mratsim/weave/pulls">1</a></dd></div>
+  </dl>
+  <p>Repository created 2019-07-20. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 213</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 70 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 213. Values below.">
+        
+          <rect x="1" y="54" width="8" height="46"><title>2019: 97</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2020: 213</title></rect>
+        
+          <rect x="21" y="59" width="8" height="41"><title>2021: 88</title></rect>
+        
+          <rect x="31" y="66" width="8" height="34"><title>2022: 72</title></rect>
+        
+          <rect x="41" y="65" width="8" height="35"><title>2023: 75</title></rect>
+        
+          <rect x="51" y="79" width="8" height="21"><title>2024: 44</title></rect>
+        
+          <rect x="61" y="89" width="8" height="11"><title>2025: 24</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2019</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2019</dt><dd>97</dd><dt>2020</dt><dd>213</dd><dt>2021</dt><dd>88</dd><dt>2022</dt><dd>72</dd><dt>2023</dt><dd>75</dd><dt>2024</dt><dd>44</dd><dt>2025</dt><dd>24</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/mratsim/weave/releases/tag/v0.4.10">v0.4.10</a><time datetime="2024-06-29">2024-06-29</time></td>
+          <td>2024-06-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/mratsim/weave/releases/tag/v0.4.0">v0.4.0</a> <small>Pre-release</small><time datetime="2020-04-04">2020-04-04</time></td>
+          <td>2020-04-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/mratsim/weave/releases/tag/v0.3.0">v0.3.0</a> <small>Pre-release</small><time datetime="2020-01-01">2020-01-01</time></td>
+          <td>2020-01-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/mratsim/weave/releases/tag/v0.2.0">v0.2.0</a> <small>Pre-release</small><time datetime="2019-12-22">2019-12-22</time></td>
+          <td>2019-12-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/mratsim/weave/releases/tag/v0.1.0">v0.1.0</a> <small>Pre-release</small><time datetime="2019-12-15">2019-12-15</time></td>
+          <td>2019-12-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/mratsim/weave/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-weave-a-state-of-the-art-multithreading-runtime">Weave, a state-of-the-art multithreading runtime</h1>
+<p><a href="https://github.com/mratsim/weave/actions?query=workflow%3A%22Weave+CI%22+branch%3Amaster"><img src="https://github.com/mratsim/weave/workflows/Weave%20CI/badge.svg" alt="Github Actions CI" loading="lazy" /></a><br /><a href="https://opensource.org/licenses/Apache-2.0"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License: Apache" loading="lazy" /></a>
+<a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" loading="lazy" /></a>
+<img src="https://img.shields.io/badge/stability-experimental-orange.svg" alt="Stability: experimental" loading="lazy" /></p>
+<p><em>"Good artists borrow, great artists steal."</em> -- Pablo Picasso</p>
+<p>Weave (codenamed "Project Picasso") is a multithreading runtime for the <a href="https://nim-lang.org/">Nim programming language</a>.</p>
 <p>It is continuously tested on Linux, MacOS and Windows for the following CPU architectures: x86, x86_64 and ARM64 with the C and C++ backends.</p>
 <p>Weave aims to provide a composable, high-performance, ultra-low overhead and fine-grained parallel runtime that frees developers from the common worries of
-&quot;are my tasks big enough to be parallelized?&quot;, &quot;what should be my grain size?&quot;, &quot;what if the time they take is completely unknown or different?&quot; or &quot;is parallel-for worth it if it&apos;s just a matrix addition? On what CPUs? What if it&apos;s exponentiation?&quot;.</p>
+"are my tasks big enough to be parallelized?", "what should be my grain size?", "what if the time they take is completely unknown or different?" or "is parallel-for worth it if it's just a matrix addition? On what CPUs? What if it's exponentiation?".</p>
 <p>Thorough benchmarks track Weave performance against industry standard runtimes in C/C++/Cilk language on both Task parallelism and Data parallelism with a variety of workloads:</p>
 <ul>
 <li>Compute-bound</li>
@@ -140,156 +285,196 @@ were not formally verified either.</p>
 <p>Weave does limit synchronization to only simple SPSC and MPSC channels which greatly reduces
 the potential bug surface.</p>
 </blockquote>
-<h2>Installation</h2>
+<h2 id="readme-installation">Installation</h2>
 <p>Weave can be simply installed with</p>
-<pre>  <code class="language-bash">nimble install weave
-</code></pre>
+<pre><code>nimble install weave</code></pre>
 <p>or for the devel version</p>
-<pre>  <code class="language-bash">nimble install weave@#master
-</code></pre>
+<pre><code>nimble install weave@#master</code></pre>
 <p>Weave requires at least Nim v1.2.0</p>
-<h2>Changelog</h2>
-<p>The latest changes are available in the <img src="changelog.md" style="max-width: 100%;" alt="changelog.md" />file.</p>
-<h2>Demos</h2>
-<p>A raytracing demo is available, head over to <a href="demos/raytracing">demos/raytracing</a>.</p>
-<p>  <img src="demos/raytracing/ray_trace_300samples_nim_threaded.png" style="max-width: 100%;" alt="ray_trace_300samples_nim_threaded.png" /></p>
-<h2>Table of Contents</h2>
+<h2 id="readme-changelog">Changelog</h2>
+<p>The latest changes are available in the <img src="https://raw.githubusercontent.com/mratsim/weave/HEAD/changelog.md" alt="changelog.md" loading="lazy" /> file.</p>
+<h2 id="readme-demos">Demos</h2>
+<p>A raytracing demo is available, head over to <a href="https://github.com/mratsim/weave/blob/HEAD/demos/raytracing">demos/raytracing</a>.</p>
+<p><img src="https://raw.githubusercontent.com/mratsim/weave/HEAD/demos/raytracing/ray_trace_300samples_nim_threaded.png" alt="ray_trace_300samples_nim_threaded.png" loading="lazy" /></p>
+<h2 id="readme-table-of-contents">Table of Contents</h2>
 <ul>
-<li><a href="#weave-a-state-of-the-art-multithreading-runtime">Weave, a state-of-the-art multithreading runtime</a>
-<ul>
-<li>  <a href="#installation">Installation</a></li>
-<li>  <a href="#changelog">Changelog</a></li>
-<li>  <a href="#demos">Demos</a></li>
-<li>  <a href="#table-of-contents">Table of Contents</a></li>
-<li><a href="#api">API</a>
-<ul>
-<li>  <a href="#task-parallelism">Task parallelism</a></li>
-<li><a href="#data-parallelism">Data parallelism</a>
-<ul>
-<li>  <a href="#strided-loops">Strided loops</a></li>
+<li><a href="#readme-weave-a-state-of-the-art-multithreading-runtime">Weave, a state-of-the-art multithreading runtime</a><ul>
+<li><a href="#readme-installation">Installation</a></li>
+<li><a href="#readme-changelog">Changelog</a></li>
+<li><a href="#readme-demos">Demos</a></li>
+<li><a href="#readme-table-of-contents">Table of Contents</a></li>
+<li><a href="#readme-api">API</a><ul>
+<li><a href="#readme-task-parallelism">Task parallelism</a></li>
+<li><a href="#readme-data-parallelism">Data parallelism</a><ul>
+<li><a href="#readme-strided-loops">Strided loops</a></li>
 </ul>
 </li>
-<li><a href="#complete-list">Complete list</a>
-<ul>
-<li>  <a href="#root-thread">Root thread</a></li>
-<li>  <a href="#weave-worker-thread">Weave worker thread</a></li>
-<li>  <a href="#foreign-thread--background-service-experimental">Foreign thread &amp; Background service (experimental)</a></li>
+<li><a href="#readme-complete-list">Complete list</a><ul>
+<li><a href="#readme-root-thread">Root thread</a></li>
+<li><a href="#readme-weave-worker-thread">Weave worker thread</a></li>
+<li><a href="#readme-foreign-thread--background-service-experimental">Foreign thread &amp; Background service (experimental)</a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li><a href="#platforms-supported">Platforms supported</a>
-<ul>
-<li>  <a href="#c-compilation">C++ compilation</a></li>
-<li>  <a href="#windows-32-bit">Windows 32-bit</a></li>
-<li>  <a href="#resource-restricted-devices">Resource-restricted devices</a></li>
+<li><a href="#readme-platforms-supported">Platforms supported</a><ul>
+<li><a href="#readme-c-compilation">C++ compilation</a></li>
+<li><a href="#readme-windows-32-bit">Windows 32-bit</a></li>
+<li><a href="#readme-resource-restricted-devices">Resource-restricted devices</a></li>
 </ul>
 </li>
-<li><a href="#backoff-mechanism">Backoff mechanism</a>
-<ul>
-<li>  <a href="#weave-using-all-cpus">Weave using all CPUs</a></li>
+<li><a href="#readme-backoff-mechanism">Backoff mechanism</a><ul>
+<li><a href="#readme-weave-using-all-cpus">Weave using all CPUs</a></li>
 </ul>
 </li>
-<li><a href="#experimental-features">Experimental features</a>
-<ul>
-<li><a href="#data-parallelism-experimental-features">Data parallelism (experimental features)</a>
-<ul>
-<li>  <a href="#awaitable-loop">Awaitable loop</a></li>
-<li>  <a href="#parallel-for-staged">Parallel For Staged</a></li>
-<li>  <a href="#parallel-reduction">Parallel Reduction</a></li>
+<li><a href="#readme-experimental-features">Experimental features</a><ul>
+<li><a href="#readme-data-parallelism-experimental-features">Data parallelism (experimental features)</a><ul>
+<li><a href="#readme-awaitable-loop">Awaitable loop</a></li>
+<li><a href="#readme-parallel-for-staged">Parallel For Staged</a></li>
+<li><a href="#readme-parallel-reduction">Parallel Reduction</a></li>
 </ul>
 </li>
-<li><a href="#dataflow-parallelism">Dataflow parallelism</a>
-<ul>
-<li>  <a href="#delayed-computation-with-single-dependencies">Delayed computation with single dependencies</a></li>
-<li>  <a href="#delayed-computation-with-multiple-dependencies">Delayed computation with multiple dependencies</a></li>
-<li>  <a href="#delayed-loop-computation">Delayed loop computation</a></li>
+<li><a href="#readme-dataflow-parallelism">Dataflow parallelism</a><ul>
+<li><a href="#readme-delayed-computation-with-single-dependencies">Delayed computation with single dependencies</a></li>
+<li><a href="#readme-delayed-computation-with-multiple-dependencies">Delayed computation with multiple dependencies</a></li>
+<li><a href="#readme-delayed-loop-computation">Delayed loop computation</a></li>
 </ul>
 </li>
-<li>  <a href="#lazy-allocation-of-flowvars">Lazy Allocation of Flowvars</a></li>
+<li><a href="#readme-lazy-allocation-of-flowvars">Lazy Allocation of Flowvars</a></li>
 </ul>
 </li>
-<li>  <a href="#limitations">Limitations</a></li>
-<li>  <a href="#statistics">Statistics</a></li>
-<li>  <a href="#tuning">Tuning</a></li>
-<li>  <a href="#unique-features">Unique features</a></li>
-<li>  <a href="#research">Research</a></li>
-<li>  <a href="#license">License</a></li>
+<li><a href="#readme-limitations">Limitations</a></li>
+<li><a href="#readme-statistics">Statistics</a></li>
+<li><a href="#readme-tuning">Tuning</a></li>
+<li><a href="#readme-unique-features">Unique features</a></li>
+<li><a href="#readme-research">Research</a></li>
+<li><a href="#readme-license">License</a></li>
 </ul>
 </li>
 </ul>
-<h2>API</h2>
-<h3>Task parallelism</h3>
+<h2 id="readme-api">API</h2>
+<h3 id="readme-task-parallelism">Task parallelism</h3>
 <p>Weave provides a simple API based on spawn/sync which works like async/await for IO-based futures.</p>
 <p>The traditional parallel recursive Fibonacci would be written like this:</p>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">weave</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">fib</span>(<span class="ide">n</span>: <span class="ide">int</span>): <span class="ide">int</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="com"># int64 on x86-64</span></div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> <span class="ide">n</span> <span class="op">&lt;</span> <span class="num">2</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">return</span> <span class="ide">n</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">x</span> <span class="op">=</span> <span class="ide">spawn</span> <span class="ide">fib</span>(<span class="ide">n</span><span class="op">-</span><span class="num">1</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">y</span> <span class="op">=</span> <span class="ide">fib</span>(<span class="ide">n</span><span class="op">-</span><span class="num">2</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">result</span> <span class="op">=</span> <span class="ide">sync</span>(<span class="ide">x</span>) <span class="op">+</span> <span class="ide">y</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">main</span>() <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">n</span> <span class="op">=</span> <span class="num">20</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">init</span>(<span class="ide">Weave</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">f</span> <span class="op">=</span> <span class="ide">fib</span>(<span class="ide">n</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">exit</span>(<span class="ide">Weave</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">f</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">main</span>()</div></div>  </code></pre>
-<h3>Data parallelism</h3>
+<pre><code><span class="hljs-keyword">import</span> weave
+
+<span class="hljs-keyword">proc</span> fib(n: <span class="hljs-type">int</span>): <span class="hljs-type">int</span> =
+  <span class="hljs-comment"># int64 on x86-64</span>
+  <span class="hljs-keyword">if</span> n &lt; <span class="hljs-number">2</span>:
+    <span class="hljs-keyword">return</span> n
+
+  <span class="hljs-keyword">let</span> x = spawn fib(n-<span class="hljs-number">1</span>)
+  <span class="hljs-keyword">let</span> y = fib(n-<span class="hljs-number">2</span>)
+
+  <span class="hljs-built_in">result</span> = sync(x) + y
+
+<span class="hljs-keyword">proc</span> main() =
+  <span class="hljs-keyword">var</span> n = <span class="hljs-number">20</span>
+
+  init(<span class="hljs-type">Weave</span>)
+  <span class="hljs-keyword">let</span> f = fib(n)
+  exit(<span class="hljs-type">Weave</span>)
+
+  echo f
+
+main()</code></pre>
+<h3 id="readme-data-parallelism">Data parallelism</h3>
 <p>Weave provides nestable parallel for loop.</p>
 <p>A nested matrix transposition would be written like this:</p>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">weave</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">func</span> <span class="ide">initialize</span>(<span class="ide">buffer</span>: <span class="kwd">ptr</span> <span class="ide">UncheckedArray</span>[<span class="ide">float32</span>], <span class="ide">len</span>: <span class="ide">int</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">for</span> <span class="ide">i</span> <span class="kwd">in</span> <span class="num">0</span> <span class="op">..&lt;</span> <span class="ide">len</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">buffer</span>[<span class="ide">i</span>] <span class="op">=</span> <span class="ide">i</span><span class="op">.</span><span class="ide">float32</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">transpose</span>(<span class="ide">M</span>, <span class="ide">N</span>: <span class="ide">int</span>, <span class="ide">bufIn</span>, <span class="ide">bufOut</span>: <span class="kwd">ptr</span> <span class="ide">UncheckedArray</span>[<span class="ide">float32</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="com">## Transpose a MxN matrix into a NxM matrix with nested for loops</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">parallelFor</span> <span class="ide">j</span> <span class="kwd">in</span> <span class="num">0</span> <span class="op">..&lt;</span> <span class="ide">N</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">captures</span>: {<span class="ide">M</span>, <span class="ide">N</span>, <span class="ide">bufIn</span>, <span class="ide">bufOut</span>}</div></div><div class="line"><div class="line-content">    <span class="ide">parallelFor</span> <span class="ide">i</span> <span class="kwd">in</span> <span class="num">0</span> <span class="op">..&lt;</span> <span class="ide">M</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">captures</span>: {<span class="ide">j</span>, <span class="ide">M</span>, <span class="ide">N</span>, <span class="ide">bufIn</span>, <span class="ide">bufOut</span>}</div></div><div class="line"><div class="line-content">      <span class="ide">bufOut</span>[<span class="ide">j</span><span class="op">*</span><span class="ide">M</span><span class="op">+</span><span class="ide">i</span>] <span class="op">=</span> <span class="ide">bufIn</span>[<span class="ide">i</span><span class="op">*</span><span class="ide">N</span><span class="op">+</span><span class="ide">j</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">main</span>() <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">M</span> <span class="op">=</span> <span class="num">200</span></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">N</span> <span class="op">=</span> <span class="num">2000</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">input</span> <span class="op">=</span> <span class="ide">newSeq</span>[<span class="ide">float32</span>](<span class="ide">M</span><span class="op">*</span><span class="ide">N</span>)</div></div><div class="line"><div class="line-content">  <span class="com"># We can&apos;t work with seq directly as it&apos;s managed by GC, take a ptr to the buffer.</span></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">bufIn</span> <span class="op">=</span> <span class="kwd">cast</span>[<span class="kwd">ptr</span> <span class="ide">UncheckedArray</span>[<span class="ide">float32</span>]](<span class="ide">input</span>[<span class="num">0</span>]<span class="op">.</span><span class="ide">unsafeAddr</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">bufIn</span><span class="op">.</span><span class="ide">initialize</span>(<span class="ide">M</span><span class="op">*</span><span class="ide">N</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">output</span> <span class="op">=</span> <span class="ide">newSeq</span>[<span class="ide">float32</span>](<span class="ide">N</span><span class="op">*</span><span class="ide">M</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">bufOut</span> <span class="op">=</span> <span class="kwd">cast</span>[<span class="kwd">ptr</span> <span class="ide">UncheckedArray</span>[<span class="ide">float32</span>]](<span class="ide">output</span>[<span class="num">0</span>]<span class="op">.</span><span class="kwd">addr</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">init</span>(<span class="ide">Weave</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">transpose</span>(<span class="ide">M</span>, <span class="ide">N</span>, <span class="ide">bufIn</span>, <span class="ide">bufOut</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">exit</span>(<span class="ide">Weave</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">main</span>()</div></div>  </code></pre>
-<h4>Strided loops</h4>
+<pre><code><span class="hljs-keyword">import</span> weave
+
+<span class="hljs-keyword">func</span> initialize(buffer: <span class="hljs-keyword">ptr</span> <span class="hljs-type">UncheckedArray</span>[<span class="hljs-type">float32</span>], len: <span class="hljs-type">int</span>) =
+  <span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> ..&lt; len:
+    buffer[i] = i.<span class="hljs-type">float32</span>
+
+<span class="hljs-keyword">proc</span> transpose(M, N: <span class="hljs-type">int</span>, bufIn, bufOut: <span class="hljs-keyword">ptr</span> <span class="hljs-type">UncheckedArray</span>[<span class="hljs-type">float32</span>]) =
+  <span class="hljs-comment">## Transpose a MxN matrix into a NxM matrix with nested for loops</span>
+
+  parallelFor j <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> ..&lt; N:
+    captures: {M, N, bufIn, bufOut}
+    parallelFor i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> ..&lt; M:
+      captures: {j, M, N, bufIn, bufOut}
+      bufOut[j*M+i] = bufIn[i*N+j]
+
+<span class="hljs-keyword">proc</span> main() =
+  <span class="hljs-keyword">let</span> M = <span class="hljs-number">200</span>
+  <span class="hljs-keyword">let</span> N = <span class="hljs-number">2000</span>
+
+  <span class="hljs-keyword">let</span> input = newSeq[<span class="hljs-type">float32</span>](M*N)
+  <span class="hljs-comment"># We can't work with seq directly as it's managed by GC, take a ptr to the buffer.</span>
+  <span class="hljs-keyword">let</span> bufIn = <span class="hljs-keyword">cast</span>[<span class="hljs-keyword">ptr</span> <span class="hljs-type">UncheckedArray</span>[<span class="hljs-type">float32</span>]](input[<span class="hljs-number">0</span>].unsafeAddr)
+  bufIn.initialize(M*N)
+
+  <span class="hljs-keyword">var</span> output = newSeq[<span class="hljs-type">float32</span>](N*M)
+  <span class="hljs-keyword">let</span> bufOut = <span class="hljs-keyword">cast</span>[<span class="hljs-keyword">ptr</span> <span class="hljs-type">UncheckedArray</span>[<span class="hljs-type">float32</span>]](output[<span class="hljs-number">0</span>].<span class="hljs-keyword">addr</span>)
+
+  init(<span class="hljs-type">Weave</span>)
+  transpose(M, N, bufIn, bufOut)
+  exit(<span class="hljs-type">Weave</span>)
+
+main()</code></pre>
+<h4 id="readme-strided-loops">Strided loops</h4>
 <p>You might want to use loops with a non unit-stride, this can be done with the following syntax.</p>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">weave</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">init</span>(<span class="ide">Weave</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># expandMacros:</span></div></div><div class="line"><div class="line-content"><span class="ide">parallelForStrided</span> <span class="ide">i</span> <span class="kwd">in</span> <span class="num">0</span> <span class="op">..&lt;</span> <span class="num">100</span>, <span class="ide">stride</span> <span class="op">=</span> <span class="num">30</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">parallelForStrided</span> <span class="ide">j</span> <span class="kwd">in</span> <span class="num">0</span> <span class="op">..&lt;</span> <span class="num">200</span>, <span class="ide">stride</span> <span class="op">=</span> <span class="num">60</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">captures</span>: {<span class="ide">i</span>}</div></div><div class="line"><div class="line-content">    <span class="ide">log</span>(<span class="str">&quot;Matrix[%d, %d] (thread %d)</span>\n<span class="str">&quot;</span>, <span class="ide">i</span>, <span class="ide">j</span>, <span class="ide">myID</span>())</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">exit</span>(<span class="ide">Weave</span>)</div></div>  </code></pre>
-<h3>Complete list</h3>
+<pre><code><span class="hljs-keyword">import</span> weave
+
+init(<span class="hljs-type">Weave</span>)
+
+<span class="hljs-comment"># expandMacros:</span>
+parallelForStrided i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> ..&lt; <span class="hljs-number">100</span>, stride = <span class="hljs-number">30</span>:
+  parallelForStrided j <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> ..&lt; <span class="hljs-number">200</span>, stride = <span class="hljs-number">60</span>:
+    captures: {i}
+    log(<span class="hljs-string">"Matrix[%d, %d] (thread %d)\n"</span>, i, j, myID())
+
+exit(<span class="hljs-type">Weave</span>)</code></pre>
+<h3 id="readme-complete-list">Complete list</h3>
 <p>We separate the list depending on the threading context</p>
-<h4>Root thread</h4>
+<h4 id="readme-root-thread">Root thread</h4>
 <p>The root thread is the thread that started the Weave runtime. It has special privileges.</p>
 <ul>
-<li><code>init(Weave)</code>, <code>exit(Weave)</code> to start and stop the runtime. Forgetting this will give you nil pointer exceptions on spawn.<br />
-The thread that calls <code>init</code> will become the root thread.</li>
+<li><code>init(Weave)</code>, <code>exit(Weave)</code> to start and stop the runtime. Forgetting this will give you nil pointer exceptions on spawn.<br />The thread that calls <code>init</code> will become the root thread.</li>
 <li><code>syncRoot(Weave)</code> is a global barrier. The root thread will not continue beyond
 until all tasks in the runtime are finished.</li>
 </ul>
-<h4>Weave worker thread</h4>
+<h4 id="readme-weave-worker-thread">Weave worker thread</h4>
 <p>A worker thread is automatically created per (logical) core on the machine.
 The root thread is also a worker thread.
 Worker threads are tuned to maximize throughput of computational <strong>tasks</strong>.</p>
 <ul>
-<li>
-<p><code>spawn fnCall(args)</code> which spawns a function that may run on another thread and gives you an awaitable <code>Flowvar</code> handle.</p>
+<li><p><code>spawn fnCall(args)</code> which spawns a function that may run on another thread and gives you an awaitable <code>Flowvar</code> handle.</p>
 </li>
-<li>
-<p><code>newFlowEvent</code>, <code>trigger</code>, <code>spawnOnEvent</code> and <code>spawnOnEvents</code> (experimental) to delay a task until some dependencies are met. This allows expressing precise data dependencies and producer-consumer relationships.</p>
+<li><p><code>newFlowEvent</code>, <code>trigger</code>, <code>spawnOnEvent</code> and <code>spawnOnEvents</code> (experimental) to delay a task until some dependencies are met. This allows expressing precise data dependencies and producer-consumer relationships.</p>
 </li>
-<li>
-<p><code>sync(Flowvar)</code> will await a Flowvar and block until you receive a result.</p>
+<li><p><code>sync(Flowvar)</code> will await a Flowvar and block until you receive a result.</p>
 </li>
-<li>
-<p><code>isReady(Flowvar)</code> will check if <code>sync</code> will actually block or return the result immediately.</p>
+<li><p><code>isReady(Flowvar)</code> will check if <code>sync</code> will actually block or return the result immediately.</p>
 </li>
-<li>
-<p><code>syncScope</code> is a scope barrier. The thread will not move beyond the scope until
+<li><p><code>syncScope</code> is a scope barrier. The thread will not move beyond the scope until
 all tasks and parallel loops spawned and their descendants are finished.
 <code>syncScope</code> is composable, it can be called by any thread, it can be nested.
 It has the syntax of a block statement:</p>
-<pre>  <code class="language-Nim">syncScope():
-  parallelFor i in 0 ..&lt; N:
+<pre><code>syncScope():
+  parallelFor i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> ..&lt; N:
     captures: {a, b}
-    parallelFor j in 0 ..&lt; N:
+    parallelFor j <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> ..&lt; N:
       captures: {i, a, b}
-  spawn foo()
-</code></pre>
+  spawn foo()</code></pre>
 <p>In this example, the thread encountering syncScope will create all the tasks for parallel loop i, will spawn foo() and then will be waiting at the end of the scope.
 A thread blocked at the end of its scope is not idle, it still helps processing all the work existing and that
 may be created by the current tasks.</p>
 </li>
-<li>
-<p><code>parallelFor</code>, <code>parallelForStrided</code>, <code>parallelForStaged</code>, <code>parallelForStagedStrided</code> are described above and in the experimental section.</p>
+<li><p><code>parallelFor</code>, <code>parallelForStrided</code>, <code>parallelForStaged</code>, <code>parallelForStagedStrided</code> are described above and in the experimental section.</p>
 </li>
-<li>
-<p><code>loadBalance(Weave)</code> gives the runtime the opportunity to distribute work. Insert this within long computation as due to Weave design, it&apos;s the busy workers that are also in charge of load balancing. This is done automatically when using <code>parallelFor</code>.</p>
+<li><p><code>loadBalance(Weave)</code> gives the runtime the opportunity to distribute work. Insert this within long computation as due to Weave design, it's the busy workers that are also in charge of load balancing. This is done automatically when using <code>parallelFor</code>.</p>
 </li>
-<li>
-<p><code>isSpawned(Flowvar)</code> allows you to build speculative algorithm where a thread is spawned only if certain conditions are valid. See the <code>nqueens</code> benchmark for an example.</p>
+<li><p><code>isSpawned(Flowvar)</code> allows you to build speculative algorithm where a thread is spawned only if certain conditions are valid. See the <code>nqueens</code> benchmark for an example.</p>
 </li>
-<li>
-<p><code>getThreadId(Weave)</code> returns a unique thread ID. The thread ID is in the range 0 ..&lt; number of threads.</p>
+<li><p><code>getThreadId(Weave)</code> returns a unique thread ID. The thread ID is in the range 0 ..&lt; number of threads.</p>
 </li>
 </ul>
 <p>The max number of worker threads can be configured by the environment variable WEAVE_NUM_THREADS
 and default to your number of logical cores (including HyperThreading).
-Weave uses Nim&apos;s <code>countProcessors()</code> in <code>std/cpuinfo</code></p>
-<h4>Foreign thread &amp; Background service (experimental)</h4>
+Weave uses Nim's <code>countProcessors()</code> in <code>std/cpuinfo</code></p>
+<h4 id="readme-foreign-thread--background-service-experimental">Foreign thread &amp; Background service (experimental)</h4>
 <p>Weave can also be run as a background service and process <code>jobs</code> similar to the <code>Executor</code> concept in C++.
 Jobs will be processed in FIFO order.</p>
 <blockquote>
@@ -299,19 +484,15 @@ and submit/waitFor on a foreign thread may be removed in the future.</p>
 </blockquote>
 <p>A background service can be started with either:</p>
 <ul>
-<li>  <code>thr.runInBackground(Weave)</code></li>
+<li><code>thr.runInBackground(Weave)</code></li>
 <li>or <code>thr.runInBackground(Weave, signalShutdown: ptr Atomic[bool])</code></li>
 </ul>
 <p>with <code>thr</code> an uninitialized <code>Thread[void]</code> or <code>Thread[ptr Atomic[bool]]</code></p>
 <p>Then the foreign thread should call:</p>
 <ul>
-<li>
-<p><code>setupSubmitterThread(Weave)</code>: Configure a thread so that it can send jobs to a background Weave service
-and on shutdown</p>
-</li>
-<li>
-<p><code>waitUntilReady(Weave)</code>: Block the foreign thread until the Weave runtime is ready to accept jobs.</p>
-</li>
+<li><code>setupSubmitterThread(Weave)</code>: Configure a thread so that it can send jobs to a background Weave service
+and on shutdown</li>
+<li><code>waitUntilReady(Weave)</code>: Block the foreign thread until the Weave runtime is ready to accept jobs.</li>
 </ul>
 <p>and for shutdown</p>
 <ul>
@@ -329,85 +510,157 @@ and on shutdown</p>
 <p>If <code>runInBackground()</code> does not provide fine enough control, a Weave background event loop
 can be customized using the following primitive:</p>
 <ul>
-<li>at a very low-level:
-<ul>
+<li>at a very low-level:<ul>
 <li>The root thread primitives: <code>init(Weave)</code> and <code>exit(Weave)</code></li>
 <li><code>processAllandTryPark(Weave)</code>: Process all pending jobs and try sleeping. The sleep may fail to avoid deadlocks
-if a job is submitted concurrently. This should be used in a <code>while true</code> event loop.</li>
+  if a job is submitted concurrently. This should be used in a <code>while true</code> event loop.</li>
 </ul>
 </li>
-<li>at a medium level:
-<ul>
+<li>at a medium level:<ul>
 <li><code>runForever(Weave)</code>: Start a never-ending event loop that processes all pending jobs and sleep until new work arrives.</li>
 <li><code>runUntil(Weave, signalShutdown: ptr Atomic[bool])</code>: Start an event-loop that quits on signal.</li>
 </ul>
 </li>
 </ul>
 <p>For example:</p>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">runUntil</span><span class="op">*</span>(<span class="ide">_</span>: <span class="ide">typedesc</span>[<span class="ide">Weave</span>], <span class="ide">signal</span>: <span class="kwd">ptr</span> <span class="ide">Atomic</span>[<span class="ide">bool</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="com">## Start a Weave event loop until signal is true on the current thread.</span></div></div><div class="line"><div class="line-content">  <span class="com">## It wakes-up on job submission, handles multithreaded load balancing,</span></div></div><div class="line"><div class="line-content">  <span class="com">## help process tasks</span></div></div><div class="line"><div class="line-content">  <span class="com">## and spin down when there is no work anymore.</span></div></div><div class="line"><div class="line-content">  <span class="ide">preCondition</span>: <span class="kwd">not</span> <span class="ide">signal</span><span class="op">.</span><span class="ide">isNil</span></div></div><div class="line"><div class="line-content">  <span class="kwd">while</span> <span class="kwd">not</span> <span class="ide">signal</span>[]<span class="op">.</span><span class="ide">load</span>(<span class="ide">moRelaxed</span>):</div></div><div class="line"><div class="line-content">    <span class="ide">processAllandTryPark</span>(<span class="ide">Weave</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">syncRoot</span>(<span class="ide">Weave</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">runInBackground</span><span class="op">*</span>(</div></div><div class="line"><div class="line-content">       <span class="ide">_</span>: <span class="ide">typedesc</span>[<span class="ide">Weave</span>],</div></div><div class="line"><div class="line-content">       <span class="ide">signalShutdown</span>: <span class="kwd">ptr</span> <span class="ide">Atomic</span>[<span class="ide">bool</span>]</div></div><div class="line"><div class="line-content">     ): <span class="ide">Thread</span>[<span class="kwd">ptr</span> <span class="ide">Atomic</span>[<span class="ide">bool</span>]] <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="com">## Start the Weave runtime on a background thread.</span></div></div><div class="line"><div class="line-content">  <span class="com">## It wakes-up on job submissions, handles multithreaded load balancing,</span></div></div><div class="line"><div class="line-content">  <span class="com">## help process tasks</span></div></div><div class="line"><div class="line-content">  <span class="com">## and spin down when there is no work anymore.</span></div></div><div class="line"><div class="line-content">  <span class="kwd">proc</span> <span class="ide">eventLoop</span>(<span class="ide">shutdown</span>: <span class="kwd">ptr</span> <span class="ide">Atomic</span>[<span class="ide">bool</span>]) {<span class="op">.</span><span class="ide">thread</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">init</span>(<span class="ide">Weave</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">Weave</span><span class="op">.</span><span class="ide">runUntil</span>(<span class="ide">shutdown</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">exit</span>(<span class="ide">Weave</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">result</span><span class="op">.</span><span class="ide">createThread</span>(<span class="ide">eventLoop</span>, <span class="ide">signalShutdown</span>)</div></div>  </code></pre>
-<h2>Platforms supported</h2>
+<pre><code><span class="hljs-keyword">proc</span> runUntil*(_: typedesc[<span class="hljs-type">Weave</span>], signal: <span class="hljs-keyword">ptr</span> <span class="hljs-type">Atomic</span>[<span class="hljs-type">bool</span>]) =
+  <span class="hljs-comment">## Start a Weave event loop until signal is true on the current thread.</span>
+  <span class="hljs-comment">## It wakes-up on job submission, handles multithreaded load balancing,</span>
+  <span class="hljs-comment">## help process tasks</span>
+  <span class="hljs-comment">## and spin down when there is no work anymore.</span>
+  preCondition: <span class="hljs-keyword">not</span> signal.isNil
+  <span class="hljs-keyword">while</span> <span class="hljs-keyword">not</span> signal[].load(moRelaxed):
+    processAllandTryPark(<span class="hljs-type">Weave</span>)
+  syncRoot(<span class="hljs-type">Weave</span>)
+
+<span class="hljs-keyword">proc</span> runInBackground*(
+       _: typedesc[<span class="hljs-type">Weave</span>],
+       signalShutdown: <span class="hljs-keyword">ptr</span> <span class="hljs-type">Atomic</span>[<span class="hljs-type">bool</span>]
+     ): <span class="hljs-type">Thread</span>[<span class="hljs-keyword">ptr</span> <span class="hljs-type">Atomic</span>[<span class="hljs-type">bool</span>]] =
+  <span class="hljs-comment">## Start the Weave runtime on a background thread.</span>
+  <span class="hljs-comment">## It wakes-up on job submissions, handles multithreaded load balancing,</span>
+  <span class="hljs-comment">## help process tasks</span>
+  <span class="hljs-comment">## and spin down when there is no work anymore.</span>
+  <span class="hljs-keyword">proc</span> eventLoop(shutdown: <span class="hljs-keyword">ptr</span> <span class="hljs-type">Atomic</span>[<span class="hljs-type">bool</span>]) <span class="hljs-meta">{.thread.}</span> =
+    init(<span class="hljs-type">Weave</span>)
+    <span class="hljs-type">Weave</span>.runUntil(shutdown)
+    exit(<span class="hljs-type">Weave</span>)
+  <span class="hljs-built_in">result</span>.createThread(eventLoop, signalShutdown)</code></pre>
+<h2 id="readme-platforms-supported">Platforms supported</h2>
 <p>Weave supports all platforms with <code>pthread</code> and Windows.
 Missing pthread functionality may be emulated or unused.
 For example on MacOS, the <code>pthread</code> implementation does not expose barrier functionality or affinity settings.</p>
-<h3>C++ compilation</h3>
+<h3 id="readme-c-compilation">C++ compilation</h3>
 <p>The <code>syncScope</code> feature will not compile correctly in C++ mode if it is used in a for loop.
-Upstream: https://github.com/nim-lang/Nim/issues/14118</p>
-<h3>Windows 32-bit</h3>
+Upstream: <a href="https://github.com/nim-lang/Nim/issues/14118">https://github.com/nim-lang/Nim/issues/14118</a></p>
+<h3 id="readme-windows-32-bit">Windows 32-bit</h3>
 <p>Windows 32-bit targets cannot use the MinGW compiler as it is missing support
 for <code>EnterSynchronizationBarrier</code>. MSVC should work instead.</p>
-<h3>Resource-restricted devices</h3>
+<h3 id="readme-resource-restricted-devices">Resource-restricted devices</h3>
 <p>Weave uses a flexible and efficient memory subsystem that has been optimized for a wide range of hardware: low power Raspberry Pi, phones, laptops, desktops and 30+ cores workstations.
 It currently assumes by default that 16KB at least are available on your hardware for a memory pool and that this memory pool can grow as needed.
 This can be tuned with <code>-d:WV_MemArenaSize=2048</code> to have the base pool use 2KB for example.
 The pool size should be a multiple of 256 bytes.
 PRs to improve support of very restricted devices are welcome.</p>
-<h2>Backoff mechanism</h2>
+<h2 id="readme-backoff-mechanism">Backoff mechanism</h2>
 <p>A Backoff mechanism is enabled by default. It allows workers with no tasks to sleep instead of spinning aimlessly and burning CPU cycles.</p>
 <p>It can be disabled with <code>-d:WV_Backoff=off</code>.</p>
-<h3>Weave using all CPUs</h3>
-<p>Weave multithreading is cooperative, idle threads send steal requests instead of actively stealing in other workers queue. This is called &quot;work-requesting&quot; in the literature as opposed to &quot;work-stealing&quot;.</p>
+<h3 id="readme-weave-using-all-cpus">Weave using all CPUs</h3>
+<p>Weave multithreading is cooperative, idle threads send steal requests instead of actively stealing in other workers queue. This is called "work-requesting" in the literature as opposed to "work-stealing".</p>
 <p>This means that a thread sleeping or stuck in a long computation may starve other threads and they will spin burning CPU cycles.</p>
 <ul>
-<li>Don&apos;t sleep or block a thread as this blocks Weave scheduler. This is a similar to <code>async</code>/<code>await</code> libraries.</li>
+<li>Don't sleep or block a thread as this blocks Weave scheduler. This is a similar to <code>async</code>/<code>await</code> libraries.</li>
 <li>If you really need to sleep or block the root thread, make sure to empty all the tasks beforehand with <code>syncRoot(Weave)</code> in the root thread. The child threads will be put to sleep until new tasks are spawned.</li>
 <li>The <code>loadBalance(Weave)</code> call can be used in the middle of heavy computations to force the worker to answer steal requests. This is automatically done in <code>parallelFor</code> loops.
 <code>loadBalance(Weave)</code> is a very fast call that makes a worker thread checks its queue
 and dispatch its pending tasks to others. It does not block.</li>
 </ul>
 <p>We call the root thread the thread that called <code>init(Weave)</code></p>
-<h2>Experimental features</h2>
+<h2 id="readme-experimental-features">Experimental features</h2>
 <p>Experimental features might see API and/or implementation changes.</p>
 <p>For example both parallelForStaged and parallelReduce allow reductions but
 parallelForStaged is more flexible, it however requires explicit use of locks and/or atomics.</p>
 <p>LazyFlowvars may be enabled by default for certain sizes or if escape analysis become possible
 or if we prevent Flowvar from escaping their scope.</p>
-<h3>Data parallelism (experimental features)</h3>
-<h4>Awaitable loop</h4>
+<h3 id="readme-data-parallelism-experimental-features">Data parallelism (experimental features)</h3>
+<h4 id="readme-awaitable-loop">Awaitable loop</h4>
 <p>Loops can be awaited. Awaitable loops return a normal Flowvar.</p>
 <p>This blocks the thread that spawned the parallel loop from continuing until the loop is resolved. The thread does not stay idle and will steal and run other tasks while being blocked.</p>
 <p>Calling <code>sync</code> on the awaitable loop Flowvar will return <code>true</code> for the last thread to exit the loop and <code>false</code> for the others.</p>
 <ul>
 <li>Due to dynamic load-balancing, an unknown amount of threads will execute the loop.</li>
-<li>It&apos;s the thread that spawned the loop task that will always be the last thread to exit.
+<li>It's the thread that spawned the loop task that will always be the last thread to exit.
 The <code>false</code> value is only internal to <code>Weave</code>.</li>
 </ul>
 <blockquote>
 <p>⚠️ This is not a barrier: if that loop spawns tasks (including via a nested loop) and exits, the thread will continue, it will not wait for the grandchildren tasks to be finished. Use a <code>syncScope</code> section to wait on all tasks and descendants including grandchildren.</p>
 </blockquote>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">weave</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">init</span>(<span class="ide">Weave</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># expandMacros:</span></div></div><div class="line"><div class="line-content"><span class="ide">parallelFor</span> <span class="ide">i</span> <span class="kwd">in</span> <span class="num">0</span> <span class="op">..&lt;</span> <span class="num">10</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">awaitable</span>: <span class="ide">iLoop</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;iteration: &quot;</span>, <span class="ide">i</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">wasLastThread</span> <span class="op">=</span> <span class="ide">sync</span>(<span class="ide">iLoop</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">wasLastThread</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">exit</span>(<span class="ide">Weave</span>)</div></div>  </code></pre>
-<h4>Parallel For Staged</h4>
+<pre><code><span class="hljs-keyword">import</span> weave
+
+init(<span class="hljs-type">Weave</span>)
+
+<span class="hljs-comment"># expandMacros:</span>
+parallelFor i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> ..&lt; <span class="hljs-number">10</span>:
+  awaitable: iLoop
+  echo <span class="hljs-string">"iteration: "</span>, i
+
+<span class="hljs-keyword">let</span> wasLastThread = sync(iLoop)
+echo wasLastThread
+
+exit(<span class="hljs-type">Weave</span>)</code></pre>
+<h4 id="readme-parallel-for-staged">Parallel For Staged</h4>
 <p>Weave provides a <code>parallelForStaged</code> construct with supports for thread-local prologue and epilogue.</p>
 <p>A parallel sum would look like this:</p>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">sumReduce</span>(<span class="ide">n</span>: <span class="ide">int</span>): <span class="ide">int</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">res</span> <span class="op">=</span> <span class="ide">result</span><span class="op">.</span><span class="kwd">addr</span> <span class="com"># For mutation we need to capture the address.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">parallelForStaged</span> <span class="ide">i</span> <span class="kwd">in</span> <span class="num">0</span> <span class="op">..</span> <span class="ide">n</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">captures</span>: {<span class="ide">res</span>}</div></div><div class="line"><div class="line-content">    <span class="ide">awaitable</span>: <span class="ide">iLoop</span></div></div><div class="line"><div class="line-content">    <span class="ide">prologue</span>:</div></div><div class="line"><div class="line-content">      <span class="kwd">var</span> <span class="ide">localSum</span> <span class="op">=</span> <span class="num">0</span></div></div><div class="line"><div class="line-content">    <span class="ide">loop</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">localSum</span> <span class="op">+=</span> <span class="ide">i</span></div></div><div class="line"><div class="line-content">    <span class="ide">epilogue</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">echo</span> <span class="str">&quot;Thread &quot;</span>, <span class="ide">getThreadID</span>(<span class="ide">Weave</span>), <span class="str">&quot;: localsum = &quot;</span>, <span class="ide">localSum</span></div></div><div class="line"><div class="line-content">      <span class="ide">res</span>[]<span class="op">.</span><span class="ide">atomicInc</span>(<span class="ide">localSum</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">wasLastThread</span> <span class="op">=</span> <span class="ide">sync</span>(<span class="ide">iLoop</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">init</span>(<span class="ide">Weave</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">sum1M</span> <span class="op">=</span> <span class="ide">sumReduce</span>(<span class="num">1000000</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;Sum reduce(0..1000000): &quot;</span>, <span class="ide">sum1M</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">sum1M</span> <span class="op">==</span> <span class="num">500_000_500_000</span></div></div><div class="line"><div class="line-content"><span class="ide">exit</span>(<span class="ide">Weave</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> sumReduce(n: <span class="hljs-type">int</span>): <span class="hljs-type">int</span> =
+  <span class="hljs-keyword">let</span> res = <span class="hljs-built_in">result</span>.<span class="hljs-keyword">addr</span> <span class="hljs-comment"># For mutation we need to capture the address.</span>
+
+  parallelForStaged i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> .. n:
+    captures: {res}
+    awaitable: iLoop
+    prologue:
+      <span class="hljs-keyword">var</span> localSum = <span class="hljs-number">0</span>
+    loop:
+      localSum += i
+    epilogue:
+      echo <span class="hljs-string">"Thread "</span>, getThreadID(<span class="hljs-type">Weave</span>), <span class="hljs-string">": localsum = "</span>, localSum
+      res[].atomicInc(localSum)
+
+  <span class="hljs-keyword">let</span> wasLastThread = sync(iLoop)
+
+init(<span class="hljs-type">Weave</span>)
+<span class="hljs-keyword">let</span> sum1M = sumReduce(<span class="hljs-number">1000000</span>)
+echo <span class="hljs-string">"Sum reduce(0..1000000): "</span>, sum1M
+doAssert sum1M == <span class="hljs-number">500_000_500_000</span>
+exit(<span class="hljs-type">Weave</span>)</code></pre>
 <p><code>parallelForStagedStrided</code> is also provided.</p>
-<h4>Parallel Reduction</h4>
+<h4 id="readme-parallel-reduction">Parallel Reduction</h4>
 <p>Weave provides a parallel reduction construct that avoids having to use explicit synchronization like atomics or locks
 but instead uses Weave <code>sync(Flowvar)</code> under-the-hood.</p>
 <p>Syntax is the following:</p>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">sumReduce</span>(<span class="ide">n</span>: <span class="ide">int</span>): <span class="ide">int</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">waitableSum</span>: <span class="ide">Flowvar</span>[<span class="ide">int</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># expandMacros:</span></div></div><div class="line"><div class="line-content">  <span class="ide">parallelReduceImpl</span> <span class="ide">i</span> <span class="kwd">in</span> <span class="num">0</span> <span class="op">..</span> <span class="ide">n</span>, <span class="ide">stride</span> <span class="op">=</span> <span class="num">1</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">reduce</span>(<span class="ide">waitableSum</span>):</div></div><div class="line"><div class="line-content">      <span class="ide">prologue</span>:</div></div><div class="line"><div class="line-content">        <span class="kwd">var</span> <span class="ide">localSum</span> <span class="op">=</span> <span class="num">0</span></div></div><div class="line"><div class="line-content">      <span class="ide">fold</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">localSum</span> <span class="op">+=</span> <span class="ide">i</span></div></div><div class="line"><div class="line-content">      <span class="ide">merge</span>(<span class="ide">remoteSum</span>):</div></div><div class="line"><div class="line-content">        <span class="ide">localSum</span> <span class="op">+=</span> <span class="ide">sync</span>(<span class="ide">remoteSum</span>)</div></div><div class="line"><div class="line-content">      <span class="kwd">return</span> <span class="ide">localSum</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">result</span> <span class="op">=</span> <span class="ide">sync</span>(<span class="ide">waitableSum</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">init</span>(<span class="ide">Weave</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">sum1M</span> <span class="op">=</span> <span class="ide">sumReduce</span>(<span class="num">1000000</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;Sum reduce(0..1000000): &quot;</span>, <span class="ide">sum1M</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">sum1M</span> <span class="op">==</span> <span class="num">500_000_500_000</span></div></div><div class="line"><div class="line-content"><span class="ide">exit</span>(<span class="ide">Weave</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> sumReduce(n: <span class="hljs-type">int</span>): <span class="hljs-type">int</span> =
+  <span class="hljs-keyword">var</span> waitableSum: <span class="hljs-type">Flowvar</span>[<span class="hljs-type">int</span>]
+
+  <span class="hljs-comment"># expandMacros:</span>
+  parallelReduceImpl i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> .. n, stride = <span class="hljs-number">1</span>:
+    reduce(waitableSum):
+      prologue:
+        <span class="hljs-keyword">var</span> localSum = <span class="hljs-number">0</span>
+      fold:
+        localSum += i
+      merge(remoteSum):
+        localSum += sync(remoteSum)
+      <span class="hljs-keyword">return</span> localSum
+
+  <span class="hljs-built_in">result</span> = sync(waitableSum)
+
+init(<span class="hljs-type">Weave</span>)
+<span class="hljs-keyword">let</span> sum1M = sumReduce(<span class="hljs-number">1000000</span>)
+echo <span class="hljs-string">"Sum reduce(0..1000000): "</span>, sum1M
+doAssert sum1M == <span class="hljs-number">500_000_500_000</span>
+exit(<span class="hljs-type">Weave</span>)</code></pre>
 <p>In the future the <code>waitableSum</code> will probably be not required to be declared beforehand.
 Or parallel reduce might be removed to only keep parallelForStaged.</p>
-<h3>Dataflow parallelism</h3>
+<h3 id="readme-dataflow-parallelism">Dataflow parallelism</h3>
 <p>Dataflow parallelism allows expressing fine-grained data dependencies between tasks.
 Concretely a task is delayed until all its dependencies are met and once met,
 it is triggered immediately.</p>
@@ -431,46 +684,132 @@ To await on an iteration, pass a tuple:</p>
 <ul>
 <li><code>(FlowEvent, 0)</code> to await precisely and only for iteration 0. This works with both <code>spawnOnEvent</code> or <code>parallelFor</code> (via a dependsOnEvent statement)</li>
 <li><code>(FlowEvent, loop_index_variable)</code> to await on a whole iteration range.
-For example
-<pre>  <code class="language-Nim">parallelFor i in 0 ..&lt; n:
-  dependsOnEvent: (e, i) # Each &quot;i&quot; will independently depends on their matching event
-  body
-</code></pre>
+For example<pre><code>parallelFor i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> ..&lt; n:
+  dependsOnEvent: (e, i) <span class="hljs-comment"># Each "i" will independently depends on their matching event</span>
+  body</code></pre>
 This only works with <code>parallelFor</code>. The <code>FlowEvent</code> iteration domain and the <code>parallelFor</code> domain must be the same. As soon as a subset of the pledge is ready, the corresponding <code>parallelFor</code> tasks will be scheduled.</li>
 </ul>
-<h4>Delayed computation with single dependencies</h4>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">weave</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">echoA</span>(<span class="ide">eA</span>: <span class="ide">FlowEvent</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;Display A, sleep 1s, create parallel streams 1 and 2&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">sleep</span>(<span class="num">1000</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">eA</span><span class="op">.</span><span class="ide">trigger</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">echoB1</span>(<span class="ide">eB1</span>: <span class="ide">FlowEvent</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;Display B1, sleep 1s&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">sleep</span>(<span class="num">1000</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">eB1</span><span class="op">.</span><span class="ide">trigger</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">echoB2</span>() <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;Display B2, exit stream&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">echoC1</span>() <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;Display C1, exit stream&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">main</span>() <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;Dataflow parallelism with single dependency&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">init</span>(<span class="ide">Weave</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">eA</span> <span class="op">=</span> <span class="ide">newFlowEvent</span>()</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">eB1</span> <span class="op">=</span> <span class="ide">newFlowEvent</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">spawnOnEvent</span> <span class="ide">eB1</span>, <span class="ide">echoC1</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">spawnOnEvent</span> <span class="ide">eA</span>, <span class="ide">echoB2</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">spawnOnEvent</span> <span class="ide">eA</span>, <span class="ide">echoB1</span>(<span class="ide">eB1</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">spawn</span> <span class="ide">echoA</span>(<span class="ide">eA</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">exit</span>(<span class="ide">Weave</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">main</span>()</div></div>  </code></pre>
-<h4>Delayed computation with multiple dependencies</h4>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">weave</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">echoA</span>(<span class="ide">eA</span>: <span class="ide">FlowEvent</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;Display A, sleep 1s, create parallel streams 1 and 2&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">sleep</span>(<span class="num">1000</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">eA</span><span class="op">.</span><span class="ide">trigger</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">echoB1</span>(<span class="ide">eB1</span>: <span class="ide">FlowEvent</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;Display B1, sleep 1s&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">sleep</span>(<span class="num">1000</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">eB1</span><span class="op">.</span><span class="ide">trigger</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">echoB2</span>(<span class="ide">eB2</span>: <span class="ide">FlowEvent</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;Display B2, no sleep&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">eB2</span><span class="op">.</span><span class="ide">trigger</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">echoC12</span>() <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;Display C12, exit stream&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">main</span>() <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;Dataflow parallelism with multiple dependencies&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">init</span>(<span class="ide">Weave</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">eA</span> <span class="op">=</span> <span class="ide">newFlowEvent</span>()</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">eB1</span> <span class="op">=</span> <span class="ide">newFlowEvent</span>()</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">eB2</span> <span class="op">=</span> <span class="ide">newFlowEvent</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">spawnOnEvents</span> <span class="ide">eB1</span>, <span class="ide">eB2</span>, <span class="ide">echoC12</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">spawnOnEvent</span> <span class="ide">eA</span>, <span class="ide">echoB2</span>(<span class="ide">eB2</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">spawnOnEvent</span> <span class="ide">eA</span>, <span class="ide">echoB1</span>(<span class="ide">eB1</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">spawn</span> <span class="ide">echoA</span>(<span class="ide">eA</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">exit</span>(<span class="ide">Weave</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">main</span>()</div></div>  </code></pre>
-<h4>Delayed loop computation</h4>
+<h4 id="readme-delayed-computation-with-single-dependencies">Delayed computation with single dependencies</h4>
+<pre><code><span class="hljs-keyword">import</span> weave
+
+<span class="hljs-keyword">proc</span> echoA(eA: <span class="hljs-type">FlowEvent</span>) =
+  echo <span class="hljs-string">"Display A, sleep 1s, create parallel streams 1 and 2"</span>
+  sleep(<span class="hljs-number">1000</span>)
+  eA.trigger()
+
+<span class="hljs-keyword">proc</span> echoB1(eB1: <span class="hljs-type">FlowEvent</span>) =
+  echo <span class="hljs-string">"Display B1, sleep 1s"</span>
+  sleep(<span class="hljs-number">1000</span>)
+  eB1.trigger()
+
+<span class="hljs-keyword">proc</span> echoB2() =
+  echo <span class="hljs-string">"Display B2, exit stream"</span>
+
+<span class="hljs-keyword">proc</span> echoC1() =
+  echo <span class="hljs-string">"Display C1, exit stream"</span>
+
+<span class="hljs-keyword">proc</span> main() =
+  echo <span class="hljs-string">"Dataflow parallelism with single dependency"</span>
+  init(<span class="hljs-type">Weave</span>)
+  <span class="hljs-keyword">let</span> eA = newFlowEvent()
+  <span class="hljs-keyword">let</span> eB1 = newFlowEvent()
+  spawnOnEvent eB1, echoC1()
+  spawnOnEvent eA, echoB2()
+  spawnOnEvent eA, echoB1(eB1)
+  spawn echoA(eA)
+  exit(<span class="hljs-type">Weave</span>)
+
+main()</code></pre>
+<h4 id="readme-delayed-computation-with-multiple-dependencies">Delayed computation with multiple dependencies</h4>
+<pre><code><span class="hljs-keyword">import</span> weave
+
+<span class="hljs-keyword">proc</span> echoA(eA: <span class="hljs-type">FlowEvent</span>) =
+  echo <span class="hljs-string">"Display A, sleep 1s, create parallel streams 1 and 2"</span>
+  sleep(<span class="hljs-number">1000</span>)
+  eA.trigger()
+
+<span class="hljs-keyword">proc</span> echoB1(eB1: <span class="hljs-type">FlowEvent</span>) =
+  echo <span class="hljs-string">"Display B1, sleep 1s"</span>
+  sleep(<span class="hljs-number">1000</span>)
+  eB1.trigger()
+
+<span class="hljs-keyword">proc</span> echoB2(eB2: <span class="hljs-type">FlowEvent</span>) =
+  echo <span class="hljs-string">"Display B2, no sleep"</span>
+  eB2.trigger()
+
+<span class="hljs-keyword">proc</span> echoC12() =
+  echo <span class="hljs-string">"Display C12, exit stream"</span>
+
+<span class="hljs-keyword">proc</span> main() =
+  echo <span class="hljs-string">"Dataflow parallelism with multiple dependencies"</span>
+  init(<span class="hljs-type">Weave</span>)
+  <span class="hljs-keyword">let</span> eA = newFlowEvent()
+  <span class="hljs-keyword">let</span> eB1 = newFlowEvent()
+  <span class="hljs-keyword">let</span> eB2 = newFlowEvent()
+  spawnOnEvents eB1, eB2, echoC12()
+  spawnOnEvent eA, echoB2(eB2)
+  spawnOnEvent eA, echoB1(eB1)
+  spawn echoA(eA)
+  exit(<span class="hljs-type">Weave</span>)
+
+main()</code></pre>
+<h4 id="readme-delayed-loop-computation">Delayed loop computation</h4>
 <p>You can combine data parallelism and dataflow parallelism.</p>
 <p>Currently parallel loops only support one dependency (single, fixed iteration or range iteration).</p>
 <p>Here is an example with a range iteration dependency. <em>Note: when sleeping threads are unresponsive, meaning a sleeping thread cannot schedule other ready tasks.</em></p>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">weave</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">main</span>() <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">init</span>(<span class="ide">Weave</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">eA</span> <span class="op">=</span> <span class="ide">newFlowEvent</span>(<span class="num">0</span>, <span class="num">10</span>, <span class="num">1</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">pB</span> <span class="op">=</span> <span class="ide">newFlowEvent</span>(<span class="num">0</span>, <span class="num">10</span>, <span class="num">1</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">parallelFor</span> <span class="ide">i</span> <span class="kwd">in</span> <span class="num">0</span> <span class="op">..&lt;</span> <span class="num">10</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">captures</span>: {<span class="ide">eA</span>}</div></div><div class="line"><div class="line-content">    <span class="ide">sleep</span>(<span class="ide">i</span> <span class="op">*</span> <span class="num">10</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">eA</span><span class="op">.</span><span class="ide">trigger</span>(<span class="ide">i</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;Step A - stream &quot;</span>, <span class="ide">i</span>, <span class="str">&quot; at &quot;</span>, <span class="ide">i</span> <span class="op">*</span> <span class="num">10</span>, <span class="str">&quot; ms&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">parallelFor</span> <span class="ide">i</span> <span class="kwd">in</span> <span class="num">0</span> <span class="op">..&lt;</span> <span class="num">10</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">dependsOn</span>: (<span class="ide">eA</span>, <span class="ide">i</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">captures</span>: {<span class="ide">pB</span>}</div></div><div class="line"><div class="line-content">    <span class="ide">sleep</span>(<span class="ide">i</span> <span class="op">*</span> <span class="num">10</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">pB</span><span class="op">.</span><span class="ide">trigger</span>(<span class="ide">i</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;Step B - stream &quot;</span>, <span class="ide">i</span>, <span class="str">&quot; at &quot;</span>, <span class="num">2</span> <span class="op">*</span> <span class="ide">i</span> <span class="op">*</span> <span class="num">10</span>, <span class="str">&quot; ms&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">parallelFor</span> <span class="ide">i</span> <span class="kwd">in</span> <span class="num">0</span> <span class="op">..&lt;</span> <span class="num">10</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">dependsOn</span>: (<span class="ide">pB</span>, <span class="ide">i</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">sleep</span>(<span class="ide">i</span> <span class="op">*</span> <span class="num">10</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;Step C - stream &quot;</span>, <span class="ide">i</span>, <span class="str">&quot; at &quot;</span>, <span class="num">3</span> <span class="op">*</span> <span class="ide">i</span> <span class="op">*</span> <span class="num">10</span>, <span class="str">&quot; ms&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">exit</span>(<span class="ide">Weave</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">main</span>()</div></div>  </code></pre>
-<h3>Lazy Allocation of Flowvars</h3>
+<pre><code><span class="hljs-keyword">import</span> weave
+
+<span class="hljs-keyword">proc</span> main() =
+  init(<span class="hljs-type">Weave</span>)
+
+  <span class="hljs-keyword">let</span> eA = newFlowEvent(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>, <span class="hljs-number">1</span>)
+  <span class="hljs-keyword">let</span> pB = newFlowEvent(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>, <span class="hljs-number">1</span>)
+
+  parallelFor i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> ..&lt; <span class="hljs-number">10</span>:
+    captures: {eA}
+    sleep(i * <span class="hljs-number">10</span>)
+    eA.trigger(i)
+    echo <span class="hljs-string">"Step A - stream "</span>, i, <span class="hljs-string">" at "</span>, i * <span class="hljs-number">10</span>, <span class="hljs-string">" ms"</span>
+
+  parallelFor i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> ..&lt; <span class="hljs-number">10</span>:
+    dependsOn: (eA, i)
+    captures: {pB}
+    sleep(i * <span class="hljs-number">10</span>)
+    pB.trigger(i)
+    echo <span class="hljs-string">"Step B - stream "</span>, i, <span class="hljs-string">" at "</span>, <span class="hljs-number">2</span> * i * <span class="hljs-number">10</span>, <span class="hljs-string">" ms"</span>
+
+  parallelFor i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> ..&lt; <span class="hljs-number">10</span>:
+    dependsOn: (pB, i)
+    sleep(i * <span class="hljs-number">10</span>)
+    echo <span class="hljs-string">"Step C - stream "</span>, i, <span class="hljs-string">" at "</span>, <span class="hljs-number">3</span> * i * <span class="hljs-number">10</span>, <span class="hljs-string">" ms"</span>
+
+  exit(<span class="hljs-type">Weave</span>)
+
+main()</code></pre>
+<h3 id="readme-lazy-allocation-of-flowvars">Lazy Allocation of Flowvars</h3>
 <p>Flowvars can be lazily allocated, this reduces overhead by at least 2x on very fine-grained tasks like Fibonacci or Depth-First-Search that may spawn trillions of tasks in less than
 a couple hundreds of milliseconds. This can be enabled with <code>-d:WV_LazyFlowvar</code>.</p>
 <p>⚠️ This only works for Flowvar of a size up to your machine word size (int64, float64, pointer on 64-bit machines)
 ⚠️ Flowvars cannot be returned in that mode, you will at best trigger stack smashing protection or crash</p>
-<h2>Limitations</h2>
+<h2 id="readme-limitations">Limitations</h2>
 <p>Weave has not been tested with GC-ed types. Pass a pointer around or use Nim channels which are GC-aware.
 If it works, a heads-up would be valuable.</p>
 <p>This might improve with Nim ARC/newruntime.</p>
-<h2>Statistics</h2>
+<h2 id="readme-statistics">Statistics</h2>
 <p>Curious minds can access the low-level runtime statistic with the flag <code>-d:WV_metrics</code>
 which will give you the information on number of tasks executed, steal requests sent, etc.</p>
 <p>Very curious minds can also enable high resolution timers with <code>-d:WV_metrics -d:WV_profile -d:CpuFreqMhz=3000</code> assuming you have a 3GHz CPU.</p>
 <p>The timers will give you in this order:</p>
-<pre>  <code>Time spent running tasks, Time spent recv/send steal requests, Time spent recv/send tasks, Time spent caching tasks, Time spent idle, Total
+<pre><code>Time spent running tasks, Time spent recv/send steal requests, Time spent recv/send tasks, Time spent caching tasks, Time spent idle, Total
 </code></pre>
-<h2>Tuning</h2>
-<p>A number of configuration options are available in <a href="weave/config.nim">weave/config.nim</a>.</p>
+<h2 id="readme-tuning">Tuning</h2>
+<p>A number of configuration options are available in <a href="https://github.com/mratsim/weave/blob/HEAD/weave/config.nim">weave/config.nim</a>.</p>
 <p>In particular:</p>
 <ul>
-<li><code>-d:WV_StealAdaptativeInterval=25</code> defines the number of steal requests after which thieves reevaluate their steal strategy (steal one task or steal half the victim&apos;s tasks). Default: 25</li>
-<li><code>-d:WV_StealEarly=0</code> allows worker to steal early, when only `WV_StealEraly tasks are leftin their queue. Default: don&apos;t steal early</li>
+<li><code>-d:WV_StealAdaptativeInterval=25</code> defines the number of steal requests after which thieves reevaluate their steal strategy (steal one task or steal half the victim's tasks). Default: 25</li>
+<li><code>-d:WV_StealEarly=0</code> allows worker to steal early, when only `WV_StealEraly tasks are leftin their queue. Default: don't steal early</li>
 </ul>
-<h2>Unique features</h2>
+<h2 id="readme-unique-features">Unique features</h2>
 <p>Weave provides an unique scheduler with the following properties:</p>
 <ul>
 <li>Message-Passing based:
@@ -487,8 +826,7 @@ to exploit them.
 Unfortunately existing framework requires computation to take 10000 cycles at minimum (Intel TBB)
 which corresponds to 3.33 µs on a 3 GHz CPU to amortize the cost of scheduling.
 This burden the developers with questions of grain size, heuristics on distributing parallel loop
-for the common case and mischeduling on recursive tree algorithms with potentially very low compute-intensive leaves.
-<ul>
+for the common case and mischeduling on recursive tree algorithms with potentially very low compute-intensive leaves.<ul>
 <li>Weave uses an adaptative work-stealing scheduler that adapts its stealing strategy depending
 on each core load and the intensity of tasks.
 Small tasks will be packaged into chunks to amortize scheduling overhead.</li>
@@ -512,9 +850,9 @@ Weave API is based on futures similar to async/await for concurrency.
 The task dependency graph is implicitly built when awaiting a result
 An OpenMP-syntax is planned.</li>
 </ul>
-<p>The &quot;Project Picasso&quot; RFC is available for discussion in <a href="https://github.com/nim-lang/RFCs/issues/160">Nim RFC #160</a>
-or in the (potentially outdated) <a href="Weave_RFC.md">picasso_RFC.md</a> file</p>
-<h2>Research</h2>
+<p>The "Project Picasso" RFC is available for discussion in <a href="https://github.com/nim-lang/RFCs/issues/160">Nim RFC #160</a>
+or in the (potentially outdated) <a href="https://github.com/mratsim/weave/blob/HEAD/Weave_RFC.md">picasso_RFC.md</a> file</p>
+<h2 id="readme-research">Research</h2>
 <p>Weave is based on the research by <a href="https://github.com/aprell/">Andreas Prell</a>.
 You can read his <a href="https://epub.uni-bayreuth.de/2990">PhD Thesis</a> or access his <a href="https://github.com/aprell/tasking-2.0">C implementation</a>.</p>
 <p>Several enhancements were built into Weave, in particular:</p>
@@ -522,94 +860,33 @@ You can read his <a href="https://epub.uni-bayreuth.de/2990">PhD Thesis</a> or a
 <li>Memory management was carefully studied to allow releasing memory to the OS
 while still providing very high performance and solving the decades old cactus stack problem.
 The solution, coupling a threadsafe memory pool with a lookaside buffer, is
-inspired by Microsoft&apos;s Mimalloc and Snmalloc, a message-passing based allocator (also by Microsoft). Details are provided in the multiple Markdown file in the <a href="weave/memory">memory folder</a>.</li>
+inspired by Microsoft's Mimalloc and Snmalloc, a message-passing based allocator (also by Microsoft). Details are provided in the multiple Markdown file in the <a href="https://github.com/mratsim/weave/blob/HEAD/weave/memory">memory folder</a>.</li>
 <li>The channels were reworked to not use locks. In particular the MPSC channel (Multi-Producer Single-Consumer) supports batching for both producers and consumers without any lock.</li>
 </ul>
-<h2>License</h2>
+<h2 id="readme-license">License</h2>
 <p>Licensed and distributed under either of</p>
 <ul>
-<li>MIT license: <a href="LICENSE-MIT">LICENSE-MIT</a> or http://opensource.org/licenses/MIT</li>
+<li>MIT license: <a href="https://github.com/mratsim/weave/blob/HEAD/LICENSE-MIT">LICENSE-MIT</a> or <a href="http://opensource.org/licenses/MIT">http://opensource.org/licenses/MIT</a></li>
 </ul>
 <p>or</p>
 <ul>
-<li>Apache License, Version 2.0, (<a href="LICENSE-APACHEv2">LICENSE-APACHEv2</a> or http://www.apache.org/licenses/LICENSE-2.0)</li>
+<li>Apache License, Version 2.0, (<a href="https://github.com/mratsim/weave/blob/HEAD/LICENSE-APACHEv2">LICENSE-APACHEv2</a> or <a href="http://www.apache.org/licenses/LICENSE-2.0">http://www.apache.org/licenses/LICENSE-2.0</a>)</li>
 </ul>
 <p>at your option. These files may not be copied, modified, or distributed except according to those terms.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT or Apache License 2.0
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/mratsim/weave">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

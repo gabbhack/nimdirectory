@@ -1,111 +1,490 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>procs · Nim Package Directory</title>
+  <meta name="description" content="Unix process&amp;system query&amp;formatting library&amp;multi-command CLI in Nim">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/procs.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="procs · Nim Package Directory">
+  <meta property="og:description" content="Unix process&amp;system query&amp;formatting library&amp;multi-command CLI in Nim">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/procs.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/procs.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="procs · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="procs · Nim Package Directory">
+  <meta name="twitter:description" content="Unix process&amp;system query&amp;formatting library&amp;multi-command CLI in Nim">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/procs.jpg">
+  <meta name="twitter:image:alt" content="procs · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">procs</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">terminal</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">cli</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">binary</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">linux</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">unix</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">bsd</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Unix process&system query&formatting library&multi-command CLI in Nim</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install procs" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:procs"
+           data-pagefind-sort="catalog:2182" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">procs</h1>
+      <span class="version">0.8.15</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Unix process&amp;system query&amp;formatting library&amp;multi-command CLI in Nim</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=terminal">terminal</a>
+      
+        <a class="tag" href="/?tag=cli">cli</a>
+      
+        <a class="tag" href="/?tag=binary">binary</a>
+      
+        <a class="tag" href="/?tag=linux">linux</a>
+      
+        <a class="tag" href="/?tag=unix">unix</a>
+      
+        <a class="tag" href="/?tag=bsd">bsd</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>BASICS</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use procs">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install procs">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/c-blake/procs">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Charles Blake</dd>
+          <dt>Owner</dt> <dd>c-blake</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-12-08</dd>
+          <dt>Stars</dt> <dd>25</dd>
+          
+          <dt>Forks</dt> <dd>3</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/c-blake/procs/releases/tag/0.8.15">0.8.15</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/c-blake/procs/blob/HEAD/procs.nimble">procs.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.6.0</a></li>
+            
+              <li><a href="/pkg/cligen.html">cligen &gt;= 1.11.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>39</span></a>
+        
+        <a href="https://github.com/c-blake/procs/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/c-blake/procs/stargazers">25</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/c-blake/procs/forks">3</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/c-blake/procs/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/c-blake/procs/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2019-09-07. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 11</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 70 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 11. Values below.">
+        
+          <rect x="1" y="64" width="8" height="36"><title>2019: 4</title></rect>
+        
+          <rect x="11" y="82" width="8" height="18"><title>2020: 2</title></rect>
+        
+          <rect x="31" y="0" width="8" height="100"><title>2022: 11</title></rect>
+        
+          <rect x="41" y="73" width="8" height="27"><title>2023: 3</title></rect>
+        
+          <rect x="51" y="82" width="8" height="18"><title>2024: 2</title></rect>
+        
+          <rect x="61" y="73" width="8" height="27"><title>2025: 3</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2019</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2019</dt><dd>4</dd><dt>2020</dt><dd>2</dd><dt>2022</dt><dd>11</dd><dt>2023</dt><dd>3</dd><dt>2024</dt><dd>2</dd><dt>2025</dt><dd>3</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.8.15">0.8.15</a><time datetime="2026-11-11">2026-11-11</time></td>
+          <td>2026-11-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.8.14">0.8.14</a><time datetime="2026-06-18">2026-06-18</time></td>
+          <td>2026-06-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.8.13">0.8.13</a><time datetime="2026-01-19">2026-01-19</time></td>
+          <td>2026-01-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.8.12">0.8.12</a><time datetime="2025-11-01">2025-11-01</time></td>
+          <td>2025-11-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.8.11">0.8.11</a><time datetime="2025-09-09">2025-09-09</time></td>
+          <td>2025-09-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.8.10">0.8.10</a><time datetime="2025-07-19">2025-07-19</time></td>
+          <td>2025-07-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.8.9">0.8.9</a><time datetime="2025-06-22">2025-06-22</time></td>
+          <td>2025-06-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.8.8">0.8.8</a><time datetime="2025-06-03">2025-06-03</time></td>
+          <td>2025-06-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.8.7">0.8.7</a><time datetime="2025-05-27">2025-05-27</time></td>
+          <td>2025-05-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.8.6">0.8.6</a><time datetime="2025-05-02">2025-05-02</time></td>
+          <td>2025-05-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.8.5">0.8.5</a><time datetime="2025-04-22">2025-04-22</time></td>
+          <td>2025-04-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.8.4">0.8.4</a><time datetime="2025-04-18">2025-04-18</time></td>
+          <td>2025-04-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.8.3">0.8.3</a><time datetime="2025-04-13">2025-04-13</time></td>
+          <td>2025-04-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.8.2">0.8.2</a><time datetime="2025-04-01">2025-04-01</time></td>
+          <td>2025-04-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.8.1">0.8.1</a><time datetime="2025-03-25">2025-03-25</time></td>
+          <td>2025-03-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.8.0">0.8.0</a><time datetime="2025-03-21">2025-03-21</time></td>
+          <td>2025-03-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.7.4">0.7.4</a><time datetime="2025-02-20">2025-02-20</time></td>
+          <td>2025-02-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.7.3">0.7.3</a><time datetime="2024-11-16">2024-11-16</time></td>
+          <td>2024-11-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.7.2">0.7.2</a><time datetime="2024-09-06">2024-09-06</time></td>
+          <td>2024-09-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.7.1">0.7.1</a><time datetime="2024-04-22">2024-04-22</time></td>
+          <td>2024-04-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.7.0">0.7.0</a><time datetime="2024-04-09">2024-04-09</time></td>
+          <td>2024-04-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.6.5">0.6.5</a><time datetime="2023-11-21">2023-11-21</time></td>
+          <td>2023-11-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.6.4">0.6.4</a><time datetime="2023-10-17">2023-10-17</time></td>
+          <td>2023-10-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.6.3">0.6.3</a><time datetime="2023-09-27">2023-09-27</time></td>
+          <td>2023-09-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.6.2">0.6.2</a><time datetime="2023-09-11">2023-09-11</time></td>
+          <td>2023-09-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.6.1">0.6.1</a><time datetime="2023-08-23">2023-08-23</time></td>
+          <td>2023-08-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.6.0">0.6.0</a><time datetime="2023-08-03">2023-08-03</time></td>
+          <td>2023-08-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.5.8">0.5.8</a><time datetime="2023-07-29">2023-07-29</time></td>
+          <td>2023-07-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.5.7">0.5.7</a><time datetime="2023-05-24">2023-05-24</time></td>
+          <td>2023-05-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.5.6">0.5.6</a><time datetime="2023-05-12">2023-05-12</time></td>
+          <td>2023-05-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.5.5">0.5.5</a><time datetime="2023-04-03">2023-04-03</time></td>
+          <td>2023-04-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/0.5.4">0.5.4</a><time datetime="2023-04-02">2023-04-02</time></td>
+          <td>2023-04-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/v0.5.3">v0.5.3</a><time datetime="2023-01-15">2023-01-15</time></td>
+          <td>2023-01-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/v0.5.2">v0.5.2</a><time datetime="2023-01-15">2023-01-15</time></td>
+          <td>2023-01-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/v0.5.1">v0.5.1</a><time datetime="2023-01-15">2023-01-15</time></td>
+          <td>2023-01-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/v0.5.0">v0.5.0</a><time datetime="2022-12-08">2022-12-08</time></td>
+          <td>2022-12-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/v0.4.0">v0.4.0</a><time datetime="2022-06-17">2022-06-17</time></td>
+          <td>2022-06-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/v0.3.0">v0.3.0</a><time datetime="2021-01-14">2021-01-14</time></td>
+          <td>2021-01-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/procs/releases/tag/v0.2.1">v0.2.1</a><time datetime="2020-08-27">2020-08-27</time></td>
+          <td>2020-08-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/c-blake/procs/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-basics">BASICS</h1>
 <p>Getting a <code>procs</code> config going <em>should</em> be as easy as (on Debian):</p>
-<pre>  <code>apt install nim         # See also https://nim-lang.org/
+<pre><code>apt install nim         # See also https://nim-lang.org/
 nimble install procs    # Also installs $HOME/etc/procs conf
 $HOME/.nimble/bin/procs # gives a help message
 </code></pre>
@@ -113,7 +492,7 @@ $HOME/.nimble/bin/procs # gives a help message
 though, something like the above has worked for me on Gentoo Linux, Debian, and
 Android Termux.  <code>procs</code> only supports Linux /proc queries at the moment.  If
 the above nimble does not work, you can maybe just:</p>
-<pre>  <code>git clone https://github.com/c-blake/cligen
+<pre><code>git clone https://github.com/c-blake/cligen
 git clone https://github.com/c-blake/procs
 cd procs; nim c -d:release --path:../cligen procs
 mv procs SOMEWHERE_IN_$PATH
@@ -121,22 +500,22 @@ cp -r configs/cb0 ~/.config/procs
 </code></pre>
 <p>Here are some screenshots with many related kernel threads merged (command used
 is shown in the output):</p>
-<p>  <img src="https://raw.githubusercontent.com/c-blake/procs/master/screenshots/main.png" style="max-width: 100%;" alt="screenshot1" /></p>
+<p><img src="https://raw.githubusercontent.com/c-blake/procs/master/screenshots/main.png" alt="screenshot1" loading="lazy" /></p>
 <p>and with all kernel threads merged into one row:</p>
-<p>  <img src="https://raw.githubusercontent.com/c-blake/procs/master/screenshots/basic.png" style="max-width: 100%;" alt="screenshot2" /></p>
+<p><img src="https://raw.githubusercontent.com/c-blake/procs/master/screenshots/basic.png" alt="screenshot2" loading="lazy" /></p>
 <p>Merging/coloring categories/kinds are all very user-defined.  In the above,
 kernel threads are underlined and processes marked as runnable are bolded,
 and my terminal makes bold default foreground color render as orange.</p>
-<h2>GENERAL COMMENTS</h2>
+<h2 id="readme-general-comments">GENERAL COMMENTS</h2>
 <p>This program is a mix of various procps/top/vmstat/pidof/pgrep/pkill features.
 It does environment-variable-driven themed display of process and system-wide
 metadata colorized by builtin process traits and also based upon user-defined
-process categories.  It also supports &quot;merging&quot; or &quot;rolling up&quot; statistics for
+process categories.  It also supports "merging" or "rolling up" statistics for
 processes related to each other in user-defined ways, e.g. kernel threads or
 <code>firefox</code> processes.  Conceptually, this is similar to what already happens with
 process statistics for a multi-threaded program, but the relationship between
 merged procs can be less reliant upon kernel categories.</p>
-<p>Configuration is similar enough to https://github.com/c-blake/lc/ that they can
+<p>Configuration is similar enough to <a href="https://github.com/c-blake/lc/">https://github.com/c-blake/lc/</a> that they can
 share theme files via symlinks.  Some ideas like username abbreviation and the
 kind/color systems carry over almost exactly.  Unlike <code>lc</code>, <code>procs</code> is intended
 to also be a user-friendly API/library interface to process statistics/data.
@@ -144,53 +523,57 @@ So, it can perhaps facilitate other new utility programs.  Its only non-stdlib
 dependency is <code>cligen</code>.</p>
 <p>Though written in Nim, not C, this API/multicommand is about as efficient or
 faster.  <code>procs</code> tries hard not to make unnecessary system calls.  E.g., with a
-format of just <code>&apos;%p %c&apos;</code> it will only open &amp; read <code>/proc/*/stat</code> files.<a href="Meanwhile,">^1</a>
-Like <code>lc</code>, <code>procs display</code> is more of a &quot;ps construction toolkit&quot; than a pool of
+format of just <code>'%p %c'</code> it will only open &amp; read <code>/proc/*/stat</code> files.[^1]
+Like <code>lc</code>, <code>procs display</code> is more of a "ps construction toolkit" than a pool of
 pre-packaged formats.  Fancy configs can create more work/slow things down.
 Such is true with almost any featureful program.  I have timed a basic process
 listing as taking about 57% the run-time of the C-based procps <code>ps</code>, though
-there are surely environments/configurations where <code>ps</code> can be faster.</p>
-<h2>ASAP mode</h2>
+there are surely environments/configurations where <code>ps</code> can be faster.  Another
+performance-related thing this module can do which is rare-to-unique is to
+leverage snapshots of <code>/proc</code>[^2] that are acquired with as much parallelism as
+you want either just before a report or from a long time ago via the stand-alone
+tool <a href="https://github.com/c-blake/procs/blob/HEAD/util/parc.c"><code>parc</code></a> or its <a href="https://github.com/c-blake/procs/blob/HEAD/util/parc.nim">Nim cousin</a>.</p>
+<h2 id="readme-asap-mode">ASAP mode</h2>
 <p>One feature more unique to <code>procs display</code> is its ASAP mode.  For output styles
 with no sorting or merging, process rows are written to stdout as soon as the
-data is collected.  This lowers user-perceived &quot;latency to first output&quot; by a
+data is collected.  This lowers user-perceived "latency to first output" by a
 very large multiple.  That can help on a system that is struggling to make
 progress/schedule the <code>procs display</code> process any CPU time.</p>
 <p>ASAP style of flow also applies to <code>procs find --actions=kill</code> (more briefly
-<code>pk</code>) , for example, to <em>  <strong>send signals as quickly as possible</strong></em> to misbehaving
+<code>pk</code>) , for example, to <em><strong>send signals as quickly as possible</strong></em> to misbehaving
 matching programs which may be grinding a system to a near halt.  The
 <code>pgrep</code>/<code>pkill</code> in <code>procps</code> (at least as of version 3.3.15) read &amp; select all
-processes <em>  <strong>before</strong></em> acting upon any.  While hopefully rare, when ASAP action
+processes <em><strong>before</strong></em> acting upon any.  While hopefully rare, when ASAP action
 matters it can be very helpful.</p>
-<h2>Aliases</h2>
+<h2 id="readme-aliases">Aliases</h2>
 <p>If you create hard-links or sym-links from the <code>procs</code> executable to any of {
-&quot;pd&quot;, &quot;pf&quot;, &quot;pk&quot;, &quot;pw&quot;, &quot;scroll&quot;, &quot;sc&quot; }, then the multi-command can be bypassed
+"pd", "pf", "pk", "pw", "scroll", "sc" }, then the multi-command can be bypassed
 and those commands activate, respectively, <code>procs display</code>, <code>procs find</code>, <code>procs find -akill</code>, and <code>procs find -await</code>.  Being a <code>cligen</code> multi-command you can
 also type the shortest unique prefix for most things, e.g., <code>procs f -ak</code>.</p>
-<h2>Replacing &quot;top&quot; like functionality with <code>pd</code> and <code>sc</code></h2>
+<h2 id="readme-replacing-top-like-functionality-with-pd-and-sc">Replacing "top" like functionality with <code>pd</code> and <code>sc</code></h2>
 <p><code>procs display --delay 1</code> or more briefly <code>pd -d1</code> aids a similar use case but
 different theory of operation to <code>top -ib</code>.  <code>procs</code> is not an interactive
 program and has no compile/run-time curses/ncurses/terminal dependency.  All
 coloring/merging ideas generally available in <code>pd</code> are used for a differential
 report.  You can log to a file and look at a nicely embellished report later.</p>
-<p><code>pd</code> also allows user-defined sense of &quot;idle&quot;.  You can use traits besides CPU
+<p><code>pd</code> also allows user-defined sense of "idle".  You can use traits besides CPU
 activity like RAM/IO activity, and even things independent of having been
 scheduled such as signal masks, nice value, etc.  It does not print system-wide
 stats each iteration - that is what <code>procs scrollsy</code> (or <code>sc</code>) is for.  <code>top</code>
-always felt &quot;over bundled&quot; to me.</p>
+always felt "over bundled" to me.</p>
 <p>This is kind of new/unusual/abstract.  So, here is a screenshot (<code>p=pd -sb</code> with
 my <code>configs/cb0</code> config) of GNU yes cruising along at 100 GB/s (no need for
 <code>pv</code>!).  A relevant part of <code>configs/cb0/style</code> is <code>-DJ&gt;&lt;R -oDJ&gt;&lt;R</code> which diffs
 by cumulative jiffies, write, read &amp; RAM and then sorts by the same.  (You could
 reverse said sort order/etc. if you like..)
-<img src="https://raw.githubusercontent.com/c-blake/procs/master/screenshots/p-d1.png" style="max-width: 100%;" alt="p-d1" /></p>
+<img src="https://raw.githubusercontent.com/c-blake/procs/master/screenshots/p-d1.png" alt="p-d1" loading="lazy" /></p>
 <p>For system-wide statistics you can use <code>procs scrollsy</code> (aka <code>sc</code>). With default
 format in <code>configs/cb0/config:[scrollsy]</code>, it makes output like this:
-<img src="https://raw.githubusercontent.com/c-blake/procs/master/screenshots/scrollsy.png" style="max-width: 100%;" alt="scrollsy" /></p>
+<img src="https://raw.githubusercontent.com/c-blake/procs/master/screenshots/scrollsy.png" alt="scrollsy" loading="lazy" /></p>
 <p><code>top</code> is really just a combination of <code>pd -d1</code> &amp; <code>sc</code> with usually less history
 accessible via terminal scrollback.  With two terminal windows you can get the
 same data (much more really) in a more open/re-analyzable format.</p>
-<h2>Actions on unrelated processes</h2>
+<h2 id="readme-actions-on-unrelated-processes">Actions on unrelated processes</h2>
 <p><code>wait</code>/<code>Wait</code> actions of <code>procs find</code> (or <code>pw</code>) are more unusual functionality.
 The selected set of processes is checked for lack of existence (via a 0 signal)
 each <code>delay</code> separated interval.  <code>procs</code> exits when either any or all (lower or
@@ -200,85 +583,41 @@ processes <em>unrelated</em> to the wait-er.</p>
 <p><code>procs</code> is definitely a work in progress, but a nice enough bundle of useful
 ideas to share.  With so many features and just me as a user, there are surely
 many bugs.</p>
-<p>Linux procps ps (<code>/bin/ps</code> on most Linux) opens, reads, parses
+<p>[^1]: Meanwhile, Linux procps ps (<code>/bin/ps</code> on most Linux) opens, reads, parses
 &amp; closes both /proc/PID/stat and /proc/PID/status.  This makes <code>procs display</code>
-aka <code>pd</code> roughly 2X faster.  Using a <code>/n -&gt; /dev/null</code> symlink, <code>PROCS_CONFIG=/n tim &apos;pd -f%p\ %c&gt;/n&apos; &apos;/bin/ps ax&gt;/n&apos;</code> gives <code>(2.8576 +- 0.0070)e-03  pd -f%p\ %c&gt;/n</code> &amp; <code>(5.0281 +- 0.0063)e-03  /bin/ps ax&gt;/n</code>.  Adding process typology &amp;
-highlights back (not using <code>PROCS_CONFIG=/n</code>) slows <code>pd</code> down to <code>3.9739 +- 0.0044 ms</code>, still 1.27X faster than stock Linux <code>ps</code>.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+aka <code>pd</code> roughly 2X faster.  Using a <code>/n -&gt; /dev/null</code> symlink, <code>PROCS_CONFIG=/n tim 'pd -f%p\ %c&gt;/n' '/bin/ps ax&gt;/n'</code> gives <code>(2.8576 +- 0.0070)e-03  pd -f%p\ %c&gt;/n</code> &amp; <code>(5.0281±0.0063)e-03  /bin/ps ax&gt;/n</code>.  Adding process typology &amp;
+highlights back (not using <code>PROCS_CONFIG=/n</code>) slows <code>pd</code> to <code>3.9739±0.0044 ms</code>, still 1.27X faster than stock Linux <code>ps</code>.  Also, things like <code>pgrep</code> and
+<code>pkill</code> are (5.025±0.015)X &amp; (5.745±0.016)X slower than <code>pf</code> / <code>pk</code> for an
+"average process" on a 4-core/20-core CPU, respectively.  <code>bench.sh</code> has more
+details and is something you can run on your own systems if you install
+<a href="https://github.com/c-blake/bu">bu/</a>.</p>
+<p>[^2]: <code>parc</code> ability is itself rare/unique in that archiver tools generally
+choke on reported 0-length <code>/proc</code> files.  This mess originates in Linux's
+original decision to expose dynamically generated <code>/proc</code> entries as ordinary
+regular files (<code>S_IFREG</code>), rather than introduce a distinct file type in the
+4-bit S_IFMT filetype space like S_IFGEN/DYN/QRY for generated/dynamic/query
+"files".  By the time the trouble became apparent, Linux's (defensible) "never
+break userspace" commitment had made the original design effectively permanent,
+leaving both kernel &amp; userspace tools to live with resulting semantic <a href="https://lists.openwall.net/linux-kernel/2021/02/12/123">confusion
+indefinitely</a>.  The
+original design was likely motivated by Linux's desire to be compatible with
+existing userspace tools which would have had no idea what to do with <code>S_IFGEN</code>
+but might filter on <code>S_IFREG</code> to decide whether to use normal <code>read</code>s.  And so,
+the circle of violence continues... ;-)</p>
 
-                
-                    <p> <a href="https://github.com/c-blake/procs">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

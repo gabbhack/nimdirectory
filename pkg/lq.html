@@ -1,185 +1,595 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>lq · Nim Package Directory</title>
+  <meta name="description" content="Directory listing tool">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/lq.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="lq · Nim Package Directory">
+  <meta property="og:description" content="Directory listing tool">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/lq.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/lq.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="lq · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="lq · Nim Package Directory">
+  <meta name="twitter:description" content="Directory listing tool">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/lq.jpg">
+  <meta name="twitter:image:alt" content="lq · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">lq</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">directory</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">file</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">listing</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">ls</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">tree</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">stats</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Directory listing tool</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install lq" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:lq"
+           data-pagefind-sort="catalog:1295" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">lq</h1>
+      <span class="version">7.0.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Directory listing tool</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=directory">directory</a>
+      
+        <a class="tag" href="/?tag=file">file</a>
+      
+        <a class="tag" href="/?tag=listing">listing</a>
+      
+        <a class="tag" href="/?tag=ls">ls</a>
+      
+        <a class="tag" href="/?tag=tree">tree</a>
+      
+        <a class="tag" href="/?tag=stats">stats</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><p>(Tested only on Linux)</p>
-<p>This is a directory/file listing tool.</p>
-<p>Similar to what ls and tree do, except it doesn&apos;t have all of their features.</p>
-<p>It has different modes to list the contents of a directory.</p>
-<p>It&apos;s in the <a href="https://aur.archlinux.org/packages/lq-git">AUR</a>.</p>
-<p>  <img src="https://i.imgur.com/j2C1s4z.jpg" style="max-width: 100%;" alt="" /></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        GPL-2.0
-                    </p>
-                
-
-                
-                    <p> <a href="https://github.com/madprops/lq">Project website</a> </p>
-                
-
-                
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use lq">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
             </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install lq">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/madprops/lq">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
         </div>
-    </div>
-</div>
-</div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>madprops</dd>
+          <dt>Owner</dt> <dd>madprops</dd>
+          <dt>License</dt> <dd>GPL-2.0</dd>
+          <dt>Last commit</dt> <dd>2026-12-13</dd>
+          <dt>Stars</dt> <dd>38</dd>
+          
+          <dt>Forks</dt> <dd>1</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/Merkoba/LQ/releases/tag/v5_0_1">v5_0_1</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/madprops/lq/blob/HEAD/lq.nimble">lq.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.6.0</a></li>
+            
+              <li><a href="/pkg/nap.html">nap &gt;= 6.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>9</span></a>
+        
+        <a href="https://github.com/madprops/lq/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/madprops/lq/stargazers">38</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/madprops/lq/forks">1</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/madprops/lq/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/madprops/lq/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2019-11-24. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+  <p>No historical observations available yet.</p>
+</section>
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/LQ/releases/tag/v5_0_1">v5_0_1</a><time datetime="2023-04-13">2023-04-13</time></td>
+          <td>2023-04-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/LQ/releases/tag/v5_0_0">v5_0_0</a><time datetime="2023-04-13">2023-04-13</time></td>
+          <td>2023-04-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/LQ/releases/tag/v4_0_0">v4_0_0</a><time datetime="2023-04-13">2023-04-13</time></td>
+          <td>2023-04-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/LQ/releases/tag/3.0.0">3.0.0</a><time datetime="2022-07-04">2022-07-04</time></td>
+          <td>2022-07-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/LQ/releases/tag/2.2.1">2.2.1</a><time datetime="2021-10-10">2021-10-10</time></td>
+          <td>2021-10-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/LQ/releases/tag/2.2.0">2.2.0</a><time datetime="2021-09-01">2021-09-01</time></td>
+          <td>2021-09-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/LQ/releases/tag/2.0.0">2.0.0</a><time datetime="2020-03-31">2020-03-31</time></td>
+          <td>2020-03-31</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/LQ/releases/tag/1.0.1">1.0.1</a><time datetime="2020-01-04">2020-01-04</time></td>
+          <td>2020-01-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/LQ/releases/tag/1.0.0">1.0.0</a><time datetime="2019-12-26">2019-12-26</time></td>
+          <td>2019-12-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/madprops/lq/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-lq">lq</h1>
+<p><img src="https://i.imgur.com/j2C1s4z.jpg" alt="lq screenshot" loading="lazy" /></p>
+<p><strong>A fast, visual directory and file listing tool written in Nim — combining compact <code>ls</code>-style views, <code>tree</code> hierarchies, regex filtering, and inline text snippets.</strong></p>
+<p><em>(Tested on Linux; Nix flake also targets macOS.)</em></p>
+<hr />
+<h2 id="readme-features">Features</h2>
+<ul>
+<li><strong>Multiple Layout Modes</strong> — Compact horizontal grid (default), vertical list (<code>-l</code>), and recursive tree view (<code>-t</code>).</li>
+<li><strong>Visual Type Distinction</strong> — Color-coded output for directories, regular files, executables, and symlinks, with optional <code>[D]</code> / <code>[d]</code> / <code>[F]</code> / <code>[f]</code> / <code>[E]</code> / <code>[e]</code> prefixes (<code>-p</code>).</li>
+<li><strong>Rich Metadata</strong> — Show file sizes (<code>-z</code>), recursive directory sizes (<code>-Z</code>), directory item counts (<code>-c</code>), POSIX permissions (<code>-P</code>), and relative modification dates (<code>-k</code>, <code>-K</code>), or enable sizes and dates together with <code>-?</code> (<code>--info</code>).</li>
+<li><strong>Substring &amp; Regex Filtering</strong> — Filter flat listings or pruned directory trees with <code>-f=&lt;text&gt;</code> or PCRE regex <code>-f=re:&lt;pattern&gt;</code>.</li>
+<li><strong>Inline Text Snippets</strong> — Preview non-empty lines from text files directly in the listing (<code>-s</code>, <code>-n=&lt;length&gt;</code>), automatically skipping binary files.</li>
+<li><strong>Flexible Sorting</strong> — Sort by name, size (<code>-i</code>, <code>-ii</code>, <code>-I</code>, <code>-9</code>), or modification date (<code>-d</code>, <code>-dd</code>, <code>-D</code>, <code>-0</code>), optionally mixing entry groups (<code>-m</code>, <code>-M</code>) or reversing order (<code>-r</code>).</li>
+<li><strong>Single-File Inspection</strong> — Passing a file path instead of a directory automatically shows its prefix, size, modification date, and POSIX permissions.</li>
+<li><strong>Smart Exclusions &amp; Pipe Safety</strong> — Automatically skips <code>.git</code>, <code>.svn</code>, <code>.mypy_cache</code>, and <code>node_modules</code> during tree traversal, supports custom <code>--exclude</code> (<code>-e</code>), and automatically strips ANSI colors when stdout is piped/redirected or saved via <code>-o</code>.</li>
+</ul>
+<hr />
+<h2 id="readme-usage--examples">Usage &amp; Examples</h2>
+<pre><code>lq [options] [path]</code></pre>
+<blockquote>
+<p><strong>Note:</strong> Value options use <code>=</code> syntax (for example <code>-f=re:\.nim$</code> or <code>--max-width=100</code>). Multiple short flags can be combined (for example <code>-ltP</code>).</p>
+</blockquote>
+<pre><code><span class="hljs-comment"># List current directory in a compact horizontal grid</span>
+lq
+
+<span class="hljs-comment"># Vertical list with sizes, dates, and permissions</span>
+lq <span class="hljs-attr">-l</span> -? <span class="hljs-attr">-P</span>
+
+<span class="hljs-comment"># Tree view with recursive directory sizes and dates</span>
+lq <span class="hljs-attr">-t</span> -? /path/to/project
+
+<span class="hljs-comment"># Search a tree with a regex (skips .git, node_modules, etc.)</span>
+lq <span class="hljs-attr">-t</span> <span class="hljs-attr">-f</span>=re:\.nim$ src
+
+<span class="hljs-comment"># Show only executables inside a tree</span>
+lq <span class="hljs-attr">-t</span> <span class="hljs-attr">-3</span> /usr/local
+
+<span class="hljs-comment"># Exclude custom directories (repeatable)</span>
+lq <span class="hljs-attr">-t</span> <span class="hljs-attr">-e</span>=build <span class="hljs-attr">-e</span>=dist
+
+<span class="hljs-comment"># Mix directories, files, and executables sorted by size</span>
+lq <span class="hljs-attr">-l</span> <span class="hljs-attr">-m</span> <span class="hljs-attr">-i</span> <span class="hljs-attr">-z</span>
+
+<span class="hljs-comment"># Preview up to 120 characters of each text file</span>
+lq <span class="hljs-attr">-s</span> <span class="hljs-attr">-n</span>=120 src
+
+<span class="hljs-comment"># Save clean plain-text output to a file</span>
+lq <span class="hljs-attr">-t</span> <span class="hljs-attr">-o</span>=tree.txt
+
+<span class="hljs-comment"># Inspect a single file</span>
+lq src/lq.nim</code></pre>
+<hr />
+<h2 id="readme-options-reference">Options Reference</h2>
+<h3 id="readme-layout--filtering">Layout &amp; Filtering</h3>
+<table>
+<thead>
+<tr>
+<th align="left">Flag</th>
+<th align="left">Short</th>
+<th align="left">Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><code>--list</code></td>
+<td align="left"><code>-l</code></td>
+<td align="left">Show entries in a vertical list</td>
+</tr>
+<tr>
+<td align="left"><code>--tree</code></td>
+<td align="left"><code>-t</code></td>
+<td align="left">Show directories in a recursive tree structure</td>
+</tr>
+<tr>
+<td align="left"><code>--dirs</code></td>
+<td align="left"><code>-1</code></td>
+<td align="left">Only show directories</td>
+</tr>
+<tr>
+<td align="left"><code>--files</code></td>
+<td align="left"><code>-2</code></td>
+<td align="left">Only show non-executable files</td>
+</tr>
+<tr>
+<td align="left"><code>--execs</code></td>
+<td align="left"><code>-3</code></td>
+<td align="left">Only show executable files</td>
+</tr>
+<tr>
+<td align="left"><code>--no-hidden</code></td>
+<td align="left"><code>-h</code></td>
+<td align="left">Hide dotfiles and hidden directories</td>
+</tr>
+<tr>
+<td align="left"><code>--filter=&lt;pat&gt;</code></td>
+<td align="left"><code>-f=&lt;pat&gt;</code></td>
+<td align="left">Filter entries by substring, or by regex when prefixed with <code>re:</code> (e.g. <code>-f=re:\d+</code>)</td>
+</tr>
+<tr>
+<td align="left"><code>--exclude=&lt;dir&gt;</code></td>
+<td align="left"><code>-e=&lt;dir&gt;</code></td>
+<td align="left">Exclude a directory name or relative path (can be repeated)</td>
+</tr>
+<tr>
+<td align="left"><code>--max-width=&lt;n&gt;</code></td>
+<td align="left"><code>-w=&lt;n&gt;</code></td>
+<td align="left">Maximum horizontal width for grid mode</td>
+</tr>
+<tr>
+<td align="left"><code>--output=&lt;file&gt;</code></td>
+<td align="left"><code>-o=&lt;file&gt;</code></td>
+<td align="left">Save plain-text output to a file</td>
+</tr>
+</tbody></table>
+<h3 id="readme-details--formatting">Details &amp; Formatting</h3>
+<table>
+<thead>
+<tr>
+<th align="left">Flag</th>
+<th align="left">Short</th>
+<th align="left">Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><code>--absolute</code></td>
+<td align="left"><code>-a</code></td>
+<td align="left">Print absolute paths</td>
+</tr>
+<tr>
+<td align="left"><code>--prefix</code></td>
+<td align="left"><code>-p</code></td>
+<td align="left">Show entry type prefixes (<code>[D]</code>, <code>[d]</code>, <code>[F]</code>, <code>[f]</code>, <code>[E]</code>, <code>[e]</code>)</td>
+</tr>
+<tr>
+<td align="left"><code>--count</code></td>
+<td align="left"><code>-c</code></td>
+<td align="left">Count direct items inside directories</td>
+</tr>
+<tr>
+<td align="left"><code>--size</code></td>
+<td align="left"><code>-z</code></td>
+<td align="left">Show file sizes</td>
+</tr>
+<tr>
+<td align="left"><code>--dirsize</code></td>
+<td align="left"><code>-Z</code></td>
+<td align="left">Show recursive directory sizes</td>
+</tr>
+<tr>
+<td align="left"><code>--date</code></td>
+<td align="left"><code>-k</code></td>
+<td align="left">Show relative modification date on files</td>
+</tr>
+<tr>
+<td align="left"><code>--dirdate</code></td>
+<td align="left"><code>-K</code></td>
+<td align="left">Show relative modification date on directories</td>
+</tr>
+<tr>
+<td align="left"><code>--permissions</code></td>
+<td align="left"><code>-P</code></td>
+<td align="left">Show POSIX permissions</td>
+</tr>
+<tr>
+<td align="left"><code>--snippets</code></td>
+<td align="left"><code>-s</code></td>
+<td align="left">Show inline text file snippets (implies vertical list)</td>
+</tr>
+<tr>
+<td align="left"><code>--snippets-length=&lt;n&gt;</code></td>
+<td align="left"><code>-n=&lt;n&gt;</code></td>
+<td align="left">Maximum snippet length in characters (default: <code>300</code>)</td>
+</tr>
+<tr>
+<td align="left"><code>--no-format</code></td>
+<td align="left"><code>-F</code></td>
+<td align="left">Disable ANSI colors and text styles</td>
+</tr>
+</tbody></table>
+<h3 id="readme-sorting--grouping">Sorting &amp; Grouping</h3>
+<table>
+<thead>
+<tr>
+<th align="left">Flag</th>
+<th align="left">Short</th>
+<th align="left">Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><code>--sizesort</code></td>
+<td align="left"><code>-i</code></td>
+<td align="left">Sort files by size (repeat as <code>-ii</code> to also sort directories by entry size)</td>
+</tr>
+<tr>
+<td align="left"><code>--dirsizesort</code></td>
+<td align="left"><code>-I</code></td>
+<td align="left">Sort directories by recursive size</td>
+</tr>
+<tr>
+<td align="left"><code>--datesort</code></td>
+<td align="left"><code>-d</code></td>
+<td align="left">Sort files by modification date (repeat as <code>-dd</code> to also sort directories by own mtime)</td>
+</tr>
+<tr>
+<td align="left"><code>--dirdatesort</code></td>
+<td align="left"><code>-D</code></td>
+<td align="left">Sort directories by recursive modification date</td>
+</tr>
+<tr>
+<td align="left"><code>--mix</code></td>
+<td align="left"><code>-m</code></td>
+<td align="left">Mix directories, files, and executables into one sorted list</td>
+</tr>
+<tr>
+<td align="left"><code>--mix-files</code></td>
+<td align="left"><code>-M</code></td>
+<td align="left">Mix regular files and executables together</td>
+</tr>
+<tr>
+<td align="left"><code>--reverse-sort</code></td>
+<td align="left"><code>-r</code></td>
+<td align="left">Reverse sort order</td>
+</tr>
+</tbody></table>
+<h3 id="readme-presets--general">Presets &amp; General</h3>
+<table>
+<thead>
+<tr>
+<th align="left">Flag</th>
+<th align="left">Short</th>
+<th align="left">Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><code>--info</code></td>
+<td align="left"><code>-?</code></td>
+<td align="left">Preset: enables <code>--size</code>, <code>--dirsize</code>, <code>--date</code>, and <code>--dirdate</code></td>
+</tr>
+<tr>
+<td align="left"><code>--allsizesort</code></td>
+<td align="left"><code>-9</code></td>
+<td align="left">Preset: enables <code>--sizesort</code> and <code>--dirsizesort</code></td>
+</tr>
+<tr>
+<td align="left"><code>--alldatesort</code></td>
+<td align="left"><code>-0</code></td>
+<td align="left">Preset: enables <code>--datesort</code> and <code>--dirdatesort</code></td>
+</tr>
+<tr>
+<td align="left"><code>--help</code></td>
+<td align="left"></td>
+<td align="left">Show help and usage examples</td>
+</tr>
+<tr>
+<td align="left"><code>--version</code></td>
+<td align="left"></td>
+<td align="left">Show version information</td>
+</tr>
+</tbody></table>
+<hr />
+<h2 id="readme-visual-legend">Visual Legend</h2>
+<table>
+<thead>
+<tr>
+<th align="left">Entry Type</th>
+<th align="left">Prefix (<code>-p</code>)</th>
+<th align="left">Default Style</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">Directory</td>
+<td align="left"><code>[D]</code></td>
+<td align="left">Blue</td>
+</tr>
+<tr>
+<td align="left">Symlink to directory</td>
+<td align="left"><code>[d]</code></td>
+<td align="left">Blue + underline</td>
+</tr>
+<tr>
+<td align="left">File</td>
+<td align="left"><code>[F]</code></td>
+<td align="left">Default</td>
+</tr>
+<tr>
+<td align="left">Symlink to file</td>
+<td align="left"><code>[f]</code></td>
+<td align="left">Underline</td>
+</tr>
+<tr>
+<td align="left">Executable</td>
+<td align="left"><code>[E]</code></td>
+<td align="left">Bright / bold</td>
+</tr>
+<tr>
+<td align="left">Symlink to executable</td>
+<td align="left"><code>[e]</code></td>
+<td align="left">Bright / bold + underline</td>
+</tr>
+<tr>
+<td align="left">Metadata &amp; tree pipes</td>
+<td align="left"></td>
+<td align="left">Dim cyan</td>
+</tr>
+<tr>
+<td align="left">Snippets</td>
+<td align="left"></td>
+<td align="left">Green</td>
+</tr>
+</tbody></table>
+<hr />
+<h2 id="readme-installation">Installation</h2>
+<h3 id="readme-nix-flakes">Nix Flakes</h3>
+<p>Run directly without installing:</p>
+<pre><code>nix run github:madprops/lq <span class="hljs-attr">--</span> <span class="hljs-attr">-t</span></code></pre>
+<p>Build locally from a clone:</p>
+<pre><code>git <span class="hljs-built_in">clone</span> https://github.com/madprops/lq.git
+<span class="hljs-built_in">cd</span> lq
+nix build
+./result/bin/lq <span class="hljs-attr">--help</span></code></pre>
+<p>Enter a development shell with <code>nim</code>, <code>nimble</code>, and <code>pcre2</code>:</p>
+<pre><code>nix develop</code></pre>
+<h3 id="readme-nimble">Nimble</h3>
+<p>Requires <strong>Nim</strong> <code>&gt;= 1.6.0</code> and <strong>libpcre2</strong> (PCRE2, <code>libpcre2-8</code>):</p>
+<pre><code>git <span class="hljs-built_in">clone</span> https://github.com/madprops/lq.git
+<span class="hljs-built_in">cd</span> lq
+nimble install</code></pre>
+<h3 id="readme-arch-linux-aur">Arch Linux (AUR)</h3>
+<p>Available on the AUR as <a href="https://aur.archlinux.org/packages/lq-git"><code>lq-git</code></a>.</p>
+<hr />
+<h2 id="readme-license">License</h2>
+<p>Licensed under the <strong>GNU General Public License v2.0</strong> (<a href="https://github.com/madprops/lq/blob/HEAD/LICENSE">LICENSE</a>).</p>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

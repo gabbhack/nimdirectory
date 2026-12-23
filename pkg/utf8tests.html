@@ -1,96 +1,209 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>utf8tests · Nim Package Directory</title>
+  <meta name="description" content="UTF-8 test cases and supporting code.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/utf8tests.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="utf8tests · Nim Package Directory">
+  <meta property="og:description" content="UTF-8 test cases and supporting code.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/utf8tests.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/utf8tests.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="utf8tests · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="utf8tests · Nim Package Directory">
+  <meta name="twitter:description" content="UTF-8 test cases and supporting code.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/utf8tests.jpg">
+  <meta name="twitter:image:alt" content="utf8tests · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">utf8tests</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">UTF-8</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">decoder</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">UTF-8 test cases and supporting code.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install utf8tests" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:utf8tests"
+           data-pagefind-sort="catalog:2857" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">utf8tests</h1>
+      
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>UTF-8 test cases and supporting code.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=UTF-8">UTF-8</a>
+      
+        <a class="tag" href="/?tag=decoder">decoder</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Utf8tests</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use utf8tests">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install utf8tests">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/flenniken/utf8tests">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          <a href="https://github.com/flenniken/utf8tests/">Documentation <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Steve Flenniken</dd>
+          <dt>Owner</dt> <dd>flenniken</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-12-01</dd>
+          <dt>Stars</dt> <dd>8</dd>
+          
+          <dt>Forks</dt> <dd>1</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/flenniken/utf8tests/releases/tag/v0.1.2">v0.1.2</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/flenniken/utf8tests/blob/HEAD/utf8tests.nimble">utf8tests.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.2</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>1</span></a>
+        
+        <a href="https://github.com/flenniken/utf8tests/blob/HEAD/readme.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/flenniken/utf8tests/stargazers">8</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/flenniken/utf8tests/forks">1</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/flenniken/utf8tests/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/flenniken/utf8tests/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2021-12-31. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 8</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 20 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 8. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2022: 8</title></rect>
+        
+          <rect x="11" y="75" width="8" height="25"><title>2023: 2</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2022</span><span>2023</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2022</dt><dd>8</dd><dt>2023</dt><dd>2</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/flenniken/utf8tests/releases/tag/v0.1.2">v0.1.2</a><time datetime="2023-05-19">2023-05-19</time></td>
+          <td>2023-05-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/flenniken/utf8tests/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-utf8tests">Utf8tests</h1>
 <p>This project is about testing UTF-8 decoders and validators. It
 provides tests cases you can use to test your application and it has
 useful information about UTF-8 and where to find more information.</p>
 <p>There is a reference implementation of an UTF-8 decoder.</p>
 <p>There is a table at the bottom with test results for some common
 applications.</p>
-<h2>Test Cases</h2>
+<h2 id="readme-test-cases">Test Cases</h2>
 <p>You can find the source code for test cases in the utf8tests.txt
 file. This file gets compiled to utf8tests.bin and
 utf8tests.html which you use for your testing.</p>
@@ -99,17 +212,17 @@ utf8tests.html which you use for your testing.</p>
 <li>utf8tests.bin -- a binary file containing valid and invalid UTF-8 byte sequences</li>
 <li>utf8tests.html -- a file for visually testing html readers.</li>
 </ul>
-<p>We are testing an application&apos;s UTF-8 reading and writing by sending
+<p>We are testing an application's UTF-8 reading and writing by sending
 the utf8tests.bin text file through it then checking the resulting
 file.</p>
-<pre>  <code>              read       write               read
+<pre><code>              read       write               read
 utf8tests.bin —--&gt; (app) —---&gt; artifact file --—&gt; (utf8tests app)
 </code></pre>
 <p>You can visually test the reading part with tests numbered 36.x.</p>
-<pre>  <code>               read
+<pre><code>               read
 utf8tests.html --—&gt; (app)
 </code></pre>
-<h1>Test Groups</h1>
+<h1 id="readme-test-groups">Test Groups</h1>
 <p>The test file groups the tests into these categories:</p>
 <ul>
 <li>Valid Characters</li>
@@ -121,7 +234,7 @@ utf8tests.html --—&gt; (app)
 <li>Visual Tests</li>
 <li>Null Characters</li>
 </ul>
-<h2>Test Your Decoder</h2>
+<h2 id="readme-test-your-decoder">Test Your Decoder</h2>
 <p>You can run the utf8tests.bin file through your decoder then check its
 output against the expected output shown in the utf8tests.txt file. You
 can do this automatically by passing your artifact file to utf8tests
@@ -133,7 +246,7 @@ example you convert from UTF-8 to UTF-8.</p>
 <p>You tell iconv to read the utf8tests.bin file and write it to an
 artifacts file called utf8.skip.icon.txt. The -c option tells iconv to
 skip invalid byte sequences.</p>
-<pre>  <code>iconv -c -f UTF-8 -t UTF-8 utf8tests.bin &gt;artifacts/utf8.skip.icon.txt
+<pre><code>iconv -c -f UTF-8 -t UTF-8 utf8tests.bin &gt;artifacts/utf8.skip.icon.txt
 </code></pre>
 <p>Note: you can find many artifact files from different applications in the
 artifacts folder.</p>
@@ -141,11 +254,11 @@ artifacts folder.</p>
 <p>You then pass the artifact file you created to the utf8test
 application and it will run all the test cases. The results go to the
 screen. In the example we view the output in less:</p>
-<pre>  <code>bin/utf8tests -e=utf8tests.txt --skip=artifacts/utf8.skip.iconv.1.11.txt | less
+<pre><code>bin/utf8tests -e=utf8tests.txt --skip=artifacts/utf8.skip.iconv.1.11.txt | less
 </code></pre>
 <p>In my version of iconv, it allows characters bigger than the maximum and
 it allows surrogates. Here is a sample of the output:</p>
-<pre>  <code>6.0: invalid test case: f7 bf bf bf
+<pre><code>6.0: invalid test case: f7 bf bf bf
 6.0:          expected: nothing
 6.0:               got: f7 bf bf bf
 
@@ -167,13 +280,13 @@ is the 6.0 test and its comment.  The 6.0 test expects the invalid
 byte sequence F7 BF BF BF to produce nothing in the artifact file when
 you are skipping. The utf8tests.txt file describes the test line format
 in detail.</p>
-<pre>  <code># too big U+001FFFFF, &lt;F7 BF BF BF&gt;
+<pre><code># too big U+001FFFFF, &lt;F7 BF BF BF&gt;
 6.0:invalid hex:F7 BF BF BF:nothing:EFBFBD  EFBFBD  EFBFBD  EFBFBD
 </code></pre>
 <p>My version of iconv is very old but it is the current version on an
 up-to-date mac.</p>
-<h2>Visual Tests</h2>
-<p>For applications that read UTF-8 but don&apos;t write it, you can test them
+<h2 id="readme-visual-tests">Visual Tests</h2>
+<p>For applications that read UTF-8 but don't write it, you can test them
 with the visual tests numbered 36.x.</p>
 <p>The visual tests check:</p>
 <ul>
@@ -183,10 +296,15 @@ with the visual tests numbered 36.x.</p>
 <li>36.4: Invalid three byte sequence &lt;f0 80 80&gt;.</li>
 <li>36.5: Invalid three byte sequence followed by an invalid byte &lt;f8 80 80 80&gt;.</li>
 <li>36.6: Invalid two byte sequence &lt;e0 80&gt; twice.</li>
-<li>36.7: too big U+001FFFFF, <f7 BF="" />36.8: surrogate U+D800, &lt;ed a0 80&gt;</li>
+<li>36.7: too big U+001FFFFF, </li>
+<li>36.8: surrogate U+D800, &lt;ed a0 80&gt;</li>
 <li>36.10: overlong solidus &lt;e0 80 af&gt;</li>
-<li>36.9: valid noncharacter U+FFFF, <ef BF="" />36.9.1: valid noncharacter U+FFFE, <ef BE="" BF="" />This is what is expected when the reader replaces invalid bytes
-sequences with the replacement character:</li><code>36.1:valid:replacement character=�=�.
+<li>36.9: valid noncharacter U+FFFF, </li>
+<li>36.9.1: valid noncharacter U+FFFE, </li>
+</ul>
+<p>This is what is expected when the reader replaces invalid bytes
+sequences with the replacement character:</p>
+<pre><code>36.1:valid:replacement character=�=�.
 36.2:invalid:�=�.
 36.3:invalid:��=��.
 36.4:invalid:���=���.
@@ -197,14 +315,15 @@ sequences with the replacement character:</li><code>36.1:valid:replacement chara
 36.10:invalid:���=���.
 36.9:valid:￿=￿.
 36.9.1:valid:￾=￾.
-</code></ul>Reference Decoder
-<p>I ported Bjoern Hoehrmann&apos;s decoder to Nim for a reference
+</code></pre>
+<h2 id="readme-reference-decoder">Reference Decoder</h2>
+<p>I ported Bjoern Hoehrmann's decoder to Nim for a reference
 implementation. You can find it in the src folder in the utf8decoder.nim
-file. Here is Bjoern&apos;s web page:</p>
+file. Here is Bjoern's web page:</p>
 <ul>
-<li>  <a href="http://bjoern.hoehrmann.de/utf-8/decoder/dfa/">Bjoern Hoehrmann Decoder</a></li>
+<li><a href="http://bjoern.hoehrmann.de/utf-8/decoder/dfa/">Bjoern Hoehrmann Decoder</a></li>
 </ul>
-<h2>UTF-8 Finite State Machine</h2>
+<h2 id="readme-utf-8-finite-state-machine">UTF-8 Finite State Machine</h2>
 <p>I created a state diagram for UTF-8 with an error state inspired by
 the diagram created by Bjoern Hoehrmann. You can find the same
 information in table 3-7 in the Unicode specification.</p>
@@ -215,8 +334,8 @@ in a text editor or in inkscape.</p>
 <li><a href="http://madebyevan.com/fsm/">Finite State Machine Editor</a> - simple on-line finite state machine editor</li>
 <li><a href="https://www.unicode.org/versions/Unicode14.0.0/ch03.pdf">Unicode 14.0</a> -- See Table 3-7. Well-Formed UTF-8 Byte Sequences</li>
 </ul>
-<p>  <a href="#utf-8-finite-state-machine">    <img src="utf8statemachine.svg" style="max-width: 100%;" alt="UTF-8 Finite State Machine" />  </a></p>
-<h2>UTF-8 General Information</h2>
+<p><a href="#readme-utf-8-finite-state-machine"><img src="https://raw.githubusercontent.com/flenniken/utf8tests/HEAD/utf8statemachine.svg" alt="UTF-8 Finite State Machine" loading="lazy" /></a></p>
+<h2 id="readme-utf-8-general-information">UTF-8 General Information</h2>
 <p>Important UTF-8 facts for testing:</p>
 <ul>
 <li>Code points must be in the range U+0000 to U+10FFFF.</li>
@@ -225,7 +344,7 @@ in a text editor or in inkscape.</p>
 <li>One byte UTF-8 characters are ASCII characters, 0 - 7f.</li>
 <li>The surrogate characters are not valid in UTF-8.</li>
 </ul>
-<h2>Surrogate Characters</h2>
+<h2 id="readme-surrogate-characters">Surrogate Characters</h2>
 <p>The surrogate characters are not valid in UTF-8.  The high surrogate
 range from U+D800 to U+DBFF. The low surrogate range from U+DC00 to
 U+DFFF.</p>
@@ -233,33 +352,33 @@ U+DFFF.</p>
 <li>U+D800 to U+DBFF -- high surrogates</li>
 <li>U+DC00 to U+DFFF -- low surrogates</li>
 </ul>
-<h2>Bit Patterns</h2>
+<h2 id="readme-bit-patterns">Bit Patterns</h2>
 <p>Below we show the bit patterns for 1 to 4 byte UTF-8 code point
 sequences. The one byte characters all have the high bit 0. The
 unicode values from U+0080 to U+07FF are encoded with two bytes, etc.</p>
-<pre>  <code>    0    -  7F: 0xxxxxxx
+<pre><code>    0    -  7F: 0xxxxxxx
    80   -  7FF: 110xxxxx 10xxxxxx
   800  -  FFFF: 1110xxxx 10xxxxxx 10xxxxxx
 10000 - 10FFFF: 11110xxx 10xxxxxx 10xxxxxx 10xxxxxx
 </code></pre>
 <p>For example, to encode U+B3F1 by hand you use three bytes because it is
 in the range 800 - FFFF.  The three byte pattern is:</p>
-<pre>  <code>1110xxxx 10xxxxxx 10xxxxxx
+<pre><code>1110xxxx 10xxxxxx 10xxxxxx
 </code></pre>
 <p>You convert U+B3F1 to binary:</p>
-<pre>  <code>   B    3    F    1
+<pre><code>   B    3    F    1
 1011 0011 1111 0001
 </code></pre>
-<p>Then you move the bits into the pattern replacing the x&apos;s. U+B3F1 is
+<p>Then you move the bits into the pattern replacing the x's. U+B3F1 is
 encoded as EB 8F B1.</p>
-<pre>  <code>    1011   001111   110001
+<pre><code>    1011   001111   110001
 1110xxxx 10xxxxxx 10xxxxxx
 --------------------------
 11101011 10001111 10110001
 EB       8F       B1
 </code></pre>
 <p>Binary to hex table:</p>
-<pre>  <code>0000 0   1000 8
+<pre><code>0000 0   1000 8
 0001 1   1001 9
 0010 2   1010 a
 0011 3   1011 b
@@ -268,40 +387,35 @@ EB       8F       B1
 0110 6   1110 e
 0111 7   1111 f
 </code></pre>
-<h2>Noncharacters</h2>
-<p>The &quot;noncharacters&quot; in the Unicode specification are easy to
+<h2 id="readme-noncharacters">Noncharacters</h2>
+<p>The "noncharacters" in the Unicode specification are easy to
 misunderstand. The following chart shows that noncharacters are really
 characters. They are characters with special properties.</p>
-<p>  <a href="#noncharacters">    <img src="noncharacters.svg" style="max-width: 100%;" alt="noncharacters" />  </a></p>
+<p><a href="#readme-noncharacters"><img src="https://raw.githubusercontent.com/flenniken/utf8tests/HEAD/noncharacters.svg" alt="noncharacters" loading="lazy" /></a></p>
 <ul>
-<li>
-<p>B -- is the full set of bits patterns for 32 bits or four bytes. Visually it is every
+<li><p>B -- is the full set of bits patterns for 32 bits or four bytes. Visually it is every
 path through the finite state machine. C + not C = B.</p>
 </li>
-<li>
-<p>C -- is defined by table 3.7 and visually by the finite state machine
+<li><p>C -- is defined by table 3.7 and visually by the finite state machine
 for paths that terminate at state 0. These are called code points or
 unicode characters.  Each code point has a hex value. The range is
 U+0000 to U+10FFFF.</p>
 </li>
-<li>
-<p>n -- &quot;noncharacters&quot; is part of C.</p>
+<li><p>n -- "noncharacters" is part of C.</p>
 </li>
-<li>
-<p>not C -- terminates at state 1. These are the invalid byte sequences.</p>
+<li><p>not C -- terminates at state 1. These are the invalid byte sequences.</p>
 </li>
-<li>
-<p><a href="http://www.unicode.org/versions/corrigendum9.html">Corrigendum9</a> -- Unicode: Corrigendum #9: Clarification About Noncharacters</p>
+<li><p><a href="http://www.unicode.org/versions/corrigendum9.html">Corrigendum9</a> -- Unicode: Corrigendum #9: Clarification About Noncharacters</p>
 </li>
 </ul>
-<h2>Invalid Byte Sequences</h2>
+<h2 id="readme-invalid-byte-sequences">Invalid Byte Sequences</h2>
 <p>When you are reading an UTF-8 encoded file you need to determine how to
 handle the invalid byte sequences. You could replace them with the
 replacement character U+FFFD, &lt;EF BF BD&gt; for this purpose.</p>
 <p>You have flexiblity how you do the replacement and it will conform to
 the spec. However, it is recommended that you do it in a particular
 way. The test cases in this project test for the standard way which is
-called &quot;Maximal Subpart&quot; in the spec.</p>
+called "Maximal Subpart" in the spec.</p>
 <p>The Unicode specification says:</p>
 <blockquote>
 <p>An increasing number of implementations are adopting the handling of
@@ -313,7 +427,7 @@ to achieve consistent U+FFFD replacements.</p>
 <li><a href="https://www.unicode.org/versions/Unicode14.0.0/ch03.pdf">Unicode 14.0</a> -- Unicode 14.0 Specification -- Conformance page 126, section 3.9.</li>
 <li><a href="http://www.w3.org/TR/encoding/">w3.org Encoding</a> -- w3.org encoding</li>
 </ul>
-<h2>Other UTF-8 Information</h2>
+<h2 id="readme-other-utf-8-information">Other UTF-8 Information</h2>
 <p>Wikipedia has a good explanation of UTF-8:</p>
 <ul>
 <li><a href="https://en.wikipedia.org/wiki/UTF-8">Wikipedia UTF-8</a> -- UTF-8 is a variable-width character encoding used for electronic communication...</li>
@@ -333,9 +447,9 @@ visa-versa using an online app:</p>
 </ul>
 <p>Daniel Lemire wrote a fast UTF-8 decoder and I enjoyed his paper:</p>
 <ul>
-<li>  <a href="https://arxiv.org/pdf/2111.08692.pdf">Unicode at Gigabytes per Second</a></li>
+<li><a href="https://arxiv.org/pdf/2111.08692.pdf">Unicode at Gigabytes per Second</a></li>
 </ul>
-<h2>Results</h2>
+<h2 id="readme-results">Results</h2>
 <p>I tested a few languages, editors and browsers on my Mac. Each
 language was tested in one or two ways, either skipping invalid byte
 sequences or replacing them with the replacement character.  NA means
@@ -348,8 +462,7 @@ it is not supported by the language.</p>
 <th>Replace</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>Chrome 97.0.4692.71</td>
 <td>NA</td>
 <td>✅ pass<sup>v</sup></td>
@@ -413,16 +526,17 @@ it is not supported by the language.</p>
 <td>Vim 8.2.2029</td>
 <td>NA</td>
 <td>🛑 fail</td>
-</tr></tbody></table>
+</tr>
+</tbody></table>
 <ul>
 <li>v - visually tested using 36.x tests</li>
 </ul>
 <p>See the procedure page for the steps to reproduce the results shown in
 the table.</p>
 <ul>
-<li><a href="procedures.md">Procedures</a> — steps to reproduce the table results.</li>
+<li><a href="https://github.com/flenniken/utf8tests/blob/HEAD/procedures.md">Procedures</a> — steps to reproduce the table results.</li>
 </ul>
-<h2>Contribute</h2>
+<h2 id="readme-contribute">Contribute</h2>
 <p>You can contribute to this project by writing a command line app in
 your favorite language and adding it to the writers directory.</p>
 <p>The app reads a binary file, encodes the bytes as UTF-8, then writes
@@ -431,110 +545,49 @@ file name the output file name and the word “skip” or “replace”.</p>
 <p>Or you can run the utf8tests.bin file through your decoder and post
 the resulting file to the artifacts directory.</p>
 <p>If you find a bug or something is wrong, please file an issue.</p>
-<h1>Build</h1>
+<h1 id="readme-build">Build</h1>
 <p>Requirements:</p>
 <ul>
 <li>git</li>
 <li>docker</li>
 </ul>
 <p>Download the project using git clone.</p>
-<pre>  <code>mkdir ~/code/utf8tests
+<pre><code>mkdir ~/code/utf8tests
 cd ~/code/utf8tests
 git clone git@github.com:flenniken/utf8tests.git
 </code></pre>
 <p>Build a docker development environment. The first run builds the image
 and the second one creates the container and runs it.</p>
-<pre>  <code>./devenv run debian
+<pre><code>./devenv run debian
 ./devenv run debian
 </code></pre>
 <p>Build the nim compiler.</p>
-<pre>  <code>cd ~/Nim
+<pre><code>cd ~/Nim
 ./build_all.sh
 nim -v
 </code></pre>
 <p>Build the utf8tests project:</p>
-<pre>  <code>cd ~/utf8tests
+<pre><code>cd ~/utf8tests
 n b
 n test
 </code></pre>
 <p>You can delete the development container and image with the delete command:</p>
-<pre>  <code>./devenv delete debian
+<pre><code>./devenv delete debian
 </code></pre>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/flenniken/utf8tests/">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

@@ -1,134 +1,230 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>threadButler · Nim Package Directory</title>
+  <meta name="description" content="Use threads as if they were servers/microservices to enable multi-threading with a simple mental model.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/threadButler.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="threadButler · Nim Package Directory">
+  <meta property="og:description" content="Use threads as if they were servers/microservices to enable multi-threading with a simple mental model.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/threadButler.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/threadButler.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="threadButler · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="threadButler · Nim Package Directory">
+  <meta name="twitter:description" content="Use threads as if they were servers/microservices to enable multi-threading with a simple mental model.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/threadButler.jpg">
+  <meta name="twitter:image:alt" content="threadButler · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">threadButler</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">channels</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">multithreading</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">parallelism</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">message-passing</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">client-server</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">alpha</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Use threads as if they were servers/microservices to enable multi-threading with a simple mental model.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install threadButler" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:threadButler"
+           data-pagefind-sort="catalog:2708" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">threadButler</h1>
+      <span class="version">0.1.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Use threads as if they were servers/microservices to enable multi-threading with a simple mental model.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=channels">channels</a>
+      
+        <a class="tag" href="/?tag=multithreading">multithreading</a>
+      
+        <a class="tag" href="/?tag=parallelism">parallelism</a>
+      
+        <a class="tag" href="/?tag=message-passing">message-passing</a>
+      
+        <a class="tag" href="/?tag=client-server">client-server</a>
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=alpha">alpha</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>ThreadButler</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use threadButler">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install threadButler">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/PhilippMDoerner/Appster">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Philipp Doerner</dd>
+          <dt>Owner</dt> <dd>PhilippMDoerner</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2024-02-05</dd>
+          <dt>Stars</dt> <dd>7</dd>
+          
+          <dt>Forks</dt> <dd>0</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/PhilippMDoerner/Appster/blob/HEAD/threadButler.nimble">threadButler.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (7)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
+            
+              <li><a href="/pkg/taskpools.html">taskpools &gt;= 0.0.5</a></li>
+            
+              <li><a href="/pkg/chronicles.html">chronicles &gt;= 0.10.3</a></li>
+            
+              <li><a href="/pkg/chronos.html">chronos &gt;= 4.0.0</a></li>
+            
+              <li><a href="/pkg/threading.html">threading#head</a></li>
+            
+              <li>https://github.com/nim-works/loony.git &gt;= 0.1.12</li>
+            
+              <li><a href="/pkg/owlkettle.html">owlkettle#head</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/PhilippMDoerner/Appster/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/PhilippMDoerner/Appster/stargazers">7</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/PhilippMDoerner/Appster/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/PhilippMDoerner/Appster/issues">2</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/PhilippMDoerner/Appster/pulls">1</a></dd></div>
+  </dl>
+  <p>Repository created 2023-12-03. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 5</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 30 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 5. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2023: 5</title></rect>
+        
+          <rect x="11" y="20" width="8" height="80"><title>2024: 4</title></rect>
+        
+          <rect x="21" y="80" width="8" height="20"><title>2025: 1</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2023</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2023</dt><dd>5</dd><dt>2024</dt><dd>4</dd><dt>2025</dt><dd>1</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-threadbutler">ThreadButler</h1>
 <blockquote>
-<p>[!WARNING]<br />
-This library is currently in an alpha version. Some API changes may still happen. Testing as of right now consists of compiling and manually testing the examples.</p>
+<p>[!WARNING]<br />This library is currently in an alpha version. Some API changes may still happen. Testing as of right now consists of compiling and manually testing the examples.</p>
 </blockquote>
-<h4>  <em>They&apos;re here to serve</em></h4>
-<p><strong>ThreadButler</strong> is a package for multithreading in applications.</p>
-<p>It simplifies setting up &quot;threadServers&quot; - threads that live as long as your application does and may also be described as &quot;microservices&quot;.
+<h4 id="readme-theyre-here-to-serve"><em>They're here to serve</em></h4>
+<p><strong>ThreadButler</strong> is a package for multithreading in applications. </p>
+<p>It simplifies setting up "threadServers" - threads that live as long as your application does and may also be described as "microservices".
 These threads communicate with your main thread via messages, which trigger procs for handling them on the receiving thread.</p>
-<p>ThreadServers act as a &quot;backend&quot; for any heavy computation you do not wish to perform in your client loop.</p>
-<p>The message passing is done through nim&apos;s <a href="https://nim-by-example.github.io/channels/">Channels</a>.</p>
+<p>ThreadServers act as a "backend" for any heavy computation you do not wish to perform in your client loop. </p>
+<p>The message passing is done through nim's <a href="https://nim-by-example.github.io/channels/">Channels</a>.</p>
 <ul>
 <li><a href="https://philippmdoerner.github.io/ThreadButler/bookCompiled/index.html">Documentation</a> (built with <a href="https://github.com/pietroppeter/nimibook">nimibook</a>)</li>
-<li>  <a href="https://philippmdoerner.github.io/ThreadButler/htmldocs/theindex.html">Index</a></li>
-<li>  <a href="https://philippmdoerner.github.io/ThreadButler/htmldocs/threadButler.html">RootModule</a></li>
+<li><a href="https://philippmdoerner.github.io/ThreadButler/htmldocs/theindex.html">Index</a></li>
+<li><a href="https://philippmdoerner.github.io/ThreadButler/htmldocs/threadButler.html">RootModule</a></li>
 </ul>
-<h2>Installation</h2>
+<h2 id="readme-installation">Installation</h2>
 <p>Install ThreadButler with Nimble:</p>
-<pre>  <code>$ nimble install -y threadButler
+<pre><code>$ nimble install -y threadButler
 </code></pre>
 <p>Add ThreadButler to your .nimble file:</p>
-<pre>  <code>requires &quot;threadButler&quot;
+<pre><code>requires "threadButler"
 </code></pre>
-<h2>Provided/Supported:</h2>
+<h2 id="readme-providedsupported">Provided/Supported:</h2>
 <ul>
-<li>Defining and spawning long-running threads with threadServers that receive and send messages</li>
+<li>Defining and spawning long-running threads with threadServers that receive and send messages </li>
 <li>Typesafe message passing</li>
 <li>Async message handlers</li>
 <li>Running procs as tasks on a threadPool (by creating/destroying via startUp/shutDown events)</li>
@@ -136,7 +232,7 @@ These threads communicate with your main thread via messages, which trigger proc
 <li>Kill-Thread mechanisms</li>
 <li>Startup/Shutdown events per Thread</li>
 </ul>
-<h2>General Architecture</h2>
+<h2 id="readme-general-architecture">General Architecture</h2>
 <p>The following statements describe the architecture behind ThreadButler:</p>
 <ul>
 <li>1 ThreadServer is an event-loop running on 1 Thread, defined by <code>proc runServerLoop</code></li>
@@ -144,109 +240,47 @@ These threads communicate with your main thread via messages, which trigger proc
 <li>Each ThreadServer has 1 dedicated Channel for messages sent to it</li>
 <li>All Channels are combined into a single hub, the ChannelHub, which is accessible by all threads.</li>
 <li>Each Thread has 1 Object Variant <code>&lt;ThreadName&gt;Message</code> wrapping any kind of message it can receive</li>
-<li>The ThreadServer&apos;s Channel can only carry instances of <code>&lt;ThreadName&gt;Message</code></li>
+<li>The ThreadServer's Channel can only carry instances of <code>&lt;ThreadName&gt;Message</code></li>
 <li>Messages are wrapped in the Object Variant using helper procs <code>proc sendMessage</code></li>
-<li>Each ThreadServer has its own routing <code>proc routeMessage</code>. It &quot;unwraps&quot; the object variant <code>&lt;ThreadName&gt;Message</code> and calls the registered handler proc for it.
+<li>Each ThreadServer has its own routing <code>proc routeMessage</code>. It "unwraps" the object variant <code>&lt;ThreadName&gt;Message</code> and calls the registered handler proc for it.
 Tasks can have access to the ChannelHub to send messages with their results if necessary.</li>
 </ul>
-<h3>General Flow of Actions</h3>
-<img src="./assets/app_architecture.png" style="max-width: 100%;" />
-<h2>Special Integrations</h2>
+<h3 id="readme-general-flow-of-actions">General Flow of Actions</h3>
+<img src="https://raw.githubusercontent.com/PhilippMDoerner/Appster/HEAD/assets/app_architecture.png" loading="lazy" /><h2 id="readme-special-integrations">Special Integrations</h2>
 <p>ThreadButler provides small, simple utilities for easier integration with specific frameworks/libraries.</p>
-<p>Currently the following packages/frameworks have such modules:</p>
+<p>Currently the following packages/frameworks have such modules: </p>
 <ul>
-<li>  <a href="https://philippmdoerner.github.io/ThreadButler/htmldocs/threadButler/integrations/owlButler.html">Owlkettle</a></li>
+<li><a href="https://philippmdoerner.github.io/ThreadButler/htmldocs/threadButler/integrations/owlButler.html">Owlkettle</a></li>
 </ul>
-<h2>Limitations</h2>
-<h4>No explicit support for --mm:refc</h4>
+<h2 id="readme-limitations">Limitations</h2>
+<h4 id="readme-no-explicit-support-for---mmrefc">No explicit support for --mm:refc</h4>
 <p>This package is only validated for the ARC/ORC memory management strategies (--mm:arc and --mm:orc respectively).</p>
 <p>If you are not familiar with those flags, check out the <a href="https://nim-lang.org/docs/nimc.html">nim compiler docs</a>.</p>
-<h4>No support for --mm:orc when using -d:butlerLoony</h4>
+<h4 id="readme-no-support-for---mmorc-when-using--dbutlerloony">No support for --mm:orc when using -d:butlerLoony</h4>
 <p>See the associated context in the <a href="https://github.com/nim-works/loony#issues">LoonyQueue project</a></p>
-<h4>Must use -d:useMalloc</h4>
-<p>Due to memory issues that occurred while running some stress-tests it is currently discouraged to use nim&apos;s default memory allocator. Use malloc with <code>-d:useMalloc</code> instead.</p>
+<h4 id="readme-must-use--dusemalloc">Must use -d:useMalloc</h4>
+<p>Due to memory issues that occurred while running some stress-tests it is currently discouraged to use nim's default memory allocator. Use malloc with <code>-d:useMalloc</code> instead.</p>
 <p>See <a href="https://github.com/nim-lang/Nim/issues/22510">nim-lang issue#22510</a> for more context.</p>
-<h4>Using ref type messages with -d:butlerThreading is not guaranteed to be thread-safe</h4>
+<h4 id="readme-using-ref-type-messages-with--dbutlerthreading-is-not-guaranteed-to-be-thread-safe">Using ref type messages with -d:butlerThreading is not guaranteed to be thread-safe</h4>
 <p>threading/channels require a message be isolateable before sending it. This is to guarantee that the sending thread no longer accesses the memory of the message after its memory ownership was moved to another thread. You risk segfaults if you do.</p>
 <p>However, ref-types can not be properly isolated when users pass them into the various sending procs, as the compiler can not reason about whether the user still has references to that data somewhere and may access it.</p>
-<p>There are currently no mechanisms to do anything about this, so ThreadButler disables those isolation checks. The burden is therefore on you, the user. You must ensure to <strong>never acccess</strong> a message&apos;s memory after you pass it to any of ThreadButler&apos;s sending procs. If you do, even if it works, don&apos;t. It is undefined behaviour and <strong>will</strong> cause segfaults eventually, if only because you upgraded the nim version to the next patch version.</p>
-<h4>Having logging enabled is not datarace-safe</h4>
+<p>There are currently no mechanisms to do anything about this, so ThreadButler disables those isolation checks. The burden is therefore on you, the user. You must ensure to <strong>never acccess</strong> a message's memory after you pass it to any of ThreadButler's sending procs. If you do, even if it works, don't. It is undefined behaviour and <strong>will</strong> cause segfaults eventually, if only because you upgraded the nim version to the next patch version.</p>
+<h4 id="readme-having-logging-enabled-is-not-datarace-safe">Having logging enabled is not datarace-safe</h4>
 <p>Currently logging inside the package is done through chronicles, which so far appears to not be free of data-races based on current tests with thread-sanitizers. Disable it as per their docs if you want to have the safety.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/PhilippMDoerner/Appster">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

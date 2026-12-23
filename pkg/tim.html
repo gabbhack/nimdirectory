@@ -1,522 +1,398 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>tim · Nim Package Directory</title>
+  <meta name="description" content="Really lightweight template engine">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/tim.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="tim · Nim Package Directory">
+  <meta property="og:description" content="Really lightweight template engine">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/tim.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/tim.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="tim · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="tim · Nim Package Directory">
+  <meta name="twitter:description" content="Really lightweight template engine">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/tim.jpg">
+  <meta name="twitter:image:alt" content="tim · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">tim</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">template-engine</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">emmet</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">template</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">engine</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">tim</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Really lightweight template engine</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install tim" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:tim"
+           data-pagefind-sort="catalog:2719" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">tim</h1>
+      <span class="version">0.2.12</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Really lightweight template engine</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=template-engine">template-engine</a>
+      
+        <a class="tag" href="/?tag=emmet">emmet</a>
+      
+        <a class="tag" href="/?tag=template">template</a>
+      
+        <a class="tag" href="/?tag=engine">engine</a>
+      
+        <a class="tag" href="/?tag=tim">tim</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><p align="center">
-  <img src="https://raw.githubusercontent.com/openpeeps/tim/main/.github/timengine.png" style="max-width: 100%;" width="200px" alt="Tim - Template Engine" height="200px" /><br />
-  ⚡️ A high-performance template engine &amp; markup language<br />
-  <strong>Fast</strong> • <strong>Compiled</strong> • Written in Nim 👑
-</p>
-<p align="center">
-  <code>nimble install tim</code> / <code>npm install @openpeeps/tim</code>
-</p>
-<p align="center">
-  <a href="https://openpeeps.github.io/tim/">API reference</a> | <a href="https://github.com/openpeeps/tim/releases">Download</a><br /><br />
-  <img src="https://github.com/openpeeps/tim/workflows/test/badge.svg" style="max-width: 100%;" alt="Github Actions" /> <img src="https://github.com/openpeeps/tim/workflows/docs/badge.svg" style="max-width: 100%;" alt="Github Actions" />
-</p>
-<h2>😍 Key Features</h2>
-<p>or more like a <em>todo list</em></p>
-<ul>
-<li>Fast &amp; easy to code!</li>
-<li>Caching &amp; Pre-compilation</li>
-<li>Transpiles to <strong>JavaScript</strong> for <strong>Client-Side Rendering</strong></li>
-<li>Supports embeddable code <code>json</code>, <code>js</code>, <code>yaml</code>, <code>css</code></li>
-<li>Built-in <strong>Browser Sync &amp; Reload</strong></li>
-<li>Output Minifier</li>
-<li>Written in Nim language 👑</li>
-</ul>
-<p><strong>Tim as a Package</strong>: For developers looking to incorporate Tim&apos;s power into their projects, Tim Engine is
-also available for Nim development as a Nimble package and for <strong>JavaScript</strong> developers as a native <strong>Node.js</strong> &amp; <strong>Bun</strong> <code>.addon</code>.
-This allows you to seamlessly integrate Tim compilation within your existing workflow, empowering you to leverage
-Tim&apos;s capabilities directly within your codebase.<br /></p>
-<h4>Other features</h4>
-<ul>
-<li>Available for Nim development via Nimble <code>nimble install tim</code></li>
-<li>Available for JavaScript backend via NPM <code>npm install @openpeeps/tim</code></li>
-<li>Built-in AST Interpreter &amp; JIT Rendering</li>
-</ul>
-<p><strong>Standalone CLI App</strong><br />
-This user-friendly command-line interface allows you to easily compile Tim code
-directly to your desired target source code. Simply provide your Tim code as input, and the CLI will
-output the equivalent code in <code>Nim</code>, <code>JavaScript</code>, <code>Ruby</code>, or <code>Python</code>.</p>
-<h4>Other features</h4>
-<ul>
-<li>Available for Linux, MacOS and Windows</li>
-<li>Built-in real-time Server-Side Rendering <code>SSR</code> via <code>ZeroMQ</code></li>
-</ul>
-<h3>Quick Example</h3>
-<pre>  <code class="language-timl">div.container &gt; div.row &gt; div.col-lg-7.mx-auto
-  h1.display-3.fw-bold: &quot;Tim is Awesome&quot;
-  a href=&quot;https://github.com/openpeeps/tim&quot; title=&quot;This is hot!&quot;: &quot;Check Tim on GitHub&quot;
-</code></pre>
-<p><strong>👉 Tim Syntax Highlighting plugins</strong><br />
-<a href="https://marketplace.visualstudio.com/items?itemName=CletusIgwe.timextension">VSCode Extension</a> | <a href="https://packagecontrol.io/packages/tim">Sublime Text 4</a></p>
-<h2>Tim in action</h2>
-<p>Check <a href="https://github.com/openpeeps/tim/tree/main/example">/example</a> folder to better understand Tim&apos;s structure.
-<a href="https://htmlpreview.github.io/?https://raw.githubusercontent.com/openpeeps/tim/main/example/preview.html">Also check the generated HTML file</a></p>
-<h3>Template structure</h3>
-<p>Tim has its own little filesystem that continuously monitors <code>.timl</code> for changes/creation or deletion.
-Here is a basic filesystem structure:</p>
-<details>
-  <summary>See Tim&apos;s filesystem structure</summary>
-<pre>  <code>storage/
-  ast/
-    # auto-generated
-    # for storing pre-compiled binary .ast nodes
-  html/
-    # auto-generated
-    # for storing html files from static templates
-templates/
-  layouts/ # main place for layouts. (create the directory manually)
-    base.timl
-    customer.timl
-  partials/ # main place for storing partials (create the directory manually)
-    product/
-      price.timl
-      cta.timl
-  views/ # main place for storing views (create the directory manually)
-    customer.timl
-    products.timl
-    product.timl
-</code></pre>
-</details>
-<h3>Client-Side Rendering</h3>
-<p>Tim Engine seamlessly shifts rendering to the client side for dynamic interactions, using the intuitive <code>@client</code> block statement.</p>
-<pre>  <code class="language-timl">body
-  section#contact &gt; div.container
-    div.row &gt; div.col-12 &gt; h3.fw-bold: &quot;Leave a message&quot;
-    div#commentForm
-
-  @client target=&quot;#commentForm&quot;
-    form method=&quot;POST&quot; action=&quot;/submitComment&quot;
-      div.form-floating
-        input.form-control type=&quot;text&quot; name=&quot;username&quot;
-          placeholder=&quot;Your name&quot; autocomplete=&quot;off&quot; required=&quot;&quot;
-        label: &quot;Your name&quot;
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use tim">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install tim">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/openpeeps/tim">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>OpenPeeps</dd>
+          <dt>Owner</dt> <dd>openpeeps</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-12-17</dd>
+          <dt>Stars</dt> <dd>69</dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">28</a></dd>
+          <dt>Forks</dt> <dd>1</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/tim-engine/tim/releases/tag/0.2.11">0.2.11</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/openpeeps/tim/blob/HEAD/tim.nimble">tim.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (9)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.2.10</a></li>
+            
+              <li><a href="/pkg/datpkgr.html">datpkgr &gt;= 0.1.12</a></li>
+            
+              <li><a href="/pkg/vancode.html">vancode &gt;= 0.3.2</a></li>
+            
+              <li><a href="/pkg/checksums.html">checksums &gt;= 0.2.2</a></li>
+            
+              <li><a href="/pkg/voodoo.html">voodoo &gt;= 0.2.1</a></li>
+            
+              <li><a href="/pkg/watchout.html">watchout &gt;= 0.3.2</a></li>
+            
+              <li><a href="/pkg/openparser.html">openparser &gt;= 0.4.2</a></li>
+            
+              <li><a href="/pkg/semver.html">semver &gt;= 1.2.3</a></li>
+            
+              <li><a href="/pkg/nimcypher.html">nimcypher &gt;= 0.2.5</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (2)</summary>
+          <ul><li><a href="/pkg/madam.html">madam</a></li><li><a href="/pkg/booyaka.html">booyaka</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>3</span></a>
+        
+        <a href="https://github.com/openpeeps/tim/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/openpeeps/tim/stargazers">69</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/openpeeps/tim/forks">1</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/openpeeps/tim/issues">1</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/openpeeps/tim/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2022-02-08. <a href="/about.html#statistics">How stats are collected</a></p>
   
-      div.form-floating.my-3
-        textarea.form-control name=&quot;message&quot; style=&quot;height: 140px&quot; required=&quot;&quot;: &quot;Your message&quot;
-        label: &quot;Your message&quot;
-      div.text-center &gt; button.btn.btn-dark.px-4.rounded-pill type=&quot;submit&quot;: &quot;Submit your message&quot;
-  @end
+    <p><a href="#releases">28 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+  
+  
+  <p>No historical observations available yet.</p>
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <div class="download-summary">
+        <div>
+          <h2>Release file downloads</h2>
+          <strong>28</strong>
+          <span>All versions · all time</span>
+        </div>
+        
+          <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="46.42857142857143 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="28.571428571428573 100" stroke-dashoffset="-46.42857142857143" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="25.0 100" stroke-dashoffset="-75.0" transform="rotate(-90 51 51)"/>
+            
+          </svg>
+          <dl class="split-key">
+            <div><dt>0.2.11</dt><dd>46.4%</dd></div><div><dt>0.2.10</dt><dd>28.6%</dd></div><div><dt>0.2.9</dt><dd>25.0%</dd></div>
+          </dl>
+        
+      </div>
+      <p>GitHub release files only. Excludes automatic source archives and doesn’t measure installs.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th><th>Share</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/tim-engine/tim/releases/tag/0.2.11">0.2.11</a><time datetime="2026-11-22">2026-11-22</time></td>
+          <td>2026-11-22</td>
+          <td>13</td>
+          <td>46.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/tim-engine/tim/releases/tag/0.2.10">0.2.10</a><time datetime="2026-11-22">2026-11-22</time></td>
+          <td>2026-11-22</td>
+          <td>8</td>
+          <td>28.6%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/tim-engine/tim/releases/tag/0.2.9">0.2.9</a><time datetime="2026-08-26">2026-08-26</time></td>
+          <td>2026-08-26</td>
+          <td>7</td>
+          <td>25.0%</td>
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/openpeeps/tim/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <p align="center">
+  <img src="https://raw.githubusercontent.com/tim-engine/tim/main/.github/tim_logo.png" alt="Tim - Template Engine" width="120px" loading="lazy" /><br />
+  ⚡️ A high-performance templating engine &amp; markup language<br />
+  <strong>Fast</strong> • <strong>Compiled</strong> • <strong>Source-to-Source</strong> • <strong>Interpreter</strong><br />
+</p><p align="center">
+  <code>nimble install tim --features:cli</code> / <code>clue install tim --build --features:cli</code>
+</p><p align="center">
+  <a href="https://tim-engine.github.io/tim/">API reference</a><br />
+  <img src="https://github.com/tim-engine/tim/workflows/test/badge.svg" alt="Github Actions" loading="lazy" />  <img src="https://github.com/tim-engine/tim/workflows/docs/badge.svg" alt="Github Actions" loading="lazy" />
+</p><h2 id="readme-about">About</h2>
+<p>This is Tim • Red Hiney • The Great Pantzini! • A powerful front-end engine designed to boost developer productivity. It combines a high-performance templating engine with a versatile micro programming language, enabling developers to create dynamic web applications with ease.</p>
+<h2 id="readme-key-features">Key features</h2>
+<ul>
+<li>⚡️ Fast, Compiled, Clean syntax</li>
+<li>Template engine with support for <strong>layouts</strong>, <strong>partials</strong> and <strong>views</strong></li>
+<li>Source-to-Source transpilation to <strong>Lua</strong>, <strong>Python</strong>, <strong>Ruby</strong>, <strong>JavaScript</strong>, <strong>PHP</strong> and <strong>Nim</strong> lang</li>
+<li><strong>Standard Library</strong> with many built-in utilities for web development</li>
+<li>📦 <strong>Built-in Package Manager</strong> for easy installation of third-party packages</li>
+<li>🔁 Built-in <strong>Browser Sync &amp; Reload</strong></li>
+<li>Built-in <strong>HTTP Server</strong> and WebSocket support</li>
+<li>Available natively as a <strong>Node.js NAPI module</strong>, <strong>PHP extension</strong>, <strong>Python module</strong>, <strong>Ruby gem</strong>, and <strong>Lua rock</strong></li>
+<li>SPA Awareness with support for client-side routing and dynamic content updates</li>
+<li>👑 Written in Nim language</li>
+</ul>
+<h2 id="readme-syntax-overview">Syntax Overview</h2>
+<p>Here is a simple example of Tim Engine's syntax for creating a basic web page template:</p>
+<pre><code>var title = "Welcome to Tim Engine"
+div.container &gt; div.row &gt; div.col-12
+  h1.display-4.fw-bold: $title // passing variable to template
+  p.lead: "Tim Engine is a powerful templating engine and scripting language for cool developers!"
+  a.btn.btn-primary.px-4.rounded-3
+    href="https://example.com": "Get Started"
 </code></pre>
-<h3>Data</h3>
-<p>Tim provides 3 types of data storages. <strong>Global</strong> and <strong>Local</strong> as JsonNode objects for handling immutable data from the app to your <code>timl</code> templates,
-and <strong>Template</strong> based data at template level using Tim&apos;s built-in AST-based interpreter.</p>
+<p>Find more about Tim's syntax and features here <a href="https://tim.openpeeps.dev/language/syntax">https://tim.openpeeps.dev/language/syntax</a></p>
+<h2 id="readme-getting-started">Getting Started</h2>
+<p>To get started with Tim Engine, you can install it using Nimble, or download the latest release from GitHub. For detailed installation instructions and usage examples, please refer to the <a href="https://tim.openpeeps.dev/">Official Documentation</a>.</p>
+<h2 id="readme-documentation">Documentation</h2>
+<ul>
+<li><a href="https://openpeeps.github.io/tim/">API Reference</a></li>
+<li><a href="https://tim.openpeeps.dev/">Official Documentation</a></li>
+<li><a href="https://github.com/openpeeps/tim/tree/main/examples">Examples</a></li>
+<li><a href="https://github.com/openpeeps/tim/tree/main/tests">Unit Tests</a></li>
+</ul>
+<h2 id="readme-cli-application">CLI Application</h2>
+<p>Tim comes with a command-line interface application that wraps the core engine and provides a way to compile and run templates directly from the terminal. Additionally, the CLI app can be used to generate AST representation of templates, manage Tim packages using the built-in package manager and also use Tim Engine at runtime to serve templates via the built-in HTTP server. Crazy!</p>
+<h3 id="readme-tim-runtime">Tim Runtime</h3>
+<p>Use the built-in HTTP server to compile and serve templates at runtime. Basically, you can use Tim Engine as a web server to serve dynamic content. The HTTP server supports routing, middleware, and WebSocket connections.</p>
+<h3 id="readme-source-to-source-transpilation">Source to Source transpilation</h3>
+<p>The CLI app supports source-to-source transpilation to multiple target languages: <strong>Lua</strong>, <strong>Python</strong>, <strong>Ruby</strong>, <strong>JavaScript</strong>, <strong>PHP</strong> and <strong>Nim</strong>. Note that all transpilation targets are currently in very early stages of development and may not yet be fully functional or stable.</p>
+<blockquote>
+<p>[!NOTE]
+The primary focus of the project is currently on the core templating engine and its features, with transpilation capabilities being developed incrementally over time.</p>
+</blockquote>
+<h2 id="readme-tim-as-a-native-extension">Tim as a native extension</h2>
+<p>Tim is written in Nim lang, this allows it to be compiled to a native extension for other programming languages. Currently, Tim Engine is available as a <strong>Node.js NAPI module</strong>, <strong>PHP extension</strong>, <strong>Python module</strong>, <strong>Ruby gem</strong>, and <strong>Lua rock</strong>. Check the <a href="https://github.com/openpeeps/tim/tree/main/examples">example directory</a> for usage examples</p>
+<blockquote>
+<p>[!NOTE]
+The native extension support is still in early stages of development and may not yet be fully functional or stable. Publishing Tim via Package Registries for the supported languages is also a work in progress and may not yet be available for all target languages.</p>
+</blockquote>
+<h2 id="readme-benchmarks">Benchmarks</h2>
+<p>Showcasing Tim's virtual machine (VM) when executing pre-compiled templates. The benchmarks include various scenarios such as rendering HTML, dynamic data, conditionals, loops, and more.</p>
+<pre><code>Benchmark                           Iterations    Total (ms)    Mean (µs)       Ops/sec
+─────────────────────────────────────────────────────────────────────────────────────
+VM — static HTML                     10000        30.094         3.009       332289.
+VM — dynamic data                    10000        39.361         3.936       254060.
+VM — conditionals (true)             10000        22.154         2.215       451380.
+VM — conditionals (false)            10000        22.737         2.274       439810.
+VM — loops (10 items)                10000        68.805         6.880       145339.
+VM — loops (1000 items)               1000       418.102       418.102         2392.
+VM — string stdlib                   10000        23.358         2.336       428125.
+VM — deep nesting                    10000        58.691         5.869       170384.
+VM — mixed template                   5000       177.691        35.538        28139.
+─────────────────────────────────────────────────────────────────────────────────────
+</code></pre>
+<p>While these benchmarks shows the full pipeline (lexing, parsing &gt; ast &gt; codegen &gt; vm execution) for the same templates, which includes the overhead of parsing and code generation, it gives a more realistic picture of the overall performance of the engine when rendering templates without a prepared VM bytecode.</p>
+<pre><code>Benchmark                           Iterations    Total (ms)    Mean (µs)       Ops/sec
+─────────────────────────────────────────────────────────────────────────────────────
+Parsing — small                        10000        21.169         2.117       472396.
+Parsing — complex                       5000       100.764        20.153        49621.
+Full pipeline — static                  2000       607.031       303.515         3295.
+Full pipeline — dynamic                 2000       627.298       313.649         3188.
+Conditionals — true                     2000       609.800       304.900         3280.
+Conditionals — false                    2000       610.486       305.243         3276.
+Loops — 10 items                        1000       321.576       321.576         3110.
+Loops — 1000 items                        50        37.672       753.439         1327.
+String stdlib                           1000       303.507       303.507         3295.
+Deep nesting                             500       161.140       322.281         3103.
+Mixed template                           500       205.136       410.272         2437.
+</code></pre>
+<p>Now, let's run some HTTP server benchmarks to see how Tim performs when serving templates over HTTP. We'll use the <code>wrk</code> and <code>bombardier</code> tools to simulate concurrent requests and measure the throughput and latency of the server. We are going to use <code>tim.config.yml</code> available in the <a href="https://github.com/tim-engine/tim/tree/main/examples">/examples</a> directory, which will load the <code>index.timl</code> + <code>base.timl</code> layout available at <code>/examples/templates/</code>.</p>
 <ol>
-<li><strong>Global data</strong> can be passed at precompile-time and is made available globally for all layouts, views and partials.<br />
-Note: Using <code>$app</code> in a template will mark it as JIT.</li>
+<li>wrk benchmark</li>
 </ol>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">timl</span><span class="op">.</span><span class="ide">precompile</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">global</span> <span class="op">=</span> <span class="op">%*</span>{</div></div><div class="line"><div class="line-content">    <span class="str">&quot;year&quot;</span>: <span class="ide">parseInt</span>(<span class="ide">now</span>()<span class="op">.</span><span class="ide">format</span>(<span class="str">&quot;yyyy&quot;</span>))</div></div><div class="line"><div class="line-content">  }</div></div><div class="line"><div class="line-content">)</div></div>  </code></pre>
-<p>Accessing global data can be done using the <code>$app</code> constant:</p>
-<pre>  <code class="language-timl">footer &gt; div.container &gt; div.row &gt; div.col-12
-  small: &quot;&amp;copy; &quot; &amp; $app.year &amp; &quot; &amp;mdash; Made by Humans from OpenPeeps&quot;
+<pre><code>Running 10s test @ http://localhost:8000
+  2 threads and 125 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     3.45ms  448.71us  23.88ms   99.22%
+    Req/Sec    18.08k   375.10    18.62k    96.00%
+  359749 requests in 10.00s, 2.27GB read
+Requests/sec:  35969.58
+Transfer/sec:    232.30MB
 </code></pre>
 <ol start="2">
-<li><strong>Local data</strong> can be passed to a template from route&apos;s callback (controller).
-The constant <code>$this</code> can be used to access data from the local storage.<br /></li>
+<li>bombardier benchmark</li>
 </ol>
-<p>Note: Using <code>$this</code> in a template will mark it as JIT.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">timl</span><span class="op">.</span><span class="ide">render</span>(<span class="str">&quot;index&quot;</span>, <span class="ide">local</span> <span class="op">=</span> <span class="op">%*</span>{</div></div><div class="line"><div class="line-content">  <span class="ide">loggedin</span>: <span class="ide">true</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">username</span>: <span class="str">&quot;Johnny Boy&quot;</span></div></div><div class="line"><div class="line-content">})</div></div>  </code></pre>
-<pre>  <code class="language-timl">if $this.loggedin:
-  h1.fw-bold: &quot;Hello, &quot; &amp; $this.username
-  a href=&quot;/logout&quot;: &quot;Log out&quot;
-else:
-  h1: &quot;Hello!&quot;
-  a href=&quot;/login&quot;: &quot;Please login to view this page&quot;
+<pre><code>Bombarding http://localhost:8000 for 10s using 125 connection(s)
+Statistics        Avg      Stdev        Max
+  Reqs/sec     36487.04    1624.69   38432.07
+  Latency        3.42ms   352.59us    28.41ms
+  HTTP codes:
+    1xx - 0, 2xx - 364958, 3xx - 0, 4xx - 0, 5xx - 0
+    others - 0
+  Throughput:   237.78MB/s
 </code></pre>
-<ol start="3">
-<li><strong>Template variables</strong> can be declared inside templates using <code>var</code> or <code>const</code>. The only difference
-between these two is that constants are immutable and requires initialization.</li>
-</ol>
-<p>The scope of a declared variable is limited to the branch in which it was declared.</p>
-<pre>  <code class="language-timl">var a = 1       // a global scoped variable
-if $a == 1:
-  var b = 2     // a block-scoped variable
-  echo $a + b   // prints 3
-echo $b         // error, undeclared variable
-</code></pre>
-<p>  <em>Template variables are known at compile time. So the final output is generated as   <code>.html</code>.
-If the assigned value comes from local or global storage, then it will automatically trigger the JIT flag
-and the final result will be saved as   <code>.ast</code></em></p>
-<h4>Data types</h4>
-<p>Supported datatypes: <code>string</code>, <code>int</code>, <code>float</code>, <code>bool</code>, <code>array</code>, <code>object</code></p>
-<pre>  <code>var a = &quot;Hello&quot;
-var b = 10
-var c = 10.5 
-var d = true
-
-var e = []      // init an empty array
-var f = {}      // init an empty object
-</code></pre>
-<h4>Math</h4>
-<p>Math is cool.</p>
-<pre>  <code>var x = 2 * 2 - 1.5
-echo $x  // 2.5
-</code></pre>
-<h4>Debug</h4>
-<p>Sometimes you want to know what the heck is going on! For debug reasons you can use <code>echo</code> to print data.</p>
-<pre>  <code>echo &quot;Hello, World!&quot;
-echo $this.weirdThing
-</code></pre>
-<p>Also, Tim provides an <code>assert</code> command so you can unit test your code.</p>
-<pre>  <code>var x = &quot;Tim is awesome, right?&quot;
-assert $x.type == string
-assert $x == &quot;Tim is awesome, right?&quot;
-</code></pre>
-<p>  <em>Note,   <code>assert</code> commands are cleared when in   <code>release</code> mode</em></p>
-<h4>Function</h4>
-<pre>  <code class="language-timl">fn say(x: string): string // forward declaration
-
-fn say(x: string): string =
-  return &quot;Hello, &quot; &amp; $x
-
-echo say(&quot;Pantzini!&quot;)
-echo say &quot;Pantzini&quot;       // this works too
-
-// function overloading works too
-fn say(x: int): int = 
-  return $x * 1
-
-echo say(1)
-h1 &gt; span: say(2)
-</code></pre>
-<h4>Conditionals</h4>
-<pre>  <code class="language-timl">var x = 1
-if $x == 1 and $x &gt; 0:
-  span: &quot;one&quot;
-elif $x == 0 or $x &lt; 1:
-  span: &quot;zero&quot;
-else:
-  span: &quot;nope&quot;
-</code></pre>
-<h4>For loop</h4>
-<pre>  <code class="language-timl">var boxes = [
-  {
-    title: &quot;Chimney Sweep&quot;
-    description: &quot;Once feared for the soot they carried,
-      these skilled climbers cleaned fireplaces to prevent
-      fires and improve indoor air quality&quot; 
-  }
-  {
-    title: &quot;Town Crier&quot;
-    description: &quot;With booming voices and ringing bells,
-      they delivered news and announcements in the days
-      before mass media&quot;
-  }
-  {
-    title: &quot;Ratcatcher&quot;
-    description: &quot;These pest controllers faced smelly
-      challenges, but their work helped prevent the
-      spread of diseases like the plague&quot;
-  }
-]
-
-div.container &gt; div.row.mb-3
-  div.col-12 &gt; h3.fw-bold: &quot;Forgotten Professions&quot;
-  for $box in $boxes:
-    div.col-lg-4 &gt; div.card &gt; div.card-body
-      div.card-title.fw-bold.h4: $box.title
-      p.card-text: $box.description
-</code></pre>
-<h4>While loops</h4>
-<pre>  <code>var
-  i = 0
-  x = [&quot;fork&quot;, &quot;work&quot;, &quot;push&quot;]
-while $i &lt; $x.high:
-  span: $x[$i]
-  inc $i
-</code></pre>
-<p><code>break</code> command can be used in <code>for</code> and <code>while</code> loops to immediately leave the loop body</p>
-<pre>  <code>for $c in &quot;hello&quot;:
-  echo $x
-  break
-</code></pre>
-<h3>Escaping</h3>
-<p>  <em>todo</em></p>
-<h2>Embed Code</h2>
-<p>Tim integrates a variety of embeddable code formats, including: <strong>JavaScript</strong>, <strong>YAML</strong>/<strong>JSON</strong> and <strong>CSS</strong></p>
-<h3>JavaScript block</h3>
-<pre>  <code class="language-timl">@js
-  document.addEventListener(&apos;DOMContentLoaded&apos;, function() {
-    console.log(&quot;Hello, hello, hello!&quot;)
-  });
-@end
-</code></pre>
-<h3>JSON block</h3>
-<p>Note that JSON and YAML blocks requires identification, a <code>#someIdent</code> is required after <code>@json</code> or <code>@yaml</code></p>
-<pre>  <code class="language-timl">@json#sayHelloJson
-{&quot;hello&quot;: &quot;hello&quot;}
-@end
-</code></pre>
-<h3>YAML block</h3>
-<p>Tim can parse and validate YAML contents.</p>
-<pre>  <code class="language-timl">@yaml#sayHelloYaml
-hello: &quot;hello&quot;
-@end
-</code></pre>
-<h4>CSS</h4>
-<p>  <em>todo</em></p>
-<h4>Placeholders</h4>
-<p>  <em>todo</em></p>
-<h4>Standard Library</h4>
-<p>Tim provides a built-in standard library of functions and small utilities:<br />
-<code>std/system</code> (loaded by default), <code>std/[os, strings, arrays, objects, math]</code></p>
-<pre>  <code class="language-timl">// std/system
-fn random*(max: int): int
-fn len*(x: string): int
-fn encode*(x: string): string
-fn decode*(x: string): string
-fn toString*(x: int): string
-fn timl*(code: string): string
-
-// std/math
-fn ceil*(x: float): float
-fn floor*(x: float): float
-fn max*(x: int, y: int): int
-fn min*(x: int, y: int): int
-fn round*(x: float): float
-fn hypot*(x: float, y: float): float
-fn log*(x: float, base: float): float
-fn pow*(x: float, y: float): float
-fn sqrt*(x: float): float
-fn cos*(x: float): float
-fn sin*(x: float): float
-fn tan*(x: float): float
-fn acos*(x: float): float
-fn asin*(x: float): float
-fn rad2deg*(d: float): float
-fn deg2rad*(d: float): float
-fn atan*(x: float): float
-fn atan2*(x: float, y: float): float
-fn trunc*(x: float): float
-
-// std/strings
-fn endsWith*(s: string, suffix: string): bool
-fn startsWith*(s: string, prefix: string): bool
-fn capitalize*(s: string): string
-fn replace*(s: string, sub: string, by: string): string
-fn toLower*(s: string): string
-fn contains*(s: string, sub: string): bool
-fn parseBool*(s: string): bool
-fn parseInt*(s: string): int
-fn parseFloat*(s: string): float
-fn format*(s: string, a: array): string
-
-// std/arrays
-fn contains*(x: array, item: string): bool
-fn add*(x: array, item: string): void
-fn shift*(x: array): void
-fn pop*(x: array): void
-fn shuffle*(x: array): void
-fn join*(x: array, sep: string): string
-fn delete*(x: array, pos: int): void
-fn find*(x: array, item: string): int
-
-// std/os
-fn absolutePath*(path: string): string
-fn dirExists*(path: string): bool
-fn fileExists*(path: string): bool
-fn normalize*(path: string): string
-fn getFilename*(path: string): string
-fn isAbsolute*(path: string): bool
-fn readFile*(path: string): string
-fn isRelative*(path: string, base: string): bool
-fn getCurrentDir*(): string
-fn join*(head: string, tail: string): string
-fn parentDir*(path: string): string
-fn walkFiles*(path: string): array
-</code></pre>
-<h2>Browser Sync &amp; Reload</h2>
-<p>Compile your project with <code>-d:timHotCode</code> flag, then connect to Tim&apos;s WebSocket server to auto reload the page when there are changes on disk.<br />
-<em>Note that this feature is not available when compiling with <code>-d:release</code>.</em></p>
-<p>The internal websocket returns <code>&quot;1&quot;</code> when detecting changes, otherwise <code>&quot;0&quot;</code></p>
-<pre>  <code class="language-js"><div class="line"><div class="line-content">{</div></div><div class="line"><div class="line-content">    <span class="kwd">function</span> <span class="ide">connectWatchoutServer</span>() {      </div></div><div class="line"><div class="line-content">      <span class="kwd">const</span> <span class="ide">watchout</span> <span class="op">=</span> <span class="kwd">new</span> <span class="ide">WebSocket</span>('ws://127.0.0.1:6502/ws');</div></div><div class="line"><div class="line-content">      <span class="ide">watchout</span>.<span class="ide">addEventListener</span>('message', (<span class="ide">e</span>) <span class="op">=&gt;</span> {</div></div><div class="line"><div class="line-content">        <span class="kwd">if</span>(<span class="ide">e</span>.<span class="ide">data</span> <span class="op">==</span> '1') <span class="ide">location</span>.<span class="ide">reload</span>()</div></div><div class="line"><div class="line-content">      });</div></div><div class="line"><div class="line-content">      <span class="ide">watchout</span>.<span class="ide">addEventListener</span>('close', () <span class="op">=&gt;</span> {</div></div><div class="line"><div class="line-content">        <span class="ide">setTimeout</span>(() <span class="op">=&gt;</span> {</div></div><div class="line"><div class="line-content">          <span class="ide">console</span>.<span class="ide">log</span>('Watchout WebSocket is closed. Try again...')</div></div><div class="line"><div class="line-content">          <span class="ide">connectWatchoutServer</span>()</div></div><div class="line"><div class="line-content">        }, <span class="num">300</span>)</div></div><div class="line"><div class="line-content">      })</div></div><div class="line"><div class="line-content">    }</div></div><div class="line"><div class="line-content">    <span class="ide">connectWatchoutServer</span>()</div></div><div class="line"><div class="line-content">  }</div></div>  </code></pre>
-<h3>Syntax Extensions</h3>
+<p>Amazing! The built-in webserver is powered by <a href="https://github.com/supranim/supranim">Supranim</a> using the <a href="https://github.com/openpeeps/powpow">PowPow</a> backend.</p>
+<h2 id="readme-changelog">Changelog</h2>
+<p>This project uses <a href="https://github.com/iffy/changer">changer</a> to manage its changelog. See the <a href="https://github.com/openpeeps/tim/blob/HEAD/CHANGELOG.md">CHANGELOG.md</a> file for the release history.</p>
+<h2 id="readme-roadmap">Roadmap</h2>
 <ul>
-<li>VSCode Extension available in <a href="https://marketplace.visualstudio.com/items?itemName=CletusIgwe.timextension">VS Marketplace</a> (Thanks to <a href="https://github.com/Uzo2005">Cletus Igwe</a>)</li>
-<li>Sublime Syntax package available in <a href="https://github.com/openpeeps/tim/blob/main/editors/tim.sublime-syntax">/editors</a></li>
+<li><input disabled="disabled" type="checkbox" /> Update Tim Engine for Node.js runtime</li>
+<li><input disabled="disabled" type="checkbox" /> Build and publish Tim extension package for PHP, Lua, Python and Ruby</li>
 </ul>
-<h3>❤ Contributions &amp; Support</h3>
+<h2 id="readme-awesome-projects-using-tim-engine">Awesome Projects using Tim Engine</h2>
+<ul>
+<li><a href="https://github.com/getsunday">Sunday Publishing Platform</a> - A modern, open-source publishing platform built with Tim Engine</li>
+</ul>
+<h3 id="readme--contributions--support">❤ Contributions &amp; Support</h3>
 <ul>
 <li>🐛 Found a bug? <a href="https://github.com/openpeeps/tim/issues">Create a new Issue</a></li>
 <li>👋 Wanna help? <a href="https://github.com/openpeeps/tim/fork">Fork it!</a></li>
 <li>🎉 Spread the word! <strong>Tell your friends about Tim Engine</strong></li>
 <li>⚽️ Play with Tim Engine in your next web-project</li>
-<li>😎 <a href="https://hetzner.cloud/?ref=Hm0mYGM9NxZ4">Get €20 in cloud credits from Hetzner</a></li>
-<li>🥰 <a href="https://www.paypal.com/donate/?hosted_button_id=RJK3ZTDWPL55C">Donate via PayPal address</a></li>
 </ul>
-<h3>🎩 License</h3>
+<h3 id="readme--license">🎩 License</h3>
 <p>Tim Engine | <code>LGPLv3</code> license. <a href="https://github.com/openpeeps">Made by Humans from OpenPeeps</a>.<br />
-Copyright © 2024 OpenPeeps &amp; Contributors — All rights reserved.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+Copyright © 2026 OpenPeeps &amp; Contributors — All rights reserved.</p>
 
-                
-                    <p> <a href="https://github.com/openpeeps/tim">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

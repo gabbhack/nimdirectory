@@ -1,203 +1,437 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>cssgrid · Nim Package Directory</title>
+  <meta name="description" content="pure Nim CSS Grid layout engine">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/cssgrid.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="cssgrid · Nim Package Directory">
+  <meta property="og:description" content="pure Nim CSS Grid layout engine">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/cssgrid.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/cssgrid.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="cssgrid · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="cssgrid · Nim Package Directory">
+  <meta name="twitter:description" content="pure Nim CSS Grid layout engine">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/cssgrid.jpg">
+  <meta name="twitter:image:alt" content="cssgrid · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">cssgrid</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">cssgrid</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">css</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">layout</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">grid</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">engine</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">ui</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">ux</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">gui</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">pure Nim CSS Grid layout engine</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install cssgrid" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:cssgrid"
+           data-pagefind-sort="catalog:501" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">cssgrid</h1>
+      <span class="version">0.13.7</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>pure Nim CSS Grid layout engine</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=cssgrid">cssgrid</a>
+      
+        <a class="tag" href="/?tag=css">css</a>
+      
+        <a class="tag" href="/?tag=layout">layout</a>
+      
+        <a class="tag" href="/?tag=grid">grid</a>
+      
+        <a class="tag" href="/?tag=engine">engine</a>
+      
+        <a class="tag" href="/?tag=ui">ui</a>
+      
+        <a class="tag" href="/?tag=ux">ux</a>
+      
+        <a class="tag" href="/?tag=gui">gui</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>CSS Grid</h1>
-<p>Implementation of CSS Grid for usage in GUI&apos;s and TUI&apos;s. It currently covers the basics of the CSS grid and includes support for fractions, percents, auto-flow, and auto-insert. The intent is to be fairly (but not 100%) compatible implementation of CSS Grid.</p>
-<p>The code is written with minimal expectations for input and outputs so it could be used with various UI frameworks. Currently it assums float32&apos;s as the scalar basis for ease of implementation but could be expanded to support integer scalars as well.</p>
-<p>Contributions, issues, and PR&apos;s are welcome.</p>
-<h2>API Example</h2>
-<p>The API can be used directly to setup a CSS Grid. A mini-DSL macro is provided which mimics the CSS syntax. Though it&apos;s intented to be used to implement user facing API that matches the UI framework.</p>
-<p>Here&apos;s an example of using the macro to parse CSS style grid syntax:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">test</span> <span class="str">&quot;compute others&quot;</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">var</span> <span class="ide">gt</span>: <span class="ide">GridTemplate</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">parseGridTemplateColumns</span> <span class="ide">gt</span>, [<span class="str">&quot;first&quot;</span>] <span class="num">40&apos;</span><span class="ide">ux</span> <span class="op">\</span></div></div><div class="line"><div class="line-content">      [<span class="str">&quot;second&quot;</span>, <span class="str">&quot;line2&quot;</span>] <span class="num">50&apos;</span><span class="ide">ux</span> <span class="op">\</span></div></div><div class="line"><div class="line-content">      [<span class="str">&quot;line3&quot;</span>] <span class="ide">auto</span> <span class="op">\</span></div></div><div class="line"><div class="line-content">      [<span class="str">&quot;col4-start&quot;</span>] <span class="num">50&apos;</span><span class="ide">ux</span> <span class="op">\</span></div></div><div class="line"><div class="line-content">      [<span class="str">&quot;five&quot;</span>] <span class="num">40&apos;</span><span class="ide">ux</span> [<span class="str">&quot;end&quot;</span>]</div></div><div class="line"><div class="line-content">    <span class="ide">parseGridTemplateRows</span> <span class="ide">gt</span>, [<span class="str">&quot;row1-start&quot;</span>] <span class="num">25&apos;</span><span class="ide">pp</span> <span class="op">\</span></div></div><div class="line"><div class="line-content">      [<span class="str">&quot;row1-end&quot;</span>] <span class="num">100&apos;</span><span class="ide">ux</span> <span class="op">\</span></div></div><div class="line"><div class="line-content">      [<span class="str">&quot;third-line&quot;</span>] <span class="ide">auto</span> [<span class="str">&quot;last-line&quot;</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">gt</span><span class="op">.</span><span class="ide">gaps</span>[<span class="ide">dcol</span>] <span class="op">=</span> <span class="num">10.</span><span class="ide">UiScalar</span></div></div><div class="line"><div class="line-content">    <span class="ide">gt</span><span class="op">.</span><span class="ide">gaps</span>[<span class="ide">drow</span>] <span class="op">=</span> <span class="num">10.</span><span class="ide">UiScalar</span></div></div>  </code></pre>
-<h2>Layout Example</h2>
-<p>See <a href="tests/tlayout.nim">tlayout.nim</a> for a complete example using Pixie to layout a series of rectangles:</p>
-<p>Using <code>auto-flow: row</code>:</p>
-<p>  <img src="tests/tlayout-grRow-expected.png" style="max-width: 100%;" alt="Layout Row" /></p>
-<p>Using <code>auto-flow: column</code>:</p>
-<p>  <img src="tests/tlayout-grColumn-expected.png" style="max-width: 100%;" alt="Layout Row" /></p>
-<h2>Basic Usage</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">  <span class="ide">GridNode</span><span class="op">*</span> <span class="op">=</span> <span class="kwd">ref</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="com">## a container that fullfills the concept</span></div></div><div class="line"><div class="line-content">    <span class="ide">id</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">    <span class="ide">box</span>: <span class="ide">UiBox</span></div></div><div class="line"><div class="line-content">    <span class="ide">gridItem</span>: <span class="ide">GridItem</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> `<span class="ide">box</span><span class="op">=</span>`<span class="op">*</span>[<span class="ide">T</span>](<span class="ide">v</span>: <span class="ide">T</span>, <span class="ide">box</span>: <span class="ide">UiBox</span>) <span class="op">=</span> </div></div><div class="line"><div class="line-content">  <span class="ide">v</span><span class="op">.</span><span class="ide">box</span> <span class="op">=</span> <span class="ide">box</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">setupGrid</span>(): (<span class="ide">seq</span>[<span class="ide">GridNode</span>], <span class="ide">UiBox</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">gridTemplate</span>: <span class="ide">GridTemplate</span> <span class="com"># holds the grid info</span></div></div><div class="line"><div class="line-content">  <span class="com"># setup the grid constraints</span></div></div><div class="line"><div class="line-content">  <span class="ide">parseGridTemplateColumns</span> <span class="ide">gridTemplate</span>, <span class="num">60&apos;</span><span class="ide">ux</span> <span class="num">60&apos;</span><span class="ide">ux</span> <span class="num">60&apos;</span><span class="ide">ux</span> <span class="num">60&apos;</span><span class="ide">ux</span> <span class="num">60&apos;</span><span class="ide">ux</span> <span class="num">60&apos;</span><span class="ide">ux</span></div></div><div class="line"><div class="line-content">  <span class="ide">parseGridTemplateRows</span> <span class="ide">gridTemplate</span>, <span class="num">33&apos;</span><span class="ide">ux</span> <span class="num">33&apos;</span><span class="ide">ux</span> <span class="num">33&apos;</span><span class="ide">ux</span></div></div><div class="line"><div class="line-content">  <span class="com"># set item behavior</span></div></div><div class="line"><div class="line-content">  <span class="ide">gridTemplate</span><span class="op">.</span><span class="ide">justifyItems</span> <span class="op">=</span> <span class="ide">CxStretch</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># nodes are a concept for containers that hold a</span></div></div><div class="line"><div class="line-content">  <span class="com"># box and a gridItem.  </span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">nodes</span> <span class="op">=</span> <span class="ide">newSeq</span>[<span class="ide">GridNode</span>](<span class="num">1</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">parent</span> <span class="op">=</span> <span class="ide">GridNode</span>()</div></div><div class="line"><div class="line-content">  <span class="com"># create bounding box -- a box are UI coordinates in [X, Y, W, H] format</span></div></div><div class="line"><div class="line-content">  <span class="ide">parent</span><span class="op">.</span><span class="ide">box</span> <span class="op">=</span> <span class="ide">uiBox</span>(<span class="num">0</span>, <span class="num">0</span>,</div></div><div class="line"><div class="line-content">                  <span class="num">60</span><span class="op">*</span>(<span class="ide">gridTemplate</span><span class="op">.</span><span class="ide">columns</span>()<span class="op">.</span><span class="ide">len</span>()<span class="op">.</span><span class="ide">float</span><span class="op">-</span><span class="num">1</span>),</div></div><div class="line"><div class="line-content">                  <span class="num">33</span><span class="op">*</span>(<span class="ide">gridTemplate</span><span class="op">.</span><span class="ide">rows</span>()<span class="op">.</span><span class="ide">len</span>()<span class="op">.</span><span class="ide">float</span><span class="op">-</span><span class="num">1</span>))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># item a</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">itema</span> <span class="op">=</span> <span class="ide">newGridItem</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">itema</span><span class="op">.</span><span class="ide">column</span> <span class="op">=</span> <span class="num">1</span></div></div><div class="line"><div class="line-content">  <span class="ide">itema</span><span class="op">.</span><span class="ide">row</span> <span class="op">=</span> <span class="num">1</span> <span class="op">//</span> <span class="num">3</span></div></div><div class="line"><div class="line-content">  <span class="ide">nodes</span>[<span class="num">0</span>] <span class="op">=</span> <span class="ide">GridNode</span>(<span class="ide">id</span>: <span class="str">&quot;a&quot;</span>, <span class="ide">gridItem</span>: <span class="ide">itema</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># computes the grid layout, flows any non-fixed nodes and sets node box sizes</span></div></div><div class="line"><div class="line-content">  <span class="ide">gridTemplate</span><span class="op">.</span><span class="ide">computeNodeLayout</span>(<span class="ide">parent</span>, <span class="ide">nodes</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">result</span> <span class="op">=</span> (<span class="ide">nodes</span>, <span class="ide">box</span>)</div></div>  </code></pre>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
-
-                
-                    <p> <a href="https://github.com/elcritch/cssgrid">Project website</a> </p>
-                
-
-                
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use cssgrid">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
             </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install cssgrid">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/elcritch/cssgrid">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
         </div>
-    </div>
-</div>
-</div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Jaremy Creechley</dd>
+          <dt>Owner</dt> <dd>elcritch</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2025-05-28</dd>
+          <dt>Stars</dt> <dd>57</dd>
+          
+          <dt>Forks</dt> <dd>1</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/elcritch/cssgrid/blob/HEAD/cssgrid.nimble">cssgrid.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (7)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.2</a></li>
+            
+              <li><a href="/pkg/patty.html">patty &gt;= 0.3.4</a></li>
+            
+              <li><a href="/pkg/vmath.html">vmath &gt;= 1.2.0</a></li>
+            
+              <li><a href="/pkg/bumpy.html">bumpy &gt;= 1.1.0</a></li>
+            
+              <li><a href="/pkg/macroutils.html">macroutils</a></li>
+            
+              <li><a href="/pkg/stack_strings.html">stack_strings</a></li>
+            
+              <li><a href="/pkg/pretty.html">pretty</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/fidgetty.html">fidgetty</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/elcritch/cssgrid/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/elcritch/cssgrid/stargazers">57</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/elcritch/cssgrid/forks">1</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/elcritch/cssgrid/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/elcritch/cssgrid/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2022-08-25. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 16</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 40 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 16. Values below.">
+        
+          <rect x="1" y="50" width="8" height="50"><title>2022: 8</title></rect>
+        
+          <rect x="11" y="25" width="8" height="75"><title>2023: 12</title></rect>
+        
+          <rect x="21" y="6" width="8" height="94"><title>2024: 15</title></rect>
+        
+          <rect x="31" y="0" width="8" height="100"><title>2025: 16</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2022</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2022</dt><dd>8</dd><dt>2023</dt><dd>12</dd><dt>2024</dt><dd>15</dd><dt>2025</dt><dd>16</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-css-grid">CSS Grid</h1>
+<p>Implementation of CSS Grid for usage in GUI's and TUI's. It currently covers the basics of the CSS grid and includes support for fractions, percents, auto-flow, and auto-insert. The intent is to be fairly (but not 100%) compatible implementation of CSS Grid. </p>
+<p>The code is written with minimal expectations for input and outputs so it could be used with various UI frameworks. Currently it assums float32's as the scalar basis for ease of implementation but could be expanded to support integer scalars as well. </p>
+<p>Contributions, issues, and PR's are welcome. </p>
+<h2 id="readme-api-example">API Example</h2>
+<p>The API can be used directly to setup a CSS Grid. A mini-DSL macro is provided which mimics the CSS syntax. Though it's intented to be used to implement user facing API that matches the UI framework.  </p>
+<p>Here's an example of using the macro to parse CSS style grid syntax:</p>
+<pre><code>  test <span class="hljs-string">"compute others"</span>:
+    <span class="hljs-keyword">var</span> gt: <span class="hljs-type">GridTemplate</span>
+
+    parseGridTemplateColumns gt, [<span class="hljs-string">"first"</span>] <span class="hljs-number">40</span>'ux \
+      [<span class="hljs-string">"second"</span>, <span class="hljs-string">"line2"</span>] <span class="hljs-number">50</span>'ux \
+      [<span class="hljs-string">"line3"</span>] <span class="hljs-type">auto</span> \
+      [<span class="hljs-string">"col4-start"</span>] <span class="hljs-number">50</span>'ux \
+      [<span class="hljs-string">"five"</span>] <span class="hljs-number">40</span>'ux [<span class="hljs-string">"end"</span>]
+    parseGridTemplateRows gt, [<span class="hljs-string">"row1-start"</span>] <span class="hljs-number">25</span>'pp \
+      [<span class="hljs-string">"row1-end"</span>] <span class="hljs-number">100</span>'ux \
+      [<span class="hljs-string">"third-line"</span>] <span class="hljs-type">auto</span> [<span class="hljs-string">"last-line"</span>]
+
+    gt.gaps[dcol] = <span class="hljs-number">10</span>.<span class="hljs-type">UiScalar</span>
+    gt.gaps[drow] = <span class="hljs-number">10</span>.<span class="hljs-type">UiScalar</span></code></pre>
+<h2 id="readme-layout-example">Layout Example</h2>
+<p>See <a href="https://github.com/elcritch/cssgrid/blob/HEAD/tests/tplots.nim">tplots.nim</a> for a complete example using Pixie to layout a series of rectangles: </p>
+<p>Using <code>auto-flow: row</code>:</p>
+<p><img src="https://raw.githubusercontent.com/elcritch/cssgrid/HEAD/tests/tlayout-grRow-expected.png" alt="Layout Row" loading="lazy" /></p>
+<p>Using <code>auto-flow: column</code>:</p>
+<p><img src="https://raw.githubusercontent.com/elcritch/cssgrid/HEAD/tests/tlayout-grColumn-expected.png" alt="Layout Row" loading="lazy" /></p>
+<p>Using justify and alignments:</p>
+<p><img src="https://raw.githubusercontent.com/elcritch/cssgrid/HEAD/tests/tlayout-grid-align-and-justifygrRow-expected.png" alt="Align and Justify Row" loading="lazy" /></p>
+<h2 id="readme-basic-usage">Basic Usage</h2>
+<pre><code><span class="hljs-keyword">type</span>
+  <span class="hljs-type">TestNode</span>* = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
+    <span class="hljs-comment">## a container that fullfills the GridNode concept</span>
+    name: <span class="hljs-type">string</span>
+    box: <span class="hljs-type">UiBox</span>
+    bmin, bmax: <span class="hljs-type">UiSize</span>
+    gridItem: <span class="hljs-type">GridItem</span>
+    cxSize: <span class="hljs-type">array</span>[<span class="hljs-type">GridDir</span>, <span class="hljs-type">Constraint</span>]  <span class="hljs-comment"># For width/height</span>
+    cxOffset: <span class="hljs-type">array</span>[<span class="hljs-type">GridDir</span>, <span class="hljs-type">Constraint</span>] <span class="hljs-comment"># For x/y positions</span>
+    cxMin: <span class="hljs-type">array</span>[<span class="hljs-type">GridDir</span>, <span class="hljs-type">Constraint</span>]  <span class="hljs-comment"># For width/height</span>
+    cxMax: <span class="hljs-type">array</span>[<span class="hljs-type">GridDir</span>, <span class="hljs-type">Constraint</span>] <span class="hljs-comment"># For x/y positions</span>
+    gridTemplate: <span class="hljs-type">GridTemplate</span>
+    children: <span class="hljs-type">seq</span>[<span class="hljs-type">TestNode</span>]
+    parent*: <span class="hljs-type">TestNode</span>
+
+<span class="hljs-keyword">template</span> getParentBoxOrWindows*(node: <span class="hljs-type">TestNode</span>): <span class="hljs-type">UiBox</span> =
+  <span class="hljs-comment">## this needs to be implemented for the GridNode type</span>
+  <span class="hljs-keyword">if</span> node.parent.isNil:
+    node.frame.windowSize
+  <span class="hljs-keyword">else</span>:
+    node.parent.box
+
+<span class="hljs-keyword">proc</span> newTestNode(name: <span class="hljs-type">string</span>, x, y, w, h: <span class="hljs-type">float32</span>): <span class="hljs-type">TestNode</span> =
+  <span class="hljs-built_in">result</span> = <span class="hljs-type">TestNode</span>(
+    name: name, box: uiBox(x, y, w, h), children: @[],
+    frame: <span class="hljs-type">Frame</span>(windowSize: uiBox(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">800</span>, <span class="hljs-number">600</span>))
+  )
+
+<span class="hljs-keyword">proc</span> addChild(parent, child: <span class="hljs-type">TestNode</span>) =
+  parent.children.add(child)
+  child.parent = parent
+
+test <span class="hljs-string">"Grid with basic constrained children"</span>:
+  <span class="hljs-keyword">let</span> parent = newTestNode(<span class="hljs-string">"parent"</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">400</span>, <span class="hljs-number">300</span>)
+  <span class="hljs-keyword">let</span> child1 = newTestNode(<span class="hljs-string">"child1"</span>, <span class="hljs-number">10</span>, <span class="hljs-number">10</span>, <span class="hljs-number">100</span>, <span class="hljs-number">100</span>)
+  <span class="hljs-keyword">let</span> child2 = newTestNode(<span class="hljs-string">"child2"</span>, <span class="hljs-number">10</span>, <span class="hljs-number">120</span>, <span class="hljs-number">100</span>, <span class="hljs-number">100</span>)
+  
+  parent.addChild(child1)
+  parent.addChild(child2)
+  
+  <span class="hljs-comment"># Set fixed-parent constraint</span>
+  parent.cxSize[dcol] = csFixed(<span class="hljs-number">400</span>)  <span class="hljs-comment"># set fixed parent</span>
+  parent.cxSize[drow] = csFixed(<span class="hljs-number">300</span>)  <span class="hljs-comment"># set fixed parent</span>
+
+  <span class="hljs-comment"># Set percentage-based constraints for children</span>
+  child1.cxSize[dcol] = csPerc(<span class="hljs-number">50</span>)  <span class="hljs-comment"># 50% of parent</span>
+  child1.cxSize[drow] = csPerc(<span class="hljs-number">30</span>)  <span class="hljs-comment"># 30% of parent</span>
+  
+  child2.cxSize[dcol] = csPerc(<span class="hljs-number">70</span>)  <span class="hljs-comment"># 70% of parent</span>
+  child2.cxSize[drow] = csPerc(<span class="hljs-number">40</span>)  <span class="hljs-comment"># 40% of parent</span>
+  
+  computeLayout(parent)
+  
+  check child1.box.w == <span class="hljs-number">200</span>  <span class="hljs-comment"># 50% of 400</span>
+  check child1.box.h == <span class="hljs-number">90</span>   <span class="hljs-comment"># 30% of 300</span>
+  check child2.box.w == <span class="hljs-number">280</span>  <span class="hljs-comment"># 70% of 400</span>
+  check child2.box.h == <span class="hljs-number">120</span>  <span class="hljs-comment"># 40% of 300</span></code></pre>
+<p>Here's another example using Pixie to generate an image of the grid layout. This layout also sets HTML / CSS Grid style alignment and justification.</p>
+<p>From <a href="https://github.com/elcritch/cssgrid/blob/HEAD/tests/tplots.nim">tplots.nim</a>:</p>
+<pre><code>  test <span class="hljs-string">"grid alignment and justification"</span>:
+    <span class="hljs-comment"># grid-template-columns: [first] 40px [line2] 50px [line3] auto [col4-start] 50px [five] 40px [end];</span>
+    <span class="hljs-comment"># parseGridTemplateColumns gridTemplate, 60'ux 60'ux 60'ux 60'ux 60'ux</span>
+    <span class="hljs-keyword">let</span> cnt = <span class="hljs-number">8</span>
+    <span class="hljs-keyword">var</span> gridTemplate = newGridTemplate()
+    gridTemplate.autoFlow = grRow
+
+    parseGridTemplateColumns gridTemplate, <span class="hljs-number">1</span>'fr <span class="hljs-number">1</span>'fr <span class="hljs-number">1</span>'fr <span class="hljs-number">1</span>'fr <span class="hljs-number">1</span>'fr 
+    parseGridTemplateRows gridTemplate, <span class="hljs-number">50</span>'ux <span class="hljs-number">50</span>'ux
+    gridTemplate.justifyItems = <span class="hljs-type">CxStretch</span>
+
+    <span class="hljs-keyword">var</span> nodes = newSeq[<span class="hljs-type">GridNode</span>](cnt)
+
+    <span class="hljs-keyword">var</span> parent = <span class="hljs-type">GridNode</span>(gridTemplate: gridTemplate)
+    assert parent <span class="hljs-keyword">is</span> <span class="hljs-type">GridNode</span>
+    parent.cxSize = [<span class="hljs-number">300</span>'ux, <span class="hljs-number">100</span>'ux]
+    parent.frame = <span class="hljs-type">Frame</span>(windowSize: uiBox(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">400</span>, <span class="hljs-number">100</span>))
+
+    <span class="hljs-comment"># item a</span>
+    <span class="hljs-keyword">var</span> itema = newGridItem()
+    itema.column = <span class="hljs-number">1</span> // <span class="hljs-number">2</span>
+    itema.row = <span class="hljs-number">1</span> // <span class="hljs-number">3</span>
+    nodes[<span class="hljs-number">0</span>] = <span class="hljs-type">GridNode</span>(name: <span class="hljs-string">"a"</span>, gridItem: itema, frame: parent.frame)
+
+    <span class="hljs-comment"># ==== item e ====</span>
+    <span class="hljs-keyword">var</span> iteme = newGridItem()
+    iteme.column = <span class="hljs-number">5</span> // <span class="hljs-number">6</span>
+    iteme.row = <span class="hljs-number">1</span> // <span class="hljs-number">3</span>
+    nodes[<span class="hljs-number">1</span>] = <span class="hljs-type">GridNode</span>(name: <span class="hljs-string">"e"</span>, gridItem: iteme, frame: parent.frame)
+
+    <span class="hljs-comment"># ==== item b's ====</span>
+    <span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-number">2</span> ..&lt; nodes.len():
+      <span class="hljs-keyword">let</span> gi = newGridItem()
+      nodes[i] = <span class="hljs-type">GridNode</span>(name: <span class="hljs-string">"b"</span> &amp; $(i-<span class="hljs-number">2</span>), gridItem: gi, frame: parent.frame)
+      nodes[i].cxSize = [<span class="hljs-number">33</span>'ux, <span class="hljs-number">33</span>'ux]
+      nodes[i].parent = parent
+      nodes[i].gridItem.justify = some(<span class="hljs-type">CxCenter</span>)
+      nodes[i].gridItem.align = some(<span class="hljs-type">CxCenter</span>)
+      <span class="hljs-keyword">if</span> i == <span class="hljs-number">5</span>:
+        nodes[i].gridItem.justify = some(<span class="hljs-type">CxStart</span>)
+      <span class="hljs-keyword">if</span> i == <span class="hljs-number">6</span>:
+        nodes[i].gridItem.align = some(<span class="hljs-type">CxStart</span>)
+      <span class="hljs-keyword">if</span> i == <span class="hljs-number">7</span>:
+        nodes[i].gridItem.align = some(<span class="hljs-type">CxEnd</span>)
+
+    <span class="hljs-comment"># ==== process grid ====</span>
+    parent.children = nodes
+    parent.computeLayout()
+
+    printGrid(gridTemplate, cmTerminal)
+    printLayout(parent, cmTerminal)
+    saveImage(gridTemplate, parent.box, nodes, <span class="hljs-string">"grid-align-and-justify"</span>)</code></pre>
+<h2 id="readme-basic-layouts">Basic Layouts</h2>
+<p>CSS Grid now handles basic HTML style layouts. These are also integrated with the CSS Grid so you can specify things like content-min and have the grid layout understand it!</p>
+<p>From <a href="https://github.com/elcritch/cssgrid/blob/HEAD/tests/tbasiclayout.nim">tbasiclayout.nim</a>:</p>
+<pre><code>suite <span class="hljs-string">"Basic CSS Layout Tests"</span>:
+  test <span class="hljs-string">"Fixed size constraints"</span>:
+    <span class="hljs-keyword">let</span> node = newTestNode(<span class="hljs-string">"test"</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">100</span>, <span class="hljs-number">100</span>)
+    node.cxSize[dcol] = <span class="hljs-number">200</span>'ux
+    node.cxSize[drow] = <span class="hljs-number">150</span>'ux
+    
+    computeLayout(node)
+    check node.box.w == <span class="hljs-number">200</span>
+    check node.box.h == <span class="hljs-number">150</span>
+
+  test <span class="hljs-string">"Percentage constraints"</span>:
+    <span class="hljs-keyword">let</span> parent = newTestNode(<span class="hljs-string">"parent"</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">400</span>, <span class="hljs-number">300</span>)
+    <span class="hljs-keyword">let</span> child = newTestNode(<span class="hljs-string">"child"</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">100</span>, <span class="hljs-number">100</span>)
+    child.parent = parent
+    parent.children.add(child)
+    
+    child.cxSize[dcol] = <span class="hljs-number">50</span>'pp <span class="hljs-comment"># 50% of parent width</span>
+    child.cxSize[drow] = <span class="hljs-number">25</span>'pp <span class="hljs-comment"># 25% of parent height</span>
+    
+    computeLayout(parent)
+    check child.box.w == <span class="hljs-number">200</span> <span class="hljs-comment"># 50% of 400</span>
+    check child.box.h == <span class="hljs-number">75</span>  <span class="hljs-comment"># 25% of 300</span>
+
+  test <span class="hljs-string">"Auto constraints"</span>:
+    <span class="hljs-keyword">let</span> parent = newTestNode(<span class="hljs-string">"parent"</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">400</span>, <span class="hljs-number">300</span>)
+    <span class="hljs-keyword">let</span> child = newTestNode(<span class="hljs-string">"child"</span>, <span class="hljs-number">10</span>, <span class="hljs-number">10</span>, <span class="hljs-number">100</span>, <span class="hljs-number">100</span>)
+    child.parent = parent
+    parent.children.add(child)
+    
+    child.cxSize[dcol] = <span class="hljs-string">cx"auto"</span>
+    child.cxSize[drow] = csAuto()
+    
+    computeLayout(parent)
+    <span class="hljs-comment"># Auto should fill available space (parent size - offset)</span>
+    check child.box.w == <span class="hljs-number">390</span> <span class="hljs-comment"># 400 - 10</span>
+    check child.box.h == <span class="hljs-number">290</span> <span class="hljs-comment"># 300 - 10</span>
+
+  test <span class="hljs-string">"Min/Max constraints"</span>:
+    <span class="hljs-keyword">let</span> node = newTestNode(<span class="hljs-string">"test"</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">100</span>, <span class="hljs-number">100</span>)
+    <span class="hljs-comment"># Test min constraint</span>
+    node.cxSize[dcol] = min(<span class="hljs-number">150</span>'ux, <span class="hljs-number">200</span>'ux)
+    computeLayout(node)
+    check node.box.w == <span class="hljs-number">150</span>
+    <span class="hljs-comment"># Test max constraint</span>
+    node.cxSize[drow] = max(<span class="hljs-number">150</span>'ux, <span class="hljs-number">200</span>'ux)
+    computeLayout(node)
+    check node.box.h == <span class="hljs-number">200</span>
+
+  test <span class="hljs-string">"Complex nested constraints"</span>:
+    <span class="hljs-keyword">let</span> parent = newTestNode(<span class="hljs-string">"parent"</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">400</span>, <span class="hljs-number">300</span>)
+    <span class="hljs-keyword">let</span> child1 = newTestNode(<span class="hljs-string">"child1"</span>, <span class="hljs-number">10</span>, <span class="hljs-number">10</span>, <span class="hljs-number">100</span>, <span class="hljs-number">100</span>)
+    <span class="hljs-keyword">let</span> child2 = newTestNode(<span class="hljs-string">"child2"</span>, <span class="hljs-number">10</span>, <span class="hljs-number">120</span>, <span class="hljs-number">100</span>, <span class="hljs-number">100</span>)
+    parent.children = @[child1, child2]
+    child1.parent = parent
+    child2.parent = parent
+    
+    <span class="hljs-comment"># Child1: 50% of parent width, min 100px</span>
+    child1.cxSize[dcol] = max(<span class="hljs-number">50</span>'pp, <span class="hljs-number">100</span>'ux) <span class="hljs-comment"># same as csMax(csPerc(50), csFixed(100))</span>
+    
+    <span class="hljs-comment"># Child2: 25% of parent width + 50px</span>
+    child2.cxSize[dcol] = <span class="hljs-number">25</span>'pp + <span class="hljs-number">50</span>'ux <span class="hljs-comment"># same as csAdd(csPerc(25), csFixed(50))</span>
+    
+    computeLayout(parent)
+    check child1.box.w == <span class="hljs-number">200</span> <span class="hljs-comment"># max(50% of 400, 100)</span>
+    check child2.box.w == <span class="hljs-number">150</span> <span class="hljs-comment"># (25% of 400) + 50</span></code></pre>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

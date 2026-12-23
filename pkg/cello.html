@@ -1,110 +1,201 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>cello · Nim Package Directory</title>
+  <meta name="description" content="String algorithms with succinct data structures">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/cello.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="cello · Nim Package Directory">
+  <meta property="og:description" content="String algorithms with succinct data structures">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/cello.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/cello.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="cello · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="cello · Nim Package Directory">
+  <meta name="twitter:description" content="String algorithms with succinct data structures">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/cello.jpg">
+  <meta name="twitter:image:alt" content="cello · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">cello</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">string</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">succinct-data-structure</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">rank</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">select</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">Burrows-Wheeler</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">FM-index</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">wavelet-tree</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">String algorithms with succinct data structures</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install cello" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:cello"
+           data-pagefind-sort="catalog:346" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">cello</h1>
+      <span class="version">0.3.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>String algorithms with succinct data structures</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=string">string</a>
+      
+        <a class="tag" href="/?tag=succinct-data-structure">succinct-data-structure</a>
+      
+        <a class="tag" href="/?tag=rank">rank</a>
+      
+        <a class="tag" href="/?tag=select">select</a>
+      
+        <a class="tag" href="/?tag=Burrows-Wheeler">Burrows-Wheeler</a>
+      
+        <a class="tag" href="/?tag=FM-index">FM-index</a>
+      
+        <a class="tag" href="/?tag=wavelet-tree">wavelet-tree</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Cello</h1>
-<p>  <img src="https://raw.githubusercontent.com/andreaferretti/cello/master/img/logo.jpg" style="max-width: 100%;" alt="logo" /></p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use cello">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install cello">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/andreaferretti/cello">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          <a href="https://andreaferretti.github.io/cello/">Website <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Andrea Ferretti</dd>
+          <dt>Owner</dt> <dd>andreaferretti</dd>
+          <dt>License</dt> <dd>Apache2</dd>
+          <dt>Last commit</dt> <dd>2021-01-21</dd>
+          <dt>Stars</dt> <dd>79</dd>
+          
+          <dt>Forks</dt> <dd>11</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/andreaferretti/cello/blob/HEAD/cello.nimble">cello.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 0.20.0</a></li>
+            
+              <li><a href="/pkg/spills.html">spills &gt;= 0.1.3</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/andreaferretti/cello/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/andreaferretti/cello/stargazers">79</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/andreaferretti/cello/forks">11</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/andreaferretti/cello/issues">2</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/andreaferretti/cello/pulls">1</a></dd></div>
+  </dl>
+  <p>Repository created 2017-01-31. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 15</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 50 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 15. Values below.">
+        
+          <rect x="1" y="73" width="8" height="27"><title>2021: 4</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2022: 15</title></rect>
+        
+          <rect x="21" y="80" width="8" height="20"><title>2023: 3</title></rect>
+        
+          <rect x="31" y="80" width="8" height="20"><title>2024: 3</title></rect>
+        
+          <rect x="41" y="73" width="8" height="27"><title>2025: 4</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2021</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2021</dt><dd>4</dd><dt>2022</dt><dd>15</dd><dt>2023</dt><dd>3</dd><dt>2024</dt><dd>3</dd><dt>2025</dt><dd>4</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-cello">Cello</h1>
+<p><img src="https://raw.githubusercontent.com/andreaferretti/cello/master/img/logo.jpg" alt="logo" loading="lazy" /></p>
 <p>Cello is a library of <a href="https://en.wikipedia.org/wiki/Succinct_data_structure">succinct data structures</a>,
 oriented in particular for string searching and other string operations.</p>
 <p>Usually, searching for patterns in a string takes <code>O(n)</code> time, where <code>n</code> is
@@ -119,7 +210,13 @@ is the length of the <em>substring</em>. Usually, this is much shorter, and this
 considerably improves search times. Cello provide such indices and many other
 related string operations.</p>
 <p>An example of usage would be:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">x</span> <span class="op">=</span> <span class="ide">someLongString</span></div></div><div class="line"><div class="line-content">  <span class="ide">pattern</span> <span class="op">=</span> <span class="ide">someShortString</span></div></div><div class="line"><div class="line-content">  <span class="ide">index</span> <span class="op">=</span> <span class="ide">searchIndex</span>(<span class="ide">x</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">positions</span> <span class="op">=</span> <span class="ide">index</span><span class="op">.</span><span class="ide">search</span>(<span class="ide">pattern</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">positions</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span>
+  x = someLongString
+  pattern = someShortString
+  index = searchIndex(x)
+  positions = index.search(pattern)
+
+echo positions</code></pre>
 <p>Many intermediate data structures are constructed to provide such indices,
 though, and as they may be of independent interest, we describe them in the
 following.</p>
@@ -133,17 +230,17 @@ symbols taken from a (usually small) alphabet. Prototypical examples include</p>
 data as bit sequences to save space.</li>
 </ul>
 <p>At the moment all operations are implemented on</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">type</span> <span class="ide">AnyString</span> <span class="op">=</span> <span class="ide">string</span> <span class="kwd">or</span> <span class="ide">seq</span>[<span class="ide">char</span>] <span class="kwd">or</span> <span class="ide">Spill</span>[<span class="ide">char</span>]</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">AnyString</span> = <span class="hljs-type">string</span> <span class="hljs-keyword">or</span> <span class="hljs-type">seq</span>[<span class="hljs-type">char</span>] <span class="hljs-keyword">or</span> <span class="hljs-type">Spill</span>[<span class="hljs-type">char</span>]</code></pre>
 <p>where <a href="https://github.com/andreaferretti/spills">spills</a> are just memory-mapped
 sequences. The library may become generic in the future, although this is not
 a priority.</p>
 <p>Notice that Cello is not Unicode-aware: think more of searching large genomic
 strings or symbolized time series, rather then using it for internationalized
 text, although I may consider Unicode operations in the future.</p>
-<h2>Versions</h2>
+<h2 id="readme-versions">Versions</h2>
 <p>Cello recent version (&gt;= 0.2) requires Nim &gt;= 0.20. For usage with Nim up to
 0.19.4, use Cello 0.1.6.</p>
-<h2>Basic operations</h2>
+<h2 id="readme-basic-operations">Basic operations</h2>
 <p>The most common operations that we implement on various kind of sequence data
 are <code>rank</code> and <code>select</code>. We first describe them for sequences of bits, which are
 the foundation we use to store more complex kind of data.</p>
@@ -156,31 +253,47 @@ so we provide a similar operation <code>select0(i)</code>.</p>
 that is, we count bits starting from 1.</p>
 <p>As a reference, we implement <code>rank</code> and <code>select</code> on Nim built-in sets, so
 that for instance the following is valid:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">x</span> <span class="op">=</span> { <span class="num">13.</span><span class="op">.</span><span class="num">27</span>, <span class="num">35.</span><span class="op">.</span><span class="num">80</span> }</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">x</span><span class="op">.</span><span class="ide">rank</span>(<span class="num">16</span>)  <span class="com"># 3</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">x</span><span class="op">.</span><span class="ide">select</span>(<span class="num">3</span>) <span class="com"># 16</span></div></div>  </code></pre>
-<p>More generally, one can define &apos;rank&apos; and <code>select</code> for sequence of symbols
+<pre><code><span class="hljs-keyword">let</span> x = { <span class="hljs-number">13</span>..<span class="hljs-number">27</span>, <span class="hljs-number">35</span>..<span class="hljs-number">80</span> }
+
+echo x.rank(<span class="hljs-number">16</span>)  <span class="hljs-comment"># 3</span>
+echo x.select(<span class="hljs-number">3</span>) <span class="hljs-comment"># 16</span></code></pre>
+<p>More generally, one can define 'rank' and <code>select</code> for sequence of symbols
 taken from a finite alphabet, relative to a certain symbol. Here, <code>rank(c, i)</code>
 is the number of symbols equal to <code>c</code> among the first <code>i</code> symbols, and
 <code>select(c, i)</code> is the position of the <code>i</code>-th symbol <code>c</code> in the sequence.</p>
 <p>Again, we give a reference implementation for strings, so that the following
 is valid:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">x</span> <span class="op">=</span> <span class="str">&quot;ABRACADABRA&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">x</span><span class="op">.</span><span class="ide">rank</span>('A', <span class="num">8</span>)   <span class="com"># 4</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">x</span><span class="op">.</span><span class="ide">select</span>('A', <span class="num">4</span>) <span class="com"># 8</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span> x = <span class="hljs-string">"ABRACADABRA"</span>
+
+echo x.rank('A', <span class="hljs-number">8</span>)   <span class="hljs-comment"># 4</span>
+echo x.select('A', <span class="hljs-number">4</span>) <span class="hljs-comment"># 8</span></code></pre>
 <p>Notice that in both cases, the implementation of <code>rank</code> and <code>select</code> is a
 naive implementation which takes <code>O(i)</code> operations. More sophisticated data
 structures allow to perform similar operations in constant (for rank) or
 logarithmic (for select) time, by using indices. <em>Succinct</em> data structures
 allow to do this using indices that take at most <code>o(n)</code> space in addition
 to the sequence data itself, where <code>n</code> is the sequence length.</p>
-<h2>Data structures</h2>
+<h2 id="readme-data-structures">Data structures</h2>
 <p>We now describe the succinct data structures that will generalize the bitset
 and the string examples above. In doing so, we also need a few intermediate
 data structures that may be of independent interest.</p>
-<h3>Bit arrays</h3>
+<h3 id="readme-bit-arrays">Bit arrays</h3>
 <p>Bit arrays are a generalization of Nim default <code>set</code> collections. They can
 be seen as an ordered sequence of <code>bool</code>, which are actually backed by a
 <code>seq[int]</code>. We implement random access - both read and write - as well as
 naive <code>rank</code> and <code>select</code>. An example follows:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">x</span> <span class="op">=</span> <span class="ide">bits</span>(<span class="num">13.</span><span class="op">.</span><span class="num">27</span>, <span class="num">35.</span><span class="op">.</span><span class="num">80</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">x</span>[<span class="num">12</span>]   <span class="com"># false</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">x</span>[<span class="num">13</span>]   <span class="com"># true</span></div></div><div class="line"><div class="line-content"><span class="ide">x</span>[<span class="num">12</span>] <span class="op">=</span> <span class="ide">true</span> <span class="com"># or incl(x, 12)</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">x</span>[<span class="num">12</span>]   <span class="com"># true</span></div></div><div class="line"><div class="line-content"><span class="ide">x</span>[<span class="num">12</span>] <span class="op">=</span> <span class="ide">false</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">x</span><span class="op">.</span><span class="ide">rank</span>(<span class="num">16</span>)    <span class="com"># 3</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">x</span><span class="op">.</span><span class="ide">select</span>(<span class="num">3</span>)   <span class="com"># 16</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">x</span><span class="op">.</span><span class="ide">select0</span>(<span class="num">30</span>) <span class="com"># 90</span></div></div>  </code></pre>
-<h3>Int arrays</h3>
+<pre><code><span class="hljs-keyword">var</span> x = bits(<span class="hljs-number">13</span>..<span class="hljs-number">27</span>, <span class="hljs-number">35</span>..<span class="hljs-number">80</span>)
+
+echo x[<span class="hljs-number">12</span>]   <span class="hljs-comment"># false</span>
+echo x[<span class="hljs-number">13</span>]   <span class="hljs-comment"># true</span>
+x[<span class="hljs-number">12</span>] = <span class="hljs-literal">true</span> <span class="hljs-comment"># or incl(x, 12)</span>
+echo x[<span class="hljs-number">12</span>]   <span class="hljs-comment"># true</span>
+x[<span class="hljs-number">12</span>] = <span class="hljs-literal">false</span>
+
+echo x.rank(<span class="hljs-number">16</span>)    <span class="hljs-comment"># 3</span>
+echo x.select(<span class="hljs-number">3</span>)   <span class="hljs-comment"># 16</span>
+echo x.select0(<span class="hljs-number">30</span>) <span class="hljs-comment"># 90</span></code></pre>
+<h3 id="readme-int-arrays">Int arrays</h3>
 <p>Int arrays are just integer sequences of fixed length. What distinguishes
 them by the various types <code>seq[uint64]</code>, <code>seq[uint32]</code>, <code>seq[uint16]</code>, <code>seq[uint8]</code>
 is that the integers can have any length, such as 23.</p>
@@ -191,19 +304,34 @@ number has size 9. Using a <code>seq[uint16]</code> would almost double the spac
 consumption.</p>
 <p>Most sequence operations are available, but they cannot go after the initial
 capacity. Here is an example:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">x</span> <span class="op">=</span> <span class="ide">ints</span>(<span class="num">200</span>, <span class="num">13</span>) <span class="com"># 200 ints at most 2^13 - 1</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">x</span><span class="op">.</span><span class="ide">add</span>(<span class="num">123</span>)</div></div><div class="line"><div class="line-content"><span class="ide">x</span><span class="op">.</span><span class="ide">add</span>(<span class="num">218</span>)</div></div><div class="line"><div class="line-content"><span class="ide">x</span><span class="op">.</span><span class="ide">add</span>(<span class="num">651</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">x</span>[<span class="num">2</span>]   <span class="com"># 651</span></div></div><div class="line"><div class="line-content"><span class="ide">x</span>[<span class="num">12</span>] <span class="op">=</span> <span class="num">1234</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">x</span>[<span class="num">12</span>]   <span class="com"># 1234</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">x</span><span class="op">.</span><span class="ide">len</span>       <span class="com"># 13</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">x</span><span class="op">.</span><span class="ide">capacity</span>  <span class="com"># 200</span></div></div>  </code></pre>
-<h3>RRR</h3>
+<pre><code><span class="hljs-keyword">var</span> x = ints(<span class="hljs-number">200</span>, <span class="hljs-number">13</span>) <span class="hljs-comment"># 200 ints at most 2^13 - 1</span>
+
+x.add(<span class="hljs-number">123</span>)
+x.add(<span class="hljs-number">218</span>)
+x.add(<span class="hljs-number">651</span>)
+echo x[<span class="hljs-number">2</span>]   <span class="hljs-comment"># 651</span>
+x[<span class="hljs-number">12</span>] = <span class="hljs-number">1234</span>
+echo x[<span class="hljs-number">12</span>]   <span class="hljs-comment"># 1234</span>
+
+echo x.len       <span class="hljs-comment"># 13</span>
+echo x.capacity  <span class="hljs-comment"># 200</span></code></pre>
+<h3 id="readme-rrr">RRR</h3>
 <p>The <a href="http://alexbowe.com/rrr/">RRR</a> bit vector is the first of our collections
 that is actually succinct. It consists of a bit arrays, plus two int arrays
 that stores <code>rank(i)</code> values for various <code>i</code>, at different scales.</p>
 <p>It can be created after a bit array, and allows constant time <code>rank</code> and
 logarithmic time <code>select</code> and <code>select0</code>.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">b</span>: <span class="ide">BitArray</span> <span class="op">=</span> <span class="op">...</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">r</span> <span class="op">=</span> <span class="ide">rrr</span>(<span class="ide">b</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">r</span><span class="op">.</span><span class="ide">rank</span>(<span class="num">123456</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">r</span><span class="op">.</span><span class="ide">select</span>(<span class="num">123456</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">r</span><span class="op">.</span><span class="ide">select0</span>(<span class="num">123456</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span> b: <span class="hljs-type">BitArray</span> = ...
+<span class="hljs-keyword">let</span> r = rrr(b)
+
+echo r.rank(<span class="hljs-number">123456</span>)
+echo r.select(<span class="hljs-number">123456</span>)
+echo r.select0(<span class="hljs-number">123456</span>)</code></pre>
 <p>To convince oneself that the structure really is succinct, <code>stats(rrr)</code> returns
 a data structures that shows the space taken (in bits) by the bit array, as
 well as the two auxiliary indices.</p>
-<p>  <a href="http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.538.8528&amp;rep=rep1&amp;type=pdf">Reference</a></p>
-<h3>Wavelet tree</h3>
+<p><a href="http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.538.8528&amp;rep=rep1&amp;type=pdf">Reference</a></p>
+<h3 id="readme-wavelet-tree">Wavelet tree</h3>
 <p>The <a href="http://alexbowe.com/wavelet-trees/">wavelet tree</a> is a tree constructed
 in the following way. An input string over a finite alphabet is given. The
 alphabet is split in two parts - the left and the right one, call them L and R.</p>
@@ -218,26 +346,46 @@ alphabet, in time <code>O(log(l))</code>, and <code>select(c, i)</code> in time 
 where <code>l</code> is the size of the alphabet and <code>n</code> is the size of the string.
 It also allows <code>O(log(l))</code> random access to read elements of the string.</p>
 <p>It can be used as follows:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">x</span> <span class="op">=</span> <span class="str">&quot;ACGGTACTACGAGAGTAGCAGTTTAGCGTAGCATGCTAGCG&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">w</span> <span class="op">=</span> <span class="ide">waveletTree</span>(<span class="ide">x</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">x</span><span class="op">.</span><span class="ide">rank</span>('A', <span class="num">20</span>)   <span class="com"># 7</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">x</span><span class="op">.</span><span class="ide">select</span>('A', <span class="num">7</span>)  <span class="com"># 20</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">x</span>[<span class="num">12</span>]             <span class="com"># &apos;G&apos;</span></div></div>  </code></pre>
-<p>  <a href="http://people.unipmn.it/manzini/papers/icalp06.pdf">Reference</a></p>
-<h3>Rotated strings</h3>
+<pre><code><span class="hljs-keyword">let</span>
+  x = <span class="hljs-string">"ACGGTACTACGAGAGTAGCAGTTTAGCGTAGCATGCTAGCG"</span>
+  w = waveletTree(x)
+
+echo x.rank('A', <span class="hljs-number">20</span>)   <span class="hljs-comment"># 7</span>
+echo x.select('A', <span class="hljs-number">7</span>)  <span class="hljs-comment"># 20</span>
+echo x[<span class="hljs-number">12</span>]             <span class="hljs-comment"># 'G'</span></code></pre>
+<p><a href="http://people.unipmn.it/manzini/papers/icalp06.pdf">Reference</a></p>
+<h3 id="readme-rotated-strings">Rotated strings</h3>
 <p>The next ingredient that we need it the Burrows-Wheeler transform of a string.
-It can be implemented using string rotations, so that&apos;s what we implement
+It can be implemented using string rotations, so that's what we implement
 first. It turns out that this implementation is too slow for our purposes,
 but rotated strings may be useful anyway, so we left them in.</p>
 <p>A rotated strings is just a view over a string, rotated by a certain amount
 and wrapping around the end of the string. If the underlying string is a <code>var</code>,
 our implementation reuses that memory (which is then shared) to avoid the
 copy of the string. We just implement random access and printing:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span></div></div><div class="line"><div class="line-content">  <span class="ide">s</span> <span class="op">=</span> <span class="str">&quot;The quick brown fox jumps around the lazy dog&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">t</span> <span class="op">=</span> <span class="ide">s</span><span class="op">.</span><span class="ide">rotate</span>(<span class="num">20</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">t</span>[<span class="num">10</span>] <span class="com"># n</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">t</span>[<span class="num">20</span>] <span class="com"># u</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">t</span>[<span class="num">18</span>] <span class="op">=</span> <span class="ide">e</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">s</span> <span class="com"># The quick brown fox jumps around the lezy dog</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">t</span> <span class="com"># jumps around the lezy dogThe quick brown fox</span></div></div>  </code></pre>
-<h3>Suffix array</h3>
+<pre><code><span class="hljs-keyword">var</span>
+  s = <span class="hljs-string">"The quick brown fox jumps around the lazy dog"</span>
+  t = s.rotate(<span class="hljs-number">20</span>)
+
+echo t[<span class="hljs-number">10</span>] <span class="hljs-comment"># n</span>
+echo t[<span class="hljs-number">20</span>] <span class="hljs-comment"># u</span>
+
+t[<span class="hljs-number">18</span>] = e
+
+echo s <span class="hljs-comment"># The quick brown fox jumps around the lezy dog</span>
+echo t <span class="hljs-comment"># jumps around the lezy dogThe quick brown fox</span></code></pre>
+<h3 id="readme-suffix-array">Suffix array</h3>
 <p>The suffix array of a string is a permutation of the numbers from 0 up to the
 string length excluded. The permutation is obtained by considering, for each
 <code>i</code>, the suffix starting at <code>i</code>, and sorting these strings in lexicographical
 order. The resulting order is the suffix array.</p>
 <p>Here the suffix array is represented as an IntArray. It can be obtained as
 follows:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">x</span> <span class="op">=</span> <span class="str">&quot;this is a test.&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">y</span> <span class="op">=</span> <span class="ide">suffixArray</span>(<span class="ide">x</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">y</span> <span class="com"># @[7, 4, 9, 14, 8, 11, 1, 5, 2, 6, 3, 12, 13, 10, 0]</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span>
+  x = <span class="hljs-string">"this is a test."</span>
+  y = suffixArray(x)
+
+echo y <span class="hljs-comment"># @[7, 4, 9, 14, 8, 11, 1, 5, 2, 6, 3, 12, 13, 10, 0]</span></code></pre>
 <p>Sorting the indices may be a costly operation. One can use the fact that the
 suffixes of a string are a quite special collection to produce more efficient
 algorithms. Other than the sort-based one, we offer the
@@ -245,14 +393,19 @@ algorithms. Other than the sort-based one, we offer the
 <p>Notice that at the moment DC3 is not really optimized and may be neither
 space nor time efficient.</p>
 <p>To use an alternative algorithm, just pass an additional parameter, of type</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">type</span> <span class="ide">SuffixArrayAlgorithm</span><span class="op">*</span> {<span class="op">.</span><span class="ide">pure</span><span class="op">.</span>} <span class="op">=</span> <span class="kwd">enum</span></div></div><div class="line"><div class="line-content">  <span class="ide">Sort</span>, <span class="ide">DC3</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">SuffixArrayAlgorithm</span>* <span class="hljs-meta">{.pure.}</span> = <span class="hljs-keyword">enum</span>
+  <span class="hljs-type">Sort</span>, <span class="hljs-type">DC3</span></code></pre>
 <p>like this</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">x</span> <span class="op">=</span> <span class="str">&quot;this is a test.&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">y</span> <span class="op">=</span> <span class="ide">suffixArray</span>(<span class="ide">x</span>, <span class="ide">SuffixArrayAlgorithm</span><span class="op">.</span><span class="ide">DC3</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">y</span> <span class="com"># @[7, 4, 9, 14, 8, 11, 1, 5, 2, 6, 3, 12, 13, 10, 0]</span></div></div>  </code></pre>
-<p>  <a href="https://www.cs.helsinki.fi/u/tpkarkka/publications/jacm05-revised.pdf">Reference</a></p>
-<h3>Burrows-Wheeler transform</h3>
+<pre><code><span class="hljs-keyword">let</span>
+  x = <span class="hljs-string">"this is a test."</span>
+  y = suffixArray(x, <span class="hljs-type">SuffixArrayAlgorithm</span>.<span class="hljs-type">DC3</span>)
+
+echo y <span class="hljs-comment"># @[7, 4, 9, 14, 8, 11, 1, 5, 2, 6, 3, 12, 13, 10, 0]</span></code></pre>
+<p><a href="https://www.cs.helsinki.fi/u/tpkarkka/publications/jacm05-revised.pdf">Reference</a></p>
+<h3 id="readme-burrows-wheeler-transform">Burrows-Wheeler transform</h3>
 <p>The <a href="http://michael.dipperstein.com/bwt/">Burrows-Wheeler transform</a> of a string
 is a string one character longer, together with a distinguished character.
-Once one has a suffix array <code>sa</code> for the string <code>s &amp; &apos;\0&apos;</code>, where <code>\0</code> is our
+Once one has a suffix array <code>sa</code> for the string <code>s &amp; '\0'</code>, where <code>\0</code> is our
 distinguished character, the Burrows-Wheeler transform is the string which at
 the index <code>i</code> has the last character of the rotation of <code>s</code> by <code>sa[i]</code>. The
 distinguished index if the permutation of <code>\0</code>.</p>
@@ -265,14 +418,20 @@ string), the string in the Burrows-Wheeler transform tends to have many
 repeated characters, which allows to compress it by run-length encoding.</li>
 </ul>
 <p>An example of usage is this:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">s</span> <span class="op">=</span> <span class="str">&quot;The quick brown fox jumps around the lazy dog&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">t</span> <span class="op">=</span> <span class="ide">burrowsWheeler</span>(<span class="ide">s</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">u</span> <span class="op">=</span> <span class="ide">inverseBurrowsWheeler</span>(<span class="ide">t</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">t</span> <span class="com"># gskynxeed\0 l in hh otTu c uwudrrfm abp qjoooza</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">u</span> <span class="com"># The quick brown fox jumps around the lazy dog</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span>
+  s = <span class="hljs-string">"The quick brown fox jumps around the lazy dog"</span>
+  t = burrowsWheeler(s)
+  u = inverseBurrowsWheeler(t)
+
+echo t <span class="hljs-comment"># gskynxeed\0 l in hh otTu c uwudrrfm abp qjoooza</span>
+echo u <span class="hljs-comment"># The quick brown fox jumps around the lazy dog</span></code></pre>
 <p>Notice that for this to work we assume that <code>s</code> does not contain <code>\0</code> itself.
 We use the fact that Nim strings are not null terminated, hence <code>\0</code> is a
 valid character. Notice that printing the transformed string may not work as
 intended, since the terminal may interpret the embedded <code>\0</code> as a string
 terminator.</p>
-<p>  <a href="http://www.hpl.hp.com/techreports/Compaq-DEC/SRC-RR-124.pdf">Reference</a></p>
-<h3>FM indices</h3>
+<p><a href="http://www.hpl.hp.com/techreports/Compaq-DEC/SRC-RR-124.pdf">Reference</a></p>
+<h3 id="readme-fm-indices">FM indices</h3>
 <p>An <a href="http://alexbowe.com/fm-index/">FM index</a> for a string puts together
 essentially all the pieces that we have described so far. The index itself
 holds a walevet tree for the Burrows-Wheeler transform of the string, together
@@ -284,20 +443,42 @@ of <code>p</code> - the time is independent of <code>s</code> - using an FM inde
 <p>Every occurrence of <code>p</code> appears as the prefix of some rotation of <code>s</code> - hence
 all such occurrences correspond to consecutive positions into the suffix
 array for <code>s</code>. The first and last such positions can be found as follows:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">x</span> <span class="op">=</span> <span class="str">&quot;mississippi&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">pattern</span> <span class="op">=</span> <span class="str">&quot;iss&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">fm</span> <span class="op">=</span> <span class="ide">fmIndex</span>(<span class="ide">x</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">sa</span> <span class="op">=</span> <span class="ide">suffixArray</span>(<span class="ide">x</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">positions</span> <span class="op">=</span> <span class="ide">fm</span><span class="op">.</span><span class="ide">search</span>(<span class="ide">pattern</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">positions</span><span class="op">.</span><span class="ide">first</span> <span class="com"># 2</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">positions</span><span class="op">.</span><span class="ide">last</span>  <span class="com"># 3</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">j</span> <span class="kwd">in</span> <span class="ide">positions</span><span class="op">.</span><span class="ide">first</span> <span class="op">..</span> <span class="ide">positions</span><span class="op">.</span><span class="ide">last</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">i</span> <span class="op">=</span> <span class="ide">sa</span>[<span class="ide">j</span><span class="op">.</span><span class="ide">int</span>]</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">x</span><span class="op">.</span><span class="ide">rotate</span>(<span class="ide">i</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># issippimiss</span></div></div><div class="line"><div class="line-content"><span class="com"># ississippim</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span>
+  x = <span class="hljs-string">"mississippi"</span>
+  pattern = <span class="hljs-string">"iss"</span>
+  fm = fmIndex(x)
+  sa = suffixArray(x)
+  positions = fm.search(pattern)
+
+echo positions.first <span class="hljs-comment"># 2</span>
+echo positions.last  <span class="hljs-comment"># 3</span>
+
+<span class="hljs-keyword">for</span> j <span class="hljs-keyword">in</span> positions.first .. positions.last:
+  <span class="hljs-keyword">let</span> i = sa[j.<span class="hljs-type">int</span>]
+  echo x.rotate(i)
+
+<span class="hljs-comment"># issippimiss</span>
+<span class="hljs-comment"># ississippim</span></code></pre>
 <p>For economy, the FM index itself does not include the suffix array, as some
 applications do not require the latter. Still, it is quite frequent to need
 both; since computing the FM index requires the suffix array in any case, and
 computing the suffix array is quite costly, there is a way to get both at the
 same time. In the above example, we could write as well</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">index</span> <span class="op">=</span> <span class="ide">searchIndex</span>(<span class="ide">x</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">fm</span> <span class="op">=</span> <span class="ide">index</span><span class="op">.</span><span class="ide">fmIndex</span></div></div><div class="line"><div class="line-content">  <span class="ide">sa</span> <span class="op">=</span> <span class="ide">index</span><span class="op">.</span><span class="ide">suffixArray</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span>
+  index = searchIndex(x)
+  fm = index.fmIndex
+  sa = index.suffixArray</code></pre>
 <p>The above type can be used to streamline search:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">index</span> <span class="op">=</span> <span class="ide">searchIndex</span>(<span class="ide">x</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">positions</span> <span class="op">=</span> <span class="ide">index</span><span class="op">.</span><span class="ide">search</span>(<span class="ide">pattern</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">positions</span> <span class="com"># @[1, 4]</span></div></div>  </code></pre>
-<p>  <a href="http://people.unipmn.it/manzini/papers/focs00draft.pdf">Reference</a></p>
-<h2>Applications</h2>
+<pre><code><span class="hljs-keyword">let</span>
+  index = searchIndex(x)
+  positions = index.search(pattern)
+
+echo positions <span class="hljs-comment"># @[1, 4]</span></code></pre>
+<p><a href="http://people.unipmn.it/manzini/papers/focs00draft.pdf">Reference</a></p>
+<h2 id="readme-applications">Applications</h2>
 <p>Here we describe a few applications of the above data structures, together
 with some other string utilities included in Cello.</p>
-<h3>Boyer-Moore-Horspool search</h3>
+<h3 id="readme-boyer-moore-horspool-search">Boyer-Moore-Horspool search</h3>
 <p>To make a comparison with naive string searching (without using indices),
 an implementation of Boyer-Moore-Horspool string searching is provided.</p>
 <p>The Boyer-Moore algorithm and variations (such as the one used here, due to
@@ -308,9 +489,14 @@ position, one already knows that some subsequent positions will not match for
 sure, hence can be skipped. The resulting algorithm is still <code>O(n)</code> in the
 length of the string, but may perform less than <code>n</code> actual comparisons.</p>
 <p>The API mimics <code>strutils.find</code> and it is meant to be used as follows:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">x</span> <span class="op">=</span> <span class="str">&quot;mississippi&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">pattern</span> <span class="op">=</span> <span class="str">&quot;iss&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">boyerMooreHorspool</span>(<span class="ide">x</span>, <span class="ide">pattern</span>) <span class="com"># 1 (ississippi)</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">boyerMooreHorspool</span>(<span class="ide">x</span>, <span class="ide">pattern</span>, <span class="ide">start</span> <span class="op">=</span> <span class="num">2</span>)  <span class="com"># 4 (issippi)</span></div></div>  </code></pre>
-<p>  <a href="http://onlinelibrary.wiley.com/doi/10.1002/spe.4380100608/abstract">Reference</a></p>
-<h3>Levenshtein similarity</h3>
+<pre><code><span class="hljs-keyword">let</span>
+  x = <span class="hljs-string">"mississippi"</span>
+  pattern = <span class="hljs-string">"iss"</span>
+
+echo boyerMooreHorspool(x, pattern) <span class="hljs-comment"># 1 (ississippi)</span>
+echo boyerMooreHorspool(x, pattern, start = <span class="hljs-number">2</span>)  <span class="hljs-comment"># 4 (issippi)</span></code></pre>
+<p><a href="http://onlinelibrary.wiley.com/doi/10.1002/spe.4380100608/abstract">Reference</a></p>
+<h3 id="readme-levenshtein-similarity">Levenshtein similarity</h3>
 <p>The <a href="https://en.wikipedia.org/wiki/Levenshtein_distance">Levenshtein distance</a>
 (or edit distance) between two strings is the minimum number of insertions,
 deletions or substitutions required to change one string into the other.</p>
@@ -319,8 +505,11 @@ derived from it, defined as <code>s = (L - e) / L</code>, where <code>L</code> i
 length of the two strings, and <code>e</code> is the edit distance. It is a number
 between 0 and 1, which is 1 only if the two strings are equal.</p>
 <p>It is simply used as</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">a</span> <span class="op">=</span> <span class="ide">someString</span></div></div><div class="line"><div class="line-content">  <span class="ide">b</span> <span class="op">=</span> <span class="ide">someOtherString</span></div></div><div class="line"><div class="line-content">  <span class="ide">s</span> <span class="op">=</span> <span class="ide">levenhstein</span>(<span class="ide">a</span>, <span class="ide">b</span>)</div></div>  </code></pre>
-<h3>Ratcliff-Obershelp similarity</h3>
+<pre><code><span class="hljs-keyword">let</span>
+  a = someString
+  b = someOtherString
+  s = levenhstein(a, b)</code></pre>
+<h3 id="readme-ratcliff-obershelp-similarity">Ratcliff-Obershelp similarity</h3>
 <p>The Levenshtein similarity is a quite crude measure of whether two strings
 resemble each other. A better measure is given by the
 <a href="https://xlinux.nist.gov/dads/HTML/ratcliffObershelp.html">Ratcliff-Obershelp similarity</a>
@@ -339,11 +528,14 @@ sequence of longest common substrings:</p>
 </ul>
 <p>giving a Ratcliff-Obershelp similarity of <code>2 * (3 + 3 + 1) / (9 + 10).</code></p>
 <p>It is simply used as</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">a</span> <span class="op">=</span> <span class="ide">someString</span></div></div><div class="line"><div class="line-content">  <span class="ide">b</span> <span class="op">=</span> <span class="ide">someOtherString</span></div></div><div class="line"><div class="line-content">  <span class="ide">s</span> <span class="op">=</span> <span class="ide">ratcliffObershelp</span>(<span class="ide">a</span>, <span class="ide">b</span>)</div></div>  </code></pre>
-<p>  <a href="http://collaboration.cmc.ec.gc.ca/science/rpn/biblio/ddj/Website/articles/DDJ/1988/8807/8807c/8807c.htm">Reference</a></p>
-<h3>Jaro similarity</h3>
+<pre><code><span class="hljs-keyword">let</span>
+  a = someString
+  b = someOtherString
+  s = ratcliffObershelp(a, b)</code></pre>
+<p><a href="http://collaboration.cmc.ec.gc.ca/science/rpn/biblio/ddj/Website/articles/DDJ/1988/8807/8807c/8807c.htm">Reference</a></p>
+<h3 id="readme-jaro-similarity">Jaro similarity</h3>
 <p>The Jaro similarity of two strings <code>a</code> and <code>b</code> is given by</p>
-<pre>  <code>0 if m == 0
+<pre><code>0 if m == 0
 ((m / len(a)) + (m / len(b)) + ((m - t / 2) / m)) / 3 otherwise
 </code></pre>
 <p>where <code>m</code> is number of matching characters and <code>t</code> is the number of transpositions.
@@ -354,18 +546,18 @@ match but appear in different positions in these strings are considered transpos
 <p>For instance, when comparing <code>ALEXANDRE</code> and <code>ALEKSANDER</code>, we find the following
 matches inside <code>a</code> and <code>b</code> respectively: <code>ALEANDRE</code>, <code>ALEANDER</code>. Hence here
 <code>m = 8</code>, <code>t = 2</code>, so that the similarity is <code>((8 / 9) + (8 / 10) + (7 / 8)) / 3</code>.</p>
-<p>  <a href="https://ilyankou.files.wordpress.com/2015/06/ib-extended-essay.pdf">Reference</a></p>
-<h3>Jaro-Winkler similarity</h3>
+<p><a href="https://ilyankou.files.wordpress.com/2015/06/ib-extended-essay.pdf">Reference</a></p>
+<h3 id="readme-jaro-winkler-similarity">Jaro-Winkler similarity</h3>
 <p>The Jaro-Winkler similarity of two strings is a correction to the Jaro similarity
 that favours strings which have a long common prefix. If <code>L</code> is the length of
 the common prefix of two strings and <code>J</code> is the Jaro similarity, the Jaro-Winkler
 similarity is computed as</p>
-<pre>  <code>J + p * L * (1 - J)
+<pre><code>J + p * L * (1 - J)
 </code></pre>
 <p>where <code>p</code> is a constant factor, commonly set as <code>p=0.1</code>.</p>
 <p><strong>NB</strong> The Jaro Winkler similarity can be higher than 1, unlike the other
 metrics implemented in Cello.</p>
-<h3>Approximate search</h3>
+<h3 id="readme-approximate-search">Approximate search</h3>
 <p>We implement a naif form of approximate search for strings. The algorithm is
 as follows: when looking for a pattern we randomly select a substring of the
 pattern whose length is a given fraction (<code>exactness</code>) of the pattern itself.
@@ -377,97 +569,49 @@ of the similarity functions above. If this is above a given threshold
 otherwise we try with another attempt. After a certain number of attempts
 fail, we return <code>-1</code>.</p>
 <p>The algorithm is driven by the following type:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">  <span class="ide">Similarity</span> {<span class="op">.</span><span class="ide">pure</span><span class="op">.</span>} <span class="op">=</span> <span class="kwd">enum</span></div></div><div class="line"><div class="line-content">    <span class="ide">RatcliffObershelp</span>, <span class="ide">Levenshtein</span>, <span class="ide">LongestSubstring</span>, <span class="ide">Jaro</span>, <span class="ide">JaroWinkler</span></div></div><div class="line"><div class="line-content">  <span class="ide">SearchOptions</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">exactness</span>, <span class="ide">tolerance</span>: <span class="ide">float</span></div></div><div class="line"><div class="line-content">    <span class="ide">attempts</span>: <span class="ide">int</span></div></div><div class="line"><div class="line-content">    <span class="ide">similarity</span>: <span class="ide">Similarity</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">type</span>
+  <span class="hljs-type">Similarity</span> <span class="hljs-meta">{.pure.}</span> = <span class="hljs-keyword">enum</span>
+    <span class="hljs-type">RatcliffObershelp</span>, <span class="hljs-type">Levenshtein</span>, <span class="hljs-type">LongestSubstring</span>, <span class="hljs-type">Jaro</span>, <span class="hljs-type">JaroWinkler</span>
+  <span class="hljs-type">SearchOptions</span> = <span class="hljs-keyword">object</span>
+    exactness, tolerance: <span class="hljs-type">float</span>
+    attempts: <span class="hljs-type">int</span>
+    similarity: <span class="hljs-type">Similarity</span></code></pre>
 <p>and can be used like this:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">s</span> <span class="op">=</span> <span class="ide">someLongString</span></div></div><div class="line"><div class="line-content">  <span class="ide">pattern</span> <span class="op">=</span> <span class="ide">someShortString</span></div></div><div class="line"><div class="line-content">  <span class="ide">index</span> <span class="op">=</span> <span class="ide">searchIndex</span>(<span class="ide">s</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">options</span> <span class="op">=</span> <span class="ide">searchOptions</span>(<span class="ide">exactness</span> <span class="op">=</span> <span class="num">0.2</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">position</span> <span class="op">=</span> <span class="ide">index</span><span class="op">.</span><span class="ide">searchApproximate</span>(<span class="ide">x</span>, <span class="ide">pattern</span>, <span class="ide">options</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">position</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span>
+  s = someLongString
+  pattern = someShortString
+  index = searchIndex(s)
+  options = searchOptions(exactness = <span class="hljs-number">0</span>.<span class="hljs-number">2</span>)
+  position = index.searchApproximate(x, pattern, options)
+
+echo position</code></pre>
 <p>The defaults are <code>exactness = 0.1</code>, <code>tolerance = 0.7</code>, <code>attempts = 30</code> and
 <code>similarity = Similarity.RatcliffObershelp</code></p>
-<h2>TODO</h2>
+<h2 id="readme-todo">TODO</h2>
 <ul>
 <li>Improve DC3 algorithm</li>
 <li>More applications of suffix arrays</li>
 <li>Construct wavelet trees in threads</li>
 <li>Make use of SIMD operations to improve performance</li>
 <li>Allow data structures to work on memory-mapped files</li>
-<li>Implement assembly on top of FM indices following <a href="ftp://ftp.sanger.ac.uk/pub/resources/theses/js18/thesis.pdf">this thesis</a></li>
+<li>Implement assembly on top of FM indices following <a>this thesis</a></li>
 </ul>
-<h1>Thanks</h1>
+<h1 id="readme-thanks">Thanks</h1>
 <p>The logo comes from <a href="http://cliparts.co/clipart/2313124">cliparts.co</a></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        Apache2
-                    </p>
-                
 
-                
-                    <p> <a href="https://andreaferretti.github.io/cello/">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

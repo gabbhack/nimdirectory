@@ -1,144 +1,263 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>nclap · Nim Package Directory</title>
+  <meta name="description" content="A simple clap-like command line argument parser written in Nim">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/nclap.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="nclap · Nim Package Directory">
+  <meta property="og:description" content="A simple clap-like command line argument parser written in Nim">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/nclap.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nclap.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="nclap · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="nclap · Nim Package Directory">
+  <meta name="twitter:description" content="A simple clap-like command line argument parser written in Nim">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nclap.jpg">
+  <meta name="twitter:image:alt" content="nclap · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">nclap</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">cli</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">argument</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">parser</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">A simple clap-like command line argument parser written in Nim</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install nclap" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nclap"
+           data-pagefind-sort="catalog:1496" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">nclap</h1>
+      <span class="version">0.3.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>A simple clap-like command line argument parser written in Nim</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=cli">cli</a>
+      
+        <a class="tag" href="/?tag=argument">argument</a>
+      
+        <a class="tag" href="/?tag=parser">parser</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>nclap</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use nclap">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install nclap">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/AinTEAsports/nclap">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>aintea</dd>
+          <dt>Owner</dt> <dd>AinTEAsports</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-11-08</dd>
+          <dt>Stars</dt> <dd>3</dd>
+          
+          <dt>Forks</dt> <dd>1</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/AinTEAsports/nclap/blob/HEAD/nclap.nimble">nclap.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.4</a></li>
+            
+              <li><a href="/pkg/fusion.html">fusion</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/AinTEAsports/nclap/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/AinTEAsports/nclap/stargazers">3</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/AinTEAsports/nclap/forks">1</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/AinTEAsports/nclap/issues">2</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/AinTEAsports/nclap/pulls">1</a></dd></div>
+  </dl>
+  <p>Repository created 2024-08-11. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+  <p>No historical observations available yet.</p>
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-nclap">nclap</h1>
 <p>A simple clap-like command line argument parser written in Nim</p>
 <hr />
-<h2>Summary</h2>
+<h2 id="readme-summary">Summary</h2>
 <p><code>nclap</code> is a <strong>small and simple</strong>, <a href="https://github.com/clap-rs/clap">clap</a>-like (more <a href="https://docs.python.org/3/library/argparse.html">argparse</a>-like, but <code>nargparse</code> sounded less cool)
 command line argument parser written in Nim.</p>
-<p>It can be used with commands (for example <code>./program add task &quot;use nim&quot;</code> or <code>./program remove project &quot;use python&quot;</code>),
+<p>It can be used with commands (for example <code>./program add task "use nim"</code> or <code>./program remove project "use python"</code>),
 flags (for example <code>./program -l --all --output=file</code>), or both.</p>
+<p>To add it to your project just do:</p>
+<pre><code>$ nimble add nclap</code></pre>
 <hr />
-<h2>Examples</h2>
-<p>Here are some examples, (or just go see the <a href="https://github.com/AinTEAsports/nclap">examples</a>)</p>
-<h3>Example 1 (flags only):</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nclap</span><span class="op">/</span>[</div></div><div class="line"><div class="line-content">  <span class="ide">parser</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">cliargs</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">arguments</span></div></div><div class="line"><div class="line-content">]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">p</span> <span class="op">=</span> <span class="ide">newParser</span>(<span class="str">&quot;example number 1, flags only&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># NOTE: p.addFlag(short, long, description=long, holds_value=false, required=false)</span></div></div><div class="line"><div class="line-content"><span class="ide">p</span><span class="op">.</span><span class="ide">addFlag</span>(<span class="str">&quot;-h&quot;</span>, <span class="str">&quot;--help&quot;</span>, <span class="str">&quot;shows this help message&quot;</span>)</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">addFlag</span>(<span class="str">&quot;-vv&quot;</span>, <span class="str">&quot;--verbose&quot;</span>, <span class="str">&quot;shows additional information&quot;</span>)</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">addFlag</span>(<span class="str">&quot;-o&quot;</span>, <span class="str">&quot;--output&quot;</span>, , <span class="str">&quot;outputs to a file&quot;</span>, <span class="ide">true</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">args</span> <span class="op">=</span> <span class="ide">p</span><span class="op">.</span><span class="ide">parse</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># you can access the flag value with the short or the long version</span></div></div><div class="line"><div class="line-content"><span class="kwd">if</span> <span class="ide">args</span><span class="op">--</span><span class="ide">help</span><span class="op">.</span><span class="ide">registered</span>:</div></div><div class="line"><div class="line-content">  <span class="com"># NOTE: the `showHelp` message can be tuned,</span></div></div><div class="line"><div class="line-content">  <span class="com"># try to tinker with the parameters and see what happens</span></div></div><div class="line"><div class="line-content">  <span class="ide">p</span><span class="op">.</span><span class="ide">showHelp</span>(<span class="ide">exit_code</span><span class="op">=</span><span class="num">1</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">if</span> <span class="ide">args</span>[<span class="str">&quot;-vv&quot;</span>]<span class="op">.</span><span class="ide">registered</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;Showing additional information&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;Output goes to: &quot;</span> <span class="op">&amp;</span> (<span class="ide">args</span><span class="op">--</span><span class="ide">output</span> <span class="op">!!</span> <span class="str">&quot;/path/to/default_file&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="com"># &lt;=&gt; echo &quot;Output goes to: &quot; &amp; args[&quot;--output&quot;].getContent(default=&quot;/path/to/default_file&quot;)</span></div></div>  </code></pre>
-<pre>  <code class="language-sh">$ nim c examples/example1.nim
-$ ./example1 -vv --output=/path/to/file
-Showing additional information
-Output goes to: /path/to/file
-</code></pre>
-<h3>Example 2 (commands only):</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nclap</span><span class="op">/</span>[</div></div><div class="line"><div class="line-content">  <span class="ide">parser</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">cliargs</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">arguments</span></div></div><div class="line"><div class="line-content">]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">p</span> <span class="op">=</span> <span class="ide">newParser</span>(<span class="str">&quot;example number 2, commands only&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># NOTE: p.addCommand(name, subcommands=@[], desc=name, required=true)</span></div></div><div class="line"><div class="line-content"><span class="ide">p</span><span class="op">.</span><span class="ide">addCommand</span>(<span class="str">&quot;add&quot;</span>, <span class="op">@</span>[<span class="ide">newCommand</span>(<span class="str">&quot;task&quot;</span>, <span class="op">@</span>[], <span class="str">&quot;adds a task&quot;</span>), <span class="ide">newCommand</span>(<span class="str">&quot;project&quot;</span>, <span class="op">@</span>[], <span class="str">&quot;adds a project&quot;</span>)], <span class="str">&quot;&quot;</span>)</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">addCommand</span>(<span class="str">&quot;remove&quot;</span>, <span class="op">@</span>[<span class="ide">newCommand</span>(<span class="str">&quot;task&quot;</span>, <span class="op">@</span>[], <span class="str">&quot;removes a task&quot;</span>), <span class="ide">newCommand</span>(<span class="str">&quot;project&quot;</span>, <span class="op">@</span>[], <span class="str">&quot;removes a project&quot;</span>)], <span class="str">&quot;&quot;</span>)</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">addCommand</span>(<span class="str">&quot;list&quot;</span>, <span class="op">@</span>[<span class="ide">newCommand</span>(<span class="str">&quot;all&quot;</span>, <span class="op">@</span>[], <span class="str">&quot;lists everything&quot;</span>, <span class="ide">required</span><span class="op">=</span><span class="ide">false</span>)], <span class="str">&quot;lists almost everything&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">args</span> <span class="op">=</span> <span class="ide">p</span><span class="op">.</span><span class="ide">parse</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">if</span> <span class="ide">args</span><span class="op">..</span><span class="ide">add</span><span class="op">.</span><span class="ide">registered</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> <span class="ide">args</span><span class="op">..</span><span class="ide">task</span><span class="op">.</span><span class="ide">registered</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;Adding task&quot;</span>, <span class="ide">args</span><span class="op">..</span><span class="ide">add</span><span class="op">..</span><span class="ide">task</span><span class="op">.</span><span class="ide">getContent</span>()</div></div><div class="line"><div class="line-content">  <span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;Adding project&quot;</span>, <span class="ide">args</span><span class="op">..</span><span class="ide">add</span><span class="op">..</span><span class="ide">project</span><span class="op">.</span><span class="ide">getContent</span>()</div></div><div class="line"><div class="line-content"><span class="kwd">elif</span> <span class="ide">args</span><span class="op">..</span><span class="ide">remove</span><span class="op">.</span><span class="ide">registered</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> <span class="ide">args</span><span class="op">..</span><span class="ide">task</span><span class="op">.</span><span class="ide">registered</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;Removing task&quot;</span>, <span class="ide">args</span><span class="op">..</span><span class="ide">remove</span><span class="op">..</span><span class="ide">task</span><span class="op">.</span><span class="ide">getContent</span>()</div></div><div class="line"><div class="line-content">  <span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;Removing project&quot;</span>, <span class="ide">args</span><span class="op">..</span><span class="ide">remove</span><span class="op">..</span><span class="ide">project</span><span class="op">.</span><span class="ide">getContent</span>()</div></div><div class="line"><div class="line-content"><span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;Listing &quot;</span> <span class="op">&amp;</span> (<span class="kwd">if</span> <span class="ide">args</span><span class="op">..</span><span class="ide">list</span><span class="op">..</span><span class="ide">all</span><span class="op">.</span><span class="ide">registered</span>: <span class="str">&quot;&quot;</span> <span class="kwd">else</span>: <span class="str">&quot;almost &quot;</span>) <span class="op">&amp;</span> <span class="str">&quot;everything&quot;</span></div></div>  </code></pre>
-<pre>  <code class="language-sh">$ nim c examples/example2.nim
-$ ./example2 add project &quot;use python&quot;
-Adding project use python
-</code></pre>
-<h3>Example 3 (commands and flag):</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nclap</span><span class="op">/</span>[</div></div><div class="line"><div class="line-content">  <span class="ide">parser</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">cliargs</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">arguments</span></div></div><div class="line"><div class="line-content">]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">outputTo</span>(<span class="kwd">out</span>: <span class="ide">string</span>, <span class="ide">content</span>: <span class="ide">string</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> <span class="kwd">out</span> <span class="op">==</span> <span class="str">&quot;&quot;</span>: <span class="ide">echo</span> <span class="ide">content</span></div></div><div class="line"><div class="line-content">  <span class="kwd">else</span>: <span class="ide">writeFile</span>(<span class="kwd">out</span>, <span class="ide">content</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">p</span> <span class="op">=</span> <span class="ide">newParser</span>(<span class="str">&quot;example number 2, commands only&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">p</span><span class="op">.</span><span class="ide">addCommand</span>(<span class="str">&quot;add&quot;</span>, <span class="op">@</span>[<span class="ide">newCommand</span>(<span class="str">&quot;task&quot;</span>, <span class="op">@</span>[], <span class="str">&quot;adds a task&quot;</span>), <span class="ide">newCommand</span>(<span class="str">&quot;project&quot;</span>, <span class="op">@</span>[], <span class="str">&quot;adds a project&quot;</span>)], <span class="str">&quot;&quot;</span>)</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">addCommand</span>(<span class="str">&quot;remove&quot;</span>, <span class="op">@</span>[<span class="ide">newCommand</span>(<span class="str">&quot;task&quot;</span>, <span class="op">@</span>[<span class="ide">newFlag</span>(<span class="str">&quot;-n&quot;</span>, <span class="str">&quot;--no-log&quot;</span>, <span class="str">&quot;does not log the deletion&quot;</span>)], <span class="str">&quot;removes a task&quot;</span>), <span class="ide">newCommand</span>(<span class="str">&quot;project&quot;</span>, <span class="op">@</span>[], <span class="str">&quot;removes a project&quot;</span>)], <span class="str">&quot;&quot;</span>)</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">addCommand</span>(<span class="str">&quot;list&quot;</span>, <span class="op">@</span>[<span class="ide">newFlag</span>(<span class="str">&quot;-a&quot;</span>, <span class="str">&quot;--all&quot;</span>, <span class="str">&quot;show even hidden tasks/projects&quot;</span>)], <span class="str">&quot;listing tasks and projects&quot;</span>)</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">addFlag</span>(<span class="str">&quot;-o&quot;</span>, <span class="str">&quot;--output&quot;</span>, <span class="str">&quot;outputs the content to a file&quot;</span>, <span class="ide">true</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">args</span> <span class="op">=</span> <span class="ide">p</span><span class="op">.</span><span class="ide">parse</span>()</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="kwd">out</span> <span class="op">=</span> (<span class="kwd">if</span> <span class="ide">args</span>[<span class="str">&quot;-o&quot;</span>]<span class="op">.</span><span class="ide">registered</span>: <span class="ide">args</span>[<span class="str">&quot;-o&quot;</span>]<span class="op">.</span><span class="ide">getContent</span>(<span class="ide">error</span><span class="op">=</span><span class="ide">true</span>) <span class="kwd">else</span>: <span class="str">&quot;&quot;</span>)  <span class="com"># NOTE: we error if no value was found because the flag is supposed to be required</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">if</span> <span class="ide">args</span><span class="op">..</span><span class="ide">add</span><span class="op">.</span><span class="ide">registered</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> <span class="ide">args</span><span class="op">..</span><span class="ide">task</span><span class="op">.</span><span class="ide">registered</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">outputTo</span>(<span class="kwd">out</span>, <span class="str">&quot;Adding task&quot;</span> <span class="op">&amp;</span> <span class="ide">args</span><span class="op">..</span><span class="ide">add</span><span class="op">..</span><span class="ide">task</span><span class="op">.</span><span class="ide">getContent</span>())</div></div><div class="line"><div class="line-content">  <span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">outputTo</span>(<span class="kwd">out</span>, <span class="str">&quot;Adding project&quot;</span> <span class="op">&amp;</span> <span class="ide">args</span><span class="op">..</span><span class="ide">add</span><span class="op">..</span><span class="ide">project</span><span class="op">.</span><span class="ide">getContent</span>())</div></div><div class="line"><div class="line-content"><span class="kwd">elif</span> <span class="ide">args</span><span class="op">..</span><span class="ide">remove</span><span class="op">.</span><span class="ide">registered</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> <span class="kwd">not</span> <span class="ide">args</span><span class="op">..</span><span class="ide">task</span>[<span class="str">&quot;-n&quot;</span>]:</div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> <span class="ide">args</span>[<span class="str">&quot;task&quot;</span>]<span class="op">.</span><span class="ide">registered</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">outputTo</span>(<span class="kwd">out</span>, <span class="str">&quot;Removing task&quot;</span> <span class="op">&amp;</span> <span class="ide">args</span><span class="op">..</span><span class="ide">remove</span><span class="op">..</span><span class="ide">task</span><span class="op">.</span><span class="ide">getContent</span>())</div></div><div class="line"><div class="line-content">    <span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">outputTo</span>(<span class="kwd">out</span>, <span class="str">&quot;Removing project&quot;</span> <span class="op">&amp;</span> <span class="ide">args</span><span class="op">..</span><span class="ide">remove</span><span class="op">..</span><span class="ide">project</span><span class="op">.</span><span class="ide">getContent</span>())</div></div><div class="line"><div class="line-content"><span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">outputTo</span>(<span class="kwd">out</span>, <span class="str">&quot;Listing &quot;</span> <span class="op">&amp;</span> (<span class="ide">args</span><span class="op">..</span><span class="ide">list</span>[<span class="str">&quot;-a&quot;</span>] <span class="op">??</span> <span class="str">&quot;almost&quot;</span>) <span class="op">&amp;</span> <span class="str">&quot; everything&quot;</span>)</div></div>  </code></pre>
-<pre>  <code class="language-sh">$ nim c examples/example3.nim
-$ ./example3 remove --no-log task &quot;use python&quot;
-Removing project use python
-</code></pre>
+<h2 id="readme-examples">Examples</h2>
+<p>Here is a basic examples, for more examples please see <a href="https://github.com/AinTEAsports/nclap/tree/main/examples">examples</a></p>
+<pre><code><span class="hljs-keyword">import</span>
+  std/options,
+  nclap
+
+<span class="hljs-keyword">var</span> p = newParser(<span class="hljs-string">"simple todo list app"</span>)
+
+initParser(p):
+  <span class="hljs-type">Flag</span>(<span class="hljs-string">"-l"</span>, <span class="hljs-string">"--log-file"</span>, <span class="hljs-string">"file to log the adds/removes in"</span>, holds_value=<span class="hljs-literal">true</span>, default=some(<span class="hljs-string">"/dev/null"</span>))
+
+  <span class="hljs-type">Command</span>(<span class="hljs-string">"add"</span>, <span class="hljs-string">"adds a task"</span>):
+    <span class="hljs-type">Flag</span>(<span class="hljs-string">"-a"</span>, <span class="hljs-string">"--alias"</span>, <span class="hljs-string">"alias of the task"</span>, holds_value=<span class="hljs-literal">true</span>)
+    <span class="hljs-type">UnnamedArgument</span>(<span class="hljs-string">"name"</span>, <span class="hljs-string">"name of the task to add"</span>)
+
+  <span class="hljs-type">Command</span>(<span class="hljs-string">"remove"</span>, <span class="hljs-string">"removes a task"</span>):
+    <span class="hljs-type">Flag</span>(<span class="hljs-string">"-n"</span>, <span class="hljs-string">"--no-resolve-alias"</span>, <span class="hljs-string">"do not resolve the alias"</span>)
+    <span class="hljs-type">UnnamedArgument</span>(<span class="hljs-string">"name"</span>, <span class="hljs-string">"name of the task to remove"</span>)
+
+  <span class="hljs-type">Command</span>(<span class="hljs-string">"list"</span>, <span class="hljs-string">"lists tasks"</span>):
+    <span class="hljs-type">Command</span>(<span class="hljs-string">"all"</span>, <span class="hljs-string">"lists all tasks, even the hidden ones"</span>)
+
+<span class="hljs-keyword">let</span> args = p.parse()
+
+echo <span class="hljs-string">"Logfile: "</span> &amp; !args.log_file
+
+commandMatch:
+<span class="hljs-keyword">of</span> args@add:
+  echo <span class="hljs-string">"Adding task "</span> &amp; !(args@add).name
+
+  <span class="hljs-keyword">if</span> ?(args@add).alias:
+    echo <span class="hljs-string">"It has the associated alias "</span> &amp; !(args@add).alias
+
+<span class="hljs-keyword">of</span> args@remove:
+  echo <span class="hljs-string">"Removing task"</span> &amp; !(args@remove).name
+
+  <span class="hljs-keyword">if</span> ?(args@add).no_resolve_alias:
+    echo <span class="hljs-string">"Not resolving any alias it could have"</span>
+
+<span class="hljs-keyword">of</span> args@list@all:
+  echo <span class="hljs-string">"Listing all commands, even the hidden ones"</span>
+
+<span class="hljs-keyword">of</span> args@list:
+  echo <span class="hljs-string">"Listing all commands that are not hidden"</span></code></pre>
 <hr />
-<h2>Tips</h2>
-<h4>Customizing the help message</h4>
+<h2 id="readme-tips">Tips</h2>
+<h3 id="readme-customizing-the-help-message">Customizing the help message</h3>
 <p>You can customize the parser help message:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">settings</span>: <span class="ide">HelpSettings</span> <span class="op">=</span> (</div></div><div class="line"><div class="line-content">    <span class="ide">tabstring</span>: <span class="str">&quot;│   &quot;</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">prefix_pretab</span>: <span class="str">&quot;-&gt; &quot;</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">prefix_posttab</span>: <span class="str">&quot;├─ &quot;</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">prefix_posttab_last</span>: <span class="str">&quot;└─ &quot;</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">surround_left_required</span>: <span class="str">&quot;{&quot;</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">surround_right_required</span>: <span class="str">&quot;}&quot;</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">surround_left_optional</span>: <span class="str">&quot;{&quot;</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">surround_right_optional</span>: <span class="str">&quot;}&quot;</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">separator</span>: <span class="str">&quot;, &quot;</span>,</div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">p</span> <span class="op">=</span> <span class="ide">newParser</span>(<span class="str">&quot;customizing help message&quot;</span>, <span class="ide">settings</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">p</span><span class="op">.</span><span class="ide">addCommand</span>(<span class="str">&quot;add&quot;</span>, <span class="op">@</span>[<span class="ide">newCommand</span>(<span class="str">&quot;task&quot;</span>, <span class="op">@</span>[], <span class="str">&quot;adds a task&quot;</span>), <span class="ide">newCommand</span>(<span class="str">&quot;project&quot;</span>, <span class="op">@</span>[], <span class="str">&quot;adds a project&quot;</span>)], <span class="str">&quot;&quot;</span>)</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">addCommand</span>(<span class="str">&quot;remove&quot;</span>, <span class="op">@</span>[<span class="ide">newCommand</span>(<span class="str">&quot;task&quot;</span>, <span class="op">@</span>[<span class="ide">newFlag</span>(<span class="str">&quot;-n&quot;</span>, <span class="str">&quot;--no-log&quot;</span>, <span class="str">&quot;does not log the deletion&quot;</span>)], <span class="str">&quot;removes a task&quot;</span>), <span class="ide">newCommand</span>(<span class="str">&quot;project&quot;</span>, <span class="op">@</span>[], <span class="str">&quot;removes a project&quot;</span>)], <span class="str">&quot;&quot;</span>)</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">addCommand</span>(<span class="str">&quot;list&quot;</span>, <span class="op">@</span>[<span class="ide">newFlag</span>(<span class="str">&quot;-a&quot;</span>, <span class="str">&quot;--all&quot;</span>, <span class="str">&quot;show even hidden tasks/projects&quot;</span>)], <span class="str">&quot;listing tasks and projects&quot;</span>)</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">addFlag</span>(<span class="str">&quot;-o&quot;</span>, <span class="str">&quot;--output&quot;</span>, <span class="str">&quot;outputs the content to a file&quot;</span>, <span class="ide">true</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">args</span> <span class="op">=</span> <span class="ide">p</span><span class="op">.</span><span class="ide">parse</span>()</div></div>  </code></pre>
-<pre>  <code class="language-sh">$ ./program
-customizing help message
+<pre><code><span class="hljs-keyword">let</span> settings: <span class="hljs-type">HelpSettings</span> = (
+    tabstring: <span class="hljs-string">"│   "</span>,
+    prefix_pretab: <span class="hljs-string">"-&gt; "</span>,
+    prefix_posttab: <span class="hljs-string">"├─ "</span>,
+    prefix_posttab_last: <span class="hljs-string">"└─ "</span>,
+    surround_left_required: <span class="hljs-string">"{"</span>,
+    surround_right_required: <span class="hljs-string">"}"</span>,
+    surround_left_optional: <span class="hljs-string">"{"</span>,
+    surround_right_optional: <span class="hljs-string">"}"</span>,
+    separator: <span class="hljs-string">", "</span>,
+)
+<span class="hljs-keyword">var</span> p = newParser(<span class="hljs-string">"customizing help message"</span>, settings)
+
+p.addCommand(<span class="hljs-string">"add"</span>, @[newCommand(<span class="hljs-string">"task"</span>, @[], <span class="hljs-string">"adds a task"</span>), newCommand(<span class="hljs-string">"project"</span>, @[], <span class="hljs-string">"adds a project"</span>)], <span class="hljs-string">""</span>)
+  .addCommand(<span class="hljs-string">"remove"</span>, @[newCommand(<span class="hljs-string">"task"</span>, @[newFlag(<span class="hljs-string">"-n"</span>, <span class="hljs-string">"--no-log"</span>, <span class="hljs-string">"does not log the deletion"</span>)], <span class="hljs-string">"removes a task"</span>), newCommand(<span class="hljs-string">"project"</span>, @[], <span class="hljs-string">"removes a project"</span>)], <span class="hljs-string">""</span>)
+  .addCommand(<span class="hljs-string">"list"</span>, @[newFlag(<span class="hljs-string">"-a"</span>, <span class="hljs-string">"--all"</span>, <span class="hljs-string">"show even hidden tasks/projects"</span>)], <span class="hljs-string">"listing tasks and projects"</span>)
+  .addFlag(<span class="hljs-string">"-o"</span>, <span class="hljs-string">"--output"</span>, <span class="hljs-string">"outputs the content to a file"</span>, <span class="hljs-literal">true</span>)
+
+<span class="hljs-keyword">let</span> args = p.parse()</code></pre>
+<pre><code>$ ./program
+customizing <span class="hljs-built_in">help</span> message
 -&gt; ├─ {add}
 -&gt; │   ├─ {task}                adds a task
 -&gt; │   └─ {project}             adds a project
 -&gt; ├─ {remove}
 -&gt; │   ├─ {task}                removes a task
--&gt; │   │   └─ {-n, --no-log}            does not log the deletion
+-&gt; │   │   └─ {-n, <span class="hljs-attr">--no-log</span>}            does not <span class="hljs-built_in">log</span> the deletion
 -&gt; │   └─ {project}             removes a project
 -&gt; ├─ {list}            listing tasks and projects
--&gt; │   └─ {-a, --all}           show even hidden tasks/projects
--&gt; └─ {-o, --output}            outputs the content to a file
-</code></pre>
+-&gt; │   └─ {-a, <span class="hljs-attr">--all</span>}           show even hidden tasks/projects
+-&gt; └─ {-o, <span class="hljs-attr">--output</span>}            outputs the content to a file</code></pre>
 <p>It might not be the most beautiful help message, but at least it covers every option that are availible
 for the moment.<br />
 Feel free to tinker with these to find the perfect combination</p>
-<h4>Compact short flags</h4>
+<br />
+<br /><h3 id="readme-compact-short-flags">Compact short flags</h3>
 <p>You can use the <code>enforce_shortflag=true</code> in <code>newParser</code> to enforce flags short version to be at most 1 character long
 (for example <code>-a</code>, <code>-o</code>, but not <code>-type</code>)</p>
 <p>This will enable compacting short flags when parsing.
@@ -147,89 +266,39 @@ For example, <code>./program -abc</code> will be expanded as <code>./program -a 
 <p>By default this option is off, letting you have short flags as long as you want
 (not too long though, for example <code>-outputtoacertainfileaftercallingandthisflagisbecomingabittoolong</code> is a tiny bit too long)
 but will not enable compacting short flags (for example <code>./program -abc</code> will stay <code>./program -abc</code>)</p>
+<br />
+<br /><h3 id="readme-use-the-parser-outside-of-the-cli">Use the parser outside of the CLI</h3>
+<p>This parser's <code>.parse</code> functin can also take in a <code>seq[string]</code> to parse anything you throw at it, for example in the previous example we could have done</p>
+<pre><code><span class="hljs-keyword">let</span> args = parser.parse(@[<span class="hljs-string">"add"</span>, <span class="hljs-string">"--alias=an_alias"</span>, <span class="hljs-string">"task_name"</span>])</code></pre>
 <hr />
-<h2>TODO:</h2>
-<p>Functionalities to be implemented in the future:
-- [ ] Macro to set subcommands and params such as:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">p</span> <span class="op">=</span> <span class="ide">createParser</span>(<span class="str">&quot;small todo app&quot;</span>):</div></div><div class="line"><div class="line-content">  <span class="ide">flag</span>(<span class="str">&quot;-v&quot;</span>, <span class="str">&quot;--verbose&quot;</span>, <span class="ide">desc</span><span class="op">=</span><span class="str">&quot;shows debug information&quot;</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">flag</span>(<span class="str">&quot;-n&quot;</span>, <span class="str">&quot;--no-log&quot;</span>, <span class="ide">desc</span><span class="op">=</span><span class="str">&quot;does not show log&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">command</span>(<span class="str">&quot;add&quot;</span>):</div></div><div class="line"><div class="line-content">    <span class="ide">command</span>(<span class="str">&quot;project&quot;</span>, <span class="ide">desc</span><span class="op">=</span><span class="str">&quot;adds project&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">command</span>(<span class="str">&quot;task&quot;</span>, <span class="ide">desc</span><span class="op">=</span><span class="str">&quot;adds task&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">flag</span>(<span class="str">&quot;-u&quot;</span>, <span class="str">&quot;--update&quot;</span>, <span class="ide">desc</span><span class="op">=</span><span class="str">&quot;update the content/name if the task/project already existed&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">command</span>(<span class="str">&quot;remove&quot;</span>):</div></div><div class="line"><div class="line-content">    <span class="ide">command</span>(<span class="str">&quot;project&quot;</span>, <span class="ide">desc</span><span class="op">=</span><span class="str">&quot;removes project&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">command</span>(<span class="str">&quot;task&quot;</span>, <span class="ide">desc</span><span class="op">=</span><span class="str">&quot;removes task&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">flag</span>(<span class="str">&quot;-f&quot;</span>, <span class="str">&quot;--force&quot;</span>, <span class="ide">desc</span><span class="op">=</span><span class="str">&quot;does not show error if task/project did not existed&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">command</span>(<span class="str">&quot;list&quot;</span>):</div></div><div class="line"><div class="line-content">    <span class="ide">command</span>(<span class="str">&quot;all&quot;</span>)</div></div>  </code></pre>
+<h2 id="readme-operators">Operators</h2>
+<p>There are operators used in the code, here are their use and equivalent</p>
+<h4 id="readme-operators-and">Operators and</h4>
+<ul>
+<li><code>args.arg</code> &lt;=&gt; <code>args["-arg"]</code> or <code>args["--arg"]</code> depending on what exists, I will use <code>args["--arg"]</code> from now on for simplification purposes</li>
+<li><code>args@arg</code> &lt;=&gt; <code>args["arg"]</code>, gets the <code>CLIArg</code> associated with the subcommand <code>arg</code></li>
+<li><code>?args.arg</code> &lt;=&gt; <code>args["--arg"].registered</code>, returns <code>true</code> if the argument was given and <code>false</code> otherwise</li>
+<li><code>args.arg ?? some_value</code>, same as previous, but returns the content of the argument if it was registered, otherwise returns <code>some_value</code></li>
+<li><code>!args.arg</code> &lt;=&gt; <code>args["--arg"].getContent(error=true)</code>, returns the value held inside the argument, and errors if none was given</li>
+<li><code>args.arg !! some_value</code>, same as previous, but if no value was held, returns <code>some_value</code></li>
+</ul>
 <hr />
-<h2>Bugs and fixes:</h2>
+<h2 id="readme-bugs-and-fixes">Bugs and fixes:</h2>
 <p>If you encounter any bug, issue or suggestion about anything, please open an issue or a PR</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/AinTEAsports/nclap">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

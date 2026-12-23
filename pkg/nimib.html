@@ -1,101 +1,418 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>nimib · Nim Package Directory</title>
+  <meta name="description" content="nimib 🐳 - nim 👑 driven ⛵ publishing ✍">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/nimib.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="nimib · Nim Package Directory">
+  <meta property="og:description" content="nimib 🐳 - nim 👑 driven ⛵ publishing ✍">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/nimib.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nimib.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="nimib · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="nimib · Nim Package Directory">
+  <meta name="twitter:description" content="nimib 🐳 - nim 👑 driven ⛵ publishing ✍">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nimib.jpg">
+  <meta name="twitter:image:alt" content="nimib · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">nimib</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">notebook</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">html</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">markdown</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">publish</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">nimib 🐳 - nim 👑 driven ⛵ publishing ✍</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install nimib" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nimib"
+           data-pagefind-sort="catalog:1704" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">nimib</h1>
+      <span class="version">0.4.3</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>nimib 🐳 - nim 👑 driven ⛵ publishing ✍</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=notebook">notebook</a>
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=html">html</a>
+      
+        <a class="tag" href="/?tag=markdown">markdown</a>
+      
+        <a class="tag" href="/?tag=publish">publish</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>nimib 🐳 - nim 👑 driven ⛵ publishing ✍</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use nimib">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install nimib">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/pietroppeter/nimib">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Pietro Peterlongo &amp; Hugo Granström</dd>
+          <dt>Owner</dt> <dd>pietroppeter</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-11-10</dd>
+          <dt>Stars</dt> <dd>207</dd>
+          
+          <dt>Forks</dt> <dd>9</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.4.3">v0.4.3</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/pietroppeter/nimib/blob/HEAD/nimib.nimble">nimib.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (5)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.4.0</a></li>
+            
+              <li><a href="/pkg/fusion.html">fusion &gt;= 1.2</a></li>
+            
+              <li><a href="/pkg/markdown.html">markdown &gt;= 0.8.1</a></li>
+            
+              <li><a href="/pkg/parsetoml.html">parsetoml &gt;= 0.7.0</a></li>
+            
+              <li><a href="/pkg/jsony.html">jsony &gt;= 1.1.5</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (5)</summary>
+          <ul><li><a href="/pkg/nimipdf.html">nimipdf</a></li><li><a href="/pkg/nimitheme.html">nimitheme</a></li><li><a href="/pkg/norm.html">norm</a></li><li><a href="/pkg/nimibook.html">nimibook</a></li><li><a href="/pkg/nimiSlides.html">nimiSlides</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>28</span></a>
+        
+        <a href="https://github.com/pietroppeter/nimib/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/pietroppeter/nimib/stargazers">207</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/pietroppeter/nimib/forks">9</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/pietroppeter/nimib/issues">60</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/pietroppeter/nimib/pulls">5</a></dd></div>
+  </dl>
+  <p>Repository created 2020-11-25. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 71</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 60 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 71. Values below.">
+        
+          <rect x="1" y="87" width="8" height="13"><title>2020: 9</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2021: 71</title></rect>
+        
+          <rect x="21" y="46" width="8" height="54"><title>2022: 38</title></rect>
+        
+          <rect x="31" y="32" width="8" height="68"><title>2023: 48</title></rect>
+        
+          <rect x="41" y="72" width="8" height="28"><title>2024: 20</title></rect>
+        
+          <rect x="51" y="82" width="8" height="18"><title>2025: 13</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2020</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2020</dt><dd>9</dd><dt>2021</dt><dd>71</dd><dt>2022</dt><dd>38</dd><dt>2023</dt><dd>48</dd><dt>2024</dt><dd>20</dd><dt>2025</dt><dd>13</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.4.3">v0.4.3</a><time datetime="2026-10-27">2026-10-27</time></td>
+          <td>2026-10-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.4.2">v0.4.2</a><time datetime="2026-10-07">2026-10-07</time></td>
+          <td>2026-10-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.4.1">v0.4.1</a><time datetime="2026-06-18">2026-06-18</time></td>
+          <td>2026-06-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.4.0">v0.4.0</a><time datetime="2026-05-29">2026-05-29</time></td>
+          <td>2026-05-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.3.12">v0.3.12</a><time datetime="2024-07-10">2024-07-10</time></td>
+          <td>2024-07-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.3.11">v0.3.11</a><time datetime="2024-03-23">2024-03-23</time></td>
+          <td>2024-03-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.3.10">v0.3.10</a><time datetime="2024-01-27">2024-01-27</time></td>
+          <td>2024-01-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.3.9">v0.3.9</a><time datetime="2023-03-27">2023-03-27</time></td>
+          <td>2023-03-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.3.8">v0.3.8</a><time datetime="2023-02-25">2023-02-25</time></td>
+          <td>2023-02-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.3.7">v0.3.7</a><time datetime="2023-02-23">2023-02-23</time></td>
+          <td>2023-02-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.3.6">v0.3.6</a><time datetime="2023-02-09">2023-02-09</time></td>
+          <td>2023-02-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.3.5">v0.3.5</a><time datetime="2023-01-28">2023-01-28</time></td>
+          <td>2023-01-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.3.4">v0.3.4</a><time datetime="2022-11-29">2022-11-29</time></td>
+          <td>2022-11-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.3.3">v0.3.3</a><time datetime="2022-11-13">2022-11-13</time></td>
+          <td>2022-11-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.3.2">v0.3.2</a><time datetime="2022-10-21">2022-10-21</time></td>
+          <td>2022-10-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.3.1">v0.3.1</a><time datetime="2022-09-12">2022-09-12</time></td>
+          <td>2022-09-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.3.0">v0.3.0</a><time datetime="2022-07-11">2022-07-11</time></td>
+          <td>2022-07-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.2.4">v0.2.4</a><time datetime="2021-11-27">2021-11-27</time></td>
+          <td>2021-11-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.2.3">v0.2.3</a><time datetime="2021-11-10">2021-11-10</time></td>
+          <td>2021-11-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.2.2">v0.2.2</a><time datetime="2021-11-09">2021-11-09</time></td>
+          <td>2021-11-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.2.1">v0.2.1</a><time datetime="2021-11-07">2021-11-07</time></td>
+          <td>2021-11-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.2.0">v0.2.0</a><time datetime="2021-11-06">2021-11-06</time></td>
+          <td>2021-11-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.1.6">v0.1.6</a><time datetime="2021-06-24">2021-06-24</time></td>
+          <td>2021-06-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.1.5">v0.1.5</a><time datetime="2021-06-22">2021-06-22</time></td>
+          <td>2021-06-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.1.4">v0.1.4</a><time datetime="2021-06-10">2021-06-10</time></td>
+          <td>2021-06-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.1.3">v0.1.3</a><time datetime="2021-06-03">2021-06-03</time></td>
+          <td>2021-06-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.1.2">v0.1.2</a><time datetime="2021-05-15">2021-05-15</time></td>
+          <td>2021-05-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pietroppeter/nimib/releases/tag/v0.1.1">v0.1.1</a><time datetime="2021-05-14">2021-05-14</time></td>
+          <td>2021-05-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/pietroppeter/nimib/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-nimib----nim--driven--publishing-">nimib 🐳 - nim 👑 driven ⛵ publishing ✍</h1>
 <p>Nimib provides an API to convert your Nim code and its outputs to html documents.</p>
 <p>The type of html output that is obtained by default is similar to html notebooks produced by tools
 like <a href="https://nbviewer.jupyter.org/url/norvig.com/ipython/Advent%20of%20Code.ipynb">Jupyter</a>
@@ -124,37 +441,71 @@ directly from standard nim files. It currently does not provide any type of inte
 <p>This document is generated though nimib both as an index.html file and as a README.md,
 you should be reading one of the two, for the other:</p>
 <ul>
-<li>  <a href="https://github.com/pietroppeter/nimib">README.md</a></li>
-<li>  <a href="https://pietroppeter.github.io/nimib">index.html</a></li>
+<li><a href="https://github.com/pietroppeter/nimib">README.md</a></li>
+<li><a href="https://pietroppeter.github.io/nimib">index.html</a></li>
 </ul>
 <p>Nimib was presented at <a href="https://nim-lang.org/nimconf2022/">NimConf2022</a>, see the <a href="https://github.com/pietroppeter/nimconf22-nimib/">slides</a> and click thumbnail to see video.
-<a href="https://www.youtube.com/watch?v=hZ7wX1kgnuc">  <img src="https://github.com/pietroppeter/nimib/raw/d4399747aa4c4435d27e0038046ad0311a92f21d/assets/nimib-nimconf-thumbnail.png" style="max-width: 100%;" alt="nimib nimconf2022 thumbnail" /></a></p>
-<p>Nimib was also presented in <a href="https://conf.nim-lang.org">NimConf2021</a>,
+<a href="https://www.youtube.com/watch?v=hZ7wX1kgnuc"><img src="https://github.com/pietroppeter/nimib/raw/d4399747aa4c4435d27e0038046ad0311a92f21d/assets/nimib-nimconf-thumbnail.png" alt="nimib nimconf2022 thumbnail" loading="lazy" /></a></p>
+<p>Nimib was also presented in <a href="https://conf.nim-lang.org/2021/">NimConf2021</a>,
 see <a href="https://www.youtube.com/watch?v=sWA58Wtk6L8">video</a>
-and <a href="https://github.com/pietroppeter/nimconf2021">slides</a>.</p>
+and <a href="https://github.com/pietroppeter/nimconf2021">slides</a>;
+and at <a href="https://conf.nim-lang.org/2024/">NimConf2024</a>, see <a href="https://www.youtube.com/watch?v=yUb6Vjl2ovw&amp;list=PLxLdEZg8DRwSkT93RIO-CoY-MxHOjYzs2&amp;index=9">video</a>
+and <a href="https://github.com/nimib-land/nimconf24">slides</a>.</p>
 <p>The VS Codium / Code extension
 <a href="https://marketplace.visualstudio.com/items?itemName=hugogranstrom.nimiboost">nimiboost</a> (<a href="https://open-vsx.org/extension/hugogranstrom/nimiboost">Open VSX</a>)
 provides syntax highlighting of embedded languages in nimib documents (eg. markdown, python, html) and a preview window of nimib documents inside the editor.</p>
-<h2>👋 🌍 Example Usage</h2>
+<p>👷‍♀️ Nimib ecosystem is being (veeery slooooowly) migrated to <a href="https://github.com/nimib-land">NimibLand</a> org. 🏗️ 🐢</p>
+<h2 id="readme---example-usage">👋 🌍 Example Usage</h2>
 <p>First have a look at the following html document: <a href="https://pietroppeter.github.io/nimib/hello.html">hello.html</a></p>
 <p>This was produced with <code>nim r docsrc/hello</code>, where <a href="https://github.com/pietroppeter/nimib/blob/main/docsrc/hello.nim">docsrc/hello.nim</a> is:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">strformat</span>, <span class="ide">strutils</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nimib</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">nbInit</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">nbText</span>: """
+<pre><code><span class="hljs-keyword">import</span> strformat, strutils
+<span class="hljs-keyword">import</span> nimib
+
+nbInit
+
+nbText: <span class="hljs-string">"""
 ## Secret talk with a computer
 Let me show you how to talk with the computer like a [real hacker](https://mango.pdf.zone/)
 and incidentally you might learn the basics of [nimib](https://github.com/pietroppeter/nimib).
 ### A secret message
 Inside this document is hidden a secret message. I will ask the computer to spit it out:
-"""</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">secret</span> <span class="op">=</span> [<span class="num">104</span>, <span class="num">101</span>, <span class="num">108</span>, <span class="num">108</span>, <span class="num">111</span>, <span class="num">44</span>, <span class="num">32</span>, <span class="num">119</span>, <span class="num">111</span>, <span class="num">114</span>, <span class="num">108</span>, <span class="num">100</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">nbCode</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">secret</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">nbText</span>: fmt"""
+"""</span>
+
+<span class="hljs-keyword">let</span> secret = [<span class="hljs-number">104</span>, <span class="hljs-number">101</span>, <span class="hljs-number">108</span>, <span class="hljs-number">108</span>, <span class="hljs-number">111</span>, <span class="hljs-number">44</span>, <span class="hljs-number">32</span>, <span class="hljs-number">119</span>, <span class="hljs-number">111</span>, <span class="hljs-number">114</span>, <span class="hljs-number">108</span>, <span class="hljs-number">100</span>]
+
+nbCode:
+  echo secret
+
+nbText: <span class="hljs-string">fmt"""
 what does this integer sequence mean?
-Am I supposed to [recognize it](https://oeis.org/search?q={secret.join("%2C+")}&language=english&go=Search)?
+Am I supposed to [recognize it](https://oeis.org/search?q={secret.join("</span>%<span class="hljs-number">2</span>C+<span class="hljs-string">")}&amp;language=english&amp;go=Search)?
 
 ### A cryptoanalytic weapon
 Luckily I happen to have a [nim](https://nim-lang.org/) implementation of
-a recently declassified top-secret cryptoanalytic weapon:"""</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">nbCode</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">func</span> <span class="ide">decode</span>(<span class="ide">secret</span>: <span class="ide">openArray</span>[<span class="ide">int</span>]): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="com">## classified by NSA as &lt;strong&gt;TOP SECRET&lt;/strong&gt;</span></div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> <span class="ide">c</span> <span class="kwd">in</span> <span class="ide">secret</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">result</span><span class="op">.</span><span class="ide">add</span> <span class="ide">char</span>(<span class="ide">c</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">nbText</span>: """
+a recently declassified top-secret cryptoanalytic weapon:"</span><span class="hljs-string">""</span>
+
+nbCode:
+  <span class="hljs-keyword">func</span> decode(secret: openArray[<span class="hljs-type">int</span>]): <span class="hljs-type">string</span> =
+    <span class="hljs-comment">## classified by NSA as &lt;strong&gt;TOP SECRET&lt;/strong&gt;</span>
+    <span class="hljs-keyword">for</span> c <span class="hljs-keyword">in</span> secret:
+      <span class="hljs-built_in">result</span>.add <span class="hljs-type">char</span>(c)
+
+nbText: <span class="hljs-string">"""
   ### The great revelation
   Now I can just apply it to my secret message and
-  finally decrypt what the computer wants to tell me:"""</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">nbCode</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">msg</span> <span class="op">=</span> <span class="ide">decode</span> <span class="ide">secret</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">msg</span>  <span class="com"># what will it say?</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">nbText</span>:</div></div><div class="line"><div class="line-content">  fmt"_Hey_, there must be a bug somewhere, the message (`{msg}`) is not even addressed to me!"</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">nbSave</span></div></div>  </code></pre>
-<h3>Other examples of usage</h3>
+  finally decrypt what the computer wants to tell me:"""</span>
+
+nbCode:
+  <span class="hljs-keyword">let</span> msg = decode secret
+  echo msg  <span class="hljs-comment"># what will it say?</span>
+
+nbText:
+  <span class="hljs-string">fmt"_Hey_, there must be a bug somewhere, the message (`{msg}`) is not even addressed to me!"</span>
+
+nbSave
+
+</code></pre>
+<h3 id="readme-other-examples-of-usage">Other examples of usage</h3>
 <p>in this repo:</p>
 <ul>
 <li><a href="https://pietroppeter.github.io/nimib/index.html">index</a>: generate an HTML and a README.md at the same time (you are reading one of the two).</li>
@@ -173,11 +524,11 @@ a recently declassified top-secret cryptoanalytic weapon:"""</div></div><div cla
 <li><a href="https://github.com/pietroppeter/nblog">nblog</a>: a blog about nimib and its ecosystem</li>
 <li><a href="https://github.com/pietroppeter/nimibook">nimibook</a>: a port of mdbook to nim(ib)</li>
 <li><a href="https://scinim.github.io/getting-started/">SciNim Getting Started</a>: tutorials for nim in scientific computing</li>
-<li><a href="https://norm.nim.town">Norm documentation</a>: documentation of a Nim ORM library.</li>
-<li><a href="https://github.com/HugoGranstrom/nimib-reveal">NimiSlides</a>: a <a href="https://revealjs.com">reveal.js</a> theme for nimib.</li>
+<li><a href="https://norm.nim.town/">Norm documentation</a>: documentation of a Nim ORM library.</li>
+<li><a href="https://github.com/HugoGranstrom/nimib-reveal">NimiSlides</a>: a <a href="https://revealjs.com/">reveal.js</a> theme for nimib.</li>
 </ul>
 <p>you are welcome to add here what you have built with nimib!</p>
-<h2>🛠 Features</h2>
+<h2 id="readme--features">🛠 Features</h2>
 <blockquote>
 <p>“I try all things, I achieve what I can.” ― Herman Melville, Moby-Dick or, the Whale</p>
 </blockquote>
@@ -194,15 +545,15 @@ In particular it creates and injects into scope a <code>nb</code> object used by
 and you can pick a different styling (<code>atom-one-light</code> is default for light mode, <code>androidstudio</code> is default for dark mode).</li>
 <li>(optional) latex rendering through <a href="https://katex.org/">katex</a> (see below)</li>
 <li>a header with navigation to a home page, a minimal title and an automatic detection of github repo (with link)</li>
-<li>a footer with a &quot;made with nimib&quot; line and a <code>Show source</code> button that shows the full source to create the document.</li>
+<li>a footer with a "made with nimib" line and a <code>Show source</code> button that shows the full source to create the document.</li>
 <li>(optional) possibility to create a markdown version of the same document (see this document for an example: <a href="https://github.com/pietroppeter/nimib/blob/main/docsrc/index.nim">docsrc/index.nim</a>)</li>
 </ul>
 <p>Customization over the default is mostly achieved through nim-mustache or changing
 <code>NbDoc</code> and <code>NbBlock</code> elements (see below api).
 Currently most of the documentation on customization is given by the examples.</p>
-<h3>other blocks</h3>
+<h3 id="readme-other-blocks">other blocks</h3>
 <p>You can find a complete description of the code blocks along with examples in <a href="https://pietroppeter.github.io/nimib/allblocks.html">allblocks</a>.</p>
-<h3>creating custom blocks</h3>
+<h3 id="readme-creating-custom-blocks">creating custom blocks</h3>
 <ul>
 <li><code>newNbCodeBlock(cmd: string, body, blockImpl: untyped)</code>: template that can be used to create custom
 code block that will need both a <code>body</code> and an implementation which might make use of <code>body</code>.
@@ -217,20 +568,20 @@ Example blocks created with <code>newNbSlimBlock</code> are <code>nbText</code>,
 <li>a <code>newId</code> proc is available for <code>nb: NbDoc</code> object and provides an incremental integer.
 It can be used in some custom blocks (it is used in <code>nbJsFromCode</code> described below).</li>
 </ul>
-<h3>interactivity using nim js backend</h3>
+<h3 id="readme-interactivity-using-nim-js-backend">interactivity using nim js backend</h3>
 <p>Nimib can incorporate javascript code generated from nim code using template <code>nbJsFromCode</code>.
 It also provides a template <code>nbKaraxCode</code> to add code based on <a href="https://github.com/karaxnim/karax">karax</a>.</p>
 <p>See <a href="https://pietroppeter.github.io/nimib/interactivity.html">interactivity</a> for an explanation of the api
 and <a href="https://pietroppeter.github.io/nimib/counters.html">counter</a> for examples of how to create widgets using it.
 In <a href="https://pietroppeter.github.io/nimib/caesar.html">caesar</a> we have an example of a karax app
 that implements <a href="https://en.wikipedia.org/wiki/Caesar_cipher">Caesar cipher</a>.</p>
-<h3>highlighting</h3>
+<h3 id="readme-highlighting">highlighting</h3>
 <p>Code blocks produced by <code>nbCode</code> are statically highlighted, but code in markdown code blocks are dynamically highlighted using
 <a href="https://highlightjs.org/">highlightjs</a>. The dynamic highlighting can be disabled by running <code>nb.disableHighlightJs()</code>.
-The supported languages are the ones listed as &quot;common&quot; <a href="https://highlightjs.org/download/">here</a> plus Nim, Julia and Latex.</p>
+The supported languages are the ones listed as "common" <a href="https://highlightjs.org/download/">here</a> plus Nim, Julia and Latex.</p>
 <p>Highlight styling classes are the same of <a href="https://highlightjs.org/">highlightjs</a>
 and you can pick a different styling (<code>atom-one-light</code> is default for light mode, <code>androidstudio</code> is default for dark mode).</p>
-<h3>latex</h3>
+<h3 id="readme-latex">latex</h3>
 <p>See <a href="https://pietroppeter.github.io/nimib/numerical.html">numerical</a> for an example of latex usage.</p>
 <p>To add latex support:</p>
 <ul>
@@ -238,7 +589,7 @@ and you can pick a different styling (<code>atom-one-light</code> is default for
 <li>use delimiters <code>$</code> for inline-math or <code>$$</code> for display math inside nbText blocks.</li>
 </ul>
 <p>Latex is rendered with <a href="https://katex.org/">katex</a> through an autodetection during document loading.</p>
-<h3>config, command line options and interaction with filesystem</h3>
+<h3 id="readme-config-command-line-options-and-interaction-with-filesystem">config, command line options and interaction with filesystem</h3>
 <p>In the default situation a single nimib document
 that writes or reads from filesystem will behave as a normal nim file:
 the current directory is the directory from where you launch the executable.</p>
@@ -263,26 +614,30 @@ As <code>homeDir</code>, it can be set as absolute or relative (to config).</li>
 that allow to override the above value, skip the config file or other options.</p>
 <p>All the options available can be seen by running any nimib file with option <code>nbHelp</code>
 (execution will stop after <code>nbInit</code>).</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">osproc</span></div></div><div class="line"><div class="line-content"><span class="ide">withDir</span> <span class="ide">nb</span><span class="op">.</span><span class="ide">srcDir</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">execProcess</span>(<span class="str">&quot;nim r --verbosity:0 --hints:off --warnings:off hello --nbHelp&quot;</span>)</div></div>  </code></pre>
-<pre>  <code>Nimib options:
+<pre><code><span class="hljs-keyword">import</span> osproc
+withDir nb.doc.srcDir:
+  echo execProcess(<span class="hljs-string">"nim r --verbosity:0 --hints:off --warnings:off hello --nbHelp"</span>)</code></pre>
+<pre><code>Nimib options:
 
   --nbHelp,     --nimibHelp                 print this help
   --nbSkipCfg,  --nimibSkipCfg              skip nimib config file
-  --nbCfgName,  --nimibCfgName              change name of config file (default &quot;nimib.toml&quot;)
+  --nbCfgName,  --nimibCfgName              change name of config file (default "nimib.toml")
   --nbSrcDir,   --nimibSrcDir               set srcDir as relative (to CfgDir) or absolute; overrides config 
   --nbHomeDir,  --nimibHomeDir              set homeDir as relative (to CfgDir) or absolute; overrides config 
   --nbFilename, --nimibFilename             overrides name of output file (e.g. somefile --nbFilename:othername.html)
   --nbShow,     --nimibShow                 open in browser at the end of nbSave
+
+
 </code></pre>
 <p>The value of options are available in <code>nb.options</code> field which also
 tracks further options in <code>nb.options.other: seq[tuple[kind: CmdLineKind; name, value: string]]</code>.</p>
-<h3>define flags</h3>
-<p>nimib&apos;s behavior can be further turned via Nim&apos;s define flags:</p>
+<h3 id="readme-define-flags">define flags</h3>
+<p>nimib's behavior can be further turned via Nim's define flags:</p>
 <ul>
-<li><code>-d:nimibQuiet</code>: Completely disables nimib&apos;s logging to stdout</li>
+<li><code>-d:nimibQuiet</code>: Completely disables nimib's logging to stdout</li>
 <li><code>-d:nimibCodeFromAst</code>: Makes nimib capture block code from AST of body (as opposed to from file source; see next section). Available since version 0.3</li>
 </ul>
-<h3>Code capture</h3>
+<h3 id="readme-code-capture">Code capture</h3>
 <p>The code capture of a block like <code>nbCode</code> (or other custom blocks)
 can happen in two different ways:</p>
 <ul>
@@ -293,7 +648,7 @@ is rendered from AST of body. This means that only documentation comments
 are shown (since normal comments are not part of the AST) and that the source show
 might be different from original source.</li>
 </ul>
-<h2>🐝 API <!--  Api means bees in Italian  --></h2>
+<h2 id="readme--api-">🐝 API </h2>
 <ul>
 <li><code>nbInit</code> template creates and injects a <code>nb</code> variable of type <code>NbDoc</code>.</li>
 <li>templates like <code>nbCode</code> and <code>nbText</code> create a new object of type <code>NbBlock</code>,
@@ -308,41 +663,39 @@ these objects are added to a sequence of blocks accessible in <code>nb.blocks</c
 <li><a href="https://pietroppeter.github.io/nimib/nolan.html">nolan</a>: how to mess up the timeline of blocks ⏳</li>
 <li><a href="https://pietroppeter.github.io/nimib/pythno.html">pythno</a>: a reminder that nim is not python 😜</li>
 </ul>
-<h2>Rendering</h2>
+<h2 id="readme-rendering">Rendering</h2>
 <ul>
 <li>rendering is currently based on <a href="https://github.com/soasme/nim-mustache">nim-mustache</a>.
 This will likely be changed in a next release and in fact refactoring the rendering part of nimib
 is the main target for next breaking change, see <a href="https://github.com/pietroppeter/nimib/issues/111">#111</a></li>
 <li>there are two rendering backends, a html one and a markdown backend.
 In order to use the markdown backend one must initialize its document with <code>nbInitMd</code> instead of <code>nbInit</code></li>
-<li>rendering happens during the call to <code>nbSave</code>, and two steps are performed:
-<ol>
-<li>rendering all blocks and adding them to a sequence of blocks (added to <code>nb.context[&quot;blocks&quot;]</code>)</li>
+<li>rendering happens during the call to <code>nbSave</code>, and two steps are performed:<ol>
+<li>rendering all blocks and adding them to a sequence of blocks (added to <code>nb.context["blocks"]</code>)</li>
 <li>rendering the document starting from <code>document</code> partial using</li>
 </ol>
 </li>
 <li>rendering of a single block depends
-on a number of fields of <code>nb</code> object:
-<ul>
-<li><code>partials</code>: a <code>Table[string, string]</code> that contains the templates/partials for every command (e.g. <code>nb.partials[&quot;nbCode&quot;]</code>);</li>
+on a number of fields of <code>nb</code> object:<ul>
+<li><code>partials</code>: a <code>Table[string, string]</code> that contains the templates/partials for every command (e.g. <code>nb.partials["nbCode"]</code>);</li>
 <li><code>templateDirs</code>: a <code>seq[string]</code> of folders where to look for <code>.mustache</code> templates that can complement/override
 the templates in <code>partials</code>.
 A common usage is to add a <code>head_other.mustache</code> template that contain additional content added to head section
-of <strong>every</strong> document (in many repositories - including nimib - it is used to add a <a href="https://plausible.io">plausible analytics</a> script)</li>
+of <strong>every</strong> document (in many repositories - including nimib - it is used to add a <a href="https://plausible.io/">plausible analytics</a> script)</li>
 <li><code>renderPlans</code>: a <code>Table[string, seq[string]]</code> that contains the render plan (a <code>seq[string]</code>) for every step of render plan
 an associated <code>renderProc</code> is called;</li>
 <li><code>renderProcs</code>: a <code>Table[string, NbRenderProc]</code> that contains all available render procs by name.
-(<code>type NbRenderProc = proc (doc: var NbDoc, blk: var NbBlock) {. nimcall .}</code>)</li>
+ (<code>type NbRenderProc = proc (doc: var NbDoc, blk: var NbBlock) {. nimcall .}</code>)</li>
 </ul>
 </li>
 <li>the above fields are initialized during <code>nbInit</code> with a call to <code>render</code> backend and can
 be customized by a call to <code>theme</code> (<code>render</code> and <code>theme</code> have default values).</li>
 </ul>
-<h2>Changelog and 🙏 Thanks</h2>
+<h2 id="readme-changelog-and--thanks">Changelog and 🙏 Thanks</h2>
 <p>In the <a href="https://github.com/pietroppeter/nimib/blob/main/changelog.md">changelog</a> you find all recent changes, some early history of nimib, pointers to relevant
 examples of usage of nimib and heartfelt thanks to some of the fine folks that
 made this development possible.</p>
-<h2>🌅 Roadmap</h2>
+<h2 id="readme--roadmap">🌅 Roadmap</h2>
 <ul>
 <li>add more themes such as <a href="https://github.com/pietroppeter/nimibook">nimibook</a>.
 In particular themes for blogging and for creating general websites.</li>
@@ -354,11 +707,11 @@ In particular themes for blogging and for creating general websites.</li>
 </ul>
 <p>completed in 0.3:</p>
 <ul>
-<li>[x] refactor rendering of blocks and simplify api extensions (<a href="https://github.com/pietroppeter/nimib/issues/24">#24</a>)</li>
-<li>[x] client-side dynamic site: interactivity of documents, e.g. a dahsboard (possibly taking advantage of nim js backend)</li>
+<li><input checked disabled="disabled" type="checkbox" /> refactor rendering of blocks and simplify api extensions (<a href="https://github.com/pietroppeter/nimib/issues/24">#24</a>)</li>
+<li><input checked disabled="disabled" type="checkbox" /> client-side dynamic site: interactivity of documents, e.g. a dahsboard (possibly taking advantage of nim js backend)</li>
 </ul>
-<h2>❓ ❗ Q &amp; A</h2>
-<h3>why the name?</h3>
+<h2 id="readme---q--a">❓ ❗ Q &amp; A</h2>
+<h3 id="readme-why-the-name">why the name?</h3>
 <p>corruption of <a href="https://www.vocabulary.com/dictionary/Ninib">ninib</a>:</p>
 <blockquote>
 <p>a solar deity; firstborn of Bel and consort was Gula;
@@ -373,91 +726,30 @@ the planet Jupiter with Marduk, Venus with Ishtar, Mars with Nergal, Mercury wit
 </blockquote>
 <p>and I should not need to tell you what <a href="https://jupyter.org/">Marduk</a> is
 and why <a href="https://www.theatlantic.com/science/archive/2016/01/a-major-correction/422514/">Saturn is the best planet</a>.</p>
-<h3>why the whale 🐳?</h3>
+<h3 id="readme-why-the-whale-">why the whale 🐳?</h3>
 <p>why do you need a logo when you have emojis?</p>
 <p>no particular meaning about the whale apart the fact that I like the emoji and this project is something I have been <a href="https://en.wikipedia.org/wiki/Captain_Ahab">chasing</a> for a while
 (and I expect to be chasing it indefinitely).</p>
 <p>also googling <code>nimib whale</code> you might discover the existence of a cool place: <a href="https://en.wikipedia.org/wiki/Skeleton_Coast">Skeleton Coast</a>.</p>
-<h3>why the emojis?</h3>
+<h3 id="readme-why-the-emojis">why the emojis?</h3>
 <p>because I made a <a href="https://github.com/pietroppeter/nimoji">package</a> for that and someone has to use it</p>
-<h3>why the Q &amp; A?</h3>
+<h3 id="readme-why-the-q--a">why the Q &amp; A?</h3>
 <p>because <a href="https://github.com/oakes/vim_cubed#q--a">someone made it into an art form</a>
 and they tell me <a href="https://www.goodreads.com/quotes/558084-imitation-is-the-sincerest-form-of-flattery-that-mediocrity-can">imitation is the sincerest form of flattery</a></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/pietroppeter/nimib">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

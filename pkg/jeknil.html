@@ -1,175 +1,310 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>jeknil · Nim Package Directory</title>
+  <meta name="description" content="A blog post generator for people with priorities.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/jeknil.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="jeknil · Nim Package Directory">
+  <meta property="og:description" content="A blog post generator for people with priorities.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/jeknil.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/jeknil.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="jeknil · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="jeknil · Nim Package Directory">
+  <meta name="twitter:description" content="A blog post generator for people with priorities.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/jeknil.jpg">
+  <meta name="twitter:image:alt" content="jeknil · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">jeknil</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">web</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">binary</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">blog</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">markdown</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">html</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">A blog post generator for people with priorities.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install jeknil" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:jeknil"
+           data-pagefind-sort="catalog:1093" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">jeknil</h1>
+      <span class="version">0.2.0</span>
+      
+      <span class="badge">Archived</span>
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>A blog post generator for people with priorities.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=web">web</a>
+      
+        <a class="tag" href="/?tag=binary">binary</a>
+      
+        <a class="tag" href="/?tag=blog">blog</a>
+      
+        <a class="tag" href="/?tag=markdown">markdown</a>
+      
+        <a class="tag" href="/?tag=html">html</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <p class="no-readme"><i>The package README is not present or from an unsupported forge.</i></p>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        CC0-1.0
-                    </p>
-                
-
-                
-                    <p> <a href="https://github.com/tonogram/jeknil">Project website</a> </p>
-                
-
-                
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use jeknil">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
             </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install jeknil">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/tonogram/jeknil">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
         </div>
-    </div>
-</div>
-</div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Reilly Moore</dd>
+          <dt>Owner</dt> <dd>tonogram</dd>
+          <dt>License</dt> <dd>CC0-1.0</dd>
+          <dt>Last commit</dt> <dd>2021-08-20</dd>
+          <dt>Stars</dt> <dd>5</dd>
+          
+          <dt>Forks</dt> <dd>0</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/tonogram/jeknil/blob/HEAD/jeknil.nimble">jeknil.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.2.0</a></li>
+            
+              <li><a href="/pkg/markdown.html">markdown &gt;= 0.8.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/tonogram/jeknil/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/tonogram/jeknil/stargazers">5</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/tonogram/jeknil/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/tonogram/jeknil/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/tonogram/jeknil/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2020-07-07. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+  <p>No historical observations available yet.</p>
+</section>
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <img src="https://raw.githubusercontent.com/tonogram/jeknil/HEAD/assets/jeknil_banner.png" alt="Jeknil Banner" title="Jeknil Banner" loading="lazy" /><p><a href="https://github.com/knaque/nimble-tag-2"><img src="https://raw.githubusercontent.com/knaque/nimble-tag-2/master/nimble-tag-2.png" alt="nimble" loading="lazy" /></a></p>
+<p><a href="https://nimble.directory/pkg/jeknil"><img src="https://nimble.directory/ci/badges/jeknil/version.svg" alt="version" loading="lazy" /></a>
+<a href="https://github.com/Knaque/jeknil"><img src="https://nimble.directory/ci/badges/jeknil/nimdevel/status.svg" alt="install test" loading="lazy" /></a>
+<a href="https://knaque.dev/jeknil/index.html"><img src="https://nimble.directory/ci/badges/jeknil/nimdevel/docstatus.svg" alt="docs" loading="lazy" /></a></p>
+<p>Jeknil is a dead-simple static blog post generator designed to be as easy as
+possible to use. No dependencies, no unnecessary deployment process, just a
+single executable that turns Markdown into HTML.</p>
+<p>If you're viewing this at <a href="https://possum.page/jeknil">possum.page/jeknil</a>, then
+you're looking at Jeknil own README turned into nice HTML, with a bit of manual
+editing since it's a bit hard to talk about Jeknil's variables when they're
+being replaced, as will be explained shortly.
+<a href="https://github.com/knaque/jeknil">GitHub Repository</a></p>
+<h1 id="readme-installation">Installation</h1>
+<p>Make sure you have both the Nim compiler and the Nimble package manager
+installed via <code>nim -v</code> and <code>nimble -v</code> respectively. If you don't, both can be
+installed simultaneously <a href="https://nim-lang.org/install.html">here</a>. Once both
+are installed, just do <code>nimble install jeknil</code>, and wait a moment for it to
+compile. Once it's done, <code>jeknil</code> will be available on your command line.</p>
+<h2 id="readme-building-from-source">Building from source</h2>
+<p>Follow the same instructions as above to ensure you have both the Nim compiler 
+and Nimble package manager. Once you do, clone this repository, then
+navigate to the clone's folder. <code>nimble install</code> will automatically download
+required libraries, build Jeknil, and install it to your system. Alternatively,
+you can also compile Jeknil with <code>nim c -d:release ./src/jeknil.nim</code>, but this
+method requires both manually installing dependencies and manually adding the
+executable to the PATH, so it's not recommended.</p>
+<h1 id="readme-usage">Usage</h1>
+<p><code>jeknil [--options] [file(s)]</code></p>
+<p>Run <code>jeknil</code> without any arguments to display help information, including an
+list of each flag and its function.</p>
+<h1 id="readme-setup-guide">Setup guide</h1>
+<h2 id="readme-templatehtml">template.html</h2>
+<p>Whenever Jeknil is run, it checks for a file called <code>template.html</code> in the
+working directory. This file describes the format that should be used for posts.
+This is primarily intended for specifying custom <code>&lt;head&gt;</code> data, but can include
+any valid HTML.</p>
+<p>If you don't want to store your template in your working directory, the default
+behavior can be overwritten with the <code>-t:&lt;dir&gt;</code> flag.
+(i.e. <code>jeknil -t:./some_dir</code>)</p>
+<p>The key part of <code>template.html</code> is variables. Variabes are a word surrounded by
+curly brackets, and are used to tell Jeknil where to place different data.
+The currently available variables are:</p>
+<ul>
+<li><code>{title}</code> - The title of your post, as defined in its Header*.</li>
+<li><code>{description}</code> - The description of your post, as defined in its Header.</li>
+<li><code>{content}</code> - The actual content of your post, as written in Markdown.</li>
+<li><code>{date}</code> - The date the post was generated in the <code>YYYY-MM-DD</code> format.</li>
+</ul>
+<p>*<em>Headers will be explained shortly.</em></p>
+<p>Here is an example of a typical template, including a favicon set, external
+fonts, and a code block formatter.</p>
+<pre><code><span class="hljs-meta">&lt;!DOCTYPE <span class="hljs-keyword">html</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">html</span> <span class="hljs-attr">lang</span>=<span class="hljs-string">"en"</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">head</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">charset</span>=<span class="hljs-string">"UTF-8"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">name</span>=<span class="hljs-string">"viewport"</span> <span class="hljs-attr">content</span>=<span class="hljs-string">"width=device-width, initial-scale=1.0"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">name</span>=<span class="hljs-string">"description"</span> <span class="hljs-attr">content</span>=<span class="hljs-string">"{description}"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">"icon"</span> <span class="hljs-attr">type</span>=<span class="hljs-string">"image/png"</span> <span class="hljs-attr">sizes</span>=<span class="hljs-string">"16x16"</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"../favicons/16.png"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">"icon"</span> <span class="hljs-attr">type</span>=<span class="hljs-string">"image/png"</span> <span class="hljs-attr">sizes</span>=<span class="hljs-string">"32x32"</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"../favicons/32.png"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">"icon"</span> <span class="hljs-attr">type</span>=<span class="hljs-string">"image/png"</span> <span class="hljs-attr">sizes</span>=<span class="hljs-string">"180x180"</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"../favicons/180.png"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">"icon"</span> <span class="hljs-attr">type</span>=<span class="hljs-string">"image/png"</span> <span class="hljs-attr">sizes</span>=<span class="hljs-string">"192x192"</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"../favicons/192.png"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">"icon"</span> <span class="hljs-attr">type</span>=<span class="hljs-string">"image/png"</span> <span class="hljs-attr">sizes</span>=<span class="hljs-string">"512x512"</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"../favicons/512.png"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">"stylesheet"</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"https://indestructibletype.com/fonts/Jost.css"</span> <span class="hljs-attr">type</span>=<span class="hljs-string">"text/css"</span> <span class="hljs-attr">charset</span>=<span class="hljs-string">"utf-8"</span> /&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&amp;display=swap"</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">"stylesheet"</span>&gt;</span> 
+    <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">"stylesheet"</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"./assets/prism.css"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">"./assets/prism.js"</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">"stylesheet"</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"./assets/style.css"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">title</span>&gt;</span>knaque's blog - {title}<span class="hljs-tag">&lt;/<span class="hljs-name">title</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">head</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">span</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"date"</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">i</span>&gt;</span>last updated on {date}<span class="hljs-tag">&lt;/<span class="hljs-name">i</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span> - <span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"../index.html"</span>&gt;</span>homepage<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span>
+{content}
+<span class="hljs-tag">&lt;/<span class="hljs-name">body</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">html</span>&gt;</span></code></pre>
+<p>Once you've made a template, you can test it with <code>jeknil -e</code>. This will
+generate the file <code>template-example_&lt;date&gt;.html</code> with some example content, allowing you
+to quickly ensure everything is displaying as it should.</p>
+<h2 id="readme-writing-posts">Writing posts</h2>
+<h3 id="readme-the-header">The Header</h3>
+<p>Now it's time to write a post. The only Jeknil-unique part of this process is
+the <em>Header</em>, which is very similar to Jekyll's <em>Front Matter</em>. The Header
+starts with <code>~!</code> and ends with <code>!~</code>, or alternatively with standard HTML
+comments. (Jeknil uses whichever it finds first. This is because using these
+symbols more than once causes a parsing error.) At the moment, the Header is
+used to define the <code>{title}</code> and <code>{description}</code> variables, therefore a standard
+Header would be:</p>
+<pre><code>~!
+title: "An example title"
+description: "An example description."
+!~
+</code></pre>
+<p>You <em>must</em> put each in quotes in order for it to be parsed properly. A Header
+can be anywhere in the document, but generally it's best to put it at the
+beginning.</p>
+<p>Everything else is standard Markdown, and most things should be supported. You
+can even include HTML inside your markdown, allowing you to use things such
+as Classes and IDs to improve formatting. See this README's top banner for an
+example:</p>
+<pre><code>An HTML <span class="hljs-code">`&lt;img&gt;`</span> with a class!
+<span><span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">"https://knaque.dev/ext/jeknil/jeknil_banner.png"</span> <span class="hljs-attr">alt</span>=<span class="hljs-string">"Jeknil Banner"</span> <span class="hljs-attr">title</span>=<span class="hljs-string">"Jeknil Banner"</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"banner"</span>/&gt;</span></span>
+
+Then some Markdown images...
+[<span class="hljs-string">![nimble</span>](<span class="hljs-link">https://raw.githubusercontent.com/knaque/nimble-tag-2/master/nimble-tag-2.png</span>)](<span class="hljs-link">https://github.com/knaque/nimble-tag-2</span>)
+
+And finally, plain Markdown text...</code></pre>
+<p>Even the Template variables from before (except for <code>{content}</code>) can be used in
+your Markdown.</p>
+<h3 id="readme-code-syntax-highlighting">Code Syntax Highlighting</h3>
+<p>If you put the language just after the opening of a large code block
+(i.e.```nim), a class for that language will automatically be added
+(<code>language-nim</code> in this case), meaning nothing extra is required to use a code
+formatter; just include a one in your <code>template.html</code> and specify the language
+in your Markdown.</p>
+<h2 id="readme-generating-the-result">Generating the result</h2>
+<p>Once you're done writing your post, simply run <code>jeknil some-post.md</code> and Jeknil
+will output the generated file in your current working directory, with the
+format <code>&lt;header title&gt;_YYYY-MM-DD.html</code> for the file name.</p>
+<p>If you don't want save your generated posts in your working directory, the
+default behavior can be overwritten with the <code>-o:&lt;dir&gt;</code> flag.
+(i.e. <code>jeknil -o:./some_dir</code>)</p>
+<p>Jeknil can also generate multiple posts at once, simply by listing every post
+separated by a space, i.e. (<code>jeknil post1.md post2.md etc.md</code>)</p>
+<hr />
+<h3 id="readme-if-this-documentation-could-be-improved-in-any-way-dont-hesitate-to-raise-a-github-issue-describing-your-thoughts">If this documentation could be improved in any way, don't hesitate to <a href="https://github.com/Knaque/jeknil/issues/new">raise a GitHub issue</a> describing your thoughts.</h3>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

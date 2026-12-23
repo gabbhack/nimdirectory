@@ -1,196 +1,706 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>allographer · Nim Package Directory</title>
+  <meta name="description" content="A Nim query builder library inspired by Laravel/PHP and Orator/Python">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/allographer.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="allographer · Nim Package Directory">
+  <meta property="og:description" content="A Nim query builder library inspired by Laravel/PHP and Orator/Python">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/allographer.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/allographer.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="allographer · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="allographer · Nim Package Directory">
+  <meta name="twitter:description" content="A Nim query builder library inspired by Laravel/PHP and Orator/Python">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/allographer.jpg">
+  <meta name="twitter:image:alt" content="allographer · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">allographer</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">database</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">sqlite</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">mysql</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">postgres</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">rdb</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">query_builder</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">orm</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">A Nim query builder library inspired by Laravel/PHP and Orator/Python</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install allographer" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:allographer"
+           data-pagefind-sort="catalog:81" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">allographer</h1>
+      <span class="version">0.32.1</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>A Nim query builder library inspired by Laravel/PHP and Orator/Python</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=database">database</a>
+      
+        <a class="tag" href="/?tag=sqlite">sqlite</a>
+      
+        <a class="tag" href="/?tag=mysql">mysql</a>
+      
+        <a class="tag" href="/?tag=postgres">postgres</a>
+      
+        <a class="tag" href="/?tag=rdb">rdb</a>
+      
+        <a class="tag" href="/?tag=query_builder">query_builder</a>
+      
+        <a class="tag" href="/?tag=orm">orm</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>allographer</h1>
-<p><a href="https://github.com/yglukhov/nimble-tag">  <img src="https://raw.githubusercontent.com/yglukhov/nimble-tag/master/nimble.png" style="max-width: 100%;" alt="nimble" /></a><br />
-<img src="https://github.com/itsumura-h/nim-allographer/workflows/Build%20and%20test%20Nim/badge.svg" style="max-width: 100%;" alt="Build Status" /></p>
-<p>An asynchronous query builder library inspired by <a href="https://readouble.com/laravel/6.0/en/queries.html">Laravel/PHP</a> and <a href="https://orator-orm.com">Orator/Python</a> for Nim.<br />
-Supported Databases are <a href="https://www.sqlite.org/index.html">Sqlite3</a>, <a href="https://www.postgresql.org/">PostgreSQL</a>, <a href="https://www.mysql.com/">MySQL</a>, <a href="https://mariadb.org/">MariaDB</a> and <a href="https://surrealdb.com/">SurrealDB</a>.<br />
-Supported Nim for both <code>1.6.14</code> and <code>2.0.0</code></p>
-<h2>Easy to access Rdb</h2>
-<h3>Query Builder</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">asyncdispatch</span>, <span class="ide">json</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">allographer</span><span class="op">/</span><span class="ide">connection</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">allographer</span><span class="op">/</span><span class="ide">query_builder</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">maxConnections</span> <span class="op">=</span> <span class="num">95</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">timeout</span> <span class="op">=</span> <span class="num">30</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">rdb</span> <span class="op">=</span> <span class="ide">dbOpen</span>(<span class="ide">PostgreSql</span>, <span class="str">&quot;database&quot;</span>, <span class="str">&quot;user&quot;</span>, <span class="str">&quot;password&quot;</span> <span class="str">&quot;localhost&quot;</span>, <span class="num">5432</span>, <span class="ide">maxConnections</span>, <span class="ide">timeout</span>)</div></div><div class="line"><div class="line-content"><span class="com"># also available</span></div></div><div class="line"><div class="line-content"><span class="com"># let rdb = dbOpen(Sqlite3, &quot;/path/to/db/sqlite3.db&quot;, maxConnections=maxConnections, timeout=timeout)</span></div></div><div class="line"><div class="line-content"><span class="com"># let rdb = dbOpen(MySQL, &quot;database&quot;, &quot;user&quot;, &quot;password&quot; &quot;localhost&quot;, 3306, maxConnections, timeout)</span></div></div><div class="line"><div class="line-content"><span class="com"># let rdb = dbOpen(MariaDB, &quot;database&quot;, &quot;user&quot;, &quot;password&quot; &quot;localhost&quot;, 3306, maxConnections, timeout)</span></div></div><div class="line"><div class="line-content"><span class="com"># let surreal = dbOpen(SurrealDb, &quot;test_ns&quot; &quot;test_db&quot;, &quot;user&quot;, &quot;password&quot; &quot;http://localhost&quot;, 8000, maxConnections, timeout)</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">main</span>(){<span class="op">.</span><span class="ide">async</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">result</span> <span class="op">=</span> <span class="ide">await</span> <span class="ide">rdb</span></div></div><div class="line"><div class="line-content">                    <span class="op">.</span><span class="ide">table</span>(<span class="str">&quot;users&quot;</span>)</div></div><div class="line"><div class="line-content">                    <span class="op">.</span><span class="ide">select</span>(<span class="str">&quot;id&quot;</span>, <span class="str">&quot;email&quot;</span>, <span class="str">&quot;name&quot;</span>)</div></div><div class="line"><div class="line-content">                    <span class="op">.</span><span class="ide">limit</span>(<span class="num">5</span>)</div></div><div class="line"><div class="line-content">                    <span class="op">.</span><span class="ide">offset</span>(<span class="num">10</span>)</div></div><div class="line"><div class="line-content">                    <span class="op">.</span><span class="ide">get</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">result</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">waitFor</span> <span class="ide">main</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="op">&gt;&gt;</span> <span class="ide">SELECT</span> <span class="ide">id</span>, <span class="ide">email</span>, <span class="ide">name</span> <span class="kwd">FROM</span> <span class="ide">users</span> <span class="ide">LIMIT</span> <span class="num">5</span> <span class="ide">OFFSET</span> <span class="num">10</span></div></div><div class="line"><div class="line-content"><span class="op">&gt;&gt;</span> <span class="op">@</span>[</div></div><div class="line"><div class="line-content">  {<span class="str">&quot;id&quot;</span>:<span class="num">11</span>,<span class="str">&quot;email&quot;</span>:<span class="str">&quot;user11@gmail.com&quot;</span>,<span class="str">&quot;name&quot;</span>:<span class="str">&quot;user11&quot;</span>},</div></div><div class="line"><div class="line-content">  {<span class="str">&quot;id&quot;</span>:<span class="num">12</span>,<span class="str">&quot;email&quot;</span>:<span class="str">&quot;user12@gmail.com&quot;</span>,<span class="str">&quot;name&quot;</span>:<span class="str">&quot;user12&quot;</span>},</div></div><div class="line"><div class="line-content">  {<span class="str">&quot;id&quot;</span>:<span class="num">13</span>,<span class="str">&quot;email&quot;</span>:<span class="str">&quot;user13@gmail.com&quot;</span>,<span class="str">&quot;name&quot;</span>:<span class="str">&quot;user13&quot;</span>},</div></div><div class="line"><div class="line-content">  {<span class="str">&quot;id&quot;</span>:<span class="num">14</span>,<span class="str">&quot;email&quot;</span>:<span class="str">&quot;user14@gmail.com&quot;</span>,<span class="str">&quot;name&quot;</span>:<span class="str">&quot;user14&quot;</span>},</div></div><div class="line"><div class="line-content">  {<span class="str">&quot;id&quot;</span>:<span class="num">15</span>,<span class="str">&quot;email&quot;</span>:<span class="str">&quot;user15@gmail.com&quot;</span>,<span class="str">&quot;name&quot;</span>:<span class="str">&quot;user15&quot;</span>}</div></div><div class="line"><div class="line-content">]</div></div>  </code></pre>
-<h3>Schema Builder</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">allographer</span><span class="op">/</span><span class="ide">schema_builder</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">rdb</span><span class="op">.</span><span class="ide">create</span>([</div></div><div class="line"><div class="line-content">  <span class="ide">table</span>(<span class="str">&quot;auth&quot;</span>, [</div></div><div class="line"><div class="line-content">    <span class="ide">Column</span><span class="op">.</span><span class="ide">increments</span>(<span class="str">&quot;id&quot;</span>),</div></div><div class="line"><div class="line-content">    <span class="ide">Column</span><span class="op">.</span><span class="ide">string</span>(<span class="str">&quot;name&quot;</span>)<span class="op">.</span><span class="ide">nullable</span>(),</div></div><div class="line"><div class="line-content">    <span class="ide">Column</span><span class="op">.</span><span class="ide">timestamp</span>(<span class="str">&quot;created_at&quot;</span>)<span class="op">.</span><span class="ide">default</span>()</div></div><div class="line"><div class="line-content">  ]),</div></div><div class="line"><div class="line-content">  <span class="ide">table</span>(<span class="str">&quot;users&quot;</span>, [</div></div><div class="line"><div class="line-content">    <span class="ide">Column</span><span class="op">.</span><span class="ide">increments</span>(<span class="str">&quot;id&quot;</span>),</div></div><div class="line"><div class="line-content">    <span class="ide">Column</span><span class="op">.</span><span class="ide">string</span>(<span class="str">&quot;name&quot;</span>),</div></div><div class="line"><div class="line-content">    <span class="ide">Column</span><span class="op">.</span><span class="ide">foreign</span>(<span class="str">&quot;auth_id&quot;</span>)<span class="op">.</span><span class="ide">reference</span>(<span class="str">&quot;id&quot;</span>)<span class="op">.</span><span class="ide">on</span>(<span class="str">&quot;auth&quot;</span>)<span class="op">.</span><span class="ide">onDelete</span>(<span class="ide">SET_NULL</span>)</div></div><div class="line"><div class="line-content">  ])</div></div><div class="line"><div class="line-content">])</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="op">&gt;&gt;</span> <span class="ide">CREATE</span> <span class="ide">TABLE</span> <span class="ide">auth</span> (</div></div><div class="line"><div class="line-content">    <span class="ide">id</span> <span class="ide">INT</span> <span class="kwd">NOT</span> <span class="ide">NULL</span> <span class="ide">PRIMARY</span> <span class="ide">KEY</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">name</span> <span class="ide">VARCHAR</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">created_at</span> <span class="ide">DATETIME</span> <span class="ide">DEFAULT</span> (<span class="ide">NOW</span>())</div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"><span class="op">&gt;&gt;</span> <span class="ide">CREATE</span> <span class="ide">TABLE</span> <span class="ide">users</span> (</div></div><div class="line"><div class="line-content">    <span class="ide">id</span> <span class="ide">INT</span> <span class="kwd">NOT</span> <span class="ide">NULL</span> <span class="ide">PRIMARY</span> <span class="ide">KEY</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">name</span> <span class="ide">VARCHAR</span> <span class="kwd">NOT</span> <span class="ide">NULL</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">auth_id</span> <span class="ide">INT</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">FOREIGN</span> <span class="ide">KEY</span>(<span class="ide">auth_id</span>) <span class="ide">REFERENCES</span> <span class="ide">auth</span>(<span class="ide">id</span>) <span class="ide">ON</span> <span class="ide">DELETE</span> <span class="ide">SET</span> <span class="ide">NULL</span></div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">rdb</span><span class="op">.</span><span class="ide">alter</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">table</span>(<span class="str">&quot;users&quot;</span>, [</div></div><div class="line"><div class="line-content">    <span class="ide">Column</span><span class="op">.</span><span class="ide">string</span>(<span class="str">&quot;email&quot;</span>)<span class="op">.</span><span class="ide">unique</span>()<span class="op">.</span><span class="ide">default</span>(<span class="str">&quot;&quot;</span>)<span class="op">.</span><span class="ide">add</span>(),</div></div><div class="line"><div class="line-content">    <span class="ide">Column</span><span class="op">.</span><span class="ide">deleteColumn</span>(<span class="str">&quot;name&quot;</span>)</div></div><div class="line"><div class="line-content">  ])</div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="op">&gt;&gt;</span> <span class="ide">ALTER</span> <span class="ide">TABLE</span> <span class="str">&quot;users&quot;</span> <span class="ide">ADD</span> <span class="ide">COLUMN</span> `<span class="ide">email</span>` <span class="ide">UNIQUE</span> <span class="ide">DEFAULT</span> <span class="str">&quot;&quot;</span> <span class="ide">CHECK</span> (<span class="ide">length</span>(`<span class="ide">email</span>`) <span class="op">&lt;=</span> <span class="num">255</span>)</div></div><div class="line"><div class="line-content"><span class="op">&gt;&gt;</span> <span class="ide">ALTER</span> <span class="ide">TABLE</span> <span class="str">&quot;users&quot;</span> <span class="ide">DROP</span> `<span class="ide">name</span>`</div></div>  </code></pre>
-<h2>Index</h2>
-<!-- ts -->
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use allographer">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install allographer">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/itsumura-h/nim-allographer">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Hidenobu Itsumura @dumblepytech1 as &#39;medy&#39;</dd>
+          <dt>Owner</dt> <dd>itsumura-h</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-04-04</dd>
+          <dt>Stars</dt> <dd>169</dd>
+          
+          <dt>Forks</dt> <dd>11</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.32.1">v0.32.1</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/itsumura-h/nim-allographer/blob/HEAD/allographer.nimble">allographer.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (3)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
+            
+              <li><a href="/pkg/db_connector.html">db_connector &gt;= 0.1.0</a></li>
+            
+              <li><a href="/pkg/checksums.html">checksums &gt;= 0.1.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>51</span></a>
+        
+        <a href="https://github.com/itsumura-h/nim-allographer/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/itsumura-h/nim-allographer/stargazers">169</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/itsumura-h/nim-allographer/forks">11</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/itsumura-h/nim-allographer/issues">16</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/itsumura-h/nim-allographer/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2019-09-28. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+  <p>No historical observations available yet.</p>
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.32.1">v0.32.1</a><time datetime="2026-04-04">2026-04-04</time></td>
+          <td>2026-04-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.32.0">v0.32.0</a><time datetime="2026-03-30">2026-03-30</time></td>
+          <td>2026-03-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.31.0">v0.31.0</a><time datetime="2025-01-28">2025-01-28</time></td>
+          <td>2025-01-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.30.0">v0.30.0</a><time datetime="2024-04-26">2024-04-26</time></td>
+          <td>2024-04-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.29.1">v0.29.1</a><time datetime="2023-12-20">2023-12-20</time></td>
+          <td>2023-12-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.29.0">v0.29.0</a><time datetime="2023-12-10">2023-12-10</time></td>
+          <td>2023-12-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.28.0">v0.28.0</a><time datetime="2023-10-03">2023-10-03</time></td>
+          <td>2023-10-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.27.0">v0.27.0</a><time datetime="2023-09-30">2023-09-30</time></td>
+          <td>2023-09-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.26.0">v0.26.0</a><time datetime="2023-07-17">2023-07-17</time></td>
+          <td>2023-07-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.25.1">v0.25.1</a><time datetime="2023-06-06">2023-06-06</time></td>
+          <td>2023-06-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.25.0">v0.25.0</a><time datetime="2023-06-05">2023-06-05</time></td>
+          <td>2023-06-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.24.1">v0.24.1</a><time datetime="2023-03-03">2023-03-03</time></td>
+          <td>2023-03-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.24.0">v0.24.0</a><time datetime="2022-10-29">2022-10-29</time></td>
+          <td>2022-10-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.23.4">v0.23.4</a><time datetime="2022-10-12">2022-10-12</time></td>
+          <td>2022-10-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.23.3">v0.23.3</a><time datetime="2022-07-18">2022-07-18</time></td>
+          <td>2022-07-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.23.2">v0.23.2</a><time datetime="2022-07-18">2022-07-18</time></td>
+          <td>2022-07-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.23.1">v0.23.1</a><time datetime="2022-07-17">2022-07-17</time></td>
+          <td>2022-07-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.23.0">v0.23.0</a><time datetime="2022-05-08">2022-05-08</time></td>
+          <td>2022-05-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.22.0">v0.22.0</a><time datetime="2022-02-22">2022-02-22</time></td>
+          <td>2022-02-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.21.0">v0.21.0</a><time datetime="2022-02-10">2022-02-10</time></td>
+          <td>2022-02-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.20.0">v0.20.0</a><time datetime="2022-01-23">2022-01-23</time></td>
+          <td>2022-01-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.19.2">v0.19.2</a><time datetime="2021-10-04">2021-10-04</time></td>
+          <td>2021-10-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.19.1">v0.19.1</a><time datetime="2021-09-01">2021-09-01</time></td>
+          <td>2021-09-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.19.0">v0.19.0</a><time datetime="2021-08-18">2021-08-18</time></td>
+          <td>2021-08-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.18.1">v0.18.1</a><time datetime="2021-07-16">2021-07-16</time></td>
+          <td>2021-07-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.18.0">v0.18.0</a><time datetime="2021-07-10">2021-07-10</time></td>
+          <td>2021-07-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.17.5">v0.17.5</a><time datetime="2021-07-05">2021-07-05</time></td>
+          <td>2021-07-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.17.4">v0.17.4</a><time datetime="2021-06-15">2021-06-15</time></td>
+          <td>2021-06-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.17.3">v0.17.3</a><time datetime="2021-06-13">2021-06-13</time></td>
+          <td>2021-06-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.17.2">v0.17.2</a><time datetime="2021-05-28">2021-05-28</time></td>
+          <td>2021-05-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.17.1">v0.17.1</a><time datetime="2021-04-27">2021-04-27</time></td>
+          <td>2021-04-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.17.0">v0.17.0</a><time datetime="2021-04-14">2021-04-14</time></td>
+          <td>2021-04-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.16.0">v0.16.0</a><time datetime="2021-03-05">2021-03-05</time></td>
+          <td>2021-03-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.15.1">v0.15.1</a><time datetime="2021-03-04">2021-03-04</time></td>
+          <td>2021-03-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.15.0">v0.15.0</a><time datetime="2021-02-06">2021-02-06</time></td>
+          <td>2021-02-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.14.0">v0.14.0</a><time datetime="2021-01-13">2021-01-13</time></td>
+          <td>2021-01-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.13.6">v0.13.6</a><time datetime="2020-11-23">2020-11-23</time></td>
+          <td>2020-11-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.13.4">v0.13.4</a><time datetime="2020-10-18">2020-10-18</time></td>
+          <td>2020-10-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.13.3">v0.13.3</a><time datetime="2020-10-15">2020-10-15</time></td>
+          <td>2020-10-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.13.2">v0.13.2</a><time datetime="2020-10-14">2020-10-14</time></td>
+          <td>2020-10-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.13.1">v0.13.1</a><time datetime="2020-10-13">2020-10-13</time></td>
+          <td>2020-10-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.13.0">v0.13.0</a><time datetime="2020-08-11">2020-08-11</time></td>
+          <td>2020-08-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.12.4">v0.12.4</a><time datetime="2020-08-04">2020-08-04</time></td>
+          <td>2020-08-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.12.3">v0.12.3</a><time datetime="2020-07-26">2020-07-26</time></td>
+          <td>2020-07-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.12.2">v0.12.2</a><time datetime="2020-07-18">2020-07-18</time></td>
+          <td>2020-07-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.12.1">v0.12.1</a><time datetime="2020-07-18">2020-07-18</time></td>
+          <td>2020-07-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.11.0">v0.11.0</a><time datetime="2020-05-13">2020-05-13</time></td>
+          <td>2020-05-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.9.0">v0.9.0</a><time datetime="2020-04-04">2020-04-04</time></td>
+          <td>2020-04-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.8.0">v0.8.0</a><time datetime="2020-01-18">2020-01-18</time></td>
+          <td>2020-01-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.7.2">v0.7.2</a><time datetime="2020-01-18">2020-01-18</time></td>
+          <td>2020-01-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dumblepy/nim-allographer/releases/tag/v0.7.1">v0.7.1</a><time datetime="2020-01-13">2020-01-13</time></td>
+          <td>2020-01-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/itsumura-h/nim-allographer/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-allographer">allographer</h1>
+<p><a href="https://github.com/yglukhov/nimble-tag"><img src="https://raw.githubusercontent.com/yglukhov/nimble-tag/master/nimble.png" alt="nimble" loading="lazy" /></a><br /><img src="https://github.com/itsumura-h/nim-allographer/workflows/Build%20and%20test%20Nim/badge.svg" alt="Build Status" loading="lazy" /></p>
+<p>An asynchronous query builder library inspired by <a href="https://readouble.com/laravel/6.0/en/queries.html">Laravel/PHP</a> and <a href="https://orator-orm.com/">Orator/Python</a> for Nim.<br />Supported Databases are <a href="https://www.sqlite.org/index.html">Sqlite3</a>, <a href="https://www.postgresql.org/">PostgreSQL</a>, <a href="https://www.mysql.com/">MySQL</a> and <a href="https://mariadb.org/">MariaDB</a>. (SurrealDB is planned to be supported in v3)<br />Supported Nim v2</p>
+<h2 id="readme-easy-to-access-rdb">Easy to access Rdb</h2>
+<h3 id="readme-query-builder">Query Builder</h3>
+<pre><code><span class="hljs-keyword">import</span> asyncdispatch, json
+<span class="hljs-keyword">import</span> allographer/connection
+<span class="hljs-keyword">import</span> allographer/query_builder
+
+<span class="hljs-keyword">let</span> maxConnections = <span class="hljs-number">95</span>
+<span class="hljs-keyword">let</span> timeout = <span class="hljs-number">30</span>
+<span class="hljs-keyword">let</span> rdb = dbOpen(<span class="hljs-type">PostgreSQL</span>, <span class="hljs-string">"database"</span>, <span class="hljs-string">"user"</span>, <span class="hljs-string">"password"</span>, <span class="hljs-string">"localhost"</span>, <span class="hljs-number">5432</span>, maxConnections, timeout)
+<span class="hljs-comment"># also available</span>
+<span class="hljs-comment"># let rdb = dbOpen(SQLite3, "/path/to/db/sqlite3.db", maxConnections=maxConnections, timeout=timeout)</span>
+<span class="hljs-comment"># let rdb = dbOpen(MySQL, "database", "user", "password", "localhost", 3306, maxConnections, timeout)</span>
+<span class="hljs-comment"># let rdb = dbOpen(MariaDB, "database", "user", "password", "localhost", 3306, maxConnections, timeout)</span>
+<span class="hljs-comment"># let rdb = dbOpen(PostgreSQL, databaseUrl = asDatabaseUrl("postgresql://user:password@localhost:5432/database"), maxConnections=maxConnections, timeout=timeout)</span>
+<span class="hljs-comment"># let surreal = dbOpen(SurrealDB, "test_ns" "test_db", "user", "password" "http://localhost", 8000, maxConnections, timeout)</span>
+
+<span class="hljs-keyword">proc</span> main()<span class="hljs-meta">{.async.}</span> =
+  <span class="hljs-keyword">let</span> <span class="hljs-built_in">result</span> = await rdb
+                    .table(<span class="hljs-string">"users"</span>)
+                    .select(<span class="hljs-string">"id"</span>, <span class="hljs-string">"email"</span>, <span class="hljs-string">"name"</span>)
+                    .limit(<span class="hljs-number">5</span>)
+                    .offset(<span class="hljs-number">10</span>)
+                    .get()
+  echo <span class="hljs-built_in">result</span>
+
+waitFor main()
+
+&gt;&gt; <span class="hljs-type">SELECT</span> id, email, name <span class="hljs-type">FROM</span> users <span class="hljs-type">LIMIT</span> <span class="hljs-number">5</span> <span class="hljs-type">OFFSET</span> <span class="hljs-number">10</span>
+&gt;&gt; @[
+  {<span class="hljs-string">"id"</span>:<span class="hljs-number">11</span>,<span class="hljs-string">"email"</span>:<span class="hljs-string">"user11@gmail.com"</span>,<span class="hljs-string">"name"</span>:<span class="hljs-string">"user11"</span>},
+  {<span class="hljs-string">"id"</span>:<span class="hljs-number">12</span>,<span class="hljs-string">"email"</span>:<span class="hljs-string">"user12@gmail.com"</span>,<span class="hljs-string">"name"</span>:<span class="hljs-string">"user12"</span>},
+  {<span class="hljs-string">"id"</span>:<span class="hljs-number">13</span>,<span class="hljs-string">"email"</span>:<span class="hljs-string">"user13@gmail.com"</span>,<span class="hljs-string">"name"</span>:<span class="hljs-string">"user13"</span>},
+  {<span class="hljs-string">"id"</span>:<span class="hljs-number">14</span>,<span class="hljs-string">"email"</span>:<span class="hljs-string">"user14@gmail.com"</span>,<span class="hljs-string">"name"</span>:<span class="hljs-string">"user14"</span>},
+  {<span class="hljs-string">"id"</span>:<span class="hljs-number">15</span>,<span class="hljs-string">"email"</span>:<span class="hljs-string">"user15@gmail.com"</span>,<span class="hljs-string">"name"</span>:<span class="hljs-string">"user15"</span>}
+]</code></pre>
+<h3 id="readme-schema-builder">Schema Builder</h3>
+<pre><code><span class="hljs-keyword">import</span> allographer/schema_builder
+
+
+rdb.create([
+  table(<span class="hljs-string">"auth"</span>, [
+    <span class="hljs-type">Column</span>.increments(<span class="hljs-string">"id"</span>),
+    <span class="hljs-type">Column</span>.<span class="hljs-type">string</span>(<span class="hljs-string">"name"</span>).nullable(),
+    <span class="hljs-type">Column</span>.timestamp(<span class="hljs-string">"created_at"</span>).default()
+  ]),
+  table(<span class="hljs-string">"users"</span>, [
+    <span class="hljs-type">Column</span>.increments(<span class="hljs-string">"id"</span>),
+    <span class="hljs-type">Column</span>.<span class="hljs-type">string</span>(<span class="hljs-string">"name"</span>),
+    <span class="hljs-type">Column</span>.foreign(<span class="hljs-string">"auth_id"</span>).reference(<span class="hljs-string">"id"</span>).on(<span class="hljs-string">"auth"</span>).onDelete(<span class="hljs-type">SET_NULL</span>)
+  ])
+])
+
+&gt;&gt; <span class="hljs-type">CREATE</span> <span class="hljs-type">TABLE</span> auth (
+    id <span class="hljs-type">INT</span> <span class="hljs-type">NOT</span> <span class="hljs-type">NULL</span> <span class="hljs-type">PRIMARY</span> <span class="hljs-type">KEY</span>,
+    name <span class="hljs-type">VARCHAR</span>,
+    created_at <span class="hljs-type">DATETIME</span> <span class="hljs-type">DEFAULT</span> (<span class="hljs-type">NOW</span>())
+)
+&gt;&gt; <span class="hljs-type">CREATE</span> <span class="hljs-type">TABLE</span> users (
+    id <span class="hljs-type">INT</span> <span class="hljs-type">NOT</span> <span class="hljs-type">NULL</span> <span class="hljs-type">PRIMARY</span> <span class="hljs-type">KEY</span>,
+    name <span class="hljs-type">VARCHAR</span> <span class="hljs-type">NOT</span> <span class="hljs-type">NULL</span>,
+    auth_id <span class="hljs-type">INT</span>,
+    <span class="hljs-type">FOREIGN</span> <span class="hljs-type">KEY</span>(auth_id) <span class="hljs-type">REFERENCES</span> auth(id) <span class="hljs-type">ON</span> <span class="hljs-type">DELETE</span> <span class="hljs-type">SET</span> <span class="hljs-type">NULL</span>
+)
+
+rdb.alter(
+  table(<span class="hljs-string">"users"</span>, [
+    <span class="hljs-type">Column</span>.<span class="hljs-type">string</span>(<span class="hljs-string">"email"</span>).unique().default(<span class="hljs-string">""</span>).add(),
+    <span class="hljs-type">Column</span>.deleteColumn(<span class="hljs-string">"name"</span>)
+  ])
+)
+
+&gt;&gt; <span class="hljs-type">ALTER</span> <span class="hljs-type">TABLE</span> <span class="hljs-string">"users"</span> <span class="hljs-type">ADD</span> <span class="hljs-type">COLUMN</span> 'email' <span class="hljs-type">VARCHAR</span> <span class="hljs-type">UNIQUE</span> <span class="hljs-type">DEFAULT</span> '' <span class="hljs-type">CHECK</span> (length(<span class="hljs-string">"email"</span>) &lt;= <span class="hljs-number">255</span>)
+&gt;&gt; <span class="hljs-type">ALTER</span> <span class="hljs-type">TABLE</span> <span class="hljs-string">"users"</span> <span class="hljs-type">DROP</span> `name`</code></pre>
+<h2 id="readme-index">Index</h2>
+
 <ul>
-<li><a href="#allographer">allographer</a>
-<ul>
-<li><a href="#easy-to-access-rdb">Easy to access Rdb</a>
-<ul>
-<li>  <a href="#query-builder">Query Builder</a></li>
-<li>  <a href="#schema-builder">Schema Builder</a></li>
+<li><a href="#readme-allographer">allographer</a><ul>
+<li><a href="#readme-easy-to-access-rdb">Easy to access Rdb</a><ul>
+<li><a href="#readme-query-builder">Query Builder</a></li>
+<li><a href="#readme-schema-builder">Schema Builder</a></li>
 </ul>
 </li>
-<li>  <a href="#index">Index</a></li>
-<li>  <a href="#install">Install</a></li>
-<li>  <a href="#configuation">Configuation</a></li>
-<li>  <a href="#createing-connection">Createing connection</a></li>
-<li>  <a href="#logging">Logging</a></li>
-<li>  <a href="#documents">Documents</a></li>
-<li><a href="#nim-api-documents">Nim API Documents</a>
-<ul>
-<li>  <a href="#schema-builder-1">Schema Builder</a></li>
-<li>  <a href="#query-builder-for-rdb">Query Builder for RDB</a></li>
-<li>  <a href="#query-builder-for-surrealdb">Query Builder for SurrealDB</a></li>
+<li><a href="#readme-index">Index</a></li>
+<li><a href="#readme-install">Install</a></li>
+<li><a href="#readme-configuation">Configuation</a></li>
+<li><a href="#readme-createing-connection">Createing connection</a></li>
+<li><a href="#readme-logging">Logging</a></li>
+<li><a href="#readme-documents">Documents</a></li>
+<li><a href="#readme-nim-api-documents">Nim API Documents</a><ul>
+<li><a href="#readme-v2">v2</a></li>
 </ul>
 </li>
-<li><a href="#development">Development</a>
-<ul>
-<li>  <a href="#branch-naming-rule">Branch naming rule</a></li>
+<li><a href="#readme-development">Development</a><ul>
+<li><a href="#readme-branch-naming-rule">Branch naming rule</a></li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
-<!--  Created by https://github.com/ekalinin/github-markdown-toc  -->
-<!--  Added by: root, at: Mon Jul 17 07:46:10 UTC 2023  -->
-<!-- te -->
+
+
 <hr />
-<h2>Install</h2>
-<pre>  <code class="language-sh">nimble install allographer
-</code></pre>
-<p>If you get <code>SIGSEGV: Illegal storage access. (Attempt to read from nil?)</code> when trying to use the database you likely have a problem with the library path. On OS X the default is to check for the <code>brew --prefix</code> of the chosen driver, if that doesn&apos;t work it will look in <code>/usr/lib</code> or an environment variable <code>DYLD_xxx_PATH</code> where <code>xxx</code> if your driver: <code>SQLITE</code>, <code>MARIADB</code>, <code>MYSQL</code> or <code>POSTGRES</code>.</p>
-<h2>Configuation</h2>
-<p>Allographer loads emvironment variables of <code>DB_SQLITE</code>, <code>DB_POSTGRES</code>, <code>DB_MYSQL</code> <code>DB_MARIADB</code> and <code>DB_SURREAL</code> to define which process should be <strong>compiled</strong>.<br />
+<h2 id="readme-install">Install</h2>
+<pre><code>nimble install allographer</code></pre>
+<p>If you get <code>SIGSEGV: Illegal storage access. (Attempt to read from nil?)</code> when trying to use the database you likely have a problem with the library path. On OS X the default is to check for the <code>brew --prefix</code> of the chosen driver, if that doesn't work it will look in <code>/usr/lib</code> or an environment variable <code>DYLD_xxx_PATH</code> where <code>xxx</code> if your driver: <code>SQLITE</code>, <code>MARIADB</code>, <code>MYSQL</code> or <code>POSTGRES</code>.</p>
+<h2 id="readme-configuation">Configuation</h2>
+<p>Allographer loads emvironment variables of <code>DB_SQLITE</code>, <code>DB_POSTGRES</code>, <code>DB_MYSQL</code> and <code>DB_MARIADB</code> to define which process should be <strong>compiled</strong>.<br />
+(<code>DB_SURREAL</code> is planned to be supported in v3)<br />
 These environment variables have to be set at compile time, so they have to be written in <code>config.nims</code> not in <code>.env</code>.</p>
 <p>config.nims</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">os</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">putEnv</span>(<span class="str">&quot;DB_SQLITE&quot;</span>, <span class="op">$</span><span class="ide">true</span>)</div></div><div class="line"><div class="line-content"><span class="ide">putEnv</span>(<span class="str">&quot;DB_POSTGRES&quot;</span>, <span class="op">$</span><span class="ide">true</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> os
+
+putEnv(<span class="hljs-string">"DB_SQLITE"</span>, $<span class="hljs-literal">true</span>)
+putEnv(<span class="hljs-string">"DB_POSTGRES"</span>, $<span class="hljs-literal">true</span>)</code></pre>
 <p>In this example, even if your runtime environment lacks <code>mysqlclient-dev</code>, execution will success. However if your runtime environment lacks <code>sqlite3</code>, execution will fail.</p>
-<h2>Createing connection</h2>
+<h2 id="readme-createing-connection">Createing connection</h2>
 <p>Database connection should be definded as singleton variable.</p>
 <p>database.nim</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">allographer</span><span class="op">/</span><span class="ide">connection</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">rdb</span><span class="op">*</span> <span class="op">=</span> <span class="ide">dbOpen</span>(<span class="ide">PostgreSql</span>, <span class="str">&quot;database&quot;</span>, <span class="str">&quot;user&quot;</span>, <span class="str">&quot;password&quot;</span> <span class="str">&quot;localhost&quot;</span>, <span class="num">5432</span>, <span class="ide">maxConnections</span>, <span class="ide">timeout</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># you can create connection for multiple database at same time.</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">sqliteRdb</span><span class="op">*</span> <span class="op">=</span> <span class="ide">dbOpen</span>(<span class="ide">Sqlite3</span>, <span class="str">&quot;/path/to/db/sqlite3.db&quot;</span>, <span class="ide">maxConnections</span><span class="op">=</span><span class="ide">maxConnections</span>, <span class="ide">timeout</span><span class="op">=</span><span class="ide">timeout</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">mysqlRdb</span><span class="op">*</span> <span class="op">=</span> <span class="ide">dbOpen</span>(<span class="ide">MySQL</span>, <span class="str">&quot;database&quot;</span>, <span class="str">&quot;user&quot;</span>, <span class="str">&quot;password&quot;</span> <span class="str">&quot;localhost&quot;</span>, <span class="num">3306</span>, <span class="ide">maxConnections</span>, <span class="ide">timeout</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">mariaRdb</span><span class="op">*</span> <span class="op">=</span> <span class="ide">dbOpen</span>(<span class="ide">MariaDB</span>, <span class="str">&quot;database&quot;</span>, <span class="str">&quot;user&quot;</span>, <span class="str">&quot;password&quot;</span> <span class="str">&quot;localhost&quot;</span>, <span class="num">3306</span>, <span class="ide">maxConnections</span>, <span class="ide">timeout</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">surrealDb</span><span class="op">*</span> <span class="op">=</span> <span class="ide">dbOpen</span>(<span class="ide">SurrealDb</span>, <span class="str">&quot;test_ns&quot;</span> <span class="str">&quot;test_db&quot;</span>, <span class="str">&quot;user&quot;</span>, <span class="str">&quot;password&quot;</span> <span class="str">&quot;http://localhost&quot;</span>, <span class="num">8000</span>, <span class="ide">maxConnections</span>, <span class="ide">timeout</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> allographer/connection
+
+<span class="hljs-keyword">let</span> rdb* = dbOpen(<span class="hljs-type">PostgreSQL</span>, <span class="hljs-string">"database"</span>, <span class="hljs-string">"user"</span>, <span class="hljs-string">"password"</span>, <span class="hljs-string">"localhost"</span>, <span class="hljs-number">5432</span>, maxConnections, timeout)
+
+<span class="hljs-comment"># you can create connection for multiple database at same time.</span>
+<span class="hljs-keyword">let</span> sqliteRdb* = dbOpen(<span class="hljs-type">Sqlite3</span>, <span class="hljs-string">"/path/to/db/sqlite3.db"</span>, maxConnections=maxConnections, timeout=timeout)
+<span class="hljs-keyword">let</span> mysqlRdb* = dbOpen(<span class="hljs-type">MySQL</span>, <span class="hljs-string">"database"</span>, <span class="hljs-string">"user"</span>, <span class="hljs-string">"password"</span>, <span class="hljs-string">"localhost"</span>, <span class="hljs-number">3306</span>, maxConnections, timeout)
+<span class="hljs-keyword">let</span> mariaRdb* = dbOpen(<span class="hljs-type">MariaDB</span>, <span class="hljs-string">"database"</span>, <span class="hljs-string">"user"</span>, <span class="hljs-string">"password"</span>, <span class="hljs-string">"localhost"</span>, <span class="hljs-number">3306</span>, maxConnections, timeout)
+<span class="hljs-keyword">let</span> pgUrlRdb* = dbOpen(<span class="hljs-type">PostgreSQL</span>, databaseUrl = asDatabaseUrl(<span class="hljs-string">"postgresql://user:password@localhost:5432/database"</span>), maxConnections=maxConnections, timeout=timeout)
+<span class="hljs-comment"># let surrealDb* = dbOpen(SurrealDb, "test_ns" "test_db", "user", "password" "http://localhost", 8000, maxConnections, timeout) # planned for v3</span></code></pre>
 <p>Then, call connection when you run query.</p>
 <p>run_sql.nim</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">asyncdispatch</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">allographer</span><span class="op">/</span><span class="ide">query_builder</span></div></div><div class="line"><div class="line-content"><span class="kwd">from</span> <span class="ide">database</span> <span class="kwd">import</span> <span class="ide">rdb</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">main</span>(){<span class="op">.</span><span class="ide">async</span><span class="op">.</span>}<span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">await</span> <span class="ide">rdb</span><span class="op">.</span><span class="ide">table</span>(<span class="str">&quot;users&quot;</span>)<span class="op">.</span><span class="ide">get</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">waitFor</span> <span class="ide">main</span>()</div></div>  </code></pre>
-<h2>Logging</h2>
+<pre><code><span class="hljs-keyword">import</span> asyncdispatch
+<span class="hljs-keyword">import</span> allographer/query_builder
+<span class="hljs-keyword">from</span> database <span class="hljs-keyword">import</span> rdb
+
+<span class="hljs-keyword">proc</span> main()<span class="hljs-meta">{.async.}</span>=
+  echo await rdb.table(<span class="hljs-string">"users"</span>).get()
+
+waitFor main()</code></pre>
+<h2 id="readme-logging">Logging</h2>
 <p>Please set args in <code>dbOpen()</code></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">dbOpen</span><span class="op">*</span>(<span class="ide">driver</span>:<span class="ide">Driver</span>, <span class="ide">database</span>:<span class="ide">string</span><span class="op">=</span><span class="str">&quot;&quot;</span>, <span class="ide">user</span>:<span class="ide">string</span><span class="op">=</span><span class="str">&quot;&quot;</span>, <span class="ide">password</span>:<span class="ide">string</span><span class="op">=</span><span class="str">&quot;&quot;</span>,</div></div><div class="line"><div class="line-content">            <span class="ide">host</span>: <span class="ide">string</span><span class="op">=</span><span class="str">&quot;&quot;</span>, <span class="ide">port</span><span class="op">=</span><span class="num">0</span>, <span class="ide">maxConnections</span><span class="op">=</span><span class="num">1</span>, <span class="ide">timeout</span><span class="op">=</span><span class="num">30</span>,</div></div><div class="line"><div class="line-content">            <span class="ide">shouldDisplayLog</span><span class="op">=</span><span class="ide">false</span>, <span class="ide">shouldOutputLogFile</span><span class="op">=</span><span class="ide">false</span>, <span class="ide">logDir</span><span class="op">=</span><span class="str">&quot;&quot;</span>):<span class="ide">Rdb</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> dbOpen*(driver:<span class="hljs-type">Driver</span>, database:<span class="hljs-type">string</span>=<span class="hljs-string">""</span>, user:<span class="hljs-type">string</span>=<span class="hljs-string">""</span>, password:<span class="hljs-type">string</span>=<span class="hljs-string">""</span>,
+            host: <span class="hljs-type">string</span>=<span class="hljs-string">""</span>, port=<span class="hljs-number">0</span>, maxConnections=<span class="hljs-number">1</span>, timeout=<span class="hljs-number">30</span>,
+            shouldDisplayLog=<span class="hljs-literal">false</span>, shouldOutputLogFile=<span class="hljs-literal">false</span>, logDir=<span class="hljs-string">""</span>):<span class="hljs-type">Rdb</span></code></pre>
 <ul>
 <li>shouldDisplayLog: Whether display logging in terminal console or not.</li>
 <li>shouldOutputLogFile: Whether output logging in log file or not.</li>
 <li>logDir: Define logging dir path.</li>
 </ul>
-<h2>Documents</h2>
-<p><a href="./documents/rdb/schema_builder.md">Schema Builder for RDB</a><br />
-<a href="./documents/rdb/query_builder.md">Query Builder for RDB</a><br />
-<a href="./documents/surrealdb/schema_builder.md">Schema Builder for SurrealDB</a><br />
-<a href="./documents/surrealdb/query_builder.md">Query Builder for SurrealDB</a></p>
-<h2>Nim API Documents</h2>
-<h3>v2</h3>
-<p><a href="https://itsumura-h.github.io/nim-allographer/v2/connection.html">connection</a><br />
-<a href="https://itsumura-h.github.io/nim-allographer/v2/schema_builder.html">Schema Builder</a><br />
-<a href="https://itsumura-h.github.io/nim-allographer/v2/query_builder.html">Query Builder</a></p>
-<h3>v1</h3>
-<p><a href="https://itsumura-h.github.io/nim-allographer/v1/connection.html">connection</a><br />
-<a href="https://itsumura-h.github.io/nim-allographer/v1/schema_builder.html">Schema Builder</a><br />
-<a href="https://itsumura-h.github.io/nim-allographer/v1/query_builder.html">Query Builder</a></p>
-<h2>Development</h2>
-<h3>Branch naming rule</h3>
+<h2 id="readme-documents">Documents</h2>
+<p><a href="https://github.com/itsumura-h/nim-allographer/blob/HEAD/documents/rdb/schema_builder.md">Schema Builder for RDB</a><br /><a href="https://github.com/itsumura-h/nim-allographer/blob/HEAD/documents/rdb/query_builder.md">Query Builder for RDB</a><br /><a href="https://github.com/itsumura-h/nim-allographer/blob/HEAD/documents/surrealdb/schema_builder.md">Schema Builder for SurrealDB</a> (planned for v3)<br /><a href="https://github.com/itsumura-h/nim-allographer/blob/HEAD/documents/surrealdb/query_builder.md">Query Builder for SurrealDB</a> (planned for v3)</p>
+<h2 id="readme-nim-api-documents">Nim API Documents</h2>
+<h3 id="readme-v2">v2</h3>
+<p><a href="https://itsumura-h.github.io/nim-allographer/v2/connection.html">connection</a><br /><a href="https://itsumura-h.github.io/nim-allographer/v2/schema_builder.html">Schema Builder</a><br /><a href="https://itsumura-h.github.io/nim-allographer/v2/query_builder.html">Query Builder</a></p>
+<h2 id="readme-development">Development</h2>
+<h3 id="readme-branch-naming-rule">Branch naming rule</h3>
 <p>Please create this branch name when you will create a new pull request.</p>
 <table>
 <thead>
@@ -199,8 +709,7 @@ These environment variables have to be set at compile time, so they have to be w
 <th>Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>feature-***</td>
 <td>New feature branch</td>
 </tr>
@@ -211,83 +720,23 @@ These environment variables have to be set at compile time, so they have to be w
 <tr>
 <td>chore-***</td>
 <td>Chore work or maintenance</td>
-</tr></tbody></table>
+</tr>
+</tbody></table>
 <p>This naming rule automatically labels the pull request.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/itsumura-h/nim-allographer">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

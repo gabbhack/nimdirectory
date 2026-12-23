@@ -1,171 +1,619 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>nimble · Nim Package Directory</title>
+  <meta name="description" content="Nimble package manager">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/nimble.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="nimble · Nim Package Directory">
+  <meta property="og:description" content="Nimble package manager">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/nimble.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nimble.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="nimble · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="nimble · Nim Package Directory">
+  <meta name="twitter:description" content="Nimble package manager">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nimble.jpg">
+  <meta name="twitter:image:alt" content="nimble · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">nimble</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">app</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">binary</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">package</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">manager</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Nimble package manager</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install nimble" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nimble"
+           data-pagefind-sort="catalog:1623" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">nimble</h1>
+      <span class="version">0.28.1</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Nimble package manager</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=app">app</a>
+      
+        <a class="tag" href="/?tag=binary">binary</a>
+      
+        <a class="tag" href="/?tag=package">package</a>
+      
+        <a class="tag" href="/?tag=manager">manager</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <p class="no-readme"><i>The package README is not present or from an unsupported forge.</i></p>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        BSD
-                    </p>
-                
-
-                
-                    <p> <a href="https://github.com/nim-lang/nimble">Project website</a> </p>
-                
-
-                
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use nimble">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
             </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install nimble">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/nim-lang/nimble">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
         </div>
-    </div>
-</div>
-</div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Dominik Picheta</dd>
+          <dt>Owner</dt> <dd>nim-lang</dd>
+          <dt>License</dt> <dd>BSD</dd>
+          <dt>Last commit</dt> <dd>2026-12-22</dd>
+          <dt>Stars</dt> <dd>1,412</dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">102,037</a></dd>
+          <dt>Forks</dt> <dd>217</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/nim-lang/nimble/releases/tag/v0.28.1">v0.28.1</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/nim-lang/nimble/blob/HEAD/nimble.nimble">nimble.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.6.20</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (2)</summary>
+          <ul><li><a href="/pkg/choosenim.html">choosenim</a></li><li><a href="/pkg/unimcli.html">unimcli</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>48</span></a>
+        
+        <a href="https://github.com/nim-lang/nimble/blob/HEAD/readme.markdown" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/nim-lang/nimble/stargazers">1,412</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/nim-lang/nimble/forks">217</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/nim-lang/nimble/issues">221</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/nim-lang/nimble/pulls">44</a></dd></div>
+  </dl>
+  <p>Repository created 2011-01-27. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+    <p><a href="#releases">102,037 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 216</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 120 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 216. Values below.">
+        
+          <rect x="1" y="94" width="8" height="6"><title>2014: 14</title></rect>
+        
+          <rect x="11" y="31" width="8" height="69"><title>2015: 148</title></rect>
+        
+          <rect x="21" y="59" width="8" height="41"><title>2016: 89</title></rect>
+        
+          <rect x="31" y="26" width="8" height="74"><title>2017: 159</title></rect>
+        
+          <rect x="41" y="17" width="8" height="83"><title>2018: 180</title></rect>
+        
+          <rect x="51" y="24" width="8" height="76"><title>2019: 164</title></rect>
+        
+          <rect x="61" y="0" width="8" height="100"><title>2020: 216</title></rect>
+        
+          <rect x="71" y="20" width="8" height="80"><title>2021: 172</title></rect>
+        
+          <rect x="81" y="31" width="8" height="69"><title>2022: 148</title></rect>
+        
+          <rect x="91" y="17" width="8" height="83"><title>2023: 179</title></rect>
+        
+          <rect x="101" y="56" width="8" height="44"><title>2024: 96</title></rect>
+        
+          <rect x="111" y="73" width="8" height="27"><title>2025: 59</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2014</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2014</dt><dd>14</dd><dt>2015</dt><dd>148</dd><dt>2016</dt><dd>89</dd><dt>2017</dt><dd>159</dd><dt>2018</dt><dd>180</dd><dt>2019</dt><dd>164</dd><dt>2020</dt><dd>216</dd><dt>2021</dt><dd>172</dd><dt>2022</dt><dd>148</dd><dt>2023</dt><dd>179</dd><dt>2024</dt><dd>96</dd><dt>2025</dt><dd>59</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <div class="download-summary">
+        <div>
+          <h2>Release file downloads</h2>
+          <strong>102,037</strong>
+          <span>All versions · all time</span>
+        </div>
+        
+          <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="47.12800258729676 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="13.895939708145084 100" stroke-dashoffset="-47.12800258729676" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="38.97605770455815 100" stroke-dashoffset="-61.02394229544185" transform="rotate(-90 51 51)"/>
+            
+          </svg>
+          <dl class="split-key">
+            <div><dt>v0.26.0</dt><dd>47.1%</dd></div><div><dt>v0.26.2</dt><dd>13.9%</dd></div><div><dt>Other versions</dt><dd>39.0%</dd></div>
+          </dl>
+        
       </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+      <p>GitHub release files only. Excludes automatic source archives and doesn’t measure installs.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th><th>Share</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.28.1">v0.28.1</a><time datetime="2026-12-10">2026-12-10</time></td>
+          <td>2026-12-10</td>
+          <td>4,444</td>
+          <td>4.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.28.0">v0.28.0</a><time datetime="2026-11-26">2026-11-26</time></td>
+          <td>2026-11-26</td>
+          <td>4,673</td>
+          <td>4.6%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.26.2">v0.26.2</a><time datetime="2026-10-23">2026-10-23</time></td>
+          <td>2026-10-23</td>
+          <td>14,179</td>
+          <td>13.9%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.26.1">v0.26.1</a><time datetime="2026-10-19">2026-10-19</time></td>
+          <td>2026-10-19</td>
+          <td>9,218</td>
+          <td>9.0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.26.0">v0.26.0</a><time datetime="2026-09-25">2026-09-25</time></td>
+          <td>2026-09-25</td>
+          <td>48,088</td>
+          <td>47.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.24.1">v0.24.1</a><time datetime="2026-07-15">2026-07-15</time></td>
+          <td>2026-07-15</td>
+          <td>5,578</td>
+          <td>5.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.24.0">v0.24.0</a><time datetime="2026-07-10">2026-07-10</time></td>
+          <td>2026-07-10</td>
+          <td>177</td>
+          <td>0.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.22.3">v0.22.3</a><time datetime="2026-03-26">2026-03-26</time></td>
+          <td>2026-03-26</td>
+          <td>2,262</td>
+          <td>2.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.22.2">v0.22.2</a><time datetime="2026-03-06">2026-03-06</time></td>
+          <td>2026-03-06</td>
+          <td>394</td>
+          <td>0.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.22.1">v0.22.1</a><time datetime="2026-02-20">2026-02-20</time></td>
+          <td>2026-02-20</td>
+          <td>295</td>
+          <td>0.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.22.0">v0.22.0</a><time datetime="2026-02-12">2026-02-12</time></td>
+          <td>2026-02-12</td>
+          <td>297</td>
+          <td>0.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.20.1">v0.20.1</a><time datetime="2025-07-17">2025-07-17</time></td>
+          <td>2025-07-17</td>
+          <td>5,103</td>
+          <td>5.0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.20.0">v0.20.0</a><time datetime="2025-07-08">2025-07-08</time></td>
+          <td>2025-07-08</td>
+          <td>113</td>
+          <td>0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.18.2">v0.18.2</a><time datetime="2025-03-27">2025-03-27</time></td>
+          <td>2025-03-27</td>
+          <td>1,141</td>
+          <td>1.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.18.0">v0.18.0</a><time datetime="2025-03-19">2025-03-19</time></td>
+          <td>2025-03-19</td>
+          <td>199</td>
+          <td>0.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.16.4">v0.16.4</a><time datetime="2024-12-13">2024-12-13</time></td>
+          <td>2024-12-13</td>
+          <td>2,552</td>
+          <td>2.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.16.3">v0.16.3</a><time datetime="2024-11-15">2024-11-15</time></td>
+          <td>2024-11-15</td>
+          <td>622</td>
+          <td>0.6%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.16.2">v0.16.2</a><time datetime="2024-10-11">2024-10-11</time></td>
+          <td>2024-10-11</td>
+          <td>329</td>
+          <td>0.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.16.1">v0.16.1</a><time datetime="2024-09-13">2024-09-13</time></td>
+          <td>2024-09-13</td>
+          <td>187</td>
+          <td>0.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.16.0">v0.16.0</a><time datetime="2024-07-24">2024-07-24</time></td>
+          <td>2024-07-24</td>
+          <td>183</td>
+          <td>0.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/latest">latest</a> <small>Pre-release</small><time datetime="2023-04-10">2023-04-10</time></td>
+          <td>2023-04-10</td>
+          <td>360</td>
+          <td>0.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.14.2">v0.14.2</a><time datetime="2023-02-20">2023-02-20</time></td>
+          <td>2023-02-20</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.14.1">v0.14.1</a><time datetime="2022-12-16">2022-12-16</time></td>
+          <td>2022-12-16</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.14.0">v0.14.0</a><time datetime="2022-11-23">2022-11-23</time></td>
+          <td>2022-11-23</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.12.0">v0.12.0</a><time datetime="2020-10-14">2020-10-14</time></td>
+          <td>2020-10-14</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.11.4">v0.11.4</a><time datetime="2020-07-23">2020-07-23</time></td>
+          <td>2020-07-23</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.11.2">v0.11.2</a><time datetime="2020-05-02">2020-05-02</time></td>
+          <td>2020-05-02</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.11.0">v0.11.0</a><time datetime="2019-09-22">2019-09-22</time></td>
+          <td>2019-09-22</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.10.2">v0.10.2</a><time datetime="2019-06-03">2019-06-03</time></td>
+          <td>2019-06-03</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.10.0">v0.10.0</a><time datetime="2019-05-27">2019-05-27</time></td>
+          <td>2019-05-27</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.9.0">v0.9.0</a><time datetime="2018-09-19">2018-09-19</time></td>
+          <td>2018-09-19</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.8.10">v0.8.10</a><time datetime="2018-02-23">2018-02-23</time></td>
+          <td>2018-02-23</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.8.8">v0.8.8</a><time datetime="2017-09-03">2017-09-03</time></td>
+          <td>2017-09-03</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.8.6">v0.8.6</a><time datetime="2017-05-05">2017-05-05</time></td>
+          <td>2017-05-05</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.8.4">v0.8.4</a><time datetime="2017-01-29">2017-01-29</time></td>
+          <td>2017-01-29</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.8.2">v0.8.2</a><time datetime="2017-01-08">2017-01-08</time></td>
+          <td>2017-01-08</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.8.0">v0.8.0</a><time datetime="2017-01-05">2017-01-05</time></td>
+          <td>2017-01-05</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.7.10">v0.7.10</a><time datetime="2016-10-09">2016-10-09</time></td>
+          <td>2016-10-09</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.7.8">v0.7.8</a><time datetime="2016-09-29">2016-09-29</time></td>
+          <td>2016-09-29</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.7.6">v0.7.6</a><time datetime="2016-09-26">2016-09-26</time></td>
+          <td>2016-09-26</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.7.4">v0.7.4</a><time datetime="2016-06-06">2016-06-06</time></td>
+          <td>2016-06-06</td>
+          <td>363</td>
+          <td>0.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.7.2">v0.7.2</a><time datetime="2016-02-11">2016-02-11</time></td>
+          <td>2016-02-11</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.7.0">v0.7.0</a><time datetime="2015-12-31">2015-12-31</time></td>
+          <td>2015-12-31</td>
+          <td>205</td>
+          <td>0.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.6.4">v0.6.4</a><time datetime="2015-12-30">2015-12-30</time></td>
+          <td>2015-12-30</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.6.2">v0.6.2</a><time datetime="2015-06-19">2015-06-19</time></td>
+          <td>2015-06-19</td>
+          <td>310</td>
+          <td>0.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.6">v0.6</a><time datetime="2014-12-26">2014-12-26</time></td>
+          <td>2014-12-26</td>
+          <td>587</td>
+          <td>0.6%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.4">v0.4</a><time datetime="2014-06-23">2014-06-23</time></td>
+          <td>2014-06-23</td>
+          <td>124</td>
+          <td>0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/nimble/releases/tag/v0.2">v0.2</a><time datetime="2013-12-30">2013-12-30</time></td>
+          <td>2013-12-30</td>
+          <td>54</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/nim-lang/nimble/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-nimble">Nimble</h1>
+<p>Nimble is the default <em>package manager</em> for the <a href="https://nim-lang.org/">Nim programming language</a>.</p>
+<h2 id="readme-documentation">Documentation</h2>
+<p>Interested in how to use Nimble? See the <a href="https://nim-lang.github.io/nimble/index.html">Nimble Guide</a>,
+where you can learn:</p>
+<ul>
+<li><a href="https://nim-lang.github.io/nimble/use-packages.html">How to install existing packages</a></li>
+<li><a href="https://nim-lang.github.io/nimble/create-packages.html">How to create a Nimble package</a></li>
+<li><a href="https://nim-lang.github.io/nimble/workflow.html">How to use <code>nimble develop</code> workflow</a></li>
+</ul>
+<p>This documentation is for the latest commit of Nimble.
+Nim releases ship with a specific version of Nimble and may
+not contain all the features and fixes described here.
+<code>nimble -v</code> will display the version of Nimble in use.</p>
+<p>The Nimble changelog can be found <a href="https://github.com/nim-lang/nimble/blob/master/changelog.markdown">here</a>.</p>
+<h2 id="readme-contribution">Contribution</h2>
+<p>If you would like to help, feel free to fork and make any additions you see fit and then send a pull request.
+If you have questions about the project, you can ask directly on GitHub or reach out to the <a href="https://github.com/nim-lang/Nim?tab=readme-ov-file#community">Nim community</a>.</p>
+<h2 id="readme-about">About</h2>
+<p>Nimble has been written by <a href="https://picheta.me/">Dominik Picheta</a> with help from
+a number of <a href="https://github.com/nim-lang/nimble/graphs/contributors">contributors</a>.
+It is licensed under the 3-clause BSD license, see <a href="https://github.com/nim-lang/nimble/blob/HEAD/license.txt">license.txt</a>
+for more information.</p>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

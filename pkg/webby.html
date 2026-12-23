@@ -1,214 +1,365 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>webby · Nim Package Directory</title>
+  <meta name="description" content="Web utilities - http headers and query parsing.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/webby.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="webby · Nim Package Directory">
+  <meta property="og:description" content="Web utilities - http headers and query parsing.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/webby.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/webby.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="webby · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="webby · Nim Package Directory">
+  <meta name="twitter:description" content="Web utilities - http headers and query parsing.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/webby.jpg">
+  <meta name="twitter:image:alt" content="webby · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">webby</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">web</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">http</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">uri</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">url</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">headers</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">query</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Web utilities - http headers and query parsing.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install webby" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:webby"
+           data-pagefind-sort="catalog:2928" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">webby</h1>
+      <span class="version">0.2.1</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Web utilities - http headers and query parsing.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=web">web</a>
+      
+        <a class="tag" href="/?tag=http">http</a>
+      
+        <a class="tag" href="/?tag=uri">uri</a>
+      
+        <a class="tag" href="/?tag=url">url</a>
+      
+        <a class="tag" href="/?tag=headers">headers</a>
+      
+        <a class="tag" href="/?tag=query">query</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Webby</h1>
-<p>  <code>nimble install webby</code></p>
-<p>  <img src="https://github.com/treeform/webby/workflows/Github%20Actions/badge.svg" style="max-width: 100%;" alt="Github Actions" /></p>
-<p>  <a href="https://treeform.github.io/webby">API reference</a></p>
-<p>This library has no dependencies other than the Nim standard library.</p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use webby">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install webby">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/treeform/webby">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Andre von Houck and Ryan Oldenburg</dd>
+          <dt>Owner</dt> <dd>treeform</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-08-23</dd>
+          <dt>Stars</dt> <dd>45</dd>
+          
+          <dt>Forks</dt> <dd>8</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/treeform/webby/releases/tag/0.2.1">0.2.1</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/treeform/webby/blob/HEAD/webby.nimble">webby.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (8)</summary>
+          <ul><li><a href="/pkg/puppy.html">puppy</a></li><li><a href="/pkg/gltf.html">gltf</a></li><li><a href="/pkg/mummy.html">mummy</a></li><li><a href="/pkg/depot.html">depot</a></li><li><a href="/pkg/rowdy.html">rowdy</a></li><li><a href="/pkg/curly.html">curly</a></li><li><a href="/pkg/openai_leap.html">openai_leap</a></li><li><a href="/pkg/qummy.html">qummy</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>12</span></a>
+        
+        <a href="https://github.com/treeform/webby/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/treeform/webby/stargazers">45</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/treeform/webby/forks">8</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/treeform/webby/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/treeform/webby/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2022-12-17. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 22</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 40 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 22. Values below.">
+        
+          <rect x="1" y="36" width="8" height="64"><title>2022: 14</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2023: 22</title></rect>
+        
+          <rect x="21" y="59" width="8" height="41"><title>2024: 9</title></rect>
+        
+          <rect x="31" y="91" width="8" height="9"><title>2025: 2</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2022</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2022</dt><dd>14</dd><dt>2023</dt><dd>22</dd><dt>2024</dt><dd>9</dd><dt>2025</dt><dd>2</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/webby/releases/tag/0.2.1">0.2.1</a><time datetime="2024-02-06">2024-02-06</time></td>
+          <td>2024-02-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/webby/releases/tag/0.2.0">0.2.0</a><time datetime="2024-02-03">2024-02-03</time></td>
+          <td>2024-02-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/webby/releases/tag/0.1.9">0.1.9</a><time datetime="2023-04-11">2023-04-11</time></td>
+          <td>2023-04-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/webby/releases/tag/0.1.8">0.1.8</a><time datetime="2023-03-04">2023-03-04</time></td>
+          <td>2023-03-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/webby/releases/tag/0.1.7">0.1.7</a><time datetime="2023-02-07">2023-02-07</time></td>
+          <td>2023-02-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/webby/releases/tag/0.1.6">0.1.6</a><time datetime="2023-01-17">2023-01-17</time></td>
+          <td>2023-01-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/webby/releases/tag/0.1.5">0.1.5</a><time datetime="2023-01-16">2023-01-16</time></td>
+          <td>2023-01-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/webby/releases/tag/0.1.4">0.1.4</a><time datetime="2023-01-12">2023-01-12</time></td>
+          <td>2023-01-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/webby/releases/tag/0.1.3">0.1.3</a><time datetime="2022-12-17">2022-12-17</time></td>
+          <td>2022-12-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/webby/releases/tag/0.1.2">0.1.2</a><time datetime="2022-12-17">2022-12-17</time></td>
+          <td>2022-12-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/webby/releases/tag/0.1.1">0.1.1</a><time datetime="2022-12-17">2022-12-17</time></td>
+          <td>2022-12-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/webby/releases/tag/0.1.0">0.1.0</a><time datetime="2022-12-17">2022-12-17</time></td>
+          <td>2022-12-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/treeform/webby/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <img src="https://raw.githubusercontent.com/treeform/webby/HEAD/docs/webbyBanner.png" loading="lazy" /><h1 id="readme-webby---common-http-data-structures-and-functionality">Webby - Common HTTP data structures and functionality.</h1>
+<p><code>nimby install webby</code></p>
+<p><img src="https://github.com/treeform/webby/workflows/Github%20Actions/badge.svg" alt="Github Actions" loading="lazy" />
+<img src="https://img.shields.io/github/v/release/treeform/webby" alt="GitHub release (latest by date)" loading="lazy" />
+<img src="https://img.shields.io/github/stars/treeform/webby" alt="GitHub Repo stars" loading="lazy" />
+<img src="https://img.shields.io/github/license/treeform/webby" alt="GitHub" loading="lazy" />
+<img src="https://img.shields.io/github/issues/treeform/webby" alt="GitHub issues" loading="lazy" /></p>
+<p><a href="https://treeform.github.io/webby">API reference</a></p>
+<h2 id="readme-about">About</h2>
 <p>Webby is a collection of common HTTP data structures and functionality. This includes things like <code>Url</code>, <code>HttpHeaders</code> and <code>QueryParams</code>.</p>
-<h2>URL</h2>
-<pre>  <code>  foo://admin:hunter1@example.com:8042/over/there?name=ferret#nose
+<p>This library has no dependencies other than the Nim standard library.</p>
+<h2 id="readme-url">URL</h2>
+<pre><code>  foo://admin:hunter1@example.com:8042/over/there?name=ferret#nose
   \_/   \___/ \_____/ \_________/ \__/\_________/ \_________/ \__/
    |      |       |       |        |       |          |         |
 scheme username password hostname port   path       query   fragment
 </code></pre>
 <p>Use <code>parseUrl</code> to parse a URL:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">url</span> <span class="op">=</span> <span class="ide">parseUrl</span>(<span class="str">&quot;foo://admin:hunter1@example.com:8042/over/there?name=ferret#nose&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">url</span><span class="op">.</span><span class="ide">scheme</span> <span class="op">==</span> <span class="str">&quot;foo&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">url</span><span class="op">.</span><span class="ide">username</span> <span class="op">==</span> <span class="str">&quot;admin&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">url</span><span class="op">.</span><span class="ide">password</span> <span class="op">==</span> <span class="str">&quot;hunter1&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">url</span><span class="op">.</span><span class="ide">hostname</span> <span class="op">==</span> <span class="str">&quot;example.com&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">url</span><span class="op">.</span><span class="ide">port</span> <span class="op">==</span> <span class="str">&quot;8042&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">url</span><span class="op">.</span><span class="ide">path</span> <span class="op">==</span> <span class="str">&quot;/over/there&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">url</span><span class="op">.</span><span class="ide">query</span>[<span class="str">&quot;name&quot;</span>] <span class="op">==</span> <span class="str">&quot;ferret&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">url</span><span class="op">.</span><span class="ide">fragment</span> <span class="op">==</span> <span class="str">&quot;nose&quot;</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span> url = parseUrl(<span class="hljs-string">"foo://admin:hunter1@example.com:8042/over/there?name=ferret#nose"</span>)
+url.scheme == <span class="hljs-string">"foo"</span>
+url.username == <span class="hljs-string">"admin"</span>
+url.password == <span class="hljs-string">"hunter1"</span>
+url.hostname == <span class="hljs-string">"example.com"</span>
+url.port == <span class="hljs-string">"8042"</span>
+url.path == <span class="hljs-string">"/over/there"</span>
+url.query[<span class="hljs-string">"name"</span>] == <span class="hljs-string">"ferret"</span>
+url.fragment == <span class="hljs-string">"nose"</span></code></pre>
 <p>Note that the <code>Url</code> fields are stored in decoded form: <code>/%6E%69%6D</code> becomes <code>/nim</code>.</p>
-<h2>HTTP headers</h2>
+<h2 id="readme-http-headers">HTTP headers</h2>
 <p>Create a collection of HTTP headers:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">headers</span>: <span class="ide">HttpHeaders</span></div></div><div class="line"><div class="line-content"><span class="ide">headers</span>[<span class="str">&quot;Content-Type&quot;</span>] <span class="op">=</span> <span class="str">&quot;image/png&quot;</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">var</span> headers: <span class="hljs-type">HttpHeaders</span>
+headers[<span class="hljs-string">"Content-Type"</span>] = <span class="hljs-string">"image/png"</span></code></pre>
 <p>Check if a header is present:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">if</span> <span class="str">&quot;Content-Encoding&quot;</span> <span class="kwd">in</span> <span class="ide">headers</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">headers</span>[<span class="str">&quot;Content-Encoding&quot;</span>]</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">if</span> <span class="hljs-string">"Content-Encoding"</span> <span class="hljs-keyword">in</span> headers:
+  echo headers[<span class="hljs-string">"Content-Encoding"</span>]</code></pre>
 <p>Iterate over the key-value pairs of headers:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">for</span> (<span class="ide">k</span>, <span class="ide">v</span>) <span class="kwd">in</span> <span class="ide">headers</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">k</span>, <span class="str">&quot;: &quot;</span>, <span class="ide">v</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">for</span> (k, v) <span class="hljs-keyword">in</span> headers:
+  echo k, <span class="hljs-string">": "</span>, v</code></pre>
 <p>Entries are stored in the order they are added. Procs like <code>in</code>, <code>[]</code> and <code>[]=</code> are NOT case sensitive.</p>
-<h2>Query parameters</h2>
+<h2 id="readme-query-parameters">Query parameters</h2>
 <p>Parse a form-encoded string:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">search</span> <span class="op">=</span> <span class="str">&quot;name=ferret&amp;age=12&amp;leg=1&amp;leg=2&amp;leg=3&amp;leg=4&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">params</span> <span class="op">=</span> <span class="ide">parseSearch</span>(<span class="ide">search</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span>
+  search = <span class="hljs-string">"name=ferret&amp;age=12&amp;leg=1&amp;leg=2&amp;leg=3&amp;leg=4"</span>
+  params = parseSearch(search)</code></pre>
 <p>Create a collection of query parameters:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">params</span>: <span class="ide">QueryParams</span></div></div><div class="line"><div class="line-content"><span class="ide">params</span>[<span class="str">&quot;hash&quot;</span>] <span class="op">=</span> <span class="str">&quot;17c6d60&quot;</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">var</span> params: <span class="hljs-type">QueryParams</span>
+params[<span class="hljs-string">"hash"</span>] = <span class="hljs-string">"17c6d60"</span></code></pre>
 <p>Check if a parameter is present:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">if</span> <span class="str">&quot;hash&quot;</span> <span class="kwd">in</span> <span class="ide">params</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">params</span>[<span class="str">&quot;hash&quot;</span>]</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">if</span> <span class="hljs-string">"hash"</span> <span class="hljs-keyword">in</span> params:
+  echo params[<span class="hljs-string">"hash"</span>]</code></pre>
 <p>Iterate over the query parameters:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">for</span> (<span class="ide">k</span>, <span class="ide">v</span>) <span class="kwd">in</span> <span class="ide">params</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">k</span>, <span class="str">&quot;: &quot;</span>, <span class="ide">v</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">for</span> (k, v) <span class="hljs-keyword">in</span> params:
+  echo k, <span class="hljs-string">": "</span>, v</code></pre>
 <p>Entries are stored in the order they are added. Procs like <code>in</code>, <code>[]</code> and <code>[]=</code> are case sensitive.</p>
-<h2>Repos using Webby</h2>
+<h2 id="readme-repos-using-webby">Repos using Webby</h2>
 <p>Some libraries using Webby include <a href="https://github.com/guzba/mummy">Mummy</a>, <a href="https://github.com/treeform/puppy">Puppy</a> and <a href="https://github.com/guzba/curly">Curly</a>.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/treeform/webby/">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

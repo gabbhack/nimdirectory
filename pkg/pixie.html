@@ -1,158 +1,737 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>pixie · Nim Package Directory</title>
+  <meta name="description" content="Full-featured 2d graphics library for Nim.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/pixie.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="pixie · Nim Package Directory">
+  <meta property="og:description" content="Full-featured 2d graphics library for Nim.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/pixie.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/pixie.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="pixie · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="pixie · Nim Package Directory">
+  <meta name="twitter:description" content="Full-featured 2d graphics library for Nim.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/pixie.jpg">
+  <meta name="twitter:image:alt" content="pixie · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">pixie</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">images</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">paths</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">stroke</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">fill</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">vector</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">raster</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">png</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">bmp</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">jpg</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">graphics</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">2D</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">svg</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">font</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">opentype</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">truetype</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">text</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Full-featured 2d graphics library for Nim.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install pixie" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:pixie"
+           data-pagefind-sort="catalog:2128" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">pixie</h1>
+      <span class="version">6.1.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Full-featured 2d graphics library for Nim.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=images">images</a>
+      
+        <a class="tag" href="/?tag=paths">paths</a>
+      
+        <a class="tag" href="/?tag=stroke">stroke</a>
+      
+        <a class="tag" href="/?tag=fill">fill</a>
+      
+        <a class="tag" href="/?tag=vector">vector</a>
+      
+        <a class="tag" href="/?tag=raster">raster</a>
+      
+        <a class="tag" href="/?tag=png">png</a>
+      
+        <a class="tag" href="/?tag=bmp">bmp</a>
+      
+        <a class="tag" href="/?tag=jpg">jpg</a>
+      
+        <a class="tag" href="/?tag=graphics">graphics</a>
+      
+        <a class="tag" href="/?tag=2D">2D</a>
+      
+        <a class="tag" href="/?tag=svg">svg</a>
+      
+        <a class="tag" href="/?tag=font">font</a>
+      
+        <a class="tag" href="/?tag=opentype">opentype</a>
+      
+        <a class="tag" href="/?tag=truetype">truetype</a>
+      
+        <a class="tag" href="/?tag=text">text</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><img src="docs/banner.png" style="max-width: 100%;" />
-<p>👏 👏 👏 Check out video about the library: <a href="https://www.youtube.com/watch?v=8acDfUIwLnk">A full-featured 2D graphics library for Nim (NimConf 2021)</a> 👏 👏 👏</p>
-<h1>Pixie - A full-featured 2D graphics library for Nim</h1>
-<p>Pixie is a 2D graphics library similar to <a href="https://www.cairographics.org/">Cairo</a> and <a href="https://skia.org">Skia</a> written entirely in Nim.</p>
-<p>This library is being actively developed and we&apos;d be happy for you to use it.</p>
-<p>  <code>nimble install pixie</code></p>
-<p>  <img src="https://github.com/treeform/pixie/workflows/Github%20Actions/badge.svg" style="max-width: 100%;" alt="Github Actions" /></p>
-<p>  <a href="https://treeform.github.io/pixie">API reference</a></p>
-<p>  <a href="https://github.com/treeform/pixiebook">Pixie Book</a></p>
-<h3>Videos</h3>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use pixie">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install pixie">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/treeform/pixie">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Andre von Houck and Ryan Oldenburg</dd>
+          <dt>Owner</dt> <dd>treeform</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-12-03</dd>
+          <dt>Stars</dt> <dd>819</dd>
+          
+          <dt>Forks</dt> <dd>41</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/treeform/pixie/releases/tag/6.1.0">6.1.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/treeform/pixie/blob/HEAD/pixie.nimble">pixie.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (8)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
+            
+              <li><a href="/pkg/vmath.html">vmath &gt;= 3.0.0</a></li>
+            
+              <li><a href="/pkg/chroma.html">chroma &gt;= 1.0.0</a></li>
+            
+              <li>https://github.com/treeform/zippy#head</li>
+            
+              <li><a href="/pkg/flatty.html">flatty &gt;= 0.3.4</a></li>
+            
+              <li><a href="/pkg/nimsimd.html">nimsimd &gt;= 1.3.2</a></li>
+            
+              <li><a href="/pkg/bumpy.html">bumpy &gt;= 1.1.3</a></li>
+            
+              <li><a href="/pkg/crunchy.html">crunchy &gt;= 0.1.11</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (19)</summary>
+          <ul><li><a href="/pkg/typography.html">typography</a></li><li><a href="/pkg/shady.html">shady</a></li><li><a href="/pkg/windy.html">windy</a></li><li><a href="/pkg/silky.html">silky</a></li><li><a href="/pkg/metal4.html">metal4</a></li><li><a href="/pkg/ogl46.html">ogl46</a></li><li><a href="/pkg/gltf.html">gltf</a></li><li><a href="/pkg/ginger.html">ginger</a></li><li><a href="/pkg/steganography.html">steganography</a></li><li><a href="/pkg/nimtesseract.html">nimtesseract</a></li><li><a href="/pkg/fidgetty.html">fidgetty</a></li><li><a href="/pkg/nico_font_tool.html">nico_font_tool</a></li><li><a href="/pkg/perceptual.html">perceptual</a></li><li><a href="/pkg/facedetect.html">facedetect</a></li><li><a href="/pkg/pixienator.html">pixienator</a></li><li><a href="/pkg/ferusgfx.html">ferusgfx</a></li><li><a href="/pkg/diffy.html">diffy</a></li><li><a href="/pkg/figdraw.html">figdraw</a></li><li><a href="/pkg/iconbundler.html">iconbundler</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>67</span></a>
+        
+        <a href="https://github.com/treeform/pixie/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/treeform/pixie/stargazers">819</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/treeform/pixie/forks">41</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/treeform/pixie/issues">12</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/treeform/pixie/pulls">9</a></dd></div>
+  </dl>
+  <p>Repository created 2020-11-20. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 420</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 60 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 420. Values below.">
+        
+          <rect x="1" y="93" width="8" height="7"><title>2020: 30</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2021: 420</title></rect>
+        
+          <rect x="21" y="62" width="8" height="38"><title>2022: 159</title></rect>
+        
+          <rect x="31" y="74" width="8" height="26"><title>2023: 108</title></rect>
+        
+          <rect x="41" y="86" width="8" height="14"><title>2024: 60</title></rect>
+        
+          <rect x="51" y="91" width="8" height="9"><title>2025: 36</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2020</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2020</dt><dd>30</dd><dt>2021</dt><dd>420</dd><dt>2022</dt><dd>159</dd><dt>2023</dt><dd>108</dd><dt>2024</dt><dd>60</dd><dt>2025</dt><dd>36</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/6.1.0">6.1.0</a><time datetime="2026-05-25">2026-05-25</time></td>
+          <td>2026-05-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/6.0.0">6.0.0</a><time datetime="2026-04-16">2026-04-16</time></td>
+          <td>2026-04-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/5.1.0">5.1.0</a><time datetime="2025-09-19">2025-09-19</time></td>
+          <td>2025-09-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/5.0.7">5.0.7</a><time datetime="2024-04-28">2024-04-28</time></td>
+          <td>2024-04-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/5.0.6">5.0.6</a><time datetime="2023-01-25">2023-01-25</time></td>
+          <td>2023-01-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/5.0.5">5.0.5</a><time datetime="2023-01-11">2023-01-11</time></td>
+          <td>2023-01-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/5.0.4">5.0.4</a><time datetime="2022-12-18">2022-12-18</time></td>
+          <td>2022-12-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/5.0.3">5.0.3</a><time datetime="2022-12-17">2022-12-17</time></td>
+          <td>2022-12-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/5.0.2">5.0.2</a><time datetime="2022-12-10">2022-12-10</time></td>
+          <td>2022-12-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/5.0.1">5.0.1</a><time datetime="2022-08-09">2022-08-09</time></td>
+          <td>2022-08-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/5.0.0">5.0.0</a><time datetime="2022-08-09">2022-08-09</time></td>
+          <td>2022-08-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/4.4.0">4.4.0</a><time datetime="2022-06-21">2022-06-21</time></td>
+          <td>2022-06-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/4.3.0">4.3.0</a><time datetime="2022-05-23">2022-05-23</time></td>
+          <td>2022-05-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/4.2.0">4.2.0</a><time datetime="2022-04-27">2022-04-27</time></td>
+          <td>2022-04-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/4.1.0">4.1.0</a><time datetime="2022-03-22">2022-03-22</time></td>
+          <td>2022-03-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/4.0.5">4.0.5</a><time datetime="2022-03-19">2022-03-19</time></td>
+          <td>2022-03-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/4.0.4">4.0.4</a><time datetime="2022-03-18">2022-03-18</time></td>
+          <td>2022-03-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/4.0.2">4.0.2</a><time datetime="2022-03-14">2022-03-14</time></td>
+          <td>2022-03-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/4.0.1">4.0.1</a><time datetime="2022-02-23">2022-02-23</time></td>
+          <td>2022-02-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/4.0.0">4.0.0</a><time datetime="2022-02-14">2022-02-14</time></td>
+          <td>2022-02-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/3.1.4">3.1.4</a><time datetime="2022-02-06">2022-02-06</time></td>
+          <td>2022-02-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/3.1.3">3.1.3</a><time datetime="2022-01-25">2022-01-25</time></td>
+          <td>2022-01-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/3.1.2">3.1.2</a><time datetime="2021-12-23">2021-12-23</time></td>
+          <td>2021-12-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/3.1.1">3.1.1</a><time datetime="2021-12-16">2021-12-16</time></td>
+          <td>2021-12-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/3.1.0">3.1.0</a><time datetime="2021-12-16">2021-12-16</time></td>
+          <td>2021-12-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/3.0.4">3.0.4</a><time datetime="2021-12-05">2021-12-05</time></td>
+          <td>2021-12-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/3.0.3">3.0.3</a><time datetime="2021-11-19">2021-11-19</time></td>
+          <td>2021-11-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/3.0.2">3.0.2</a><time datetime="2021-10-20">2021-10-20</time></td>
+          <td>2021-10-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/3.0.1">3.0.1</a><time datetime="2021-10-20">2021-10-20</time></td>
+          <td>2021-10-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/3.0.0">3.0.0</a><time datetime="2021-10-04">2021-10-04</time></td>
+          <td>2021-10-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/2.1.1">2.1.1</a><time datetime="2021-07-18">2021-07-18</time></td>
+          <td>2021-07-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/2.1.0">2.1.0</a><time datetime="2021-06-19">2021-06-19</time></td>
+          <td>2021-06-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/2.0.5">2.0.5</a><time datetime="2021-06-18">2021-06-18</time></td>
+          <td>2021-06-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/2.0.4">2.0.4</a><time datetime="2021-06-03">2021-06-03</time></td>
+          <td>2021-06-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/2.0.3">2.0.3</a><time datetime="2021-06-01">2021-06-01</time></td>
+          <td>2021-06-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/2.0.2">2.0.2</a><time datetime="2021-05-29">2021-05-29</time></td>
+          <td>2021-05-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/2.0.1">2.0.1</a><time datetime="2021-05-29">2021-05-29</time></td>
+          <td>2021-05-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/2.0.0">2.0.0</a><time datetime="2021-05-18">2021-05-18</time></td>
+          <td>2021-05-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/1.2.0">1.2.0</a><time datetime="2021-05-12">2021-05-12</time></td>
+          <td>2021-05-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/1.1.3">1.1.3</a><time datetime="2021-04-18">2021-04-18</time></td>
+          <td>2021-04-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/1.1.2">1.1.2</a><time datetime="2021-03-26">2021-03-26</time></td>
+          <td>2021-03-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/1.1.0">1.1.0</a><time datetime="2021-03-12">2021-03-12</time></td>
+          <td>2021-03-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/1.0.5">1.0.5</a><time datetime="2021-03-04">2021-03-04</time></td>
+          <td>2021-03-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/1.0.4">1.0.4</a><time datetime="2021-02-28">2021-02-28</time></td>
+          <td>2021-02-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/1.0.3">1.0.3</a><time datetime="2021-02-27">2021-02-27</time></td>
+          <td>2021-02-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/1.0.2">1.0.2</a><time datetime="2021-02-27">2021-02-27</time></td>
+          <td>2021-02-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/1.0.1">1.0.1</a><time datetime="2021-02-27">2021-02-27</time></td>
+          <td>2021-02-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/1.0.0">1.0.0</a><time datetime="2021-02-26">2021-02-26</time></td>
+          <td>2021-02-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/0.0.21">0.0.21</a><time datetime="2021-02-18">2021-02-18</time></td>
+          <td>2021-02-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/0.0.20">0.0.20</a><time datetime="2021-01-25">2021-01-25</time></td>
+          <td>2021-01-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/0.0.18">0.0.18</a><time datetime="2021-01-25">2021-01-25</time></td>
+          <td>2021-01-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/0.0.17">0.0.17</a><time datetime="2021-01-25">2021-01-25</time></td>
+          <td>2021-01-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/0.0.16">0.0.16</a><time datetime="2021-01-24">2021-01-24</time></td>
+          <td>2021-01-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/0.0.15">0.0.15</a><time datetime="2021-01-23">2021-01-23</time></td>
+          <td>2021-01-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/0.0.14">0.0.14</a><time datetime="2021-01-23">2021-01-23</time></td>
+          <td>2021-01-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/0.0.13">0.0.13</a><time datetime="2021-01-22">2021-01-22</time></td>
+          <td>2021-01-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/0.0.12">0.0.12</a><time datetime="2021-01-22">2021-01-22</time></td>
+          <td>2021-01-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/0.0.11">0.0.11</a><time datetime="2021-01-11">2021-01-11</time></td>
+          <td>2021-01-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/0.0.10">0.0.10</a><time datetime="2021-01-03">2021-01-03</time></td>
+          <td>2021-01-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/0.0.9">0.0.9</a><time datetime="2020-12-30">2020-12-30</time></td>
+          <td>2020-12-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/0.0.8">0.0.8</a><time datetime="2020-12-29">2020-12-29</time></td>
+          <td>2020-12-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/0.0.7">0.0.7</a><time datetime="2020-12-27">2020-12-27</time></td>
+          <td>2020-12-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/0.0.6">0.0.6</a><time datetime="2020-12-11">2020-12-11</time></td>
+          <td>2020-12-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/0.0.5">0.0.5</a><time datetime="2020-12-10">2020-12-10</time></td>
+          <td>2020-12-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/0.0.4">0.0.4</a><time datetime="2020-12-10">2020-12-10</time></td>
+          <td>2020-12-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/0.0.3">0.0.3</a><time datetime="2020-12-03">2020-12-03</time></td>
+          <td>2020-12-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/pixie/releases/tag/0.0.2">0.0.2</a><time datetime="2020-11-22">2020-11-22</time></td>
+          <td>2020-11-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/treeform/pixie/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <img src="https://raw.githubusercontent.com/treeform/pixie/HEAD/docs/banner.png" loading="lazy" /><p>👏 👏 👏 Check out video about the library: <a href="https://www.youtube.com/watch?v=8acDfUIwLnk">A full-featured 2D graphics library for Nim (NimConf 2021)</a> 👏 👏 👏</p>
+<h1 id="readme-pixie---a-full-featured-2d-graphics-library-for-nim">Pixie - A full-featured 2D graphics library for Nim.</h1>
+<p>Pixie is a 2D graphics library similar to <a href="https://www.cairographics.org/">Cairo</a> and <a href="https://skia.org/">Skia</a> written entirely in Nim.</p>
+<p>This library is being actively developed and we'd be happy for you to use it.</p>
+<p><code>nimby install pixie</code></p>
+<p><img src="https://github.com/treeform/pixie/workflows/Github%20Actions/badge.svg" alt="Github Actions" loading="lazy" />
+<img src="https://img.shields.io/github/v/release/treeform/pixie" alt="GitHub release (latest by date)" loading="lazy" />
+<img src="https://img.shields.io/github/stars/treeform/pixie" alt="GitHub Repo stars" loading="lazy" />
+<img src="https://img.shields.io/github/license/treeform/pixie" alt="GitHub" loading="lazy" />
+<img src="https://img.shields.io/github/issues/treeform/pixie" alt="GitHub issues" loading="lazy" /></p>
+<p><a href="https://treeform.github.io/pixie">API reference</a></p>
+<p><a href="https://github.com/treeform/pixiebook">Pixie Book</a></p>
+<h2 id="readme-about">About</h2>
+<p>Pixie includes CPU rasterization, image codecs, text layout, paths, paints, masking, blending, and SIMD-accelerated operations.</p>
+<h3 id="readme-videos">Videos</h3>
 <ul>
-<li>  <a href="https://www.youtube.com/watch?v=Did21OYIrGI">Pixie 5.0 performance improvements</a></li>
-<li>  <a href="https://www.youtube.com/watch?v=vYwD7OynFcg&amp;t=4s">The details of JPEG decoding in Nim</a></li>
-<li>  <a href="https://www.youtube.com/watch?v=8acDfUIwLnk">A full-featured 2D graphics library for Nim (NimConf 2021)</a></li>
+<li><a href="https://www.youtube.com/watch?v=Did21OYIrGI">Pixie 5.0 performance improvements</a></li>
+<li><a href="https://www.youtube.com/watch?v=vYwD7OynFcg&amp;t=4s">The details of JPEG decoding in Nim</a></li>
+<li><a href="https://www.youtube.com/watch?v=8acDfUIwLnk">A full-featured 2D graphics library for Nim (NimConf 2021)</a></li>
 </ul>
 <p>Features:</p>
 <ul>
@@ -166,7 +745,7 @@
 <li>Complex blends: Darken, Multiply, Color Dodge, Hue, Luminosity... etc.</li>
 <li>Many operations are SIMD accelerated.</li>
 </ul>
-<h3>Image file formats</h3>
+<h3 id="readme-image-file-formats">Image file formats</h3>
 <table>
 <thead>
 <tr>
@@ -175,8 +754,7 @@
 <th>Write</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>PNG</td>
 <td>✅</td>
 <td>✅</td>
@@ -184,7 +762,7 @@
 <tr>
 <td>JPEG</td>
 <td>✅</td>
-<td />
+<td></td>
 </tr>
 <tr>
 <td>BMP</td>
@@ -199,19 +777,20 @@
 <tr>
 <td>GIF</td>
 <td>✅</td>
-<td />
+<td></td>
 </tr>
 <tr>
 <td>SVG</td>
 <td>✅</td>
-<td />
+<td></td>
 </tr>
 <tr>
 <td>PPM</td>
 <td>✅</td>
 <td>✅</td>
-</tr></tbody></table>
-<h3>Font file formats</h3>
+</tr>
+</tbody></table>
+<h3 id="readme-font-file-formats">Font file formats</h3>
 <table>
 <thead>
 <tr>
@@ -219,8 +798,7 @@
 <th>Read</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>TTF</td>
 <td>✅</td>
 </tr>
@@ -231,8 +809,9 @@
 <tr>
 <td>SVG</td>
 <td>✅</td>
-</tr></tbody></table>
-<h3>Joins and caps</h3>
+</tr>
+</tbody></table>
+<h3 id="readme-joins-and-caps">Joins and caps</h3>
 <p>Supported Caps:</p>
 <ul>
 <li>Butt</li>
@@ -245,7 +824,7 @@
 <li>Bevel</li>
 <li>Round</li>
 </ul>
-<h3>Blending &amp; masking</h3>
+<h3 id="readme-blending--masking">Blending &amp; masking</h3>
 <p>Supported Blend Modes:</p>
 <ul>
 <li>Normal</li>
@@ -273,7 +852,7 @@
 <li>Intersect Mask</li>
 <li>Exclude Mask</li>
 </ul>
-<h3>SVG style paths:</h3>
+<h3 id="readme-svg-style-paths">SVG style paths:</h3>
 <table>
 <thead>
 <tr>
@@ -282,8 +861,7 @@
 <th>Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>M m</td>
 <td>✅</td>
 <td>move to</td>
@@ -322,157 +900,213 @@
 <td>z</td>
 <td>✅</td>
 <td>close path</td>
-</tr></tbody></table>
-<h3>Pixie + GPU</h3>
+</tr>
+</tbody></table>
+<h3 id="readme-pixie--gpu">Pixie + GPU</h3>
 <p>To learn how to use Pixie for realtime graphics with GPU, check out <a href="https://github.com/treeform/boxy">Boxy</a>.</p>
-<h2>Testing</h2>
-<p>  <code>nimble test</code></p>
-<h2>Examples</h2>
+<h2 id="readme-testing">Testing</h2>
+<p><code>nim r tests/tests.nim</code></p>
+<h2 id="readme-examples">Examples</h2>
 <p><code>git clone https://github.com/treeform/pixie</code> to run examples.</p>
-<h3>Text</h3>
-<p>nim c -r <a href="examples/text.nim">examples/text.nim</a></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">font</span> <span class="op">=</span> <span class="ide">readFont</span>(<span class="str">&quot;examples/data/Roboto-Regular_1.ttf&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">font</span><span class="op">.</span><span class="ide">size</span> <span class="op">=</span> <span class="num">20</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">text</span> <span class="op">=</span> <span class="str">&quot;Typesetting is the arrangement and composition of text in graphic design and publishing in both digital and traditional medias.&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">image</span><span class="op">.</span><span class="ide">fillText</span>(<span class="ide">font</span><span class="op">.</span><span class="ide">typeset</span>(<span class="ide">text</span>, <span class="ide">vec2</span>(<span class="num">180</span>, <span class="num">180</span>)), <span class="ide">translate</span>(<span class="ide">vec2</span>(<span class="num">10</span>, <span class="num">10</span>)))</div></div>  </code></pre>
-<p>  <img src="examples/text.png" style="max-width: 100%;" alt="example output" /></p>
-<h3>Text spans</h3>
-<p>nim c -r <a href="examples/text_spans.nim">examples/text_spans.nim</a></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">typeface</span> <span class="op">=</span> <span class="ide">readTypeface</span>(<span class="str">&quot;examples/data/Ubuntu-Regular_1.ttf&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">newFont</span>(<span class="ide">typeface</span>: <span class="ide">Typeface</span>, <span class="ide">size</span>: <span class="ide">float32</span>, <span class="ide">color</span>: <span class="ide">Color</span>): <span class="ide">Font</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">result</span> <span class="op">=</span> <span class="ide">newFont</span>(<span class="ide">typeface</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">result</span><span class="op">.</span><span class="ide">size</span> <span class="op">=</span> <span class="ide">size</span></div></div><div class="line"><div class="line-content">  <span class="ide">result</span><span class="op">.</span><span class="ide">paint</span><span class="op">.</span><span class="ide">color</span> <span class="op">=</span> <span class="ide">color</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">spans</span> <span class="op">=</span> <span class="op">@</span>[</div></div><div class="line"><div class="line-content">  <span class="ide">newSpan</span>(<span class="str">&quot;verb [with object] &quot;</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">newFont</span>(<span class="ide">typeface</span>, <span class="num">12</span>, <span class="ide">color</span>(<span class="num">0.78125</span>, <span class="num">0.78125</span>, <span class="num">0.78125</span>, <span class="num">1</span>))),</div></div><div class="line"><div class="line-content">  <span class="ide">newSpan</span>(<span class="str">&quot;strallow</span>\n<span class="str">&quot;</span>, <span class="ide">newFont</span>(<span class="ide">typeface</span>, <span class="num">36</span>, <span class="ide">color</span>(<span class="num">0</span>, <span class="num">0</span>, <span class="num">0</span>, <span class="num">1</span>))),</div></div><div class="line"><div class="line-content">  <span class="ide">newSpan</span>(<span class="str">&quot;</span>\n<span class="str">stral·low</span>\n<span class="str">&quot;</span>, <span class="ide">newFont</span>(<span class="ide">typeface</span>, <span class="num">13</span>, <span class="ide">color</span>(<span class="num">0</span>, <span class="num">0.5</span>, <span class="num">0.953125</span>, <span class="num">1</span>))),</div></div><div class="line"><div class="line-content">  <span class="ide">newSpan</span>(<span class="str">&quot;</span>\n<span class="str">1. free (something) from restrictive restrictions </span>\"<span class="str">the regulations are intended to strallow changes in public policy</span>\"<span class="str"> &quot;</span>,</div></div><div class="line"><div class="line-content">      <span class="ide">newFont</span>(<span class="ide">typeface</span>, <span class="num">14</span>, <span class="ide">color</span>(<span class="num">0.3125</span>, <span class="num">0.3125</span>, <span class="num">0.3125</span>, <span class="num">1</span>)))</div></div><div class="line"><div class="line-content">]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">image</span><span class="op">.</span><span class="ide">fillText</span>(<span class="ide">typeset</span>(<span class="ide">spans</span>, <span class="ide">vec2</span>(<span class="num">180</span>, <span class="num">180</span>)), <span class="ide">translate</span>(<span class="ide">vec2</span>(<span class="num">10</span>, <span class="num">10</span>)))</div></div>  </code></pre>
-<p>  <img src="examples/text_spans.png" style="max-width: 100%;" alt="example output" /></p>
-<h3>Square</h3>
-<p>nim c -r <a href="examples/square.nim">examples/square.nim</a></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">ctx</span> <span class="op">=</span> <span class="ide">newContext</span>(<span class="ide">image</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">fillStyle</span> <span class="op">=</span> <span class="ide">rgba</span>(<span class="num">255</span>, <span class="num">0</span>, <span class="num">0</span>, <span class="num">255</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">pos</span> <span class="op">=</span> <span class="ide">vec2</span>(<span class="num">50</span>, <span class="num">50</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">wh</span> <span class="op">=</span> <span class="ide">vec2</span>(<span class="num">100</span>, <span class="num">100</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">fillRect</span>(<span class="ide">rect</span>(<span class="ide">pos</span>, <span class="ide">wh</span>))</div></div>  </code></pre>
-<p>  <img src="examples/square.png" style="max-width: 100%;" alt="example output" /></p>
-<h3>Line</h3>
-<p>nim c -r <a href="examples/line.nim">examples/line.nim</a></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">ctx</span> <span class="op">=</span> <span class="ide">newContext</span>(<span class="ide">image</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">strokeStyle</span> <span class="op">=</span> <span class="str">&quot;#FF5C00&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">lineWidth</span> <span class="op">=</span> <span class="num">10</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">start</span> <span class="op">=</span> <span class="ide">vec2</span>(<span class="num">25</span>, <span class="num">25</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">stop</span> <span class="op">=</span> <span class="ide">vec2</span>(<span class="num">175</span>, <span class="num">175</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">strokeSegment</span>(<span class="ide">segment</span>(<span class="ide">start</span>, <span class="ide">stop</span>))</div></div>  </code></pre>
-<p>  <img src="examples/line.png" style="max-width: 100%;" alt="example output" /></p>
-<h3>Rounded rectangle</h3>
-<p>nim c -r <a href="examples/rounded_rectangle.nim">examples/rounded_rectangle.nim</a></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">ctx</span> <span class="op">=</span> <span class="ide">newContext</span>(<span class="ide">image</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">fillStyle</span> <span class="op">=</span> <span class="ide">rgba</span>(<span class="num">0</span>, <span class="num">255</span>, <span class="num">0</span>, <span class="num">255</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">pos</span> <span class="op">=</span> <span class="ide">vec2</span>(<span class="num">50</span>, <span class="num">50</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">wh</span> <span class="op">=</span> <span class="ide">vec2</span>(<span class="num">100</span>, <span class="num">100</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">r</span> <span class="op">=</span> <span class="num">25.0</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">fillRoundedRect</span>(<span class="ide">rect</span>(<span class="ide">pos</span>, <span class="ide">wh</span>), <span class="ide">r</span>)</div></div>  </code></pre>
-<p>  <img src="examples/rounded_rectangle.png" style="max-width: 100%;" alt="example output" /></p>
-<h3>Heart</h3>
-<p>nim c -r <a href="examples/heart.nim">examples/heart.nim</a></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">image</span><span class="op">.</span><span class="ide">fillPath</span>(</div></div><div class="line"><div class="line-content">  """
+<p>Run <code>nim r tools/gen_readme.nim</code> to refresh the README snippets. To refresh a documentation image, run its example explicitly, such as <code>nim r --path:src examples/heart.nim</code>. Review the visual changes before committing a new PNG.</p>
+<h3 id="readme-text">Text</h3>
+<p>nim c -r <a href="https://github.com/treeform/pixie/blob/HEAD/examples/text.nim">examples/text.nim</a></p>
+<pre><code><span class="hljs-keyword">var</span> font = readFont(<span class="hljs-string">"examples/data/Roboto-Regular_1.ttf"</span>)
+font.size = <span class="hljs-number">20</span>
+
+<span class="hljs-keyword">let</span> text = <span class="hljs-string">"Typesetting is the arrangement and composition of text in graphic design and publishing in both digital and traditional medias."</span>
+
+image.fillText(font.typeset(text, vec2(<span class="hljs-number">180</span>, <span class="hljs-number">180</span>)), translate(vec2(<span class="hljs-number">10</span>, <span class="hljs-number">10</span>)))</code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/pixie/HEAD/examples/text.png" alt="example output" loading="lazy" /></p>
+<h3 id="readme-text-spans">Text spans</h3>
+<p>nim c -r <a href="https://github.com/treeform/pixie/blob/HEAD/examples/text_spans.nim">examples/text_spans.nim</a></p>
+<pre><code><span class="hljs-keyword">let</span> typeface = readTypeface(<span class="hljs-string">"examples/data/Ubuntu-Regular_1.ttf"</span>)
+
+<span class="hljs-keyword">proc</span> newFont(typeface: <span class="hljs-type">Typeface</span>, size: <span class="hljs-type">float32</span>, color: <span class="hljs-type">Color</span>): <span class="hljs-type">Font</span> =
+  <span class="hljs-built_in">result</span> = newFont(typeface)
+  <span class="hljs-built_in">result</span>.size = size
+  <span class="hljs-built_in">result</span>.paint.color = color
+
+<span class="hljs-keyword">let</span> spans = @[
+  newSpan(<span class="hljs-string">"verb [with object] "</span>,
+    newFont(typeface, <span class="hljs-number">12</span>, color(<span class="hljs-number">0</span>.<span class="hljs-number">78125</span>, <span class="hljs-number">0</span>.<span class="hljs-number">78125</span>, <span class="hljs-number">0</span>.<span class="hljs-number">78125</span>, <span class="hljs-number">1</span>))),
+  newSpan(<span class="hljs-string">"strallow\n"</span>, newFont(typeface, <span class="hljs-number">36</span>, color(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">1</span>))),
+  newSpan(<span class="hljs-string">"\nstral·low\n"</span>, newFont(typeface, <span class="hljs-number">13</span>, color(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">5</span>, <span class="hljs-number">0</span>.<span class="hljs-number">953125</span>, <span class="hljs-number">1</span>))),
+  newSpan(<span class="hljs-string">"\n1. free (something) from restrictive restrictions \"the regulations are intended to strallow changes in public policy\" "</span>,
+      newFont(typeface, <span class="hljs-number">14</span>, color(<span class="hljs-number">0</span>.<span class="hljs-number">3125</span>, <span class="hljs-number">0</span>.<span class="hljs-number">3125</span>, <span class="hljs-number">0</span>.<span class="hljs-number">3125</span>, <span class="hljs-number">1</span>)))
+]
+
+image.fillText(typeset(spans, vec2(<span class="hljs-number">180</span>, <span class="hljs-number">180</span>)), translate(vec2(<span class="hljs-number">10</span>, <span class="hljs-number">10</span>)))</code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/pixie/HEAD/examples/text_spans.png" alt="example output" loading="lazy" /></p>
+<h3 id="readme-square">Square</h3>
+<p>nim c -r <a href="https://github.com/treeform/pixie/blob/HEAD/examples/square.nim">examples/square.nim</a></p>
+<pre><code><span class="hljs-keyword">let</span> ctx = newContext(image)
+ctx.fillStyle = rgba(<span class="hljs-number">255</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">255</span>)
+
+<span class="hljs-keyword">let</span>
+  pos = vec2(<span class="hljs-number">50</span>, <span class="hljs-number">50</span>)
+  wh = vec2(<span class="hljs-number">100</span>, <span class="hljs-number">100</span>)
+
+ctx.fillRect(rect(pos, wh))</code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/pixie/HEAD/examples/square.png" alt="example output" loading="lazy" /></p>
+<h3 id="readme-line">Line</h3>
+<p>nim c -r <a href="https://github.com/treeform/pixie/blob/HEAD/examples/line.nim">examples/line.nim</a></p>
+<pre><code><span class="hljs-keyword">let</span> ctx = newContext(image)
+ctx.strokeStyle = <span class="hljs-string">"#FF5C00"</span>
+ctx.lineWidth = <span class="hljs-number">10</span>
+
+<span class="hljs-keyword">let</span>
+  start = vec2(<span class="hljs-number">25</span>, <span class="hljs-number">25</span>)
+  stop = vec2(<span class="hljs-number">175</span>, <span class="hljs-number">175</span>)
+
+ctx.strokeSegment(segment(start, stop))</code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/pixie/HEAD/examples/line.png" alt="example output" loading="lazy" /></p>
+<h3 id="readme-rounded-rectangle">Rounded rectangle</h3>
+<p>nim c -r <a href="https://github.com/treeform/pixie/blob/HEAD/examples/rounded_rectangle.nim">examples/rounded_rectangle.nim</a></p>
+<pre><code><span class="hljs-keyword">let</span> ctx = newContext(image)
+ctx.fillStyle = rgba(<span class="hljs-number">0</span>, <span class="hljs-number">255</span>, <span class="hljs-number">0</span>, <span class="hljs-number">255</span>)
+
+<span class="hljs-keyword">let</span>
+  pos = vec2(<span class="hljs-number">50</span>, <span class="hljs-number">50</span>)
+  wh = vec2(<span class="hljs-number">100</span>, <span class="hljs-number">100</span>)
+  r = <span class="hljs-number">25</span>.<span class="hljs-number">0</span>
+
+ctx.fillRoundedRect(rect(pos, wh), r)</code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/pixie/HEAD/examples/rounded_rectangle.png" alt="example output" loading="lazy" /></p>
+<h3 id="readme-heart">Heart</h3>
+<p>nim c -r <a href="https://github.com/treeform/pixie/blob/HEAD/examples/heart.nim">examples/heart.nim</a></p>
+<pre><code>image.fillPath(
+  <span class="hljs-string">"""
     M 20 60
     A 40 40 90 0 1 100 60
     A 40 40 90 0 1 180 60
     Q 180 120 100 180
     Q 20 120 20 60
     z
-  """,</div></div><div class="line"><div class="line-content">  <span class="ide">parseHtmlColor</span>(<span class="str">&quot;#FC427B&quot;</span>)<span class="op">.</span><span class="ide">rgba</span></div></div><div class="line"><div class="line-content">)</div></div>  </code></pre>
-<p>  <img src="examples/heart.png" style="max-width: 100%;" alt="example output" /></p>
-<h3>Masking</h3>
-<p>nim c -r <a href="examples/masking.nim">examples/masking.nim</a></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">ctx</span> <span class="op">=</span> <span class="ide">newContext</span>(<span class="ide">lines</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">strokeStyle</span> <span class="op">=</span> <span class="str">&quot;#F8D1DD&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">lineWidth</span> <span class="op">=</span> <span class="num">30</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">strokeSegment</span>(<span class="ide">segment</span>(<span class="ide">vec2</span>(<span class="num">25</span>, <span class="num">25</span>), <span class="ide">vec2</span>(<span class="num">175</span>, <span class="num">175</span>)))</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">strokeSegment</span>(<span class="ide">segment</span>(<span class="ide">vec2</span>(<span class="num">25</span>, <span class="num">175</span>), <span class="ide">vec2</span>(<span class="num">175</span>, <span class="num">25</span>)))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">mask</span><span class="op">.</span><span class="ide">fillPath</span>(</div></div><div class="line"><div class="line-content">  """
+  """</span>,
+  parseHtmlColor(<span class="hljs-string">"#FC427B"</span>).rgba
+)</code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/pixie/HEAD/examples/heart.png" alt="example output" loading="lazy" /></p>
+<h3 id="readme-masking">Masking</h3>
+<p>nim c -r <a href="https://github.com/treeform/pixie/blob/HEAD/examples/masking.nim">examples/masking.nim</a></p>
+<pre><code><span class="hljs-keyword">let</span> ctx = newContext(lines)
+ctx.strokeStyle = <span class="hljs-string">"#F8D1DD"</span>
+ctx.lineWidth = <span class="hljs-number">30</span>
+
+ctx.strokeSegment(segment(vec2(<span class="hljs-number">25</span>, <span class="hljs-number">25</span>), vec2(<span class="hljs-number">175</span>, <span class="hljs-number">175</span>)))
+ctx.strokeSegment(segment(vec2(<span class="hljs-number">25</span>, <span class="hljs-number">175</span>), vec2(<span class="hljs-number">175</span>, <span class="hljs-number">25</span>)))
+
+mask.fillPath(
+  <span class="hljs-string">"""
     M 20 60
     A 40 40 90 0 1 100 60
     A 40 40 90 0 1 180 60
     Q 180 120 100 180
     Q 20 120 20 60
     z
-  """,</div></div><div class="line"><div class="line-content">  <span class="ide">color</span>(<span class="num">1</span>, <span class="num">1</span>, <span class="num">1</span>, <span class="num">1</span>)</div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"><span class="ide">lines</span><span class="op">.</span><span class="ide">draw</span>(<span class="ide">mask</span>, <span class="ide">blendMode</span> <span class="op">=</span> <span class="ide">MaskBlend</span>)</div></div><div class="line"><div class="line-content"><span class="ide">image</span><span class="op">.</span><span class="ide">draw</span>(<span class="ide">lines</span>)</div></div>  </code></pre>
-<p>  <img src="examples/masking.png" style="max-width: 100%;" alt="example output" /></p>
-<h3>Gradient</h3>
-<p>nim c -r <a href="examples/gradient.nim">examples/gradient.nim</a></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">paint</span> <span class="op">=</span> <span class="ide">newPaint</span>(<span class="ide">RadialGradientPaint</span>)</div></div><div class="line"><div class="line-content"><span class="ide">paint</span><span class="op">.</span><span class="ide">gradientHandlePositions</span> <span class="op">=</span> <span class="op">@</span>[</div></div><div class="line"><div class="line-content">  <span class="ide">vec2</span>(<span class="num">100</span>, <span class="num">100</span>),</div></div><div class="line"><div class="line-content">  <span class="ide">vec2</span>(<span class="num">200</span>, <span class="num">100</span>),</div></div><div class="line"><div class="line-content">  <span class="ide">vec2</span>(<span class="num">100</span>, <span class="num">200</span>)</div></div><div class="line"><div class="line-content">]</div></div><div class="line"><div class="line-content"><span class="ide">paint</span><span class="op">.</span><span class="ide">gradientStops</span> <span class="op">=</span> <span class="op">@</span>[</div></div><div class="line"><div class="line-content">  <span class="ide">ColorStop</span>(<span class="ide">color</span>: <span class="ide">color</span>(<span class="num">1</span>, <span class="num">0</span>, <span class="num">0</span>, <span class="num">1</span>), <span class="ide">position</span>: <span class="num">0</span>),</div></div><div class="line"><div class="line-content">  <span class="ide">ColorStop</span>(<span class="ide">color</span>: <span class="ide">color</span>(<span class="num">1</span>, <span class="num">0</span>, <span class="num">0</span>, <span class="num">0.15625</span>), <span class="ide">position</span>: <span class="num">1.0</span>),</div></div><div class="line"><div class="line-content">]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">image</span><span class="op">.</span><span class="ide">fillPath</span>(</div></div><div class="line"><div class="line-content">  """
+  """</span>,
+  color(<span class="hljs-number">1</span>, <span class="hljs-number">1</span>, <span class="hljs-number">1</span>, <span class="hljs-number">1</span>)
+)
+lines.draw(mask, blendMode = <span class="hljs-type">MaskBlend</span>)
+image.draw(lines)</code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/pixie/HEAD/examples/masking.png" alt="example output" loading="lazy" /></p>
+<h3 id="readme-gradient">Gradient</h3>
+<p>nim c -r <a href="https://github.com/treeform/pixie/blob/HEAD/examples/gradient.nim">examples/gradient.nim</a></p>
+<pre><code><span class="hljs-keyword">let</span> paint = newPaint(<span class="hljs-type">RadialGradientPaint</span>)
+paint.gradientHandlePositions = @[
+  vec2(<span class="hljs-number">100</span>, <span class="hljs-number">100</span>),
+  vec2(<span class="hljs-number">200</span>, <span class="hljs-number">100</span>),
+  vec2(<span class="hljs-number">100</span>, <span class="hljs-number">200</span>)
+]
+paint.gradientStops = @[
+  <span class="hljs-type">ColorStop</span>(color: color(<span class="hljs-number">1</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">1</span>), position: <span class="hljs-number">0</span>),
+  <span class="hljs-type">ColorStop</span>(color: color(<span class="hljs-number">1</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">15625</span>), position: <span class="hljs-number">1</span>.<span class="hljs-number">0</span>),
+]
+
+image.fillPath(
+  <span class="hljs-string">"""
     M 20 60
     A 40 40 90 0 1 100 60
     A 40 40 90 0 1 180 60
     Q 180 120 100 180
     Q 20 120 20 60
     z
-  """,</div></div><div class="line"><div class="line-content">  <span class="ide">paint</span></div></div><div class="line"><div class="line-content">)</div></div>  </code></pre>
-<p>  <img src="examples/gradient.png" style="max-width: 100%;" alt="example output" /></p>
-<h3>Image tiled</h3>
-<p>nim c -r <a href="examples/image_tiled.nim">examples/image_tiled.nim</a></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">path</span> <span class="op">=</span> <span class="ide">newPath</span>()</div></div><div class="line"><div class="line-content"><span class="ide">path</span><span class="op">.</span><span class="ide">polygon</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">vec2</span>(<span class="num">100</span>, <span class="num">100</span>),</div></div><div class="line"><div class="line-content">  <span class="num">70</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">sides</span> <span class="op">=</span> <span class="num">8</span></div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">paint</span> <span class="op">=</span> <span class="ide">newPaint</span>(<span class="ide">TiledImagePaint</span>)</div></div><div class="line"><div class="line-content"><span class="ide">paint</span><span class="op">.</span><span class="ide">image</span> <span class="op">=</span> <span class="ide">readImage</span>(<span class="str">&quot;examples/data/mandrill.png&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">paint</span><span class="op">.</span><span class="ide">imageMat</span> <span class="op">=</span> <span class="ide">scale</span>(<span class="ide">vec2</span>(<span class="num">0.08</span>, <span class="num">0.08</span>))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">image</span><span class="op">.</span><span class="ide">fillPath</span>(<span class="ide">path</span>, <span class="ide">paint</span>)</div></div>  </code></pre>
-<p>  <img src="examples/image_tiled.png" style="max-width: 100%;" alt="example output" /></p>
-<h3>Shadow</h3>
-<p>nim c -r <a href="examples/shadow.nim">examples/shadow.nim</a></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">path</span> <span class="op">=</span> <span class="ide">newPath</span>()</div></div><div class="line"><div class="line-content"><span class="ide">path</span><span class="op">.</span><span class="ide">polygon</span>(<span class="ide">vec2</span>(<span class="num">100</span>, <span class="num">100</span>), <span class="num">70</span>, <span class="ide">sides</span> <span class="op">=</span> <span class="num">8</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">polygonImage</span> <span class="op">=</span> <span class="ide">newImage</span>(<span class="num">200</span>, <span class="num">200</span>)</div></div><div class="line"><div class="line-content"><span class="ide">polygonImage</span><span class="op">.</span><span class="ide">fillPath</span>(<span class="ide">path</span>, <span class="ide">rgba</span>(<span class="num">255</span>, <span class="num">255</span>, <span class="num">255</span>, <span class="num">255</span>))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">shadow</span> <span class="op">=</span> <span class="ide">polygonImage</span><span class="op">.</span><span class="ide">shadow</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">offset</span> <span class="op">=</span> <span class="ide">vec2</span>(<span class="num">2</span>, <span class="num">2</span>),</div></div><div class="line"><div class="line-content">  <span class="ide">spread</span> <span class="op">=</span> <span class="num">2</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">blur</span> <span class="op">=</span> <span class="num">10</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">color</span> <span class="op">=</span> <span class="ide">rgba</span>(<span class="num">0</span>, <span class="num">0</span>, <span class="num">0</span>, <span class="num">200</span>)</div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">image</span><span class="op">.</span><span class="ide">draw</span>(<span class="ide">shadow</span>)</div></div><div class="line"><div class="line-content"><span class="ide">image</span><span class="op">.</span><span class="ide">draw</span>(<span class="ide">polygonImage</span>)</div></div>  </code></pre>
-<p>  <img src="examples/shadow.png" style="max-width: 100%;" alt="example output" /></p>
-<h3>Blur</h3>
-<p>nim c -r <a href="examples/blur.nim">examples/blur.nim</a></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">path</span> <span class="op">=</span> <span class="ide">newPath</span>()</div></div><div class="line"><div class="line-content"><span class="ide">path</span><span class="op">.</span><span class="ide">polygon</span>(<span class="ide">vec2</span>(<span class="num">100</span>, <span class="num">100</span>), <span class="num">70</span>, <span class="ide">sides</span> <span class="op">=</span> <span class="num">6</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">mask</span> <span class="op">=</span> <span class="ide">newImage</span>(<span class="num">200</span>, <span class="num">200</span>)</div></div><div class="line"><div class="line-content"><span class="ide">mask</span><span class="op">.</span><span class="ide">fillPath</span>(<span class="ide">path</span>, <span class="ide">color</span>(<span class="num">1</span>, <span class="num">1</span>, <span class="num">1</span>, <span class="num">1</span>))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">blur</span><span class="op">.</span><span class="ide">blur</span>(<span class="num">20</span>)</div></div><div class="line"><div class="line-content"><span class="ide">blur</span><span class="op">.</span><span class="ide">draw</span>(<span class="ide">mask</span>, <span class="ide">blendMode</span> <span class="op">=</span> <span class="ide">MaskBlend</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">image</span><span class="op">.</span><span class="ide">draw</span>(<span class="ide">trees</span>)</div></div><div class="line"><div class="line-content"><span class="ide">image</span><span class="op">.</span><span class="ide">draw</span>(<span class="ide">blur</span>)</div></div>  </code></pre>
-<p>  <img src="examples/blur.png" style="max-width: 100%;" alt="example output" /></p>
-<h3>Tiger</h3>
-<p>nim c -r <a href="examples/tiger.nim">examples/tiger.nim</a></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">tiger</span> <span class="op">=</span> <span class="ide">readImage</span>(<span class="str">&quot;examples/data/tiger.svg&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">image</span><span class="op">.</span><span class="ide">draw</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">tiger</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">translate</span>(<span class="ide">vec2</span>(<span class="num">100</span>, <span class="num">100</span>)) <span class="op">*</span></div></div><div class="line"><div class="line-content">  <span class="ide">scale</span>(<span class="ide">vec2</span>(<span class="num">0.2</span>, <span class="num">0.2</span>)) <span class="op">*</span></div></div><div class="line"><div class="line-content">  <span class="ide">translate</span>(<span class="ide">vec2</span>(<span class="op">-</span><span class="num">450</span>, <span class="op">-</span><span class="num">450</span>))</div></div><div class="line"><div class="line-content">)</div></div>  </code></pre>
-<p>  <img src="examples/tiger.png" style="max-width: 100%;" alt="example output" /></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+  """</span>,
+  paint
+)</code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/pixie/HEAD/examples/gradient.png" alt="example output" loading="lazy" /></p>
+<h3 id="readme-image-tiled">Image tiled</h3>
+<p>nim c -r <a href="https://github.com/treeform/pixie/blob/HEAD/examples/image_tiled.nim">examples/image_tiled.nim</a></p>
+<pre><code><span class="hljs-keyword">let</span> path = newPath()
+path.polygon(
+  vec2(<span class="hljs-number">100</span>, <span class="hljs-number">100</span>),
+  <span class="hljs-number">70</span>,
+  sides = <span class="hljs-number">8</span>
+)
 
-                
-                    <p> <a href="https://github.com/treeform/pixie">Project website</a> </p>
-                
+<span class="hljs-keyword">let</span> paint = newPaint(<span class="hljs-type">TiledImagePaint</span>)
+paint.image = readImage(<span class="hljs-string">"examples/data/mandrill.png"</span>)
+paint.imageMat = scale(vec2(<span class="hljs-number">0</span>.<span class="hljs-number">08</span>, <span class="hljs-number">0</span>.<span class="hljs-number">08</span>))
 
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
+image.fillPath(path, paint)</code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/pixie/HEAD/examples/image_tiled.png" alt="example output" loading="lazy" /></p>
+<h3 id="readme-shadow">Shadow</h3>
+<p>nim c -r <a href="https://github.com/treeform/pixie/blob/HEAD/examples/shadow.nim">examples/shadow.nim</a></p>
+<pre><code><span class="hljs-keyword">let</span> path = newPath()
+path.polygon(vec2(<span class="hljs-number">100</span>, <span class="hljs-number">100</span>), <span class="hljs-number">70</span>, sides = <span class="hljs-number">8</span>)
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+<span class="hljs-keyword">let</span> polygonImage = newImage(<span class="hljs-number">200</span>, <span class="hljs-number">200</span>)
+polygonImage.fillPath(path, rgba(<span class="hljs-number">255</span>, <span class="hljs-number">255</span>, <span class="hljs-number">255</span>, <span class="hljs-number">255</span>))
+
+<span class="hljs-keyword">let</span> shadow = polygonImage.shadow(
+  offset = vec2(<span class="hljs-number">2</span>, <span class="hljs-number">2</span>),
+  spread = <span class="hljs-number">2</span>,
+  blur = <span class="hljs-number">10</span>,
+  color = rgba(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">200</span>)
+)
+
+image.draw(shadow)
+image.draw(polygonImage)</code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/pixie/HEAD/examples/shadow.png" alt="example output" loading="lazy" /></p>
+<h3 id="readme-blur">Blur</h3>
+<p>nim c -r <a href="https://github.com/treeform/pixie/blob/HEAD/examples/blur.nim">examples/blur.nim</a></p>
+<pre><code><span class="hljs-keyword">let</span> path = newPath()
+path.polygon(vec2(<span class="hljs-number">100</span>, <span class="hljs-number">100</span>), <span class="hljs-number">70</span>, sides = <span class="hljs-number">6</span>)
+
+<span class="hljs-keyword">let</span> mask = newImage(<span class="hljs-number">200</span>, <span class="hljs-number">200</span>)
+mask.fillPath(path, color(<span class="hljs-number">1</span>, <span class="hljs-number">1</span>, <span class="hljs-number">1</span>, <span class="hljs-number">1</span>))
+
+blur.blur(<span class="hljs-number">20</span>)
+blur.draw(mask, blendMode = <span class="hljs-type">MaskBlend</span>)
+
+image.draw(trees)
+image.draw(blur)</code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/pixie/HEAD/examples/blur.png" alt="example output" loading="lazy" /></p>
+<h3 id="readme-tiger">Tiger</h3>
+<p>nim c -r <a href="https://github.com/treeform/pixie/blob/HEAD/examples/tiger.nim">examples/tiger.nim</a></p>
+<pre><code><span class="hljs-keyword">let</span> tiger = readImage(<span class="hljs-string">"examples/data/tiger.svg"</span>)
+
+image.draw(
+  tiger,
+  translate(vec2(<span class="hljs-number">100</span>, <span class="hljs-number">100</span>)) *
+  scale(vec2(<span class="hljs-number">0</span>.<span class="hljs-number">2</span>, <span class="hljs-number">0</span>.<span class="hljs-number">2</span>)) *
+  translate(vec2(-<span class="hljs-number">450</span>, -<span class="hljs-number">450</span>))
+)</code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/pixie/HEAD/examples/tiger.png" alt="example output" loading="lazy" /></p>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

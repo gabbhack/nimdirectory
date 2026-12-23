@@ -1,266 +1,484 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>denim · Nim Package Directory</title>
+  <meta name="description" content="DENIM - Nim code to Bun.js/Node.js in seconds via NAPI">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/denim.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="denim · Nim Package Directory">
+  <meta property="og:description" content="DENIM - Nim code to Bun.js/Node.js in seconds via NAPI">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/denim.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/denim.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="denim · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="denim · Nim Package Directory">
+  <meta name="twitter:description" content="DENIM - Nim code to Bun.js/Node.js in seconds via NAPI">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/denim.jpg">
+  <meta name="twitter:image:alt" content="denim · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">denim</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">node</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">nodejs</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">bun</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">bunsh</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">napi</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">addon</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">toolkit</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">DENIM - Nim code to Bun.js/Node.js in seconds via NAPI</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install denim" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:denim"
+           data-pagefind-sort="catalog:556" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">denim</h1>
+      <span class="version">0.2.1</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>DENIM - Nim code to Bun.js/Node.js in seconds via NAPI</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=node">node</a>
+      
+        <a class="tag" href="/?tag=nodejs">nodejs</a>
+      
+        <a class="tag" href="/?tag=bun">bun</a>
+      
+        <a class="tag" href="/?tag=bunsh">bunsh</a>
+      
+        <a class="tag" href="/?tag=napi">napi</a>
+      
+        <a class="tag" href="/?tag=addon">addon</a>
+      
+        <a class="tag" href="/?tag=toolkit">toolkit</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><p align="center">
-  <img src="https://github.com/openpeeps/denim/blob/main/.github/denim.png" style="max-width: 100%;" width="210px" alt="Denim" height="210px" /><br />
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use denim">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install denim">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/openpeeps/denim">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>George Lemon</dd>
+          <dt>Owner</dt> <dd>openpeeps</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-10-25</dd>
+          <dt>Stars</dt> <dd>56</dd>
+          
+          <dt>Forks</dt> <dd>1</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/openpeeps/denim/blob/HEAD/denim.nimble">denim.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.6.8</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/openpeeps/denim/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/openpeeps/denim/stargazers">56</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/openpeeps/denim/forks">1</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/openpeeps/denim/issues">1</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/openpeeps/denim/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2021-07-02. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 30</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 30 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 30. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2023: 30</title></rect>
+        
+          <rect x="11" y="67" width="8" height="33"><title>2024: 10</title></rect>
+        
+          <rect x="21" y="87" width="8" height="13"><title>2025: 4</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2023</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2023</dt><dd>30</dd><dt>2024</dt><dd>10</dd><dt>2025</dt><dd>4</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <p align="center">
   Denim - Native NodeJS/BunJS addons powered by Nim<br />👑 Written in Nim language
-</p>
-<p align="center">
+</p><p align="center">
   <code>nimble install denim</code><br /><br />
   <a href="https://openpeeps.github.io/denim">API reference</a><br />
-  <img src="https://github.com/openpeeps/denim/workflows/test/badge.svg" style="max-width: 100%;" alt="Github Actions" />  <img src="https://github.com/openpeeps/denim/workflows/docs/badge.svg" style="max-width: 100%;" alt="Github Actions" />
-</p>
-<h2>😍 Key Features</h2>
+  <img src="https://github.com/openpeeps/denim/workflows/test/badge.svg" alt="Github Actions" loading="lazy" />  <img src="https://github.com/openpeeps/denim/workflows/docs/badge.svg" alt="Github Actions" loading="lazy" />
+</p><h2 id="readme--key-features">😍 Key Features</h2>
 <ul>
-<li>[x] CLI build via Nim + <code>node-gyp</code> or CMake.js (faster)</li>
-<li>[ ] CLI publish to NPM</li>
-<li>[x] Low-level API</li>
-<li>[x] High-level API</li>
-<li>[x] Open Source | <code>MIT</code> License</li>
-<li>[x] Written in 👑 Nim language</li>
+<li>CLI build via Nim + internal CMake driver (faster, no npm deps) or <code>node-gyp</code></li>
+<li>Low-level &amp; High-level API</li>
 </ul>
-<h2>Requirements</h2>
+<h2 id="readme-requirements">Requirements</h2>
 <ul>
 <li>Nim (latest / via <code>choosenim</code>)</li>
-<li>Node (latest) and <code>node-gyp</code> or CMake.js</li>
+<li>Node (latest) and <code>node-gyp</code>, or just <code>cmake</code> for <code>--cmake</code> builds (no npm packages needed)</li>
 </ul>
-<h3>CLI</h3>
-<p>Denim is a hybrid package, you can use it as a CLI for compiling Nim code to <code>.node</code> addon via <code>Nim</code> + <code>NodeGYP</code> and as a library for importing NAPI bindings.</p>
-<p>Simply run <code>denim -h</code></p>
-<pre>  <code>DENIM 🔥 Native Node/BunJS addons powered by Nim
+<h3 id="readme-cli">CLI</h3>
+<p>Denim is a hybrid package, you can use it as a CLI for compiling Nim code to <code>.node</code> addon
+via <code>Nim</code> + internal CMake driver or <code>node-gyp</code>, and as a library for importing NAPI bindings.</p>
+<p><code>denim build -h</code> shows the build flags:</p>
+<pre><code>denim 0.2.1 - Nim code to Node.js/Bun.js in seconds via NAPI
 
-  build &lt;entry&gt; &lt;links&gt; --cmake --yes --verbose          Build Nim project to a native NodeJS addon
-  publish                                                Publish addon to NPM (requires npm cli)
+MIT license | Made by Humans from OpenPeeps
+  https://github.com/openpeeps/denim
+
+usage: denim &lt;command&gt; [options]
+
+commands:
+  build &lt;nim:file&gt;      build a native .node addon from Nim
+
+build options:
+  -y                      remove an existing denim_build directory without asking
+  --cmake                 use the internal CMake driver (faster, no npm deps)
+  --generator:&lt;name&gt;      CMake generator (default: Ninja if available, else Unix Makefiles)
+  --nodedir:&lt;dir&gt;         Node headers directory (or NODE_HEADERS env)
+  --includeDirs:&lt;list&gt;    extra -I header search dirs
+  --includeFiles:&lt;list&gt;   extra .c files to compile
+  --defines:&lt;list&gt;        extra -D defines
+  --cflags:&lt;flags&gt;        extra C compiler flags
+  --linkFlags:&lt;flags&gt;     extra linker flags
+  -r                      release build (-d:release --opt:speed)
+  --verbose               print the Nim and CMake/node-gyp output
+  -h, --help              show this help
+
+options:
+  -h, --help            show this help
+  --version             show version
 </code></pre>
-<p>Use Denim as a Nimble task:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">task</span> <span class="ide">napi</span>, <span class="str">&quot;Build a .node addon&quot;</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">exec</span> <span class="str">&quot;denim build src/myprogram.nim&quot;</span></div></div>  </code></pre>
-<p>Want to pass custom flags to Nim Compiler? Create a <code>.nims</code> file:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">when</span> <span class="ide">defined</span> <span class="ide">napibuild</span>:</div></div><div class="line"><div class="line-content">  <span class="com"># add some flags</span></div></div>  </code></pre>
-<blockquote>
-<p><strong>Note</strong> Check fully-working examples in <a href="https://github.com/openpeeps/denim/tree/main/tests">/tests</a></p>
-</blockquote>
-<h3>Defining a module</h3>
+<h3 id="readme-build-flags">Build flags</h3>
+<p>Denim reads your Nim code first: <code>{.compile.}</code> sources are compiled automatically,
+and <code>{.passC.}</code> / <code>{.passL.}</code> pragmas reach the C compiler and linker without any
+flags. The CLI flags below are only overrides for things Nim does not track.
+Every flag accepts either a comma-separated string or a stringified JSON array:</p>
+<pre><code>--includeDirs '["/opt/foo/include","/opt/bar/include"]'
+--defines 'FOO=1,BAR="baz"'
+</code></pre>
+<ul>
+<li><code>--cmake</code> — build with the internal CMake driver instead of node-gyp (faster, recommended). Only needs a <code>cmake</code> binary and local Node headers (<code>node_api.h</code>); no <code>cmake-js</code> npm package required.</li>
+<li><code>--generator</code> — CMake generator override, e.g. <code>--generator "Unix Makefiles"</code>. Default: <code>Ninja</code> when available, else <code>Unix Makefiles</code>.</li>
+<li><code>--nodedir</code> — Node headers override (also accepts <code>NODE_HEADERS</code> env). Default: auto-detected from the running <code>node</code> binary and well-known include paths.</li>
+<li><code>-y</code> — remove an existing <code>denim_build</code> directory without asking.</li>
+<li><code>-r</code> — release build (<code>-d:release --opt:speed</code>).</li>
+<li><code>--verbose</code> — print the Nim and CMake/node-gyp output.</li>
+<li><code>--includeDirs</code> — extra <code>-I</code> header search dirs. Seldom needed, <code>{.passC: "-I...".}</code> is forwarded automatically.</li>
+<li><code>--includeFiles</code> — extra <code>.c</code> files to compile. Seldom needed, <code>{.compile: "foo.c".}</code> files are picked up automatically.</li>
+<li><code>--defines</code> — extra <code>-D</code> defines, e.g. <code>--defines 'FOO=1,BAR="baz"'</code>. Prefer <code>{.passC: "-DFOO=1".}</code> in Nim.</li>
+<li><code>--cflags</code> — extra C compiler flags, e.g. <code>--cflags '-O2 -std=c99'</code>. Prefer <code>{.passC.}</code> in Nim.</li>
+<li><code>--linkFlags</code> — extra linker flags, e.g. <code>--linkFlags '-L/opt/lib -lssl'</code>. Prefer <code>{.passL.}</code> in Nim.</li>
+</ul>
+<h3 id="readme-how---cmake-works">How <code>--cmake</code> works</h3>
+<p>No <code>cmake-js</code> npm package is needed, only a <code>cmake</code> binary (<code>3.15+</code>) and a C++
+compiler. Denim drives CMake itself:</p>
+<ol>
+<li>Runs <code>nim c --compileOnly</code> and reads the nimcache JSON, forwarding
+<code>{.compile.}</code> sources, <code>{.passC.}</code> include dirs/defines/flags, and
+<code>{.passL.}</code> link flags into a generated <code>CMakeLists.txt</code>.</li>
+<li>Locates local Node headers (<code>node_api.h</code>) — override with <code>--nodedir</code>
+(or <code>NODE_HEADERS</code> env). Otherwise it checks the running <code>node</code> install
+prefix, <code>which node</code>, <code>/usr/local</code>, <code>/usr</code>, <code>/opt/homebrew</code>, <code>/opt/local</code>,
+and the <code>~/.node-gyp</code> caches. Nothing is downloaded.</li>
+<li>Configures with <code>Ninja</code> when available, else <code>Unix Makefiles</code>
+(override with <code>--generator</code>), then builds
+<code>denim_build/build/Release/&lt;name&gt;.node</code> and moves it to <code>bin/</code>.</li>
+</ol>
+<p>Omit <code>--cmake</code> to build with <code>node-gyp</code> instead (unchanged behavior, requires
+<code>node-gyp</code> on <code>PATH</code>). On Windows the internal driver is not supported yet —
+omit <code>--cmake</code> there as well.</p>
+<pre><code>denim build myaddon.nim --cmake -y
+node -e "console.log(require('./bin/myaddon.node').add(2, 3))"
+# 5
+</code></pre>
+<h3 id="readme-defining-a-module">Defining a module</h3>
 <p>Use <code>init</code> to define module initialization.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">when</span> <span class="ide">defined</span> <span class="ide">napibuild</span>:</div></div><div class="line"><div class="line-content">  <span class="com"># optionally, you can use `napibuild` flag to wrap your code</span></div></div><div class="line"><div class="line-content">  <span class="com"># this flag is set when compiling via `denim build src/myprogram.nim` </span></div></div><div class="line"><div class="line-content">  <span class="kwd">import</span> <span class="ide">denim</span> <span class="com"># import NAPI bindings </span></div></div><div class="line"><div class="line-content">  <span class="ide">init</span> <span class="kwd">proc</span>(<span class="ide">module</span>: <span class="ide">Module</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="com"># registering properties and functions here</span></div></div><div class="line"><div class="line-content">    <span class="com"># this is similar with javascript `module.exports`</span></div></div><div class="line"><div class="line-content"><span class="kwd">elif</span> <span class="ide">isMainModule</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;just a normal nim program&quot;</span></div></div>  </code></pre>
-<h3>Nim Type to NapiValueType</h3>
+<pre><code><span class="hljs-keyword">when</span> defined napibuild:
+  <span class="hljs-comment"># optionally, you can use `napibuild` flag to wrap your code</span>
+  <span class="hljs-comment"># this flag is set when compiling via `denim build src/myprogram.nim` </span>
+  <span class="hljs-keyword">import</span> denim <span class="hljs-comment"># import NAPI bindings </span>
+  init <span class="hljs-keyword">proc</span>(module: <span class="hljs-type">Module</span>) =
+    <span class="hljs-comment"># registering properties and functions here</span>
+    <span class="hljs-comment"># this is similar with javascript `module.exports`</span>
+<span class="hljs-keyword">elif</span> isMainModule:
+  echo <span class="hljs-string">"just a normal nim program"</span></code></pre>
+<h3 id="readme-nim-type-to-napivaluetype">Nim Type to NapiValueType</h3>
 <p>Use low-level API to convert Nim values to <code>napi_value</code> (<code>NapiValueType</code>).
 Use <code>assert</code> to check if a low-level function returns a success or failure. <a href="https://nodejs.org/api/n-api.html#napi_status">Currently, the following status codes are supported</a></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">denim</span></div></div><div class="line"><div class="line-content"><span class="ide">init</span> <span class="kwd">proc</span>(<span class="ide">module</span>: <span class="ide">Module</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">module</span><span class="op">.</span><span class="ide">registerFn</span>(<span class="num">0</span>, <span class="str">&quot;awesome&quot;</span>):</div></div><div class="line"><div class="line-content">    <span class="kwd">var</span> <span class="ide">str2napi</span>: <span class="ide">napi_value</span></div></div><div class="line"><div class="line-content">    <span class="kwd">var</span> <span class="ide">str</span> <span class="op">=</span> <span class="str">&quot;Nim is awesome!&quot;</span></div></div><div class="line"><div class="line-content">    <span class="ide">assert</span> <span class="ide">Env</span><span class="op">.</span><span class="ide">napi_create_string_utf8</span>(<span class="ide">str</span>, <span class="ide">str</span><span class="op">.</span><span class="ide">len</span><span class="op">.</span><span class="ide">csize_t</span>, <span class="ide">str2napi</span><span class="op">.</span><span class="kwd">addr</span>) </div></div><div class="line"><div class="line-content">    <span class="kwd">return</span> <span class="ide">str2napi</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> denim
+init <span class="hljs-keyword">proc</span>(module: <span class="hljs-type">Module</span>) =
+  module.registerFn(<span class="hljs-number">0</span>, <span class="hljs-string">"awesome"</span>):
+    <span class="hljs-keyword">var</span> str2napi: napi_value
+    <span class="hljs-keyword">var</span> str = <span class="hljs-string">"Nim is awesome!"</span>
+    assert <span class="hljs-type">Env</span>.napi_create_string_utf8(str, str.len.csize_t, str2napi.<span class="hljs-keyword">addr</span>) 
+    <span class="hljs-keyword">return</span> str2napi</code></pre>
 <p>Alternatively, use <code>%*</code> to auto-convert Nim values to <code>NapiValueType</code>.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">a</span>: <span class="ide">napi_value</span> <span class="op">=</span> <span class="op">%*</span> <span class="str">&quot;Hey&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">b</span>: <span class="ide">napi_value</span> <span class="op">=</span> <span class="op">%*</span> <span class="ide">true</span></div></div><div class="line"><div class="line-content"><span class="ide">assert</span> <span class="ide">a</span><span class="op">.</span><span class="ide">kind</span> <span class="op">==</span> <span class="ide">napi_string</span></div></div><div class="line"><div class="line-content"><span class="ide">assert</span> <span class="ide">b</span><span class="op">.</span><span class="ide">kind</span> <span class="op">==</span> <span class="ide">napi_boolean</span></div></div>  </code></pre>
-<h3>Exports</h3>
+<pre><code><span class="hljs-keyword">let</span>
+  a: napi_value = %* <span class="hljs-string">"Hey"</span>
+  b: napi_value = %* <span class="hljs-literal">true</span>
+assert a.kind == napi_string
+assert b.kind == napi_boolean</code></pre>
+<h3 id="readme-exports">Exports</h3>
 <p>Since <code>v0.1.5</code>, you can use <code>{.export_napi.}</code> pragma to export functions and object properties.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">denim</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">init</span> <span class="kwd">proc</span>(<span class="ide">module</span>: <span class="ide">Module</span>): <span class="com"># the name `module` is required</span></div></div><div class="line"><div class="line-content">  <span class="kwd">proc</span> <span class="ide">hello</span>(<span class="ide">name</span>: <span class="ide">string</span>) {<span class="op">.</span><span class="ide">export_napi</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="com">## A simple function from Nim</span></div></div><div class="line"><div class="line-content">    <span class="kwd">return</span> <span class="op">%*</span>(<span class="str">&quot;Hello, &quot;</span> <span class="op">&amp;</span> <span class="ide">args</span><span class="op">.</span><span class="ide">get</span>(<span class="str">&quot;name&quot;</span>)<span class="op">.</span><span class="ide">getStr</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">awesome</span> {<span class="op">.</span><span class="ide">export_napi</span><span class="op">.</span>} <span class="op">=</span> <span class="str">&quot;Nim is Awesome!&quot;</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> denim
+
+init <span class="hljs-keyword">proc</span>(module: <span class="hljs-type">Module</span>): <span class="hljs-comment"># the name `module` is required</span>
+  <span class="hljs-keyword">proc</span> hello(name: <span class="hljs-type">string</span>) <span class="hljs-meta">{.export_napi} =
+    ## A simple function from Nim
+    return %*("Hello, " &amp; args.get("name").getStr)
+
+  var awesome {.export_napi.}</span> = <span class="hljs-string">"Nim is Awesome!"</span></code></pre>
 <p>Calling a function/property from Node/Bun</p>
-<pre>  <code class="language-js"><div class="line"><div class="line-content"><span class="kwd">const</span> <span class="ide">app</span> <span class="op">=</span> <span class="ide">require</span>('myaddon.node')</div></div><div class="line"><div class="line-content"><span class="ide">console</span>.<span class="ide">log</span>(<span class="ide">app</span>.<span class="ide">hello</span>(<span class="str">&quot;World!&quot;</span>))       <span class="com">// Hello, World!</span></div></div><div class="line"><div class="line-content"><span class="ide">console</span>.<span class="ide">log</span>(<span class="ide">app</span>.<span class="ide">awesome</span>)               <span class="com">// Nim is Awesome!</span></div></div>  </code></pre>
-<h3>Built-in type checker</h3>
-<pre>  <code class="language-js"><div class="line"><div class="line-content"><span class="ide">app</span>.<span class="ide">hello</span>()</div></div>  </code></pre>
-<pre>  <code>/*
+<pre><code><span class="hljs-keyword">const</span> app = <span class="hljs-built_in">require</span>(<span class="hljs-string">'myaddon.node'</span>)
+<span class="hljs-variable">console</span>.<span class="hljs-title">log</span>(app.<span class="hljs-title">hello</span>(<span class="hljs-string">"World!"</span>))       <span class="hljs-comment">// Hello, World!</span>
+<span class="hljs-variable">console</span>.<span class="hljs-title">log</span>(app.<span class="hljs-property">awesome</span>)               <span class="hljs-comment">// Nim is Awesome!</span></code></pre>
+<h3 id="readme-built-in-type-checker">Built-in type checker</h3>
+<pre><code>app.<span class="hljs-title">hello</span>()</code></pre>
+<pre><code>/*
  * A simple function from Nim
  * @param {string} name
  * @return {string}
  */
 Type mismatch parameter: `name`. Got `undefined`, expected `string`
 </code></pre>
-<h2>Real-World Examples</h2>
+<h3 id="readme-vendoring-c-magic-8-ball">Vendoring C: Magic 8-Ball</h3>
+<p>The classic Nim idiom of shipping C sources with <code>{.compile.}</code> just works.
+This example wraps a tiny C Magic 8-Ball and asks it questions from Node:</p>
+<p><code>vendor/magic8ball.h</code></p>
+<pre><code><span class="hljs-meta">#<span class="hljs-keyword">ifndef</span> MAGIC8BALL_H</span>
+<span class="hljs-meta">#<span class="hljs-keyword">define</span> MAGIC8BALL_H</span>
+<span class="hljs-type">const</span> <span class="hljs-type">char</span>* <span class="hljs-title">magic8ball_ask</span><span class="hljs-params">(<span class="hljs-type">unsigned</span> <span class="hljs-type">int</span> seed)</span>;
+<span class="hljs-meta">#<span class="hljs-keyword">endif</span></span></code></pre>
+<p><code>vendor/magic8ball.c</code></p>
+<pre><code><span class="hljs-meta">#<span class="hljs-keyword">include</span> <span class="hljs-string">"magic8ball.h"</span></span>
+<span class="hljs-meta">#<span class="hljs-keyword">ifndef</span> NUM_ANSWERS</span>
+<span class="hljs-meta">#<span class="hljs-keyword">error</span> <span class="hljs-string">"NUM_ANSWERS not defined - pass it via {.passC.}"</span></span>
+<span class="hljs-meta">#<span class="hljs-keyword">endif</span></span>
+<span class="hljs-meta">#<span class="hljs-keyword">if</span> NUM_ANSWERS != 8</span>
+<span class="hljs-meta">#<span class="hljs-keyword">error</span> <span class="hljs-string">"NUM_ANSWERS out of sync with the answers table"</span></span>
+<span class="hljs-meta">#<span class="hljs-keyword">endif</span></span>
+<span class="hljs-type">static</span> <span class="hljs-type">const</span> <span class="hljs-type">char</span>* answers[] = {
+  <span class="hljs-string">"It is certain"</span>, <span class="hljs-string">"Without a doubt"</span>, <span class="hljs-string">"Ask again later"</span>,
+  <span class="hljs-string">"Cannot predict now"</span>, <span class="hljs-string">"Don't count on it"</span>, <span class="hljs-string">"My sources say no"</span>,
+  <span class="hljs-string">"Signs point to yes"</span>, <span class="hljs-string">"Very doubtful"</span>
+};
+<span class="hljs-type">const</span> <span class="hljs-type">char</span>* <span class="hljs-title">magic8ball_ask</span><span class="hljs-params">(<span class="hljs-type">unsigned</span> <span class="hljs-type">int</span> seed)</span> {
+  <span class="hljs-keyword">return</span> answers[seed % NUM_ANSWERS];
+}</code></pre>
+<p><code>vendor/magic.nim</code></p>
+<pre><code><span class="hljs-keyword">import</span> std/os
+<span class="hljs-keyword">const</span> vendorDir = currentSourcePath().parentDir()
+<span class="hljs-meta">{.passC: "-I\"" &amp; vendorDir &amp; "\"".}</span>
+<span class="hljs-meta">{.passC: "-DNUM_ANSWERS=8".}</span>
+<span class="hljs-meta">{.compile: "magic8ball.c".}</span>
+<span class="hljs-meta">{.push importc, cdecl, header: "magic8ball.h".}</span>
+<span class="hljs-keyword">proc</span> magic8ball_ask(seed: <span class="hljs-type">cuint</span>): <span class="hljs-type">cstring</span>
+<span class="hljs-meta">{.pop.}</span>
+<span class="hljs-keyword">proc</span> ask*(seed: <span class="hljs-type">int</span>): <span class="hljs-type">string</span> = $magic8ball_ask(seed.<span class="hljs-type">cuint</span>)</code></pre>
+<p><code>myaddon.nim</code></p>
+<pre><code><span class="hljs-keyword">import</span> vendor/magic
+<span class="hljs-keyword">import</span> denim
+init <span class="hljs-keyword">proc</span>(module: <span class="hljs-type">Module</span>) =
+  <span class="hljs-keyword">proc</span> ask8ball(seed: <span class="hljs-type">int</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.export_napi.}</span> =
+    <span class="hljs-keyword">return</span> %* ask(args.get(<span class="hljs-string">"seed"</span>).getInt)</code></pre>
+<p>Build it and shake the ball:</p>
+<pre><code>denim build myaddon.nim --cmake -y
+node -e "const m = require('./bin/myaddon.node'); console.log(m.ask8ball(42))"
+# Ask again later
+</code></pre>
+<p>Denim forwards the vendored <code>magic8ball.c</code> and the <code>-I</code>/<code>-DNUM_ANSWERS=8</code>
+flags into the CMake build. Without them the build would fail on
+<code>#include "magic8ball.h"</code> or on the <code>#error</code> guards, try removing the
+<code>{.passC.}</code> lines to see it break.</p>
+<h3 id="readme-linking-a-dynamic-library-zlib">Linking a dynamic library: zlib</h3>
+<p>System libraries need no vendoring, just <code>{.passL.}</code>. Denim picks it up from
+the Nim build and links it, no <code>--linkFlags</code> needed. This addon roundtrips a
+string through zlib's <code>compress</code>/<code>uncompress</code>:</p>
+<p><code>myaddon.nim</code></p>
+<pre><code><span class="hljs-meta">{.passL: "-lz".}</span>
+<span class="hljs-meta">{.push importc, header: "&lt;zlib.h&gt;".}</span>
+<span class="hljs-keyword">proc</span> compressBound(sourceLen: <span class="hljs-type">culong</span>): <span class="hljs-type">culong</span>
+<span class="hljs-keyword">proc</span> compress(dest: <span class="hljs-type">cstring</span>, destLen: <span class="hljs-keyword">ptr</span> <span class="hljs-type">culong</span>,
+              source: <span class="hljs-type">cstring</span>, sourceLen: <span class="hljs-type">culong</span>): <span class="hljs-type">cint</span>
+<span class="hljs-keyword">proc</span> uncompress(dest: <span class="hljs-type">cstring</span>, destLen: <span class="hljs-keyword">ptr</span> <span class="hljs-type">culong</span>,
+                source: <span class="hljs-type">cstring</span>, sourceLen: <span class="hljs-type">culong</span>): <span class="hljs-type">cint</span>
+<span class="hljs-meta">{.pop.}</span>
+
+<span class="hljs-keyword">proc</span> roundtrip*(s: <span class="hljs-type">string</span>): <span class="hljs-type">string</span> =
+  <span class="hljs-keyword">var</span> cbuf = newString(compressBound(s.len.<span class="hljs-type">culong</span>))
+  <span class="hljs-keyword">var</span> cwritten = cbuf.len.<span class="hljs-type">culong</span>
+  <span class="hljs-keyword">if</span> compress(cbuf.<span class="hljs-type">cstring</span>, <span class="hljs-keyword">addr</span> cwritten, s.<span class="hljs-type">cstring</span>, s.len.<span class="hljs-type">culong</span>) != <span class="hljs-number">0</span>:
+    <span class="hljs-keyword">raise</span> newException(<span class="hljs-type">ValueError</span>, <span class="hljs-string">"compress failed"</span>)
+  <span class="hljs-keyword">var</span> ubuf = newString(s.len + <span class="hljs-number">1</span>)
+  <span class="hljs-keyword">var</span> uwritten = ubuf.len.<span class="hljs-type">culong</span>
+  <span class="hljs-keyword">if</span> uncompress(ubuf.<span class="hljs-type">cstring</span>, <span class="hljs-keyword">addr</span> uwritten, cbuf.<span class="hljs-type">cstring</span>, cwritten) != <span class="hljs-number">0</span>:
+    <span class="hljs-keyword">raise</span> newException(<span class="hljs-type">ValueError</span>, <span class="hljs-string">"uncompress failed"</span>)
+  ubuf.setLen(uwritten)
+  <span class="hljs-keyword">return</span> ubuf
+
+<span class="hljs-keyword">import</span> denim
+init <span class="hljs-keyword">proc</span>(module: <span class="hljs-type">Module</span>) =
+  <span class="hljs-keyword">proc</span> zroundtrip(input: <span class="hljs-type">string</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.export_napi.}</span> =
+    <span class="hljs-keyword">return</span> %* roundtrip(args.get(<span class="hljs-string">"input"</span>).getStr)</code></pre>
+<pre><code>denim build myaddon.nim --cmake -y
+node -e "console.log(require('./bin/myaddon.node').zroundtrip('Hello from zlib!'))"
+# Hello from zlib!
+</code></pre>
+<p>The generated build links <code>-lz</code> automatically. Only reach for
+<code>--linkFlags '-L/opt/lib -lfoo'</code> when the library is invisible to Nim,
+e.g. a path <code>{.passL.}</code> cannot express.</p>
+<h3 id="readme-minimal-c-binding">Minimal C binding</h3>
+<p>The smallest possible roundtrip: one C function, one Nim wrapper, one
+exported addon function.</p>
+<p><code>vendor/mini.h</code></p>
+<pre><code><span class="hljs-meta">#<span class="hljs-keyword">ifndef</span> MINI_H</span>
+<span class="hljs-meta">#<span class="hljs-keyword">define</span> MINI_H</span>
+<span class="hljs-type">int</span> <span class="hljs-title">mini_add</span><span class="hljs-params">(<span class="hljs-type">int</span> a, <span class="hljs-type">int</span> b)</span>;
+<span class="hljs-meta">#<span class="hljs-keyword">endif</span></span></code></pre>
+<p><code>vendor/mini.c</code></p>
+<pre><code><span class="hljs-meta">#<span class="hljs-keyword">include</span> <span class="hljs-string">"mini.h"</span></span>
+<span class="hljs-type">int</span> <span class="hljs-title">mini_add</span><span class="hljs-params">(<span class="hljs-type">int</span> a, <span class="hljs-type">int</span> b)</span> { <span class="hljs-keyword">return</span> a + b; }</code></pre>
+<p><code>vendor/mini.nim</code></p>
+<pre><code><span class="hljs-keyword">import</span> std/os
+<span class="hljs-keyword">const</span> vendorDir = currentSourcePath().parentDir()
+<span class="hljs-meta">{.passC: "-I\"" &amp; vendorDir &amp; "\"".}</span>
+<span class="hljs-meta">{.compile: "mini.c".}</span>
+<span class="hljs-meta">{.push importc, cdecl, header: "mini.h".}</span>
+<span class="hljs-keyword">proc</span> mini_add(a, b: <span class="hljs-type">cint</span>): <span class="hljs-type">cint</span>
+<span class="hljs-meta">{.pop.}</span>
+<span class="hljs-keyword">proc</span> add*(a, b: <span class="hljs-type">int</span>): <span class="hljs-type">int</span> = mini_add(a.<span class="hljs-type">cint</span>, b.<span class="hljs-type">cint</span>).<span class="hljs-type">int</span></code></pre>
+<p><code>myaddon.nim</code></p>
+<pre><code><span class="hljs-keyword">import</span> vendor/mini
+<span class="hljs-keyword">import</span> denim
+init <span class="hljs-keyword">proc</span>(module: <span class="hljs-type">Module</span>) =
+  <span class="hljs-keyword">proc</span> add(a: <span class="hljs-type">int</span>, b: <span class="hljs-type">int</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.export_napi.}</span> =
+    <span class="hljs-keyword">return</span> %* $(add(args.get(<span class="hljs-string">"a"</span>).getInt, args.get(<span class="hljs-string">"b"</span>).getInt))</code></pre>
+<p>Copy this skeleton whenever you need a single C helper inside an addon,
+then grow toward the 8-ball pattern once you need headers and defines.</p>
+<h2 id="readme-real-world-examples">Real-World Examples</h2>
 <ul>
 <li><strong>Tim Engine</strong> — A template engine. <a href="https://github.com/openpeeps/tim">GitHub</a></li>
-<li><strong>Bro</strong> — A fast stylesheet language, alternative to SassC, DartSass. <a href="https://github.com/openpeeps/bro">GitHub</a></li>
+<li><strong>Bowdy</strong> — A fast stylesheet language, alternative to SassC, DartSass. <a href="https://github.com/openpeeps/bowdy">GitHub</a></li>
 <li><strong>HappyX</strong> — Macro-oriented asynchronous web-framework written in Nim. <a href="https://github.com/HapticX/happyx">GitHub</a></li>
+<li><strong>OpenParser</strong> — A collection of tiny parsers and dumpers. CSV, TOML, YAML, RSS, BSON, FBE, DotEnv, Regex, SQL, Gettext (po/mo) and more! <a href="https://github.com/openpeeps/openparser">GitHub</a></li>
+<li><strong>DROP YOUR PROJECT HERE!</strong> 👉 <a href="https://github.com/openpeeps/denim/issues">File an Issue</a></li>
 </ul>
-<h3>Todo</h3>
+<h3 id="readme-todo">Todo</h3>
 <ul>
 <li>Option to link external C Headers/libraries</li>
 <li>Extend High-level API with compile-time functionality.</li>
 </ul>
-<h3>❤ Contributions &amp; Support</h3>
+<h3 id="readme--contributions--support">❤ Contributions &amp; Support</h3>
 <ul>
 <li>🐛 Found a bug? <a href="https://github.com/openpeeps/denim/issues">Create a new Issue</a></li>
 <li>👋 Wanna help? <a href="https://github.com/openpeeps/denim/fork">Fork it!</a></li>
-<li>😎 <a href="https://hetzner.cloud/?ref=Hm0mYGM9NxZ4">Get €20 in cloud credits from Hetzner</a></li>
-<li>🥰 <a href="https://www.paypal.com/donate/?hosted_button_id=RJK3ZTDWPL55C">Donate via PayPal address</a></li>
 </ul>
-<h3>🎩 License</h3>
+<h3 id="readme--license">🎩 License</h3>
 <p>Denim | MIT license. <a href="https://github.com/openpeeps">Made by Humans from OpenPeeps</a><br />
 Thanks to <a href="https://github.com/AjBreidenbach">Andrew Breidenbach</a> and <a href="https://github.com/andi23rosca">Andrei Rosca</a> for their work.<br /></p>
-<p>Copyright © 2023 OpenPeeps &amp; Contributors — All rights reserved.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<p>Copyright © 2026 OpenPeeps &amp; Contributors — All rights reserved.</p>
 
-                
-                    <p> <a href="https://github.com/openpeeps/denim">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>nimby · Nim Package Directory</title>
+  <meta name="description" content="Unofficial package manager and installer.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/nimby.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="nimby · Nim Package Directory">
+  <meta property="og:description" content="Unofficial package manager and installer.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/nimby.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nimby.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="nimby · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="nimby · Nim Package Directory">
+  <meta name="twitter:description" content="Unofficial package manager and installer.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nimby.jpg">
+  <meta name="twitter:image:alt" content="nimby · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  
+  <script src="/js/app.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nimby"
+           data-pagefind-sort="catalog:1636" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">nimby</h1>
+      <span class="version">0.2.5</span>
+      
+      
+    </div>
+    <p>Unofficial package manager and installer.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=packages">packages</a>
+      
+        <a class="tag" href="/?tag=lockfile">lockfile</a>
+      
+        <a class="tag" href="/?tag=install">install</a>
+      
+        <a class="tag" href="/?tag=ci">ci</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
+            
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use nimby">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install nimby">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/treeform/nimby">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Andre von Houck</dd>
+          <dt>Owner</dt> <dd>treeform</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-12-15</dd>
+          <dt>Stars</dt> <dd>45</dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">222,810</a></dd>
+          <dt>Forks</dt> <dd>6</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/treeform/nimby/releases/tag/0.2.5">0.2.5</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/treeform/nimby/blob/HEAD/nimby.nimble">nimby.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>33</span></a>
+        
+        <a href="https://github.com/treeform/nimby/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/treeform/nimby/stargazers">45</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/treeform/nimby/forks">6</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/treeform/nimby/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/treeform/nimby/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2019-06-01. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+    <p><a href="#releases">222,810 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 8</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 70 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 8. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2019: 8</title></rect>
+        
+          <rect x="11" y="87" width="8" height="13"><title>2020: 1</title></rect>
+        
+          <rect x="21" y="75" width="8" height="25"><title>2021: 2</title></rect>
+        
+          <rect x="31" y="50" width="8" height="50"><title>2022: 4</title></rect>
+        
+          <rect x="41" y="87" width="8" height="13"><title>2023: 1</title></rect>
+        
+          <rect x="61" y="25" width="8" height="75"><title>2025: 6</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2019</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2019</dt><dd>8</dd><dt>2020</dt><dd>1</dd><dt>2021</dt><dd>2</dd><dt>2022</dt><dd>4</dd><dt>2023</dt><dd>1</dd><dt>2025</dt><dd>6</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <div class="download-summary">
+        <div>
+          <h2>Release file downloads</h2>
+          <strong>222,810</strong>
+          <span>All versions · all time</span>
+        </div>
+        
+          <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="37.97720030519277 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="22.21668686324671 100" stroke-dashoffset="-37.97720030519277" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="39.806112831560526 100" stroke-dashoffset="-60.193887168439474" transform="rotate(-90 51 51)"/>
+            
+          </svg>
+          <dl class="split-key">
+            <div><dt>0.1.13</dt><dd>38.0%</dd></div><div><dt>0.1.26</dt><dd>22.2%</dd></div><div><dt>Other versions</dt><dd>39.8%</dd></div>
+          </dl>
+        
+      </div>
+      <p>GitHub release files only. Excludes automatic source archives and doesn’t measure installs.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th><th>Share</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.2.5">0.2.5</a><time datetime="2026-12-15">2026-12-15</time></td>
+          <td>2026-12-15</td>
+          <td>25</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.2.4">0.2.4</a><time datetime="2026-11-11">2026-11-11</time></td>
+          <td>2026-11-11</td>
+          <td>108</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.2.3">0.2.3</a><time datetime="2026-09-09">2026-09-09</time></td>
+          <td>2026-09-09</td>
+          <td>615</td>
+          <td>0.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.2.2">0.2.2</a> <small>Pre-release</small><time datetime="2026-09-09">2026-09-09</time></td>
+          <td>2026-09-09</td>
+          <td>33</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.2.1">0.2.1</a><time datetime="2026-08-23">2026-08-23</time></td>
+          <td>2026-08-23</td>
+          <td>277</td>
+          <td>0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.2.0">0.2.0</a><time datetime="2026-08-23">2026-08-23</time></td>
+          <td>2026-08-23</td>
+          <td>55</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.27">0.1.27</a><time datetime="2026-05-24">2026-05-24</time></td>
+          <td>2026-05-24</td>
+          <td>11,284</td>
+          <td>5.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.26">0.1.26</a><time datetime="2026-02-19">2026-02-19</time></td>
+          <td>2026-02-19</td>
+          <td>49,501</td>
+          <td>22.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.25">0.1.25</a><time datetime="2026-02-19">2026-02-19</time></td>
+          <td>2026-02-19</td>
+          <td>34</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.24">0.1.24</a><time datetime="2026-02-19">2026-02-19</time></td>
+          <td>2026-02-19</td>
+          <td>41</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.23">0.1.23</a><time datetime="2026-02-13">2026-02-13</time></td>
+          <td>2026-02-13</td>
+          <td>788</td>
+          <td>0.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.22">0.1.22</a><time datetime="2026-02-12">2026-02-12</time></td>
+          <td>2026-02-12</td>
+          <td>18</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.21">0.1.21</a><time datetime="2026-02-06">2026-02-06</time></td>
+          <td>2026-02-06</td>
+          <td>523</td>
+          <td>0.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.20">0.1.20</a><time datetime="2026-02-05">2026-02-05</time></td>
+          <td>2026-02-05</td>
+          <td>21</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.19">0.1.19</a><time datetime="2026-02-05">2026-02-05</time></td>
+          <td>2026-02-05</td>
+          <td>836</td>
+          <td>0.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.18">0.1.18</a><time datetime="2026-02-03">2026-02-03</time></td>
+          <td>2026-02-03</td>
+          <td>3,244</td>
+          <td>1.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.17">0.1.17</a><time datetime="2026-02-01">2026-02-01</time></td>
+          <td>2026-02-01</td>
+          <td>3,184</td>
+          <td>1.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.16">0.1.16</a><time datetime="2026-01-31">2026-01-31</time></td>
+          <td>2026-01-31</td>
+          <td>521</td>
+          <td>0.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.15">0.1.15</a><time datetime="2026-01-31">2026-01-31</time></td>
+          <td>2026-01-31</td>
+          <td>35</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.14">0.1.14</a><time datetime="2026-01-31">2026-01-31</time></td>
+          <td>2026-01-31</td>
+          <td>10</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.13">0.1.13</a><time datetime="2025-11-21">2025-11-21</time></td>
+          <td>2025-11-21</td>
+          <td>84,617</td>
+          <td>38.0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.12">0.1.12</a><time datetime="2025-11-20">2025-11-20</time></td>
+          <td>2025-11-20</td>
+          <td>51</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.11">0.1.11</a><time datetime="2025-11-19">2025-11-19</time></td>
+          <td>2025-11-19</td>
+          <td>19,404</td>
+          <td>8.7%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.10">0.1.10</a><time datetime="2025-11-18">2025-11-18</time></td>
+          <td>2025-11-18</td>
+          <td>1,496</td>
+          <td>0.7%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.9">0.1.9</a><time datetime="2025-11-18">2025-11-18</time></td>
+          <td>2025-11-18</td>
+          <td>53</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.8">0.1.8</a><time datetime="2025-11-18">2025-11-18</time></td>
+          <td>2025-11-18</td>
+          <td>31</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.7">0.1.7</a><time datetime="2025-11-13">2025-11-13</time></td>
+          <td>2025-11-13</td>
+          <td>619</td>
+          <td>0.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.6">0.1.6</a><time datetime="2025-11-04">2025-11-04</time></td>
+          <td>2025-11-04</td>
+          <td>45,266</td>
+          <td>20.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/v0.1.5">v0.1.5</a><time datetime="2025-10-31">2025-10-31</time></td>
+          <td>2025-10-31</td>
+          <td>31</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/v0.1.4">v0.1.4</a><time datetime="2025-10-31">2025-10-31</time></td>
+          <td>2025-10-31</td>
+          <td>12</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/v0.1.3">v0.1.3</a><time datetime="2025-10-31">2025-10-31</time></td>
+          <td>2025-10-31</td>
+          <td>40</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/v0.1.2">v0.1.2</a><time datetime="2025-10-31">2025-10-31</time></td>
+          <td>2025-10-31</td>
+          <td>22</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/nimby/releases/tag/v0.1.1">v0.1.1</a><time datetime="2025-10-30">2025-10-30</time></td>
+          <td>2025-10-30</td>
+          <td>15</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/treeform/nimby/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <p><img src="https://raw.githubusercontent.com/treeform/nimby/HEAD/docs/nimbyLogo.png" alt="Nimby Logo" loading="lazy" /></p>
+<h1 id="readme-nimby">Nimby</h1>
+<p><code>nimble install nimby</code></p>
+<p><img src="https://github.com/treeform/nimby/workflows/Github%20Actions/badge.svg" alt="GitHub Actions" loading="lazy" /></p>
+<p><a href="https://treeform.github.io/nimby">API reference</a></p>
+<p>Nimby is the fastest and simplest way to install Nim packages.
+It keeps things honest, transparent, and lightning fast.</p>
+<h2 id="readme-quick-start">Quick Start</h2>
+<pre><code>curl <span class="hljs-attr">-L</span> <span class="hljs-attr">-o</span> nimby https://github.com/treeform/nimby/releases/download/0.2.5/nimby-Linux-X64
+<span class="hljs-built_in">chmod</span> +x nimby
+./nimby use 2.4.4
+./nimby create
+./nimby install libraryA libraryB libraryC
+./nimby lock library &gt; library/nimby.lock
+./nimby <span class="hljs-built_in">sync</span> library/nimby.lock</code></pre>
+<h2 id="readme-why-nimby-exists">Why Nimby exists</h2>
+<p>When I added Nim to our company CI, our builds suddenly became very slow. Nimble installs took almost two minutes for Fidget2. That felt wrong, so I started digging.</p>
+<p>I tried replacing Nimble with a few simple shell scripts that just cloned the repos with git. It built fine, and was way, way faster! So then I wrote Nimby as a tool to clone everything in parallel:</p>
+<ul>
+<li>Nimble: 2 minutes</li>
+<li>Nimby: 3 seconds</li>
+</ul>
+<p>At its core, Nimby runs <code>git clone</code> and updates <code>nim.cfg</code> in the workspace folder.</p>
+<p>After that, Nimby grew from a few basic ideas:</p>
+<ul>
+<li>Have a single workspace folder.</li>
+<li>Download Nim packages using git.</li>
+<li>Do not resolve dependencies.</li>
+<li>Always grab <code>#HEAD</code>.</li>
+<li>Do everything in parallel.</li>
+</ul>
+<p>Instead of magic, Nimby just uses git. It clones repositories directly into your workspace, reads their <code>.nimble</code> files, and installs dependencies in parallel. Packages are shallow-cloned and checked out at HEAD by design, and their paths are written straight into your <code>nim.cfg</code>.</p>
+<p>You can also install globally with <code>-g</code> in the <code>~/.nimby/pkgs</code> folder. Nimby can install the Nim compiler itself into the <code>~/.nimby/nim/bin</code> folder. With two commands, you can download Nim, install all your packages, and be ready to build in about 14 seconds.</p>
+<h2 id="readme-how-to-use">How to use</h2>
+<ul>
+<li>Create a workspace with <code>nimby create</code> in the folder where you want packages to live.</li>
+<li>Install with <code>nimby install libraryA libraryB libraryC</code> for development.</li>
+<li>Keep your project alongside its dependencies in the workspace.<pre><code>workspace/
+  nim.cfg
+  project/
+  libraryA/
+  libraryB/
+  libraryC/
+</code></pre>
+</li>
+<li>Create a lock file with <code>nimby lock project &gt; project/nimby.lock</code>.<pre><code>libraryA 1.0.0 https://github.com/treeform/libraryA xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+libraryB 1.0.0 https://github.com/treeform/libraryB xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+libraryC 1.0.0 https://github.com/treeform/libraryC xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+</code></pre>
+</li>
+<li>For CI and deployments, use the lock file with <code>nimby sync project/nimby.lock</code>.<pre><code>workspace/
+  nim.cfg
+  project/
+  libraryA/
+  libraryB/
+  libraryC/
+</code></pre>
+</li>
+</ul>
+<h2 id="readme-why-always-install-head">Why always install HEAD?</h2>
+<p>Well, the Nim community is small, and it doesn't really have the packaging culture that other languages do. And that's fine. In a way, it's actually freeing!</p>
+<p>But it also means that people rarely test older versions of packages against older versions of other packages. It's boring, thankless work, after all.</p>
+<p>Because of that, many version requirements in <code>.nimble</code> files don't really reflect reality. They might claim that a version is supported, but in practice, no one tests the old stuff. And that's okay. It's just how the community works.</p>
+<p>So Nimby follows the community approach and always checks out HEAD, because HEAD has the highest chance of working. Even if an API has changed, we now have AI tools that can help fix minor API changes.</p>
+<p>For development, installing from HEAD is the best way to move forward. It keeps everything current and in sync with how people actually develop Nim projects. It avoids diamond dependencies (where your package depends on A and B, but A and B depend on conflicting versions of C) and keeps things simple. I love simple things.</p>
+<p>But installing from HEAD is not good for CI, releases, or deployment to production. That's where lock files come in. Since the development process relies on HEAD, lock files give you a way to record exactly what worked at a given moment in time for deployment.</p>
+<p>Generating a lock file is easy. Commit it along with your code. When you need to reproduce a build, just run <code>nimby sync repo/nimby.lock</code>; Nimby will install the exact dependencies and commits listed in that file. It's a simple text file that lists package names, URLs, and commits.</p>
+<h2 id="readme-what-is-the-deal-with-the-workspace-folder">What is the deal with the workspace folder?</h2>
+<p>Create a workspace with <code>nimby create</code> in the folder where you want packages to live.
+After that, you can run commands from inside any package or subdirectory and Nimby will walk upward until it finds that workspace.
+If no workspace exists, Nimby will only create one automatically in plain directories.
+Inside a Git checkout or a Nimble package, it stops and asks you to run <code>nimby create</code> in the directory you really want as the workspace.</p>
+<p>I think the workspace folder is great. The way I have things set up, there's a single Nim config file, and all the packages I'm working on live together as simple git checkouts.</p>
+<p>Alongside them, I also keep clones of all the dependencies I use. Everything lives in one place:</p>
+<pre><code>workspace/
+  nim.cfg
+  fidget2/
+  pixie/
+  jsony/
+  puppy/
+  mummy/
+  ..
+</code></pre>
+<p>This makes it much easier to move around and explore the codebase. If I'm developing something and want to see what a function does inside one of the dependencies, I can just open it right there. No hunting through hidden directories or special paths.</p>
+<p>It also helps modern AI tools. Since everything sits in one folder, they can read and understand the source code of all your dependencies at once, giving you better suggestions and context.</p>
+<p>I never liked it when packages get installed into hidden folders deep in your home directory, or when they end up scattered inside things like <code>deps</code> or <code>nim_modules</code>. It feels messy. I like everything to be clean and simple, and having all your checkouts in one visible folder is the simplest way I can think of.</p>
+<p>Not everyone develops like this, though. Sometimes you just need a tool globally and don't want it sitting in your workspace. That's why I added the <code>-g</code> or <code>--global</code> flag. It installs packages in the global Nimby folder, <code>~/.nimby/pkgs</code>, instead of the local workspace. This is especially handy for CI setups or for people who only need to use packages, not develop them.</p>
+<p>The global option works for both <code>nimby install -g</code> and, even more importantly, <code>nimby sync -g</code> when you're working with lock files. That's really all there is to it.</p>
+<h2 id="readme-what-it-also-installs-nim-itself">What? It also installs Nim itself?</h2>
+<p>Yeah, installing Nim is actually pretty easy. You just copy a couple of folders, put them in the right place, and add <code>~/.nimby/nim/bin</code> to your system path. That's it.</p>
+<p>I think it's a great addition to have in Nimby because it makes setup incredibly simple. You can just curl the Nimby binary for your system, <code>curl -L -o nimby https://github.com/treeform/nimby/releases/download/0.2.5/nimby-Linux-X64</code>, and that's all you need. Then you run <code>./nimby use 2.4.4</code> with the Nim version you want, and <code>./nimby sync your/nimby.lock</code> with your lock file.</p>
+<p>This works perfectly for CI workflows, deployments, or any situation where you're starting with a blank machine. You don't need to install anything else. Nimby downloads Nim, installs your packages, and you're ready to go.</p>
+<hr />
+<h2 id="readme-installation">Installation</h2>
+<h3 id="readme-macos-arm64">macOS ARM64</h3>
+<pre><code>curl <span class="hljs-attr">-L</span> <span class="hljs-attr">-o</span> nimby https://github.com/treeform/nimby/releases/download/0.2.5/nimby-macOS-ARM64
+<span class="hljs-built_in">chmod</span> +x nimby</code></pre>
+<h3 id="readme-linux-x64">Linux X64</h3>
+<pre><code>curl <span class="hljs-attr">-L</span> <span class="hljs-attr">-o</span> nimby https://github.com/treeform/nimby/releases/download/0.2.5/nimby-Linux-X64
+<span class="hljs-built_in">chmod</span> +x nimby</code></pre>
+<h3 id="readme-linux-arm64">Linux ARM64</h3>
+<pre><code>curl <span class="hljs-attr">-L</span> <span class="hljs-attr">-o</span> nimby https://github.com/treeform/nimby/releases/download/0.2.5/nimby-Linux-ARM64
+<span class="hljs-built_in">chmod</span> +x nimby</code></pre>
+<h3 id="readme-windows">Windows</h3>
+<pre><code>curl <span class="hljs-attr">-L</span> <span class="hljs-attr">-o</span> nimby.exe https://github.com/treeform/nimby/releases/download/0.2.5/nimby-Windows-X64.exe</code></pre>
+<h3 id="readme-nimble">Nimble</h3>
+<pre><code>nimble install nimby</code></pre>
+<hr />
+<h2 id="readme-installing-nim">Installing Nim</h2>
+<p>Nimby can install Nim itself into <code>~/.nimby/nim</code>:</p>
+<pre><code>nimby use 2.4.4</code></pre>
+<p><code>nimby use &lt;version&gt;</code> downloads that Nim version and makes it the active Nim
+compiler under <code>~/.nimby/nim</code>.</p>
+<p>To stay on the Nim 2.2 series, use <code>nimby use 2.2.14</code>.</p>
+<p>After that, add Nim's bin directory to <code>PATH</code>.</p>
+<p>For bash or zsh:</p>
+<pre><code><span class="hljs-built_in">export</span> PATH=<span class="hljs-string">"<span class="hljs-variable">$HOME</span>/.nimby/nim/bin:<span class="hljs-variable">$PATH</span>"</span></code></pre>
+<p>For PowerShell:</p>
+<pre><code><span class="hljs-variable">$env</span>:PATH = <span class="hljs-string">"<span class="hljs-variable">$HOME</span>\.nimby\nim\bin;<span class="hljs-variable">$env</span>:PATH"</span>   <span class="hljs-comment"># PowerShell</span></code></pre>
+<h2 id="readme-installing-packages">Installing Packages</h2>
+<p>Installing from a git URL is useful for forks, private repositories, and
+packages that are not in the index:</p>
+<pre><code>nimby install https://github.com/treeform/bitty.git</code></pre>
+<pre><code>Installing package: https://github.com/treeform/bitty.git
+Cloning into 'bitty'...
+Installed package: bitty
+</code></pre>
+<p>Fragments select a branch, tag, commit hash, or other git ref:</p>
+<pre><code>nimby install https://github.com/treeform/nimbytestpackage.git#branch 2&gt;&amp;1 |
+  sed <span class="hljs-attr">-n</span> <span class="hljs-string">"/^Installing package:/p; /^Cloning into 'nimbytestpackage'...$/p; /^Installed package: nimbytestpackage$/p"</span></code></pre>
+<pre><code>Installing package: https://github.com/treeform/nimbytestpackage.git#branch
+Cloning into 'nimbytestpackage'...
+Installed package: nimbytestpackage
+</code></pre>
+<p>For day-to-day development, installing by package name checks Nim's package
+index and clones the package into the current workspace:</p>
+<pre><code>nimby install silky 2&gt;&amp;1 |
+  sed <span class="hljs-attr">-n</span> <span class="hljs-string">'/^Installing package: silky$/p; /^Installed package: silky$/p'</span></code></pre>
+<pre><code>Installing package: silky
+Installed package: silky
+</code></pre>
+<p>You can install several packages in one command, with spaces or commas:</p>
+<pre><code>nimby install taggy, orbits, stenography</code></pre>
+<p>Global installs use <code>~/.nimby/pkgs</code> instead of the current workspace:</p>
+<pre><code>nimby install <span class="hljs-attr">-g</span> cligen</code></pre>
+<p>Nimby installs packages in parallel and updates your <code>nim.cfg</code> automatically.
+If it finds a <code>.nimble</code> file with version rules that do not match, it will warn you but still install HEAD, since that is what actually works in practice.</p>
+<hr />
+<h2 id="readme-the-cli">The CLI</h2>
+<p><code>nimby --version</code> prints the version and exits.</p>
+<pre><code>nimby <span class="hljs-attr">--version</span></code></pre>
+<p><code>nimby help</code> shows the command surface. This is a useful smoke test because it
+does not need a workspace.</p>
+<pre><code>nimby <span class="hljs-built_in">help</span></code></pre>
+<pre><code>Usage: nimby &lt;subcommand&gt; [options]
+  ~ Minimal package manager for Nim. ~
+    -g, --global Install packages in the global packages directory (~/.nimby unless NIMBY_HOME is set)
+    -v, --version print the version of Nimby
+    -h, --help show this help message
+    -V, --verbose print verbose output
+Package subcommands:
+  create     create a Nimby workspace in the current directory
+  install    install Nim packages into the current workspace
+  update     update all Nim packages in the current directory
+  remove     remove all Nim packages in the current directory
+  list       list all Nim packages in the current directory
+  tree       show all packages as a dependency tree
+  doctor     diagnose all packages and fix linking issues
+  lock       generate a lock file for a package
+  sync       synchronize packages from a lock file
+  use        install a Nim compiler version
+  help       show this help message
+Compiler subcommands:
+  All verify packages are locked, then forward arguments to nim.
+  c          compile project to C code
+  cpp        compile project to C++ code
+  js         compile project to Javascript
+  r          compile project and run with `arguments`
+  e          run a Nimscript file
+  doc        generate the documentation for inputfile
+  check      checks the project for syntax and semantics
+</code></pre>
+<h2 id="readme-working-with-lock-files">Working with lock files</h2>
+<p>Lock files make CI and reproducible builds easy.
+During development, you let packages float and track HEAD.
+When you need a reproducible build, you freeze the exact commits.</p>
+<p>Generate a lock file:</p>
+<pre><code>nimby lock nimbytestpackage | grep <span class="hljs-attr">-v</span> <span class="hljs-string">'^Nimby '</span> &gt; nimby.lock
+grep <span class="hljs-string">'^chroma '</span> nimby.lock | <span class="hljs-built_in">cut</span> <span class="hljs-attr">-d</span><span class="hljs-string">' '</span> <span class="hljs-attr">-f1-3</span></code></pre>
+<pre><code>chroma 1.0.0 https://github.com/treeform/chroma
+</code></pre>
+<p>Install from a lock file:</p>
+<pre><code><span class="hljs-built_in">mkdir</span> synced
+<span class="hljs-built_in">cp</span> nimby.lock synced/
+<span class="hljs-built_in">cd</span> synced
+nimby create &gt;/dev/null
+nimby <span class="hljs-built_in">sync</span> nimby.lock 2&gt;&amp;1 | sed <span class="hljs-attr">-n</span> <span class="hljs-string">'/^Installed package: chroma$/p'</span></code></pre>
+<pre><code>Installed package: chroma
+</code></pre>
+<p>The synchronized package is now part of the workspace.</p>
+<pre><code><span class="hljs-built_in">cd</span> synced
+nimby tree chroma</code></pre>
+<pre><code>chroma 1.0.0
+</code></pre>
+<h2 id="readme-updating-and-removing">Updating And Removing</h2>
+<p><code>update</code> runs git pull for a package on a branch. It skips detached checkouts so packages pinned to commits or tags keep their revision.</p>
+<pre><code>nimby update bitty 2&gt;&amp;1 | sed <span class="hljs-attr">-n</span> <span class="hljs-string">'/^Updated package: bitty$/p'</span></code></pre>
+<pre><code>Updated package: bitty
+</code></pre>
+<p><code>update --all</code> updates both workspace and global packages. It prompts first, so
+use <code>-y</code> only when the command is already intentional:</p>
+<pre><code>nimby update <span class="hljs-attr">--all</span> <span class="hljs-attr">-y</span> &gt;/dev/null &amp;&amp; <span class="hljs-built_in">echo</span> <span class="hljs-string">"Updated all packages"</span></code></pre>
+<pre><code>Updated all packages
+</code></pre>
+<p>Removing a package also removes its path from <code>nim.cfg</code>.</p>
+<pre><code>nimby remove silky</code></pre>
+<pre><code>Removed package: silky
+</code></pre>
+<p>Global synchronization is the same idea, but writes to the global package
+directory:</p>
+<pre><code>nimby <span class="hljs-built_in">sync</span> <span class="hljs-attr">-g</span> nimby.lock 2&gt;&amp;1 | sed <span class="hljs-attr">-n</span> <span class="hljs-string">'/^Installed package: chroma$/p'</span></code></pre>
+<pre><code>Installed package: chroma
+</code></pre>
+<p>This is similar to how Cargo, npm, and other package managers use lock files, but it is kept as a simple text file that lists package names, URLs, and commits.</p>
+<hr />
+<p><code>nimby doctor</code> will report missing folders, broken git repos, and out-of-sync paths in your <code>nim.cfg</code>.</p>
+
+        
+      </article>
+    </section>
+  </div>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

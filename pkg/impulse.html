@@ -1,131 +1,288 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>impulse · Nim Package Directory</title>
+  <meta name="description" content="Signal processing primitives (FFT, ...)">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/impulse.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="impulse · Nim Package Directory">
+  <meta property="og:description" content="Signal processing primitives (FFT, ...)">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/impulse.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/impulse.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="impulse · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="impulse · Nim Package Directory">
+  <meta name="twitter:description" content="Signal processing primitives (FFT, ...)">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/impulse.jpg">
+  <meta name="twitter:image:alt" content="impulse · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">impulse</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">signals</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">signal processing</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">FFT</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">PocketFFT</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">science</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Signal processing primitives (FFT, ...) </p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install impulse" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:impulse"
+           data-pagefind-sort="catalog:1040" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">impulse</h1>
+      <span class="version">0.1.1</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Signal processing primitives (FFT, ...) </p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=signals">signals</a>
+      
+        <a class="tag" href="/?tag=signal+processing">signal processing</a>
+      
+        <a class="tag" href="/?tag=FFT">FFT</a>
+      
+        <a class="tag" href="/?tag=PocketFFT">PocketFFT</a>
+      
+        <a class="tag" href="/?tag=science">science</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Impulse</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use impulse">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install impulse">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/SciNim/impulse">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>SciNim</dd>
+          <dt>Owner</dt> <dd>SciNim</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2024-12-30</dd>
+          <dt>Stars</dt> <dd>18</dd>
+          
+          <dt>Forks</dt> <dd>1</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/SciNim/impulse/blob/HEAD/impulse.nimble">impulse.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.6.0</a></li>
+            
+              <li><a href="/pkg/arraymancer.html">arraymancer &gt;= 0.7.30</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/SciNim/impulse/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/SciNim/impulse/stargazers">18</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/SciNim/impulse/forks">1</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/SciNim/impulse/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/SciNim/impulse/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2020-05-30. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 8</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 60 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 8. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2020: 8</title></rect>
+        
+          <rect x="11" y="50" width="8" height="50"><title>2021: 4</title></rect>
+        
+          <rect x="31" y="87" width="8" height="13"><title>2023: 1</title></rect>
+        
+          <rect x="41" y="50" width="8" height="50"><title>2024: 4</title></rect>
+        
+          <rect x="51" y="62" width="8" height="38"><title>2025: 3</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2020</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2020</dt><dd>8</dd><dt>2021</dt><dd>4</dd><dt>2023</dt><dd>1</dd><dt>2024</dt><dd>4</dd><dt>2025</dt><dd>3</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-impulse">Impulse</h1>
 <p>Impulse will be a collection of signal processing primitives for Nim.</p>
-<h2>FFT</h2>
+<h2 id="readme-fft">FFT</h2>
 <p>The FFT part of this library wraps
 <a href="https://gitlab.mpcdf.mpg.de/mtr/pocketfft">PocketFFT</a>.</p>
 <p>For the C++ backend an optimized version of PocketFFT is used, in the
 form of a header-only version,</p>
-<p>https://github.com/mreineck/pocketfft</p>
+<p><a href="https://github.com/mreineck/pocketfft">https://github.com/mreineck/pocketfft</a></p>
 <p>For the C backend we use the PocketFFT directly (the C library linked
 before).</p>
 <p>Note that the API differs slightly between the two. See the two
 examples below.</p>
-<h3>C example</h3>
+<h3 id="readme-c-example">C example</h3>
 <p>The <code>pocketfft</code> submodule can to be imported manually using
 <code>import impulse/fft/pocketfft</code> or one can simply import the <code>fft</code>
 submodule as shown below.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">impulse</span><span class="op">/</span><span class="ide">fft</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">template</span> <span class="ide">isClose</span>(<span class="ide">a1</span>, <span class="ide">a2</span>, <span class="ide">eps</span>: <span class="ide">untyped</span>): <span class="ide">untyped</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">for</span> <span class="ide">i</span> <span class="kwd">in</span> <span class="num">0</span> <span class="op">..&lt;</span> <span class="ide">a1</span><span class="op">.</span><span class="ide">len</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">doAssert</span> <span class="ide">abs</span>(<span class="ide">a1</span>[<span class="ide">i</span>] <span class="op">-</span> <span class="ide">a2</span>[<span class="ide">i</span>]) <span class="op">&lt;</span> <span class="ide">eps</span>, <span class="str">&quot;Is: &quot;</span> <span class="op">&amp;</span> <span class="op">$</span><span class="ide">a1</span>[<span class="ide">i</span>] <span class="op">&amp;</span> <span class="str">&quot; | &quot;</span> <span class="op">&amp;</span> <span class="op">$</span><span class="ide">a2</span>[<span class="ide">i</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">block</span> <span class="ide">Array</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">dIn</span> <span class="op">=</span> [<span class="num">1.0</span>, <span class="num">2.0</span>, <span class="num">1.0</span>, <span class="op">-</span><span class="num">1.0</span>, <span class="num">1.5</span>]</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">dOut</span> <span class="op">=</span> <span class="ide">fft</span>(<span class="ide">dIn</span>, <span class="ide">forward</span> <span class="op">=</span> <span class="ide">true</span>) <span class="com"># forward or backwards?</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">dIn</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">dOut</span></div></div><div class="line"><div class="line-content">  <span class="ide">isClose</span>(<span class="ide">dIn</span>, <span class="ide">fft</span>(<span class="ide">dOut</span>, <span class="ide">forward</span> <span class="op">=</span> <span class="ide">false</span>), <span class="ide">eps</span> <span class="op">=</span> <span class="num">1e-10</span>)</div></div><div class="line"><div class="line-content">  <span class="com"># [1.0, 2.0, 1.0, -1.0, 1.5]</span></div></div><div class="line"><div class="line-content">  <span class="com"># @[4.5, 2.081559480312316, -1.651098762732523, -1.831559480312316, 1.608220406444071]</span></div></div><div class="line"><div class="line-content"><span class="kwd">block</span> <span class="ide">Seq</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">dIn</span> <span class="op">=</span> <span class="op">@</span>[<span class="num">1.0</span>, <span class="num">2.0</span>, <span class="num">1.0</span>, <span class="op">-</span><span class="num">1.0</span>, <span class="num">1.5</span>]</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">dOut</span> <span class="op">=</span> <span class="ide">fft</span>(<span class="ide">dIn</span>, <span class="ide">forward</span> <span class="op">=</span> <span class="ide">true</span>) <span class="com"># forward or backwards?</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">dIn</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">dOut</span></div></div><div class="line"><div class="line-content">  <span class="ide">isClose</span>(<span class="ide">dIn</span>, <span class="ide">fft</span>(<span class="ide">dOut</span>, <span class="ide">forward</span> <span class="op">=</span> <span class="ide">false</span>), <span class="ide">eps</span> <span class="op">=</span> <span class="num">1e-10</span>)</div></div><div class="line"><div class="line-content">  <span class="com"># @[1.0, 2.0, 1.0, -1.0, 1.5]</span></div></div><div class="line"><div class="line-content">  <span class="com"># @[4.5, 2.081559480312316, -1.651098762732523, -1.831559480312316, 1.608220406444071]</span></div></div><div class="line"><div class="line-content"><span class="kwd">block</span> <span class="ide">Tensor</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">dIn</span> <span class="op">=</span> <span class="op">@</span>[<span class="num">1.0</span>, <span class="num">2.0</span>, <span class="num">1.0</span>, <span class="op">-</span><span class="num">1.0</span>, <span class="num">1.5</span>]<span class="op">.</span><span class="ide">toTensor</span></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">dOut</span> <span class="op">=</span> <span class="ide">fft</span>(<span class="ide">dIn</span>, <span class="ide">forward</span> <span class="op">=</span> <span class="ide">true</span>) <span class="com"># forward or backwards?</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">dIn</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">dOut</span></div></div><div class="line"><div class="line-content">  <span class="ide">isClose</span>(<span class="ide">dIn</span>, <span class="ide">fft</span>(<span class="ide">dOut</span>, <span class="ide">forward</span> <span class="op">=</span> <span class="ide">false</span>), <span class="ide">eps</span> <span class="op">=</span> <span class="num">1e-10</span>)</div></div><div class="line"><div class="line-content">  <span class="com"># Tensor[system.float] of shape &quot;[5]&quot; on backend &quot;Cpu&quot;</span></div></div><div class="line"><div class="line-content">  <span class="com">#     1      2      1     -1    1.5</span></div></div><div class="line"><div class="line-content">  <span class="com"># Tensor[system.float] of shape &quot;[5]&quot; on backend &quot;Cpu&quot;</span></div></div><div class="line"><div class="line-content">  <span class="com">#     4.5     2.08156     -1.6511    -1.83156     1.60822</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">std</span> <span class="op">/</span> <span class="ide">complex</span></div></div><div class="line"><div class="line-content"><span class="kwd">block</span> <span class="ide">Complex</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">dIn</span> <span class="op">=</span> [<span class="ide">complex</span>(<span class="num">1.0</span>), <span class="ide">complex</span>(<span class="num">2.0</span>), <span class="ide">complex</span>(<span class="num">1.0</span>), <span class="ide">complex</span>(<span class="op">-</span><span class="num">1.0</span>), <span class="ide">complex</span>(<span class="num">1.5</span>)]</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">dOut</span> <span class="op">=</span> <span class="ide">fft</span>(<span class="ide">dIn</span>, <span class="ide">forward</span> <span class="op">=</span> <span class="ide">true</span>) <span class="com"># forward or backwards?</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">dIn</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">dOut</span></div></div><div class="line"><div class="line-content">  <span class="ide">isClose</span>(<span class="ide">dIn</span>, <span class="ide">fft</span>(<span class="ide">dOut</span>, <span class="ide">forward</span> <span class="op">=</span> <span class="ide">false</span>), <span class="ide">eps</span> <span class="op">=</span> <span class="num">1e-10</span>)</div></div><div class="line"><div class="line-content">  <span class="com"># [(1.0, 0.0), (2.0, 0.0), (1.0, 0.0), (-1.0, 0.0), (1.5, 0.0)]</span></div></div><div class="line"><div class="line-content">  <span class="com"># @[(4.5, 0.0), (2.081559480312316, -1.651098762732523), (-1.831559480312316, 1.608220406444071), (-1.831559480312316, -1.608220406444071), (2.081559480312316, 1.651098762732523)]</span></div></div>  </code></pre>
-<h3>C++ example</h3>
+<pre><code><span class="hljs-keyword">import</span> impulse/fft
+
+<span class="hljs-keyword">template</span> isClose(a1, a2, eps: untyped): untyped =
+  <span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> ..&lt; a1.len:
+    doAssert abs(a1[i] - a2[i]) &lt; eps, <span class="hljs-string">"Is: "</span> &amp; $a1[i] &amp; <span class="hljs-string">" | "</span> &amp; $a2[i]
+
+<span class="hljs-keyword">block</span> <span class="hljs-type">Array</span>:
+  <span class="hljs-keyword">let</span> dIn = [<span class="hljs-number">1</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">1</span>.<span class="hljs-number">0</span>, -<span class="hljs-number">1</span>.<span class="hljs-number">0</span>, <span class="hljs-number">1</span>.<span class="hljs-number">5</span>]
+  <span class="hljs-keyword">let</span> dOut = fft(dIn, forward = <span class="hljs-literal">true</span>) <span class="hljs-comment"># forward or backwards?</span>
+  echo dIn
+  echo dOut
+  isClose(dIn, fft(dOut, forward = <span class="hljs-literal">false</span>), eps = <span class="hljs-number">1</span>e-<span class="hljs-number">10</span>)
+  <span class="hljs-comment"># [1.0, 2.0, 1.0, -1.0, 1.5]</span>
+  <span class="hljs-comment"># @[4.5, 2.081559480312316, -1.651098762732523, -1.831559480312316, 1.608220406444071]</span>
+<span class="hljs-keyword">block</span> <span class="hljs-type">Seq</span>:
+  <span class="hljs-keyword">let</span> dIn = @[<span class="hljs-number">1</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">1</span>.<span class="hljs-number">0</span>, -<span class="hljs-number">1</span>.<span class="hljs-number">0</span>, <span class="hljs-number">1</span>.<span class="hljs-number">5</span>]
+  <span class="hljs-keyword">let</span> dOut = fft(dIn, forward = <span class="hljs-literal">true</span>) <span class="hljs-comment"># forward or backwards?</span>
+  echo dIn
+  echo dOut
+  isClose(dIn, fft(dOut, forward = <span class="hljs-literal">false</span>), eps = <span class="hljs-number">1</span>e-<span class="hljs-number">10</span>)
+  <span class="hljs-comment"># @[1.0, 2.0, 1.0, -1.0, 1.5]</span>
+  <span class="hljs-comment"># @[4.5, 2.081559480312316, -1.651098762732523, -1.831559480312316, 1.608220406444071]</span>
+<span class="hljs-keyword">block</span> <span class="hljs-type">Tensor</span>:
+  <span class="hljs-keyword">let</span> dIn = @[<span class="hljs-number">1</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">1</span>.<span class="hljs-number">0</span>, -<span class="hljs-number">1</span>.<span class="hljs-number">0</span>, <span class="hljs-number">1</span>.<span class="hljs-number">5</span>].toTensor
+  <span class="hljs-keyword">let</span> dOut = fft(dIn, forward = <span class="hljs-literal">true</span>) <span class="hljs-comment"># forward or backwards?</span>
+  echo dIn
+  echo dOut
+  isClose(dIn, fft(dOut, forward = <span class="hljs-literal">false</span>), eps = <span class="hljs-number">1</span>e-<span class="hljs-number">10</span>)
+  <span class="hljs-comment"># Tensor[system.float] of shape "[5]" on backend "Cpu"</span>
+  <span class="hljs-comment">#     1      2      1     -1    1.5</span>
+  <span class="hljs-comment"># Tensor[system.float] of shape "[5]" on backend "Cpu"</span>
+  <span class="hljs-comment">#     4.5     2.08156     -1.6511    -1.83156     1.60822</span>
+<span class="hljs-keyword">import</span> std / complex
+<span class="hljs-keyword">block</span> <span class="hljs-type">Complex</span>:
+  <span class="hljs-keyword">let</span> dIn = [complex(<span class="hljs-number">1</span>.<span class="hljs-number">0</span>), complex(<span class="hljs-number">2</span>.<span class="hljs-number">0</span>), complex(<span class="hljs-number">1</span>.<span class="hljs-number">0</span>), complex(-<span class="hljs-number">1</span>.<span class="hljs-number">0</span>), complex(<span class="hljs-number">1</span>.<span class="hljs-number">5</span>)]
+  <span class="hljs-keyword">let</span> dOut = fft(dIn, forward = <span class="hljs-literal">true</span>) <span class="hljs-comment"># forward or backwards?</span>
+  echo dIn
+  echo dOut
+  isClose(dIn, fft(dOut, forward = <span class="hljs-literal">false</span>), eps = <span class="hljs-number">1</span>e-<span class="hljs-number">10</span>)
+  <span class="hljs-comment"># [(1.0, 0.0), (2.0, 0.0), (1.0, 0.0), (-1.0, 0.0), (1.5, 0.0)]</span>
+  <span class="hljs-comment"># @[(4.5, 0.0), (2.081559480312316, -1.651098762732523), (-1.831559480312316, 1.608220406444071), (-1.831559480312316, -1.608220406444071), (2.081559480312316, 1.651098762732523)]</span></code></pre>
+<h3 id="readme-c-example-1">C++ example</h3>
 <p>When compiling on the C++ backend, the API is a bit different:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">impulse</span><span class="op">/</span><span class="ide">fft</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">std</span> <span class="op">/</span> <span class="ide">complex</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">dIn</span> <span class="op">=</span> <span class="op">@</span>[<span class="num">1.0</span>, <span class="num">2.0</span>, <span class="num">1.0</span>, <span class="op">-</span><span class="num">1.0</span>, <span class="num">1.5</span>]</div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">dOut</span> <span class="op">=</span> <span class="ide">newSeq</span>[<span class="ide">Complex</span>[<span class="ide">float64</span>]](<span class="ide">dIn</span><span class="op">.</span><span class="ide">len</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">dInDesc</span> <span class="op">=</span> <span class="ide">DataDesc</span>[<span class="ide">float64</span>]<span class="op">.</span><span class="ide">init</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">dIn</span>[<span class="num">0</span>]<span class="op">.</span><span class="ide">unsafeAddr</span>, [<span class="ide">dIn</span><span class="op">.</span><span class="ide">len</span>]</div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">dOutDesc</span> <span class="op">=</span> <span class="ide">DataDesc</span>[<span class="ide">Complex</span>[<span class="ide">float64</span>]]<span class="op">.</span><span class="ide">init</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">dOut</span>[<span class="num">0</span>]<span class="op">.</span><span class="kwd">addr</span>, [<span class="ide">dOut</span><span class="op">.</span><span class="ide">len</span>]</div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">fft</span> <span class="op">=</span> <span class="ide">FFTDesc</span>[<span class="ide">float64</span>]<span class="op">.</span><span class="ide">init</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">axes</span> <span class="op">=</span> [<span class="num">0</span>],</div></div><div class="line"><div class="line-content">  <span class="ide">forward</span> <span class="op">=</span> <span class="ide">true</span></div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">fft</span><span class="op">.</span><span class="ide">apply</span>(<span class="ide">dOutDesc</span>, <span class="ide">dInDesc</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">dIn</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">dOut</span></div></div><div class="line"><div class="line-content"><span class="com"># @[1.0, 2.0, 1.0, -1.0, 1.5]</span></div></div><div class="line"><div class="line-content"><span class="com"># @[(4.5, 0.0), (2.081559480312316, -1.651098762732523), (-1.831559480312316, 1.608220406444071), (0.0, 0.0), (0.0, 0.0)]</span></div></div>  </code></pre>
-<h2>LFSR</h2>
+<pre><code><span class="hljs-keyword">import</span> impulse/fft
+<span class="hljs-keyword">import</span> std / complex
+
+<span class="hljs-keyword">let</span> dIn = @[<span class="hljs-number">1</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">1</span>.<span class="hljs-number">0</span>, -<span class="hljs-number">1</span>.<span class="hljs-number">0</span>, <span class="hljs-number">1</span>.<span class="hljs-number">5</span>]
+<span class="hljs-keyword">var</span> dOut = newSeq[<span class="hljs-type">Complex</span>[<span class="hljs-type">float64</span>]](dIn.len)
+
+<span class="hljs-keyword">let</span> dInDesc = <span class="hljs-type">DataDesc</span>[<span class="hljs-type">float64</span>].init(
+  dIn[<span class="hljs-number">0</span>].unsafeAddr, [dIn.len]
+)
+<span class="hljs-keyword">var</span> dOutDesc = <span class="hljs-type">DataDesc</span>[<span class="hljs-type">Complex</span>[<span class="hljs-type">float64</span>]].init(
+  dOut[<span class="hljs-number">0</span>].<span class="hljs-keyword">addr</span>, [dOut.len]
+)
+
+<span class="hljs-keyword">let</span> fft = <span class="hljs-type">FFTDesc</span>[<span class="hljs-type">float64</span>].init(
+  axes = [<span class="hljs-number">0</span>],
+  forward = <span class="hljs-literal">true</span>
+)
+
+fft.apply(dOutDesc, dInDesc)
+echo dIn
+echo dOut
+<span class="hljs-comment"># @[1.0, 2.0, 1.0, -1.0, 1.5]</span>
+<span class="hljs-comment"># @[(4.5, 0.0), (2.081559480312316, -1.651098762732523), (-1.831559480312316, 1.608220406444071), (0.0, 0.0), (0.0, 0.0)]</span></code></pre>
+<h2 id="readme-lfsr">LFSR</h2>
 <p>LFSR module which implements a Linear Feedback Shift Register that can be
 used to generate pseudo-random boolean sequences. It supports both Fibonacci
 and Galois LFSRs.</p>
 <p>LFSRs used in many digital communication systems (including, for example LTE
 and 5GNR). For more information see:</p>
-<p>https://simple.wikipedia.org/wiki/Linear-feedback_shift_register</p>
+<p><a href="https://simple.wikipedia.org/wiki/Linear-feedback_shift_register">https://simple.wikipedia.org/wiki/Linear-feedback_shift_register</a></p>
 <p>Note that this module uses Arraymancer under the hood, so it depends on it.
-Also note that this code is heavily based on Nikesh Bajaj&apos;s pylfsr, which can
-be found in https://pylfsr.github.io</p>
-<h3>LFSR examples</h3>
+Also note that this code is heavily based on Nikesh Bajaj's pylfsr, which can
+be found in <a href="https://pylfsr.github.io/">https://pylfsr.github.io</a></p>
+<h3 id="readme-lfsr-examples">LFSR examples</h3>
 <p>The following example creates a Fibonacci-style LFSR with polynomial
 <code>x^5 + x^3 + 1</code> and uses it to generate a pseudo-random sequence of 31 values.
 Note how the <code>taps</code> argument is an integer tensor with values <code>[5, 3]</code>,
@@ -133,104 +290,87 @@ corresponding to the exponents of the coefficients of the polynomial, in
 descending order. Exponent 0 was skipped because it is implicitly included
 (if it is included it will be ignored). If the exponents are not in
 descending order a ValueError exception will be raised.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">impulse</span><span class="op">/</span><span class="ide">lfsr</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">arraymancer</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">fibonacci_lfsr</span> <span class="op">=</span> <span class="ide">initLFSR</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">taps</span> <span class="op">=</span> [<span class="num">5</span>, <span class="num">3</span>], <span class="com"># descending order and 0 can be omitted</span></div></div><div class="line"><div class="line-content">  <span class="com"># The following 2 lines can be skipped in this case since they are the defaults</span></div></div><div class="line"><div class="line-content">  <span class="com"># state = single_true,</span></div></div><div class="line"><div class="line-content">  <span class="com"># conf = fibonacci</span></div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">sequence1</span> <span class="op">=</span> <span class="ide">fibonacci_lfsr</span><span class="op">.</span><span class="ide">generate</span>(<span class="num">31</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Print the first few elements</span></div></div><div class="line"><div class="line-content"><span class="com"># Note that sequence1 will be a Tensor[bool] but it can be easily converted to</span></div></div><div class="line"><div class="line-content"><span class="com"># Tensor[int] for more concise printing</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">sequence1</span><span class="op">.</span><span class="ide">asType</span>(<span class="ide">int</span>)[<span class="ide">_</span><span class="op">..</span><span class="num">11</span>]</div></div><div class="line"><div class="line-content"><span class="com"># Tensor[system.int] of shape &quot;[12]&quot; on backend &quot;Cpu&quot;</span></div></div><div class="line"><div class="line-content"><span class="com">#     1     0     0     0     0     1     0     0     1     0     1     1</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># The generator can be reset to start over</span></div></div><div class="line"><div class="line-content"><span class="ide">fibonacci_lfsr</span><span class="op">.</span><span class="ide">reset</span>()</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">sequence2</span> <span class="op">=</span> <span class="ide">fibonacci_lfsr</span><span class="op">.</span><span class="ide">generate</span>(<span class="num">31</span>)</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">sequence1</span> <span class="op">==</span> <span class="ide">sequence2</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> impulse/lfsr
+<span class="hljs-keyword">import</span> arraymancer
+
+<span class="hljs-keyword">var</span> fibonacci_lfsr = initLFSR(
+  taps = [<span class="hljs-number">5</span>, <span class="hljs-number">3</span>], <span class="hljs-comment"># descending order and 0 can be omitted</span>
+  <span class="hljs-comment"># The following 2 lines can be skipped in this case since they are the defaults</span>
+  <span class="hljs-comment"># state = single_true,</span>
+  <span class="hljs-comment"># conf = fibonacci</span>
+)
+
+<span class="hljs-keyword">let</span> sequence1 = fibonacci_lfsr.generate(<span class="hljs-number">31</span>)
+
+<span class="hljs-comment"># Print the first few elements</span>
+<span class="hljs-comment"># Note that sequence1 will be a Tensor[bool] but it can be easily converted to</span>
+<span class="hljs-comment"># Tensor[int] for more concise printing</span>
+echo sequence1.asType(<span class="hljs-type">int</span>)[_..<span class="hljs-number">11</span>]
+<span class="hljs-comment"># Tensor[system.int] of shape "[12]" on backend "Cpu"</span>
+<span class="hljs-comment">#     1     0     0     0     0     1     0     0     1     0     1     1</span>
+
+<span class="hljs-comment"># The generator can be reset to start over</span>
+fibonacci_lfsr.reset()
+<span class="hljs-keyword">let</span> sequence2 = fibonacci_lfsr.generate(<span class="hljs-number">31</span>)
+doAssert sequence1 == sequence2</code></pre>
 <p>Galois style LFSRs are also supported and it is also possible to set a custom
 start state as a Tensor[bool]:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">galois_lfsr</span> <span class="op">=</span> <span class="ide">initLFSR</span>(</div></div><div class="line"><div class="line-content">  <span class="com"># note how the 0 exponent can be included and taps can be a Tensor as well</span></div></div><div class="line"><div class="line-content">  <span class="ide">taps</span> <span class="op">=</span> [<span class="num">5</span>, <span class="num">3</span>, <span class="num">0</span>]<span class="op">.</span><span class="ide">toTensor</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">state</span> <span class="op">=</span> [<span class="ide">true</span>, <span class="ide">true</span>, <span class="ide">true</span>, <span class="ide">true</span>, <span class="ide">true</span>]<span class="op">.</span><span class="ide">toTensor</span>, <span class="com"># this is equivalent to `all_true`</span></div></div><div class="line"><div class="line-content">  <span class="ide">conf</span> <span class="op">=</span> <span class="ide">galois</span></div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Generate the first 8 values</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">sequence3a</span> <span class="op">=</span> <span class="ide">galois_lfsr</span><span class="op">.</span><span class="ide">generate</span>(<span class="num">8</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">sequence3a</span><span class="op">.</span><span class="ide">asType</span>(<span class="ide">int</span>)</div></div><div class="line"><div class="line-content"><span class="com"># Tensor[system.int] of shape &quot;[8]&quot; on backend &quot;Cpu&quot;</span></div></div><div class="line"><div class="line-content"><span class="com">#     1     1     1     1     0     0     0     1</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Generate a few more values</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">sequence3b</span> <span class="op">=</span> <span class="ide">galois_lfsr</span><span class="op">.</span><span class="ide">generate</span>(<span class="num">10</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">sequence3b</span><span class="op">.</span><span class="ide">asType</span>(<span class="ide">int</span>)</div></div><div class="line"><div class="line-content"><span class="com"># Tensor[system.int] of shape &quot;[10]&quot; on backend &quot;Cpu&quot;</span></div></div><div class="line"><div class="line-content"><span class="com">#     1     0     1     1     1     0     1     0     1     0</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">galois_lfsr</span><span class="op">.</span><span class="ide">reset</span>()</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">galois_lfsr</span><span class="op">.</span><span class="ide">generate</span>(<span class="num">18</span>)</div></div><div class="line"><div class="line-content"><span class="com"># Tensor[system.int] of shape &quot;[18]&quot; on backend &quot;Cpu&quot;</span></div></div><div class="line"><div class="line-content"><span class="com">#     1     1     1     1     0     0     0     1     1     0     1     1     1     0     1     0     1     0</span></div></div>  </code></pre>
-<h3>Maximal LFSR tap examples</h3>
+<pre><code><span class="hljs-keyword">var</span> galois_lfsr = initLFSR(
+  <span class="hljs-comment"># note how the 0 exponent can be included and taps can be a Tensor as well</span>
+  taps = [<span class="hljs-number">5</span>, <span class="hljs-number">3</span>, <span class="hljs-number">0</span>].toTensor,
+  state = [<span class="hljs-literal">true</span>, <span class="hljs-literal">true</span>, <span class="hljs-literal">true</span>, <span class="hljs-literal">true</span>, <span class="hljs-literal">true</span>].toTensor, <span class="hljs-comment"># this is equivalent to `all_true`</span>
+  conf = galois
+)
+
+<span class="hljs-comment"># Generate the first 8 values</span>
+<span class="hljs-keyword">let</span> sequence3a = galois_lfsr.generate(<span class="hljs-number">8</span>)
+echo sequence3a.asType(<span class="hljs-type">int</span>)
+<span class="hljs-comment"># Tensor[system.int] of shape "[8]" on backend "Cpu"</span>
+<span class="hljs-comment">#     1     1     1     1     0     0     0     1</span>
+
+<span class="hljs-comment"># Generate a few more values</span>
+<span class="hljs-keyword">let</span> sequence3b = galois_lfsr.generate(<span class="hljs-number">10</span>)
+echo sequence3b.asType(<span class="hljs-type">int</span>)
+<span class="hljs-comment"># Tensor[system.int] of shape "[10]" on backend "Cpu"</span>
+<span class="hljs-comment">#     1     0     1     1     1     0     1     0     1     0</span>
+
+galois_lfsr.reset()
+echo galois_lfsr.generate(<span class="hljs-number">18</span>)
+<span class="hljs-comment"># Tensor[system.int] of shape "[18]" on backend "Cpu"</span>
+<span class="hljs-comment">#     1     1     1     1     0     0     0     1     1     0     1     1     1     0     1     0     1     0</span></code></pre>
+<h3 id="readme-maximal-lfsr-tap-examples">Maximal LFSR tap examples</h3>
 <p>As a convenience, a <code>tap_examples</code> function is provided. This function takes a
 <code>size</code> and returns one example (out of many) sequence of taps that generates a
-&quot;maximal&quot; LSFR sequence.</p>
-<h3>LFSR efficiency</h3>
+"maximal" LSFR sequence.</p>
+<h3 id="readme-lfsr-efficiency">LFSR efficiency</h3>
 <p>The LFSR module implementation is favors simplicity over speed. As of 2024, it
 is able to generate 2^24 values in less than 1 minute on a mid-range laptop.</p>
-<h2>Signal</h2>
+<h2 id="readme-signal">Signal</h2>
 <p>The Signal module implements several signal processing and related functions, such as a Kaiser window and a firls FIR filter design function. See the documentation of those functions for more details.</p>
-<h2>License</h2>
+<h2 id="readme-license">License</h2>
 <p>Licensed and distributed under either of</p>
 <ul>
-<li>MIT license: <a href="LICENSE-MIT">LICENSE-MIT</a> or http://opensource.org/licenses/MIT</li>
+<li>MIT license: <a href="https://github.com/SciNim/impulse/blob/HEAD/LICENSE-MIT">LICENSE-MIT</a> or <a href="http://opensource.org/licenses/MIT">http://opensource.org/licenses/MIT</a></li>
 </ul>
 <p>or</p>
 <ul>
-<li>Apache License, Version 2.0, (<a href="LICENSE-APACHEv2">LICENSE-APACHEv2</a> or http://www.apache.org/licenses/LICENSE-2.0)</li>
+<li>Apache License, Version 2.0, (<a href="https://github.com/SciNim/impulse/blob/HEAD/LICENSE-APACHEv2">LICENSE-APACHEv2</a> or <a href="http://www.apache.org/licenses/LICENSE-2.0">http://www.apache.org/licenses/LICENSE-2.0</a>)</li>
 </ul>
 <p>at your option. These files may not be copied, modified, or distributed except according to those terms.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/SciNim/impulse">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

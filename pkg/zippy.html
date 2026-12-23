@@ -1,123 +1,831 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>zippy · Nim Package Directory</title>
+  <meta name="description" content="Pure Nim implementation of deflate, zlib, gzip and zip.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/zippy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="zippy · Nim Package Directory">
+  <meta property="og:description" content="Pure Nim implementation of deflate, zlib, gzip and zip.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/zippy.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/zippy.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="zippy · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="zippy · Nim Package Directory">
+  <meta name="twitter:description" content="Pure Nim implementation of deflate, zlib, gzip and zip.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/zippy.jpg">
+  <meta name="twitter:image:alt" content="zippy · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">zippy</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">compression</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">zlib</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">zip</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">deflate</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">gzip</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Pure Nim implementation of deflate, zlib, gzip and zip.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install zippy" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:zippy"
+           data-pagefind-sort="catalog:3043" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">zippy</h1>
+      <span class="version">0.10.20</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Pure Nim implementation of deflate, zlib, gzip and zip.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=compression">compression</a>
+      
+        <a class="tag" href="/?tag=zlib">zlib</a>
+      
+        <a class="tag" href="/?tag=zip">zip</a>
+      
+        <a class="tag" href="/?tag=deflate">deflate</a>
+      
+        <a class="tag" href="/?tag=gzip">gzip</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Zippy</h1>
-<p>  <code>nimble install zippy</code></p>
-<p>  <img src="https://github.com/guzba/zippy/workflows/Github%20Actions/badge.svg" style="max-width: 100%;" alt="Github Actions" /></p>
-<p>  <a href="https://guzba.github.io/zippy/">API reference</a></p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use zippy">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install zippy">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/guzba/zippy">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Ryan Oldenburg</dd>
+          <dt>Owner</dt> <dd>guzba</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-10-13</dd>
+          <dt>Stars</dt> <dd>283</dd>
+          
+          <dt>Forks</dt> <dd>39</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/guzba/zippy/releases/tag/0.10.20">0.10.20</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/guzba/zippy/blob/HEAD/zippy.nimble">zippy.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.0.10</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (48)</summary>
+          <ul><li><a href="/pkg/dmarcmaster.html">dmarcmaster</a></li><li><a href="/pkg/nimproto3.html">nimproto3</a></li><li><a href="/pkg/nimyottadb.html">nimyottadb</a></li><li><a href="/pkg/tagforge.html">tagforge</a></li><li><a href="/pkg/modernnet.html">modernnet</a></li><li><a href="/pkg/nimcorpora.html">nimcorpora</a></li><li><a href="/pkg/fftw3.html">fftw3</a></li><li><a href="/pkg/min.html">min</a></li><li><a href="/pkg/nico.html">nico</a></li><li><a href="/pkg/nim_tiled.html">nim_tiled</a></li><li><a href="/pkg/puppy.html">puppy</a></li><li><a href="/pkg/xlsx.html">xlsx</a></li><li><a href="/pkg/choosenim.html">choosenim</a></li><li><a href="/pkg/grpc.html">grpc</a></li><li><a href="/pkg/dimscord.html">dimscord</a></li><li><a href="/pkg/halonium.html">halonium</a></li><li><a href="/pkg/finder.html">finder</a></li><li><a href="/pkg/mike.html">mike</a></li><li><a href="/pkg/scorper.html">scorper</a></li><li><a href="/pkg/ansiwave.html">ansiwave</a></li><li><a href="/pkg/winimx.html">winimx</a></li><li><a href="/pkg/odsreader.html">odsreader</a></li><li><a href="/pkg/excelin.html">excelin</a></li><li><a href="/pkg/ipfshttpclient.html">ipfshttpclient</a></li><li><a href="/pkg/fidgetty.html">fidgetty</a></li><li><a href="/pkg/jitter.html">jitter</a></li><li><a href="/pkg/mummy.html">mummy</a></li><li><a href="/pkg/xl.html">xl</a></li><li><a href="/pkg/ttop.html">ttop</a></li><li><a href="/pkg/curly.html">curly</a></li><li><a href="/pkg/epub2gpub.html">epub2gpub</a></li><li><a href="/pkg/DxLib.html">DxLib</a></li><li><a href="/pkg/docchanger.html">docchanger</a></li><li><a href="/pkg/nimpk.html">nimpk</a></li><li><a href="/pkg/wasmrt.html">wasmrt</a></li><li><a href="/pkg/mirage.html">mirage</a></li><li><a href="/pkg/katalis.html">katalis</a></li><li><a href="/pkg/nmr.html">nmr</a></li><li><a href="/pkg/wewbo.html">wewbo</a></li><li><a href="/pkg/sfax.html">sfax</a></li><li><a href="/pkg/fpdf.html">fpdf</a></li><li><a href="/pkg/nim2d.html">nim2d</a></li><li><a href="/pkg/lumber.html">lumber</a></li><li><a href="/pkg/nimux.html">nimux</a></li><li><a href="/pkg/merenda.html">merenda</a></li><li><a href="/pkg/cps_http.html">cps_http</a></li><li><a href="/pkg/threecode.html">threecode</a></li><li><a href="/pkg/matter.html">matter</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>85</span></a>
+        
+        <a href="https://github.com/guzba/zippy/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/guzba/zippy/stargazers">283</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/guzba/zippy/forks">39</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/guzba/zippy/issues">19</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/guzba/zippy/pulls">4</a></dd></div>
+  </dl>
+  <p>Repository created 2020-10-14. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 82</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 60 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 82. Values below.">
+        
+          <rect x="1" y="13" width="8" height="87"><title>2020: 71</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2021: 82</title></rect>
+        
+          <rect x="21" y="50" width="8" height="50"><title>2022: 41</title></rect>
+        
+          <rect x="31" y="54" width="8" height="46"><title>2023: 38</title></rect>
+        
+          <rect x="41" y="59" width="8" height="41"><title>2024: 34</title></rect>
+        
+          <rect x="51" y="78" width="8" height="22"><title>2025: 18</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2020</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2020</dt><dd>71</dd><dt>2021</dt><dd>82</dd><dt>2022</dt><dd>41</dd><dt>2023</dt><dd>38</dd><dt>2024</dt><dd>34</dd><dt>2025</dt><dd>18</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.10.20">0.10.20</a><time datetime="2026-08-20">2026-08-20</time></td>
+          <td>2026-08-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.10.19">0.10.19</a><time datetime="2026-03-10">2026-03-10</time></td>
+          <td>2026-03-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.10.18">0.10.18</a><time datetime="2025-12-15">2025-12-15</time></td>
+          <td>2025-12-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.10.17">0.10.17</a><time datetime="2025-12-14">2025-12-14</time></td>
+          <td>2025-12-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.10.16">0.10.16</a><time datetime="2024-08-26">2024-08-26</time></td>
+          <td>2024-08-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.10.15">0.10.15</a><time datetime="2024-07-26">2024-07-26</time></td>
+          <td>2024-07-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.10.14">0.10.14</a><time datetime="2024-07-03">2024-07-03</time></td>
+          <td>2024-07-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.10.13">0.10.13</a><time datetime="2024-07-03">2024-07-03</time></td>
+          <td>2024-07-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.10.12">0.10.12</a><time datetime="2024-04-15">2024-04-15</time></td>
+          <td>2024-04-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.10.11">0.10.11</a><time datetime="2023-10-27">2023-10-27</time></td>
+          <td>2023-10-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.10.10">0.10.10</a><time datetime="2023-05-26">2023-05-26</time></td>
+          <td>2023-05-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.10.9">0.10.9</a><time datetime="2023-05-01">2023-05-01</time></td>
+          <td>2023-05-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.10.8">0.10.8</a><time datetime="2023-04-11">2023-04-11</time></td>
+          <td>2023-04-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.10.7">0.10.7</a><time datetime="2023-01-25">2023-01-25</time></td>
+          <td>2023-01-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.10.6">0.10.6</a><time datetime="2022-12-31">2022-12-31</time></td>
+          <td>2022-12-31</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.10.5">0.10.5</a><time datetime="2022-12-07">2022-12-07</time></td>
+          <td>2022-12-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.10.4">0.10.4</a><time datetime="2022-08-22">2022-08-22</time></td>
+          <td>2022-08-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.10.3">0.10.3</a><time datetime="2022-07-01">2022-07-01</time></td>
+          <td>2022-07-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.10.2">0.10.2</a><time datetime="2022-06-19">2022-06-19</time></td>
+          <td>2022-06-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.10.1">0.10.1</a><time datetime="2022-06-15">2022-06-15</time></td>
+          <td>2022-06-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.10.0">0.10.0</a><time datetime="2022-06-11">2022-06-11</time></td>
+          <td>2022-06-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.9.12">0.9.12</a><time datetime="2022-06-11">2022-06-11</time></td>
+          <td>2022-06-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.9.11">0.9.11</a><time datetime="2022-06-08">2022-06-08</time></td>
+          <td>2022-06-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.9.10">0.9.10</a><time datetime="2022-06-05">2022-06-05</time></td>
+          <td>2022-06-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.9.9">0.9.9</a><time datetime="2022-05-29">2022-05-29</time></td>
+          <td>2022-05-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.9.8">0.9.8</a><time datetime="2022-05-10">2022-05-10</time></td>
+          <td>2022-05-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.9.7">0.9.7</a><time datetime="2022-02-04">2022-02-04</time></td>
+          <td>2022-02-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.9.6">0.9.6</a><time datetime="2022-02-04">2022-02-04</time></td>
+          <td>2022-02-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.9.5">0.9.5</a><time datetime="2022-02-01">2022-02-01</time></td>
+          <td>2022-02-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.9.4">0.9.4</a><time datetime="2022-01-31">2022-01-31</time></td>
+          <td>2022-01-31</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.9.3">0.9.3</a><time datetime="2022-01-29">2022-01-29</time></td>
+          <td>2022-01-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.9.1">0.9.1</a><time datetime="2022-01-29">2022-01-29</time></td>
+          <td>2022-01-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.9.0">0.9.0</a><time datetime="2022-01-29">2022-01-29</time></td>
+          <td>2022-01-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.8.1">0.8.1</a><time datetime="2022-01-25">2022-01-25</time></td>
+          <td>2022-01-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.8.0">0.8.0</a><time datetime="2022-01-25">2022-01-25</time></td>
+          <td>2022-01-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.7.4">0.7.4</a><time datetime="2022-01-07">2022-01-07</time></td>
+          <td>2022-01-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.7.3">0.7.3</a><time datetime="2021-10-05">2021-10-05</time></td>
+          <td>2021-10-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.7.2">0.7.2</a><time datetime="2021-10-05">2021-10-05</time></td>
+          <td>2021-10-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.7.1">0.7.1</a><time datetime="2021-10-05">2021-10-05</time></td>
+          <td>2021-10-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.6.2">0.6.2</a><time datetime="2021-07-11">2021-07-11</time></td>
+          <td>2021-07-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.6.1">0.6.1</a><time datetime="2021-07-11">2021-07-11</time></td>
+          <td>2021-07-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.6.0">0.6.0</a><time datetime="2021-06-30">2021-06-30</time></td>
+          <td>2021-06-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.5.14">0.5.14</a><time datetime="2021-06-18">2021-06-18</time></td>
+          <td>2021-06-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.5.13">0.5.13</a><time datetime="2021-06-17">2021-06-17</time></td>
+          <td>2021-06-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.5.12">0.5.12</a><time datetime="2021-06-08">2021-06-08</time></td>
+          <td>2021-06-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.5.11">0.5.11</a><time datetime="2021-06-04">2021-06-04</time></td>
+          <td>2021-06-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.5.10">0.5.10</a><time datetime="2021-06-02">2021-06-02</time></td>
+          <td>2021-06-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.5.9">0.5.9</a><time datetime="2021-05-30">2021-05-30</time></td>
+          <td>2021-05-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.5.8">0.5.8</a><time datetime="2021-05-30">2021-05-30</time></td>
+          <td>2021-05-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.5.7">0.5.7</a><time datetime="2021-05-03">2021-05-03</time></td>
+          <td>2021-05-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.5.6">0.5.6</a><time datetime="2021-04-11">2021-04-11</time></td>
+          <td>2021-04-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.5.5">0.5.5</a><time datetime="2021-03-30">2021-03-30</time></td>
+          <td>2021-03-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.5.4">0.5.4</a><time datetime="2021-03-29">2021-03-29</time></td>
+          <td>2021-03-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.5.3">0.5.3</a><time datetime="2021-02-01">2021-02-01</time></td>
+          <td>2021-02-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.5.2">0.5.2</a><time datetime="2021-01-04">2021-01-04</time></td>
+          <td>2021-01-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.5.1">0.5.1</a><time datetime="2020-12-29">2020-12-29</time></td>
+          <td>2020-12-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.5.0">0.5.0</a><time datetime="2020-12-23">2020-12-23</time></td>
+          <td>2020-12-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.4.1">0.4.1</a><time datetime="2020-12-22">2020-12-22</time></td>
+          <td>2020-12-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.4.0">0.4.0</a><time datetime="2020-12-21">2020-12-21</time></td>
+          <td>2020-12-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.3.14">0.3.14</a><time datetime="2020-12-19">2020-12-19</time></td>
+          <td>2020-12-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.3.13">0.3.13</a><time datetime="2020-12-01">2020-12-01</time></td>
+          <td>2020-12-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.3.12">0.3.12</a><time datetime="2020-11-29">2020-11-29</time></td>
+          <td>2020-11-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.3.11">0.3.11</a><time datetime="2020-11-26">2020-11-26</time></td>
+          <td>2020-11-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.3.10">0.3.10</a><time datetime="2020-11-22">2020-11-22</time></td>
+          <td>2020-11-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.3.9">0.3.9</a><time datetime="2020-11-22">2020-11-22</time></td>
+          <td>2020-11-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.3.8">0.3.8</a><time datetime="2020-11-22">2020-11-22</time></td>
+          <td>2020-11-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.3.7">0.3.7</a><time datetime="2020-11-21">2020-11-21</time></td>
+          <td>2020-11-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.3.6">0.3.6</a><time datetime="2020-11-20">2020-11-20</time></td>
+          <td>2020-11-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.3.5">0.3.5</a><time datetime="2020-11-19">2020-11-19</time></td>
+          <td>2020-11-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.3.4">0.3.4</a><time datetime="2020-11-14">2020-11-14</time></td>
+          <td>2020-11-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.3.3">0.3.3</a><time datetime="2020-11-13">2020-11-13</time></td>
+          <td>2020-11-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.3.2">0.3.2</a><time datetime="2020-11-13">2020-11-13</time></td>
+          <td>2020-11-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.3.1">0.3.1</a><time datetime="2020-11-12">2020-11-12</time></td>
+          <td>2020-11-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.3.0">0.3.0</a><time datetime="2020-11-12">2020-11-12</time></td>
+          <td>2020-11-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.2.6">0.2.6</a><time datetime="2020-11-11">2020-11-11</time></td>
+          <td>2020-11-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.2.5">0.2.5</a><time datetime="2020-11-11">2020-11-11</time></td>
+          <td>2020-11-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.2.4">0.2.4</a><time datetime="2020-11-10">2020-11-10</time></td>
+          <td>2020-11-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.2.3">0.2.3</a><time datetime="2020-11-09">2020-11-09</time></td>
+          <td>2020-11-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.2.2">0.2.2</a><time datetime="2020-11-09">2020-11-09</time></td>
+          <td>2020-11-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.2.1">0.2.1</a><time datetime="2020-11-09">2020-11-09</time></td>
+          <td>2020-11-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.2.0">0.2.0</a><time datetime="2020-11-08">2020-11-08</time></td>
+          <td>2020-11-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.1.3">0.1.3</a><time datetime="2020-10-25">2020-10-25</time></td>
+          <td>2020-10-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.1.2">0.1.2</a><time datetime="2020-10-21">2020-10-21</time></td>
+          <td>2020-10-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.1.1">0.1.1</a><time datetime="2020-10-21">2020-10-21</time></td>
+          <td>2020-10-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/zippy/releases/tag/0.1.0">0.1.0</a><time datetime="2020-10-14">2020-10-14</time></td>
+          <td>2020-10-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/guzba/zippy/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-zippy">Zippy</h1>
+<p><code>nimble install zippy</code></p>
+<p><img src="https://github.com/guzba/zippy/workflows/Github%20Actions/badge.svg" alt="Github Actions" loading="lazy" /></p>
+<p><a href="https://guzba.github.io/zippy/">API reference</a></p>
 <p>Zippy is an implementation of <a href="https://tools.ietf.org/html/rfc1951">DEFLATE</a>, <a href="https://tools.ietf.org/html/rfc1950">ZLIB</a> and <a href="https://tools.ietf.org/html/rfc1952">GZIP</a> data compression formats.</p>
 <p>Zippy can also open <a href="https://en.wikipedia.org/wiki/Zip_(file_format)">ZIP archives</a> (.zip) and <a href="https://en.wikipedia.org/wiki/Tar_(computing)">Tarballs</a> (.tar, .tar.gz, .tgz, .taz).</p>
 <p>The goal of this library is to be a pure Nim implementation that is small, performant and dependency-free.</p>
 <p>To ensure Zippy is compatible with other implementations, <code>tests/validate.nim</code> can be run. This script verifies that data compressed by Zippy can be uncompressed by other implementations (and that other implementations can uncompress data compressed by Zippy).</p>
-<p>This library works well using Nim&apos;s <code>--gc:arc</code> and <code>--gc:orc</code> as well as the default garbage collector. This library also works using both <code>nim c</code> and <code>nim cpp</code>, in addition to <code>--cc:vcc</code> on Windows.</p>
-<h2>Examples</h2>
+<p>This library works well using Nim's <code>--gc:arc</code> and <code>--gc:orc</code> as well as the default garbage collector. This library also works using both <code>nim c</code> and <code>nim cpp</code>, in addition to <code>--cc:vcc</code> on Windows.</p>
+<h2 id="readme-examples">Examples</h2>
 <p>Simple examples using Zippy can be found in the <a href="https://github.com/guzba/zippy/blob/master/examples">examples/</a> folder.</p>
 <ul>
-<li>  <a href="https://github.com/guzba/zippy/blob/master/examples/http_client.nim">HTTP client gzip</a></li>
-<li>  <a href="https://github.com/guzba/zippy/blob/master/examples/http_server.nim">HTTP server gzip</a></li>
+<li><a href="https://github.com/guzba/zippy/blob/master/examples/http_client.nim">HTTP client gzip</a></li>
+<li><a href="https://github.com/guzba/zippy/blob/master/examples/http_server.nim">HTTP server gzip</a></li>
 <li>Extract individual files from <a href="https://github.com/guzba/zippy/blob/master/examples/ziparchive_explore.nim">zip archive</a>.</li>
 <li>Extract everything from a <a href="https://github.com/guzba/zippy/blob/master/examples/ziparchive_extract.nim">zip archive</a> or <a href="https://github.com/guzba/zippy/blob/master/examples/tarball_extract.nim">tarball</a></li>
 </ul>
-<h2>Performance</h2>
+<h2 id="readme-performance">Performance</h2>
 <p>Benchmarks can be run comparing different deflate implementations. My benchmarking shows this library performs very well, around 1.5x - 2x faster than zlib found on a fresh Linux install. Check the performance yourself by running <a href="https://github.com/guzba/zippy/blob/master/tests/benchmark.nim">tests/benchmark.nim</a>.</p>
-<p>  <code>nim c --gc:arc -d:release -r .\tests\benchmark.nim</code></p>
+<p><code>nim c --gc:arc -d:release -r .\tests\benchmark.nim</code></p>
 <p>The times below are measured on a Ryzen 5 5600X.</p>
-<h3>Uncompress</h3>
-<pre>  <code>https://github.com/guzba/zippy uncompress
+<h3 id="readme-uncompress">Uncompress</h3>
+<pre><code>https://github.com/guzba/zippy uncompress
 name ............................... min time      avg time    std dv   runs
 alice29.txt.gz ..................... 0.233 ms      0.235 ms    ±0.003  x1000
 urls.10K.gz ........................ 1.140 ms      1.148 ms    ±0.007  x1000
@@ -135,8 +843,8 @@ paper-100k.pdf.gz .................. 0.250 ms      0.252 ms    ±0.001  x1000
 geo.protodata.gz ................... 0.126 ms      0.132 ms    ±0.005  x1000
 tor-list.gz ....................... 36.613 ms     37.061 ms    ±0.423   x135
 </code></pre>
-<h3>Compress</h3>
-<pre>  <code>https://github.com/guzba/zippy compress [best speed]
+<h3 id="readme-compress">Compress</h3>
+<pre><code>https://github.com/guzba/zippy compress [best speed]
 name ............................... min time      avg time    std dv   runs
 alice29.txt ........................ 0.643 ms      0.655 ms    ±0.017  x1000
 urls.10K ........................... 1.943 ms      1.959 ms    ±0.022  x1000
@@ -176,84 +884,23 @@ geo.protodata ...................... 0.867 ms      0.879 ms    ±0.011  x1000
 gzipfiletest.txt ................... 0.009 ms      0.010 ms    ±0.001  x1000
 tor-list.gold .................... 244.424 ms    246.601 ms    ±1.630    x21
 </code></pre>
-<h2>Testing</h2>
-<p>  <code>nimble test</code></p>
+<h2 id="readme-testing">Testing</h2>
+<p><code>nimble test</code></p>
 <p>To prevent Zippy from causing a crash or otherwise misbehaving on bad input data, a fuzzer has been run against it. You can run the fuzzer any time by running <code>nim c -r tests/fuzz.nim</code> and <code>nim c -r tests/stress.nim</code></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/guzba/zippy">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

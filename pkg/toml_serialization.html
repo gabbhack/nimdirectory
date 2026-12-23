@@ -1,141 +1,268 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>toml_serialization · Nim Package Directory</title>
+  <meta name="description" content="Flexible TOML serialization [not] relying on run-time type information">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/toml_serialization.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="toml_serialization · Nim Package Directory">
+  <meta property="og:description" content="Flexible TOML serialization [not] relying on run-time type information">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/toml_serialization.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/toml_serialization.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="toml_serialization · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="toml_serialization · Nim Package Directory">
+  <meta name="twitter:description" content="Flexible TOML serialization [not] relying on run-time type information">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/toml_serialization.jpg">
+  <meta name="twitter:image:alt" content="toml_serialization · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">toml_serialization</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">toml</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">serialization</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">parser</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Flexible TOML serialization [not] relying on run-time type information</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install toml_serialization" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:toml_serialization"
+           data-pagefind-sort="catalog:2752" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">toml_serialization</h1>
+      <span class="version">0.3.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Flexible TOML serialization [not] relying on run-time type information</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=toml">toml</a>
+      
+        <a class="tag" href="/?tag=serialization">serialization</a>
+      
+        <a class="tag" href="/?tag=parser">parser</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>nim-toml-serialization</h1>
-<p><a href="https://opensource.org/licenses/MIT">  <img src="https://img.shields.io/badge/License-MIT-blue.svg" style="max-width: 100%;" alt="License: MIT" /></a>
-<a href="https://opensource.org/licenses/Apache-2.0">  <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" style="max-width: 100%;" alt="License: Apache" /></a>
-<a href="https://github.com/toml-lang/toml/releases/tag/1.0.0">  <img src="assets/badge-TOML.svg" style="max-width: 100%;" alt="TOML" /></a>
-<img src="https://img.shields.io/badge/stability-experimental-orange.svg" style="max-width: 100%;" alt="Stability: experimental" /><img src="https://img.shields.io/badge/available%20on-nimble-yellow.svg?style=flat-square" style="max-width: 100%;" alt="nimble" /><img src="https://github.com/status-im/nim-toml-serialization/workflows/CI/badge.svg" style="max-width: 100%;" alt="Github action" /></p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use toml_serialization">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install toml_serialization">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/status-im/nim-toml-serialization">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Status Research &amp; Development GmbH</dd>
+          <dt>Owner</dt> <dd>status-im</dd>
+          <dt>License</dt> <dd>Apache License 2.0</dd>
+          <dt>Last commit</dt> <dd>2026-10-29</dd>
+          <dt>Stars</dt> <dd>47</dd>
+          
+          <dt>Forks</dt> <dd>10</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/status-im/nim-toml-serialization/releases/tag/v0.2.20">v0.2.20</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/status-im/nim-toml-serialization/blob/HEAD/toml_serialization.nimble">toml_serialization.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.2.14</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (3)</summary>
+          <ul><li><a href="/pkg/canary.html">canary</a></li><li><a href="/pkg/niprefs.html">niprefs</a></li><li><a href="/pkg/nph.html">nph</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>2</span></a>
+        
+        <a href="https://github.com/status-im/nim-toml-serialization/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/status-im/nim-toml-serialization/stargazers">47</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/status-im/nim-toml-serialization/forks">10</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/status-im/nim-toml-serialization/issues">4</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/status-im/nim-toml-serialization/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2020-08-06. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 11</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 60 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 11. Values below.">
+        
+          <rect x="1" y="36" width="8" height="64"><title>2020: 7</title></rect>
+        
+          <rect x="11" y="27" width="8" height="73"><title>2021: 8</title></rect>
+        
+          <rect x="21" y="0" width="8" height="100"><title>2022: 11</title></rect>
+        
+          <rect x="31" y="0" width="8" height="100"><title>2023: 11</title></rect>
+        
+          <rect x="41" y="36" width="8" height="64"><title>2024: 7</title></rect>
+        
+          <rect x="51" y="55" width="8" height="45"><title>2025: 5</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2020</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2020</dt><dd>7</dd><dt>2021</dt><dd>8</dd><dt>2022</dt><dd>11</dd><dt>2023</dt><dd>11</dd><dt>2024</dt><dd>7</dd><dt>2025</dt><dd>5</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/status-im/nim-toml-serialization/releases/tag/v0.2.20">v0.2.20</a><time datetime="2026-10-20">2026-10-20</time></td>
+          <td>2026-10-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/status-im/nim-toml-serialization/releases/tag/v0.2.18">v0.2.18</a><time datetime="2025-09-25">2025-09-25</time></td>
+          <td>2025-09-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/status-im/nim-toml-serialization/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-nim-toml-serialization">nim-toml-serialization</h1>
+<p><a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" loading="lazy" /></a>
+<a href="https://opensource.org/licenses/Apache-2.0"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License: Apache" loading="lazy" /></a>
+<a href="https://github.com/toml-lang/toml/releases/tag/1.0.0"><img src="https://raw.githubusercontent.com/status-im/nim-toml-serialization/HEAD/assets/badge-TOML.svg" alt="TOML" loading="lazy" /></a>
+<img src="https://img.shields.io/badge/stability-experimental-orange.svg" alt="Stability: experimental" loading="lazy" />
+<img src="https://img.shields.io/badge/available%20on-nimble-yellow.svg?style=flat-square" alt="nimble" loading="lazy" />
+<img src="https://github.com/status-im/nim-toml-serialization/workflows/CI/badge.svg" alt="Github action" loading="lazy" /></p>
 <p>Flexible TOML serialization [not] relying on run-time type information.</p>
-<h1>Table of Contents</h1>
+<h1 id="readme-table-of-contents">Table of Contents</h1>
 <ul>
-<li><a href="#overview">Overview</a>
-<ul>
-<li>  <a href="#spec-compliance">Spec compliance</a></li>
-<li>  <a href="#nonstandard-features">Nonstandard features</a></li>
-<li>  <a href="#keyed-mode">Keyed mode</a></li>
+<li><a href="#readme-overview">Overview</a><ul>
+<li><a href="#readme-spec-compliance">Spec compliance</a></li>
+<li><a href="#readme-nonstandard-features">Nonstandard features</a></li>
+<li><a href="#readme-keyed-mode">Keyed mode</a></li>
 </ul>
 </li>
-<li><a href="#decoder">Decoder</a>
-<ul>
-<li>  <a href="#parse-inline-table-with-newline">Parse inline table with newline</a></li>
-<li>  <a href="#load-and-save">Load and save</a></li>
-<li>  <a href="#toml-we-cant-do">TOML we can[&apos;t] do</a></li>
-<li>  <a href="#optiont">Option[T]</a></li>
-<li>  <a href="#bignum">Bignum</a></li>
-<li>  <a href="#table">Table</a></li>
-<li>  <a href="#sets-and-list-like">Sets and list-like</a></li>
-<li>  <a href="#enums">Enums</a></li>
-<li>  <a href="#helper-functions">Helper functions</a></li>
+<li><a href="#readme-decoder">Decoder</a><ul>
+<li><a href="#readme-parse-inline-table-with-newline">Parse inline table with newline</a></li>
+<li><a href="#readme-load-and-save">Load and save</a></li>
+<li><a href="#readme-toml-we-cant-do">TOML we can['t] do</a></li>
+<li><a href="#readme-optiont">Option[T]</a></li>
+<li><a href="#readme-bignum">Bignum</a></li>
+<li><a href="#readme-table">Table</a></li>
+<li><a href="#readme-sets-and-list-like">Sets and list-like</a></li>
+<li><a href="#readme-enums">Enums</a></li>
+<li><a href="#readme-helper-functions">Helper functions</a></li>
 </ul>
 </li>
-<li>  <a href="#implementation-specifics">Implementation specifics</a></li>
-<li>  <a href="#installation">Installation</a></li>
-<li>  <a href="#license">License</a></li>
-<li>  <a href="#credits">Credits</a></li>
+<li><a href="#readme-implementation-specifics">Implementation specifics</a></li>
+<li><a href="#readme-installation">Installation</a></li>
+<li><a href="#readme-license">License</a></li>
+<li><a href="#readme-credits">Credits</a></li>
 </ul>
-<h2>Overview</h2>
+<h2 id="readme-overview">Overview</h2>
 <p>nim-toml-serialization is a member of <a href="https://github.com/status-im/nim-serialization">nim-serialization</a>
 family and provides several operation modes:</p>
 <ul>
-<li>Decode into Nim data types without any intermediate steps using only a <strong>subset</strong> of TOML.
-<ul>
+<li>Decode into Nim data types without any intermediate steps using only a <strong>subset</strong> of TOML.<ul>
 <li>Unlike typical lexer-based parser, nim-toml-serialization is very efficient because
 the parser converts text directly into Nim data types and uses no intermediate <code>token</code>.</li>
 </ul>
 </li>
-<li>Decode into Nim data types mixed with <code>TomlValueRef</code> to parse any valid TOML value.
-<ul>
+<li>Decode into Nim data types mixed with <code>TomlValueRef</code> to parse any valid TOML value.<ul>
 <li>Using <code>TomlValueRef</code> can offer more flexibility but also require more memory.
 If you can avoid using a dotted key, there is no reason to use <code>TomlValueRef</code>.</li>
 </ul>
@@ -144,34 +271,60 @@ If you can avoid using a dotted key, there is no reason to use <code>TomlValueRe
 <li>Encode Nim data types into a <strong>subset</strong> of TOML.</li>
 <li>Encode <code>TomlValueRef</code> into full spec TOML.</li>
 <li>Both encoder and decoder support <code>keyed</code> mode.</li>
-<li>Allow skipping unknown fields using the <code>TomlUnknownFields</code> flag.
-<ul>
+<li>Allow skipping unknown fields using the <code>TomlUnknownFields</code> flag.<ul>
 <li>Skipping unknown fields is also done efficiently, with no token produced.
 But skipped fields should contain valid TOML values or the parser will raise an exception.</li>
+<li>Or use <code>TomlVoid</code> as a field type.</li>
 </ul>
 </li>
 <li>Since v0.2.1 you can choose to use <code>OrderedTable</code> instead of <code>Table</code> when parsing into <code>TomlValueRef</code>
 using <code>-d:tomlOrderedTable</code> compile time switch.</li>
 <li>Since v0.2.3, compile time decode/loadFile is allowed. It means you can initialize a const value using
 <code>decode</code> or <code>loadFile</code>. It is also ok to use it inside a static block or other nim VM code.</li>
+<li>Since v0.3.0:<ul>
+<li><code>tokKind</code> parser for dynamic runtime parser selection.</li>
+<li>Flavors for defining multiple TOML serialization styles per Nim type.</li>
+<li>TOML v1.1.0 features enabled by default</li>
+</ul>
+</li>
 </ul>
 <blockquote>
 <p><strong>Note</strong><br />
 On Windows, you might need to increase the stack size as nim-toml-serialization uses the stack to pass the object around.
-Example: add <code>--passL:&quot;-Wl,--stack,8388608&quot;</code> to your command line when running the compiler.
+Example: add <code>--passL:"-Wl,--stack,8388608"</code> to your command line when running the compiler.
 But you only need to do this if the object you serializing can produce deep recursion.</p>
 </blockquote>
-<h2>Spec compliance</h2>
-<p>nim-toml-serialization implements <a href="https://github.com/toml-lang/toml/releases/tag/1.0.0">v1.0.0</a>
+<h2 id="readme-spec-compliance">Spec compliance</h2>
+<p>nim-toml-serialization implements <a href="https://github.com/toml-lang/toml/releases/tag/1.1.0">v1.1.0</a>
 TOML spec and pass these test suites:</p>
 <ul>
-<li>  <a href="https://github.com/iarna/toml-spec-tests">iarna toml test suite</a></li>
-<li>  <a href="https://github.com/BurntSushi/toml-test">burntsushi toml test suite</a></li>
+<li><a href="https://github.com/iarna/toml-spec-tests">iarna toml test suite</a></li>
+<li><a href="https://github.com/BurntSushi/toml-test">burntsushi toml test suite</a></li>
 </ul>
-<h2>Nonstandard features</h2>
+<h2 id="readme-toml-v100-features">TOML v1.0.0 features</h2>
 <ul>
-<li>
-<p>TOML key comparison according to the spec is case sensitive and this is the default mode
+<li><p>Use Toml_v100 flavor if you want don't want TOML v1.1.0 activated.</p>
+</li>
+<li><p>TOML inline table disallows newline inside the table.
+nim-toml-serialization provides a switch to enable newline in an inline table via <code>TomlInlineTableNewline</code>.
+Enabled by default in TOML v1.1.0</p>
+</li>
+<li><p>TOML standard does not support xHH escape sequence, only uHHHH or UHHHHHHHH.
+Use <code>TomlHexEscape</code> to enable this feature otherwise it will raise an exception.
+Enabled by default in TOML v1.1.0</p>
+</li>
+<li><p>TOML standard requires time in HH:MM:SS format, <code>TomlHourMinute</code> flags will allow HH:MM format.
+Enabled by default in TOML v1.1.0</p>
+</li>
+<li><p>TOML standard requires array elements be separated by a comma. Whitespaces are ignored.
+But due to a bug, the array/inline table elements can be separated by both comma and whitespace.
+Set <code>TomlStrictComma</code> flag on to parse in strict mode, by default the strict mode is off.
+Enabled by default in TOML v1.1.0</p>
+</li>
+</ul>
+<h2 id="readme-nonstandard-features">Nonstandard features</h2>
+<ul>
+<li><p>TOML key comparison according to the spec is case sensitive and this is the default mode
 for both encoder/decoder. But nim-toml-serialization also supports:</p>
 <ul>
 <li>Case insensitive key comparison.</li>
@@ -179,35 +332,23 @@ for both encoder/decoder. But nim-toml-serialization also supports:</p>
 </ul>
 <p>TOML key supports Unicode chars but the comparison mentioned above only applies to ASCII chars.</p>
 </li>
-<li>
-<p>TOML inline table disallows newline inside the table.
-nim-toml-serialization provides a switch to enable newline in an inline table via <code>TomlInlineTableNewline</code>.</p>
-</li>
-<li>
-<p>TOML standard does not support xHH escape sequence, only uHHHH or UHHHHHHHH.
-Use <code>TomlHexEscape</code> to enable this feature otherwise it will raise an exception.</p>
-</li>
-<li>
-<p>TOML standard requires time in HH:MM:SS format, <code>TomlHourMinute</code> flags will allow HH:MM format.</p>
-</li>
-<li>
-<p>TOML standard requires array elements be separated by a comma. Whitespaces are ignored.
-But due to a bug, the array/inline table elements can be separated by both comma and whitespace.
-Set <code>TomlStrictComma</code> flag on to parse in strict mode, by default the strict mode is off.</p>
-</li>
 </ul>
-<h2>Keyed mode</h2>
+<h2 id="readme-keyed-mode">Keyed mode</h2>
 <p>When decoding, only objects, tuples or <code>TomlValueRef</code> are allowed at top level.
 All other Nim basic datatypes such as floats, ints, arrays, and booleans must
 be a value of a key.</p>
 <p>nim-toml-serialization offers <code>keyed</code> mode decoding to overcome this limitation.
 The parser can skip any non-matching key-value pair efficiently because
 the parser produces no token but at the same time can validate the syntax correctly.</p>
-<pre>  <code class="language-toml">[server]
-  name = &quot;TOML Server&quot;
-  port = 8005
-</code></pre>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">x</span> <span class="op">=</span> <span class="ide">Toml</span><span class="op">.</span><span class="ide">decode</span>(<span class="ide">rawToml</span>, <span class="ide">string</span>, <span class="str">&quot;server.name&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">assert</span> <span class="ide">x</span> <span class="op">==</span> <span class="str">&quot;TOML Server&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">or</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">y</span> <span class="op">=</span> <span class="ide">Toml</span><span class="op">.</span><span class="ide">decode</span>(<span class="ide">rawToml</span>, <span class="ide">string</span>, <span class="str">&quot;server.name&quot;</span>, <span class="ide">caseSensitivity</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-section">[server]</span>
+  <span class="hljs-attr">name</span> = <span class="hljs-string">"TOML Server"</span>
+  <span class="hljs-attr">port</span> = <span class="hljs-number">8005</span></code></pre>
+<pre><code><span class="hljs-keyword">var</span> x = <span class="hljs-type">Toml</span>.decode(rawToml, <span class="hljs-type">string</span>, <span class="hljs-string">"server.name"</span>)
+assert x == <span class="hljs-string">"TOML Server"</span>
+
+<span class="hljs-keyword">or</span>
+
+<span class="hljs-keyword">var</span> y = <span class="hljs-type">Toml</span>.decode(rawToml, <span class="hljs-type">string</span>, <span class="hljs-string">"server.name"</span>, caseSensitivity)</code></pre>
 <p>where <code>caseSensitivity</code> is one of:</p>
 <ul>
 <li>TomlCaseSensitive</li>
@@ -216,127 +357,223 @@ the parser produces no token but at the same time can validate the syntax correc
 </ul>
 <p>The key must be a valid Toml basic key, quoted key, or dotted key.</p>
 <p>Gotcha:</p>
-<pre>  <code class="language-toml">server = { ip = &quot;127.0.0.1&quot;, port = 8005, name = &quot;TOML Server&quot; }
-</code></pre>
+<pre><code><span class="hljs-attr">server</span> = { ip = <span class="hljs-string">"127.0.0.1"</span>, port = <span class="hljs-number">8005</span>, name = <span class="hljs-string">"TOML Server"</span> }</code></pre>
 <p>It may be tempting to use keyed mode for the above example like this:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">x</span> <span class="op">=</span> <span class="ide">Toml</span><span class="op">.</span><span class="ide">decode</span>(<span class="ide">rawToml</span>, <span class="ide">string</span>, <span class="str">&quot;server.name&quot;</span>)</div></div>  </code></pre>
-<p>But it won&apos;t work because the grammar of TOML makes it very difficult
+<pre><code><span class="hljs-keyword">var</span> x = <span class="hljs-type">Toml</span>.decode(rawToml, <span class="hljs-type">string</span>, <span class="hljs-string">"server.name"</span>)</code></pre>
+<p>But it won't work because the grammar of TOML makes it very difficult
 to <code>exit</code> from the inline table parser in a clean way.</p>
-<h2>Decoder</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">NimServer</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">      <span class="ide">name</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">      <span class="ide">port</span>: <span class="ide">int</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">MixedServer</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">      <span class="ide">name</span>: <span class="ide">TomlValueRef</span></div></div><div class="line"><div class="line-content">      <span class="ide">port</span>: <span class="ide">int</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">StringServer</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">      <span class="ide">name</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">      <span class="ide">port</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># decode into native Nim</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">nim_native</span> <span class="op">=</span> <span class="ide">Toml</span><span class="op">.</span><span class="ide">decode</span>(<span class="ide">rawtoml</span>, <span class="ide">NimServer</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># decode into mixed Nim + TomlValueRef</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">nim_mixed</span> <span class="op">=</span> <span class="ide">Toml</span><span class="op">.</span><span class="ide">decode</span>(<span class="ide">rawtoml</span>, <span class="ide">MixedServer</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># decode any value into string</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">nim_string</span> <span class="op">=</span> <span class="ide">Toml</span><span class="op">.</span><span class="ide">decode</span>(<span class="ide">rawtoml</span>, <span class="ide">StringServer</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># decode any valid TOML</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">toml_value</span> <span class="op">=</span> <span class="ide">Toml</span><span class="op">.</span><span class="ide">decode</span>(<span class="ide">rawtoml</span>, <span class="ide">TomlValueRef</span>)</div></div>  </code></pre>
-<h2>Parse inline table with newline</h2>
-<pre>  <code class="language-toml"># This is a nonstandard toml
+<h2 id="readme-decoder">Decoder</h2>
+<pre><code>  <span class="hljs-keyword">type</span>
+    <span class="hljs-type">NimServer</span> = <span class="hljs-keyword">object</span>
+      name: <span class="hljs-type">string</span>
+      port: <span class="hljs-type">int</span>
 
-server = {
-  ip = &quot;127.0.0.1&quot;,
-  port = 8005,
-  name = &quot;TOML Server&quot;
-}
-</code></pre>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="com"># turn on newline in inline table mode</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">x</span> <span class="op">=</span> <span class="ide">Toml</span><span class="op">.</span><span class="ide">decode</span>(<span class="ide">rawtoml</span>, <span class="ide">Server</span>, <span class="ide">flags</span> <span class="op">=</span> {<span class="ide">TomlInlineTableNewline</span>})</div></div>  </code></pre>
-<h2>Load and save</h2>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">server</span> <span class="op">=</span> <span class="ide">Toml</span><span class="op">.</span><span class="ide">loadFile</span>(<span class="str">&quot;filename.toml&quot;</span>, <span class="ide">Server</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">ip</span> <span class="op">=</span> <span class="ide">Toml</span><span class="op">.</span><span class="ide">loadFile</span>(<span class="str">&quot;filename.toml&quot;</span>, <span class="ide">string</span>, <span class="str">&quot;server.ip&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">Toml</span><span class="op">.</span><span class="ide">saveFile</span>(<span class="str">&quot;filename.toml&quot;</span>, <span class="ide">server</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">Toml</span><span class="op">.</span><span class="ide">saveFile</span>(<span class="str">&quot;filename.toml&quot;</span>, <span class="ide">ip</span>, <span class="str">&quot;server.ip&quot;</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">Toml</span><span class="op">.</span><span class="ide">saveFile</span>(<span class="str">&quot;filename.toml&quot;</span>, <span class="ide">server</span>, <span class="ide">flags</span> <span class="op">=</span> {<span class="ide">TomlInlineTableNewline</span>})</div></div>  </code></pre>
-<h2>TOML we can[&apos;t] do</h2>
+    <span class="hljs-type">MixedServer</span> = <span class="hljs-keyword">object</span>
+      name: <span class="hljs-type">TomlValueRef</span>
+      port: <span class="hljs-type">int</span>
+
+    <span class="hljs-type">StringServer</span> = <span class="hljs-keyword">object</span>
+      name: <span class="hljs-type">string</span>
+      port: <span class="hljs-type">string</span>
+
+  <span class="hljs-comment"># decode into native Nim</span>
+  <span class="hljs-keyword">var</span> nim_native = <span class="hljs-type">Toml</span>.decode(rawtoml, <span class="hljs-type">NimServer</span>)
+
+  <span class="hljs-comment"># decode into mixed Nim + TomlValueRef</span>
+  <span class="hljs-keyword">var</span> nim_mixed = <span class="hljs-type">Toml</span>.decode(rawtoml, <span class="hljs-type">MixedServer</span>)
+
+  <span class="hljs-comment"># decode any value into string</span>
+  <span class="hljs-keyword">var</span> nim_string = <span class="hljs-type">Toml</span>.decode(rawtoml, <span class="hljs-type">StringServer</span>)
+
+  <span class="hljs-comment"># decode any valid TOML</span>
+  <span class="hljs-keyword">var</span> toml_value = <span class="hljs-type">Toml</span>.decode(rawtoml, <span class="hljs-type">TomlValueRef</span>)</code></pre>
+<h2 id="readme-parse-inline-table-with-newline">Parse inline table with newline</h2>
+<pre><code><span class="hljs-comment"># This is a nonstandard toml in TOML v1.0.0</span>
+
+<span class="hljs-attr">server</span> = {
+  <span class="hljs-attr">ip</span> = <span class="hljs-string">"127.0.0.1"</span>,
+  <span class="hljs-attr">port</span> = <span class="hljs-number">8005</span>,
+  <span class="hljs-attr">name</span> = <span class="hljs-string">"TOML Server"</span>
+}</code></pre>
+<pre><code>  <span class="hljs-comment"># turn on newline in inline table mode</span>
+  <span class="hljs-keyword">var</span> x = <span class="hljs-type">Toml_v100</span>.decode(rawtoml, <span class="hljs-type">Server</span>, flags = {<span class="hljs-type">TomlInlineTableNewline</span>})</code></pre>
+<h2 id="readme-load-and-save">Load and save</h2>
+<pre><code>  <span class="hljs-keyword">var</span> server = <span class="hljs-type">Toml</span>.loadFile(<span class="hljs-string">"filename.toml"</span>, <span class="hljs-type">Server</span>)
+  <span class="hljs-keyword">var</span> ip = <span class="hljs-type">Toml</span>.loadFile(<span class="hljs-string">"filename.toml"</span>, <span class="hljs-type">string</span>, <span class="hljs-string">"server.ip"</span>)
+
+  <span class="hljs-type">Toml</span>.saveFile(<span class="hljs-string">"filename.toml"</span>, server)
+  <span class="hljs-type">Toml</span>.saveFile(<span class="hljs-string">"filename.toml"</span>, ip, <span class="hljs-string">"server.ip"</span>)
+  <span class="hljs-type">Toml</span>.saveFile(<span class="hljs-string">"filename.toml"</span>, server, flags = {<span class="hljs-type">TomlInlineTableNewline</span>})</code></pre>
+<h2 id="readme-toml-we-cant-do">TOML we can['t] do</h2>
 <ul>
-<li>
-<p>Date Time.
+<li><p>Date Time.
 TOML date time format is described in <a href="https://tools.ietf.org/html/rfc3339">RFC 3339</a>.
 When parsing TOML date time, use <code>string</code>, <code>TomlDateTime</code>, or <code>TomlValueRef</code>.</p>
 </li>
-<li>
-<p>Date.
+<li><p>Date.
 You can parse TOML date using <code>string</code>, <code>TomlDate</code>, <code>TomlDateTime</code>, or <code>TomlValueRef</code>.</p>
 </li>
-<li>
-<p>Time.
+<li><p>Time.
 You can parse TOML time using <code>string</code>, <code>TomlTime</code>, <code>TomlDateTime</code>, or <code>TomlValueRef</code>.</p>
 </li>
-<li>
-<p>Heterogenous array.
+<li><p>Heterogenous array.
 When parsing a heterogenous array, use <code>string</code> or <code>TomlValueRef</code>.</p>
 </li>
-<li>
-<p>Floats.
+<li><p>Floats.
 Floats should be implemented as IEEE 754 binary64 values.
 The standard TOML float is float64.
 When parsing floats, use <code>string</code> or <code>TomlValueRef</code> or <code>SomeFloat</code>.</p>
 </li>
-<li>
-<p>Integers.
+<li><p>Integers.
 TOML integer is a 64-bit (signed long) range expected (−9,223,372,036,854,775,808 to 9,223,372,036,854,775,807).
 When parsing integers, use <code>string</code> or <code>SomeInteger</code>, or <code>TomlValueRef</code>.</p>
 </li>
-<li>
-<p>Array of tables.
+<li><p>Array of tables.
 An array of tables can be parsed via <code>TomlValueRef</code> or parsed as a field of object.
 Parsing with keyed mode also works.</p>
 </li>
-<li>
-<p>Dotted key.
+<li><p>Dotted key.
 When parsing into a nim object, the key must not be dotted.
 The dotted key is supported via <code>keyed</code> decoding or <code>TomlValueRef</code>.</p>
 </li>
 </ul>
-<h2>Option[T]</h2>
+<h2 id="readme-optiont">Option[T]</h2>
 <p>Option[T] works as usual.</p>
-<h2>Bignum</h2>
+<h2 id="readme-resultsoptt">results.Opt[T]</h2>
+<p>Please import <code>toml_serialization/pkg/results</code> to add support for <code>Opt[T]</code>.</p>
+<h2 id="readme-bignum">Bignum</h2>
 <p>TOML integer maxed at int64. But nim-toml-serialization can extend this to arbitrary precision bignum.
 Parsing bignum is achieved via the helper function <code>parseNumber</code>.</p>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="com"># This is an example of how to parse bignum with `parseNumber` and `stint`.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">stint</span>, <span class="ide">toml_serialization</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">readValue</span><span class="op">*</span>(<span class="ide">r</span>: <span class="kwd">var</span> <span class="ide">TomlReader</span>, <span class="ide">value</span>: <span class="kwd">var</span> <span class="ide">Uint256</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">try</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">var</span> <span class="ide">z</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> (<span class="ide">sign</span>, <span class="ide">base</span>) <span class="op">=</span> <span class="ide">r</span><span class="op">.</span><span class="ide">parseNumber</span>(<span class="ide">z</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> <span class="ide">sign</span> <span class="op">==</span> <span class="ide">Sign</span><span class="op">.</span><span class="ide">Neg</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">raiseTomlErr</span>(<span class="ide">r</span><span class="op">.</span><span class="ide">lex</span>, <span class="ide">errNegateUint</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="kwd">case</span> <span class="ide">base</span></div></div><div class="line"><div class="line-content">    <span class="kwd">of</span> <span class="ide">base10</span>: <span class="ide">value</span> <span class="op">=</span> <span class="ide">parse</span>(<span class="ide">z</span>, <span class="ide">Uint256</span>, <span class="num">10</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">of</span> <span class="ide">base16</span>: <span class="ide">value</span> <span class="op">=</span> <span class="ide">parse</span>(<span class="ide">z</span>, <span class="ide">Uint256</span>, <span class="num">16</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">of</span> <span class="ide">base8</span>:  <span class="ide">value</span> <span class="op">=</span> <span class="ide">parse</span>(<span class="ide">z</span>, <span class="ide">Uint256</span>, <span class="num">8</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">of</span> <span class="ide">base2</span>:  <span class="ide">value</span> <span class="op">=</span> <span class="ide">parse</span>(<span class="ide">z</span>, <span class="ide">Uint256</span>, <span class="num">2</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">except</span> <span class="ide">ValueError</span> <span class="kwd">as</span> <span class="ide">ex</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">raiseUnexpectedValue</span>(<span class="ide">r</span><span class="op">.</span><span class="ide">lex</span>, <span class="ide">ex</span><span class="op">.</span><span class="ide">msg</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">z</span> <span class="op">=</span> <span class="ide">Toml</span><span class="op">.</span><span class="ide">decode</span>(<span class="str">&quot;bignum = 1234567890_1234567890&quot;</span>, <span class="ide">Uint256</span>, <span class="str">&quot;bignum&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">assert</span> <span class="op">$</span><span class="ide">z</span> <span class="op">==</span> <span class="str">&quot;12345678901234567890&quot;</span></div></div>  </code></pre>
-<h2>Table</h2>
+<pre><code><span class="hljs-comment"># This is an example of how to parse bignum with `parseNumber` and `stint`.</span>
+
+<span class="hljs-keyword">import</span> stint, toml_serialization
+
+<span class="hljs-keyword">proc</span> readValue*(r: <span class="hljs-keyword">var</span> <span class="hljs-type">TomlReader</span>, value: <span class="hljs-keyword">var</span> <span class="hljs-type">Uint256</span>) =
+  <span class="hljs-keyword">try</span>:
+    <span class="hljs-keyword">var</span> z: <span class="hljs-type">string</span>
+    <span class="hljs-keyword">let</span> (sign, base) = r.parseNumber(z)
+
+    <span class="hljs-keyword">if</span> sign == <span class="hljs-type">Sign</span>.<span class="hljs-type">Neg</span>:
+      raiseTomlErr(r.lex, errNegateUint)
+
+    <span class="hljs-keyword">case</span> base
+    <span class="hljs-keyword">of</span> base10: value = parse(z, <span class="hljs-type">Uint256</span>, <span class="hljs-number">10</span>)
+    <span class="hljs-keyword">of</span> base16: value = parse(z, <span class="hljs-type">Uint256</span>, <span class="hljs-number">16</span>)
+    <span class="hljs-keyword">of</span> base8:  value = parse(z, <span class="hljs-type">Uint256</span>, <span class="hljs-number">8</span>)
+    <span class="hljs-keyword">of</span> base2:  value = parse(z, <span class="hljs-type">Uint256</span>, <span class="hljs-number">2</span>)
+  <span class="hljs-keyword">except</span> <span class="hljs-type">ValueError</span> <span class="hljs-keyword">as</span> ex:
+    raiseUnexpectedValue(r.lex, ex.msg)
+
+<span class="hljs-keyword">var</span> z = <span class="hljs-type">Toml</span>.decode(<span class="hljs-string">"bignum = 1234567890_1234567890"</span>, <span class="hljs-type">Uint256</span>, <span class="hljs-string">"bignum"</span>)
+assert $z == <span class="hljs-string">"12345678901234567890"</span></code></pre>
+<h2 id="readme-table">Table</h2>
 <p>Decoding a table can be achieved via the <code>parseTable</code> template.
 To parse the value, you can use one of the helper functions or use <code>readValue</code>.</p>
 <p>The table can be used to parse the top-level value, regular table, and inline table like an object.</p>
 <p>No built-in <code>readValue</code> for the table provided, you must overload it yourself depending on your need.</p>
 <p><code>Table</code> can be stdlib table, ordered table, table ref, or any table-like data type.</p>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">readValue</span><span class="op">*</span>(<span class="ide">r</span>: <span class="kwd">var</span> <span class="ide">TomlReader</span>, <span class="ide">table</span>: <span class="kwd">var</span> <span class="ide">Table</span>[<span class="ide">string</span>, <span class="ide">int</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">parseTable</span>(<span class="ide">r</span>, <span class="ide">key</span>):</div></div><div class="line"><div class="line-content">    <span class="ide">table</span>[<span class="ide">key</span>] <span class="op">=</span> <span class="ide">r</span><span class="op">.</span><span class="ide">parseInt</span>(<span class="ide">int</span>)</div></div>  </code></pre>
-<h2>Sets and list-like</h2>
+<pre><code><span class="hljs-keyword">proc</span> readValue*(r: <span class="hljs-keyword">var</span> <span class="hljs-type">TomlReader</span>, table: <span class="hljs-keyword">var</span> <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">int</span>]) =
+  parseTable(r, key):
+    table[key] = r.parseInt(<span class="hljs-type">int</span>)</code></pre>
+<h2 id="readme-sets-and-list-like">Sets and list-like</h2>
 <p>Similar to <code>Table</code>, sets and list or array-like data structure can be parsed using
 <code>parseList</code> template. It comes in two flavors, indexed and non-indexed.</p>
 <p>Built-in <code>readValue</code> for regular <code>seq</code> and <code>array</code> is implemented for you.
 No built-in <code>readValue</code> for <code>set</code> or <code>set-like</code> is provided, you must overload it yourself depending on your need.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">  <span class="ide">HoldArray</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">data</span>: <span class="ide">array</span>[<span class="num">3</span>, <span class="ide">int</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">HoldSeq</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">data</span>: <span class="ide">seq</span>[<span class="ide">int</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">WelderFlag</span> <span class="op">=</span> <span class="kwd">enum</span></div></div><div class="line"><div class="line-content">    <span class="ide">TIG</span></div></div><div class="line"><div class="line-content">    <span class="ide">MIG</span></div></div><div class="line"><div class="line-content">    <span class="ide">MMA</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">Welder</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">flags</span>: <span class="ide">set</span>[<span class="ide">WelderFlag</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">readValue</span><span class="op">*</span>(<span class="ide">r</span>: <span class="kwd">var</span> <span class="ide">TomlReader</span>, <span class="ide">value</span>: <span class="kwd">var</span> <span class="ide">HoldArray</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="com"># parseList with index, `i` can be any valid identifier</span></div></div><div class="line"><div class="line-content">  <span class="ide">r</span><span class="op">.</span><span class="ide">parseList</span>(<span class="ide">i</span>):</div></div><div class="line"><div class="line-content">    <span class="ide">value</span><span class="op">.</span><span class="ide">data</span>[<span class="ide">i</span>] <span class="op">=</span> <span class="ide">r</span><span class="op">.</span><span class="ide">parseInt</span>(<span class="ide">int</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">readValue</span><span class="op">*</span>(<span class="ide">r</span>: <span class="kwd">var</span> <span class="ide">TomlReader</span>, <span class="ide">value</span>: <span class="kwd">var</span> <span class="ide">HoldSeq</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="com"># parseList without index</span></div></div><div class="line"><div class="line-content">  <span class="ide">r</span><span class="op">.</span><span class="ide">parseList</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> <span class="ide">lastPos</span> <span class="op">=</span> <span class="ide">value</span><span class="op">.</span><span class="ide">data</span><span class="op">.</span><span class="ide">len</span></div></div><div class="line"><div class="line-content">    <span class="ide">value</span><span class="op">.</span><span class="ide">data</span><span class="op">.</span><span class="ide">setLen</span>(<span class="ide">lastPos</span> <span class="op">+</span> <span class="num">1</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">readValue</span>(<span class="ide">r</span>, <span class="ide">value</span><span class="op">.</span><span class="ide">data</span>[<span class="ide">lastPos</span>])</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">readValue</span><span class="op">*</span>(<span class="ide">r</span>: <span class="kwd">var</span> <span class="ide">TomlReader</span>, <span class="ide">value</span>: <span class="kwd">var</span> <span class="ide">Welder</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="com"># populating set also okay</span></div></div><div class="line"><div class="line-content">  <span class="ide">r</span><span class="op">.</span><span class="ide">parseList</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">value</span><span class="op">.</span><span class="ide">flags</span><span class="op">.</span><span class="ide">incl</span> <span class="ide">r</span><span class="op">.</span><span class="ide">parseEnum</span>(<span class="ide">WelderFlag</span>)</div></div>  </code></pre>
-<h2>Enums</h2>
+<pre><code><span class="hljs-keyword">type</span>
+  <span class="hljs-type">HoldArray</span> = <span class="hljs-keyword">object</span>
+    data: <span class="hljs-type">array</span>[<span class="hljs-number">3</span>, <span class="hljs-type">int</span>]
+
+  <span class="hljs-type">HoldSeq</span> = <span class="hljs-keyword">object</span>
+    data: <span class="hljs-type">seq</span>[<span class="hljs-type">int</span>]
+
+  <span class="hljs-type">WelderFlag</span> = <span class="hljs-keyword">enum</span>
+    <span class="hljs-type">TIG</span>
+    <span class="hljs-type">MIG</span>
+    <span class="hljs-type">MMA</span>
+
+  <span class="hljs-type">Welder</span> = <span class="hljs-keyword">object</span>
+    flags: <span class="hljs-type">set</span>[<span class="hljs-type">WelderFlag</span>]
+
+<span class="hljs-keyword">proc</span> readValue*(r: <span class="hljs-keyword">var</span> <span class="hljs-type">TomlReader</span>, value: <span class="hljs-keyword">var</span> <span class="hljs-type">HoldArray</span>) =
+  <span class="hljs-comment"># parseList with index, `i` can be any valid identifier</span>
+  r.parseList(i):
+    value.data[i] = r.parseInt(<span class="hljs-type">int</span>)
+
+<span class="hljs-keyword">proc</span> readValue*(r: <span class="hljs-keyword">var</span> <span class="hljs-type">TomlReader</span>, value: <span class="hljs-keyword">var</span> <span class="hljs-type">HoldSeq</span>) =
+  <span class="hljs-comment"># parseList without index</span>
+  r.parseList:
+    <span class="hljs-keyword">let</span> lastPos = value.data.len
+    value.data.setLen(lastPos + <span class="hljs-number">1</span>)
+    readValue(r, value.data[lastPos])
+
+<span class="hljs-keyword">proc</span> readValue*(r: <span class="hljs-keyword">var</span> <span class="hljs-type">TomlReader</span>, value: <span class="hljs-keyword">var</span> <span class="hljs-type">Welder</span>) =
+  <span class="hljs-comment"># populating set also okay</span>
+  r.parseList:
+    value.flags.incl r.parseEnum(<span class="hljs-type">WelderFlag</span>)</code></pre>
+<h2 id="readme-enums">Enums</h2>
 <p>There are no enums in TOML specification. The reader/decoder can parse both
 the <code>ordinal</code> or <code>string</code> representation of an enum. While on the other hand,
 the writer/encoder only has an <code>ordinal</code> built-in writer. But that is not a limitation,
 you can always overload the <code>writeValue</code> to produce whatever representation of
 the enum you need.</p>
 <p>The <code>ordinal</code> representation of an enum is TOML integer. The <code>string</code> representation
-is TOML <code>basic string</code> or <code>literal string</code>. Both multi-line basic strings(e.g. &quot;&quot;&quot;TOML&quot;&quot;&quot;) and
-multi-line literal strings(e.g. &apos;&apos;&apos;TOML&apos;&apos;&apos;) are not allowed for enum value.</p>
-<pre>  <code class="language-toml"># fruits.toml
-fruit1 = &quot;Apple&quot;   # basic string
-fruit2 = 1         # ordinal value
-fruit3 = &apos;Orange&apos;  # literal string
-</code></pre>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">  <span class="ide">Fruits</span> <span class="op">=</span> <span class="kwd">enum</span></div></div><div class="line"><div class="line-content">    <span class="ide">Apple</span></div></div><div class="line"><div class="line-content">    <span class="ide">Banana</span></div></div><div class="line"><div class="line-content">    <span class="ide">Orange</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">FruitBasket</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">fruit1</span>: <span class="ide">Fruits</span></div></div><div class="line"><div class="line-content">    <span class="ide">fruit2</span>: <span class="ide">Fruits</span></div></div><div class="line"><div class="line-content">    <span class="ide">fruit3</span>: <span class="ide">Fruits</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">x</span> <span class="op">=</span> <span class="ide">Toml</span><span class="op">.</span><span class="ide">loadFile</span>(<span class="str">&quot;fruits.toml&quot;</span>, <span class="ide">FruitBasket</span>)</div></div><div class="line"><div class="line-content"><span class="ide">assert</span> <span class="ide">x</span><span class="op">.</span><span class="ide">fruit1</span> <span class="op">==</span> <span class="ide">Apple</span></div></div><div class="line"><div class="line-content"><span class="ide">assert</span> <span class="ide">x</span><span class="op">.</span><span class="ide">fruit2</span> <span class="op">==</span> <span class="ide">Banana</span></div></div><div class="line"><div class="line-content"><span class="ide">assert</span> <span class="ide">x</span><span class="op">.</span><span class="ide">fruit3</span> <span class="op">==</span> <span class="ide">Orange</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># write enum output as a string</span></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">writeValue</span><span class="op">*</span>(<span class="ide">w</span>: <span class="kwd">var</span> <span class="ide">TomlWriter</span>, <span class="ide">val</span>: <span class="ide">Fruits</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">w</span><span class="op">.</span><span class="ide">writeValue</span> <span class="op">$</span><span class="ide">val</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">z</span> <span class="op">=</span> <span class="ide">FruitBasket</span>(<span class="ide">fruit1</span>: <span class="ide">Apple</span>, <span class="ide">fruit2</span>: <span class="ide">Banana</span>, <span class="ide">fruit3</span>: <span class="ide">Orange</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">res</span> <span class="op">=</span> <span class="ide">Toml</span><span class="op">.</span><span class="ide">encode</span>(<span class="ide">z</span>)</div></div><div class="line"><div class="line-content"><span class="ide">assert</span> <span class="ide">res</span> <span class="op">==</span> <span class="str">&quot;fruit1 = </span>\"<span class="str">Apple</span>\"\n<span class="str">fruit2 = </span>\"<span class="str">Banana</span>\"\n<span class="str">fruit3 = </span>\"<span class="str">Orange</span>\"\n<span class="str">&quot;</span></div></div>  </code></pre>
+is TOML <code>basic string</code> or <code>literal string</code>. Both multi-line basic strings(e.g. """TOML""") and
+multi-line literal strings(e.g. '''TOML''') are not allowed for enum value.</p>
+<pre><code><span class="hljs-comment"># fruits.toml</span>
+<span class="hljs-attr">fruit1</span> = <span class="hljs-string">"Apple"</span>   <span class="hljs-comment"># basic string</span>
+<span class="hljs-attr">fruit2</span> = <span class="hljs-number">1</span>         <span class="hljs-comment"># ordinal value</span>
+<span class="hljs-attr">fruit3</span> = <span class="hljs-string">'Orange'</span>  <span class="hljs-comment"># literal string</span></code></pre>
+<pre><code><span class="hljs-keyword">type</span>
+  <span class="hljs-type">Fruits</span> = <span class="hljs-keyword">enum</span>
+    <span class="hljs-type">Apple</span>
+    <span class="hljs-type">Banana</span>
+    <span class="hljs-type">Orange</span>
+
+  <span class="hljs-type">FruitBasket</span> = <span class="hljs-keyword">object</span>
+    fruit1: <span class="hljs-type">Fruits</span>
+    fruit2: <span class="hljs-type">Fruits</span>
+    fruit3: <span class="hljs-type">Fruits</span>
+
+<span class="hljs-keyword">var</span> x = <span class="hljs-type">Toml</span>.loadFile(<span class="hljs-string">"fruits.toml"</span>, <span class="hljs-type">FruitBasket</span>)
+assert x.fruit1 == <span class="hljs-type">Apple</span>
+assert x.fruit2 == <span class="hljs-type">Banana</span>
+assert x.fruit3 == <span class="hljs-type">Orange</span>
+
+<span class="hljs-comment"># write enum output as a string</span>
+<span class="hljs-keyword">proc</span> writeValue*(w: <span class="hljs-keyword">var</span> <span class="hljs-type">TomlWriter</span>, val: <span class="hljs-type">Fruits</span>) =
+  w.writeValue $val
+
+<span class="hljs-keyword">let</span> z = <span class="hljs-type">FruitBasket</span>(fruit1: <span class="hljs-type">Apple</span>, fruit2: <span class="hljs-type">Banana</span>, fruit3: <span class="hljs-type">Orange</span>)
+<span class="hljs-keyword">let</span> res = <span class="hljs-type">Toml</span>.encode(z)
+assert res == <span class="hljs-string">"fruit1 = \"Apple\"\nfruit2 = \"Banana\"\nfruit3 = \"Orange\"\n"</span></code></pre>
 <p>You can control the reader behavior when deserializing specific enum using <code>configureTomlDeserialization</code>.</p>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="ide">configureTomlDeserialization</span>(</div></div><div class="line"><div class="line-content">    <span class="ide">T</span>: <span class="kwd">type</span>[<span class="kwd">enum</span>], <span class="ide">allowNumericRepr</span>: <span class="kwd">static</span>[<span class="ide">bool</span>] <span class="op">=</span> <span class="ide">false</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">stringNormalizer</span>: <span class="kwd">static</span>[<span class="kwd">proc</span>(<span class="ide">s</span>: <span class="ide">string</span>): <span class="ide">string</span>] <span class="op">=</span> <span class="ide">strictNormalize</span>)</div></div>  </code></pre>
-<h2>Helper functions</h2>
+<pre><code>configureTomlDeserialization(
+    T: <span class="hljs-keyword">type</span>[<span class="hljs-keyword">enum</span>], allowNumericRepr: <span class="hljs-keyword">static</span>[<span class="hljs-type">bool</span>] = <span class="hljs-literal">false</span>,
+    stringNormalizer: <span class="hljs-keyword">static</span>[<span class="hljs-keyword">proc</span>(s: <span class="hljs-type">string</span>): <span class="hljs-type">string</span>] = strictNormalize)</code></pre>
+<h2 id="readme-helper-functions">Helper functions</h2>
 <ul>
-<li>  <code>parseNumber(r: var TomlReader, value: var string): (Sign, NumberBase)</code></li>
-<li>  <code>parseDateTime(r: var TomlReader): TomlDateTime</code></li>
-<li>  <code>parseString(r: var TomlReader, value: var string): (bool, bool)</code></li>
-<li>  <code>parseAsString(r: var TomlReader): string</code></li>
-<li>  <code>parseFloat(r: var TomlReader, value: var string): Sign</code></li>
-<li>  <code>parseTime(r: var TomlReader): TomlTime</code></li>
-<li>  <code>parseDate(r: var TomlReader): TomlDate</code></li>
-<li>  <code>parseValue(r: var TomlReader): TomlValueRef</code></li>
-<li>  <code>parseEnum(r: var TomlReader, T: type enum): T</code></li>
-<li>  <code>parseInt(r: var TomlReader, T: type SomeInteger): T</code></li>
+<li><code>parseNumber(r: var TomlReader, value: var string): (Sign, NumberBase)</code></li>
+<li><code>parseDateTime(r: var TomlReader): TomlDateTime</code></li>
+<li><code>parseString(r: var TomlReader, value: var string): (bool, bool)</code></li>
+<li><code>parseAsString(r: var TomlReader): string</code></li>
+<li><code>parseFloat(r: var TomlReader, value: var string): Sign</code></li>
+<li><code>parseTime(r: var TomlReader): TomlTime</code></li>
+<li><code>parseDate(r: var TomlReader): TomlDate</code></li>
+<li><code>parseValue(r: var TomlReader): TomlValueRef</code></li>
+<li><code>parseEnum(r: var TomlReader, T: type enum): T</code></li>
+<li><code>parseInt(r: var TomlReader, T: type SomeInteger): T</code></li>
+<li><code>parseBool(r: var TomlReader): bool</code></li>
 </ul>
 <p><code>parseAsString</code> can parse any valid TOML value into a Nim string including a mixed array or inline table.</p>
 <p><code>parseString</code> returns a tuple:</p>
 <ul>
-<li>field 0:
-<ul>
+<li>field 0:<ul>
 <li>false: is a single line string.</li>
 <li>true: is a multi-line string.</li>
 </ul>
 </li>
-<li>field 1:
-<ul>
+<li>field 1:<ul>
 <li>false: is a basic string.</li>
 <li>true: is a literal string.</li>
 </ul>
@@ -344,109 +581,48 @@ fruit3 = &apos;Orange&apos;  # literal string
 </ul>
 <p><code>Sign</code> can be one of:</p>
 <ul>
-<li>  <code>Sign.None</code></li>
-<li>  <code>Sign.Pos</code></li>
-<li>  <code>Sign.Neg</code></li>
+<li><code>Sign.None</code></li>
+<li><code>Sign.Pos</code></li>
+<li><code>Sign.Neg</code></li>
 </ul>
-<h2>Implementation specifics</h2>
+<h2 id="readme-implementation-specifics">Implementation specifics</h2>
 <p>TomlTime contains a subsecond field. The spec says the precision is implementation-specific.</p>
 <p>In nim-toml-serialization the default is 6 digits precision.
 Longer precision will be truncated by the parser.</p>
 <p>You can override this using compiler switch <code>-d:tomlSubsecondPrecision=numDigits</code>.</p>
-<h2>Installation</h2>
+<h2 id="readme-installation">Installation</h2>
 <p>You can install the development version of the library through Nimble with the following command</p>
-<pre>  <code>nimble install https://github.com/status-im/nim-toml-serialization@#master
+<pre><code>nimble install https://github.com/status-im/nim-toml-serialization@#master
 </code></pre>
 <p>or install the latest release version</p>
-<pre>  <code>nimble install toml_serialization
+<pre><code>nimble install toml_serialization
 </code></pre>
-<h2>License</h2>
+<h2 id="readme-license">License</h2>
 <p>Licensed and distributed under either of</p>
 <ul>
-<li>MIT license: <a href="LICENSE-MIT">LICENSE-MIT</a> or http://opensource.org/licenses/MIT</li>
+<li>MIT license: <a href="https://github.com/status-im/nim-toml-serialization/blob/HEAD/LICENSE-MIT">LICENSE-MIT</a> or <a href="http://opensource.org/licenses/MIT">http://opensource.org/licenses/MIT</a></li>
 </ul>
 <p>or</p>
 <ul>
-<li>Apache License, Version 2.0, (<a href="LICENSE-APACHEv2">LICENSE-APACHEv2</a> or http://www.apache.org/licenses/LICENSE-2.0)</li>
+<li>Apache License, Version 2.0, (<a href="https://github.com/status-im/nim-toml-serialization/blob/HEAD/LICENSE-APACHEv2">LICENSE-APACHEv2</a> or <a href="http://www.apache.org/licenses/LICENSE-2.0">http://www.apache.org/licenses/LICENSE-2.0</a>)</li>
 </ul>
 <p>at your option. This file may not be copied, modified, or distributed except according to those terms.</p>
-<h2>Credits</h2>
-<p>A portion of the toml decoder was taken from PMunch&apos;s <a href="https://github.com/NimParsers/parsetoml">  <code>parsetoml</code></a></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        Apache License 2.0
-                    </p>
-                
+<h2 id="readme-credits">Credits</h2>
+<p>A portion of the toml decoder was taken from PMunch's <a href="https://github.com/NimParsers/parsetoml"><code>parsetoml</code></a></p>
 
-                
-                    <p> <a href="https://github.com/status-im/nim-toml-serialization">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

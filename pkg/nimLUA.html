@@ -1,105 +1,223 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>nimLUA · Nim Package Directory</title>
+  <meta name="description" content="glue code generator to bind Nim and Lua together using Nim&#39;s powerful macro">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/nimLUA.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="nimLUA · Nim Package Directory">
+  <meta property="og:description" content="glue code generator to bind Nim and Lua together using Nim&#39;s powerful macro">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/nimLUA.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nimLUA.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="nimLUA · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="nimLUA · Nim Package Directory">
+  <meta name="twitter:description" content="glue code generator to bind Nim and Lua together using Nim&#39;s powerful macro">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nimLUA.jpg">
+  <meta name="twitter:image:alt" content="nimLUA · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">nimLUA</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">lua</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">bind</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">glue</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">macros</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">glue code generator to bind Nim and Lua together using Nim's powerful macro</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install nimLUA" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nimLUA"
+           data-pagefind-sort="catalog:1569" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">nimLUA</h1>
+      <span class="version">0.3.8</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>glue code generator to bind Nim and Lua together using Nim&#39;s powerful macro</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=lua">lua</a>
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=bind">bind</a>
+      
+        <a class="tag" href="/?tag=glue">glue</a>
+      
+        <a class="tag" href="/?tag=macros">macros</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>nimLua</h1>
-<p>glue code generator to bind Nim and Lua together using Nim&apos;s powerful macro</p>
-<p><a href="https://travis-ci.org/jangko/nimLUA">  <img src="https://img.shields.io/travis/jangko/nimLUA/master.svg?label=Linux%20/%20macOS" style="max-width: 100%;" alt="Build Status (Travis)" title="Linux/macOS build status (Travis)" /></a>
-<a href="https://ci.appveyor.com/project/jangko/nimLUA">  <img src="https://img.shields.io/appveyor/ci/jangko/nimLUA/master.svg?label=Windows" style="max-width: 100%;" alt="Windows build status (Appveyor)" title="Windows build status (Appveyor)" /></a>
-<img src="https://img.shields.io/badge/available%20on-nimble-yellow.svg?style=flat-square" style="max-width: 100%;" alt="nimble" /><img src="https://img.shields.io/github/license/citycide/cascade.svg?style=flat-square" style="max-width: 100%;" alt="license" /><img src="https://github.com/jangko/nimLUA/workflows/nimLUA%20CI/badge.svg" style="max-width: 100%;" alt="Github action" /></p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use nimLUA">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install nimLUA">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/jangko/nimLUA">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Andri Lim</dd>
+          <dt>Owner</dt> <dd>jangko</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2020-12-16</dd>
+          <dt>Stars</dt> <dd>105</dd>
+          
+          <dt>Forks</dt> <dd>13</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/jangko/nimLUA/releases/tag/v0.3.8">v0.3.8</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/jangko/nimLUA/blob/HEAD/nimLUA.nimble">nimLUA.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>1</span></a>
+        
+        <a href="https://github.com/jangko/nimLUA/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/jangko/nimLUA/stargazers">105</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/jangko/nimLUA/forks">13</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/jangko/nimLUA/issues">3</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/jangko/nimLUA/pulls">1</a></dd></div>
+  </dl>
+  <p>Repository created 2015-12-09. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 27</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 110 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 27. Values below.">
+        
+          <rect x="1" y="85" width="8" height="15"><title>2015: 4</title></rect>
+        
+          <rect x="11" y="59" width="8" height="41"><title>2016: 11</title></rect>
+        
+          <rect x="21" y="52" width="8" height="48"><title>2017: 13</title></rect>
+        
+          <rect x="31" y="70" width="8" height="30"><title>2018: 8</title></rect>
+        
+          <rect x="41" y="48" width="8" height="52"><title>2019: 14</title></rect>
+        
+          <rect x="51" y="0" width="8" height="100"><title>2020: 27</title></rect>
+        
+          <rect x="61" y="22" width="8" height="78"><title>2021: 21</title></rect>
+        
+          <rect x="71" y="44" width="8" height="56"><title>2022: 15</title></rect>
+        
+          <rect x="81" y="81" width="8" height="19"><title>2023: 5</title></rect>
+        
+          <rect x="91" y="70" width="8" height="30"><title>2024: 8</title></rect>
+        
+          <rect x="101" y="89" width="8" height="11"><title>2025: 3</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2015</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2015</dt><dd>4</dd><dt>2016</dt><dd>11</dd><dt>2017</dt><dd>13</dd><dt>2018</dt><dd>8</dd><dt>2019</dt><dd>14</dd><dt>2020</dt><dd>27</dd><dt>2021</dt><dd>21</dd><dt>2022</dt><dd>15</dd><dt>2023</dt><dd>5</dd><dt>2024</dt><dd>8</dd><dt>2025</dt><dd>3</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/jangko/nimLUA/releases/tag/v0.3.8">v0.3.8</a><time datetime="2020-07-28">2020-07-28</time></td>
+          <td>2020-07-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/jangko/nimLUA/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-nimlua">nimLua</h1>
+<p>glue code generator to bind Nim and Lua together using Nim's powerful macro</p>
+<p><a href="https://travis-ci.org/jangko/nimLUA"><img src="https://img.shields.io/travis/jangko/nimLUA/master.svg?label=Linux%20/%20macOS" alt="Build Status (Travis)" title="Linux/macOS build status (Travis)" loading="lazy" /></a>
+<a href="https://ci.appveyor.com/project/jangko/nimLUA"><img src="https://img.shields.io/appveyor/ci/jangko/nimLUA/master.svg?label=Windows" alt="Windows build status (Appveyor)" title="Windows build status (Appveyor)" loading="lazy" /></a>
+<img src="https://img.shields.io/badge/available%20on-nimble-yellow.svg?style=flat-square" alt="nimble" loading="lazy" />
+<img src="https://img.shields.io/github/license/citycide/cascade.svg?style=flat-square" alt="license" loading="lazy" />
+<img src="https://github.com/jangko/nimLUA/workflows/nimLUA%20CI/badge.svg" alt="Github action" loading="lazy" /></p>
 <hr />
 <p><strong>Features</strong>:</p>
 <ul>
@@ -119,7 +237,7 @@
 <li>support automatic type conversion</li>
 <li>can change binding dynamically at runtime too</li>
 <li>generate clean and optimized glue code that you can inspect at compile time</li>
-<li>it&apos;s free</li>
+<li>it's free</li>
 </ul>
 <p><strong>planned features</strong>:</p>
 <ul>
@@ -137,7 +255,7 @@ no need to remember complicated API, the API is simple but powerful</p>
 <li>bindObject</li>
 </ul>
 <hr />
-<h2>  <strong>DATA TYPE CONVERSION</strong></h2>
+<h2 id="readme-data-type-conversion"><strong>DATA TYPE CONVERSION</strong></h2>
 <table>
 <thead>
 <tr>
@@ -145,8 +263,7 @@ no need to remember complicated API, the API is simple but powerful</p>
 <th>Lua</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>char,int,uint,int8-64,uint8-64</td>
 <td>integer/number</td>
 </tr>
@@ -205,11 +322,12 @@ no need to remember complicated API, the API is simple but powerful</p>
 <tr>
 <td>varargs[T]</td>
 <td>not supported</td>
-</tr></tbody></table>
+</tr>
+</tbody></table>
 <hr />
-<h2>  <strong>HOW TO USE</strong></h2>
-<h3>  <strong>1. bindEnum</strong></h3>
-<pre>  <code class="language-nimrod">import nimLUA, os
+<h2 id="readme-how-to-use"><strong>HOW TO USE</strong></h2>
+<h3 id="readme-1-bindenum"><strong>1. bindEnum</strong></h3>
+<pre><code>import nimLUA, os
 
 type
   FRUIT = enum
@@ -220,72 +338,70 @@ type
     ADENINE, CYTOSINE, GUANINE, THYMINE
 
 proc test(L: PState, fileName: string) =
-  if L.doFile(&quot;test&quot; &amp; DirSep &amp; fileName) != 0.cint:
+  if L.doFile("test" &amp; DirSep &amp; fileName) != 0.cint:
     echo L.toString(-1)
     L.pop(1)
   else:
-    echo fileName &amp; &quot; .. OK&quot;
+    echo fileName &amp; " .. OK"
 
 proc main() =
   var L = newNimLua()
   L.bindEnum(FRUIT, SUBATOM, GENE)
-  L.test(&quot;test.lua&quot;)
+  L.test("test.lua")
   L.close()
 
 main()
 </code></pre>
 <p>and you can access them at Lua side like this:</p>
-<pre>  <code class="language-Lua">assert(FRUIT.APPLE == 0)
-assert(FRUIT.BANANA == 1)
-assert(FRUIT.PEACH == 2)
-assert(FRUIT.PLUM == 3)
+<pre><code><span class="hljs-built_in">assert</span>(FRUIT.APPLE == <span class="hljs-number">0</span>)
+<span class="hljs-built_in">assert</span>(FRUIT.BANANA == <span class="hljs-number">1</span>)
+<span class="hljs-built_in">assert</span>(FRUIT.PEACH == <span class="hljs-number">2</span>)
+<span class="hljs-built_in">assert</span>(FRUIT.PLUM == <span class="hljs-number">3</span>)
 
-assert(GENE.ADENINE == 0)
-assert(GENE.CYTOSINE == 1)
-assert(GENE.GUANINE == 2)
-assert(GENE.THYMINE == 3)
+<span class="hljs-built_in">assert</span>(GENE.ADENINE == <span class="hljs-number">0</span>)
+<span class="hljs-built_in">assert</span>(GENE.CYTOSINE == <span class="hljs-number">1</span>)
+<span class="hljs-built_in">assert</span>(GENE.GUANINE == <span class="hljs-number">2</span>)
+<span class="hljs-built_in">assert</span>(GENE.THYMINE == <span class="hljs-number">3</span>)
 
-assert(SUBATOM.ELECTRON == 0)
-assert(SUBATOM.PROTON == 1)
-assert(SUBATOM.NEUTRON == 2)
-</code></pre>
+<span class="hljs-built_in">assert</span>(SUBATOM.ELECTRON == <span class="hljs-number">0</span>)
+<span class="hljs-built_in">assert</span>(SUBATOM.PROTON == <span class="hljs-number">1</span>)
+<span class="hljs-built_in">assert</span>(SUBATOM.NEUTRON == <span class="hljs-number">2</span>)</code></pre>
 <p>another style:</p>
-<pre>  <code class="language-nimrod">L.bindEnum:
+<pre><code>L.bindEnum:
   FRUIT
   SUBATOM
   GENE
 </code></pre>
 <p>if you want to rename the namespace, you can do this:</p>
-<pre>  <code class="language-nimrod">L.bindEnum:
-  GENE -&gt; &quot;DNA&quot;
+<pre><code>L.bindEnum:
+  GENE -&gt; "DNA"
   SUBATOM -&gt; GLOBAL
 </code></pre>
 <p>or</p>
-<pre>  <code class="language-nimrod">L.bindEnum(GENE -&gt; &quot;DNA&quot;, SUBATOM -&gt; GLOBAL)
+<pre><code>L.bindEnum(GENE -&gt; "DNA", SUBATOM -&gt; GLOBAL)
 </code></pre>
-<p>a note on <strong>GLOBAL</strong> and &quot;GLOBAL&quot;:</p>
+<p>a note on <strong>GLOBAL</strong> and "GLOBAL":</p>
 <ul>
 <li><strong>GLOBAL</strong> without quote will not create namespace on Lua side but will bind the symbol in Lua globalspace</li>
-<li>&quot;GLOBAL&quot; with quote, will create &quot;GLOBAL&quot; namespace on Lua side</li>
+<li>"GLOBAL" with quote, will create "GLOBAL" namespace on Lua side</li>
 </ul>
 <p>now Lua side will become:</p>
-<pre>  <code class="language-Lua">assert(DNA.ADENINE == 0)
-assert(DNA.CYTOSINE == 1)
-assert(DNA.GUANINE == 2)
-assert(DNA.THYMINE == 3)
+<pre><code><span class="hljs-built_in">assert</span>(DNA.ADENINE == <span class="hljs-number">0</span>)
+<span class="hljs-built_in">assert</span>(DNA.CYTOSINE == <span class="hljs-number">1</span>)
+<span class="hljs-built_in">assert</span>(DNA.GUANINE == <span class="hljs-number">2</span>)
+<span class="hljs-built_in">assert</span>(DNA.THYMINE == <span class="hljs-number">3</span>)
 
-assert(ELECTRON == 0)
-assert(PROTON == 1)
-assert(NEUTRON == 2)
-</code></pre>
-<h3>  <strong>2. bindConst</strong></h3>
-<pre>  <code class="language-nimrod">import nimLUA
+<span class="hljs-built_in">assert</span>(ELECTRON == <span class="hljs-number">0</span>)
+<span class="hljs-built_in">assert</span>(PROTON == <span class="hljs-number">1</span>)
+<span class="hljs-built_in">assert</span>(NEUTRON == <span class="hljs-number">2</span>)</code></pre>
+<h3 id="readme-2-bindconst"><strong>2. bindConst</strong></h3>
+<pre><code>import nimLUA
 
 const
   MANGOES = 10.0
-  PAPAYA = 11.0&apos;f64
-  LEMON = 12.0&apos;f32
-  GREET = &quot;hello world&quot;
+  PAPAYA = 11.0'f64
+  LEMON = 12.0'f32
+  GREET = "hello world"
   connected = true
 
 proc main() =
@@ -299,17 +415,17 @@ proc main() =
 main()
 </code></pre>
 <p>by default, bindConst will not generate namespace, so how do you create namespace for const? easy:</p>
-<pre>  <code class="language-nimrod">L.bindConst(&quot;fruites&quot;, MANGOES, PAPAYA, LEMON)
-L.bindConst(&quot;status&quot;):
+<pre><code>L.bindConst("fruites", MANGOES, PAPAYA, LEMON)
+L.bindConst("status"):
   GREET
   connected
 </code></pre>
 <p>first argument(actually second) to bindConst will become the namespace. Without namespace, symbol will be put into global namespace</p>
 <p>if you use <strong>GLOBAL</strong> without quote as namespace, it will have no effect</p>
 <p>operator <code>-&gt;</code> have same meaning with bindEnum, to rename exported symbol on Lua side</p>
-<h3>  <strong>3. bindFunction/bindProc</strong></h3>
+<h3 id="readme-3-bindfunctionbindproc"><strong>3. bindFunction/bindProc</strong></h3>
 <p>bindFunction is an alias to bindProc, they behave identically</p>
-<pre>  <code class="language-nimrod">import nimLUA
+<pre><code>import nimLUA
 
 proc abc(a, b: int): int =
   result = a + b
@@ -317,14 +433,14 @@ proc abc(a, b: int): int =
 var L = newNimLua()
 L.bindFunction(abc)
 L.bindFunction:
-  abc -&gt; &quot;cba&quot;
-L.bindFunction(&quot;alphabet&quot;, abc)
+  abc -&gt; "cba"
+L.bindFunction("alphabet", abc)
 </code></pre>
 <p>bindFunction more or less behave like bindConst, without namespace, it will bind symbol to global namespace.</p>
 <p>overloaded procs will be automatically resolved by their params count and types</p>
 <p>operator <code>-&gt;</code> have same meaning with bindEnum, to rename exported symbol on Lua side</p>
-<h3>  <strong>4. bindObject</strong></h3>
-<pre>  <code class="language-nimrod">import nimLUA
+<h3 id="readme-4-bindobject"><strong>4. bindObject</strong></h3>
+<pre><code>import nimLUA
 
 type
   Foo = ref object
@@ -338,105 +454,108 @@ proc addv(f: Foo, a, b: int): int =
   result = 2 * (a + b)
 
 proc addv(f: Foo, a, b: string): string =
-  result = &quot;hello: my name is $1, here is my message: $2, $3&quot; % [f.name, a, b]
+  result = "hello: my name is $1, here is my message: $2, $3" % [f.name, a, b]
 
 proc addk(f: Foo, a, b: int): string =
-  result = f.name &amp; &quot;: &quot; &amp; $a &amp; &quot; + &quot; &amp; $b &amp; &quot; = &quot; &amp; $(a+b)
+  result = f.name &amp; ": " &amp; $a &amp; " + " &amp; $b &amp; " = " &amp; $(a+b)
 
 proc main() =
   var L = newNimLua()
   L.bindObject(Foo):
     newFoo -&gt; constructor
     addv
-    addk -&gt; &quot;add&quot;
+    addk -&gt; "add"
   L.close()
 
 main()
 </code></pre>
 <p>this time, Foo will become object name and also namespace name in Lua</p>
-<p>&quot;newFoo <code>-&gt;</code> constructor&quot; have special meaning, it will create constructor on Lua side with special name: <code>new</code>(this is an artefact)
+<p>"newFoo <code>-&gt;</code> constructor" have special meaning, it will create constructor on Lua side with special name: <code>new</code>(this is an artefact)
 but any other constructor like procs will be treated as constructor too:</p>
-<pre>  <code class="language-nimrod">L.bindObject(Foo):
-  newFoo                    #constructor #1 &apos;newFoo&apos;
-  newFoo -&gt; constructor     #constructor #2 &apos;new&apos;
-  newFoo -&gt; &quot;whatever&quot;      #constructor #3 &apos;whatever&apos;
-  makeFoo -&gt; &quot;constructor&quot;  #constructor #4 &apos;constructor&apos;
+<pre><code>L.bindObject(Foo):
+  newFoo                    #constructor #1 'newFoo'
+  newFoo -&gt; constructor     #constructor #2 'new'
+  newFoo -&gt; "whatever"      #constructor #3 'whatever'
+  makeFoo -&gt; "constructor"  #constructor #4 'constructor'
 </code></pre>
 <p>operator <code>-&gt;</code> on non constructor will behave the same as other binder.</p>
 <p>overloaded proc will be automatically resolved by their params count and types, including overloaded constructor</p>
 <p>destructor will be generated automatically for ref object, none for regular object.
 GC safety works as usual on both side of Nim and Lua, no need to worry, except when you manually allocated memory</p>
-<pre>  <code class="language-Lua">local foo = Foo.new(&quot;fred&quot;)
-local m = foo:add(3, 4)
+<pre><code><span class="hljs-keyword">local</span> foo = Foo.new(<span class="hljs-string">"fred"</span>)
+<span class="hljs-keyword">local</span> m = foo:add(<span class="hljs-number">3</span>, <span class="hljs-number">4</span>)
 
--- &quot;fred: 3 + 4 = 7&quot;
-print(m)
+<span class="hljs-comment">-- "fred: 3 + 4 = 7"</span>
+<span class="hljs-built_in">print</span>(m)
 
-assert(foo:addv(4,5) == 2 * (4+5))
+<span class="hljs-built_in">assert</span>(foo:addv(<span class="hljs-number">4</span>,<span class="hljs-number">5</span>) == <span class="hljs-number">2</span> * (<span class="hljs-number">4</span>+<span class="hljs-number">5</span>))
 
--- &quot;hello: my name is fred, here is my message: abc, nop&quot;
-print(foo:addv(&quot;abc&quot;, &quot;nop&quot;))
-</code></pre>
+<span class="hljs-comment">-- "hello: my name is fred, here is my message: abc, nop"</span>
+<span class="hljs-built_in">print</span>(foo:addv(<span class="hljs-string">"abc"</span>, <span class="hljs-string">"nop"</span>))</code></pre>
 <p>operator <code>-&gt;</code> when applied to object, will rename exported symbol on Lua side:</p>
-<pre>  <code class="language-nimrod">L.bindObject(Foo -&gt; &quot;cat&quot;):
+<pre><code>L.bindObject(Foo -&gt; "cat"):
   newFoo -&gt; constructor
 </code></pre>
 <p>on Lua side:</p>
-<pre>  <code class="language-lua">local c = cat.new(&quot;fred&quot;) --not &apos;Foo&apos; anymore
-</code></pre>
+<pre><code><span class="hljs-keyword">local</span> c = cat.new(<span class="hljs-string">"fred"</span>) <span class="hljs-comment">--not 'Foo' anymore</span></code></pre>
 <p>both <strong>bindObject</strong> and <strong>bindFunction</strong> and <strong>bindConst</strong> can add member to existing namespace</p>
 <p>if you want to turn off this functionality, call <strong>nimLuaOptions</strong>(nloAddMember, false)</p>
-<pre>  <code class="language-nimrod">L.bindObject(Foo): #namespace creation
+<pre><code>L.bindObject(Foo): #namespace creation
   newFoo -&gt; constructor
 
 L.bindObject(Foo): #add new member
   addv
-  addk -&gt; &quot;add&quot;
+  addk -&gt; "add"
 
-L.bindFunction(&quot;gem&quot;): #namespace &quot;gem&quot; creation
+L.bindFunction("gem"): #namespace "gem" creation
   mining
 
-L.bindFunction(&quot;gem&quot;): #add &apos;polish&apos; member
+L.bindFunction("gem"): #add 'polish' member
   polish
 </code></pre>
-<h4>  <strong>4.1. bindObject without member</strong></h4>
-<p>It&apos;s ok to call bindObject without any additional member/method if you want to
+<h4 id="readme-41-bindobject-without-member"><strong>4.1. bindObject without member</strong></h4>
+<p>It's ok to call bindObject without any additional member/method if you want to
 register object type and use it later. For example if you want to create your own
 object constructor</p>
-<h4>  <strong>4.2. bindObject for opaque C pointer</strong></h4>
+<h4 id="readme-42-bindobject-for-opaque-c-pointer"><strong>4.2. bindObject for opaque C pointer</strong></h4>
 <p>Usually a C library have constructor(s) and destructor function.
 The constructor will return an opaque pointer.</p>
 <p>On Nim side, we usually use something like:</p>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">  <span class="ide">CContext</span><span class="op">*</span> <span class="op">=</span> <span class="kwd">distinct</span> <span class="ide">pointer</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">createCContext</span><span class="op">*</span>(): <span class="ide">CContext</span> {<span class="op">.</span><span class="ide">cdecl</span>, <span class="ide">importc</span><span class="op">.</span>}</div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">deleteCContext</span><span class="op">*</span>(<span class="ide">ctx</span>: <span class="ide">CContext</span>) {<span class="op">.</span><span class="ide">cdecl</span>, <span class="ide">importc</span><span class="op">.</span>}</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">type</span>
+  <span class="hljs-type">CContext</span>* = <span class="hljs-keyword">distinct</span> <span class="hljs-type">pointer</span>
+
+<span class="hljs-keyword">proc</span> createCContext*(): <span class="hljs-type">CContext</span> <span class="hljs-meta">{.cdecl, importc.}</span>
+<span class="hljs-keyword">proc</span> deleteCContext*(ctx: <span class="hljs-type">CContext</span>) <span class="hljs-meta">{.cdecl, importc.}</span></code></pre>
 <p>Of course this is not an object or ref object, but we treat it as an object in this case.
 Therefore bindObject will work like usual.
 Only this time, we also need to specify the destructor function using <code>~</code> operator.</p>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="ide">L</span><span class="op">.</span><span class="ide">bindObject</span>(<span class="ide">CContext</span>):</div></div><div class="line"><div class="line-content">  <span class="ide">createCContext</span> <span class="op">-&gt;</span> <span class="str">&quot;create&quot;</span></div></div><div class="line"><div class="line-content">  <span class="op">~</span><span class="ide">deleteCContext</span></div></div>  </code></pre>
-<h2>  <strong>PASSING BY REFERENCE</strong></h2>
+<pre><code>L.bindObject(<span class="hljs-type">CContext</span>):
+  createCContext -&gt; <span class="hljs-string">"create"</span>
+  ~deleteCContext</code></pre>
+<h2 id="readme-passing-by-reference"><strong>PASSING BY REFERENCE</strong></h2>
 <p>Lua basic data types cannot be passed by reference, but Nim does</p>
 <p>if you have something like this in Nim:</p>
-<pre>  <code class="language-nimrod">proc abc(a, b: var int) =
+<pre><code>proc abc(a, b: var int) =
   a = a + 1
   b = b + 5
 </code></pre>
 <p>then on Lua side:</p>
-<pre>  <code class="language-lua">a = 10
-b = 20
+<pre><code>a = <span class="hljs-number">10</span>
+b = <span class="hljs-number">20</span>
 a, b = abc(a, b)
-assert(a == 11)
-assert(b == 25)
-</code></pre>
+<span class="hljs-built_in">assert</span>(a == <span class="hljs-number">11</span>)
+<span class="hljs-built_in">assert</span>(b == <span class="hljs-number">25</span>)</code></pre>
 <p>basically, outval will become retval, FIFO ordered</p>
-<h2>  <strong>GENERIC PROC BINDING</strong></h2>
-<pre>  <code class="language-nimrod">proc mew[T, K](a: T, b: K): T =
+<h2 id="readme-generic-proc-binding"><strong>GENERIC PROC BINDING</strong></h2>
+<pre><code>proc mew[T, K](a: T, b: K): T =
   discard
 
 L.bindFunction:
   mew[int, string]
-  mew[int, string] -&gt; &quot;mewt&quot;
+  mew[int, string] -&gt; "mewt"
 </code></pre>
-<h2>  <strong>CLOSURE BINDING</strong></h2>
-<pre>  <code class="language-nimrod">proc main() =
+<h2 id="readme-closure-binding"><strong>CLOSURE BINDING</strong></h2>
+<pre><code>proc main() =
   ...
 
   var test = 1237
@@ -445,30 +564,29 @@ L.bindFunction:
 
   L.bindFunction:
     [cl]
-    [cl] -&gt; &quot;clever&quot;
+    [cl] -&gt; "clever"
 </code></pre>
-<h2>  <strong>GETTER/SETTER</strong></h2>
-<pre>  <code class="language-nimrod">type
+<h2 id="readme-gettersetter"><strong>GETTER/SETTER</strong></h2>
+<pre><code>type
   Ship = object
     speed*: int
     power: int
 
 L.bindObject(Ship):
   speed(set)
-  speed(get) -&gt; &quot;currentSpeed&quot;
-  speed(get, set) -&gt; &quot;velocity&quot;
+  speed(get) -&gt; "currentSpeed"
+  speed(get, set) -&gt; "velocity"
 </code></pre>
-<p>then you can access the object&apos;s properties on lua side using &apos;.&apos; (dot) and not &apos;:&apos; (colon)</p>
-<pre>  <code class="language-lua">local b = Ship.newShip()
-b.speed = 19
-assert(b.speed == nil) -- setter only
-assert(b.currentSpeed == 19) -- getter only
-b.velocity = 20
-assert(b.velocity == 20) -- getter &amp; setter
-</code></pre>
-<h2>  <strong>HOW TO DEBUG</strong></h2>
+<p>then you can access the object's properties on lua side using '.' (dot) and not ':' (colon)</p>
+<pre><code><span class="hljs-keyword">local</span> b = Ship.newShip()
+b.speed = <span class="hljs-number">19</span>
+<span class="hljs-built_in">assert</span>(b.speed == <span class="hljs-literal">nil</span>) <span class="hljs-comment">-- setter only</span>
+<span class="hljs-built_in">assert</span>(b.currentSpeed == <span class="hljs-number">19</span>) <span class="hljs-comment">-- getter only</span>
+b.velocity = <span class="hljs-number">20</span>
+<span class="hljs-built_in">assert</span>(b.velocity == <span class="hljs-number">20</span>) <span class="hljs-comment">-- getter &amp; setter</span></code></pre>
+<h2 id="readme-how-to-debug"><strong>HOW TO DEBUG</strong></h2>
 <p>you can call <strong>nimLuaOptions</strong>(nloDebug, true/false)</p>
-<pre>  <code class="language-nimrod">nimLuaOptions(nloDebug, true) #turn on debug
+<pre><code>nimLuaOptions(nloDebug, true) #turn on debug
 L.bindEnum:
   GENE
   SUBATOM
@@ -478,13 +596,13 @@ L.bindFunction:
   machine
   engine
 </code></pre>
-<h2>  <strong>DANGEROUS ZONE</strong></h2>
+<h2 id="readme-dangerous-zone"><strong>DANGEROUS ZONE</strong></h2>
 <p>lua_error, lua_checkstring, lua_checkint, lua_checkudata and other lua C API that can throw error
 are dangerous functions when called from Nim context. lua_error use <code>longjmp</code> when compiled to C
 or <code>throw</code> when compiled to C++.</p>
-<p>Although Nim compiled to C, Nim have it&apos;s own stack frame. Calling lua_error and other functions
+<p>Although Nim compiled to C, Nim have it's own stack frame. Calling lua_error and other functions
 that can throw error will disrupt Nim stack frame, and application will crash.</p>
-<p>nimLUA avoid using those dangerous functions and and use it&apos;s own set of functions that is considerably
+<p>nimLUA avoid using those dangerous functions and and use it's own set of functions that is considerably
 safe. those functions are:</p>
 <table>
 <thead>
@@ -493,8 +611,7 @@ safe. those functions are:</p>
 <th>nimLUA</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>lua_error</td>
 <td>N/A</td>
 </tr>
@@ -533,98 +650,45 @@ safe. those functions are:</p>
 <tr>
 <td>lua_checkudata</td>
 <td>nimCheckUData</td>
-</tr></tbody></table>
-<h2>  <strong>Error Handling</strong></h2>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="ide">NLError</span><span class="op">*</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">source</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">    <span class="ide">currentLine</span>: <span class="ide">int</span></div></div><div class="line"><div class="line-content">    <span class="ide">msg</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">NLErrorFunc</span><span class="op">*</span> <span class="op">=</span> <span class="kwd">proc</span>(<span class="ide">ctx</span>: <span class="ide">pointer</span>, <span class="ide">err</span>: <span class="ide">NLError</span>) {<span class="op">.</span><span class="ide">nimcall</span><span class="op">.</span>}</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">NLSetErrorHandler</span><span class="op">*</span>(<span class="ide">L</span>: <span class="ide">PState</span>, <span class="ide">errFunc</span>: <span class="ide">NLErrorFunc</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">NLSetErrorContext</span><span class="op">*</span>(<span class="ide">L</span>: <span class="ide">PState</span>, <span class="ide">errCtx</span>: <span class="ide">pointer</span>)</div></div>  </code></pre>
+</tr>
+</tbody></table>
+<h2 id="readme-error-handling"><strong>Error Handling</strong></h2>
+<pre><code>  <span class="hljs-type">NLError</span>* = <span class="hljs-keyword">object</span>
+    source: <span class="hljs-type">string</span>
+    currentLine: <span class="hljs-type">int</span>
+    msg: <span class="hljs-type">string</span>
+
+  <span class="hljs-type">NLErrorFunc</span>* = <span class="hljs-keyword">proc</span>(ctx: <span class="hljs-type">pointer</span>, err: <span class="hljs-type">NLError</span>) <span class="hljs-meta">{.nimcall.}</span>
+
+<span class="hljs-keyword">proc</span> <span class="hljs-type">NLSetErrorHandler</span>*(L: <span class="hljs-type">PState</span>, errFunc: <span class="hljs-type">NLErrorFunc</span>)
+<span class="hljs-keyword">proc</span> <span class="hljs-type">NLSetErrorContext</span>*(L: <span class="hljs-type">PState</span>, errCtx: <span class="hljs-type">pointer</span>)</code></pre>
 <p>This is actually not a real error handler, because you cannot use raise exception.
 The purpose of this function is to provide information to user about wrong argument type
 passed from Lua to Nim.</p>
 <p>nimLUA already provide a default error handler in case you forget to provide one.</p>
-<h2>  <strong>HOW TO ACCESS LUA CODE FROM NIM?</strong></h2>
+<h2 id="readme-how-to-access-lua-code-from-nim"><strong>HOW TO ACCESS LUA CODE FROM NIM?</strong></h2>
 <p>still under development, contributions are welcome</p>
-<h2>Installation via nimble</h2>
+<h2 id="readme-installation-via-nimble">Installation via nimble</h2>
 <blockquote>
 <p>nimble install nimLUA</p>
 </blockquote>
-<h2>Override shared library name</h2>
-<p>You can use compiler switch <code>-d:SHARED_LIB_NAME=&quot;yourlibname&quot;</code></p>
-<pre>  <code class="language-bash">$&gt; nim c -r -d:SHARED_LIB_NAME=&quot;lua534.dll&quot; test/test
-</code></pre>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<h2 id="readme-override-shared-library-name">Override shared library name</h2>
+<p>You can use compiler switch <code>-d:SHARED_LIB_NAME="yourlibname"</code></p>
+<pre><code>$&gt; nim c <span class="hljs-attr">-r</span> <span class="hljs-attr">-d</span>:SHARED_LIB_NAME=<span class="hljs-string">"lua534.dll"</span> <span class="hljs-built_in">test</span>/test</code></pre>
 
-                
-                    <p> <a href="https://github.com/jangko/nimLUA">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

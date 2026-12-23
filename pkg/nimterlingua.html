@@ -1,167 +1,316 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>nimterlingua · Nim Package Directory</title>
+  <meta name="description" content="Internationalization at Compile Time for Nim. Macro to translate unmodified code from 1 INI file. NimScript compatible.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/nimterlingua.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="nimterlingua · Nim Package Directory">
+  <meta property="og:description" content="Internationalization at Compile Time for Nim. Macro to translate unmodified code from 1 INI file. NimScript compatible.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/nimterlingua.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nimterlingua.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="nimterlingua · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="nimterlingua · Nim Package Directory">
+  <meta name="twitter:description" content="Internationalization at Compile Time for Nim. Macro to translate unmodified code from 1 INI file. NimScript compatible.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nimterlingua.jpg">
+  <meta name="twitter:image:alt" content="nimterlingua · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">nimterlingua</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">internationalization</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">i18n</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">localization</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">translation</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Internationalization at Compile Time for Nim. Macro to translate unmodified code from 1 INI file. NimScript compatible.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install nimterlingua" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nimterlingua"
+           data-pagefind-sort="catalog:1851" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">nimterlingua</h1>
+      <span class="version">0.1.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Internationalization at Compile Time for Nim. Macro to translate unmodified code from 1 INI file. NimScript compatible.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=internationalization">internationalization</a>
+      
+        <a class="tag" href="/?tag=i18n">i18n</a>
+      
+        <a class="tag" href="/?tag=localization">localization</a>
+      
+        <a class="tag" href="/?tag=translation">translation</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Nimterlingua</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use nimterlingua">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install nimterlingua">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/juancarlospaco/nim-internimgua">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Juan Carlos</dd>
+          <dt>Owner</dt> <dd>juancarlospaco</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2022-05-19</dd>
+          <dt>Stars</dt> <dd>44</dd>
+          
+          <dt>Forks</dt> <dd>3</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/juancarlospaco/nim-internimgua/blob/HEAD/nimterlingua.nimble">nimterlingua.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/juancarlospaco/nim-internimgua/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/juancarlospaco/nim-internimgua/stargazers">44</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/juancarlospaco/nim-internimgua/forks">3</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/juancarlospaco/nim-internimgua/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/juancarlospaco/nim-internimgua/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2019-01-28. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 16</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 70 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 16. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2019: 16</title></rect>
+        
+          <rect x="11" y="50" width="8" height="50"><title>2020: 8</title></rect>
+        
+          <rect x="21" y="56" width="8" height="44"><title>2021: 7</title></rect>
+        
+          <rect x="31" y="81" width="8" height="19"><title>2022: 3</title></rect>
+        
+          <rect x="41" y="75" width="8" height="25"><title>2023: 4</title></rect>
+        
+          <rect x="51" y="69" width="8" height="31"><title>2024: 5</title></rect>
+        
+          <rect x="61" y="87" width="8" height="13"><title>2025: 2</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2019</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2019</dt><dd>16</dd><dt>2020</dt><dd>8</dd><dt>2021</dt><dd>7</dd><dt>2022</dt><dd>3</dd><dt>2023</dt><dd>4</dd><dt>2024</dt><dd>5</dd><dt>2025</dt><dd>2</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-nimterlingua">Nimterlingua</h1>
 <ul>
 <li>Internationalization and localization at Compile Time for Nim.</li>
 <li>1 Macro to replace strings in-place at compile time with 0 cost at runtime.</li>
 <li>Translate unmodified code from 1 INI file. Replace Emojis and Unicode in-place.</li>
 <li>High performance with low resources, everything is done compile-time only!.</li>
 </ul>
-<h1>Use</h1>
-<p>  <strong>translations.cfg:</strong></p>
-<pre>  <code class="language-ini"># This is a comment.
-[cat]
-ES_AR = gato
-PT_BR = minino
+<h1 id="readme-use">Use</h1>
+<p><strong>translations.cfg:</strong></p>
+<pre><code><span class="hljs-comment"># This is a comment.</span>
+<span class="hljs-section">[cat]</span>
+<span class="hljs-attr">ES_AR</span> = gato
+<span class="hljs-attr">PT_BR</span> = mini<span class="hljs-literal">no</span>
 
 
 
-[dog]
-ES_AR = perro
-PT_BR = cão
+<span class="hljs-section">[dog]</span>
+<span class="hljs-attr">ES_AR</span> = perro
+<span class="hljs-attr">PT_BR</span> = cão
 
-; You can replace Emojis. This is a comment.
-[:crown:]
-ES_AR = 👑
-PT_BR = 👑
+<span class="hljs-comment">; You can replace Emojis. This is a comment.</span>
+<span class="hljs-section">[:crown:]</span>
+<span class="hljs-attr">ES_AR</span> = 👑
+<span class="hljs-attr">PT_BR</span> = 👑
 
 
 </code></pre>
-<p>  <strong>Nim:</strong></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nimterlingua</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">nimterlingua</span>()</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;cat&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;dog&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;:crown:&quot;</span></div></div>  </code></pre>
-<p>  <strong>Compile:</strong></p>
-<pre>  <code>nim c -r -d:ES_AR -d:iniFile=&quot;translations.cfg&quot; yourfile.nim
+<p><strong>Nim:</strong></p>
+<pre><code><span class="hljs-keyword">import</span> nimterlingua
+
+nimterlingua()
+echo <span class="hljs-string">"cat"</span>
+echo <span class="hljs-string">"dog"</span>
+echo <span class="hljs-string">":crown:"</span></code></pre>
+<p><strong>Compile:</strong></p>
+<pre><code>nim c -r -d:ES_AR -d:iniFile="translations.cfg" yourfile.nim
 </code></pre>
 <p>or</p>
-<pre>  <code>nim c -r -d:PT_BR -d:iniFile=&quot;translations.cfg&quot; yourfile.nim
+<pre><code>nim c -r -d:PT_BR -d:iniFile="translations.cfg" yourfile.nim
 </code></pre>
-<p>  <strong>NimScript:</strong></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nimterlingua</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">nimterlingua</span>()</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;cat&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;dog&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;:crown:&quot;</span></div></div>  </code></pre>
-<p>  <strong>Run:</strong></p>
-<pre>  <code>nim e -d:ES_AR -d:iniFile=&quot;translations.cfg&quot; yourfile.nims
-</code></pre>
-<p>or</p>
-<pre>  <code>nim e -d:PT_BR -d:iniFile=&quot;translations.cfg&quot; yourfile.nims
-</code></pre>
-<p>  <strong>NodeJS:</strong></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nimterlingua</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">nimterlingua</span>()</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;cat&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;dog&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;:crown:&quot;</span></div></div>  </code></pre>
-<p>  <strong>Compile:</strong></p>
-<pre>  <code>nim js -d:nodejs -d:ES_AR -d:iniFile=&quot;translations.cfg&quot; yourfile.nim
+<p><strong>NimScript:</strong></p>
+<pre><code><span class="hljs-keyword">import</span> nimterlingua
+
+nimterlingua()
+echo <span class="hljs-string">"cat"</span>
+echo <span class="hljs-string">"dog"</span>
+echo <span class="hljs-string">":crown:"</span></code></pre>
+<p><strong>Run:</strong></p>
+<pre><code>nim e -d:ES_AR -d:iniFile="translations.cfg" yourfile.nims
 </code></pre>
 <p>or</p>
-<pre>  <code>nim js -d:nodejs -d:PT_BR -d:iniFile=&quot;translations.cfg&quot; yourfile.nim
+<pre><code>nim e -d:PT_BR -d:iniFile="translations.cfg" yourfile.nims
 </code></pre>
-<h1>Example</h1>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="op">$</span> <span class="ide">cd</span> <span class="ide">example</span></div></div><div class="line"><div class="line-content"><span class="op">$</span> <span class="ide">nim</span> <span class="ide">c</span> <span class="op">-</span><span class="ide">r</span> <span class="op">-</span><span class="ide">d</span>:<span class="ide">ES_AR</span> <span class="op">-</span><span class="ide">d</span>:<span class="ide">iniFile</span><span class="op">=</span><span class="str">&quot;translations.cfg&quot;</span> <span class="ide">bohemian_rhapsody</span><span class="op">.</span><span class="ide">nim</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">bohemian_rhapsody</span><span class="op">.</span><span class="ide">nim</span>(<span class="num">5</span>, <span class="num">11</span>) <span class="ide">Hint</span>: <span class="ide">ES_AR0</span>(<span class="str">&quot;Is this the real life?&quot;</span>) <span class="op">--&gt;</span> '"Es la vida real?"' [<span class="ide">Pattern</span>]</div></div><div class="line"><div class="line-content"><span class="ide">bohemian_rhapsody</span><span class="op">.</span><span class="ide">nim</span>(<span class="num">6</span>, <span class="num">11</span>) <span class="ide">Hint</span>: <span class="ide">ES_AR1</span>(<span class="str">&quot;Is this just fantasy?&quot;</span>) <span class="op">--&gt;</span> '"Es sólo fantasía?"' [<span class="ide">Pattern</span>]</div></div><div class="line"><div class="line-content"><span class="ide">bohemian_rhapsody</span><span class="op">.</span><span class="ide">nim</span>(<span class="num">7</span>, <span class="num">11</span>) <span class="ide">Hint</span>: <span class="ide">ES_AR2</span>(<span class="str">&quot;Caught in a landslide&quot;</span>) <span class="op">--&gt;</span> '"Atrapado en un derrumbe"' [<span class="ide">Pattern</span>]</div></div><div class="line"><div class="line-content"><span class="ide">bohemian_rhapsody</span><span class="op">.</span><span class="ide">nim</span>(<span class="num">13</span>, <span class="num">9</span>) <span class="ide">Hint</span>: <span class="ide">ES_AR3</span>(<span class="str">&quot;No escape from reality&quot;</span>) <span class="op">--&gt;</span> '"Sin escape de la realidad"' [<span class="ide">Pattern</span>]</div></div><div class="line"><div class="line-content"><span class="ide">bohemian_rhapsody</span><span class="op">.</span><span class="ide">nim</span>(<span class="num">14</span>, <span class="num">9</span>) <span class="ide">Hint</span>: <span class="ide">ES_AR4</span>(<span class="str">&quot;Open your eyes&quot;</span>) <span class="op">--&gt;</span> '"Abre tus ojos"' [<span class="ide">Pattern</span>]</div></div><div class="line"><div class="line-content"><span class="ide">bohemian_rhapsody</span><span class="op">.</span><span class="ide">nim</span>(<span class="num">15</span>, <span class="num">11</span>) <span class="ide">Hint</span>: <span class="ide">ES_AR5</span>(<span class="str">&quot;Look up to the skies and see&quot;</span>) <span class="op">--&gt;</span> '"Mira a los cielos y observa"' [<span class="ide">Pattern</span>]</div></div><div class="line"><div class="line-content"><span class="ide">bohemian_rhapsody</span><span class="op">.</span><span class="ide">nim</span>(<span class="num">21</span>, <span class="num">7</span>) <span class="ide">Hint</span>: <span class="ide">ES_AR6</span>(<span class="str">&quot;I</span>\'<span class="str">m just a poor boy, I need no sympathy&quot;</span>) <span class="op">--&gt;</span> '"Sólo soy un chico pobre, no necesito simpatía"' [<span class="ide">Pattern</span>]</div></div><div class="line"><div class="line-content"><span class="ide">bohemian_rhapsody</span><span class="op">.</span><span class="ide">nim</span>(<span class="num">22</span>, <span class="num">7</span>) <span class="ide">Hint</span>: <span class="ide">ES_AR7</span>(<span class="str">&quot;Because I</span>\'<span class="str">m easy come, easy go&quot;</span>) <span class="op">--&gt;</span> '"Porque fácil vengo, fácil me voy"' [<span class="ide">Pattern</span>]</div></div><div class="line"><div class="line-content"><span class="ide">bohemian_rhapsody</span><span class="op">.</span><span class="ide">nim</span>(<span class="num">23</span>, <span class="num">7</span>) <span class="ide">Hint</span>: <span class="ide">ES_AR8</span>(<span class="str">&quot;A little high, little low&quot;</span>) <span class="op">--&gt;</span> '"Un poco alto, un poco bajo"' [<span class="ide">Pattern</span>]</div></div><div class="line"><div class="line-content"><span class="ide">bohemian_rhapsody</span><span class="op">.</span><span class="ide">nim</span>(<span class="num">28</span>, <span class="num">6</span>) <span class="ide">Hint</span>: <span class="ide">ES_AR9</span>(<span class="str">&quot;Anyway the wind blows, doesn</span>\'<span class="str">t really matter to me, to me&quot;</span>) <span class="op">--&gt;</span> '"De todos modos el viento sopla, realmente no me importa, a mi"' [<span class="ide">Pattern</span>]</div></div><div class="line"><div class="line-content"><span class="ide">bohemian_rhapsody</span><span class="op">.</span><span class="ide">nim</span>(<span class="num">29</span>, <span class="num">11</span>) <span class="ide">Hint</span>: <span class="ide">ES_AR10</span>(<span class="str">&quot;Mama, just killed a man&quot;</span>) <span class="op">--&gt;</span> '"Mamá, maté a un hombre"' [<span class="ide">Pattern</span>]</div></div><div class="line"><div class="line-content"><span class="ide">bohemian_rhapsody</span><span class="op">.</span><span class="ide">nim</span>(<span class="num">32</span>, <span class="num">3</span>) <span class="ide">Hint</span>: <span class="ide">ES_AR11</span>(<span class="str">&quot;Put a gun against his head&quot;</span>) <span class="op">--&gt;</span> '"Puse una pistola en su cabeza"' [<span class="ide">Pattern</span>]</div></div><div class="line"><div class="line-content"><span class="ide">bohemian_rhapsody</span><span class="op">.</span><span class="ide">nim</span>(<span class="num">36</span>, <span class="num">3</span>) <span class="ide">Hint</span>: <span class="ide">ES_AR12</span>(<span class="str">&quot;Pulled my trigger, now he</span>\'<span class="str">s dead&quot;</span>) <span class="op">--&gt;</span> '"Jalé el gatillo, ya está muerto"' [<span class="ide">Pattern</span>]</div></div><div class="line"><div class="line-content"><span class="ide">bohemian_rhapsody</span><span class="op">.</span><span class="ide">nim</span>(<span class="num">42</span>, <span class="num">9</span>) <span class="ide">Hint</span>: <span class="ide">ES_AR15</span>(<span class="str">&quot;Mama, ooo, Didn</span>\'<span class="str">t mean to make you cry&quot;</span>) <span class="op">--&gt;</span> '"Mamá, ooo, No quise hacerte llorar"' [<span class="ide">Pattern</span>]</div></div><div class="line"><div class="line-content"><span class="ide">bohemian_rhapsody</span><span class="op">.</span><span class="ide">nim</span>(<span class="num">44</span>, <span class="num">6</span>) <span class="ide">Hint</span>: <span class="ide">ES_AR16</span>(<span class="str">&quot;If I</span>\'<span class="str">m not back again this time tomorrow&quot;</span>) <span class="op">--&gt;</span> '"Si no regreso mañana a esta hora"' [<span class="ide">Pattern</span>]</div></div><div class="line"><div class="line-content"><span class="ide">bohemian_rhapsody</span><span class="op">.</span><span class="ide">nim</span>(<span class="num">45</span>, <span class="num">6</span>) <span class="ide">Hint</span>: <span class="ide">ES_AR17</span>(<span class="str">&quot;Carry on, carry on, as if nothing really matters&quot;</span>) <span class="op">--&gt;</span> '"Continúa, continúa, como si nada realmente importara"' [<span class="ide">Pattern</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">Es</span> <span class="ide">la</span> <span class="ide">vida</span> <span class="ide">real</span><span class="op">?</span></div></div><div class="line"><div class="line-content"><span class="ide">Es</span> <span class="ide">sólo</span> <span class="ide">fantasía</span><span class="op">?</span></div></div><div class="line"><div class="line-content"><span class="ide">Atrapado</span> <span class="ide">en</span> <span class="ide">un</span> <span class="ide">derrumbe</span></div></div><div class="line"><div class="line-content"><span class="ide">Sin</span> <span class="ide">escape</span> <span class="ide">de</span> <span class="ide">la</span> <span class="ide">realidad</span></div></div><div class="line"><div class="line-content"><span class="ide">Abre</span> <span class="ide">tus</span> <span class="ide">ojos</span></div></div><div class="line"><div class="line-content"><span class="ide">Mira</span> <span class="ide">a</span> <span class="ide">los</span> <span class="ide">cielos</span> <span class="ide">y</span> <span class="ide">observa</span></div></div><div class="line"><div class="line-content"><span class="ide">Sólo</span> <span class="ide">soy</span> <span class="ide">un</span> <span class="ide">chico</span> <span class="ide">pobre</span>, <span class="ide">no</span> <span class="ide">necesito</span> <span class="ide">simpatía</span></div></div><div class="line"><div class="line-content"><span class="ide">Porque</span> <span class="ide">fácil</span> <span class="ide">vengo</span>, <span class="ide">fácil</span> <span class="ide">me</span> <span class="ide">voy</span></div></div><div class="line"><div class="line-content"><span class="ide">Un</span> <span class="ide">poco</span> <span class="ide">alto</span>, <span class="ide">un</span> <span class="ide">poco</span> <span class="ide">bajo</span></div></div><div class="line"><div class="line-content"><span class="ide">De</span> <span class="ide">todos</span> <span class="ide">modos</span> <span class="ide">el</span> <span class="ide">viento</span> <span class="ide">sopla</span>, <span class="ide">realmente</span> <span class="ide">no</span> <span class="ide">me</span> <span class="ide">importa</span>, <span class="ide">a</span> <span class="ide">mi</span></div></div><div class="line"><div class="line-content"><span class="ide">Mamá</span>, <span class="ide">maté</span> <span class="ide">a</span> <span class="ide">un</span> <span class="ide">hombre</span></div></div><div class="line"><div class="line-content"><span class="ide">Puse</span> <span class="ide">una</span> <span class="ide">pistola</span> <span class="ide">en</span> <span class="ide">su</span> <span class="ide">cabeza</span></div></div><div class="line"><div class="line-content"><span class="ide">Jalé</span> <span class="ide">el</span> <span class="ide">gatillo</span>, <span class="ide">ya</span> <span class="ide">está</span> <span class="ide">muerto</span></div></div><div class="line"><div class="line-content"><span class="ide">Si</span> <span class="ide">no</span> <span class="ide">regreso</span> <span class="ide">mañana</span> <span class="ide">a</span> <span class="ide">esta</span> <span class="ide">hora</span></div></div><div class="line"><div class="line-content"><span class="ide">Continúa</span>, <span class="ide">continúa</span>, <span class="ide">como</span> <span class="ide">si</span> <span class="ide">nada</span> <span class="ide">realmente</span> <span class="ide">importara</span></div></div>  </code></pre>
-<h3>under the hood</h3>
+<p><strong>NodeJS:</strong></p>
+<pre><code><span class="hljs-keyword">import</span> nimterlingua
+
+nimterlingua()
+echo <span class="hljs-string">"cat"</span>
+echo <span class="hljs-string">"dog"</span>
+echo <span class="hljs-string">":crown:"</span></code></pre>
+<p><strong>Compile:</strong></p>
+<pre><code>nim js -d:nodejs -d:ES_AR -d:iniFile="translations.cfg" yourfile.nim
+</code></pre>
+<p>or</p>
+<pre><code>nim js -d:nodejs -d:PT_BR -d:iniFile="translations.cfg" yourfile.nim
+</code></pre>
+<h1 id="readme-example">Example</h1>
+<pre><code>$ cd example
+$ nim c -r -d:<span class="hljs-type">ES_AR</span> -d:iniFile=<span class="hljs-string">"translations.cfg"</span> bohemian_rhapsody.nim
+
+bohemian_rhapsody.nim(<span class="hljs-number">5</span>, <span class="hljs-number">11</span>) <span class="hljs-type">Hint</span>: <span class="hljs-type">ES_AR0</span>(<span class="hljs-string">"Is this the real life?"</span>) --&gt; '<span class="hljs-string">"Es la vida real?"</span>' [<span class="hljs-type">Pattern</span>]
+bohemian_rhapsody.nim(<span class="hljs-number">6</span>, <span class="hljs-number">11</span>) <span class="hljs-type">Hint</span>: <span class="hljs-type">ES_AR1</span>(<span class="hljs-string">"Is this just fantasy?"</span>) --&gt; '<span class="hljs-string">"Es sólo fantasía?"</span>' [<span class="hljs-type">Pattern</span>]
+bohemian_rhapsody.nim(<span class="hljs-number">7</span>, <span class="hljs-number">11</span>) <span class="hljs-type">Hint</span>: <span class="hljs-type">ES_AR2</span>(<span class="hljs-string">"Caught in a landslide"</span>) --&gt; '<span class="hljs-string">"Atrapado en un derrumbe"</span>' [<span class="hljs-type">Pattern</span>]
+bohemian_rhapsody.nim(<span class="hljs-number">13</span>, <span class="hljs-number">9</span>) <span class="hljs-type">Hint</span>: <span class="hljs-type">ES_AR3</span>(<span class="hljs-string">"No escape from reality"</span>) --&gt; '<span class="hljs-string">"Sin escape de la realidad"</span>' [<span class="hljs-type">Pattern</span>]
+bohemian_rhapsody.nim(<span class="hljs-number">14</span>, <span class="hljs-number">9</span>) <span class="hljs-type">Hint</span>: <span class="hljs-type">ES_AR4</span>(<span class="hljs-string">"Open your eyes"</span>) --&gt; '<span class="hljs-string">"Abre tus ojos"</span>' [<span class="hljs-type">Pattern</span>]
+bohemian_rhapsody.nim(<span class="hljs-number">15</span>, <span class="hljs-number">11</span>) <span class="hljs-type">Hint</span>: <span class="hljs-type">ES_AR5</span>(<span class="hljs-string">"Look up to the skies and see"</span>) --&gt; '<span class="hljs-string">"Mira a los cielos y observa"</span>' [<span class="hljs-type">Pattern</span>]
+bohemian_rhapsody.nim(<span class="hljs-number">21</span>, <span class="hljs-number">7</span>) <span class="hljs-type">Hint</span>: <span class="hljs-type">ES_AR6</span>(<span class="hljs-string">"I\'m just a poor boy, I need no sympathy"</span>) --&gt; '<span class="hljs-string">"Sólo soy un chico pobre, no necesito simpatía"</span>' [<span class="hljs-type">Pattern</span>]
+bohemian_rhapsody.nim(<span class="hljs-number">22</span>, <span class="hljs-number">7</span>) <span class="hljs-type">Hint</span>: <span class="hljs-type">ES_AR7</span>(<span class="hljs-string">"Because I\'m easy come, easy go"</span>) --&gt; '<span class="hljs-string">"Porque fácil vengo, fácil me voy"</span>' [<span class="hljs-type">Pattern</span>]
+bohemian_rhapsody.nim(<span class="hljs-number">23</span>, <span class="hljs-number">7</span>) <span class="hljs-type">Hint</span>: <span class="hljs-type">ES_AR8</span>(<span class="hljs-string">"A little high, little low"</span>) --&gt; '<span class="hljs-string">"Un poco alto, un poco bajo"</span>' [<span class="hljs-type">Pattern</span>]
+bohemian_rhapsody.nim(<span class="hljs-number">28</span>, <span class="hljs-number">6</span>) <span class="hljs-type">Hint</span>: <span class="hljs-type">ES_AR9</span>(<span class="hljs-string">"Anyway the wind blows, doesn\'t really matter to me, to me"</span>) --&gt; '<span class="hljs-string">"De todos modos el viento sopla, realmente no me importa, a mi"</span>' [<span class="hljs-type">Pattern</span>]
+bohemian_rhapsody.nim(<span class="hljs-number">29</span>, <span class="hljs-number">11</span>) <span class="hljs-type">Hint</span>: <span class="hljs-type">ES_AR10</span>(<span class="hljs-string">"Mama, just killed a man"</span>) --&gt; '<span class="hljs-string">"Mamá, maté a un hombre"</span>' [<span class="hljs-type">Pattern</span>]
+bohemian_rhapsody.nim(<span class="hljs-number">32</span>, <span class="hljs-number">3</span>) <span class="hljs-type">Hint</span>: <span class="hljs-type">ES_AR11</span>(<span class="hljs-string">"Put a gun against his head"</span>) --&gt; '<span class="hljs-string">"Puse una pistola en su cabeza"</span>' [<span class="hljs-type">Pattern</span>]
+bohemian_rhapsody.nim(<span class="hljs-number">36</span>, <span class="hljs-number">3</span>) <span class="hljs-type">Hint</span>: <span class="hljs-type">ES_AR12</span>(<span class="hljs-string">"Pulled my trigger, now he\'s dead"</span>) --&gt; '<span class="hljs-string">"Jalé el gatillo, ya está muerto"</span>' [<span class="hljs-type">Pattern</span>]
+bohemian_rhapsody.nim(<span class="hljs-number">42</span>, <span class="hljs-number">9</span>) <span class="hljs-type">Hint</span>: <span class="hljs-type">ES_AR15</span>(<span class="hljs-string">"Mama, ooo, Didn\'t mean to make you cry"</span>) --&gt; '<span class="hljs-string">"Mamá, ooo, No quise hacerte llorar"</span>' [<span class="hljs-type">Pattern</span>]
+bohemian_rhapsody.nim(<span class="hljs-number">44</span>, <span class="hljs-number">6</span>) <span class="hljs-type">Hint</span>: <span class="hljs-type">ES_AR16</span>(<span class="hljs-string">"If I\'m not back again this time tomorrow"</span>) --&gt; '<span class="hljs-string">"Si no regreso mañana a esta hora"</span>' [<span class="hljs-type">Pattern</span>]
+bohemian_rhapsody.nim(<span class="hljs-number">45</span>, <span class="hljs-number">6</span>) <span class="hljs-type">Hint</span>: <span class="hljs-type">ES_AR17</span>(<span class="hljs-string">"Carry on, carry on, as if nothing really matters"</span>) --&gt; '<span class="hljs-string">"Continúa, continúa, como si nada realmente importara"</span>' [<span class="hljs-type">Pattern</span>]
+
+
+<span class="hljs-type">Es</span> la vida real?
+<span class="hljs-type">Es</span> sólo fantasía?
+<span class="hljs-type">Atrapado</span> en un derrumbe
+<span class="hljs-type">Sin</span> escape de la realidad
+<span class="hljs-type">Abre</span> tus ojos
+<span class="hljs-type">Mira</span> a los cielos y observa
+Sólo soy un chico pobre, no necesito simpatía
+<span class="hljs-type">Porque</span> fácil vengo, fácil me voy
+<span class="hljs-type">Un</span> poco alto, un poco bajo
+<span class="hljs-type">De</span> todos modos el viento sopla, realmente no me importa, a mi
+<span class="hljs-type">Mam</span>á, maté a un hombre
+<span class="hljs-type">Puse</span> una pistola en su cabeza
+<span class="hljs-type">Jal</span>é el gatillo, ya está muerto
+<span class="hljs-type">Si</span> no regreso mañana a esta hora
+<span class="hljs-type">Contin</span>úa, continúa, como si nada realmente importara
+
+</code></pre>
+<h3 id="readme-under-the-hood">under the hood</h3>
 <details>
-  <summary>How does it works internally?.</summary>
-<pre>  <code class="language-nim"># expandMacros:
+  <summary>How does it works internally?.</summary><pre><code><span class="hljs-comment"># expandMacros:</span>
 
-when defined(ES_AR):
-  template ES_AR0{(&quot;cat&quot;){texts}}(texts: string{lit, noalias}): string =
-    ## Compile with -d:ES_AR to auto translate at compile time to ES_AR Lang ISO code.
-    when texts == &quot;cat&quot;: &quot;gato&quot; else: &quot;cat&quot;
+<span class="hljs-keyword">when</span> defined(<span class="hljs-type">ES_AR</span>):
+  <span class="hljs-keyword">template</span> <span class="hljs-type">ES_AR0</span>{(<span class="hljs-string">"cat"</span>){texts}}(texts: <span class="hljs-type">string</span>{lit, noalias}): <span class="hljs-type">string</span> =
+    <span class="hljs-comment">## Compile with -d:ES_AR to auto translate at compile time to ES_AR Lang ISO code.</span>
+    <span class="hljs-keyword">when</span> texts == <span class="hljs-string">"cat"</span>: <span class="hljs-string">"gato"</span> <span class="hljs-keyword">else</span>: <span class="hljs-string">"cat"</span>
 
-when defined(PT_BR):
-  template PT_BR1{(&quot;cat&quot;){texts}}(texts: string{lit, noalias}): string =
-    ## Compile with -d:PT_BR to auto translate at compile time to PT_BR Lang ISO code.
-    when texts == &quot;cat&quot;: &quot;minino&quot; else: &quot;cat&quot;
+<span class="hljs-keyword">when</span> defined(<span class="hljs-type">PT_BR</span>):
+  <span class="hljs-keyword">template</span> <span class="hljs-type">PT_BR1</span>{(<span class="hljs-string">"cat"</span>){texts}}(texts: <span class="hljs-type">string</span>{lit, noalias}): <span class="hljs-type">string</span> =
+    <span class="hljs-comment">## Compile with -d:PT_BR to auto translate at compile time to PT_BR Lang ISO code.</span>
+    <span class="hljs-keyword">when</span> texts == <span class="hljs-string">"cat"</span>: <span class="hljs-string">"minino"</span> <span class="hljs-keyword">else</span>: <span class="hljs-string">"cat"</span>
 
 </code></pre>
-</details>
-<h1>Nimterlingua Vs GetText</h1>
+</details><h1 id="readme-nimterlingua-vs-gettext">Nimterlingua Vs GetText</h1>
 <table>
 <thead>
 <tr>
@@ -169,8 +318,7 @@ when defined(PT_BR):
 <th>GetText</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>No <code>*.po</code> files</td>
 <td>You need to write   <code>*.po</code> files</td>
 </tr>
@@ -199,8 +347,8 @@ when defined(PT_BR):
 <td>Requires refactor adding gettext functions</td>
 </tr>
 <tr>
-<td>  <code>&quot;cat&quot;</code></td>
-<td><code>gettext(&quot;cat&quot;)</code> or <code>_(&quot;cat&quot;)</code></td>
+<td><code>"cat"</code></td>
+<td><code>gettext("cat")</code> or <code>_("cat")</code></td>
 </tr>
 <tr>
 <td>No GetText dependency</td>
@@ -208,7 +356,7 @@ when defined(PT_BR):
 </tr>
 <tr>
 <td>0 cost at runtime performance</td>
-<td>  <a href="https://stackoverflow.com/questions/18268608/performance-overhead-of-the-gettext-internationalization-system-in-c-c">Slows runtime performance (even on C)</a></td>
+<td><a href="https://stackoverflow.com/questions/18268608/performance-overhead-of-the-gettext-internationalization-system-in-c-c">Slows runtime performance (even on C)</a></td>
 </tr>
 <tr>
 <td><code>*.INI</code> is easy to delegate to people</td>
@@ -217,47 +365,46 @@ when defined(PT_BR):
 <tr>
 <td>Chill Lazy Dev</td>
 <td>Time consuming beyond translation itself</td>
-</tr></tbody></table>
-<p>  <strong>GetText</strong></p>
-<pre>  <code class="language-pot">#. TRANSLATORS: Thank you for contributing to this project.
+</tr>
+</tbody></table>
+<p><strong>GetText</strong></p>
+<pre><code>#. TRANSLATORS: Thank you for contributing to this project.
 #: src/name.c:36
-msgid &quot;cat&quot;
-msgstr &quot;gato&quot;
+msgid "cat"
+msgstr "gato"
 
 </code></pre>
-<p>  <strong>Nimterlingua</strong></p>
-<pre>  <code class="language-ini">[cat]
-ES_AR = gato
-</code></pre>
-<h1>Beyond Translation</h1>
+<p><strong>Nimterlingua</strong></p>
+<pre><code><span class="hljs-section">[cat]</span>
+<span class="hljs-attr">ES_AR</span> = gato</code></pre>
+<h1 id="readme-beyond-translation">Beyond Translation</h1>
 <p>Its designed for translation, but it does not force anything on you,
 you can be creative and explore other possible uses.</p>
 <p>It replaces in-place any arbitrary <code>string</code> with any arbitrary <code>string</code> you want at compile time with 0 cost at runtime without touching the code.</p>
-<p>  <em>Let us know if you built something cool with it!.</em></p>
-<h1>FAQ</h1>
+<p><em>Let us know if you built something cool with it!.</em></p>
+<h1 id="readme-faq">FAQ</h1>
 <ul>
 <li>Its not possible to have different languages in 1 Nim program?.</li>
 </ul>
 <p>Use a period (dot), exclamation, space, emoji or something, the string will not match anymore.</p>
-<pre>  <code class="language-ini">[cat]
-ES_AR = gato
-</code></pre>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">if</span> <span class="ide">useSpanish</span>: <span class="str">&quot;cat&quot;</span> <span class="kwd">else</span>: <span class="str">&quot;cat.&quot;</span></div></div>  </code></pre>
-<p><code>&quot;cat&quot;</code> get translated to Spanish, <code>&quot;cat.&quot;</code> remains English, because of period.</p>
+<pre><code><span class="hljs-section">[cat]</span>
+<span class="hljs-attr">ES_AR</span> = gato</code></pre>
+<pre><code><span class="hljs-keyword">if</span> useSpanish: <span class="hljs-string">"cat"</span> <span class="hljs-keyword">else</span>: <span class="hljs-string">"cat."</span></code></pre>
+<p><code>"cat"</code> get translated to Spanish, <code>"cat."</code> remains English, because of period.</p>
 <p>You choose languages with <code>if</code> or <code>case</code> or similar on your code.</p>
 <p>Or use NimScript or NodeJS to get a JSON or CSV or similar format and get the data from there.</p>
 <ul>
 <li>I get <code>nimterlingua.nim(17, 29) Error: cannot open file: translations.cfg</code> ?</li>
 </ul>
-<p>compile with <code>-d:iniFile=&quot;path to your translations.cfg&quot;</code></p>
+<p>compile with <code>-d:iniFile="path to your translations.cfg"</code></p>
 <ul>
 <li>Is there a Minimal Basic example?.</li>
 </ul>
-<p>https://github.com/juancarlospaco/nim-nimterlingua/blob/master/example/minimal.nims</p>
+<p><a href="https://github.com/juancarlospaco/nim-nimterlingua/blob/master/example/minimal.nims">https://github.com/juancarlospaco/nim-nimterlingua/blob/master/example/minimal.nims</a></p>
 <ul>
 <li>How do you use this with Python or NodeJS or JavaScript?.</li>
 </ul>
-<p>https://github.com/juancarlospaco/nim-nimterlingua/blob/master/example/minimal.nims</p>
+<p><a href="https://github.com/juancarlospaco/nim-nimterlingua/blob/master/example/minimal.nims">https://github.com/juancarlospaco/nim-nimterlingua/blob/master/example/minimal.nims</a></p>
 <ul>
 <li>This works with NodeJS and JavaScript?.</li>
 </ul>
@@ -265,103 +412,40 @@ ES_AR = gato
 <ul>
 <li>My Translated text contains <code>=</code> will make it fail?.</li>
 </ul>
-<p>Use <code>splitter=&quot;:&quot;</code>, then use it as splitter separator.</p>
-<pre>  <code class="language-ini">[cat]
-ES_AR : gato
-</code></pre>
+<p>Use <code>splitter=":"</code>, then use it as splitter separator.</p>
+<pre><code><span class="hljs-section">[cat]</span>
+ES_AR : gato</code></pre>
 <ul>
 <li>How to make an INI for a lot of languages?.</li>
 </ul>
-<pre>  <code class="language-ini">[cat]
-ES_AR = gato
-PT_BR = minino
-RU    = kot
-FR    = chat
-# A lot of languages here...
-</code></pre>
+<pre><code><span class="hljs-section">[cat]</span>
+<span class="hljs-attr">ES_AR</span> = gato
+<span class="hljs-attr">PT_BR</span> = mini<span class="hljs-literal">no</span>
+<span class="hljs-attr">RU</span>    = kot
+<span class="hljs-attr">FR</span>    = chat
+<span class="hljs-comment"># A lot of languages here...</span></code></pre>
 <ul>
 <li>This is not the same as Search&amp;Replace of any Editor?.</li>
 </ul>
 <p>No.
 Because it actually fully understands the code,
 typical Search&amp;Replace of Editor can break comments, names, variables, etc.</p>
-<h1>Stars</h1>
-<p>  <img src="https://starchart.cc/juancarlospaco/nim-nimterlingua.svg" style="max-width: 100%;" alt="" /></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<h1 id="readme-stars">Stars</h1>
+<p><img src="https://starchart.cc/juancarlospaco/nim-nimterlingua.svg" alt="" loading="lazy" /></p>
 
-                
-                    <p> <a href="https://github.com/juancarlospaco/nim-internimgua">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

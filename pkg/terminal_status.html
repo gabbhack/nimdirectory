@@ -1,0 +1,834 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>terminal_status · Nim Package Directory</title>
+  <meta name="description" content="Pure-Nim terminal spinners, single and multi-progress bars, and task step-trackers.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/terminal_status.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="terminal_status · Nim Package Directory">
+  <meta property="og:description" content="Pure-Nim terminal spinners, single and multi-progress bars, and task step-trackers.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/terminal_status.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/terminal_status.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="terminal_status · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="terminal_status · Nim Package Directory">
+  <meta name="twitter:description" content="Pure-Nim terminal spinners, single and multi-progress bars, and task step-trackers.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/terminal_status.jpg">
+  <meta name="twitter:image:alt" content="terminal_status · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  
+  <script src="/js/app.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:terminal_status"
+           data-pagefind-sort="catalog:2685" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">terminal_status</h1>
+      <span class="version">0.1.2</span>
+      
+      
+    </div>
+    <p>Pure-Nim terminal spinners, single and multi-progress bars, and task step-trackers.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=terminal">terminal</a>
+      
+        <a class="tag" href="/?tag=tui">tui</a>
+      
+        <a class="tag" href="/?tag=cli">cli</a>
+      
+        <a class="tag" href="/?tag=terminaldeck">terminaldeck</a>
+      
+        <a class="tag" href="/?tag=status">status</a>
+      
+        <a class="tag" href="/?tag=spinner">spinner</a>
+      
+        <a class="tag" href="/?tag=progress">progress</a>
+      
+        <a class="tag" href="/?tag=tasks">tasks</a>
+      
+        <a class="tag" href="/?tag=ansi">ansi</a>
+      
+        <a class="tag" href="/?tag=unicode">unicode</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
+            
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use terminal_status">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install terminal_status">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/titanomachy/terminal-status">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>titanomachy</dd>
+          <dt>Owner</dt> <dd>titanomachy</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-10-24</dd>
+          <dt>Stars</dt> <dd>0</dd>
+          
+          <dt>Forks</dt> <dd>0</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/titanomachy/terminal-status/releases/tag/v0.1.2">v0.1.2</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/terminal_status.nimble">terminal_status.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (3)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
+            
+              <li><a href="/pkg/terminal_screen.html">terminal_screen &gt;= 0.1.1</a></li>
+            
+              <li><a href="/pkg/terminal_style.html">terminal_style &gt;= 0.1.1</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/terminal_deck.html">terminal_deck</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>3</span></a>
+        
+        <a href="https://github.com/titanomachy/terminal-status/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/titanomachy/terminal-status/stargazers">0</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/titanomachy/terminal-status/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/titanomachy/terminal-status/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/titanomachy/terminal-status/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2026-08-26. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+  <p>No historical observations available yet.</p>
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/titanomachy/terminal-status/releases/tag/v0.1.2">v0.1.2</a><time datetime="2026-10-11">2026-10-11</time></td>
+          <td>2026-10-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/titanomachy/terminal-status/releases/tag/v0.1.1">v0.1.1</a><time datetime="2026-09-04">2026-09-04</time></td>
+          <td>2026-09-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/titanomachy/terminal-status/releases/tag/v0.1.0">v0.1.0</a><time datetime="2026-09-04">2026-09-04</time></td>
+          <td>2026-09-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/titanomachy/terminal-status/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-terminalstatus">TerminalStatus</h1>
+<p><a href="https://github.com/titanomachy/terminal-status/actions/workflows/ci.yml"><img src="https://github.com/titanomachy/terminal-status/actions/workflows/ci.yml/badge.svg" alt="CI" loading="lazy" /></a></p>
+<p><a href="https://titanomachy.github.io/terminal-status/">Documentation</a></p>
+<p><code>terminal_status</code> is a pure-Nim library under active development for terminal
+spinners, single and multi-progress bars, and ordered task step-trackers. Its
+component renderers are deterministic, terminal-cell aware, and ANSI-safe;
+the explicit live layer can redraw an ANSI terminal or coalesce redirected
+output without starting a thread or owning terminal input state.</p>
+<h2 id="readme-platform-support">Platform support</h2>
+<p>TerminalStatus targets Linux, macOS, and Windows. GitHub Actions runs the full
+test suite on all three operating systems with Nim 2.0.0, Nim 2.2.x, and the
+latest stable compiler. Live ANSI behavior depends on the capabilities of the
+borrowed terminal; redirected files and pipes use deterministic plain output.</p>
+<h2 id="readme-requirements">Requirements</h2>
+<ul>
+<li>Nim 2.0.0 or newer</li>
+<li><a href="https://github.com/titanomachy/terminal-style"><code>terminal_style</code></a> 0.1.1 or newer</li>
+<li><a href="https://github.com/titanomachy/terminal-screen"><code>terminal_screen</code></a> 0.1.1 or newer</li>
+<li>No runtime dependencies beyond <code>terminal_style</code> and <code>terminal_screen</code></li>
+</ul>
+<h2 id="readme-terminaldeck">TerminalDeck</h2>
+<p>TerminalStatus is the status and progress component library in <a href="https://github.com/titanomachy/terminal-deck">TerminalDeck</a>:</p>
+<p><img src="https://raw.githubusercontent.com/titanomachy/terminal-status/HEAD/docs/diagrams/terminal-deck.svg" alt="TerminalDeck ecosystem: Foundations, Output components, and Interaction." loading="lazy" /></p>
+<h2 id="readme-table-of-contents">Table of contents</h2>
+<ul>
+<li><a href="#readme-terminalstatus">TerminalStatus</a><ul>
+<li><a href="#readme-platform-support">Platform support</a></li>
+<li><a href="#readme-requirements">Requirements</a></li>
+<li><a href="#readme-terminaldeck">TerminalDeck</a></li>
+<li><a href="#readme-table-of-contents">Table of contents</a></li>
+<li><a href="#readme-installation">Installation</a></li>
+<li><a href="#readme-quick-start">Quick start</a></li>
+<li><a href="#readme-api-overview">API overview</a></li>
+<li><a href="#readme-themes-and-character-presets">Themes and character presets</a></li>
+<li><a href="#readme-spinner">Spinner</a></li>
+<li><a href="#readme-progress">Progress</a></li>
+<li><a href="#readme-multi-progress">Multi-progress</a></li>
+<li><a href="#readme-steps">Steps</a></li>
+<li><a href="#readme-shared-contracts">Shared contracts</a></li>
+<li><a href="#readme-live-output-strategies">Live output strategies</a></li>
+<li><a href="#readme-focused-modules">Focused modules</a></li>
+<li><a href="#readme-suite-interoperability">Suite interoperability</a></li>
+<li><a href="#readme-examples">Examples</a></li>
+<li><a href="#readme-development-and-documentation">Development and documentation</a></li>
+<li><a href="#readme-attribution-and-license">Attribution and license</a></li>
+</ul>
+</li>
+</ul>
+<h2 id="readme-installation">Installation</h2>
+<p>Install the current package and its dependencies with Nimble:</p>
+<pre><code>nimble install terminal_status</code></pre>
+<p>Or install directly from GitHub:</p>
+<pre><code>nimble install https://github.com/titanomachy/terminal-style
+nimble install https://github.com/titanomachy/terminal-screen
+nimble install https://github.com/titanomachy/terminal-status</code></pre>
+<p>You can also add TerminalStatus to your application's Nimble file:</p>
+<pre><code>requires <span class="hljs-string">"terminal_status &gt;= 0.1.0"</span></code></pre>
+<p>Nimble resolves TerminalStyle and TerminalScreen transitively. TerminalLayout,
+TerminalTable, TerminalGraph, TerminalPrompt, and TerminalWidgets are not
+runtime dependencies; they may consume rendered status strings at the ordinary
+string boundary.</p>
+<p>Then import the complete public API:</p>
+<pre><code><span class="hljs-keyword">import</span> terminal_status</code></pre>
+<h2 id="readme-quick-start">Quick start</h2>
+<p><img src="https://raw.githubusercontent.com/titanomachy/terminal-status/HEAD/docs/images/renderers.gif" alt="TerminalStatus pure component renderers" loading="lazy" /></p>
+<p><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/docs/recordings/renderers.cast">Download the source asciicast</a> or run the
+finite <a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/renderers.nim"><code>examples/renderers.nim</code></a> dashboard locally.</p>
+<pre><code>nim r <span class="hljs-attr">--path</span>:src examples/renderers.nim <span class="hljs-attr">--once</span></code></pre>
+<p>All components expose the same side-effect-free <code>render</code> shape. Pass one
+monotonic timestamp so every animation and metric in a multi-row frame agrees:</p>
+<pre><code><span class="hljs-keyword">import</span> std/[monotimes, times]
+<span class="hljs-keyword">import</span> terminal_status
+
+<span class="hljs-keyword">let</span> started = getMonoTime()
+<span class="hljs-keyword">var</span> download = initProgressBar(<span class="hljs-string">"Download"</span>, <span class="hljs-number">100</span>, <span class="hljs-string">"MB"</span>, started)
+download.advance(<span class="hljs-number">50</span>, started + initDuration(seconds = <span class="hljs-number">2</span>))
+
+<span class="hljs-keyword">var</span> options = defaultRenderOptions()
+options.characters = statusAscii
+options.useColor = <span class="hljs-literal">false</span>
+options.barWidth = <span class="hljs-number">10</span>
+
+doAssert download.render(
+  options,
+  started + initDuration(seconds = <span class="hljs-number">2</span>)
+) == <span class="hljs-string">"&gt; Download [#####-----]  50% 50/100 MB 25.0 MB/s ETA 2s"</span></code></pre>
+<p><code>render</code> is overloaded for <code>Spinner</code>, <code>ProgressBar</code>, <code>MultiProgress</code>, and
+<code>StepTracker</code>. A positive <code>width</code> is a maximum measured in terminal cells;
+rows are never padded, wide or combined graphemes are not split, and narrow
+progress rows shed elapsed, rate, ETA, and count metadata before shrinking the
+bar or label. Multi-row output has no trailing newline.</p>
+<p>Caller text is normalized to one safe row. SGR styles and OSC-8 hyperlinks are
+preserved and closed when color is enabled; terminal movement, erasure, title,
+clipboard, keyboard-setting/query CSI commands (even those ending in <code>m</code>),
+and other executable controls are removed. <code>useColor = false</code>
+removes both theme and caller ANSI. See the <a href="https://github.com/titanomachy/terminal-status/blob/HEAD/docs/rendering.md">pure rendering guide</a>
+for metric formats, responsive reduction, and safety details.</p>
+<h2 id="readme-api-overview">API overview</h2>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Main API</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="#readme-themes-and-character-presets">Themes and character presets</a></td>
+<td><code>StatusTheme</code>, <code>StatusCharacters</code>, <code>RenderOptions</code></td>
+<td>Explicit color, marker, character, width, and metadata choices</td>
+</tr>
+<tr>
+<td><a href="#readme-spinner">Spinner</a></td>
+<td><code>Spinner</code>, <code>SpinnerStyle</code>, <code>initSpinner</code>, <code>render</code></td>
+<td>Time-derived activity frames and terminal outcomes</td>
+</tr>
+<tr>
+<td><a href="#readme-progress">Progress</a></td>
+<td><code>ProgressBar</code>, <code>initProgressBar</code>, <code>initIndeterminateProgressBar</code></td>
+<td>Validated determinate metrics and indeterminate pulse rendering</td>
+</tr>
+<tr>
+<td><a href="#readme-multi-progress">Multi-progress</a></td>
+<td><code>MultiProgress</code>, <code>TaskId</code></td>
+<td>Insertion-ordered tasks with stable, non-reused IDs</td>
+</tr>
+<tr>
+<td><a href="#readme-steps">Steps</a></td>
+<td><code>StepTracker</code>, <code>StepSnapshot</code></td>
+<td>Ordered workflows with success, failure, and cancellation</td>
+</tr>
+<tr>
+<td><a href="#readme-shared-contracts">Shared contracts</a></td>
+<td><code>StatusState</code>, errors, snapshots, validation helpers</td>
+<td>Common lifecycle, identity, ownership, and timing rules</td>
+</tr>
+<tr>
+<td><a href="#readme-live-output-strategies">Live output strategies</a></td>
+<td><code>LiveDisplay</code>, <code>withLiveDisplay</code></td>
+<td>Explicit ANSI redraws or coalesced redirected output</td>
+</tr>
+</tbody></table>
+<p>Most applications can import <code>terminal_status</code>. Use a
+<a href="#readme-focused-modules">focused module</a> when you want a narrower compile-time or
+dependency boundary.</p>
+<h2 id="readme-themes-and-character-presets">Themes and character presets</h2>
+<p>Presentation is local and explicit: <code>StatusTheme</code> holds semantic
+<code>TerminalStyle</code> values, <code>StatusCharacters</code> selects Unicode or ASCII glyphs,
+and <code>RenderOptions.useColor</code> determines whether styling is retained. No global
+theme is installed and no terminal is queried when defaults are constructed.</p>
+<p><img src="https://raw.githubusercontent.com/titanomachy/terminal-status/HEAD/docs/images/themes.gif" alt="TerminalStatus semantic themes and custom spinner presets" loading="lazy" /></p>
+<p><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/docs/recordings/themes.cast">Download the source asciicast</a> or run the finite
+<a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/customization.nim"><code>examples/customization.nim</code></a> demo locally.</p>
+<pre><code><span class="hljs-keyword">import</span> terminal_style
+<span class="hljs-keyword">import</span> terminal_status
+
+<span class="hljs-keyword">var</span> options = defaultRenderOptions()
+options.characters = statusAscii
+options.useColor = <span class="hljs-literal">false</span>
+options.theme.successStyle = initTerminalStyle(
+  foreground = colorMagenta,
+  attributes = {taBold}
+)
+
+doAssert asciiStatusMarkers().succeeded == <span class="hljs-string">"+"</span>
+doAssert unicodeStatusMarkers().succeeded == <span class="hljs-string">"✓"</span></code></pre>
+<p>The default semantic colors are cyan for running work, green for success and
+completed bars, red for failures, yellow for cancellation, and dim bright
+black for pending or secondary content. The disabled TerminalStyle path strips
+both theme styling and caller-provided ANSI, so every renderer guarantees plain
+output for <code>useColor = false</code>.</p>
+<p>See the <a href="https://github.com/titanomachy/terminal-status/blob/HEAD/docs/themes.md">themes and marker guide</a> and finite
+<a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/customization.nim"><code>customization.nim</code></a> example for the full marker
+table, a custom theme and spinner preset, and <code>--ascii</code>/<code>--no-color</code> previews.</p>
+<h2 id="readme-spinner">Spinner</h2>
+<p><img src="https://raw.githubusercontent.com/titanomachy/terminal-status/HEAD/docs/images/spinner.gif" alt="TerminalStatus spinner example" loading="lazy" /></p>
+<p><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/docs/recordings/spinner.cast">Download the source asciicast</a> or run the finite
+<a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/spinner.nim"><code>spinner.nim</code></a> animation locally.</p>
+<p>Import the façade, choose a built-in preset, and sample frames whenever your
+application refreshes its display:</p>
+<pre><code><span class="hljs-keyword">import</span> std/[monotimes, strutils, times]
+<span class="hljs-keyword">import</span> terminal_status
+
+<span class="hljs-keyword">let</span> started = getMonoTime()
+<span class="hljs-keyword">var</span> spinner = initSpinner(<span class="hljs-string">"Indexing files"</span>, arcSpinner(), started)
+
+<span class="hljs-comment"># Rendering and frame selection are pure; no background timer is started.</span>
+<span class="hljs-keyword">let</span> later = started + initDuration(milliseconds = <span class="hljs-number">200</span>)
+doAssert spinner.frame(now = later) == <span class="hljs-string">"◝"</span>
+doAssert spinner.render(now = later).endsWith(<span class="hljs-string">" Indexing files"</span>)
+
+spinner.setLabel(<span class="hljs-string">"Index complete"</span>)
+spinner.succeed(later)
+doAssert spinner.state == statusSucceeded
+doAssert spinner.elapsed(later).inMilliseconds == <span class="hljs-number">200</span></code></pre>
+<p><code>dotsSpinner</code>, <code>lineSpinner</code>, <code>arcSpinner</code>, and <code>pulseSpinner</code> include both
+Unicode frames and printable-ASCII fallbacks. Pass <code>asciiOnly = true</code> to
+<code>frame</code> for the fallback. <code>initSpinnerStyle</code> validates custom frame widths,
+controls, fallback counts, and positive intervals.</p>
+<p>Animation is derived from monotonic elapsed time; callers explicitly sample
+and refresh it. Terminal transitions freeze elapsed time and frame selection.
+Repeating the same success, failure, or cancellation is harmless, while
+switching terminal outcomes raises <code>StatusStateError</code>. See the
+<a href="https://github.com/titanomachy/terminal-status/blob/HEAD/docs/spinners.md">Spinner model guide</a> for presets, customization, ownership,
+and transition behavior.</p>
+<h2 id="readme-progress">Progress</h2>
+<p><img src="https://raw.githubusercontent.com/titanomachy/terminal-status/HEAD/docs/images/progress.gif" alt="TerminalStatus determinate progress example" loading="lazy" /></p>
+<p><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/docs/recordings/progress.cast">Download the source asciicast</a> or run the
+animated <a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/progress_bar.nim"><code>progress_bar.nim</code></a> example locally with
+<code>nim r --path:src examples/progress_bar.nim --demo</code>.</p>
+<p>Determinate progress checks every numeric update before mutation and
+automatically succeeds when it reaches the exact total:</p>
+<pre><code><span class="hljs-keyword">import</span> std/[monotimes, options, times]
+<span class="hljs-keyword">import</span> terminal_status
+
+<span class="hljs-keyword">let</span> started = getMonoTime()
+<span class="hljs-keyword">var</span> download = initProgressBar(<span class="hljs-string">"Download"</span>, <span class="hljs-number">10</span>, <span class="hljs-string">"files"</span>, started)
+
+download.advance(<span class="hljs-number">4</span>, started + initDuration(seconds = <span class="hljs-number">2</span>))
+doAssert download.fraction.get == <span class="hljs-number">0</span>.<span class="hljs-number">4</span>
+doAssert download.ratePerSecond(
+  started + initDuration(seconds = <span class="hljs-number">2</span>)).get == <span class="hljs-number">2</span>.<span class="hljs-number">0</span>
+doAssert download.eta(
+  started + initDuration(seconds = <span class="hljs-number">2</span>)).get.inSeconds == <span class="hljs-number">3</span>
+
+download.complete(started + initDuration(seconds = <span class="hljs-number">5</span>))
+echo download.render(now = started + initDuration(seconds = <span class="hljs-number">5</span>))</code></pre>
+<p>Rates are lifetime averages based on monotonic elapsed time. ETA is available
+only for running determinate work with a positive rate and is rounded to the
+nearest millisecond. Terminal elapsed time and rate freeze at the first finish
+timestamp, and terminal ETA is absent.</p>
+<p><code>initIndeterminateProgressBar</code> represents work without a total. Its renderer
+derives pulse motion from the stored start timestamp, so it needs no
+per-frame model mutation. See the <a href="https://github.com/titanomachy/terminal-status/blob/HEAD/docs/progress.md">Progress models guide</a> and
+the finite <a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/progress_bar.nim"><code>progress_bar.nim</code></a> and
+<a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/indeterminate_bar.nim"><code>indeterminate_bar.nim</code></a> examples.</p>
+<h2 id="readme-multi-progress">Multi-progress</h2>
+<p><img src="https://raw.githubusercontent.com/titanomachy/terminal-status/HEAD/docs/images/multi-progress.gif" alt="TerminalStatus multi-progress example" loading="lazy" /></p>
+<p><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/docs/recordings/multi-progress.cast">Download the source asciicast</a> or run the
+animated <a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/multi_progress.nim"><code>multi_progress.nim</code></a> example locally
+with <code>nim r --path:src examples/multi_progress.nim --demo</code>.</p>
+<p><code>MultiProgress</code> keeps insertion order and assigns IDs that are never reused:</p>
+<pre><code><span class="hljs-keyword">var</span> work = initMultiProgress()
+<span class="hljs-keyword">let</span>
+  compileId = work.addTask(<span class="hljs-string">"Compile"</span>, <span class="hljs-number">12</span>, <span class="hljs-string">"modules"</span>)
+  uploadId = work.addIndeterminateTask(<span class="hljs-string">"Upload"</span>)
+
+work.advance(compileId, <span class="hljs-number">3</span>)
+work.complete(uploadId)
+doAssert work.taskIds == @[compileId, uploadId]
+echo work.render()</code></pre>
+<p>All mutations by ID reject unknown tasks without changing the collection.
+Snapshot queries return detached values and fresh sequence storage. The finite
+<a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/multi_progress.nim"><code>multi_progress.nim</code></a> example demonstrates task
+mutation, removal, and non-reused IDs.</p>
+<h2 id="readme-steps">Steps</h2>
+<p><img src="https://raw.githubusercontent.com/titanomachy/terminal-status/HEAD/docs/images/steps.gif" alt="TerminalStatus step tracker example" loading="lazy" /></p>
+<p><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/docs/recordings/steps.cast">Download the source asciicast</a> or run the animated
+<a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/step_tracker.nim"><code>step_tracker.nim</code></a> example locally with
+<code>nim r --path:src examples/step_tracker.nim --demo</code>.</p>
+<pre><code><span class="hljs-keyword">var</span> release = initStepTracker([<span class="hljs-string">"Build"</span>, <span class="hljs-string">"Test"</span>, <span class="hljs-string">"Publish"</span>], <span class="hljs-string">"Release"</span>)
+release.start()
+release.setCurrentDetail(<span class="hljs-string">"release mode"</span>)
+release.advance()
+echo release.render()</code></pre>
+<p>Advancing succeeds the current step and starts the next; advancing the last
+step succeeds the tracker. Failure affects the current step while leaving later
+steps pending. Cancellation preserves earlier successful steps. See the
+<a href="https://github.com/titanomachy/terminal-status/blob/HEAD/docs/steps.md">Step tracker guide</a> and finite
+<a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/step_tracker.nim"><code>step_tracker.nim</code></a> example.</p>
+<h2 id="readme-shared-contracts">Shared contracts</h2>
+<p><img src="https://raw.githubusercontent.com/titanomachy/terminal-status/HEAD/docs/images/shared-contracts.gif" alt="TerminalStatus shared contracts example" loading="lazy" /></p>
+<p><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/docs/recordings/shared-contracts.cast">Download the source asciicast</a> or run
+the paced <a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/shared_types.nim"><code>shared_types.nim</code></a> example locally with
+<code>nim r --path:src examples/shared_types.nim --demo</code>.</p>
+<p>Import <code>terminal_status/types</code> directly or use the <code>terminal_status</code> façade for
+the shared API:</p>
+<pre><code><span class="hljs-keyword">import</span> terminal_status
+
+<span class="hljs-keyword">let</span> taskId = <span class="hljs-type">TaskId</span>(<span class="hljs-number">42</span>)
+doAssert $taskId == <span class="hljs-string">"42"</span>
+doAssert statusSucceeded.isTerminal</code></pre>
+<p>The shared module includes lifecycle and progress states, catchable model
+errors, task IDs, detached progress/step snapshots, meaningful-text and numeric
+validation, finite terminal transitions, and clamped monotonic-duration
+helpers. See <a href="https://github.com/titanomachy/terminal-status/blob/HEAD/docs/shared-contracts.md">Shared contracts</a> for behavior and
+ownership details. The finite <a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/shared_types.nim"><code>shared_types.nim</code></a>
+and <a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/validation.nim"><code>validation.nim</code></a> examples show those contracts
+and their failure handling as runnable programs.</p>
+<h2 id="readme-live-output-strategies">Live output strategies</h2>
+<p><img src="https://raw.githubusercontent.com/titanomachy/terminal-status/HEAD/docs/images/live-output.gif" alt="TerminalStatus live output strategies example" loading="lazy" /></p>
+<p><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/docs/recordings/live-output.cast">Download the source asciicast</a> or run the
+animated <a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/live_output.nim"><code>live_output.nim</code></a> example locally with
+<code>nim r --path:src examples/live_output.nim --ansi --hide-cursor --demo</code>.</p>
+<p><code>LiveDisplay</code> borrows <code>stderr</code> by default. Auto mode performs one TerminalScreen
+capability check when the display opens: ANSI-capable output uses redraws, while
+a file or pipe uses plain output. Construction and import remain side-effect
+free.</p>
+<pre><code><span class="hljs-keyword">import</span> terminal_status
+
+<span class="hljs-keyword">var</span> options = defaultLiveDisplayOptions() <span class="hljs-comment"># borrowed stderr</span>
+withLiveDisplay display, options:
+  display.update(<span class="hljs-string">"Downloading\n25% complete"</span>)
+  display.update(<span class="hljs-string">"Download complete\n100% complete"</span>)</code></pre>
+<p>In ANSI mode a changed frame clears exactly the rows previously owned by the
+display before drawing its replacement, so narrower or shorter frames leave no
+stale text and unrelated terminal output is not erased. <code>finishKeep</code> moves
+subsequent output below the retained frame; set <code>finishPolicy = finishClear</code> to
+erase the region on close. Cursor hiding is opt-in and ownership-aware:
+<code>hideCursor = true</code> restores visibility exactly once during cleanup.</p>
+<p>ANSI displays detect the output width once during open and clip overlong rows
+safely, preventing automatic wrapping from leaving stale rows. Set
+<code>LiveDisplayOptions.width</code> to a positive caller-known width when detection is
+unavailable; zero detects automatically and negative widths raise <code>ValueError</code>.
+Use <code>display.width.get(0)</code> for responsive renderer options (import
+<code>std/options</code>). Plain output keeps full rows. Close before resizing and create
+a new display afterward; see the <a href="https://github.com/titanomachy/terminal-status/blob/HEAD/docs/live-output.md#ansi-row-width">live width guide</a>.</p>
+<p>Redirected output defaults to <code>plainFinalOnly</code>, so the example emits only the
+latest frame when it closes instead of logging every animation tick. Set
+<code>mode = livePlain</code> and <code>plainPolicy = plainEveryChange</code> to write every changed
+visible frame; duplicate frames and color-only changes are suppressed. Plain
+output always strips ANSI.</p>
+<p>Caller-supplied frames have a deliberately strict boundary: logical rows use
+LF only and may contain safe SGR styles or well-formed OSC-8 hyperlinks, but
+carriage returns, tabs, terminal movement/erasure, title or clipboard controls,
+and malformed escapes raise <code>ValueError</code> before output or cached state changes.
+Pure renderers already produce valid frames.</p>
+<p>Displays are single-use and single-thread owned. They never close the borrowed
+stream, enter raw input mode, or create a refresh loop. Updates and close flush
+only at the configured points, while duplicate frames perform neither operation.
+Prefer <code>withLiveDisplay</code>, whose <code>finally</code>
+cleanup covers normal return and catchable Nim exceptions (not signals,
+process termination, defects, or <code>SIGKILL</code>).</p>
+<p>TerminalStatus also composes inside an application-owned TerminalScreen
+session without taking over its input lifecycle:</p>
+<pre><code><span class="hljs-keyword">import</span> terminal_screen
+<span class="hljs-keyword">import</span> terminal_status
+
+<span class="hljs-keyword">var</span> sessionOptions = defaultSessionOptions()
+sessionOptions.rawMode = <span class="hljs-literal">false</span>
+sessionOptions.hideCursor = <span class="hljs-literal">false</span>
+sessionOptions.requireTerminal = <span class="hljs-literal">false</span>
+sessionOptions.monitorResize = <span class="hljs-literal">false</span>
+
+withTerminalSession screen, <span class="hljs-built_in">stdin</span>, <span class="hljs-built_in">stdout</span>, sessionOptions:
+  <span class="hljs-keyword">var</span> liveOptions = defaultLiveDisplayOptions(<span class="hljs-built_in">stdout</span>)
+  withLiveDisplay display, liveOptions:
+    display.update(<span class="hljs-string">"TerminalStatus inside TerminalScreen"</span>)
+  doAssert screen.isOpen</code></pre>
+<p>See the
+<a href="https://github.com/titanomachy/terminal-status/blob/HEAD/docs/live-output.md">live output guide</a> and finite
+<a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/live_status.nim"><code>live_status.nim</code></a> manual-refresh example. The
+<a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/redirected_output.nim"><code>redirected_output.nim</code></a> example isolates the
+default final-only behavior, while <a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/live_output.nim"><code>live_output.nim</code></a>
+exposes each output and cleanup strategy as a CLI option. For an application
+that already owns terminal state, <a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/screen_composition.nim"><code>screen_composition.nim</code></a>
+shows a <code>LiveDisplay</code> inside a non-raw TerminalScreen session; closing the
+display leaves that surrounding session open and untouched.</p>
+<h2 id="readme-focused-modules">Focused modules</h2>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Available responsibility</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>terminal_status</code></td>
+<td>Side-effect-free façade exporting implemented public modules.</td>
+</tr>
+<tr>
+<td><code>terminal_status/types</code></td>
+<td>Shared states, errors, IDs, snapshots, validation, transitions, and time helpers.</td>
+</tr>
+<tr>
+<td><code>terminal_status/spinners</code></td>
+<td>Validated presets and pure, time-derived spinner state.</td>
+</tr>
+<tr>
+<td><code>terminal_status/progress</code></td>
+<td>Determinate/indeterminate progress metrics and ordered multi-progress tasks.</td>
+</tr>
+<tr>
+<td><code>terminal_status/steps</code></td>
+<td>Ordered step state, details, failure, and cancellation.</td>
+</tr>
+<tr>
+<td><code>terminal_status/themes</code></td>
+<td>Semantic TerminalStyle values and Unicode/ASCII marker presets.</td>
+</tr>
+<tr>
+<td><code>terminal_status/rendering</code></td>
+<td>Pure component renderers, metrics, text safety, and responsive cell widths.</td>
+</tr>
+<tr>
+<td><code>terminal_status/live</code></td>
+<td>Auto/forced ANSI or plain output with coalesced redirected frames.</td>
+</tr>
+</tbody></table>
+<p>TerminalStatus uses TerminalStyle for ANSI-aware validation and terminal-cell
+measurement. The live module uses TerminalScreen for deferred capability
+detection and cursor commands, but never opens a raw-mode session. Library
+model and rendering modules never query or write to a terminal.</p>
+<p>Import <code>terminal_status</code> when the complete API is convenient. Applications
+with a narrower dependency boundary can import focused modules instead:</p>
+<pre><code><span class="hljs-keyword">import</span> terminal_status/[progress, rendering, themes]
+
+<span class="hljs-keyword">var</span> bar = initProgressBar(<span class="hljs-string">"Compile"</span>, <span class="hljs-number">4</span>, <span class="hljs-string">"modules"</span>)
+bar.advance(<span class="hljs-number">3</span>)
+
+<span class="hljs-keyword">var</span> options = defaultRenderOptions()
+options.characters = statusAscii
+options.useColor = <span class="hljs-literal">false</span>
+echo bar.render(options)</code></pre>
+<p>Both forms are safe during module initialization. Importing the façade or any
+focused module emits and flushes no output, performs no terminal capability or
+environment query, starts no timer or thread, and installs no mutable global
+status state. Terminal detection occurs only when <code>open</code> is explicitly called
+on an auto-mode <code>LiveDisplay</code>; default constructors and pure renderers do not
+open the live layer. The finite <a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/api_facade.nim"><code>api_facade.nim</code></a>
+example compiles in façade mode by default and in focused-import mode with
+<code>-d:focusedImports</code>.</p>
+<h2 id="readme-suite-interoperability">Suite interoperability</h2>
+<p>Every pure renderer returns an ordinary string. Pass that string directly to
+a TerminalLayout panel or TerminalTable cell—there is no TerminalStatus
+adapter, shared mutable state, or reverse dependency:</p>
+<pre><code><span class="hljs-keyword">import</span> terminal_layout
+<span class="hljs-keyword">import</span> terminal_table
+<span class="hljs-keyword">import</span> terminal_status/[progress, rendering]
+
+<span class="hljs-keyword">var</span> bar = initProgressBar(<span class="hljs-string">"Compile suite"</span>, <span class="hljs-number">4</span>)
+bar.advance(<span class="hljs-number">3</span>)
+
+<span class="hljs-keyword">var</span> options = defaultRenderOptions()
+options.width = <span class="hljs-number">32</span>
+options.barWidth = <span class="hljs-number">8</span>
+options.useColor = <span class="hljs-literal">false</span>
+options.showCount = <span class="hljs-literal">false</span>
+options.showRate = <span class="hljs-literal">false</span>
+options.showEta = <span class="hljs-literal">false</span>
+<span class="hljs-keyword">let</span> status = bar.render(options)
+
+<span class="hljs-keyword">let</span> panel = initPanel(status, width = <span class="hljs-number">36</span>, useColor = <span class="hljs-literal">false</span>)
+<span class="hljs-keyword">var</span> table = initTable([<span class="hljs-string">"Current status"</span>])
+table.addRow(status)</code></pre>
+<p>Focused <code>progress</code> and <code>rendering</code> imports are sufficient for string rendering
+and do not import or open <code>terminal_status/live</code>. TerminalLayout and
+TerminalTable are optional consumers, not package dependencies. The finite
+<a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/interoperability.nim"><code>interoperability.nim</code></a> example renders both
+forms. In a sibling suite checkout, run it with:</p>
+<pre><code>nim c <span class="hljs-attr">-r</span> <span class="hljs-attr">--path</span>:src <span class="hljs-attr">--path</span>:../terminal-styles/src \
+  <span class="hljs-attr">--path</span>:../terminal-layout/src <span class="hljs-attr">--path</span>:../terminal-tables/src \
+  examples/interoperability.nim</code></pre>
+<p><code>nimble suiteIntegration</code> compiles isolated probes against the sibling
+TerminalStyle and TerminalScreen source trees, then verifies TerminalLayout
+and TerminalTable composition when those development-only siblings are
+available.</p>
+<h2 id="readme-examples">Examples</h2>
+<p>These finite programs are included in <a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/"><code>examples/</code></a>. Run them from
+the repository root after installing the package dependencies.</p>
+<table>
+<thead>
+<tr>
+<th>Example</th>
+<th>Demonstrates</th>
+<th>Run</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/api_facade.nim"><code>api_facade.nim</code></a></td>
+<td>Complete façade and focused imports</td>
+<td><code>nim r --path:src examples/api_facade.nim</code></td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/customization.nim"><code>customization.nim</code></a></td>
+<td>Themes, markers, custom spinner frames, ASCII, and no-color modes</td>
+<td><code>nim r --path:src examples/customization.nim --once</code></td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/deterministic_testing.nim"><code>deterministic_testing.nim</code></a></td>
+<td>Injected monotonic time without sleeps</td>
+<td><code>nim r --path:src examples/deterministic_testing.nim</code></td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/indeterminate_bar.nim"><code>indeterminate_bar.nim</code></a></td>
+<td>Deterministic indeterminate pulse positions</td>
+<td><code>nim r --path:src examples/indeterminate_bar.nim</code></td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/live_output.nim"><code>live_output.nim</code></a></td>
+<td>Live output and cleanup strategies</td>
+<td><code>nim r --path:src examples/live_output.nim</code></td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/live_status.nim"><code>live_status.nim</code></a></td>
+<td>Caller-owned finite refresh loop</td>
+<td><code>nim r --path:src examples/live_status.nim</code></td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/multi_progress.nim"><code>multi_progress.nim</code></a></td>
+<td>Multiple ordered tasks and stable IDs</td>
+<td><code>nim r --path:src examples/multi_progress.nim</code></td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/progress_bar.nim"><code>progress_bar.nim</code></a></td>
+<td>Determinate counts, rate, and ETA</td>
+<td><code>nim r --path:src examples/progress_bar.nim</code></td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/redirected_output.nim"><code>redirected_output.nim</code></a></td>
+<td>Final-only plain output for a file or pipe</td>
+<td><code>nim r --path:src examples/redirected_output.nim</code></td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/renderers.nim"><code>renderers.nim</code></a></td>
+<td>Dashboard containing every renderer</td>
+<td><code>nim r --path:src examples/renderers.nim --once</code></td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/screen_composition.nim"><code>screen_composition.nim</code></a></td>
+<td>LiveDisplay inside a TerminalScreen session</td>
+<td><code>nim r --path:src examples/screen_composition.nim</code></td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/shared_types.nim"><code>shared_types.nim</code></a></td>
+<td>States, IDs, snapshots, and timing contracts</td>
+<td><code>nim r --path:src examples/shared_types.nim</code></td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/spinner.nim"><code>spinner.nim</code></a></td>
+<td>Finite caller-driven spinner animation</td>
+<td><code>nim r --path:src examples/spinner.nim</code></td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/step_tracker.nim"><code>step_tracker.nim</code></a></td>
+<td>Ordered step lifecycle</td>
+<td><code>nim r --path:src examples/step_tracker.nim</code></td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/validation.nim"><code>validation.nim</code></a></td>
+<td>Catchable validation errors</td>
+<td><code>nim r --path:src examples/validation.nim</code></td>
+</tr>
+</tbody></table>
+<p>The development-only <a href="https://github.com/titanomachy/terminal-status/blob/HEAD/examples/interoperability.nim"><code>interoperability.nim</code></a>
+example additionally needs sibling TerminalLayout and TerminalTable source
+trees. Its complete compile command is in <a href="#readme-suite-interoperability">Suite interoperability</a>.</p>
+<p>To check every standalone example without running its animation loop, use:</p>
+<pre><code>nimble examples</code></pre>
+<h2 id="readme-development-and-documentation">Development and documentation</h2>
+<p>Compiler products, caches, test executables, and generated documentation must
+remain under <code>build/</code>. Hand-written source, tests, examples, and documentation
+remain in their normal repository directories.</p>
+<pre><code>nimble compilePackage
+nimble <span class="hljs-built_in">test</span>
+nimble testArc
+nimble testOrc
+nimble examples
+nimble suiteIntegration
+nimble docs
+nimble releaseCheck</code></pre>
+<p><code>nimble releaseCheck</code> is the standalone release gate: it validates Nimble
+metadata, compiles the façade, runs the same suite with the default memory
+manager plus ARC and ORC, checks every standalone finite example, generates
+the documentation, and performs a final artifact-placement audit. The
+development-only <code>interoperability.nim</code> example is checked by
+<code>suiteIntegration</code> when its sibling packages are available.</p>
+<p>The documentation task writes the homepage, API reference, and indexes to
+<code>build/docs/</code>. The homepage is authored in <a href="https://github.com/titanomachy/terminal-status/blob/HEAD/docs/api-index.md">docs/api-index.md</a>
+and includes a quick-start tutorial, animated preview, and links to the guides,
+examples, and focused API modules. Preview it locally with:</p>
+<pre><code>python3 <span class="hljs-attr">-m</span> http.server 8000 <span class="hljs-attr">--directory</span> build/docs</code></pre>
+<p>Open <code>http://localhost:8000</code> so the API search can load its index. The
+<a href="https://github.com/titanomachy/terminal-status/blob/HEAD/.github/workflows/docs.yml">Documentation workflow</a> publishes that directory
+to <a href="https://titanomachy.github.io/terminal-status/">GitHub Pages</a> after pushes
+to <code>master</code>, and can also be run manually from the Actions tab on <code>master</code>.
+In <strong>Settings → Pages → Build and deployment</strong>, set <strong>Source</strong> to <strong>GitHub
+Actions</strong>. The checked-in <code>docs/</code> directory contains the hand-written guides
+and media; the documentation site is built during the workflow. See
+<a href="https://github.com/titanomachy/terminal-status/blob/HEAD/CONTRIBUTING.md">CONTRIBUTING.md</a> for change requirements and
+<a href="https://github.com/titanomachy/terminal-status/blob/HEAD/THIRD_PARTY_NOTICES.md">THIRD_PARTY_NOTICES.md</a> for dependency and source
+attribution.</p>
+<p>The default, ARC, and ORC test tasks run the same sorted focused suite. Model
+and renderer assertions use injected monotonic timestamps, live-output tests
+use unique captures beneath <code>build/test-tmp/</code>, and isolated import probes must
+produce no output or terminal side effects. See the
+<a href="https://github.com/titanomachy/terminal-status/blob/HEAD/docs/testing.md">deterministic testing guide</a> for the test matrix, fixtures,
+stream-isolation rules, and focused commands.</p>
+<p>The <a href="https://github.com/titanomachy/terminal-status/blob/HEAD/specs/00-index.md">normative specifications</a> document architecture,
+models, rendering, live output, quality, and build-output policy. Generate the
+public API reference beneath <code>build/docs/</code> with <code>nimble docs</code>.</p>
+<h2 id="readme-attribution-and-license">Attribution and license</h2>
+<p>TerminalStatus is original Nim code by titanomachy and is released under the
+<a href="https://github.com/titanomachy/terminal-status/blob/HEAD/LICENSE">MIT License</a>. It uses the separately licensed TerminalStyle and
+TerminalScreen packages; no third-party source code is incorporated into this
+repository. See <a href="https://github.com/titanomachy/terminal-status/blob/HEAD/THIRD_PARTY_NOTICES.md">THIRD_PARTY_NOTICES.md</a> for dependency
+roles and attribution details.</p>
+
+        
+      </article>
+    </section>
+  </div>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

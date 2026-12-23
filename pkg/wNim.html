@@ -1,134 +1,274 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>wNim · Nim Package Directory</title>
+  <meta name="description" content="Nim&#39;s Windows GUI Framework.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/wNim.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="wNim · Nim Package Directory">
+  <meta property="og:description" content="Nim&#39;s Windows GUI Framework.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/wNim.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/wNim.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="wNim · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="wNim · Nim Package Directory">
+  <meta name="twitter:description" content="Nim&#39;s Windows GUI Framework.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/wNim.jpg">
+  <meta name="twitter:image:alt" content="wNim · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">wNim</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">windows</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">gui</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">ui</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Nim's Windows GUI Framework.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install wNim" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:wNim"
+           data-pagefind-sort="catalog:2908" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">wNim</h1>
+      <span class="version">1.0.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Nim&#39;s Windows GUI Framework.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=windows">windows</a>
+      
+        <a class="tag" href="/?tag=gui">gui</a>
+      
+        <a class="tag" href="/?tag=ui">ui</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><p>  <a href="https://paypal.me/khchen0915?country.x=TW&amp;locale.x=zh_TW">    <img src="https://img.shields.io/badge/Donate-PayPal-green.svg" style="max-width: 100%;" alt="Donate" />  </a></p>
-<h1>wNim</h1>
-<p>wNim is Nim&apos;s Windows GUI Framework, based on <a href="https://github.com/khchen/winim">winim</a>.
-Layout DSL is powered by Yuriy Glukhov&apos;s Kiwi constraint solving library.</p>
-<h2>Code Examples</h2>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use wNim">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install wNim">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/khchen/wNim">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          <a href="https://khchen.github.io/wNim/wNim.html">Documentation <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Ward</dd>
+          <dt>Owner</dt> <dd>khchen</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2024-07-19</dd>
+          <dt>Stars</dt> <dd>352</dd>
+          
+          <dt>Forks</dt> <dd>24</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/khchen/wNim/blob/HEAD/wnim.nimble">wnim.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (4)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.4.0</a></li>
+            
+              <li><a href="/pkg/winim.html">winim &gt;= 3.6.0</a></li>
+            
+              <li><a href="/pkg/npeg.html">npeg &gt;= 0.24.1</a></li>
+            
+              <li><a href="/pkg/memlib.html">memlib &gt;= 1.1.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/wAuto.html">wAuto</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/khchen/wNim/blob/HEAD/readme.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/khchen/wNim/stargazers">352</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/khchen/wNim/forks">24</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/khchen/wNim/issues">33</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/khchen/wNim/pulls">2</a></dd></div>
+  </dl>
+  <p>Repository created 2018-09-04. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 80</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 80 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 80. Values below.">
+        
+          <rect x="1" y="60" width="8" height="40"><title>2018: 32</title></rect>
+        
+          <rect x="11" y="4" width="8" height="96"><title>2019: 77</title></rect>
+        
+          <rect x="21" y="0" width="8" height="100"><title>2020: 80</title></rect>
+        
+          <rect x="31" y="30" width="8" height="70"><title>2021: 56</title></rect>
+        
+          <rect x="41" y="47" width="8" height="53"><title>2022: 42</title></rect>
+        
+          <rect x="51" y="47" width="8" height="53"><title>2023: 42</title></rect>
+        
+          <rect x="61" y="46" width="8" height="54"><title>2024: 43</title></rect>
+        
+          <rect x="71" y="75" width="8" height="25"><title>2025: 20</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2018</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2018</dt><dd>32</dd><dt>2019</dt><dd>77</dd><dt>2020</dt><dd>80</dd><dt>2021</dt><dd>56</dd><dt>2022</dt><dd>42</dd><dt>2023</dt><dd>42</dd><dt>2024</dt><dd>43</dd><dt>2025</dt><dd>20</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <p><a href="https://paypal.me/khchen0915?country.x=TW&amp;locale.x=zh_TW"><img src="https://img.shields.io/badge/Donate-PayPal-green.svg" alt="Donate" loading="lazy" /></a></p>
+<h1 id="readme-wnim">wNim</h1>
+<p>wNim is Nim's Windows GUI Framework, based on <a href="https://github.com/khchen/winim">winim</a>.
+Layout DSL is powered by Yuriy Glukhov's Kiwi constraint solving library.</p>
+<h2 id="readme-code-examples">Code Examples</h2>
 <p>Basic code structure:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">wNim</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">app</span> <span class="op">=</span> <span class="ide">App</span>()</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">frame</span> <span class="op">=</span> <span class="ide">Frame</span>(<span class="ide">title</span><span class="op">=</span><span class="str">&quot;Hello World&quot;</span>, <span class="ide">size</span><span class="op">=</span>(<span class="num">400</span>, <span class="num">300</span>))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">frame</span><span class="op">.</span><span class="ide">center</span>()</div></div><div class="line"><div class="line-content"><span class="ide">frame</span><span class="op">.</span><span class="ide">show</span>()</div></div><div class="line"><div class="line-content"><span class="ide">app</span><span class="op">.</span><span class="ide">mainLoop</span>()</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> wNim
+
+<span class="hljs-keyword">let</span> app = <span class="hljs-type">App</span>()
+<span class="hljs-keyword">let</span> frame = <span class="hljs-type">Frame</span>(title=<span class="hljs-string">"Hello World"</span>, size=(<span class="hljs-number">400</span>, <span class="hljs-number">300</span>))
+
+frame.center()
+frame.show()
+app.mainLoop()</code></pre>
 <p><a href="https://khchen.github.io/wNim/wEvent.html">Event handler</a>:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">button</span><span class="op">.</span><span class="ide">wEvent_Button</span> <span class="kwd">do</span> ():</div></div><div class="line"><div class="line-content">  <span class="ide">frame</span><span class="op">.</span><span class="ide">delete</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">frame</span><span class="op">.</span><span class="ide">wIdExit</span> <span class="kwd">do</span> ():</div></div><div class="line"><div class="line-content">  <span class="ide">frame</span><span class="op">.</span><span class="ide">delete</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">frame</span><span class="op">.</span><span class="ide">wEvent_Size</span> <span class="kwd">do</span> ():</div></div><div class="line"><div class="line-content">  <span class="ide">layout</span>()</div></div>  </code></pre>
+<pre><code>button.wEvent_Button <span class="hljs-keyword">do</span> ():
+  frame.delete()
+
+frame.wIdExit <span class="hljs-keyword">do</span> ():
+  frame.delete()
+
+frame.wEvent_Size <span class="hljs-keyword">do</span> ():
+  layout()</code></pre>
 <p><a href="https://khchen.github.io/wNim/wResizable.html">Layout DSL</a>:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">panel</span><span class="op">.</span><span class="ide">layout</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">staticText</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">top</span> <span class="op">=</span> <span class="ide">panel</span><span class="op">.</span><span class="ide">top</span> <span class="op">+</span> <span class="num">10</span></div></div><div class="line"><div class="line-content">    <span class="ide">left</span> <span class="op">=</span> <span class="ide">panel</span><span class="op">.</span><span class="ide">left</span> <span class="op">+</span> <span class="num">10</span></div></div><div class="line"><div class="line-content">  <span class="ide">button</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">right</span> <span class="op">+</span> <span class="num">10</span> <span class="op">=</span> <span class="ide">panel</span><span class="op">.</span><span class="ide">right</span></div></div><div class="line"><div class="line-content">    <span class="ide">bottom</span> <span class="op">+</span> <span class="num">10</span> <span class="op">=</span> <span class="ide">panel</span><span class="op">.</span><span class="ide">bottom</span></div></div>  </code></pre>
+<pre><code>panel.layout:
+  staticText:
+    top = panel.top + <span class="hljs-number">10</span>
+    left = panel.left + <span class="hljs-number">10</span>
+  button:
+    right + <span class="hljs-number">10</span> = panel.right
+    bottom + <span class="hljs-number">10</span> = panel.bottom</code></pre>
 <p><a href="https://khchen.github.io/wNim/autolayout.html">Autolayout</a>:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">panel</span><span class="op">.</span><span class="ide">autolayout</span> """
+<pre><code>panel.autolayout <span class="hljs-string">"""
   V:|-[col1:[child1(child2)]-[child2]]-|
   V:|-[col2:[child3(child4,child5)]-[child4]-[child5]]-|
   H:|-[col1(col2)]-[col2]-|
-"""</div></div>  </code></pre>
+"""</span></code></pre>
 <p>Getter and Setter:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">frame</span> <span class="op">=</span> <span class="ide">Frame</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># wxWidgets/wxPython style</span></div></div><div class="line"><div class="line-content"><span class="ide">frame</span><span class="op">.</span><span class="ide">setLabel</span>(<span class="str">&quot;Hello World&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">frame</span><span class="op">.</span><span class="ide">getLabel</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># nim style</span></div></div><div class="line"><div class="line-content"><span class="ide">frame</span><span class="op">.</span><span class="ide">label</span> <span class="op">=</span> <span class="str">&quot;Hello World&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">frame</span><span class="op">.</span><span class="ide">label</span></div></div>  </code></pre>
-<h2>Screenshots</h2>
-<p>  <img src="https://github.com/khchen/wNim/blob/master/docs/images/screenshot.png" style="max-width: 100%;" alt="demo.nim" /></p>
-<h2>Install</h2>
+<pre><code><span class="hljs-keyword">let</span> frame = <span class="hljs-type">Frame</span>()
+
+<span class="hljs-comment"># wxWidgets/wxPython style</span>
+frame.setLabel(<span class="hljs-string">"Hello World"</span>)
+echo frame.getLabel()
+
+<span class="hljs-comment"># nim style</span>
+frame.label = <span class="hljs-string">"Hello World"</span>
+echo frame.label</code></pre>
+<h2 id="readme-screenshots">Screenshots</h2>
+<p><img src="https://github.com/khchen/wNim/blob/master/docs/images/screenshot.png" alt="demo.nim" loading="lazy" /></p>
+<h2 id="readme-install">Install</h2>
 <p>With git on Windows:</p>
-<pre>  <code>nimble install wNim
+<pre><code>nimble install wNim
 </code></pre>
 <p>Without git:</p>
-<pre>  <code>1. Download and unzip this module (by clicking the &quot;Code&quot; button).
-2. Start a console and change the current dir to the folder with the &quot;wNim.nimble&quot; file.
+<pre><code>1. Download and unzip this module (by clicking the "Code" button).
+2. Start a console and change the current dir to the folder with the "wNim.nimble" file.
    (for example C:\wNim-master\wNim-master&gt;)
-3. Run &quot;nimble install&quot;
+3. Run "nimble install"
 </code></pre>
-<h2>Import</h2>
+<h2 id="readme-import">Import</h2>
 <p>The easiest way to use wNim is to import the whole package.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">wNim</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> wNim</code></pre>
 <p>However, the modules of wNim can also be imported one by one to speed up compilation time.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">wNim</span><span class="op">/</span>[<span class="ide">wApp</span>, <span class="ide">wFrame</span>]</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> wNim/[wApp, wFrame]</code></pre>
 <p>There are some simple rules:</p>
-<pre>  <code>1. For every class in wNim, there is a corresponding module.
+<pre><code>1. For every class in wNim, there is a corresponding module.
    For example: wFrame, wIcon, wMenu, etc.
 2. The wApp module must be imported into every wNim program.
 3. Symbols in wColors and wKeyCodes modules are imported automatically with the wApp module.
@@ -137,113 +277,52 @@ Layout DSL is powered by Yuriy Glukhov&apos;s Kiwi constraint solving library.</
 5. wMacros, wUtils, and wTypes modules are three special modules in wNim.
    See their documentation for more information.
 </code></pre>
-<h2>Compile</h2>
+<h2 id="readme-compile">Compile</h2>
 <p>To compile the examples, try the following command:</p>
-<pre>  <code>nim c -d:release -d:strip --opt:size --app:gui demo.nim
+<pre><code>nim c -d:release -d:strip --opt:size --app:gui demo.nim
 </code></pre>
 <p>For Windows XP compatibility, add:</p>
-<pre>  <code>-d:useWinXP
+<pre><code>-d:useWinXP
 </code></pre>
-<p>To compile wNim with the <a href="https://bellard.org/tcc/">Tiny C Compiler</a> or to add resource files, take a look at https://github.com/khchen/winim/tree/master/tcclib</p>
-<h2>Q &amp; A</h2>
-<h3>Q: Why did I start this project?</h3>
+<p>To compile wNim with the <a href="https://bellard.org/tcc/">Tiny C Compiler</a> or to add resource files, take a look at <a href="https://github.com/khchen/winim/tree/master/tcclib">https://github.com/khchen/winim/tree/master/tcclib</a></p>
+<h2 id="readme-q--a">Q &amp; A</h2>
+<h3 id="readme-q-why-did-i-start-this-project">Q: Why did I start this project?</h3>
 <p>At first, I just wanted to write some code to test and prove my Winim library.
 I wrote some event handlers, some GUI control classes, and more. Finally, it
 became a whole GUI framework.</p>
-<h3>Q: Why do the class and API names look so alike wxWidgets?</h3>
+<h3 id="readme-q-why-do-the-class-and-api-names-look-so-alike-wxwidgets">Q: Why do the class and API names look so alike wxWidgets?</h3>
 <p>English is not my mother tongue. I often have no idea how to name an object or
-a function. So, I borrowed wxWidgets&apos; names to develop my own framework.</p>
-<h3>Q: Why not add Linux or macOS support?</h3>
+a function. So, I borrowed wxWidgets' names to develop my own framework.</p>
+<h3 id="readme-q-why-not-add-linux-or-macos-support">Q: Why not add Linux or macOS support?</h3>
 <p>I start from winim. It is just a Windows API module.</p>
-<h3>Q: How is wNim compare to nimx, libui, NiGui etc?</h3>
+<h3 id="readme-q-how-is-wnim-compare-to-nimx-libui-nigui-etc">Q: How is wNim compare to nimx, libui, NiGui etc?</h3>
 <p>They are all good GUI libraries. I think wNim is easier to use and produces smaller .exe files.
 However, it only supports Windows.</p>
-<h2>Docs</h2>
+<h2 id="readme-docs">Docs</h2>
 <ul>
-<li>https://khchen.github.io/wNim/wNim.html</li>
-<li>https://github.com/khchen/wNim/wiki</li>
+<li><a href="https://khchen.github.io/wNim/wNim.html">https://khchen.github.io/wNim/wNim.html</a></li>
+<li><a href="https://github.com/khchen/wNim/wiki">https://github.com/khchen/wNim/wiki</a></li>
 </ul>
-<h2>License</h2>
+<h2 id="readme-license">License</h2>
 <p>Read license.txt for more details.</p>
 <p>Copyright (c) Chen Kai-Hung, Ward. All rights reserved.</p>
-<h2>Donate</h2>
+<h2 id="readme-donate">Donate</h2>
 <p>If this project help you reduce time to develop, you can give me a cup of coffee :)</p>
-<p>  <a href="https://paypal.me/khchen0915?country.x=TW&amp;locale.x=zh_TW">    <img src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" style="max-width: 100%;" alt="paypal" />  </a></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<p><a href="https://paypal.me/khchen0915?country.x=TW&amp;locale.x=zh_TW"><img src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" alt="paypal" loading="lazy" /></a></p>
 
-                
-                    <p> <a href="https://github.com/khchen/wNim">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

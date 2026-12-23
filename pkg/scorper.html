@@ -1,147 +1,315 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>scorper · Nim Package Directory</title>
+  <meta name="description" content="micro and elegant web framework">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/scorper.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="scorper · Nim Package Directory">
+  <meta property="og:description" content="micro and elegant web framework">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/scorper.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/scorper.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="scorper · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="scorper · Nim Package Directory">
+  <meta name="twitter:description" content="micro and elegant web framework">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/scorper.jpg">
+  <meta name="twitter:image:alt" content="scorper · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">scorper</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">web</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">micro</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">framework</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">micro and elegant web framework</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install scorper" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:scorper"
+           data-pagefind-sort="catalog:2369" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">scorper</h1>
+      <span class="version">1.2.4</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>micro and elegant web framework</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=web">web</a>
+      
+        <a class="tag" href="/?tag=micro">micro</a>
+      
+        <a class="tag" href="/?tag=framework">framework</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>SCORPER  <img src="https://github.com/bung87/scorper/workflows/Test/badge.svg" style="max-width: 100%;" alt="Build Status" /></h1>
-<p>  <img src="artwork/scorper.png" style="max-width: 100%;" alt="scorper" /></p>
-<p>  <strong>Elegant, performant, asynchronous micro web framework written in Nim</strong></p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use scorper">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install scorper">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/bung87/scorper">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>bung87</dd>
+          <dt>Owner</dt> <dd>bung87</dd>
+          <dt>License</dt> <dd>Apache License 2.0</dd>
+          <dt>Last commit</dt> <dd>2026-12-04</dd>
+          <dt>Stars</dt> <dd>89</dd>
+          
+          <dt>Forks</dt> <dd>7</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/bung87/scorper/blob/HEAD/scorper.nimble">scorper.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (7)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.2.12</a></li>
+            
+              <li><a href="/pkg/chronos.html">chronos</a></li>
+            
+              <li><a href="/pkg/npeg.html">npeg</a></li>
+            
+              <li><a href="/pkg/zippy.html">zippy</a></li>
+            
+              <li><a href="/pkg/jsony.html">jsony</a></li>
+            
+              <li><a href="/pkg/urlly.html">urlly &gt;= 0.2.0 &amp; &lt; 0.3.0</a></li>
+            
+              <li><a href="/pkg/ptr_math.html">ptr_math</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/bung87/scorper/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/bung87/scorper/stargazers">89</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/bung87/scorper/forks">7</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/bung87/scorper/issues">16</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/bung87/scorper/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2020-11-22. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 33</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 50 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 33. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2021: 33</title></rect>
+        
+          <rect x="11" y="39" width="8" height="61"><title>2022: 20</title></rect>
+        
+          <rect x="21" y="64" width="8" height="36"><title>2023: 12</title></rect>
+        
+          <rect x="31" y="67" width="8" height="33"><title>2024: 11</title></rect>
+        
+          <rect x="41" y="88" width="8" height="12"><title>2025: 4</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2021</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2021</dt><dd>33</dd><dt>2022</dt><dd>20</dd><dt>2023</dt><dd>12</dd><dt>2024</dt><dd>11</dd><dt>2025</dt><dd>4</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-scorper--">SCORPER  <img src="https://github.com/bung87/scorper/workflows/Test/badge.svg" alt="Build Status" loading="lazy" /></h1>
+<p><img src="https://raw.githubusercontent.com/bung87/scorper/HEAD/artwork/scorper.png" alt="scorper" loading="lazy" />  </p>
+<p><strong>Elegant, performant, asynchronous micro web framework written in Nim</strong>  </p>
 <p>Built using <a href="https://github.com/status-im/nim-chronos.git">chronos</a> and other powerful libraries.</p>
-<p><strong>Note</strong>: <code>scorper</code> is built using <code>chronos</code> which implements an <code>async</code>/<code>await</code> paradigm that is, at its core, different and therefore incompatible with the nim std library <code>asyncdispatch</code>&apos;s <code>async</code>; this conflict is irresolvable and you will have to ensure your project dependencies support chronos async/await (note: many libraries do offer this, often using a compiler switch).</p>
+<p><strong>Note</strong>: <code>scorper</code> is built using <code>chronos</code> which implements an <code>async</code>/<code>await</code> paradigm that is, at its core, different and therefore incompatible with the nim std library <code>asyncdispatch</code>'s <code>async</code>; this conflict is irresolvable and you will have to ensure your project dependencies support chronos async/await (note: many libraries do offer this, often using a compiler switch).     </p>
 <blockquote>
-<p><code>scorper</code> will self contain manageable dependency source code for accelerated development.</p>
+<p><code>scorper</code> will self contain manageable dependency source code for accelerated development.  </p>
 </blockquote>
-<h2>Compiler flags</h2>
-<h3>-ssl</h3>
-<p>Compile with: <code>-d:ssl</code></p>
-<p>Then, using the proc <code>newScorper</code>, you will need to pass <code>isSecurity = true</code>,<code>privateKey</code>, <code>certificate</code></p>
-<h3>Other</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">const</span> <span class="ide">GzipEnable</span> {<span class="op">.</span><span class="ide">booldefine</span><span class="op">.</span>} <span class="op">=</span> <span class="ide">true</span> </div></div><div class="line"><div class="line-content"><span class="kwd">const</span> <span class="ide">HttpRequestBufferSize</span><span class="op">*</span> {<span class="op">.</span><span class="ide">intdefine</span><span class="op">.</span>} <span class="op">=</span> <span class="num">2.</span><span class="ide">Kb</span></div></div><div class="line"><div class="line-content"><span class="kwd">const</span> <span class="ide">HttpServer</span> {<span class="op">.</span><span class="ide">strdefine</span><span class="op">.</span>} <span class="op">=</span> <span class="str">&quot;scorper&quot;</span></div></div><div class="line"><div class="line-content"><span class="kwd">const</span> <span class="ide">TimeOut</span> {<span class="op">.</span><span class="ide">intdefine</span><span class="op">.</span>} <span class="op">=</span> <span class="num">300</span> <span class="com"># in seconds  </span></div></div><div class="line"><div class="line-content"><span class="kwd">const</span> <span class="ide">HttpHeadersLength</span><span class="op">*</span> {<span class="op">.</span><span class="ide">intdefine</span><span class="op">.</span>} <span class="op">=</span> <span class="ide">int</span>(<span class="ide">HttpRequestBufferSize</span> <span class="op">/</span> <span class="num">32</span>) </div></div><div class="line"><div class="line-content"><span class="com"># 32 is sizeof MofuHeader</span></div></div><div class="line"><div class="line-content"><span class="kwd">const</span> <span class="ide">gzipMinLength</span><span class="op">*</span> {<span class="op">.</span><span class="ide">intdefine</span><span class="op">.</span>} <span class="op">=</span> <span class="num">20</span></div></div>  </code></pre>
-<h2>Usage</h2>
-<p>details see here <a href="./USAGE.md">usage</a></p>
-<h3>hello world</h3>
-<h3><code>serve</code> with callback</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">scorper</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">const</span> <span class="ide">port</span>{<span class="op">.</span><span class="ide">intdefine</span><span class="op">.</span>} <span class="op">=</span> <span class="num">8888</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">cb</span>(<span class="ide">req</span>: <span class="ide">Request</span>) {<span class="op">.</span><span class="ide">async</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="com">## See Request type to see fields accessible by callbacks</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">headers</span> <span class="op">=</span> {<span class="str">&quot;Content-type&quot;</span>: <span class="str">&quot;text/plain&quot;</span>}</div></div><div class="line"><div class="line-content">  <span class="ide">await</span> <span class="ide">req</span><span class="op">.</span><span class="ide">resp</span>(<span class="str">&quot;Hello, World!&quot;</span>, <span class="ide">headers</span><span class="op">.</span><span class="ide">newHttpHeaders</span>())</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">when</span> <span class="ide">isMainModule</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">address</span> <span class="op">=</span> <span class="str">&quot;127.0.0.1:&quot;</span> <span class="op">&amp;</span> <span class="op">$</span><span class="ide">port</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">waitFor</span> <span class="ide">serve</span>(<span class="ide">address</span>, <span class="ide">cb</span>)</div></div><div class="line"><div class="line-content">  <span class="com">## waitFor is a chronos implementation</span></div></div><div class="line"><div class="line-content">  <span class="com">## See chronos for options around executing async procs</span></div></div>  </code></pre>
-<h3><code>newScorper</code> with router or callback</h3>
-<!-- -
-Requires a more specific example aimed specifically at introducing router;
-simultaneous introduction of the serve static and flags {ReuseAddr} require
-documentation/explanation
-- -->
-<!-- -
-neatify example
-- -->
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">when</span> <span class="ide">isMainModule</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">r</span> <span class="op">=</span> <span class="ide">newRouter</span>[<span class="ide">ScorperCallback</span>]()</div></div><div class="line"><div class="line-content">  <span class="com"># Relys on `StaticDir` environment variable</span></div></div><div class="line"><div class="line-content">  <span class="ide">r</span><span class="op">.</span><span class="ide">addRoute</span>(<span class="ide">serveStatic</span>, <span class="str">&quot;get&quot;</span>, <span class="str">&quot;/static/*$&quot;</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">address</span> <span class="op">=</span> <span class="str">&quot;127.0.0.1:8888&quot;</span></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">flags</span> <span class="op">=</span> {<span class="ide">ReuseAddr</span>}</div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">server</span> <span class="op">=</span> <span class="ide">newScorper</span>(<span class="ide">address</span>, <span class="ide">r</span>, <span class="ide">flags</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">server</span><span class="op">.</span><span class="ide">start</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">waitFor</span> <span class="ide">server</span><span class="op">.</span><span class="ide">join</span>()</div></div>  </code></pre>
-<h3>use <code>route</code> pragma</h3>
-<!-- -
-Chore: requires better documentation and explanation
-- -->
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">handler</span>(<span class="ide">req</span>: <span class="ide">Request</span>) {<span class="op">.</span><span class="ide">route</span>(<span class="str">&quot;get&quot;</span>,<span class="str">&quot;/one&quot;</span>),<span class="ide">async</span><span class="op">.</span>} <span class="op">=</span> <span class="kwd">discard</span></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">handler2</span>(<span class="ide">req</span>: <span class="ide">Request</span>) {<span class="op">.</span><span class="ide">route</span>([<span class="str">&quot;get&quot;</span>,<span class="str">&quot;post&quot;</span>],<span class="str">&quot;/multi&quot;</span>),<span class="ide">async</span><span class="op">.</span>} <span class="op">=</span> <span class="kwd">discard</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">r</span> <span class="op">=</span> <span class="ide">newRouter</span>[<span class="ide">ScorperCallback</span>]()</div></div><div class="line"><div class="line-content"><span class="ide">r</span><span class="op">.</span><span class="ide">addRoute</span>(<span class="ide">handler</span>)</div></div><div class="line"><div class="line-content"><span class="ide">r</span><span class="op">.</span><span class="ide">addRoute</span>(<span class="ide">handler2</span>)</div></div>  </code></pre>
-<h3>responds depends on request mime</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">scorper</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">cb</span>(<span class="ide">req</span>: <span class="ide">Request</span>) {<span class="op">.</span><span class="ide">async</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">headers</span> <span class="op">=</span> <span class="ide">newHttpHeaders</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">acceptMime</span>(<span class="ide">req</span>, <span class="ide">ext</span>, <span class="ide">headers</span>):</div></div><div class="line"><div class="line-content">    <span class="com">## The template will automatically define the second parameter</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="kwd">case</span> <span class="ide">ext</span></div></div><div class="line"><div class="line-content">    <span class="kwd">of</span> <span class="str">&quot;html&quot;</span>: <span class="ide">await</span> <span class="ide">req</span><span class="op">.</span><span class="ide">resp</span>(<span class="str">&quot;Hello World&quot;</span>, <span class="ide">headers</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">of</span> <span class="str">&quot;txt&quot;</span>: <span class="ide">await</span> <span class="ide">req</span><span class="op">.</span><span class="ide">resp</span>(<span class="str">&quot;Hello World&quot;</span>, <span class="ide">headers</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">headers</span>[<span class="str">&quot;Content-Type&quot;</span>] <span class="op">=</span> <span class="str">&quot;text/html&quot;</span></div></div><div class="line"><div class="line-content">      <span class="ide">await</span> <span class="ide">req</span><span class="op">.</span><span class="ide">resp</span>(<span class="str">&quot;Hello World&quot;</span>, <span class="ide">headers</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">when</span> <span class="ide">isMainModule</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">address</span> <span class="op">=</span> <span class="str">&quot;127.0.0.1:8888&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">waitFor</span> <span class="ide">serve</span>(<span class="ide">address</span>, <span class="ide">cb</span>)</div></div>  </code></pre>
-<h3>Middleware</h3>
-<!-- -
-Chore: include a bit more 
-- -->
+<h2 id="readme-compiler-flags">Compiler flags</h2>
+<h3 id="readme--ssl">-ssl</h3>
+<p>Compile with: <code>-d:ssl</code>  </p>
+<p>Then, using the proc <code>newScorper</code>, you will need to pass <code>isSecurity = true</code>,<code>privateKey</code>, <code>certificate</code> </p>
+<h3 id="readme-other">Other</h3>
+<pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">GzipEnable</span> <span class="hljs-meta">{.booldefine.}</span> = <span class="hljs-literal">true</span> 
+<span class="hljs-keyword">const</span> <span class="hljs-type">HttpRequestBufferSize</span>* <span class="hljs-meta">{.intdefine.}</span> = <span class="hljs-number">2</span>.<span class="hljs-type">Kb</span>
+<span class="hljs-keyword">const</span> <span class="hljs-type">HttpServer</span> <span class="hljs-meta">{.strdefine.}</span> = <span class="hljs-string">"scorper"</span>
+<span class="hljs-keyword">const</span> <span class="hljs-type">TimeOut</span> <span class="hljs-meta">{.intdefine.}</span> = <span class="hljs-number">300</span> <span class="hljs-comment"># in seconds  </span>
+<span class="hljs-keyword">const</span> <span class="hljs-type">HttpHeadersLength</span>* <span class="hljs-meta">{.intdefine.}</span> = <span class="hljs-type">int</span>(<span class="hljs-type">HttpRequestBufferSize</span> / <span class="hljs-number">32</span>) 
+<span class="hljs-comment"># 32 is sizeof MofuHeader</span>
+<span class="hljs-keyword">const</span> gzipMinLength* <span class="hljs-meta">{.intdefine.}</span> = <span class="hljs-number">20</span></code></pre>
+<h2 id="readme-usage">Usage</h2>
+<p>details see here <a href="https://github.com/bung87/scorper/blob/HEAD/USAGE.md">usage</a>  </p>
+<h3 id="readme-hello-world">hello world</h3>
+<h3 id="readme-serve-with-callback"><code>serve</code> with callback</h3>
+<pre><code><span class="hljs-keyword">import</span> scorper
+
+<span class="hljs-keyword">const</span> port<span class="hljs-meta">{.intdefine.}</span> = <span class="hljs-number">8888</span>
+
+<span class="hljs-keyword">proc</span> cb(req: <span class="hljs-type">Request</span>) <span class="hljs-meta">{.async.}</span> =
+  <span class="hljs-comment">## See Request type to see fields accessible by callbacks</span>
+
+  <span class="hljs-keyword">let</span> headers = {<span class="hljs-string">"Content-type"</span>: <span class="hljs-string">"text/plain"</span>}
+  await req.resp(<span class="hljs-string">"Hello, World!"</span>, headers.newHttpHeaders())
+
+<span class="hljs-keyword">when</span> isMainModule:
+  <span class="hljs-keyword">let</span> address = <span class="hljs-string">"127.0.0.1:"</span> &amp; $port
+
+  waitFor serve(address, cb)
+  <span class="hljs-comment">## waitFor is a chronos implementation</span>
+  <span class="hljs-comment">## See chronos for options around executing async procs</span></code></pre>
+<h3 id="readme-newscorper-with-router-or-callback"><code>newScorper</code> with router or callback</h3>
+<pre><code><span class="hljs-keyword">when</span> isMainModule:
+  <span class="hljs-keyword">let</span> r = newRouter[<span class="hljs-type">ScorperCallback</span>]()
+  <span class="hljs-comment"># Relys on `StaticDir` environment variable</span>
+  r.addRoute(serveStatic, <span class="hljs-string">"get"</span>, <span class="hljs-string">"/static/*$"</span>)
+  <span class="hljs-keyword">let</span> address = <span class="hljs-string">"127.0.0.1:8888"</span>
+  <span class="hljs-keyword">let</span> flags = {<span class="hljs-type">ReuseAddr</span>}
+  <span class="hljs-keyword">var</span> server = newScorper(address, r, flags)
+  server.start()
+  waitFor server.join()</code></pre>
+<h3 id="readme-use-route-pragma">use <code>route</code> pragma</h3>
+
+<pre><code><span class="hljs-keyword">proc</span> handler(req: <span class="hljs-type">Request</span>) <span class="hljs-meta">{.route("get","/one"),async.}</span> = <span class="hljs-keyword">discard</span>
+<span class="hljs-keyword">proc</span> handler2(req: <span class="hljs-type">Request</span>) <span class="hljs-meta">{.route(["get","post"],"/multi"),async.}</span> = <span class="hljs-keyword">discard</span>
+<span class="hljs-keyword">let</span> r = newRouter[<span class="hljs-type">ScorperCallback</span>]()
+r.addRoute(handler)
+r.addRoute(handler2)</code></pre>
+<h3 id="readme-responds-depends-on-request-mime">responds depends on request mime</h3>
+<pre><code><span class="hljs-keyword">import</span> scorper
+
+<span class="hljs-keyword">proc</span> cb(req: <span class="hljs-type">Request</span>) <span class="hljs-meta">{.async.}</span> =
+  <span class="hljs-keyword">var</span> headers = newHttpHeaders()
+  acceptMime(req, ext, headers):
+    <span class="hljs-comment">## The template will automatically define the second parameter</span>
+
+    <span class="hljs-keyword">case</span> ext
+    <span class="hljs-keyword">of</span> <span class="hljs-string">"html"</span>: await req.resp(<span class="hljs-string">"Hello World"</span>, headers)
+    <span class="hljs-keyword">of</span> <span class="hljs-string">"txt"</span>: await req.resp(<span class="hljs-string">"Hello World"</span>, headers)
+    <span class="hljs-keyword">else</span>:
+      headers[<span class="hljs-string">"Content-Type"</span>] = <span class="hljs-string">"text/html"</span>
+      await req.resp(<span class="hljs-string">"Hello World"</span>, headers)
+
+<span class="hljs-keyword">when</span> isMainModule:
+  <span class="hljs-keyword">let</span> address = <span class="hljs-string">"127.0.0.1:8888"</span>
+  waitFor serve(address, cb)</code></pre>
+<h3 id="readme-middleware">Middleware</h3>
 <p>Middleware can be implemented by importing <code>scorper/scorpermacros</code> (the import and definition of your middleware procedures <strong>MUST</strong> occur before importing scorper; see the note labeled <em>IMPORTANT</em> below)</p>
 <blockquote>
-<h4>preMiddleware</h4>
+<h4 id="readme-premiddleware">preMiddleware</h4>
 <p>Procedure that is injected after the Request object fields are filled but BEFORE your callback.</p>
-<h4>postMiddleware</h4>
+<h4 id="readme-postmiddleware">postMiddleware</h4>
 <p>Procedure that is injected AFTER your callback (and therefore after your <em>response</em>).</p>
 </blockquote>
-<h4>Declaring middleware:</h4>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">scorper</span><span class="op">/</span><span class="ide">scorpermacros</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">middleWare</span>(<span class="ide">req</span>: <span class="ide">Request</span>): <span class="ide">Future</span>[<span class="ide">bool</span>] {<span class="op">.</span><span class="ide">async</span>, <span class="ide">postMiddleware</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="com">## Do things here</span></div></div><div class="line"><div class="line-content">  <span class="kwd">return</span> <span class="ide">false</span></div></div><div class="line"><div class="line-content">  <span class="com">## return false to prevent calling the next middleware</span></div></div>  </code></pre>
-<p>Middleware procedures return <code>bool</code> to indicate whether to continue the call-chain to the next middleware.</p>
-<p>see <a href="tests/tmiddleware.nim">tmiddleware.nim</a> for more</p>
-<h2>Types</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">  <span class="ide">Request</span><span class="op">*</span> <span class="op">=</span> <span class="kwd">ref</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">meth</span><span class="op">*:</span> <span class="ide">HttpMethod</span></div></div><div class="line"><div class="line-content">    <span class="ide">headers</span><span class="op">*:</span> <span class="ide">HttpHeaders</span></div></div><div class="line"><div class="line-content">    <span class="ide">protocol</span><span class="op">*:</span> <span class="kwd">tuple</span>[<span class="ide">major</span>, <span class="ide">minor</span>: <span class="ide">int</span>]</div></div><div class="line"><div class="line-content">    <span class="ide">url</span><span class="op">*:</span> <span class="ide">Url</span></div></div><div class="line"><div class="line-content">    <span class="ide">hostname</span><span class="op">*:</span> <span class="ide">string</span></div></div><div class="line"><div class="line-content">    <span class="ide">ip</span><span class="op">*:</span> <span class="ide">string</span></div></div><div class="line"><div class="line-content">    <span class="ide">params</span><span class="op">*:</span> <span class="ide">Table</span>[<span class="ide">string</span>, <span class="ide">string</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">ScorperCallback</span><span class="op">*</span> <span class="op">=</span> <span class="kwd">proc</span> (<span class="ide">req</span>: <span class="ide">Request</span>): <span class="ide">Future</span>[<span class="ide">void</span>] {<span class="op">.</span><span class="ide">closure</span>, <span class="ide">gcsafe</span><span class="op">.</span>}</div></div><div class="line"><div class="line-content">  <span class="ide">Scorper</span><span class="op">*</span> <span class="op">=</span> <span class="kwd">ref</span> <span class="kwd">object</span> <span class="kwd">of</span> <span class="ide">StreamServer</span></div></div><div class="line"><div class="line-content">    <span class="com"># inherited (partial)</span></div></div><div class="line"><div class="line-content">    <span class="ide">sock</span><span class="op">*:</span> <span class="ide">AsyncFD</span>                <span class="com"># Socket</span></div></div><div class="line"><div class="line-content">    <span class="ide">local</span><span class="op">*:</span> <span class="ide">TransportAddress</span>      <span class="com"># Address</span></div></div><div class="line"><div class="line-content">    <span class="ide">status</span><span class="op">*:</span> <span class="ide">ServerStatus</span>         <span class="com"># Current server status</span></div></div><div class="line"><div class="line-content">    <span class="ide">flags</span><span class="op">*:</span> <span class="ide">set</span>[<span class="ide">ServerFlags</span>]      <span class="com"># Flags</span></div></div><div class="line"><div class="line-content">    <span class="ide">errorCode</span><span class="op">*:</span> <span class="ide">OSErrorCode</span></div></div><div class="line"><div class="line-content">  <span class="ide">MiddlewareProc</span><span class="op">*</span> <span class="op">=</span> <span class="kwd">proc</span> (<span class="ide">req</span>: <span class="ide">Request</span>): <span class="ide">Future</span>[<span class="ide">bool</span>]</div></div>  </code></pre>
-<h2>Error handling &amp; Exception effects</h2>
-<p>As <a href="https://github.com/bung87/scorper">  <code>scorper</code></a> make use of <a href="https://github.com/status-im/nim-chronos">  <code>chronos</code></a> for asynchronous procedures, the handling of errors and exceptions within this paradigm are of relevance.</p>
+<h4 id="readme-declaring-middleware">Declaring middleware:</h4>
+<pre><code><span class="hljs-keyword">import</span> scorper/scorpermacros
+
+<span class="hljs-keyword">proc</span> middleWare(req: <span class="hljs-type">Request</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">bool</span>] <span class="hljs-meta">{.async, postMiddleware.}</span> =
+  <span class="hljs-comment">## Do things here</span>
+  <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>
+  <span class="hljs-comment">## return false to prevent calling the next middleware</span></code></pre>
+<p>Middleware procedures return <code>bool</code> to indicate whether to continue the call-chain to the next middleware.  </p>
+<p>see <a href="https://github.com/bung87/scorper/blob/HEAD/tests/tmiddleware.nim">tmiddleware.nim</a> for more</p>
+<h2 id="readme-types">Types</h2>
+<pre><code><span class="hljs-keyword">type</span>
+  <span class="hljs-type">Request</span>* = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
+    meth*: <span class="hljs-type">HttpMethod</span>
+    headers*: <span class="hljs-type">HttpHeaders</span>
+    protocol*: <span class="hljs-keyword">tuple</span>[major, minor: <span class="hljs-type">int</span>]
+    url*: <span class="hljs-type">Url</span>
+    hostname*: <span class="hljs-type">string</span>
+    ip*: <span class="hljs-type">string</span>
+    params*: <span class="hljs-type">Table</span>[<span class="hljs-type">string</span>, <span class="hljs-type">string</span>]
+
+  <span class="hljs-type">ScorperCallback</span>* = <span class="hljs-keyword">proc</span> (req: <span class="hljs-type">Request</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.closure, gcsafe.}</span>
+  <span class="hljs-type">Scorper</span>* = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">StreamServer</span>
+    <span class="hljs-comment"># inherited (partial)</span>
+    sock*: <span class="hljs-type">AsyncFD</span>                <span class="hljs-comment"># Socket</span>
+    local*: <span class="hljs-type">TransportAddress</span>      <span class="hljs-comment"># Address</span>
+    status*: <span class="hljs-type">ServerStatus</span>         <span class="hljs-comment"># Current server status</span>
+    flags*: <span class="hljs-type">set</span>[<span class="hljs-type">ServerFlags</span>]      <span class="hljs-comment"># Flags</span>
+    errorCode*: <span class="hljs-type">OSErrorCode</span>
+  <span class="hljs-type">MiddlewareProc</span>* = <span class="hljs-keyword">proc</span> (req: <span class="hljs-type">Request</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">bool</span>]</code></pre>
+<h2 id="readme-error-handling--exception-effects">Error handling &amp; Exception effects</h2>
+<p>As <a href="https://github.com/bung87/scorper"><code>scorper</code></a> make use of <a href="https://github.com/status-im/nim-chronos"><code>chronos</code></a> for asynchronous procedures, the handling of errors and exceptions within this paradigm are of relevance.</p>
 <blockquote>
 <p><code>chronos</code> currently offers minimal support for exception effects and <code>raises</code>
 annotations. In general, during the <code>async</code> transformation, a generic
@@ -151,39 +319,34 @@ transformed, in order to catch any exceptions and transfer them to the <code>Fut
 <code>{.push raises: [Defect]}</code>, the intended effect propagation and checking is
 <strong>disabled</strong> for <code>async</code> functions.</p>
 </blockquote>
-<h2>Todos</h2>
+<h2 id="readme-todos">Todos</h2>
 <ul>
-<li>[ ] Parse JSON streamingly.</li>
-<li>[ ] CLI tool generate object oriented controller and routes.</li>
-<li>[x] Parse http request streamingly.</li>
-<li>[x] Parse form streamingly and lazyly.</li>
-<li>[x] Send file and attachement streamingly.</li>
-<li>[x] Http Basic auth, Bearer auth , Digest auth(planed).</li>
-<li>[x] Serve static files (env:StaticDir)</li>
-<li>[x] Parse JSON lazyly.</li>
-<li>[x] cookies module.</li>
-<li>[x] Better error control flow.</li>
-<li>[x] Auto render response respect client accepted content (acceptMime macro)type.</li>
-<li>[x] Chuncked file upload handle for large file.</li>
-<li>[x] https support</li>
-<li>[x] handle Resumable upload</li>
+<li><input disabled="disabled" type="checkbox" /> Parse JSON streamingly.  </li>
+<li><input disabled="disabled" type="checkbox" /> CLI tool generate object oriented controller and routes.  </li>
+<li><input checked disabled="disabled" type="checkbox" /> Parse http request streamingly.  </li>
+<li><input checked disabled="disabled" type="checkbox" /> Parse form streamingly and lazyly.  </li>
+<li><input checked disabled="disabled" type="checkbox" /> Send file and attachement streamingly.  </li>
+<li><input checked disabled="disabled" type="checkbox" /> Http Basic auth, Bearer auth , Digest auth(planed).  </li>
+<li><input checked disabled="disabled" type="checkbox" /> Serve static files (env:StaticDir)  </li>
+<li><input checked disabled="disabled" type="checkbox" /> Parse JSON lazyly.  </li>
+<li><input checked disabled="disabled" type="checkbox" /> cookies module.  </li>
+<li><input checked disabled="disabled" type="checkbox" /> Better error control flow.  </li>
+<li><input checked disabled="disabled" type="checkbox" /> Auto render response respect client accepted content (acceptMime macro)type.  </li>
+<li><input checked disabled="disabled" type="checkbox" /> Chuncked file upload handle for large file. </li>
+<li><input checked disabled="disabled" type="checkbox" /> https support </li>
+<li><input checked disabled="disabled" type="checkbox" /> handle Resumable upload</li>
 </ul>
-<h2>Contribution</h2>
-<p>check Todo list upon and <a href="https://github.com/bung87/scorper/issues">issues</a></p>
-<p>clone this repository, run <code>nimble install stage</code> , if you already have <code>stage</code> installed, run <code>stage init</code><br />
-<code>stage</code> is used for integrating with git commit hook, doing checking and code formatting.</p>
-<h2>Benchmark</h2>
-<p>  <a href="https://web-frameworks-benchmark.netlify.app/result?l=nim">Web Frameworks Benchmark</a></p>
-<p>  <a href="https://www.techempower.com/benchmarks/">TechEmpower benchmarks</a></p>
-<p>requires <code>wrk</code></p>
-<p><code>nimble benchmark</code><br />
-<code>nimble benchmarkserver</code></p>
-<h3>Report</h3>
-<p>runs on my MBP Dual-Core Intel Core i5 2.7 GHz ,8 GB memory.<br />
-scorper: <code>1.0.2</code><br />
-chronos: <code>3.0.1</code><br />
-nim version: <code>1.5.1</code>, <code>1.4.4</code></p>
-<pre>  <code>Running 30s test @ http://127.0.0.1:8888/
+<h2 id="readme-contribution">Contribution</h2>
+<p>check Todo list upon and <a href="https://github.com/bung87/scorper/issues">issues</a>  </p>
+<p>clone this repository, run <code>nimble install stage</code> , if you already have <code>stage</code> installed, run <code>stage init</code><br /><code>stage</code> is used for integrating with git commit hook, doing checking and code formatting.  </p>
+<h2 id="readme-benchmark">Benchmark</h2>
+<p><a href="https://web-frameworks-benchmark.netlify.app/result?l=nim">Web Frameworks Benchmark</a>  </p>
+<p><a href="https://www.techempower.com/benchmarks/">TechEmpower benchmarks</a>  </p>
+<p>requires <code>wrk</code>  </p>
+<p><code>nimble benchmark</code><br /><code>nimble benchmarkserver</code> </p>
+<h3 id="readme-report">Report</h3>
+<p>runs on my MBP Dual-Core Intel Core i5 2.7 GHz ,8 GB memory.<br />scorper: <code>1.0.2</code><br />chronos: <code>3.0.1</code><br />nim version: <code>1.5.1</code>, <code>1.4.4</code>  </p>
+<pre><code>Running 30s test @ http://127.0.0.1:8888/
   4 threads and 100 connections
   Thread Stats   Avg      Stdev     Max   +/- Stdev
     Latency     3.51ms    1.00ms  66.66ms   92.16%
@@ -192,90 +355,31 @@ nim version: <code>1.5.1</code>, <code>1.4.4</code></p>
 Requests/sec:  28441.14
 Transfer/sec:      3.12MB
 </code></pre>
-<h3>Conclusion</h3>
+<h3 id="readme-conclusion">Conclusion</h3>
 <p><em>Scorper</em> is almost ten thousands faster than <code>jester</code> with stdlib.  It is even a thousand times faster than <code>asynchttpserver</code></p>
-<h2>Misc features/limitations</h2>
-<p>The <code>mofuparser</code> use <code>SIMD</code> which relys on cpu support <code>SSE</code> or <code>AVX</code> instructions</p>
-<h2>Related projects</h2>
+<h2 id="readme-misc-featureslimitations">Misc features/limitations</h2>
+<p>The <code>mofuparser</code> use <code>SIMD</code> which relys on cpu support <code>SSE</code> or <code>AVX</code> instructions  </p>
+<h2 id="readme-related-projects">Related projects</h2>
 <p><a href="https://github.com/bung87/amysql">amysql</a>  Async MySQL Connector write in pure Nim. (support chronos with compile flag <code>-d:ChronosAsync</code>)</p>
-<h2>License</h2>
-<p>Apache License 2.0</p>
-<p>The Scorper logo was created and released to the Scorper project under the CC BY-SA 4.0 by <a href="https://ITwrx.org">https://ITwrx.org</a> and <a href="https://LuciusRafi.com">https://LuciusRafi.com</a></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        Apache License 2.0
-                    </p>
-                
+<h3 id="readme-sponsor">Sponsor</h3>
+<p>💙 Consider using my <a href="https://www.vultr.com/?ref=7263256">Vultr referral</a> if you need cloud hosting.</p>
+<h2 id="readme-license">License</h2>
+<p>Apache License 2.0  </p>
+<p>The Scorper logo was created and released to the Scorper project under the CC BY-SA 4.0 by <a href="https://itwrx.org/">https://ITwrx.org</a> and <a href="https://luciusrafi.com/">https://LuciusRafi.com</a>  </p>
 
-                
-                    <p> <a href="https://github.com/bung87/scorper">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

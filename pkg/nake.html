@@ -1,167 +1,444 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>nake · Nim Package Directory</title>
+  <meta name="description" content="make-like for Nim. Describe your builds as tasks!">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/nake.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="nake · Nim Package Directory">
+  <meta property="og:description" content="make-like for Nim. Describe your builds as tasks!">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/nake.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nake.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="nake · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="nake · Nim Package Directory">
+  <meta name="twitter:description" content="make-like for Nim. Describe your builds as tasks!">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nake.jpg">
+  <meta name="twitter:image:alt" content="nake · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">nake</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">build</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">automation</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">sortof</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">make-like for Nim. Describe your builds as tasks!</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install nake" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nake"
+           data-pagefind-sort="catalog:1466" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">nake</h1>
+      <span class="version">1.9.5</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>make-like for Nim. Describe your builds as tasks!</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=build">build</a>
+      
+        <a class="tag" href="/?tag=automation">automation</a>
+      
+        <a class="tag" href="/?tag=sortof">sortof</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <p class="no-readme"><i>The package README is not present or from an unsupported forge.</i></p>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
-
-                
-                    <p> <a href="https://github.com/fowlmouth/nake">Project website</a> </p>
-                
-
-                
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use nake">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
             </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install nake">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/fowlmouth/nake">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
         </div>
-    </div>
-</div>
-</div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>fowl</dd>
+          <dt>Owner</dt> <dd>fowlmouth</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2025-07-30</dd>
+          <dt>Stars</dt> <dd>150</dd>
+          
+          <dt>Forks</dt> <dd>12</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/fowlmouth/nake/releases/tag/1.9.5">1.9.5</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/fowlmouth/nake/blob/HEAD/nake.nimble">nake.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 0.10.2</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (4)</summary>
+          <ul><li><a href="/pkg/syslog.html">syslog</a></li><li><a href="/pkg/nimx.html">nimx</a></li><li><a href="/pkg/coverage.html">coverage</a></li><li><a href="/pkg/nimview.html">nimview</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>6</span></a>
+        
+        <a href="https://github.com/fowlmouth/nake/blob/HEAD/README.rst" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/fowlmouth/nake/stargazers">150</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/fowlmouth/nake/forks">12</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/fowlmouth/nake/issues">11</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/fowlmouth/nake/pulls">2</a></dd></div>
+  </dl>
+  <p>Repository created 2013-05-21. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 38</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 130 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 38. Values below.">
+        
+          <rect x="1" y="76" width="8" height="24"><title>2013: 9</title></rect>
+        
+          <rect x="11" y="82" width="8" height="18"><title>2014: 7</title></rect>
+        
+          <rect x="21" y="0" width="8" height="100"><title>2015: 38</title></rect>
+        
+          <rect x="31" y="66" width="8" height="34"><title>2016: 13</title></rect>
+        
+          <rect x="41" y="45" width="8" height="55"><title>2017: 21</title></rect>
+        
+          <rect x="51" y="63" width="8" height="37"><title>2018: 14</title></rect>
+        
+          <rect x="61" y="58" width="8" height="42"><title>2019: 16</title></rect>
+        
+          <rect x="71" y="24" width="8" height="76"><title>2020: 29</title></rect>
+        
+          <rect x="81" y="55" width="8" height="45"><title>2021: 17</title></rect>
+        
+          <rect x="91" y="74" width="8" height="26"><title>2022: 10</title></rect>
+        
+          <rect x="101" y="74" width="8" height="26"><title>2023: 10</title></rect>
+        
+          <rect x="111" y="89" width="8" height="11"><title>2024: 4</title></rect>
+        
+          <rect x="121" y="87" width="8" height="13"><title>2025: 5</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2013</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2013</dt><dd>9</dd><dt>2014</dt><dd>7</dd><dt>2015</dt><dd>38</dd><dt>2016</dt><dd>13</dd><dt>2017</dt><dd>21</dd><dt>2018</dt><dd>14</dd><dt>2019</dt><dd>16</dd><dt>2020</dt><dd>29</dd><dt>2021</dt><dd>17</dd><dt>2022</dt><dd>10</dd><dt>2023</dt><dd>10</dd><dt>2024</dt><dd>4</dd><dt>2025</dt><dd>5</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/fowlmouth/nake/releases/tag/1.9.5">1.9.5</a><time datetime="2025-07-30">2025-07-30</time></td>
+          <td>2025-07-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/fowlmouth/nake/releases/tag/1.9.4">1.9.4</a><time datetime="2021-03-13">2021-03-13</time></td>
+          <td>2021-03-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/fowlmouth/nake/releases/tag/1.9.3">1.9.3</a><time datetime="2018-09-06">2018-09-06</time></td>
+          <td>2018-09-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/fowlmouth/nake/releases/tag/1.9.2">1.9.2</a><time datetime="2018-05-04">2018-05-04</time></td>
+          <td>2018-05-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/fowlmouth/nake/releases/tag/1.9.1">1.9.1</a><time datetime="2017-10-02">2017-10-02</time></td>
+          <td>2017-10-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/fowlmouth/nake/releases/tag/1.9">1.9</a><time datetime="2017-03-29">2017-03-29</time></td>
+          <td>2017-03-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/fowlmouth/nake/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <pre>===========
+Nake readme
+===========
+
+Describe your `Nim &lt;http://nim-lang.org&gt;`_ builds as tasks. Example
+``nakefile.nim``:
+
+.. code:: nim
+
+    import nake
+
+    const
+      ExeName = "my_app"
+      BleedingEdgeFeatures = "-d:testFeature1 -d:testFeature2"
+
+    task "debug-build", "Build with unproven features":
+      if shell(nimExe, "c", BleedingEdgeFeatures, "-d:debug", ExeName):
+        ## zip up files or do something useful here?
+
+    task "run-tests":
+      # ...
+
+Now you can run tasks from the ``nakefile.nim``:
+
+.. code:: bash
+
+    $ nake debug-build
+
+
+Installation
+============
+
+Use `Nim's Nimble package manager &lt;https://github.com/nim-lang/nimble&gt;`_ to
+install the package and ``nake`` binary:
+
+.. code:: bash
+
+    $ nimble update
+    $ nimble install nake
+
+If a new version of ``nake`` is released, you can update to it by running
+those commands again. You can figure out the version you have installed by
+running ``nimble path nake``.
+
+
+Usage
+=====
+
+The ``nake`` command is just a shortcut for ``nim c -r nakefile $ARGS``:
+
+.. code:: bash
+
+    $ cd ~/my-project
+    $ nake debug-build
+
+Once the nakefile is built, you can run it manually with ``./nakefile``, but you
+can also run ``nake`` again. If nake detects that the source file is newer than
+the binary, the nakefile will be rebuilt again, otherwise it just runs the
+nakefile binary directly. Running ``nake`` in such case has an advantage of the
+nakefile being looked up in parent directories recirsively. You can always
+remove the ``nakefile`` and the ``nimcache`` directories if you need to force a
+rebuild.
+
+Most nakefiles will involve running some commands in a shell. To verify what
+the shell invocations do you can pass the ``-c`` or ``--careful`` switch to a
+``nake`` binary and then it will ask you to confirm each command being run:
+
+.. code:: bash
+
+    $ nake --careful install
+    Run? `nim c nake` [N/y]
+
+Note that this parameter only applies to nake's convenience `shell()
+&lt;http://fowlmouth.github.io/nake/gh_docs/master/nakelib.html#shell&gt;`_ and
+`direShell()
+&lt;http://fowlmouth.github.io/nake/gh_docs/master/nakelib.html#direShell&gt;`_
+procs, *malicious* nakefile authors will likely implement their own shell
+spawning process.
+
+If you run the nakefile without parameters or with the ``-t`` or ``--tasks``
+switch it will report the available tasks.  But if you run a nakefile with a
+specific task and this task doesn't exist, nake will report an error, list the
+available tasks and exit with a non zero status.
+
+In your nakefiles you can define the `defaultTask
+&lt;http://fowlmouth.github.io/nake/gh_docs/master/nakelib.html#defaultTask&gt;`_
+task.  This is a task which will be executed if the user runs ``nake`` without
+specifying a task. Example:
+
+.. code:: nim
+
+    task defaultTask, "Compiles binary":
+      if binaryRequiresRebuilding():
+        doStuffToCompileProgram()
+      else:
+        echo "Binary is fresh, anything else?"
+        listTasks()
+
+
+Documentation
+=============
+
+The documentation of ``nake`` can be found online at
+`http://fowlmouth.github.io/nake/ &lt;http://fowlmouth.github.io/nake/&gt;`_, but you
+can run the **docs** task of the included `nakefile.nim &lt;nakefile.nim&gt;`_ to
+generate the user API HTML documentation into a `nake.html file
+&lt;http://fowlmouth.github.io/nake/gh_docs/master/nake.html&gt;`_.  This
+documentation explains what symbols you can use other than the obvious `task()
+template &lt;http://fowlmouth.github.io/nake/gh_docs/master/nakelib.html#task&gt;`_
+to define tasks. If you installed using `Nimble
+&lt;https://github.com/nim-lang/nimble&gt;`_, you first need to go to your local
+`Nimble &lt;https://github.com/nim-lang/nimble&gt;`_ directory. UNIX example:
+
+.. code:: bash
+
+    $ cd `nimble path nake`
+    $ nim c -r nake docs
+    $ open nake.html
+
+The **docs** task will also generate HTML versions of all local RST files,
+which are indexed from the generated `theindex.html
+&lt;http://fowlmouth.github.io/nake/gh_docs/master/theindex.html&gt;`_.
+
+
+Development version
+===================
+
+Use `Nim's Nimble package manager &lt;https://github.com/nim-lang/nimble&gt;`_ to
+install locally the GitHub checkout:
+
+.. code:: bash
+
+    $ git clone https://github.com/fowlmouth/nake
+    $ cd nake
+    $ nimble install
+
+If you don't mind downloading the Git repository every time, you can also tell
+`Nimble &lt;https://github.com/nim-lang/nimble&gt;`_ to install the latest
+development version directly from Git:
+
+.. code:: bash
+
+    $ nimble update
+    $ nimble install -y nake@#head
+
+
+Nake has its own nakefile, it will build nake as a binary.
+
+.. code:: bash
+
+    $ cd ~/.nimble/libs/nake
+    $ nim c -r nakefile install
+
+
+License
+=======
+
+`MIT license &lt;LICENSE&gt;`_.
+
+
+Changes
+=======
+
+The changes are listed on the
+`releases page &lt;https://github.com/fowlmouth/nake/releases&gt;`_.
+</pre>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

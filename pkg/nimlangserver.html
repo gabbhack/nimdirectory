@@ -1,374 +1,347 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>nimlangserver · Nim Package Directory</title>
+  <meta name="description" content="The Nim language server implementation (based on nimsuggest)">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/nimlangserver.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="nimlangserver · Nim Package Directory">
+  <meta property="og:description" content="The Nim language server implementation (based on nimsuggest)">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/nimlangserver.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nimlangserver.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="nimlangserver · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="nimlangserver · Nim Package Directory">
+  <meta name="twitter:description" content="The Nim language server implementation (based on nimsuggest)">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nimlangserver.jpg">
+  <meta name="twitter:image:alt" content="nimlangserver · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">nimlangserver</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">lsp</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">nimsuggest</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">editor</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">ide-tools</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">The Nim language server implementation (based on nimsuggest)</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install nimlangserver" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nimlangserver"
+           data-pagefind-sort="catalog:1727" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">nimlangserver</h1>
+      <span class="version">1.18.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>The Nim language server implementation (based on nimsuggest)</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=lsp">lsp</a>
+      
+        <a class="tag" href="/?tag=nimsuggest">nimsuggest</a>
+      
+        <a class="tag" href="/?tag=editor">editor</a>
+      
+        <a class="tag" href="/?tag=ide-tools">ide-tools</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Nim Language Server</h1>
-<p>Nim Language Server, or <code>nimlangserver</code>, is a language server for Nim.</p>
-<h2>Installation</h2>
-<p><strong>IMPORTANT</strong> you might want to use latest build of the <code>nimlangserver</code> and/or build it from source.</p>
-<p><code>nimlangserver</code> requires <code>nimble &gt;= 0.16.1</code></p>
-<h3>Installing binaries</h3>
-<p><em>NB:</em> <code>nimlangserver</code> requires <code>nimsuggest</code> version that supports <code>--v3</code>:</p>
-<ul>
-<li><code>devel</code> containing <a href="https://github.com/nim-lang/Nim/pull/19826">19826</a></li>
-<li>1.6+ containing <a href="https://github.com/nim-lang/Nim/pull/19892">19892</a></li>
-</ul>
-<p>You can install the latest release into <code>$HOME/.nimble/bin</code> using e.g.:</p>
-<pre>  <code class="language-sh">nimble install nimlangserver
-</code></pre>
-<h3>From Source</h3>
-<pre>  <code class="language-bash">nimble build
-</code></pre>
-<h3>VSCode</h3>
-<ul>
-<li><a href="https://github.com/nim-lang/vscode-nim">vscode-nim</a> has support for <code>nimlangserver</code>. Follow the instructions at:
-https://github.com/nim-lang/vscode-nim#using</li>
-</ul>
-<h3>Sublime Text</h3>
-<p>Install <a href="https://packagecontrol.io/packages/LSP-nimlangserver">LSP-nimlangserver</a> from Package Control.</p>
-<h3>Zed Editor</h3>
-<p>Install <a href="https://github.com/foxoman/zed-nim">Nim Extenstion</a> from the Zed Editor extensions.</p>
-<h3>Neovim</h3>
-<ul>
-<li><a href="https://neovim.io/doc/user/lsp.html">lsp</a> Neovim has built-in LSP support. Although, you might want to use something like <a href="https://github.com/neovim/nvim-lspconfig">lsp-config</a> to take care of the boilerplate code for the most LSP configurations. Install <code>lsp-config</code> using your favourite plugin manager an place the following code into your <code>init.vim</code> config:</li>
-</ul>
-<pre>  <code class="language-lua">lua &lt;&lt;EOF
-
-require&apos;lspconfig&apos;.nim_langserver.setup{
-  settings = {
-    nim = {
-      nimsuggestPath = &quot;~/.nimble/bin/custom_lang_server_build&quot;
-    }
-  }
-}
-
-EOF
-</code></pre>
-<p>Change configuration to your liking (most probably you don&apos;t need to provide any settings at all, defaults should work fine for the majority of the users). You might also want to read <code>lsp-config</code> documentation to setup key bindings, autocompletion and so on.</p>
-<p><strong>IMPORTANT</strong> you might want to use latest build of the <code>nimlangserver</code> and/or build it from source.</p>
-<h3>VIM/Neovim</h3>
-<ul>
-<li><a href="https://github.com/neoclide/coc.nvim">coc.nvim</a> supports both classical VIM as well as Neovim. It also supports vscode-like <code>coc-settings.json</code> for LSP configuration. Install the plugin via your favourite plugin manager, create <code>coc-settings.json</code> alongside your <code>init.vim</code> and add the following contents to it:</li>
-</ul>
-<pre>  <code class="language-json">{
-  &quot;languageserver&quot;: {
-    &quot;nim&quot;: {
-      &quot;command&quot;: &quot;nimlangserver&quot;,
-      &quot;filetypes&quot;: [&quot;nim&quot;],
-      &quot;trace.server&quot;: &quot;verbose&quot;,
-      &quot;settings&quot;: {
-        &quot;nim&quot;: {
-          &quot;nimsuggestPath&quot;: &quot;~/.nimble/bin/nimsuggest&quot;
-        }
-      }
-    }
-  }
-}
-</code></pre>
-<p>Of course, change the configuration to your liking. You might also want to read <code>coc.nvim</code> documentation to setup key bindings, autocompletion and so on.</p>
-<h2>Configuration Options</h2>
-<ul>
-<li><code>nim.projectMapping</code> - configure how <code>nimsuggest</code> should be started. Here it is sample configuration for <code>VScode</code>. We don&apos;t want <code>nimlangserver</code> to start <code>nimsuggest</code> for each file and this configuration will allow configuring pair <code>projectFile</code>/<code>fileRegex</code> so when one of the regexp in the list matches current file then <code>nimls</code> will use <code>root</code> to start <code>nimsuggest</code>. In case there are no matches <code>nimlangserver</code> will try to guess the most suitable project root.</li>
-</ul>
-<pre>  <code class="language-json">{
-    &quot;nim.projectMapping&quot;: [{
-        // open files under tests using one nimsuggest instance started with root = test/all.nim
-        &quot;projectFile&quot;: &quot;tests/all.nim&quot;,
-        &quot;fileRegex&quot;: &quot;tests/.*\\.nim&quot;
-    }, {
-        // everything else - use main.nim as root.
-        &quot;projectFile&quot;: &quot;main.nim&quot;,
-        &quot;fileRegex&quot;: &quot;.*\\.nim&quot;
-    }]
-}
-</code></pre>
-<p>Note when in a nimble project, <code>nimble</code> will drive the entry points for <code>nimsuggest</code>.</p>
-<ul>
-<li><code>nim.timeout</code> - the request timeout in ms after which <code>nimlangserver</code> will restart the language server. If not specified the default is 2 minutes.</li>
-<li><code>nim.nimsuggestPath</code> - the path to the <code>nimsuggest</code>. The default is <code>&quot;nimsuggest&quot;</code>.</li>
-<li><code>nim.autoCheckFile</code> - check the file on the fly</li>
-<li><code>nim.autoCheckProject</code> - check the project after saving the file</li>
-<li><code>nim.autoRestart</code> - auto restart once in case of <code>nimsuggest</code> crash. Note that
-the server won&apos;t restart if there weren&apos;t any successful calls after the last
-restart.</li>
-<li><code>nim.workingDirectoryMapping</code> - configure the working directory for specific projects.</li>
-<li><code>nim.checkOnSave</code> - check the file on save.</li>
-<li><code>nim.logNimsuggest</code> - enable logging for <code>nimsuggest</code>.</li>
-<li><code>nim.inlayHints</code> - configure inlay hints.</li>
-<li><code>nim.notificationVerbosity</code> - configure the verbosity of notifications. Can be set to <code>&quot;none&quot;</code>, <code>&quot;error&quot;</code>, <code>&quot;warning&quot;</code>, or <code>&quot;info&quot;</code>.</li>
-<li><code>nim.formatOnSave</code> - format the file on save. Requires <code>nph</code> to be available in the PATH.</li>
-<li><code>nim.nimsuggestIdleTimeout</code> - the timeout in ms after which an idle <code>nimsuggest</code> will be stopped. If not specified the default is 120 seconds.</li>
-<li><code>nim.useNimCheck</code> - use <code>nim check</code> instead of <code>nimsuggest</code> for linting. Defaults to <code>true</code>.</li>
-</ul>
-<h2>Features</h2>
-<p><code>nimlangserver</code> supports the following LSP features:</p>
-<ul>
-<li>Initialize</li>
-<li>Completions</li>
-<li>Hover</li>
-<li>Goto definition</li>
-<li>Goto declaration</li>
-<li>Goto type definition</li>
-<li>Document symbols</li>
-<li>Find references</li>
-<li>Code actions</li>
-<li>Prepare rename</li>
-<li>Rename symbols</li>
-<li>Inlay hints</li>
-<li>Signature help</li>
-<li>Document formatting (Requires <code>nph</code> to be available in the PATH.)</li>
-<li>Execute command</li>
-<li>Workspace symbols</li>
-<li>Document highlight</li>
-<li>Shutdown</li>
-<li>Exit</li>
-</ul>
-<p>You can install <code>nimlangserver</code> using the instructions for your text editor below:</p>
-<h3>Extension methods</h3>
-<p>In addition to the standard <code>LSP</code> methods, <code>nimlangserver</code> provides additional nim specific methods.</p>
-<h3>  <code>extension/macroExpand</code></h3>
-<ul>
-<li>Request:</li>
-</ul>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">  <span class="ide">ExpandTextDocumentPositionParams</span><span class="op">*</span> <span class="op">=</span> <span class="kwd">ref</span> <span class="kwd">object</span> <span class="kwd">of</span> <span class="ide">RootObj</span></div></div><div class="line"><div class="line-content">    <span class="ide">textDocument</span><span class="op">*:</span> <span class="ide">TextDocumentIdentifier</span></div></div><div class="line"><div class="line-content">    <span class="ide">position</span><span class="op">*:</span> <span class="ide">Position</span></div></div><div class="line"><div class="line-content">    <span class="ide">level</span><span class="op">*:</span> <span class="ide">Option</span>[<span class="ide">int</span>]</div></div>  </code></pre>
-<p>Where:</p>
-<ul>
-<li><code>position</code> is the position in the document.</li>
-<li><code>textDocument</code> is the document.</li>
-<li><code>level</code> is the how much levels to expand from the current position</li>
-</ul>
-<ul>
-<li>Response:</li>
-</ul>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">  <span class="ide">ExpandResult</span><span class="op">*</span> <span class="op">=</span> <span class="kwd">ref</span> <span class="kwd">object</span> <span class="kwd">of</span> <span class="ide">RootObj</span></div></div><div class="line"><div class="line-content">    <span class="ide">range</span><span class="op">*:</span> <span class="ide">Range</span></div></div><div class="line"><div class="line-content">    <span class="ide">content</span><span class="op">*:</span> <span class="ide">string</span></div></div>  </code></pre>
-<p>Where:</p>
-<ul>
-<li><code>content</code> is the expand result</li>
-<li><code>range</code> is the original range of the request.</li>
-</ul>
-<p>Here it is sample request/response:</p>
-<pre>  <code>[Trace - 11:10:09 AM] Sending request &apos;extension/macroExpand - (141)&apos;.
-Params: {
-  &quot;textDocument&quot;: {
-    &quot;uri&quot;: &quot;file:///.../tests/projects/hw/hw.nim&quot;
-  },
-  &quot;position&quot;: {
-    &quot;line&quot;: 27,
-    &quot;character&quot;: 2
-  },
-  &quot;level&quot;: 1
-}
-
-
-[Trace - 11:10:10 AM] Received response &apos;extension/macroExpand - (141)&apos; in 309ms.
-Result: {
-  &quot;range&quot;: {
-    &quot;start&quot;: {
-      &quot;line&quot;: 27,
-      &quot;character&quot;: 0
-    },
-    &quot;end&quot;: {
-      &quot;line&quot;: 28,
-      &quot;character&quot;: 19
-    }
-  },
-  &quot;content&quot;: &quot;  block:\n    template field1(): untyped =\n      a.field1\n\n    template field2(): untyped =\n      a.field2\n\n    field1 = field2&quot;
-}
-
-</code></pre>
-<h3>VSCode</h3>
-<p>Install the <code>vscode-nim</code> extension from <a href="https://github.com/nim-lang/vscode-nim">here</a></p>
-<h3>Emacs</h3>
-<ul>
-<li>Install <a href="https://github.com/emacs-lsp/lsp-mode">lsp-mode</a> and <code>nim-mode</code> from melpa and add the following to your
-config:</li>
-</ul>
-<pre>  <code class="language-elisp">(add-hook &apos;nim-mode-hook #&apos;lsp)
-</code></pre>
-<h2>Transport</h2>
-<p><code>nimlangserver</code> supports two transport modes:</p>
-<ul>
-<li>stdio</li>
-<li>socket</li>
-</ul>
-<p>To use socket mode, start <code>nimlangserver</code> with the <code>--socket</code> flag. You can set the port using the <code>--port</code> flag. If you don&apos;t specify the port, <code>nimlangserver</code> will automatically find an open port and print it in the console.</p>
-<h2>Related Projects</h2>
-<ul>
-<li>
-<p>  <a href="https://github.com/PMunch/nimlsp">nimlsp</a></p>
-<p>Both <code>nimlangserver</code> and <code>nimlsp</code> are based on <code>nimsuggest</code>, but the main
-difference is that <code>nimlsp</code> has a single specific version of <code>nimsuggest</code>
-embedded in the server executable, while <code>nimlangserver</code> launches <code>nimsuggest</code>
-as an external process. This allows <code>nimlangserver</code> to handle any <code>nimsuggest</code>
-crashes more gracefully.</p>
-</li>
-</ul>
-<h2>License</h2>
-<p>MIT</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
-
-                
-                    <p> <a href="https://github.com/nim-lang/langserver">Project website</a> </p>
-                
-
-                
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use nimlangserver">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
             </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install nimlangserver">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/nim-lang/langserver">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
         </div>
-    </div>
-</div>
-</div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>The core Nim team</dd>
+          <dt>Owner</dt> <dd>nim-lang</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-12-02</dd>
+          <dt>Stars</dt> <dd>320</dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">19,521</a></dd>
+          <dt>Forks</dt> <dd>55</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/nim-lang/langserver/releases/tag/v1.18.0">v1.18.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/nim-lang/langserver/blob/HEAD/nimlangserver.nimble">nimlangserver.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.4.2</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>12</span></a>
+        
+        <a href="https://github.com/nim-lang/langserver/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/nim-lang/langserver/stargazers">320</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/nim-lang/langserver/forks">55</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/nim-lang/langserver/issues">39</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/nim-lang/langserver/pulls">17</a></dd></div>
+  </dl>
+  <p>Repository created 2018-06-06. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+    <p><a href="#releases">19,521 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 72</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 80 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 72. Values below.">
+        
+          <rect x="1" y="81" width="8" height="19"><title>2018: 14</title></rect>
+        
+          <rect x="11" y="92" width="8" height="8"><title>2019: 6</title></rect>
+        
+          <rect x="21" y="96" width="8" height="4"><title>2020: 3</title></rect>
+        
+          <rect x="41" y="0" width="8" height="100"><title>2022: 72</title></rect>
+        
+          <rect x="51" y="19" width="8" height="81"><title>2023: 58</title></rect>
+        
+          <rect x="61" y="8" width="8" height="92"><title>2024: 66</title></rect>
+        
+          <rect x="71" y="25" width="8" height="75"><title>2025: 54</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2018</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2018</dt><dd>14</dd><dt>2019</dt><dd>6</dd><dt>2020</dt><dd>3</dd><dt>2022</dt><dd>72</dd><dt>2023</dt><dd>58</dd><dt>2024</dt><dd>66</dd><dt>2025</dt><dd>54</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <div class="download-summary">
+        <div>
+          <h2>Release file downloads</h2>
+          <strong>19,521</strong>
+          <span>All versions · all time</span>
+        </div>
+        
+          <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="31.883612519850416 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="14.635520721274524 100" stroke-dashoffset="-31.883612519850416" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="53.48086675887506 100" stroke-dashoffset="-46.51913324112494" transform="rotate(-90 51 51)"/>
+            
+          </svg>
+          <dl class="split-key">
+            <div><dt>v1.12.0</dt><dd>31.9%</dd></div><div><dt>v1.14.0</dt><dd>14.6%</dd></div><div><dt>Other versions</dt><dd>53.5%</dd></div>
+          </dl>
+        
       </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+      <p>GitHub release files only. Excludes automatic source archives and doesn’t measure installs.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th><th>Share</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/langserver/releases/tag/v1.18.0">v1.18.0</a><time datetime="2026-11-16">2026-11-16</time></td>
+          <td>2026-11-16</td>
+          <td>848</td>
+          <td>4.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/langserver/releases/tag/v1.16.0">v1.16.0</a><time datetime="2026-10-09">2026-10-09</time></td>
+          <td>2026-10-09</td>
+          <td>1,519</td>
+          <td>7.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/langserver/releases/tag/v1.14.0">v1.14.0</a><time datetime="2026-05-08">2026-05-08</time></td>
+          <td>2026-05-08</td>
+          <td>2,857</td>
+          <td>14.6%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/langserver/releases/tag/v1.12.0">v1.12.0</a><time datetime="2025-05-05">2025-05-05</time></td>
+          <td>2025-05-05</td>
+          <td>6,224</td>
+          <td>31.9%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/langserver/releases/tag/v1.10.2">v1.10.2</a><time datetime="2025-03-27">2025-03-27</time></td>
+          <td>2025-03-27</td>
+          <td>1,077</td>
+          <td>5.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/langserver/releases/tag/v1.10.0">v1.10.0</a><time datetime="2025-03-19">2025-03-19</time></td>
+          <td>2025-03-19</td>
+          <td>420</td>
+          <td>2.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/langserver/releases/tag/v1.8.1">v1.8.1</a><time datetime="2025-01-21">2025-01-21</time></td>
+          <td>2025-01-21</td>
+          <td>1,075</td>
+          <td>5.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/langserver/releases/tag/v1.8.0">v1.8.0</a><time datetime="2025-01-15">2025-01-15</time></td>
+          <td>2025-01-15</td>
+          <td>92</td>
+          <td>0.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/langserver/releases/tag/v1.6.0">v1.6.0</a><time datetime="2024-09-24">2024-09-24</time></td>
+          <td>2024-09-24</td>
+          <td>967</td>
+          <td>5.0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/langserver/releases/tag/v1.4.0">v1.4.0</a><time datetime="2024-07-18">2024-07-18</time></td>
+          <td>2024-07-18</td>
+          <td>2,396</td>
+          <td>12.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/langserver/releases/tag/v1.2.0">v1.2.0</a><time datetime="2024-02-05">2024-02-05</time></td>
+          <td>2024-02-05</td>
+          <td>1,964</td>
+          <td>10.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/langserver/releases/tag/latest">latest</a> <small>Pre-release</small><time datetime="2023-02-13">2023-02-13</time></td>
+          <td>2023-02-13</td>
+          <td>82</td>
+          <td>0.4%</td>
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/nim-lang/langserver/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-nim-language-server">Nim Language Server</h1>
+<p><a href="https://deepwiki.com/nim-lang/langserver"><img src="https://deepwiki.com/badge.svg" alt="Ask DeepWiki" loading="lazy" /></a></p>
+<p><code>nimlangserver</code> is a language server for Nim. It can run as an <strong>LSP server</strong> for editors and IDEs, or as an <strong>MCP server</strong> for AI coding agents such as GitHub Copilot, Claude Code, and Gemini.</p>
+<p><strong><a href="https://nim-lang.github.io/langserver">Read the docs →</a></strong></p>
+<h2 id="readme-quick-install">Quick install</h2>
+<pre><code>nimble install <span class="hljs-attr">-g</span> nimlangserver</code></pre>
+<p>Requires <code>nimble &gt;= 0.16.1</code> and a <code>nimsuggest</code> that supports <code>--v3</code> (Nim 1.6+ or devel).</p>
+<h2 id="readme-demo">Demo</h2>
+<p>LSP:</p>
+<p><a href="https://asciinema.org/a/1051138"><img src="https://asciinema.org/a/1051138.svg" alt="LCP mode demo" loading="lazy" /></a></p>
+<p>MCP:</p>
+<p><a href="https://asciinema.org/a/1021003"><img src="https://asciinema.org/a/1021003.svg" alt="MCP mode demo" loading="lazy" /></a></p>
+<h2 id="readme-related-projects">Related projects</h2>
+<ul>
+<li><a href="https://github.com/PMunch/nimlsp">nimlsp</a> — an alternative Nim language server with <code>nimsuggest</code> embedded directly in the binary.</li>
+</ul>
+<h2 id="readme-license">License</h2>
+<p>MIT</p>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

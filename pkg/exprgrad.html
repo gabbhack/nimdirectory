@@ -1,159 +1,319 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>exprgrad · Nim Package Directory</title>
+  <meta name="description" content="An experimental deep learning framework">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/exprgrad.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="exprgrad · Nim Package Directory">
+  <meta property="og:description" content="An experimental deep learning framework">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/exprgrad.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/exprgrad.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="exprgrad · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="exprgrad · Nim Package Directory">
+  <meta name="twitter:description" content="An experimental deep learning framework">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/exprgrad.jpg">
+  <meta name="twitter:image:alt" content="exprgrad · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">exprgrad</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">machine-learning</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">nn</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">neural</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">tensor</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">array</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">matrix</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">ndarray</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">dsl</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">automatic-differentiation</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">An experimental deep learning framework</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install exprgrad" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:exprgrad"
+           data-pagefind-sort="catalog:694" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">exprgrad</h1>
+      <span class="version">0.1.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>An experimental deep learning framework</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=machine-learning">machine-learning</a>
+      
+        <a class="tag" href="/?tag=nn">nn</a>
+      
+        <a class="tag" href="/?tag=neural">neural</a>
+      
+        <a class="tag" href="/?tag=tensor">tensor</a>
+      
+        <a class="tag" href="/?tag=array">array</a>
+      
+        <a class="tag" href="/?tag=matrix">matrix</a>
+      
+        <a class="tag" href="/?tag=ndarray">ndarray</a>
+      
+        <a class="tag" href="/?tag=dsl">dsl</a>
+      
+        <a class="tag" href="/?tag=automatic-differentiation">automatic-differentiation</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Exprgrad</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use exprgrad">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install exprgrad">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/can-lehmann/exprgrad">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Can Joshua Lehmann</dd>
+          <dt>Owner</dt> <dd>can-lehmann</dd>
+          <dt>License</dt> <dd>Apache License 2.0</dd>
+          <dt>Last commit</dt> <dd>2022-12-30</dd>
+          <dt>Stars</dt> <dd>122</dd>
+          
+          <dt>Forks</dt> <dd>1</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/can-lehmann/exprgrad/releases/tag/v0.1.0">v0.1.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/can-lehmann/exprgrad/blob/HEAD/exprgrad.nimble">exprgrad.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.6.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>3</span></a>
+        
+        <a href="https://github.com/can-lehmann/exprgrad/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/can-lehmann/exprgrad/stargazers">122</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/can-lehmann/exprgrad/forks">1</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/can-lehmann/exprgrad/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/can-lehmann/exprgrad/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2021-10-06. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 40</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 50 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 40. Values below.">
+        
+          <rect x="1" y="17" width="8" height="83"><title>2021: 33</title></rect>
+        
+          <rect x="11" y="17" width="8" height="83"><title>2022: 33</title></rect>
+        
+          <rect x="21" y="0" width="8" height="100"><title>2023: 40</title></rect>
+        
+          <rect x="31" y="70" width="8" height="30"><title>2024: 12</title></rect>
+        
+          <rect x="41" y="92" width="8" height="8"><title>2025: 3</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2021</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2021</dt><dd>33</dd><dt>2022</dt><dd>33</dd><dt>2023</dt><dd>40</dd><dt>2024</dt><dd>12</dd><dt>2025</dt><dd>3</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/can-lehmann/exprgrad/releases/tag/v0.1.0">v0.1.0</a><time datetime="2022-10-22">2022-10-22</time></td>
+          <td>2022-10-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/can-lehmann/exprgrad/releases/tag/v0.0.2">v0.0.2</a><time datetime="2022-04-13">2022-04-13</time></td>
+          <td>2022-04-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/can-lehmann/exprgrad/releases/tag/v0.0.1">v0.0.1</a> <small>Pre-release</small><time datetime="2022-01-28">2022-01-28</time></td>
+          <td>2022-01-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/can-lehmann/exprgrad/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-exprgrad">Exprgrad</h1>
 <p>Exprgrad is an experimental deep learning framework for Nim based on a differentiable array programming language.
-Exprgrad makes creating and training neural networks easy:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">std</span><span class="op">/</span><span class="ide">random</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">exprgrad</span>, <span class="ide">exprgrad</span><span class="op">/</span><span class="ide">layers</span><span class="op">/</span>[<span class="ide">base</span>, <span class="ide">dnn</span>]</div></div><div class="line"><div class="line-content"><span class="ide">randomize</span>(<span class="num">10</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">net</span> <span class="op">=</span> <span class="ide">input</span>(<span class="str">&quot;x&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="op">.</span><span class="ide">dense</span>(<span class="num">2</span>, <span class="num">4</span>)<span class="op">.</span><span class="ide">leakyRelu</span>()  <span class="com"># 1st Layer</span></div></div><div class="line"><div class="line-content">    <span class="op">.</span><span class="ide">dense</span>(<span class="num">4</span>, <span class="num">1</span>)<span class="op">.</span><span class="ide">sigmoid</span>()    <span class="com"># 2nd Layer</span></div></div><div class="line"><div class="line-content">    <span class="op">.</span><span class="ide">target</span>(<span class="str">&quot;predict&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="op">.</span><span class="ide">mse</span>(<span class="ide">input</span>(<span class="str">&quot;y&quot;</span>))          <span class="com"># Loss</span></div></div><div class="line"><div class="line-content">    <span class="op">.</span><span class="ide">target</span>(<span class="str">&quot;loss&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="op">.</span><span class="ide">backprop</span>(<span class="ide">gradientDescent</span><span class="op">.</span><span class="ide">makeOpt</span>(<span class="ide">rate</span><span class="op">=</span><span class="num">0.1</span>)) <span class="com"># Train</span></div></div><div class="line"><div class="line-content">    <span class="op">.</span><span class="ide">target</span>(<span class="str">&quot;train&quot;</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">model</span> <span class="op">=</span> <span class="ide">compile</span>[<span class="ide">float32</span>](<span class="ide">net</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">trainX</span> <span class="op">=</span> <span class="ide">Tensor</span><span class="op">.</span><span class="ide">new</span>([<span class="num">4</span>, <span class="num">2</span>], <span class="op">@</span>[<span class="ide">float32</span> <span class="num">0</span>, <span class="num">0</span>, <span class="num">0</span>, <span class="num">1</span>, <span class="num">1</span>, <span class="num">0</span>, <span class="num">1</span>, <span class="num">1</span>])</div></div><div class="line"><div class="line-content">  <span class="ide">trainY</span> <span class="op">=</span> <span class="ide">Tensor</span><span class="op">.</span><span class="ide">new</span>([<span class="num">4</span>, <span class="num">1</span>], <span class="op">@</span>[<span class="ide">float32</span> <span class="num">0</span>, <span class="num">1</span>, <span class="num">1</span>, <span class="num">0</span>])</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">epoch</span> <span class="kwd">in</span> <span class="num">0.</span><span class="op">.&lt;</span><span class="num">5000</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">model</span><span class="op">.</span><span class="ide">apply</span>(<span class="str">&quot;train&quot;</span>, {<span class="str">&quot;x&quot;</span>: <span class="ide">trainX</span>, <span class="str">&quot;y&quot;</span>: <span class="ide">trainY</span>})</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">model</span><span class="op">.</span><span class="ide">call</span>(<span class="str">&quot;predict&quot;</span>, {<span class="str">&quot;x&quot;</span>: <span class="ide">trainX</span>})</div></div>  </code></pre>
+Exprgrad makes creating and training neural networks easy: </p>
+<pre><code><span class="hljs-keyword">import</span> std/random
+<span class="hljs-keyword">import</span> exprgrad, exprgrad/layers/[base, dnn]
+randomize(<span class="hljs-number">10</span>)
+
+<span class="hljs-keyword">let</span>
+  net = input(<span class="hljs-string">"x"</span>)
+    .dense(<span class="hljs-number">2</span>, <span class="hljs-number">4</span>).leakyRelu()  <span class="hljs-comment"># 1st Layer</span>
+    .dense(<span class="hljs-number">4</span>, <span class="hljs-number">1</span>).sigmoid()    <span class="hljs-comment"># 2nd Layer</span>
+    .target(<span class="hljs-string">"predict"</span>)
+    .mse(input(<span class="hljs-string">"y"</span>))          <span class="hljs-comment"># Loss</span>
+    .target(<span class="hljs-string">"loss"</span>)
+    .backprop(gradientDescent.makeOpt(rate=<span class="hljs-number">0</span>.<span class="hljs-number">1</span>)) <span class="hljs-comment"># Train</span>
+    .target(<span class="hljs-string">"train"</span>)
+  model = compile[<span class="hljs-type">float32</span>](net)
+
+<span class="hljs-keyword">let</span>
+  trainX = <span class="hljs-type">Tensor</span>.new([<span class="hljs-number">4</span>, <span class="hljs-number">2</span>], @[<span class="hljs-type">float32</span> <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">1</span>, <span class="hljs-number">1</span>, <span class="hljs-number">0</span>, <span class="hljs-number">1</span>, <span class="hljs-number">1</span>])
+  trainY = <span class="hljs-type">Tensor</span>.new([<span class="hljs-number">4</span>, <span class="hljs-number">1</span>], @[<span class="hljs-type">float32</span> <span class="hljs-number">0</span>, <span class="hljs-number">1</span>, <span class="hljs-number">1</span>, <span class="hljs-number">0</span>])
+
+<span class="hljs-keyword">for</span> epoch <span class="hljs-keyword">in</span> <span class="hljs-number">0</span>..&lt;<span class="hljs-number">5000</span>:
+  model.apply(<span class="hljs-string">"train"</span>, {<span class="hljs-string">"x"</span>: trainX, <span class="hljs-string">"y"</span>: trainY})
+
+echo model.call(<span class="hljs-string">"predict"</span>, {<span class="hljs-string">"x"</span>: trainX})</code></pre>
 <p>Because exprgrad is based on a custom differentiable programming language, we do not need to rely on its built in layers.
 Instead we can also specify the same model in terms of scalar operations on tensors.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com"># Layer 1</span></div></div><div class="line"><div class="line-content"><span class="ide">hidden</span><span class="op">*</span>[<span class="ide">y</span>, <span class="ide">x</span>] <span class="op">++=</span> <span class="ide">input</span>(<span class="str">&quot;x&quot;</span>)[<span class="ide">y</span>, <span class="ide">it</span>] <span class="op">*</span> <span class="ide">param</span>([<span class="num">2</span>, <span class="num">4</span>])[<span class="ide">it</span>, <span class="ide">x</span>] <span class="op">|</span> (<span class="ide">y</span>, <span class="ide">x</span>, <span class="ide">it</span>)</div></div><div class="line"><div class="line-content"><span class="ide">hidden</span>[<span class="ide">y</span>, <span class="ide">x</span>] <span class="op">++=</span> <span class="ide">param</span>([<span class="num">4</span>])[<span class="ide">x</span>] <span class="op">|</span> (<span class="ide">y</span>, <span class="ide">x</span>)</div></div><div class="line"><div class="line-content"><span class="ide">hiddenRelu</span><span class="op">*</span>{<span class="ide">it</span>} <span class="op">++=</span> <span class="ide">select</span>(<span class="ide">hidden</span>{<span class="ide">it</span>} <span class="op">&lt;=</span> <span class="num">0.0</span>, <span class="num">0.1</span> <span class="op">*</span> <span class="ide">hidden</span>{<span class="ide">it</span>}, <span class="ide">hidden</span>{<span class="ide">it</span>}) <span class="op">|</span> <span class="ide">it</span></div></div><div class="line"><div class="line-content"><span class="com"># Layer 2</span></div></div><div class="line"><div class="line-content"><span class="ide">output</span><span class="op">*</span>[<span class="ide">y</span>, <span class="ide">x</span>] <span class="op">++=</span> <span class="ide">hiddenRelu</span>[<span class="ide">y</span>, <span class="ide">it</span>] <span class="op">*</span> <span class="ide">param</span>([<span class="num">4</span>, <span class="num">1</span>])[<span class="ide">it</span>, <span class="ide">x</span>] <span class="op">|</span> (<span class="ide">y</span>, <span class="ide">x</span>, <span class="ide">it</span>)</div></div><div class="line"><div class="line-content"><span class="ide">output</span>[<span class="ide">y</span>, <span class="ide">x</span>] <span class="op">++=</span> <span class="ide">param</span>([<span class="num">1</span>])[<span class="ide">x</span>] <span class="op">|</span> (<span class="ide">y</span>, <span class="ide">x</span>)</div></div><div class="line"><div class="line-content"><span class="ide">outputSigmoid</span><span class="op">*</span>{<span class="ide">it</span>} <span class="op">++=</span> <span class="num">1.0</span> <span class="op">/</span> (<span class="num">1.0</span> <span class="op">+</span> <span class="ide">exp</span>(<span class="op">-</span><span class="ide">output</span>{<span class="ide">it</span>})) <span class="op">|</span> <span class="ide">it</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">pred</span> <span class="op">=</span> <span class="ide">outputSigmoid</span><span class="op">.</span><span class="ide">target</span>(<span class="str">&quot;predict&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">loss</span><span class="op">*</span>[<span class="num">0</span>] <span class="op">++=</span> <span class="ide">sq</span>(<span class="ide">pred</span>{<span class="ide">it</span>} <span class="op">-</span> <span class="ide">input</span>(<span class="str">&quot;y&quot;</span>){<span class="ide">it</span>}) <span class="op">|</span> <span class="ide">it</span> <span class="com"># Loss</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">optim</span>(<span class="ide">param</span>: <span class="kwd">var</span> <span class="ide">Fun</span>, <span class="ide">grad</span>: <span class="ide">Fun</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">param</span>{<span class="ide">it</span>} <span class="op">++=</span> <span class="op">-</span><span class="num">0.1</span> <span class="op">*</span> <span class="ide">grad</span>{<span class="ide">it</span>} <span class="op">|</span> <span class="ide">it</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">net</span> <span class="op">=</span> <span class="ide">loss</span><span class="op">.</span><span class="ide">target</span>(<span class="str">&quot;loss&quot;</span>)<span class="op">.</span><span class="ide">backprop</span>(<span class="ide">optim</span>)<span class="op">.</span><span class="ide">target</span>(<span class="str">&quot;train&quot;</span>) <span class="com"># Train</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">model</span> <span class="op">=</span> <span class="ide">compile</span>[<span class="ide">float32</span>](<span class="ide">net</span>)</div></div>  </code></pre>
-<p>Since exprgrad&apos;s compiler is able to derive any program written in its domain specific language, we do not need to specify a backwards pass.
+<pre><code><span class="hljs-comment"># Layer 1</span>
+hidden*[y, x] ++= input(<span class="hljs-string">"x"</span>)[y, it] * param([<span class="hljs-number">2</span>, <span class="hljs-number">4</span>])[it, x] | (y, x, it)
+hidden[y, x] ++= param([<span class="hljs-number">4</span>])[x] | (y, x)
+hiddenRelu*{it} ++= select(hidden{it} &lt;= <span class="hljs-number">0</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">1</span> * hidden{it}, hidden{it}) | it
+<span class="hljs-comment"># Layer 2</span>
+output*[y, x] ++= hiddenRelu[y, it] * param([<span class="hljs-number">4</span>, <span class="hljs-number">1</span>])[it, x] | (y, x, it)
+output[y, x] ++= param([<span class="hljs-number">1</span>])[x] | (y, x)
+outputSigmoid*{it} ++= <span class="hljs-number">1</span>.<span class="hljs-number">0</span> / (<span class="hljs-number">1</span>.<span class="hljs-number">0</span> + exp(-output{it})) | it
+<span class="hljs-keyword">let</span> pred = outputSigmoid.target(<span class="hljs-string">"predict"</span>)
+loss*[<span class="hljs-number">0</span>] ++= sq(pred{it} - input(<span class="hljs-string">"y"</span>){it}) | it <span class="hljs-comment"># Loss</span>
+
+<span class="hljs-keyword">proc</span> optim(param: <span class="hljs-keyword">var</span> <span class="hljs-type">Fun</span>, grad: <span class="hljs-type">Fun</span>) =
+  param{it} ++= -<span class="hljs-number">0</span>.<span class="hljs-number">1</span> * grad{it} | it
+
+<span class="hljs-keyword">let</span> net = loss.target(<span class="hljs-string">"loss"</span>).backprop(optim).target(<span class="hljs-string">"train"</span>) <span class="hljs-comment"># Train</span>
+
+<span class="hljs-keyword">let</span> model = compile[<span class="hljs-type">float32</span>](net)</code></pre>
+<p>Since exprgrad's compiler is able to derive any program written in its domain specific language, we do not need to specify a backwards pass.
 This allows you to iterate on custom layers quickly, while avoiding errors in the gradient computation.
 The model is optimized and compiled using a JIT compiler, enabling fast execution times.
 All layers provided by exprgrad are also implemented in the same way, allowing you to customize them easily.</p>
-<h2>Installation</h2>
+<h2 id="readme-installation">Installation</h2>
 <p><strong>Warning:</strong> Exprgrad is still very early in its development.
 Although all shown examples already work, bugs are expected and important features for training large models (especially Multithreading and GPU support) might still be missing.
 Please report any issues you might encounter.</p>
-<h3>Ubuntu</h3>
-<pre>  <code class="language-bash">$ sudo apt install llvm-13-dev
-$ nimble install exprgrad
-</code></pre>
+<h3 id="readme-ubuntu">Ubuntu</h3>
+<pre><code>$ <span class="hljs-built_in">sudo</span> apt install llvm-13-dev
+$ nimble install exprgrad</code></pre>
 <p><strong>Note:</strong> Your version of Ubuntu may not have the <code>llvm-13-dev</code> package in its repositories.
 Follow the instructions at <a href="https://apt.llvm.org/">apt.llvm.org</a> to install the required repository.</p>
-<h3>Fedora 36</h3>
-<pre>  <code class="language-bash">$ sudo dnf install llvm13-devel
-$ nimble install exprgrad
-</code></pre>
-<h3>Fedora 35</h3>
-<pre>  <code class="language-bash">$ sudo dnf install llvm-devel
-$ nimble install exprgrad
-</code></pre>
-<h2>Documentation</h2>
-<h3>Language</h3>
-<p>Exprgrad&apos;s custom differentiable array programming language is used to specify all layers.
+<h3 id="readme-fedora-36">Fedora 36</h3>
+<pre><code>$ <span class="hljs-built_in">sudo</span> dnf install llvm13-devel
+$ nimble install exprgrad</code></pre>
+<h3 id="readme-fedora-35">Fedora 35</h3>
+<pre><code>$ <span class="hljs-built_in">sudo</span> dnf install llvm-devel
+$ nimble install exprgrad</code></pre>
+<h2 id="readme-documentation">Documentation</h2>
+<h3 id="readme-language">Language</h3>
+<p>Exprgrad's custom differentiable array programming language is used to specify all layers.
 It is a custom language which differs greatly from Nim both in syntax and semantics.
-Kernels/layers written in exprgrad&apos;s language are embedded in Nim programs and created using the <code>++=</code> macro.</p>
+Kernels/layers written in exprgrad's language are embedded in Nim programs and created using the <code>++=</code> macro.</p>
 <p>The language does not have functions, procedures or structured control flow.
 Instead each program is a single expression inside a series of implicitly specified nested loops.
 A simple program which multiplies two matrices looks like this:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">matmul</span>(<span class="ide">a</span>, <span class="ide">b</span>: <span class="ide">Fun</span>): <span class="ide">Fun</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">result</span>[<span class="ide">y</span>, <span class="ide">x</span>] <span class="op">++=</span> <span class="ide">a</span>[<span class="ide">y</span>, <span class="ide">it</span>] <span class="op">*</span> <span class="ide">b</span>[<span class="ide">it</span>, <span class="ide">x</span>] <span class="op">|</span> (<span class="ide">y</span>, <span class="ide">x</span>, <span class="ide">it</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> matmul(a, b: <span class="hljs-type">Fun</span>): <span class="hljs-type">Fun</span> =
+  <span class="hljs-built_in">result</span>[y, x] ++= a[y, it] * b[it, x] | (y, x, it)</code></pre>
 <p>The same program in Nim would look like this:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> `<span class="op">*</span>`<span class="op">*</span>[<span class="ide">T</span>](<span class="ide">a</span>, <span class="ide">b</span>: <span class="ide">Tensor</span>[<span class="ide">T</span>]): <span class="ide">Tensor</span>[<span class="ide">T</span>] <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">result</span> <span class="op">=</span> <span class="ide">Tensor</span>[<span class="ide">T</span>]<span class="op">.</span><span class="ide">new</span>([<span class="ide">a</span><span class="op">.</span><span class="ide">shape</span>[<span class="num">0</span>], <span class="ide">b</span><span class="op">.</span><span class="ide">shape</span>[<span class="num">1</span>]])</div></div><div class="line"><div class="line-content">  <span class="kwd">for</span> <span class="ide">y</span> <span class="kwd">in</span> <span class="num">0.</span><span class="op">.&lt;</span><span class="ide">result</span><span class="op">.</span><span class="ide">shape</span>[<span class="num">0</span>]:</div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> <span class="ide">it</span> <span class="kwd">in</span> <span class="num">0.</span><span class="op">.&lt;</span><span class="ide">a</span><span class="op">.</span><span class="ide">shape</span>[<span class="num">1</span>]:</div></div><div class="line"><div class="line-content">      <span class="kwd">for</span> <span class="ide">x</span> <span class="kwd">in</span> <span class="num">0.</span><span class="op">.&lt;</span><span class="ide">result</span><span class="op">.</span><span class="ide">shape</span>[<span class="num">1</span>]:</div></div><div class="line"><div class="line-content">        <span class="ide">result</span>[<span class="ide">y</span>, <span class="ide">x</span>] <span class="op">+=</span> <span class="ide">a</span>[<span class="ide">y</span>, <span class="ide">it</span>] <span class="op">*</span> <span class="ide">b</span>[<span class="ide">it</span>, <span class="ide">x</span>]</div></div>  </code></pre>
-<p>As you can see, the program in exprgrad&apos;s domain-specific language is basically equivalent to the last line of the Nim program.
+<pre><code><span class="hljs-keyword">proc</span> `*`*[T](a, b: <span class="hljs-type">Tensor</span>[T]): <span class="hljs-type">Tensor</span>[T] =
+  <span class="hljs-built_in">result</span> = <span class="hljs-type">Tensor</span>[T].new([a.shape[<span class="hljs-number">0</span>], b.shape[<span class="hljs-number">1</span>]])
+  <span class="hljs-keyword">for</span> y <span class="hljs-keyword">in</span> <span class="hljs-number">0</span>..&lt;<span class="hljs-built_in">result</span>.shape[<span class="hljs-number">0</span>]:
+    <span class="hljs-keyword">for</span> it <span class="hljs-keyword">in</span> <span class="hljs-number">0</span>..&lt;a.shape[<span class="hljs-number">1</span>]:
+      <span class="hljs-keyword">for</span> x <span class="hljs-keyword">in</span> <span class="hljs-number">0</span>..&lt;<span class="hljs-built_in">result</span>.shape[<span class="hljs-number">1</span>]:
+        <span class="hljs-built_in">result</span>[y, x] += a[y, it] * b[it, x]</code></pre>
+<p>As you can see, the program in exprgrad's domain-specific language is basically equivalent to the last line of the Nim program.
 The shape of the output tensor and the iteration ranges of all loops are inferred automatically.</p>
-<p>In contrast to Nim, exprgrad&apos;s type system is very simple as it includes only four types.</p>
+<p>In contrast to Nim, exprgrad's type system is very simple as it includes only four types.</p>
 <table>
 <thead>
 <tr>
@@ -161,77 +321,164 @@ The shape of the output tensor and the iteration ranges of all loops are inferre
 <th>Purpose</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td>  <code>Scalar</code></td>
+<tbody><tr>
+<td><code>Scalar</code></td>
 <td>Floating point value. Is differentiable.</td>
 </tr>
 <tr>
-<td>  <code>Index</code></td>
+<td><code>Index</code></td>
 <td>Integer value. Used to index into tensors.</td>
 </tr>
 <tr>
-<td>  <code>Boolean</code></td>
+<td><code>Boolean</code></td>
 <td>Boolean value. Only used in <code>select</code> instructions.</td>
 </tr>
 <tr>
-<td>  <code>Array[T]</code></td>
+<td><code>Array[T]</code></td>
 <td>Fixed size array with items of type T.</td>
-</tr></tbody></table>
+</tr>
+</tbody></table>
 <p>Tensors may be accessed using the <code>[]</code> and <code>{}</code> operators.
 While <code>[]</code> allows you index into each dimension, <code>{}</code> gives you direct access to the data of the tensor.
-Because <code>{}</code> does not allow exprgrad to infer tensor shapes in all cases, <code>[]</code> should always be preferred over <code>{}</code>.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">identity</span><span class="op">*</span>(<span class="ide">a</span>: <span class="ide">Fun</span>): <span class="ide">Fun</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">result</span>{<span class="ide">it</span>} <span class="op">++=</span> <span class="ide">a</span>{<span class="ide">it</span>} <span class="op">|</span> <span class="ide">it</span></div></div>  </code></pre>
+Because <code>{}</code> does not allow exprgrad to infer tensor shapes in all cases, <code>[]</code> should always be preferred over <code>{}</code>. </p>
+<pre><code><span class="hljs-keyword">proc</span> identity*(a: <span class="hljs-type">Fun</span>): <span class="hljs-type">Fun</span> =
+  <span class="hljs-built_in">result</span>{it} ++= a{it} | it</code></pre>
 <p>Literals for each type are available.
 Note that exprgrad does not have automatic type conversions.
 <code>Scalar</code> literals therefore must include a point (<code>2.0</code> instead of <code>2</code>) to differentiate them from <code>Index</code> literals.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">double</span><span class="op">*</span>(<span class="ide">a</span>: <span class="ide">Fun</span>): <span class="ide">Fun</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">result</span>{<span class="ide">it</span>} <span class="op">++=</span> <span class="ide">a</span>{<span class="ide">it</span>} <span class="op">*</span> <span class="num">2.0</span> <span class="op">|</span> <span class="ide">it</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> double*(a: <span class="hljs-type">Fun</span>): <span class="hljs-type">Fun</span> =
+  <span class="hljs-built_in">result</span>{it} ++= a{it} * <span class="hljs-number">2</span>.<span class="hljs-number">0</span> | it</code></pre>
 <p>Variables from Nim may be included as static values.
 Only variables of type <code>int</code>, <code>float64</code> and <code>bool</code> can be included.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> `<span class="op">*</span>`<span class="op">*</span>(<span class="ide">a</span>: <span class="ide">Fun</span>, <span class="ide">factor</span>: <span class="ide">float64</span>): <span class="ide">Fun</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">result</span>{<span class="ide">it</span>} <span class="op">++=</span> <span class="ide">a</span>{<span class="ide">it</span>} <span class="op">*</span> <span class="ide">factor</span> <span class="op">|</span> <span class="ide">it</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> `*`*(a: <span class="hljs-type">Fun</span>, factor: <span class="hljs-type">float64</span>): <span class="hljs-type">Fun</span> =
+  <span class="hljs-built_in">result</span>{it} ++= a{it} * factor | it</code></pre>
 <p>Conditionals can be emulated using the <code>select</code> instruction.
 There is no guarantee that both branches are executed.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">relu</span><span class="op">*</span>(<span class="ide">inp</span>: <span class="ide">Fun</span>): <span class="ide">Fun</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">result</span>{<span class="ide">it</span>} <span class="op">++=</span> <span class="ide">select</span>(<span class="ide">inp</span>{<span class="ide">it</span>} <span class="op">&gt;=</span> <span class="num">0.0</span>, <span class="ide">inp</span>{<span class="ide">it</span>}, <span class="num">0.0</span>) <span class="op">|</span> <span class="ide">it</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> relu*(inp: <span class="hljs-type">Fun</span>): <span class="hljs-type">Fun</span> =
+  <span class="hljs-built_in">result</span>{it} ++= select(inp{it} &gt;= <span class="hljs-number">0</span>.<span class="hljs-number">0</span>, inp{it}, <span class="hljs-number">0</span>.<span class="hljs-number">0</span>) | it</code></pre>
 <p>An expression may contain multiple statements separated using <code>;</code>.
 This allows you to define variables using the <code>let</code> statement and use them later on.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">tanh</span><span class="op">*</span>(<span class="ide">inp</span>: <span class="ide">Fun</span>): <span class="ide">Fun</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">result</span>{<span class="ide">it</span>} <span class="op">++=</span> (</div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> <span class="ide">a</span> <span class="op">=</span> <span class="ide">exp</span>(<span class="ide">inp</span>{<span class="ide">it</span>});</div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> <span class="ide">b</span> <span class="op">=</span> <span class="ide">exp</span>(<span class="op">-</span><span class="ide">inp</span>{<span class="ide">it</span>});</div></div><div class="line"><div class="line-content">    (<span class="ide">a</span> <span class="op">-</span> <span class="ide">b</span>) <span class="op">/</span> (<span class="ide">a</span> <span class="op">+</span> <span class="ide">b</span>)</div></div><div class="line"><div class="line-content">  ) <span class="op">|</span> <span class="ide">it</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> tanh*(inp: <span class="hljs-type">Fun</span>): <span class="hljs-type">Fun</span> =
+  <span class="hljs-built_in">result</span>{it} ++= (
+    <span class="hljs-keyword">let</span> a = exp(inp{it});
+    <span class="hljs-keyword">let</span> b = exp(-inp{it});
+    (a - b) / (a + b)
+  ) | it</code></pre>
 <p>If exprgrad is not able to infer the shape of a tensor, it can be explicitly specified using <code>withShape</code> or <code>copyShape</code>.
-The argument to the <code>withShape</code> macro must be of the form <code>[dim0, dim1, dim2, ...]</code> where each dimension is a valid expression in exprgrad&apos;s language.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">upsample2</span><span class="op">*</span>(<span class="ide">images</span>: <span class="ide">Fun</span>): <span class="ide">Fun</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">result</span>[<span class="ide">image</span>, <span class="ide">y</span>, <span class="ide">x</span>, <span class="ide">chan</span>] <span class="op">++=</span> <span class="ide">images</span>[<span class="ide">image</span>, <span class="ide">y</span> <span class="kwd">div</span> <span class="num">2</span>, <span class="ide">x</span> <span class="kwd">div</span> <span class="num">2</span>, <span class="ide">chan</span>] <span class="op">|</span> (<span class="ide">image</span>, <span class="ide">y</span>, <span class="ide">x</span>, <span class="ide">chan</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">result</span><span class="op">.</span><span class="ide">withShape</span>([</div></div><div class="line"><div class="line-content">    <span class="ide">images</span><span class="op">.</span><span class="ide">shape</span>[<span class="num">0</span>],</div></div><div class="line"><div class="line-content">    <span class="ide">images</span><span class="op">.</span><span class="ide">shape</span>[<span class="num">1</span>] <span class="op">*</span> <span class="num">2</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">images</span><span class="op">.</span><span class="ide">shape</span>[<span class="num">2</span>] <span class="op">*</span> <span class="num">2</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">images</span><span class="op">.</span><span class="ide">shape</span>[<span class="num">3</span>]</div></div><div class="line"><div class="line-content">  ])</div></div>  </code></pre>
-<p>If the output tensor is not yet declared, the <code>*</code> operator can be added after the tensor&apos;s name to declare it.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">y</span><span class="op">*</span>{<span class="ide">it</span>} <span class="op">++=</span> <span class="ide">input</span>(<span class="str">&quot;x&quot;</span>){<span class="ide">it</span>} <span class="op">*</span> <span class="num">2.0</span> <span class="op">|</span> <span class="ide">it</span></div></div>  </code></pre>
+The argument to the <code>withShape</code> macro must be of the form <code>[dim0, dim1, dim2, ...]</code> where each dimension is a valid expression in exprgrad's language.</p>
+<pre><code><span class="hljs-keyword">proc</span> upsample2*(images: <span class="hljs-type">Fun</span>): <span class="hljs-type">Fun</span> =
+  <span class="hljs-built_in">result</span>[image, y, x, chan] ++= images[image, y <span class="hljs-keyword">div</span> <span class="hljs-number">2</span>, x <span class="hljs-keyword">div</span> <span class="hljs-number">2</span>, chan] | (image, y, x, chan)
+  <span class="hljs-built_in">result</span>.withShape([
+    images.shape[<span class="hljs-number">0</span>],
+    images.shape[<span class="hljs-number">1</span>] * <span class="hljs-number">2</span>,
+    images.shape[<span class="hljs-number">2</span>] * <span class="hljs-number">2</span>,
+    images.shape[<span class="hljs-number">3</span>]
+  ])</code></pre>
+<p>If the output tensor is not yet declared, the <code>*</code> operator can be added after the tensor's name to declare it.</p>
+<pre><code>y*{it} ++= input(<span class="hljs-string">"x"</span>){it} * <span class="hljs-number">2</span>.<span class="hljs-number">0</span> | it</code></pre>
 <p>Sometimes you might want to use a custom gradient implementation instead of the one automatically generated by exprgrad.
 This is especially useful for ensuring numerical stability or improving performance.
 Inside the <code>customGrad</code> attribute, gradient tensors are referred to using the <code>grad(tensor)</code> instruction.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">identity</span><span class="op">*</span>{<span class="ide">x</span>} <span class="op">++=</span> <span class="ide">inp</span>{<span class="ide">x</span>} <span class="op">|</span> <span class="ide">x</span> <span class="kwd">do</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">customGrad</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">grad</span>(<span class="ide">inp</span>){<span class="ide">x</span>} <span class="op">++=</span> <span class="ide">inp</span>{<span class="ide">x</span>} <span class="op">*</span> <span class="ide">grad</span>(<span class="ide">identity</span>){<span class="ide">x</span>} <span class="op">|</span> <span class="ide">x</span></div></div>  </code></pre>
+<pre><code>identity*{x} ++= inp{x} | x <span class="hljs-keyword">do</span>:
+  customGrad:
+    grad(inp){x} ++= inp{x} * grad(identity){x} | x</code></pre>
 <p>More examples can be found in the <code>exprgrad/layers/base.nim</code> and <code>exprgrad/layers/dnn.nim</code> modules.</p>
-<h4>Instructions</h4>
+<h4 id="readme-instructions">Instructions</h4>
 <p>In addition to the basic operators <code>+</code>, <code>-</code>, <code>*</code>, <code>/</code>, <code>div</code>, <code>mod</code>, <code>==</code>, <code>&lt;</code>, <code>&gt;</code>, <code>&lt;=</code> and <code>&gt;=</code>, the following instructions are supported:</p>
-<p>| Instruction          | Description                                                       |
-| -------------------- | ----------------------------------------------------------------- |
-| <code>sq(x)</code>              | Computes the square of <code>x</code>                                        |
-| <code>min(a, b)</code>          | Returns the minimum of <code>a</code> and <code>b</code>                                |
-| <code>max(a, b)</code>          | Returns the maximum of <code>a</code> and <code>b</code>                                |
-| <code>select(cond, a, b)</code> | Returns <code>a</code> if <code>cond</code> is true else returns <code>b</code>                    |
-| <code>sin(x)</code>             | Returns the sine of <code>x</code>                                           |
-| <code>cos(x)</code>             | Returns the cosine of <code>x</code>                                         |
-| <code>exp(x)</code>             | Computes <code>e ^ x</code>                                                  |
-| <code>pow(a, b)</code>          | Computes <code>a ^ b</code>                                                  |
-| <code>sqrt(x)</code>            | Computes the square root of <code>x</code>                                   |
-| <code>ln(x)</code>              | Computes the natural logarithm of <code>x</code>                             |
-| <code>log2(x)</code>            | Computes the logarithm of base 2 of <code>x</code>                           |
-| <code>log10(x)</code>           | Computes the logarithm of base 10 of <code>x</code>                          |
-| <code>wrap(x, y)</code>         | Computes <code>(x mod y + y) mod y</code> (<code>∈ [0, y) ∩ ℤ</code>)                   |
-| <code>toScalar(x)</code>        | Converts <code>x</code> to a <code>Scalar</code> value                                  |
-| <code>toIndex(x)</code>         | Converts <code>x</code> to an <code>Index</code> value                                  |
-| <code>tensor.shape[dim]</code>  | Returns the size of dimension <code>dim</code> of <code>tensor</code>                   |
-| <code>tensor.len</code>         | Returns the number of items in <code>tensor</code>                           |
-| <code>tensor.shape.len</code>   | Returns the rank of <code>tensor</code>                                      |
-| <code>epoch()</code>            | Returns the current epoch stored in <code>Model.epoch</code>.                |
-| <code>arr.len</code>            | Returns the length of the given array.                            |
-| <code>arr[index]</code>         | Gets the element stored at <code>index</code> in the array.                  |</p>
+<table>
+<thead>
+<tr>
+<th>Instruction</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>sq(x)</code></td>
+<td>Computes the square of <code>x</code></td>
+</tr>
+<tr>
+<td><code>min(a, b)</code></td>
+<td>Returns the minimum of <code>a</code> and <code>b</code></td>
+</tr>
+<tr>
+<td><code>max(a, b)</code></td>
+<td>Returns the maximum of <code>a</code> and <code>b</code></td>
+</tr>
+<tr>
+<td><code>select(cond, a, b)</code></td>
+<td>Returns <code>a</code> if <code>cond</code> is true else returns <code>b</code></td>
+</tr>
+<tr>
+<td><code>sin(x)</code></td>
+<td>Returns the sine of <code>x</code></td>
+</tr>
+<tr>
+<td><code>cos(x)</code></td>
+<td>Returns the cosine of <code>x</code></td>
+</tr>
+<tr>
+<td><code>exp(x)</code></td>
+<td>Computes <code>e ^ x</code></td>
+</tr>
+<tr>
+<td><code>pow(a, b)</code></td>
+<td>Computes <code>a ^ b</code></td>
+</tr>
+<tr>
+<td><code>sqrt(x)</code></td>
+<td>Computes the square root of <code>x</code></td>
+</tr>
+<tr>
+<td><code>ln(x)</code></td>
+<td>Computes the natural logarithm of <code>x</code></td>
+</tr>
+<tr>
+<td><code>log2(x)</code></td>
+<td>Computes the logarithm of base 2 of <code>x</code></td>
+</tr>
+<tr>
+<td><code>log10(x)</code></td>
+<td>Computes the logarithm of base 10 of <code>x</code></td>
+</tr>
+<tr>
+<td><code>wrap(x, y)</code></td>
+<td>Computes <code>(x mod y + y) mod y</code> (<code>∈ [0, y) ∩ ℤ</code>)</td>
+</tr>
+<tr>
+<td><code>toScalar(x)</code></td>
+<td>Converts <code>x</code> to a <code>Scalar</code> value</td>
+</tr>
+<tr>
+<td><code>toIndex(x)</code></td>
+<td>Converts <code>x</code> to an <code>Index</code> value</td>
+</tr>
+<tr>
+<td><code>tensor.shape[dim]</code></td>
+<td>Returns the size of dimension <code>dim</code> of <code>tensor</code></td>
+</tr>
+<tr>
+<td><code>tensor.len</code></td>
+<td>Returns the number of items in <code>tensor</code></td>
+</tr>
+<tr>
+<td><code>tensor.shape.len</code></td>
+<td>Returns the rank of <code>tensor</code></td>
+</tr>
+<tr>
+<td><code>epoch()</code></td>
+<td>Returns the current epoch stored in <code>Model.epoch</code>.</td>
+</tr>
+<tr>
+<td><code>arr.len</code></td>
+<td>Returns the length of the given array.</td>
+</tr>
+<tr>
+<td><code>arr[index]</code></td>
+<td>Gets the element stored at <code>index</code> in the array.</td>
+</tr>
+</tbody></table>
 <p>If you cannot find the instruction you are looking for, please open an issue.</p>
-<h3>Computation Graphs</h3>
+<h3 id="readme-computation-graphs">Computation Graphs</h3>
 <p>Neural networks are represented as computation graphs.
 Each computation graph has a set of inputs which are provided to it at run time.
 They may be images the model is supposed to classify or a text whose sentiment it is supposed to predict.
@@ -241,78 +488,93 @@ Exprgrad refers to the output of a given computation as a target.
 A target might be the actual output of the network itself, but also the loss with respect to a training dataset or the action of updating the parameters of the network using gradient descent.
 In order to compute the value of a target, a series of kernels (layers) is executed.
 Additionally a computation graph may include a set of caches used to save the internal state of an optimizer and randomized tensors used as inputs to dropout layers.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">param</span><span class="op">*</span>(<span class="ide">shape</span>: <span class="ide">openArray</span>[<span class="ide">int</span>],</div></div><div class="line"><div class="line-content">            <span class="ide">initRange</span>: <span class="ide">HSlice</span>[<span class="ide">float64</span>, <span class="ide">float64</span>] <span class="op">=</span> <span class="op">-</span><span class="num">0.1</span><span class="op">..</span><span class="num">0.1</span>,</div></div><div class="line"><div class="line-content">            <span class="ide">name</span>: <span class="ide">string</span> <span class="op">=</span> <span class="str">&quot;&quot;</span>): <span class="ide">Fun</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> param*(shape: openArray[<span class="hljs-type">int</span>],
+            initRange: <span class="hljs-type">HSlice</span>[<span class="hljs-type">float64</span>, <span class="hljs-type">float64</span>] = -<span class="hljs-number">0</span>.<span class="hljs-number">1</span>..<span class="hljs-number">0</span>.<span class="hljs-number">1</span>,
+            name: <span class="hljs-type">string</span> = <span class="hljs-string">""</span>): <span class="hljs-type">Fun</span></code></pre>
 <p>Creates a new parameter with the given shape.
 Each parameter is randomly initialized with a uniform distribution in the range <code>initRange</code> after model compilation.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">input</span><span class="op">*</span>(<span class="ide">name</span>: <span class="ide">string</span>, <span class="ide">shape</span>: <span class="ide">openArray</span>[<span class="ide">int</span>] <span class="op">=</span> []): <span class="ide">Fun</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> input*(name: <span class="hljs-type">string</span>, shape: openArray[<span class="hljs-type">int</span>] = []): <span class="hljs-type">Fun</span></code></pre>
 <p>Creates a new input with the given name.
 The sizes of static dimensions may be specified to enable compiler optimizations.
 If a shape is specified unknown dimensions should have the size <code>-1</code>.</p>
-<p>Example: <code>input(&quot;x&quot;, [-1, 28, 28, 1])</code></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">target</span><span class="op">*</span>(<span class="ide">fun</span>: <span class="ide">Fun</span>, <span class="ide">name</span>: <span class="ide">string</span>): <span class="ide">Fun</span></div></div>  </code></pre>
+<p>Example: <code>input("x", [-1, 28, 28, 1])</code></p>
+<pre><code><span class="hljs-keyword">proc</span> target*(fun: <span class="hljs-type">Fun</span>, name: <span class="hljs-type">string</span>): <span class="hljs-type">Fun</span></code></pre>
 <p>Creates a new target with the given name.
 Targets may be called using the <code>Model.call</code>, <code>Model.apply</code> or <code>Model.fit</code> procedures.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">backwards</span><span class="op">*</span>(<span class="ide">fun</span>: <span class="ide">Fun</span>): <span class="ide">Fun</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> backwards*(fun: <span class="hljs-type">Fun</span>): <span class="hljs-type">Fun</span></code></pre>
 <p>Lazily computes the gradients for all parameters of the given computation graph (<code>fun</code>) with respect to the given loss value <code>fun</code>.
 Unused gradients are not computed.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">optimize</span><span class="op">*</span>(<span class="ide">gradients</span>: <span class="ide">Fun</span>,</div></div><div class="line"><div class="line-content">               <span class="ide">params</span>: <span class="ide">HashSet</span>[<span class="ide">Fun</span>],</div></div><div class="line"><div class="line-content">               <span class="ide">optim</span>: <span class="kwd">proc</span> (<span class="ide">param</span>: <span class="kwd">var</span> <span class="ide">Fun</span>, <span class="ide">grad</span>: <span class="ide">Fun</span>)): <span class="ide">Fun</span></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">optimize</span><span class="op">*</span>(<span class="ide">gradients</span>: <span class="ide">Fun</span>, <span class="ide">optim</span>: <span class="kwd">proc</span> (<span class="ide">param</span>: <span class="kwd">var</span> <span class="ide">Fun</span>, <span class="ide">grad</span>: <span class="ide">Fun</span>)): <span class="ide">Fun</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> optimize*(gradients: <span class="hljs-type">Fun</span>,
+               params: <span class="hljs-type">HashSet</span>[<span class="hljs-type">Fun</span>],
+               optim: <span class="hljs-keyword">proc</span> (param: <span class="hljs-keyword">var</span> <span class="hljs-type">Fun</span>, grad: <span class="hljs-type">Fun</span>)): <span class="hljs-type">Fun</span>
+<span class="hljs-keyword">proc</span> optimize*(gradients: <span class="hljs-type">Fun</span>, optim: <span class="hljs-keyword">proc</span> (param: <span class="hljs-keyword">var</span> <span class="hljs-type">Fun</span>, grad: <span class="hljs-type">Fun</span>)): <span class="hljs-type">Fun</span></code></pre>
 <p>Optimizes the given parameters using the given optimizer.
 Optimizers may be created using <code>makeOpt</code>.
 The <code>Fun.params</code> procedure may be used to find all parameters of a computation graph.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">backprop</span><span class="op">*</span>(<span class="ide">loss</span>: <span class="ide">Fun</span>, <span class="ide">optim</span>: <span class="kwd">proc</span> (<span class="ide">param</span>: <span class="kwd">var</span> <span class="ide">Fun</span>, <span class="ide">grad</span>: <span class="ide">Fun</span>)): <span class="ide">Fun</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> backprop*(loss: <span class="hljs-type">Fun</span>, optim: <span class="hljs-keyword">proc</span> (param: <span class="hljs-keyword">var</span> <span class="hljs-type">Fun</span>, grad: <span class="hljs-type">Fun</span>)): <span class="hljs-type">Fun</span></code></pre>
 <p>Computes the gradients for all parameters of <code>loss</code> and optimizes them using the given optimizer.
 Optimizers may be created using <code>makeOpt</code>.
 Shortcut for <code>loss.backwards().optimize(optim)</code>.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">reshape</span><span class="op">*</span>(<span class="ide">fun</span>: <span class="ide">Fun</span>, <span class="ide">shape</span>: <span class="ide">openArray</span>[<span class="ide">int</span>]): <span class="ide">Fun</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> reshape*(fun: <span class="hljs-type">Fun</span>, shape: openArray[<span class="hljs-type">int</span>]): <span class="hljs-type">Fun</span></code></pre>
 <p>Changes the shape of the given tensor.
 Each reshape may include at most one unknown dimension, which should have the value <code>-1</code>.
 The length of the tensor must stay constant.</p>
 <p>Example: <code>x.reshape([-1, 28 * 28])</code></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">cond</span><span class="op">*</span>(<span class="ide">branches</span>: <span class="ide">openArray</span>[(<span class="ide">string</span>, <span class="ide">Fun</span>)],</div></div><div class="line"><div class="line-content">           <span class="ide">otherwise</span>: <span class="ide">Fun</span> <span class="op">=</span> <span class="kwd">nil</span>): <span class="ide">Fun</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> cond*(branches: openArray[(<span class="hljs-type">string</span>, <span class="hljs-type">Fun</span>)],
+           otherwise: <span class="hljs-type">Fun</span> = <span class="hljs-keyword">nil</span>): <span class="hljs-type">Fun</span></code></pre>
 <p>Selects one of the inputs depending on which target should be evaluated.
 Useful for building complex architectures such as GANs.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">macro</span> <span class="ide">makeOpt</span><span class="op">*</span>(<span class="ide">opt</span>: <span class="ide">typed</span>, <span class="ide">args</span>: <span class="ide">varargs</span>[<span class="ide">untyped</span>]): <span class="ide">untyped</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">macro</span> makeOpt*(opt: typed, args: <span class="hljs-type">varargs</span>[untyped]): untyped</code></pre>
 <p>Create an optimizer from procedure <code>opt</code> by setting all optional arguments of <code>opt</code>.
 The first two arguments to <code>opt</code> are the parameter to optimize and its gradient.
 They must have the types <code>var Fun</code> and <code>Fun</code>.
 <code>opt</code> may not return a value.</p>
 <p>Example: <code>adam.makeOpt(0.01, beta1=0.5)</code></p>
-<h3>Models</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">compile</span><span class="op">*</span>[<span class="ide">T</span>](<span class="ide">graphs</span>: <span class="ide">varargs</span>[<span class="ide">Fun</span>]): <span class="ide">Model</span>[<span class="ide">T</span>]</div></div>  </code></pre>
+<h3 id="readme-models">Models</h3>
+<pre><code><span class="hljs-keyword">proc</span> compile*[T](graphs: <span class="hljs-type">varargs</span>[<span class="hljs-type">Fun</span>]): <span class="hljs-type">Model</span>[T]</code></pre>
 <p>Compiles a computation graph to a model.
 The generic parameter <code>T</code> may be one of <code>float32</code> or <code>float64</code>.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">call</span><span class="op">*</span>[<span class="ide">T</span>](<span class="ide">model</span>: <span class="ide">Model</span>[<span class="ide">T</span>],</div></div><div class="line"><div class="line-content">              <span class="ide">target</span>: <span class="ide">string</span>,</div></div><div class="line"><div class="line-content">              <span class="ide">args</span>: <span class="ide">openArray</span>[(<span class="ide">string</span>, <span class="ide">Tensor</span>[<span class="ide">T</span>])]): <span class="ide">Tensor</span>[<span class="ide">T</span>]</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> call*[T](model: <span class="hljs-type">Model</span>[T],
+              target: <span class="hljs-type">string</span>,
+              args: openArray[(<span class="hljs-type">string</span>, <span class="hljs-type">Tensor</span>[T])]): <span class="hljs-type">Tensor</span>[T]</code></pre>
 <p>Computes the value of <code>target</code> for the inputs <code>args</code>.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">apply</span><span class="op">*</span>[<span class="ide">T</span>](<span class="ide">model</span>: <span class="ide">Model</span>[<span class="ide">T</span>],</div></div><div class="line"><div class="line-content">               <span class="ide">target</span>: <span class="ide">string</span>,</div></div><div class="line"><div class="line-content">               <span class="ide">args</span>: <span class="ide">openArray</span>[(<span class="ide">string</span>, <span class="ide">Tensor</span>[<span class="ide">T</span>])])</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> apply*[T](model: <span class="hljs-type">Model</span>[T],
+               target: <span class="hljs-type">string</span>,
+               args: openArray[(<span class="hljs-type">string</span>, <span class="hljs-type">Tensor</span>[T])])</code></pre>
 <p>Computes <code>target</code> and discards its value.
 This procedure is useful for optimizing simple models.
 In most cases <code>Model.fit</code> should be preferred since it can train in batches and automatically increments <code>model.epoch</code>.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">fit</span><span class="op">*</span>[<span class="ide">T</span>](<span class="ide">model</span>: <span class="ide">Model</span>[<span class="ide">T</span>],</div></div><div class="line"><div class="line-content">             <span class="ide">targetName</span>: <span class="ide">string</span>,</div></div><div class="line"><div class="line-content">             <span class="ide">args</span>: <span class="ide">openArray</span>[(<span class="ide">string</span>, <span class="ide">Tensor</span>[<span class="ide">T</span>])],</div></div><div class="line"><div class="line-content">             <span class="ide">batchSize</span>: <span class="ide">int</span> <span class="op">=</span> <span class="num">32</span>,</div></div><div class="line"><div class="line-content">             <span class="ide">logStatus</span>: <span class="ide">bool</span> <span class="op">=</span> <span class="ide">true</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> fit*[T](model: <span class="hljs-type">Model</span>[T],
+             targetName: <span class="hljs-type">string</span>,
+             args: openArray[(<span class="hljs-type">string</span>, <span class="hljs-type">Tensor</span>[T])],
+             batchSize: <span class="hljs-type">int</span> = <span class="hljs-number">32</span>,
+             logStatus: <span class="hljs-type">bool</span> = <span class="hljs-literal">true</span>)</code></pre>
 <p>Computes the given target for all batches from the inputs <code>args</code>.
 If the sample count is not divisible by the <code>batchSize</code>, the remaining samples are not used in the training process.
 This will likely be fixed in the future.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">emitIr</span><span class="op">*</span>[<span class="ide">T</span>](<span class="ide">model</span>: <span class="ide">Model</span>[<span class="ide">T</span>]): <span class="ide">string</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> emitIr*[T](model: <span class="hljs-type">Model</span>[T]): <span class="hljs-type">string</span></code></pre>
 <p>Emits intermediate representation for all targets of <code>model</code>.
 This is mainly used for debugging purposes.</p>
-<h3>IO</h3>
+<h3 id="readme-io">IO</h3>
 <p>Exprgrad provides an io module which can load commonly used datasets and save/load models to/from disk.</p>
-<h4>Saving and Loading Models</h4>
+<h4 id="readme-saving-and-loading-models">Saving and Loading Models</h4>
 <p>Models can be saved by calling the <code>save</code> procedure from <code>io/serialize</code>.
 <code>loadModel</code> is used to load a model from a file.
 Since <code>loadModel</code> loads the intermediate representation for the model from the file and compiles it using the JIT compiler, it is <strong>not</strong> recommended to load models from untrusted sources.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">model</span> <span class="op">=</span> <span class="ide">loadModel</span>[<span class="ide">float32</span>](<span class="str">&quot;model.bin&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">model</span><span class="op">.</span><span class="ide">save</span>(<span class="str">&quot;model.bin&quot;</span>)</div></div>  </code></pre>
-<h3>Tensors</h3>
+<pre><code><span class="hljs-keyword">let</span> model = loadModel[<span class="hljs-type">float32</span>](<span class="hljs-string">"model.bin"</span>)
+model.save(<span class="hljs-string">"model.bin"</span>)</code></pre>
+<h3 id="readme-tensors">Tensors</h3>
 <p>Exprgrad currently uses a simple tensor library providing basic functions aimed at preprocessing datasets for training.
 Tensors can be created using <code>Tensor.new</code> and <code>Tensor.rand</code>, printed using <code>$</code> and accessed using the <code>[]</code> and <code>{}</code> operators.
 Refer to <code>test/test_tensors.nim</code> for more examples of how to use the tensor library.</p>
-<h2>References</h2>
+<h2 id="readme-references">References</h2>
 <p>Exprgrad borrows many successful concepts from other projects on array and differentiable programming languages.</p>
 <ul>
-<li>  <a href="https://halide-lang.org/">Halide</a></li>
-<li>  <a href="https://github.com/FluxML/Zygote.jl">Zygote.jl</a></li>
-<li>  <a href="https://llvm.org/">LLVM</a></li>
+<li><a href="https://halide-lang.org/">Halide</a></li>
+<li><a href="https://github.com/FluxML/Zygote.jl">Zygote.jl</a></li>
+<li><a href="https://llvm.org/">LLVM</a></li>
 </ul>
-<h2>Contributing</h2>
+<h2 id="readme-contributing">Contributing</h2>
 <p>Currently exprgrad is still very early in its development.
 All examples shown above already work, but there are still many possibilities for improvement:</p>
 <ul>
@@ -328,104 +590,43 @@ All examples shown above already work, but there are still many possibilities fo
 <li>Improve batching in <code>fit</code> procedure</li>
 <li>Document the tensors module</li>
 </ul>
-<h3>Project Structure</h3>
-<p>The following diagram shows a simplified compilation pipeline which displays the functions of the different modules (files in <code>exprgrad/</code>) of exprgrad&apos;s compiler.</p>
-<pre>  <code>          parser       passes       llvmgen
+<h3 id="readme-project-structure">Project Structure</h3>
+<p>The following diagram shows a simplified compilation pipeline which displays the functions of the different modules (files in <code>exprgrad/</code>) of exprgrad's compiler.</p>
+<pre><code>          parser       passes       llvmgen
 Nim AST –––––––––&gt; IR ––––––––&gt; IR –––––––––&gt; LLVM IR ––&gt; Machine Code 
 </code></pre>
-<p>Exprgrad&apos;s compiler uses a custom intermediate representation (IR).
+<p>Exprgrad's compiler uses a custom intermediate representation (IR).
 All program transformations including the automatic differentiation and optimization are performed within this representation.
 It is defined in the module <code>ir.nim</code>.
 The current compilation pipeline is defined in the <code>compile</code> procedure of the module <code>model.nim</code>.
 All program transformations are currently defined in <code>passes.nim</code>.
 Exprgrad uses the LLVM C-API through its own wrapper.
 The LLVM IR generator and JIT compiler are defined in <code>llvmgen.nim</code>.</p>
-<h2>License</h2>
+<h2 id="readme-license">License</h2>
 <p>Copyright 2021 - 2022 Can Joshua Lehmann</p>
-<p>Licensed under the Apache License, Version 2.0 (the &quot;License&quot;);
+<p>Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
 You may obtain a copy of the License at</p>
-<p>http://www.apache.org/licenses/LICENSE-2.0</p>
+<p><a href="http://www.apache.org/licenses/LICENSE-2.0">http://www.apache.org/licenses/LICENSE-2.0</a></p>
 <p>Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an &quot;AS IS&quot; BASIS,
+distributed under the License is distributed on an "AS IS" BASIS,
 WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        Apache License 2.0
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/can-lehmann/exprgrad">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

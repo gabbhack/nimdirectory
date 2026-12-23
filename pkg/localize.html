@@ -1,223 +1,342 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>localize · Nim Package Directory</title>
+  <meta name="description" content="Compile time localization for applications">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/localize.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="localize · Nim Package Directory">
+  <meta property="og:description" content="Compile time localization for applications">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/localize.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/localize.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="localize · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="localize · Nim Package Directory">
+  <meta name="twitter:description" content="Compile time localization for applications">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/localize.jpg">
+  <meta name="twitter:image:alt" content="localize · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">localize</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">translate</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">translation</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">localization</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Compile time localization for applications</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install localize" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:localize"
+           data-pagefind-sort="catalog:1277" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">localize</h1>
+      <span class="version">0.3.5</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Compile time localization for applications</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=translate">translate</a>
+      
+        <a class="tag" href="/?tag=translation">translation</a>
+      
+        <a class="tag" href="/?tag=localization">localization</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Localize</h1>
-<img src="http://levovix.ru:8000/docs/localize/banner.png" style="max-width: 100%;" width="100%" alt="sigui" />
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use localize">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install localize">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/levovix0/localize">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>levovix0</dd>
+          <dt>Owner</dt> <dd>levovix0</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-11-27</dd>
+          <dt>Stars</dt> <dd>13</dd>
+          
+          <dt>Forks</dt> <dd>1</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/levovix0/localize/releases/tag/0.3.5">0.3.5</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/levovix0/localize/blob/HEAD/localize.nimble">localize.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.6.12</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>7</span></a>
+        
+        <a href="https://github.com/levovix0/localize/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/levovix0/localize/stargazers">13</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/levovix0/localize/forks">1</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/levovix0/localize/issues">1</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/levovix0/localize/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2021-11-24. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 5</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 50 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 5. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2021: 5</title></rect>
+        
+          <rect x="11" y="80" width="8" height="20"><title>2022: 1</title></rect>
+        
+          <rect x="21" y="0" width="8" height="100"><title>2023: 5</title></rect>
+        
+          <rect x="31" y="80" width="8" height="20"><title>2024: 1</title></rect>
+        
+          <rect x="41" y="80" width="8" height="20"><title>2025: 1</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2021</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2021</dt><dd>5</dd><dt>2022</dt><dd>1</dd><dt>2023</dt><dd>5</dd><dt>2024</dt><dd>1</dd><dt>2025</dt><dd>1</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/localize/releases/tag/0.3.5">0.3.5</a><time datetime="2026-04-07">2026-04-07</time></td>
+          <td>2026-04-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/localize/releases/tag/0.3.3">0.3.3</a><time datetime="2024-02-14">2024-02-14</time></td>
+          <td>2024-02-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/localize/releases/tag/0.3.2">0.3.2</a><time datetime="2023-06-06">2023-06-06</time></td>
+          <td>2023-06-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/localize/releases/tag/0.3.1">0.3.1</a><time datetime="2023-06-06">2023-06-06</time></td>
+          <td>2023-06-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/localize/releases/tag/0.3">0.3</a><time datetime="2023-01-16">2023-01-16</time></td>
+          <td>2023-01-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/localize/releases/tag/0.2">0.2</a><time datetime="2021-12-04">2021-12-04</time></td>
+          <td>2021-12-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/localize/releases/tag/0.1">0.1</a><time datetime="2021-11-25">2021-11-25</time></td>
+          <td>2021-11-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/levovix0/localize/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-localize">Localize</h1>
+<img alt="sigui" width="100%" src="http://levovix.ru:8000/docs/localize/banner.png" loading="lazy" />
 <p align="center">
   Localize your applications at compile-time
-</p>
-<p>app.nim</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">localize</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">requireLocalesToBeTranslated</span> (<span class="str">&quot;ru&quot;</span>, <span class="str">&quot;&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> tr"Hello, world"  <span class="com"># &quot;Hello, world&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">globalLocale</span> <span class="op">=</span> <span class="ide">locale</span> <span class="str">&quot;ru&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> tr"Hello, world"  <span class="com"># &quot;Привет, мир&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">when</span> <span class="ide">isMainModule</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">updateTranslations</span>()  <span class="com"># traslations is readed and updated when compiling</span></div></div>  </code></pre>
+</p><p>app.nim</p>
+<pre><code><span class="hljs-keyword">import</span> localize
+
+requireLocalesToBeTranslated (<span class="hljs-string">"ru"</span>, <span class="hljs-string">""</span>)
+
+echo <span class="hljs-string">tr"Hello, world"</span>  <span class="hljs-comment"># "Hello, world"</span>
+globalLocale = locale <span class="hljs-string">"ru"</span>
+echo <span class="hljs-string">tr"Hello, world"</span>  <span class="hljs-comment"># "Привет, мир"</span>
+
+<span class="hljs-keyword">when</span> isMainModule:
+  updateTranslations()  <span class="hljs-comment"># traslations is readed and updated when compiling</span></code></pre>
 <p>translations/ru.json</p>
-<pre>  <code class="language-json">{
-  &quot;app.nim&quot;: {
-    &quot;Hello, world&quot;: {
-      &quot;&quot;: &quot;Привет, мир&quot;
-    }
-  }
-}
-</code></pre>
+<pre><code><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"app.nim"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"Hello, world"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">""</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Привет, мир"</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span></code></pre>
 <ul>
 <li>Static translations are generated for each <strong>nimble packege</strong> that uses localize, in package root directory</li>
 </ul>
-<h2>specifing context</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="str">&quot;it is working!&quot;</span><span class="op">.</span><span class="ide">tr</span>          <span class="com"># same as &quot;&quot; context</span></div></div><div class="line"><div class="line-content"><span class="str">&quot;it is working!&quot;</span><span class="op">.</span><span class="ide">tr</span>(<span class="str">&quot;&quot;</span>)      <span class="com"># &quot;оно работает!&quot;</span></div></div><div class="line"><div class="line-content"><span class="str">&quot;it is working!&quot;</span><span class="op">.</span><span class="ide">tr</span>(<span class="str">&quot;code&quot;</span>)  <span class="com"># &quot;он работает!&quot;</span></div></div>  </code></pre>
-<pre>  <code class="language-json">{
-  &quot;app.nim&quot;: {
-    &quot;it is working!&quot;: {
-      &quot;&quot;: &quot;оно работает!&quot;,
-      &quot;code&quot;: &quot;он работает!&quot;
-    }
-  }
-}
-</code></pre>
-<h2>formating</h2>
-<p>tr is auto-calling fmt</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">name</span> <span class="op">=</span> <span class="ide">stdin</span><span class="op">.</span><span class="ide">readline</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> tr"Hi, {name}"</div></div>  </code></pre>
-<pre>  <code class="language-json">{
-  &quot;app.nim&quot;: {
-    &quot;Hi, {name}&quot;: {
-      &quot;&quot;: &quot;Привет, {name}&quot;,
-    }
-  }
-}
-</code></pre>
-<h2>detecting system language</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">globalLocale</span>[<span class="num">0</span>] <span class="op">=</span> <span class="ide">systemLocale</span>()</div></div>  </code></pre>
+<h2 id="readme-specifing-context">specifing context</h2>
+<pre><code><span class="hljs-string">"it is working!"</span>.tr          <span class="hljs-comment"># same as "" context</span>
+<span class="hljs-string">"it is working!"</span>.tr(<span class="hljs-string">""</span>)      <span class="hljs-comment"># "оно работает!"</span>
+<span class="hljs-string">"it is working!"</span>.tr(<span class="hljs-string">"code"</span>)  <span class="hljs-comment"># "он работает!"</span></code></pre>
+<pre><code><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"app.nim"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"it is working!"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">""</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"оно работает!"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"code"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"он работает!"</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span></code></pre>
+<h2 id="readme-formating">formating</h2>
+<p>tr is auto-calling fmt </p>
+<pre><code><span class="hljs-keyword">let</span> name = <span class="hljs-built_in">stdin</span>.readline
+echo <span class="hljs-string">tr"Hi, {name}"</span></code></pre>
+<pre><code><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"app.nim"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"Hi, {name}"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">""</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Привет, {name}"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span></code></pre>
+<h2 id="readme-detecting-system-language">detecting system language</h2>
+<pre><code>globalLocale[<span class="hljs-number">0</span>] = systemLocale()</code></pre>
 <ul>
-<li>system locale values are based on linux&apos;s LANG env variable</li>
+<li>system locale values are based on linux's LANG env variable</li>
 </ul>
-<h2>dynamic translations</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">json</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">globalLocale</span> <span class="op">=</span> (</div></div><div class="line"><div class="line-content">  (<span class="str">&quot;zh&quot;</span>, <span class="str">&quot;&quot;</span>),</div></div><div class="line"><div class="line-content">  <span class="ide">parseLocaleTable</span> <span class="op">%*</span>{</div></div><div class="line"><div class="line-content">    <span class="str">&quot;mypackage&quot;</span>: {</div></div><div class="line"><div class="line-content">      <span class="str">&quot;src/myapp.nim&quot;</span>: {</div></div><div class="line"><div class="line-content">        <span class="str">&quot;Hello, world&quot;</span>: {</div></div><div class="line"><div class="line-content">          <span class="str">&quot;&quot;</span>: <span class="str">&quot;你好，世界&quot;</span>,</div></div><div class="line"><div class="line-content">        },</div></div><div class="line"><div class="line-content">      },</div></div><div class="line"><div class="line-content">    },</div></div><div class="line"><div class="line-content">  }</div></div><div class="line"><div class="line-content">)</div></div>  </code></pre>
+<h2 id="readme-dynamic-translations">dynamic translations</h2>
+<pre><code><span class="hljs-keyword">import</span> json
+
+globalLocale = (
+  (<span class="hljs-string">"zh"</span>, <span class="hljs-string">""</span>),
+  parseLocaleTable %*{
+    <span class="hljs-string">"mypackage"</span>: {
+      <span class="hljs-string">"src/myapp.nim"</span>: {
+        <span class="hljs-string">"Hello, world"</span>: {
+          <span class="hljs-string">""</span>: <span class="hljs-string">"你好，世界"</span>,
+        },
+      },
+    },
+  }
+)</code></pre>
 <ul>
-<li>Dynamic translations files are diffirent from static translations files: they contain table for modules</li>
+<li>Dynamic translations files are diffirent from static translations files: they contain table for modules  </li>
 <li>For now, dynamic translations are not formated</li>
 </ul>
-<h2>known issues</h2>
+<h2 id="readme-known-issues">known issues</h2>
 <ul>
 <li>for now, dynamicly loaded translations cannot be formated at all</li>
 </ul>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/levovix0/localize">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

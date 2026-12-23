@@ -1,258 +1,327 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>trick · Nim Package Directory</title>
+  <meta name="description" content="Game Boy Advance image conversion library and more">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/trick.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="trick · Nim Package Directory">
+  <meta property="og:description" content="Game Boy Advance image conversion library and more">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/trick.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/trick.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="trick · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="trick · Nim Package Directory">
+  <meta name="twitter:description" content="Game Boy Advance image conversion library and more">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/trick.jpg">
+  <meta name="twitter:image:alt" content="trick · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">trick</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">gba</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">nds</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">nintendo</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">image</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">conversion</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Game Boy Advance image conversion library and more</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install trick" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:trick"
+           data-pagefind-sort="catalog:2787" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">trick</h1>
+      <span class="version">0.1.12</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Game Boy Advance image conversion library and more</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=gba">gba</a>
+      
+        <a class="tag" href="/?tag=nds">nds</a>
+      
+        <a class="tag" href="/?tag=nintendo">nintendo</a>
+      
+        <a class="tag" href="/?tag=image">image</a>
+      
+        <a class="tag" href="/?tag=conversion">conversion</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h2>Trick ;)</h2>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use trick">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install trick">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/exelotl/trick">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          <a href="https://exelotl.github.io/trick/trick.html">Documentation <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>exelotl</dd>
+          <dt>Owner</dt> <dd>exelotl</dd>
+          <dt>License</dt> <dd>zlib</dd>
+          <dt>Last commit</dt> <dd>2026-05-16</dd>
+          <dt>Stars</dt> <dd>33</dd>
+          
+          <dt>Forks</dt> <dd>1</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/exelotl/trick/blob/HEAD/trick.nimble">trick.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.4.2</a></li>
+            
+              <li><a href="/pkg/nimPNG.html">nimPNG &gt;= 0.3.6</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/natu.html">natu</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/exelotl/trick/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/exelotl/trick/stargazers">33</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/exelotl/trick/forks">1</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/exelotl/trick/issues">2</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/exelotl/trick/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2020-04-21. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 15</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 60 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 15. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2020: 15</title></rect>
+        
+          <rect x="11" y="53" width="8" height="47"><title>2021: 7</title></rect>
+        
+          <rect x="21" y="73" width="8" height="27"><title>2022: 4</title></rect>
+        
+          <rect x="31" y="80" width="8" height="20"><title>2023: 3</title></rect>
+        
+          <rect x="41" y="80" width="8" height="20"><title>2024: 3</title></rect>
+        
+          <rect x="51" y="93" width="8" height="7"><title>2025: 1</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2020</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2020</dt><dd>15</dd><dt>2021</dt><dd>7</dd><dt>2022</dt><dd>4</dd><dt>2023</dt><dd>3</dd><dt>2024</dt><dd>3</dd><dt>2025</dt><dd>1</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h2 id="readme-trick-">Trick ;)</h2>
 <ul>
-<li>  <a href="https://exelotl.github.io/trick/trick.html">API Documentation</a></li>
+<li><a href="https://exelotl.github.io/trick/trick.html">API Documentation</a></li>
 </ul>
 <p>Trick is a library for GBA and NDS asset conversion in Nim.</p>
 <p>It is used by the <a href="https://github.com/exelotl/natu">Natu</a> project tool, providing an easy way to put images &amp; maps into your GBA games.</p>
 <p>It was also used for the <a href="https://www.romhacking.net/translations/4522/">PP20th translation</a> project, thus is able to convert binary data back to PNG in some cases.</p>
-<h2>Features</h2>
+<h2 id="readme-features">Features</h2>
 <ul>
-<li>Sprite Graphics
-<ul>
+<li>Sprite Graphics<ul>
 <li>Convert PNG images to raw GBA image data, and vice-versa</li>
 <li>Supported formats: 2 / 4 / 8 bpp paletted images using 15-bit BGR color, with bitmap or tile arrangement</li>
 </ul>
 </li>
-<li>Backgrounds / Tilemaps
-<ul>
+<li>Backgrounds / Tilemaps<ul>
 <li>Convert PNG images to a map + tileset + palette.</li>
 <li>Tileset reduction: identify &amp; remove duplicate tiles, including flipped versions</li>
 <li>Rearrange maps into screenblocks</li>
 </ul>
 </li>
-<li>Palette Reduction
-<ul>
-<li>Given a list of palettes, attempt to merge them into the least number of 16-color palettes necessary. This doesn&apos;t produce optimal results, but may be good enough for some projects.</li>
+<li>Palette Reduction<ul>
+<li>Given a list of palettes, attempt to merge them into the least number of 16-color palettes necessary. This doesn't produce optimal results, but may be good enough for some projects.</li>
 </ul>
 </li>
-<li>Data Utils
-<ul>
+<li>Data Utils<ul>
 <li>Facilities to reinterpret data as an array of some known type, without copying</li>
 <li>Convert raw bytes to C strings (a utility borrowed from the Nim compiler)</li>
 <li>Name helpers: filename to identifier, snake_case to camelCase</li>
 </ul>
 </li>
 </ul>
-<h2>Overview</h2>
+<h2 id="readme-overview">Overview</h2>
 <p>Trick is intended to allow you to make your own command-line tools to wrangle assets for your homebrew projects.</p>
-<h3>Installation</h3>
-<pre>  <code>$ nimble install trick
+<h3 id="readme-installation">Installation</h3>
+<pre><code>$ nimble install trick
 </code></pre>
-<h2>Examples</h2>
-<p>These examples use hardcoded settings and paths, but in practise you&apos;ll want to be looping over directories, reading from config files, etc.</p>
-<h3>PNG to binary</h3>
+<h2 id="readme-examples">Examples</h2>
+<p>These examples use hardcoded settings and paths, but in practise you'll want to be looping over directories, reading from config files, etc.</p>
+<h3 id="readme-png-to-binary">PNG to binary</h3>
 <p>Convert your sprite sheets into raw binary formats used by GBA/NDS games:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">trick</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">conf</span> <span class="op">=</span> <span class="ide">GfxInfo</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">pal</span>: <span class="op">@</span>[<span class="ide">clrEmpty</span>],   <span class="com"># initial palette</span></div></div><div class="line"><div class="line-content">  <span class="ide">bpp</span>: <span class="ide">gfx4bpp</span>,       <span class="com"># bit depth</span></div></div><div class="line"><div class="line-content">  <span class="ide">layout</span>: <span class="ide">gfxTiles</span>,   <span class="com"># arrange into 8x8 tiles</span></div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># do the conversion</span></div></div><div class="line"><div class="line-content"><span class="com"># `data` is now a string containing raw pixel data</span></div></div><div class="line"><div class="line-content"><span class="com"># `conf.pal` will be populated with all the colors in the image</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">data</span> <span class="op">=</span> <span class="ide">pngToBin</span>(<span class="str">&quot;mario.png&quot;</span>, <span class="ide">conf</span>, <span class="ide">buildPal</span><span class="op">=</span><span class="ide">true</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># output to files</span></div></div><div class="line"><div class="line-content"><span class="ide">writeFile</span>(<span class="str">&quot;mario.img.bin&quot;</span>, <span class="ide">data</span>)</div></div><div class="line"><div class="line-content"><span class="ide">writePal</span>(<span class="str">&quot;mario.pal.bin&quot;</span>, <span class="ide">conf</span><span class="op">.</span><span class="ide">pal</span>)</div></div>  </code></pre>
-<h3>Binary to PNG</h3>
+<pre><code><span class="hljs-keyword">import</span> trick
+
+<span class="hljs-keyword">var</span> conf = <span class="hljs-type">GfxInfo</span>(
+  pal: @[clrEmpty],   <span class="hljs-comment"># initial palette</span>
+  bpp: gfx4bpp,       <span class="hljs-comment"># bit depth</span>
+  layout: gfxTiles,   <span class="hljs-comment"># arrange into 8x8 tiles</span>
+)
+
+<span class="hljs-comment"># do the conversion</span>
+<span class="hljs-comment"># `data` is now a string containing raw pixel data</span>
+<span class="hljs-comment"># `conf.pal` will be populated with all the colors in the image</span>
+<span class="hljs-keyword">let</span> data = pngToBin(<span class="hljs-string">"mario.png"</span>, conf, buildPal=<span class="hljs-literal">true</span>)
+
+<span class="hljs-comment"># output to files</span>
+writeFile(<span class="hljs-string">"mario.img.bin"</span>, data)
+writePal(<span class="hljs-string">"mario.pal.bin"</span>, conf.pal)</code></pre>
+<h3 id="readme-binary-to-png">Binary to PNG</h3>
 <p>The inverse of the above process. This may be useful for rom hacking, validation etc.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">conf</span> <span class="op">=</span> <span class="ide">GfxInfo</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">pal</span>: <span class="ide">readPal</span>(<span class="str">&quot;mario.pal.bin&quot;</span>),</div></div><div class="line"><div class="line-content">  <span class="ide">bpp</span>: <span class="ide">gfx4bpp</span>,       <span class="com"># bit depth</span></div></div><div class="line"><div class="line-content">  <span class="ide">layout</span>: <span class="ide">gfxTiles</span>,   <span class="com"># unscramble from tile arrangement</span></div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">data</span> <span class="op">=</span> <span class="ide">readFile</span>(<span class="str">&quot;mario.img.bin&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">png</span> <span class="op">=</span> <span class="ide">binToPng</span>(<span class="ide">data</span>, <span class="ide">conf</span>)</div></div><div class="line"><div class="line-content"><span class="ide">writeFile</span>(<span class="str">&quot;mario_out.png&quot;</span>, <span class="ide">png</span>)</div></div>  </code></pre>
-<h3>PNG to tileset + tilemap + palettes</h3>
+<pre><code><span class="hljs-keyword">let</span> conf = <span class="hljs-type">GfxInfo</span>(
+  pal: readPal(<span class="hljs-string">"mario.pal.bin"</span>),
+  bpp: gfx4bpp,       <span class="hljs-comment"># bit depth</span>
+  layout: gfxTiles,   <span class="hljs-comment"># unscramble from tile arrangement</span>
+)
+<span class="hljs-keyword">let</span> data = readFile(<span class="hljs-string">"mario.img.bin"</span>)
+<span class="hljs-keyword">let</span> png = binToPng(data, conf)
+writeFile(<span class="hljs-string">"mario_out.png"</span>, png)</code></pre>
+<h3 id="readme-png-to-tileset--tilemap--palettes">PNG to tileset + tilemap + palettes</h3>
 <p>The typical use case here is to take an image of your whole level and transform it into a tile map. Under the hood this involves both tileset reduction and palette reduction.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">bg4</span> <span class="op">=</span> <span class="ide">loadBg4</span>(<span class="str">&quot;brinstar.png&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">writeFile</span>(<span class="str">&quot;brinstar.map.bin&quot;</span>, <span class="ide">toBytes</span>(<span class="ide">bg4</span><span class="op">.</span><span class="ide">map</span>))</div></div><div class="line"><div class="line-content"><span class="ide">writeFile</span>(<span class="str">&quot;brinstar.img.bin&quot;</span>, <span class="ide">toBytes</span>(<span class="ide">bg4</span><span class="op">.</span><span class="ide">img</span>))</div></div><div class="line"><div class="line-content"><span class="ide">writeFile</span>(<span class="str">&quot;brinstar.pal.bin&quot;</span>, <span class="ide">toBytes</span>(<span class="ide">joinPalettes</span>(<span class="ide">bg4</span><span class="op">.</span><span class="ide">pals</span>)))</div></div>  </code></pre>
-<h3>Data to C</h3>
-<p>While the above examples use <code>.bin</code> files, the preferred way to embed read-only data in your Nim GBA games is by using extenal C files.</p>
+<pre><code><span class="hljs-keyword">let</span> bg4 = loadBg4(<span class="hljs-string">"brinstar.png"</span>)
+writeFile(<span class="hljs-string">"brinstar.map.bin"</span>, toBytes(bg4.map))
+writeFile(<span class="hljs-string">"brinstar.img.bin"</span>, toBytes(bg4.img))
+writeFile(<span class="hljs-string">"brinstar.pal.bin"</span>, toBytes(joinPalettes(bg4.pals)))</code></pre>
+<h3 id="readme-data-to-c">Data to C</h3>
+<p>While the above examples use <code>.bin</code> files, the preferred way to embed read-only data in your Nim GBA games is by using extenal C files. </p>
 <p>Example:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">data</span> <span class="op">=</span> <span class="ide">readFile</span>(<span class="str">&quot;mario.img.bin&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># convert binary data to a C string literal</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">imgStringLit</span> <span class="op">=</span> <span class="ide">makeCString</span>(<span class="ide">data</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># output C source code</span></div></div><div class="line"><div class="line-content"><span class="ide">writeFile</span>(<span class="str">&quot;source/gfxdata.c&quot;</span>, fmt"""
+<pre><code><span class="hljs-keyword">let</span> data = readFile(<span class="hljs-string">"mario.img.bin"</span>)
+
+<span class="hljs-comment"># convert binary data to a C string literal</span>
+<span class="hljs-keyword">let</span> imgStringLit = makeCString(data)
+
+<span class="hljs-comment"># output C source code</span>
+writeFile(<span class="hljs-string">"source/gfxdata.c"</span>, <span class="hljs-string">fmt"""
 const char *marioImg = {imgStringLit};
-""")</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># output Nim source code</span></div></div><div class="line"><div class="line-content"><span class="ide">writeFile</span>(<span class="str">&quot;source/gfxdata.nim&quot;</span>, fmt"""
-{{.compile: "gfxdata.c".}}
-var marioImg* {{.importc, extern:"marioImg", codegenDecl:"extern const $# $#".}}: array[{data.len}, uint8]
-""")</div></div>  </code></pre>
-<p>To explain the generated Nim code: the <a href="https://nim-lang.org/docs/manual.html#implementation-specific-pragmas-compile-pragma">  <code>{.compile.}</code></a> pragma ensures that <code>gfxdata.c</code> is compiled and linked into the final ROM. The <a href="https://nim-lang.org/docs/manual.html#foreign-function-interface-importc-pragma">  <code>{.importc.}</code></a> and <a href="https://nim-lang.org/docs/manual.html#foreign-function-interface-extern-pragma">  <code>{.extern.}</code></a> pragmas are used to make the C variable accessible to Nim. <a href="https://nim-lang.org/docs/manual.html#implementation-specific-pragmas-codegendecl-pragma">  <code>{.codegenDecl.}</code></a> is just to help avoid compiler warnings.</p>
-<p>It&apos;s worth mentioning that this Nim code <em>could</em> be written by hand, but I recommend this approach to maintain integrity between the assets and the game code. It will also save a lot of work once you modify your tool to support multiple images, by using a config file or by processing all images in a certain folder, etc.</p>
+"""</span>)
+
+<span class="hljs-comment"># output Nim source code</span>
+writeFile(<span class="hljs-string">"source/gfxdata.nim"</span>, <span class="hljs-string">fmt"""
+{{.compile: "</span>gfxdata.<span class="hljs-string">c".}}
+var marioImg* {{.importc, extern:"</span><span class="hljs-string">marioImg", codegenDecl:"</span>extern <span class="hljs-keyword">const</span> $<span class="hljs-comment"># $#".}}: array[{data.len}, uint8]</span>
+<span class="hljs-string">""")</span></code></pre>
+<p>To explain the generated Nim code: the <a href="https://nim-lang.org/docs/manual.html#implementation-specific-pragmas-compile-pragma"><code>{.compile.}</code></a> pragma ensures that <code>gfxdata.c</code> is compiled and linked into the final ROM. The <a href="https://nim-lang.org/docs/manual.html#foreign-function-interface-importc-pragma"><code>{.importc.}</code></a> and <a href="https://nim-lang.org/docs/manual.html#foreign-function-interface-extern-pragma"><code>{.extern.}</code></a> pragmas are used to make the C variable accessible to Nim. <a href="https://nim-lang.org/docs/manual.html#implementation-specific-pragmas-codegendecl-pragma"><code>{.codegenDecl.}</code></a> is just to help avoid compiler warnings.</p>
+<p>It's worth mentioning that this Nim code <em>could</em> be written by hand, but I recommend this approach to maintain integrity between the assets and the game code. It will also save a lot of work once you modify your tool to support multiple images, by using a config file or by processing all images in a certain folder, etc.</p>
 <p>Example of using data in your game code:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">natu</span>, <span class="ide">gfxdata</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># copy the image data into VRAM</span></div></div><div class="line"><div class="line-content"><span class="ide">memcpy32</span>(<span class="kwd">addr</span> <span class="ide">tileMemObj</span>[<span class="num">0</span>], <span class="kwd">addr</span> <span class="ide">marioImg</span>, <span class="ide">marioImg</span><span class="op">.</span><span class="ide">len</span> <span class="kwd">div</span> <span class="ide">sizeof</span>(<span class="ide">uint32</span>))</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> natu, gfxdata
+
+<span class="hljs-comment"># copy the image data into VRAM</span>
+memcpy32(<span class="hljs-keyword">addr</span> tileMemObj[<span class="hljs-number">0</span>], <span class="hljs-keyword">addr</span> marioImg, marioImg.len <span class="hljs-keyword">div</span> sizeof(<span class="hljs-type">uint32</span>))</code></pre>
 <hr />
-<h2>Todo</h2>
+<h2 id="readme-todo">Todo</h2>
 <ul>
-<li>
-<p>Fonts (currently the only way to produce <a href="https://www.coranac.com/tonc/text/tte.htm">TTE</a> compatible fonts is <a href="http://www.coranac.com/projects/usenti/">Usenti</a>)</p>
+<li><p>Fonts (currently the only way to produce <a href="https://www.coranac.com/tonc/text/tte.htm">TTE</a> compatible fonts is <a href="http://www.coranac.com/projects/usenti/">Usenti</a>)</p>
 </li>
-<li>
-<p>ASM output?</p>
+<li><p>ASM output?</p>
 </li>
-<li>
-<p>Ability to convert backgrounds/tilemaps back into PNG</p>
+<li><p>Ability to convert backgrounds/tilemaps back into PNG</p>
 </li>
-<li>
-<p>More graphic formats (in particular, NDS 3D texture formats with alpha bits have been implemented by <a href="https://github.com/MyLegGuy">MyLegGuy</a> for PP20th, but I&apos;ve yet to merge this code)</p>
+<li><p>More graphic formats (in particular, NDS 3D texture formats with alpha bits have been implemented by <a href="https://github.com/MyLegGuy">MyLegGuy</a> for PP20th, but I've yet to merge this code)</p>
 </li>
-<li>
-<p>Metatiles?</p>
+<li><p>Metatiles?</p>
 </li>
 </ul>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        zlib
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/exelotl/trick">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

@@ -1,267 +1,928 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>excelin · Nim Package Directory</title>
+  <meta name="description" content="Create and read Excel purely in Nim">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/excelin.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="excelin · Nim Package Directory">
+  <meta property="og:description" content="Create and read Excel purely in Nim">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/excelin.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/excelin.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="excelin · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="excelin · Nim Package Directory">
+  <meta name="twitter:description" content="Create and read Excel purely in Nim">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/excelin.jpg">
+  <meta name="twitter:image:alt" content="excelin · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">excelin</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">read-excel</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">create-excel</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">excel</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">pure</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Create and read Excel purely in Nim</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install excelin" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:excelin"
+           data-pagefind-sort="catalog:689" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">excelin</h1>
+      <span class="version">0.5.4</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Create and read Excel purely in Nim</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=read-excel">read-excel</a>
+      
+        <a class="tag" href="/?tag=create-excel">create-excel</a>
+      
+        <a class="tag" href="/?tag=excel">excel</a>
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=pure">pure</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Excelin - create and read Excel pure Nim</h1>
-<p><a href="https://nimble.directory/ci/badges/excelin/nimdevel/output.html">  <img src="https://nimble.directory/ci/badges/excelin/version.svg" style="max-width: 100%;" alt="Build Status" /></a> <a href="https://nimble.directory/ci/badges/excelin/nimdevel/output.html">  <img src="https://nimble.directory/ci/badges/excelin/nimdevel/status.svg" style="max-width: 100%;" alt="Build Status" /></a> <a href="https://nimble.directory/ci/badges/excelin/nimdevel/doc_build_output.html">  <img src="https://nimble.directory/ci/badges/excelin/nimdevel/docstatus.svg" style="max-width: 100%;" alt="Build Status" /></a></p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use excelin">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install excelin">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/mashingan/excelin">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Rahmatullah</dd>
+          <dt>Owner</dt> <dd>mashingan</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2023-06-22</dd>
+          <dt>Stars</dt> <dd>57</dd>
+          
+          <dt>Forks</dt> <dd>1</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/mashingan/excelin/blob/HEAD/excelin.nimble">excelin.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.4.0</a></li>
+            
+              <li><a href="/pkg/zippy.html">zippy &gt;= 0.10.10</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/mashingan/excelin/blob/HEAD/readme.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/mashingan/excelin/stargazers">57</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/mashingan/excelin/forks">1</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/mashingan/excelin/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/mashingan/excelin/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2022-04-21. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 43</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 40 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 43. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2022: 43</title></rect>
+        
+          <rect x="11" y="86" width="8" height="14"><title>2023: 6</title></rect>
+        
+          <rect x="21" y="93" width="8" height="7"><title>2024: 3</title></rect>
+        
+          <rect x="31" y="98" width="8" height="2"><title>2025: 1</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2022</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2022</dt><dd>43</dd><dt>2023</dt><dd>6</dd><dt>2024</dt><dd>3</dd><dt>2025</dt><dd>1</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-excelin---create-and-read-excel-pure-nim">Excelin - create and read Excel pure Nim</h1>
+<p><a href="https://nimble.directory/ci/badges/excelin/nimdevel/output.html"><img src="https://nimble.directory/ci/badges/excelin/version.svg" alt="Build Status" loading="lazy" /></a> <a href="https://nimble.directory/ci/badges/excelin/nimdevel/output.html"><img src="https://nimble.directory/ci/badges/excelin/nimdevel/status.svg" alt="Build Status" loading="lazy" /></a> <a href="https://nimble.directory/ci/badges/excelin/nimdevel/doc_build_output.html"><img src="https://nimble.directory/ci/badges/excelin/nimdevel/docstatus.svg" alt="Build Status" loading="lazy" /></a></p>
 <p>A library to work with Excel file and/or data.</p>
-<h2>Docs</h2>
+<h2 id="readme-docs">Docs</h2>
 <p>All available APIs can be find in <a href="https://mashingan.github.io/excelin/src/htmldocs/excelin.html">docs page</a>.</p>
-<h1>Examples</h1>
+<h1 id="readme-examples">Examples</h1>
 <ul>
-<li>  <a href="#common-operations">Common operations</a></li>
-<li>  <a href="#working-with-sheets">Working with sheets</a></li>
-<li>  <a href="#cell-formula">Cell formula</a></li>
-<li>  <a href="#cell-styling">Cell styling</a></li>
-<li>  <a href="#row-display">Row display</a></li>
-<li>  <a href="#sheet-auto-filter">Sheet auto filter</a></li>
-<li>  <a href="#cell-merge">Cell merge</a></li>
-<li>  <a href="#sheet-page-breaks">Sheet page breaks</a></li>
+<li><a href="#readme-common-operations">Common operations</a></li>
+<li><a href="#readme-working-with-sheets">Working with sheets</a></li>
+<li><a href="#readme-cell-formula">Cell formula</a></li>
+<li><a href="#readme-cell-styling">Cell styling</a></li>
+<li><a href="#readme-row-display">Row display</a></li>
+<li><a href="#readme-sheet-auto-filter">Sheet auto filter</a></li>
+<li><a href="#readme-cell-merge">Cell merge</a></li>
+<li><a href="#readme-sheet-page-breaks">Sheet page breaks</a></li>
 </ul>
-<h2>Common operations</h2>
+<h2 id="readme-common-operations">Common operations</h2>
 <p>All operations available working with Excel worksheet are illustrated in below:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">from</span> <span class="ide">std</span><span class="op">/</span><span class="ide">times</span> <span class="kwd">import</span> <span class="ide">now</span>, <span class="ide">DateTime</span>, <span class="ide">Time</span>, <span class="ide">toTime</span>, <span class="ide">parse</span>, <span class="ide">Month</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">month</span>, <span class="ide">year</span>, <span class="ide">monthday</span>, <span class="ide">toUnix</span>, `<span class="op">$</span>`</div></div><div class="line"><div class="line-content"><span class="kwd">from</span> <span class="ide">std</span><span class="op">/</span><span class="ide">strformat</span> <span class="kwd">import</span> <span class="ide">fmt</span></div></div><div class="line"><div class="line-content"><span class="kwd">from</span> <span class="ide">std</span><span class="op">/</span><span class="ide">sugar</span> <span class="kwd">import</span> `<span class="op">-&gt;</span>`, `<span class="op">=&gt;</span>`, <span class="ide">dump</span></div></div><div class="line"><div class="line-content"><span class="kwd">from</span> <span class="ide">std</span><span class="op">/</span><span class="ide">strscans</span> <span class="kwd">import</span> <span class="ide">scanf</span></div></div><div class="line"><div class="line-content"><span class="kwd">from</span> <span class="ide">std</span><span class="op">/</span><span class="ide">sequtils</span> <span class="kwd">import</span> <span class="ide">toSeq</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">excelin</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># `newExcel` returns Excel and Sheet object to immediately work</span></div></div><div class="line"><div class="line-content"><span class="com"># when creating an Excel data.</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> (<span class="ide">excel</span>, <span class="ide">sheet</span>) <span class="op">=</span> <span class="ide">newExcel</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># we of course can also read from Excel file directly using `readExcel`</span></div></div><div class="line"><div class="line-content"><span class="com"># we comment this out because the path is imaginary</span></div></div><div class="line"><div class="line-content"><span class="com">#let excelTemplate = readExcel(&quot;path/to/template.xlsx&quot;)</span></div></div><div class="line"><div class="line-content"><span class="com"># note readExcel only returns the Excel itself because there&apos;s no</span></div></div><div class="line"><div class="line-content"><span class="com"># known default sheet available. Use `excelin.getSheet(Excel,string): Sheet`</span></div></div><div class="line"><div class="line-content"><span class="com"># to get the sheet based on its name.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">sheet</span><span class="op">.</span><span class="ide">name</span> <span class="op">==</span> <span class="str">&quot;Sheet1&quot;</span></div></div><div class="line"><div class="line-content"><span class="com"># by default the name sheet is Sheet1</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># let&apos;s change it to other name</span></div></div><div class="line"><div class="line-content"><span class="ide">sheet</span><span class="op">.</span><span class="ide">name</span> <span class="op">=</span> <span class="str">&quot;excelin-example&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">sheet</span><span class="op">.</span><span class="ide">name</span> <span class="op">==</span> <span class="str">&quot;excelin-example&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># let&apos;s add/fetch some row to our sheet</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">row1</span> <span class="op">=</span> <span class="ide">sheet</span><span class="op">.</span><span class="ide">row</span> <span class="num">1</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># excelin.row is immediately creating when the rows if it&apos;s not available</span></div></div><div class="line"><div class="line-content"><span class="com"># and if it&apos;s available, it&apos;s returning the existing.</span></div></div><div class="line"><div class="line-content"><span class="com"># With excelin.rowNum, we can check its row number.</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">row1</span><span class="op">.</span><span class="ide">rowNum</span> <span class="op">==</span> <span class="num">1</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># let&apos;s add another row, this time it&apos;s row 5</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">row5</span> <span class="op">=</span> <span class="ide">sheet</span><span class="op">.</span><span class="ide">row</span> <span class="num">5</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">row5</span><span class="op">.</span><span class="ide">rowNum</span> <span class="op">==</span> <span class="num">5</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># in this case, we immediately get the row 5 even though the existing</span></div></div><div class="line"><div class="line-content"><span class="com"># rows in the sheet are only one.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">ForExample</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">        <span class="ide">a</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">        <span class="ide">b</span>: <span class="ide">int</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> `<span class="op">$</span>`(<span class="ide">f</span>: <span class="ide">ForExample</span>): <span class="ide">string</span> <span class="op">=</span> fmt"[{f.a}:{f.b}]"</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># let&apos;s put some values in row cells</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">nao</span> <span class="op">=</span> <span class="ide">now</span>()</div></div><div class="line"><div class="line-content"><span class="ide">row1</span>[<span class="str">&quot;A&quot;</span>] <span class="op">=</span> <span class="str">&quot;this is string&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">row1</span>[<span class="str">&quot;C&quot;</span>] <span class="op">=</span> <span class="num">256</span></div></div><div class="line"><div class="line-content"><span class="ide">row1</span>[<span class="str">&quot;E&quot;</span>] <span class="op">=</span> <span class="num">42.42</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">row1</span>[<span class="str">&quot;B&quot;</span>] <span class="op">=</span> <span class="ide">nao</span> <span class="com"># Excelin support DateTime or Time and</span></div></div><div class="line"><div class="line-content">                <span class="com"># by default it will be formatted as yyyy-MM-dd&apos;T&apos;HH:mm:dd.fff&apos;.&apos;zz</span></div></div><div class="line"><div class="line-content">                <span class="com"># e.g.: 2200-12-01T22:10:23.456+01</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">row1</span>[<span class="str">&quot;D&quot;</span>] <span class="op">=</span> <span class="str">&quot;2200/12/01&quot;</span> <span class="com"># we put the date as string for later example when fetching</span></div></div><div class="line"><div class="line-content">                         <span class="com"># using supplied converter function from cell value</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">row1</span>[<span class="str">&quot;F&quot;</span>] <span class="op">=</span> <span class="op">$</span><span class="ide">ForExample</span>(<span class="ide">a</span>: <span class="str">&quot;A&quot;</span>, <span class="ide">b</span>: <span class="num">200</span>)</div></div><div class="line"><div class="line-content"><span class="ide">row1</span>[<span class="str">&quot;H&quot;</span>] <span class="op">=</span> <span class="op">-</span><span class="num">111</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">srclink</span> <span class="op">=</span> <span class="ide">Hyperlink</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">target</span>: <span class="str">&quot;https://github.com/mashingan/excelin&quot;</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">text</span>: <span class="str">&quot;excelin github page&quot;</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">tooltip</span>: <span class="str">&quot;lakad matataag, excelin excelin&quot;</span>,</div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"><span class="ide">row1</span>[<span class="str">&quot;J&quot;</span>] <span class="op">=</span> <span class="ide">srclink</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># notice above example we arbitrarily chose the column and by current implementation</span></div></div><div class="line"><div class="line-content"><span class="com"># Excel data won&apos;t add unnecessary empty cells. In other words, sparse row cells.</span></div></div><div class="line"><div class="line-content"><span class="com"># When we&apos;re sure working with large cells and often have to update its cell value,</span></div></div><div class="line"><div class="line-content"><span class="com"># we can supply the optional argument `cfFilled` to make our cells in the row filled</span></div></div><div class="line"><div class="line-content"><span class="com"># preemptively.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">row2</span> <span class="op">=</span> <span class="ide">sheet</span><span class="op">.</span><span class="ide">row</span>(<span class="num">2</span>, <span class="ide">cfFilled</span>) <span class="com"># default is cfSparse</span></div></div><div class="line"><div class="line-content"><span class="ide">clear</span> <span class="ide">row2</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># While example above the new row is already empty by default,</span></div></div><div class="line"><div class="line-content"><span class="com"># we can clear all cells in the row with `clear` proc.</span></div></div><div class="line"><div class="line-content"> </div></div><div class="line"><div class="line-content"><span class="com"># now let&apos;s fetch the data we inputted</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">row1</span>[<span class="str">&quot;A&quot;</span>, <span class="ide">string</span>] <span class="op">==</span> <span class="str">&quot;this is string&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">row1</span><span class="op">.</span><span class="ide">getCell</span>[:<span class="ide">uint</span>](<span class="str">&quot;C&quot;</span>) <span class="op">==</span> <span class="num">256</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">row1</span>[<span class="str">&quot;H&quot;</span>, <span class="ide">int</span>] <span class="op">==</span> <span class="op">-</span><span class="num">111</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">row1</span>[<span class="str">&quot;B&quot;</span>, <span class="ide">DateTime</span>]<span class="op">.</span><span class="ide">toTime</span><span class="op">.</span><span class="ide">toUnix</span> <span class="op">==</span> <span class="ide">nao</span><span class="op">.</span><span class="ide">toTime</span><span class="op">.</span><span class="ide">toUnix</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">row1</span>[<span class="str">&quot;B&quot;</span>, <span class="ide">Time</span>]<span class="op">.</span><span class="ide">toUnix</span> <span class="op">==</span> <span class="ide">nao</span><span class="op">.</span><span class="ide">toTime</span><span class="op">.</span><span class="ide">toUnix</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">row1</span>[<span class="str">&quot;E&quot;</span>, <span class="ide">float</span>] <span class="op">==</span> <span class="num">42.42</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">destlink</span> <span class="op">=</span> <span class="ide">row1</span>[<span class="str">&quot;J&quot;</span>, <span class="ide">Hyperlink</span>]</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">destlink</span><span class="op">.</span><span class="ide">target</span> <span class="op">==</span> <span class="ide">srclink</span><span class="op">.</span><span class="ide">target</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">destlink</span><span class="op">.</span><span class="ide">text</span> <span class="op">==</span> <span class="ide">srclink</span><span class="op">.</span><span class="ide">text</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">destlink</span><span class="op">.</span><span class="ide">tooltip</span> <span class="op">==</span> <span class="ide">srclink</span><span class="op">.</span><span class="ide">tooltip</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># in above example, we fetched various values from its designated cell position</span></div></div><div class="line"><div class="line-content"><span class="com"># using the two kind of function, `getCell` and `[]`. `[]` often used for</span></div></div><div class="line"><div class="line-content"><span class="com"># elementary/primitive types those supported by Excelin by default. `getCell`</span></div></div><div class="line"><div class="line-content"><span class="com"># has 3rd parameter, a closure with signature `string -&gt; R`, which default to `nil`,</span></div></div><div class="line"><div class="line-content"><span class="com"># that will give users the flexibility to read the string value representation</span></div></div><div class="line"><div class="line-content"><span class="com"># to the what intended to convert. We&apos;ll see it below</span></div></div><div class="line"><div class="line-content"><span class="com">#</span></div></div><div class="line"><div class="line-content"><span class="com"># note also that we need to compare to its second for DateTime|Time instead of directly using</span></div></div><div class="line"><div class="line-content"><span class="com"># times.`==` because the comparison precision up to nanosecond, something we</span></div></div><div class="line"><div class="line-content"><span class="com"># can&apos;t provide in this example</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">dt</span> <span class="op">=</span> <span class="ide">row1</span><span class="op">.</span><span class="ide">getCell</span>[:<span class="ide">DateTime</span>](<span class="str">&quot;D&quot;</span>,</div></div><div class="line"><div class="line-content">  (<span class="ide">s</span>: <span class="ide">string</span>) <span class="op">-&gt;</span> <span class="ide">DateTime</span> <span class="op">=&gt;</span> (</div></div><div class="line"><div class="line-content">    <span class="ide">dump</span> <span class="ide">s</span>; <span class="ide">result</span> <span class="op">=</span> <span class="ide">parse</span>(<span class="ide">s</span>, <span class="str">&quot;yyyy/MM/dd&quot;</span>); <span class="ide">dump</span> <span class="ide">result</span>))</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">dt</span><span class="op">.</span><span class="ide">year</span> <span class="op">==</span> <span class="num">2200</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">dt</span><span class="op">.</span><span class="ide">month</span> <span class="op">==</span> <span class="ide">mDec</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">dt</span><span class="op">.</span><span class="ide">monthday</span> <span class="op">==</span> <span class="num">1</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">fex</span> <span class="op">=</span> <span class="ide">row1</span><span class="op">.</span><span class="ide">getCell</span>[:<span class="ide">ForExample</span>](<span class="str">&quot;F&quot;</span>, <span class="kwd">func</span>(<span class="ide">s</span>: <span class="ide">string</span>): <span class="ide">ForExample</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">discard</span> <span class="ide">scanf</span>(<span class="ide">s</span>, <span class="str">&quot;[$w:$i]&quot;</span>, <span class="ide">result</span><span class="op">.</span><span class="ide">a</span>, <span class="ide">result</span><span class="op">.</span><span class="ide">b</span>)</div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">fex</span><span class="op">.</span><span class="ide">a</span> <span class="op">==</span> <span class="str">&quot;A&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">fex</span><span class="op">.</span><span class="ide">b</span> <span class="op">==</span> <span class="num">200</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># above examples we provide two example of using closure for converting</span></div></div><div class="line"><div class="line-content"><span class="com"># string representation of cell value to our intended object. With this,</span></div></div><div class="line"><div class="line-content"><span class="com"># users can roll their own conversion way to interpret the cell data.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Following the pattern like sequtils.map with sequtils.mapIt and others,</span></div></div><div class="line"><div class="line-content"><span class="com"># we also provide the shorthand with excelin.getCellIt</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">dtIt</span> <span class="op">=</span> <span class="ide">row1</span><span class="op">.</span><span class="ide">getCellIt</span>[:<span class="ide">DateTime</span>](<span class="str">&quot;D&quot;</span>, <span class="ide">parse</span>(<span class="ide">it</span>, <span class="str">&quot;yyyy/MM/dd&quot;</span>))</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">dtIt</span><span class="op">.</span><span class="ide">year</span> <span class="op">==</span> <span class="num">2200</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">dtIt</span><span class="op">.</span><span class="ide">month</span> <span class="op">==</span> <span class="ide">mDec</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">dtIt</span><span class="op">.</span><span class="ide">monthday</span> <span class="op">==</span> <span class="num">1</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">fexIt</span> <span class="op">=</span> <span class="ide">row1</span><span class="op">.</span><span class="ide">getCellIt</span>[:<span class="ide">ForExample</span>](<span class="str">&quot;F&quot;</span>, (</div></div><div class="line"><div class="line-content">    <span class="kwd">discard</span> <span class="ide">scanf</span>(<span class="ide">it</span>, <span class="str">&quot;[$w:$i]&quot;</span>, <span class="ide">result</span><span class="op">.</span><span class="ide">a</span>, <span class="ide">result</span><span class="op">.</span><span class="ide">b</span>)))</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">fexIt</span><span class="op">.</span><span class="ide">a</span> <span class="op">==</span> <span class="str">&quot;A&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">fexIt</span><span class="op">.</span><span class="ide">b</span> <span class="op">==</span> <span class="num">200</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># We also provide helpers `toNum` and `toCol` to convert string-int column</span></div></div><div class="line"><div class="line-content"><span class="com"># representation. Usually when we&apos;re working with array/seq of data,</span></div></div><div class="line"><div class="line-content"><span class="com"># we want to access the column string but we only have the int, so this</span></div></div><div class="line"><div class="line-content"><span class="com"># helpers will come handy.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">row11</span> <span class="op">=</span> <span class="ide">sheet</span><span class="op">.</span><span class="ide">row</span> <span class="num">11</span></div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">i</span> <span class="kwd">in</span> <span class="num">0</span> <span class="op">..&lt;</span> <span class="num">10</span>: <span class="com"># both toCol and toNum is starting from zero.</span></div></div><div class="line"><div class="line-content">    <span class="ide">row11</span>[<span class="ide">i</span><span class="op">.</span><span class="ide">toCol</span>] <span class="op">=</span> <span class="ide">i</span><span class="op">.</span><span class="ide">toCol</span></div></div><div class="line"><div class="line-content">    </div></div><div class="line"><div class="line-content"><span class="com"># and let&apos;s see whether it&apos;s same or not</span></div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">i</span>, <span class="ide">c</span> <span class="kwd">in</span> <span class="ide">toSeq</span>['A'<span class="op">..</span>'J']:</div></div><div class="line"><div class="line-content">    <span class="ide">doAssert</span> <span class="ide">row11</span>[<span class="op">$</span><span class="ide">c</span>, <span class="ide">string</span>]<span class="op">.</span><span class="ide">toNum</span> <span class="op">==</span> <span class="ide">i</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Starting from version 0.5.0, we add rows iterator for sheet and colums iterator</span></div></div><div class="line"><div class="line-content"><span class="com"># for row together with its last accessor. Let&apos;s see it in action.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">row1</span><span class="op">.</span><span class="ide">lastCol</span> <span class="op">==</span> <span class="str">&quot;J&quot;</span>        <span class="com"># lastCol returning string column</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">row11</span><span class="op">.</span><span class="ide">lastCol</span> <span class="op">==</span> <span class="str">&quot;J&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">sheet</span><span class="op">.</span><span class="ide">lastRow</span><span class="op">.</span><span class="ide">rowNum</span> <span class="op">==</span> <span class="num">11</span> <span class="com"># lastRow returning Row</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">col</span> <span class="kwd">in</span> <span class="ide">row11</span><span class="op">.</span><span class="ide">cols</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">stdout</span><span class="op">.</span><span class="ide">write</span> <span class="ide">col</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span>()</div></div><div class="line"><div class="line-content"><span class="com"># will print out:</span></div></div><div class="line"><div class="line-content"><span class="com">#ABCDEFGHIJ</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">row</span> <span class="kwd">in</span> <span class="ide">sheet</span><span class="op">.</span><span class="ide">rows</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">stdout</span><span class="op">.</span><span class="ide">write</span> <span class="ide">row</span><span class="op">.</span><span class="ide">rowNum</span>, <span class="str">&quot;, &quot;</span></div></div><div class="line"><div class="line-content"><span class="com"># will print out:</span></div></div><div class="line"><div class="line-content"><span class="com">#1, 11, </span></div></div><div class="line"><div class="line-content"><span class="com">#</span></div></div><div class="line"><div class="line-content"><span class="com"># note that row 2 and 5 are not shown because both are empty row even though we did access both row.</span></div></div><div class="line"><div class="line-content"><span class="com"># Fill with some value in its cells to make it not empty, and `Row.clear` does the reverse</span></div></div><div class="line"><div class="line-content"><span class="com"># by clearing all cells in a row.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">row2</span><span class="op">.</span><span class="ide">empty</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">row5</span><span class="op">.</span><span class="ide">empty</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># finally, we have 2 options to access the binary Excel data, using `$` and</span></div></div><div class="line"><div class="line-content"><span class="com"># `writeFile`. Both of procs are the usual which `$` is stringify (that&apos;s</span></div></div><div class="line"><div class="line-content"><span class="com"># to return the string of Excel) and `writeFile` is accepting string path</span></div></div><div class="line"><div class="line-content"><span class="com"># to where the Excel data will be written.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">toSendToWire</span> <span class="op">=</span> <span class="op">$</span><span class="ide">excel</span></div></div><div class="line"><div class="line-content"><span class="ide">excel</span><span class="op">.</span><span class="ide">writeFile</span>(<span class="str">&quot;excelin-example-readme.xlsx&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># note that the current excelin.`$` is using the `writeFile` first to temporarily</span></div></div><div class="line"><div class="line-content"><span class="com"># write to file in $TEMP dir because the current zip lib dependency doesn&apos;t</span></div></div><div class="line"><div class="line-content"><span class="com"># provide the `$` to get the raw data from built zip directly.</span></div></div>  </code></pre>
-<p>  <a href="#examples">Back to examples list</a></p>
-<h2>Working-with-sheets</h2>
+<pre><code><span class="hljs-keyword">from</span> std/times <span class="hljs-keyword">import</span> now, <span class="hljs-type">DateTime</span>, <span class="hljs-type">Time</span>, toTime, parse, <span class="hljs-type">Month</span>,
+    month, year, monthday, toUnix, `$`
+<span class="hljs-keyword">from</span> std/strformat <span class="hljs-keyword">import</span> fmt
+<span class="hljs-keyword">from</span> std/sugar <span class="hljs-keyword">import</span> `-&gt;`, `=&gt;`, dump
+<span class="hljs-keyword">from</span> std/strscans <span class="hljs-keyword">import</span> scanf
+<span class="hljs-keyword">from</span> std/sequtils <span class="hljs-keyword">import</span> toSeq
+<span class="hljs-keyword">import</span> excelin
+
+<span class="hljs-comment"># `newExcel` returns Excel and Sheet object to immediately work</span>
+<span class="hljs-comment"># when creating an Excel data.</span>
+<span class="hljs-keyword">let</span> (excel, sheet) = newExcel()
+
+<span class="hljs-comment"># we of course can also read from Excel file directly using `readExcel`</span>
+<span class="hljs-comment"># we comment this out because the path is imaginary</span>
+<span class="hljs-comment">#let excelTemplate = readExcel("path/to/template.xlsx")</span>
+<span class="hljs-comment"># note readExcel only returns the Excel itself because there's no</span>
+<span class="hljs-comment"># known default sheet available. Use `excelin.getSheet(Excel,string): Sheet`</span>
+<span class="hljs-comment"># to get the sheet based on its name.</span>
+
+doAssert sheet.name == <span class="hljs-string">"Sheet1"</span>
+<span class="hljs-comment"># by default the name sheet is Sheet1</span>
+
+<span class="hljs-comment"># let's change it to other name</span>
+sheet.name = <span class="hljs-string">"excelin-example"</span>
+doAssert sheet.name == <span class="hljs-string">"excelin-example"</span>
+
+<span class="hljs-comment"># let's add/fetch some row to our sheet</span>
+<span class="hljs-keyword">let</span> row1 = sheet.row <span class="hljs-number">1</span>
+
+<span class="hljs-comment"># excelin.row is immediately creating when the rows if it's not available</span>
+<span class="hljs-comment"># and if it's available, it's returning the existing.</span>
+<span class="hljs-comment"># With excelin.rowNum, we can check its row number.</span>
+doAssert row1.rowNum == <span class="hljs-number">1</span>
+
+<span class="hljs-comment"># let's add another row, this time it's row 5</span>
+<span class="hljs-keyword">let</span> row5 = sheet.row <span class="hljs-number">5</span>
+doAssert row5.rowNum == <span class="hljs-number">5</span>
+
+<span class="hljs-comment"># in this case, we immediately get the row 5 even though the existing</span>
+<span class="hljs-comment"># rows in the sheet are only one.</span>
+
+<span class="hljs-keyword">type</span>
+    <span class="hljs-type">ForExample</span> = <span class="hljs-keyword">object</span>
+        a: <span class="hljs-type">string</span>
+        b: <span class="hljs-type">int</span>
+
+<span class="hljs-keyword">proc</span> `$`(f: <span class="hljs-type">ForExample</span>): <span class="hljs-type">string</span> = <span class="hljs-string">fmt"[{f.a}:{f.b}]"</span>
+
+<span class="hljs-comment"># let's put some values in row cells</span>
+<span class="hljs-keyword">let</span> nao = now()
+row1[<span class="hljs-string">"A"</span>] = <span class="hljs-string">"this is string"</span>
+row1[<span class="hljs-string">"C"</span>] = <span class="hljs-number">256</span>
+row1[<span class="hljs-string">"E"</span>] = <span class="hljs-number">42</span>.<span class="hljs-number">42</span>
+
+row1[<span class="hljs-string">"B"</span>] = nao <span class="hljs-comment"># Excelin support DateTime or Time and</span>
+                <span class="hljs-comment"># by default it will be formatted as yyyy-MM-dd'T'HH:mm:dd.fff'.'zz</span>
+                <span class="hljs-comment"># e.g.: 2200-12-01T22:10:23.456+01</span>
+
+row1[<span class="hljs-string">"D"</span>] = <span class="hljs-string">"2200/12/01"</span> <span class="hljs-comment"># we put the date as string for later example when fetching</span>
+                         <span class="hljs-comment"># using supplied converter function from cell value</span>
+
+row1[<span class="hljs-string">"F"</span>] = $<span class="hljs-type">ForExample</span>(a: <span class="hljs-string">"A"</span>, b: <span class="hljs-number">200</span>)
+row1[<span class="hljs-string">"H"</span>] = -<span class="hljs-number">111</span>
+<span class="hljs-keyword">let</span> srclink = <span class="hljs-type">Hyperlink</span>(
+  target: <span class="hljs-string">"https://github.com/mashingan/excelin"</span>,
+  text: <span class="hljs-string">"excelin github page"</span>,
+  tooltip: <span class="hljs-string">"lakad matataag, excelin excelin"</span>,
+)
+row1[<span class="hljs-string">"J"</span>] = srclink
+
+<span class="hljs-comment"># notice above example we arbitrarily chose the column and by current implementation</span>
+<span class="hljs-comment"># Excel data won't add unnecessary empty cells. In other words, sparse row cells.</span>
+<span class="hljs-comment"># When we're sure working with large cells and often have to update its cell value,</span>
+<span class="hljs-comment"># we can supply the optional argument `cfFilled` to make our cells in the row filled</span>
+<span class="hljs-comment"># preemptively.</span>
+
+<span class="hljs-keyword">let</span> row2 = sheet.row(<span class="hljs-number">2</span>, cfFilled) <span class="hljs-comment"># default is cfSparse</span>
+clear row2
+
+<span class="hljs-comment"># While example above the new row is already empty by default,</span>
+<span class="hljs-comment"># we can clear all cells in the row with `clear` proc.</span>
+ 
+<span class="hljs-comment"># now let's fetch the data we inputted</span>
+doAssert row1[<span class="hljs-string">"A"</span>, <span class="hljs-type">string</span>] == <span class="hljs-string">"this is string"</span>
+doAssert row1.getCell[:<span class="hljs-type">uint</span>](<span class="hljs-string">"C"</span>) == <span class="hljs-number">256</span>
+doAssert row1[<span class="hljs-string">"H"</span>, <span class="hljs-type">int</span>] == -<span class="hljs-number">111</span>
+doAssert row1[<span class="hljs-string">"B"</span>, <span class="hljs-type">DateTime</span>].toTime.toUnix == nao.toTime.toUnix
+doAssert row1[<span class="hljs-string">"B"</span>, <span class="hljs-type">Time</span>].toUnix == nao.toTime.toUnix
+doAssert row1[<span class="hljs-string">"E"</span>, <span class="hljs-type">float</span>] == <span class="hljs-number">42</span>.<span class="hljs-number">42</span>
+<span class="hljs-keyword">let</span> destlink = row1[<span class="hljs-string">"J"</span>, <span class="hljs-type">Hyperlink</span>]
+doAssert destlink.target == srclink.target
+doAssert destlink.text == srclink.text
+doAssert destlink.tooltip == srclink.tooltip
+
+<span class="hljs-comment"># in above example, we fetched various values from its designated cell position</span>
+<span class="hljs-comment"># using the two kind of function, `getCell` and `[]`. `[]` often used for</span>
+<span class="hljs-comment"># elementary/primitive types those supported by Excelin by default. `getCell`</span>
+<span class="hljs-comment"># has 3rd parameter, a closure with signature `string -&gt; R`, which default to `nil`,</span>
+<span class="hljs-comment"># that will give users the flexibility to read the string value representation</span>
+<span class="hljs-comment"># to the what intended to convert. We'll see it below</span>
+<span class="hljs-comment">#</span>
+<span class="hljs-comment"># note also that we need to compare to its second for DateTime|Time instead of directly using</span>
+<span class="hljs-comment"># times.`==` because the comparison precision up to nanosecond, something we</span>
+<span class="hljs-comment"># can't provide in this example</span>
+
+<span class="hljs-keyword">let</span> dt = row1.getCell[:<span class="hljs-type">DateTime</span>](<span class="hljs-string">"D"</span>,
+  (s: <span class="hljs-type">string</span>) -&gt; <span class="hljs-type">DateTime</span> =&gt; (
+    dump s; <span class="hljs-built_in">result</span> = parse(s, <span class="hljs-string">"yyyy/MM/dd"</span>); dump <span class="hljs-built_in">result</span>))
+doAssert dt.year == <span class="hljs-number">2200</span>
+doAssert dt.month == mDec
+doAssert dt.monthday == <span class="hljs-number">1</span>
+
+<span class="hljs-keyword">let</span> fex = row1.getCell[:<span class="hljs-type">ForExample</span>](<span class="hljs-string">"F"</span>, <span class="hljs-keyword">func</span>(s: <span class="hljs-type">string</span>): <span class="hljs-type">ForExample</span> =
+    <span class="hljs-keyword">discard</span> scanf(s, <span class="hljs-string">"[$w:$i]"</span>, <span class="hljs-built_in">result</span>.a, <span class="hljs-built_in">result</span>.b)
+)
+doAssert fex.a == <span class="hljs-string">"A"</span>
+doAssert fex.b == <span class="hljs-number">200</span>
+
+<span class="hljs-comment"># above examples we provide two example of using closure for converting</span>
+<span class="hljs-comment"># string representation of cell value to our intended object. With this,</span>
+<span class="hljs-comment"># users can roll their own conversion way to interpret the cell data.</span>
+
+<span class="hljs-comment"># Following the pattern like sequtils.map with sequtils.mapIt and others,</span>
+<span class="hljs-comment"># we also provide the shorthand with excelin.getCellIt</span>
+
+<span class="hljs-keyword">let</span> dtIt = row1.getCellIt[:<span class="hljs-type">DateTime</span>](<span class="hljs-string">"D"</span>, parse(it, <span class="hljs-string">"yyyy/MM/dd"</span>))
+doAssert dtIt.year == <span class="hljs-number">2200</span>
+doAssert dtIt.month == mDec
+doAssert dtIt.monthday == <span class="hljs-number">1</span>
+
+<span class="hljs-keyword">let</span> fexIt = row1.getCellIt[:<span class="hljs-type">ForExample</span>](<span class="hljs-string">"F"</span>, (
+    <span class="hljs-keyword">discard</span> scanf(it, <span class="hljs-string">"[$w:$i]"</span>, <span class="hljs-built_in">result</span>.a, <span class="hljs-built_in">result</span>.b)))
+doAssert fexIt.a == <span class="hljs-string">"A"</span>
+doAssert fexIt.b == <span class="hljs-number">200</span>
+
+<span class="hljs-comment"># We also provide helpers `toNum` and `toCol` to convert string-int column</span>
+<span class="hljs-comment"># representation. Usually when we're working with array/seq of data,</span>
+<span class="hljs-comment"># we want to access the column string but we only have the int, so this</span>
+<span class="hljs-comment"># helpers will come handy.</span>
+
+<span class="hljs-keyword">let</span> row11 = sheet.row <span class="hljs-number">11</span>
+<span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> ..&lt; <span class="hljs-number">10</span>: <span class="hljs-comment"># both toCol and toNum is starting from zero.</span>
+    row11[i.toCol] = i.toCol
+    
+<span class="hljs-comment"># and let's see whether it's same or not</span>
+<span class="hljs-keyword">for</span> i, c <span class="hljs-keyword">in</span> toSeq['A'..'J']:
+    doAssert row11[$c, <span class="hljs-type">string</span>].toNum == i
+
+
+<span class="hljs-comment"># Starting from version 0.5.0, we add rows iterator for sheet and colums iterator</span>
+<span class="hljs-comment"># for row together with its last accessor. Let's see it in action.</span>
+
+doAssert row1.lastCol == <span class="hljs-string">"J"</span>        <span class="hljs-comment"># lastCol returning string column</span>
+doAssert row11.lastCol == <span class="hljs-string">"J"</span>
+doAssert sheet.lastRow.rowNum == <span class="hljs-number">11</span> <span class="hljs-comment"># lastRow returning Row</span>
+
+<span class="hljs-keyword">for</span> col <span class="hljs-keyword">in</span> row11.cols:
+  <span class="hljs-built_in">stdout</span>.write col
+echo()
+<span class="hljs-comment"># will print out:</span>
+<span class="hljs-comment">#ABCDEFGHIJ</span>
+
+<span class="hljs-keyword">for</span> row <span class="hljs-keyword">in</span> sheet.rows:
+  <span class="hljs-built_in">stdout</span>.write row.rowNum, <span class="hljs-string">", "</span>
+<span class="hljs-comment"># will print out:</span>
+<span class="hljs-comment">#1, 11, </span>
+<span class="hljs-comment">#</span>
+<span class="hljs-comment"># note that row 2 and 5 are not shown because both are empty row even though we did access both row.</span>
+<span class="hljs-comment"># Fill with some value in its cells to make it not empty, and `Row.clear` does the reverse</span>
+<span class="hljs-comment"># by clearing all cells in a row.</span>
+
+doAssert row2.empty
+doAssert row5.empty
+
+<span class="hljs-comment"># finally, we have 2 options to access the binary Excel data, using `$` and</span>
+<span class="hljs-comment"># `writeFile`. Both of procs are the usual which `$` is stringify (that's</span>
+<span class="hljs-comment"># to return the string of Excel) and `writeFile` is accepting string path</span>
+<span class="hljs-comment"># to where the Excel data will be written.</span>
+
+<span class="hljs-keyword">let</span> toSendToWire = $excel
+excel.writeFile(<span class="hljs-string">"excelin-example-readme.xlsx"</span>)
+
+<span class="hljs-comment"># note that the current excelin.`$` is using the `writeFile` first to temporarily</span>
+<span class="hljs-comment"># write to file in $TEMP dir because the current zip lib dependency doesn't</span>
+<span class="hljs-comment"># provide the `$` to get the raw data from built zip directly.</span></code></pre>
+<p><a href="#readme-examples">Back to examples list</a></p>
+<h2 id="readme-working-with-sheets">Working-with-sheets</h2>
 <p>Another example here we work directly with <code>Sheet</code> instead of the <code>Rows</code> and/or cells.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">excelin</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># prepare our excel</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> (<span class="ide">excel</span>, <span class="ide">_</span>) <span class="op">=</span> <span class="ide">newExcel</span>()</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">excel</span><span class="op">.</span><span class="ide">sheetNames</span> <span class="op">==</span> <span class="op">@</span>[<span class="str">&quot;Sheet1&quot;</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># above we see that our excel has seq string with a member</span></div></div><div class="line"><div class="line-content"><span class="com"># &quot;Sheet1&quot;. The &quot;Sheet1&quot; is the default sheet when creating</span></div></div><div class="line"><div class="line-content"><span class="com"># a new Excel file.</span></div></div><div class="line"><div class="line-content"><span class="com"># Let&apos;s add a sheet to our Excel.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">newsheet</span> <span class="op">=</span> <span class="ide">excel</span><span class="op">.</span><span class="ide">addSheet</span> <span class="str">&quot;new-sheet&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">newsheet</span><span class="op">.</span><span class="ide">name</span> <span class="op">==</span> <span class="str">&quot;new-sheet&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">excel</span><span class="op">.</span><span class="ide">sheetNames</span> <span class="op">==</span> <span class="op">@</span>[<span class="str">&quot;Sheet1&quot;</span>, <span class="str">&quot;new-sheet&quot;</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># above, we add a new sheet with supplied of the new-sheet name.</span></div></div><div class="line"><div class="line-content"><span class="com"># By checking with `sheetNames` proc, we see two sheets&apos; name.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Let&apos;s see what happen when we add a sheet without supplying the name</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">sheet3</span> <span class="op">=</span> <span class="ide">excel</span><span class="op">.</span><span class="ide">addSheet</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">sheet3</span><span class="op">.</span><span class="ide">name</span> <span class="op">==</span> <span class="str">&quot;Sheet3&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">excel</span><span class="op">.</span><span class="ide">sheetNames</span> <span class="op">==</span> <span class="op">@</span>[<span class="str">&quot;Sheet1&quot;</span>, <span class="str">&quot;new-sheet&quot;</span>, <span class="str">&quot;Sheet3&quot;</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># While the default name quite unexpected, we can guess the &quot;num&quot; part</span></div></div><div class="line"><div class="line-content"><span class="com"># for default sheet naming is related to how many we added/invoked</span></div></div><div class="line"><div class="line-content"><span class="com"># the `addSheet` proc. We&apos;ll see below example why it&apos;s done like this.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Let&apos;s add again</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">anewsheet</span> <span class="op">=</span> <span class="ide">excel</span><span class="op">.</span><span class="ide">addSheet</span> <span class="str">&quot;new-sheet&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">anewsheet</span><span class="op">.</span><span class="ide">name</span> <span class="op">==</span> <span class="str">&quot;new-sheet&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">excel</span><span class="op">.</span><span class="ide">sheetNames</span> <span class="op">==</span> <span class="op">@</span>[<span class="str">&quot;Sheet1&quot;</span>, <span class="str">&quot;new-sheet&quot;</span>, <span class="str">&quot;Sheet3&quot;</span>, <span class="str">&quot;new-sheet&quot;</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Here, we added a new sheet using existing sheet name.</span></div></div><div class="line"><div class="line-content"><span class="com"># This can be done because internally Excel workbook holds the reference of</span></div></div><div class="line"><div class="line-content"><span class="com"># sheets is by using its id instead of the name. Hence adding a same name</span></div></div><div class="line"><div class="line-content"><span class="com"># for new sheet is possible.</span></div></div><div class="line"><div class="line-content"><span class="com"># For the consquence, let&apos;s see what happens when we delete a sheet below</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># work fine case</span></div></div><div class="line"><div class="line-content"><span class="ide">excel</span><span class="op">.</span><span class="ide">deleteSheet</span> <span class="str">&quot;Sheet1&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">excel</span><span class="op">.</span><span class="ide">sheetNames</span> <span class="op">==</span> <span class="op">@</span>[<span class="str">&quot;new-sheet&quot;</span>, <span class="str">&quot;Sheet3&quot;</span>, <span class="str">&quot;new-sheet&quot;</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># deleting sheet with name &quot;new-sheet&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">excel</span><span class="op">.</span><span class="ide">deleteSheet</span> <span class="str">&quot;new-sheet&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">excel</span><span class="op">.</span><span class="ide">sheetNames</span> <span class="op">==</span> <span class="op">@</span>[<span class="str">&quot;Sheet3&quot;</span>, <span class="str">&quot;new-sheet&quot;</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># will delete the older one since it&apos;s the first the sheet found with &quot;new-sheet&quot; name</span></div></div><div class="line"><div class="line-content"><span class="com"># when there&apos;s no name available, Excel file will do nothing.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">excel</span><span class="op">.</span><span class="ide">deleteSheet</span> <span class="str">&quot;aww-sheet&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">excel</span><span class="op">.</span><span class="ide">sheetNames</span> <span class="op">==</span> <span class="op">@</span>[<span class="str">&quot;Sheet3&quot;</span>, <span class="str">&quot;new-sheet&quot;</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># still same as before.</span></div></div><div class="line"><div class="line-content"><span class="com"># Below example we illustrate how to get by sheet name.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">anewsheet</span><span class="op">.</span><span class="ide">row</span>(<span class="num">1</span>)[<span class="str">&quot;A&quot;</span>] <span class="op">=</span> <span class="str">&quot;temptest&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">anewsheet</span><span class="op">.</span><span class="ide">row</span>(<span class="num">1</span>)[<span class="str">&quot;A&quot;</span>, <span class="ide">string</span>] <span class="op">==</span> <span class="str">&quot;temptest&quot;</span></div></div><div class="line"><div class="line-content"><span class="kwd">discard</span> <span class="ide">excel</span><span class="op">.</span><span class="ide">addSheet</span> <span class="str">&quot;new-sheet&quot;</span> <span class="com"># add a new to make it duplicate</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">foundOlderSheet</span> <span class="op">=</span> <span class="ide">excel</span><span class="op">.</span><span class="ide">getSheet</span> <span class="str">&quot;new-sheet&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">foundOlderSheet</span><span class="op">.</span><span class="ide">row</span>(<span class="num">1</span>)[<span class="str">&quot;A&quot;</span>, <span class="ide">string</span>] <span class="op">==</span> <span class="str">&quot;temptest&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Here we get sheet by name, and like deleting the sheet, fetching/getting</span></div></div><div class="line"><div class="line-content"><span class="com"># the sheet also returning the older sheet of the same name.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">excel</span><span class="op">.</span><span class="ide">sheetNames</span> <span class="op">==</span> <span class="op">@</span>[<span class="str">&quot;Sheet3&quot;</span>, <span class="str">&quot;new-sheet&quot;</span>, <span class="str">&quot;new-sheet&quot;</span>]</div></div><div class="line"><div class="line-content"><span class="ide">excel</span><span class="op">.</span><span class="ide">writeFile</span> (<span class="str">&quot;many-sheets.xlsx&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Write it to file and open it with our favorite Excel viewer to see 3 sheets:</span></div></div><div class="line"><div class="line-content"><span class="com"># Sheet3, new-sheet and new-sheet.</span></div></div><div class="line"><div class="line-content"><span class="com"># Using libreoffice to view the Excel file, the duplicate name will be appended with</span></div></div><div class="line"><div class="line-content"><span class="com"># format {sheetName}-{numDuplicated}.</span></div></div><div class="line"><div class="line-content"><span class="com"># We can replicate that behaviour too but currently we support duplicate sheet name.</span></div></div>  </code></pre>
-<p>  <a href="#examples">Back to examples list</a></p>
-<h2>Cell Formula</h2>
+<pre><code><span class="hljs-keyword">import</span> excelin
+
+<span class="hljs-comment"># prepare our excel</span>
+<span class="hljs-keyword">let</span> (excel, _) = newExcel()
+doAssert excel.sheetNames == @[<span class="hljs-string">"Sheet1"</span>]
+
+<span class="hljs-comment"># above we see that our excel has seq string with a member</span>
+<span class="hljs-comment"># "Sheet1". The "Sheet1" is the default sheet when creating</span>
+<span class="hljs-comment"># a new Excel file.</span>
+<span class="hljs-comment"># Let's add a sheet to our Excel.</span>
+
+<span class="hljs-keyword">let</span> newsheet = excel.addSheet <span class="hljs-string">"new-sheet"</span>
+doAssert newsheet.name == <span class="hljs-string">"new-sheet"</span>
+doAssert excel.sheetNames == @[<span class="hljs-string">"Sheet1"</span>, <span class="hljs-string">"new-sheet"</span>]
+
+<span class="hljs-comment"># above, we add a new sheet with supplied of the new-sheet name.</span>
+<span class="hljs-comment"># By checking with `sheetNames` proc, we see two sheets' name.</span>
+
+<span class="hljs-comment"># Let's see what happen when we add a sheet without supplying the name</span>
+<span class="hljs-keyword">let</span> sheet3 = excel.addSheet
+doAssert sheet3.name == <span class="hljs-string">"Sheet3"</span>
+doAssert excel.sheetNames == @[<span class="hljs-string">"Sheet1"</span>, <span class="hljs-string">"new-sheet"</span>, <span class="hljs-string">"Sheet3"</span>]
+
+<span class="hljs-comment"># While the default name quite unexpected, we can guess the "num" part</span>
+<span class="hljs-comment"># for default sheet naming is related to how many we added/invoked</span>
+<span class="hljs-comment"># the `addSheet` proc. We'll see below example why it's done like this.</span>
+
+<span class="hljs-comment"># Let's add again</span>
+<span class="hljs-keyword">let</span> anewsheet = excel.addSheet <span class="hljs-string">"new-sheet"</span>
+doAssert anewsheet.name == <span class="hljs-string">"new-sheet"</span>
+doAssert excel.sheetNames == @[<span class="hljs-string">"Sheet1"</span>, <span class="hljs-string">"new-sheet"</span>, <span class="hljs-string">"Sheet3"</span>, <span class="hljs-string">"new-sheet"</span>]
+
+<span class="hljs-comment"># Here, we added a new sheet using existing sheet name.</span>
+<span class="hljs-comment"># This can be done because internally Excel workbook holds the reference of</span>
+<span class="hljs-comment"># sheets is by using its id instead of the name. Hence adding a same name</span>
+<span class="hljs-comment"># for new sheet is possible.</span>
+<span class="hljs-comment"># For the consquence, let's see what happens when we delete a sheet below</span>
+
+<span class="hljs-comment"># work fine case</span>
+excel.deleteSheet <span class="hljs-string">"Sheet1"</span>
+doAssert excel.sheetNames == @[<span class="hljs-string">"new-sheet"</span>, <span class="hljs-string">"Sheet3"</span>, <span class="hljs-string">"new-sheet"</span>]
+
+<span class="hljs-comment"># deleting sheet with name "new-sheet"</span>
+
+excel.deleteSheet <span class="hljs-string">"new-sheet"</span>
+doAssert excel.sheetNames == @[<span class="hljs-string">"Sheet3"</span>, <span class="hljs-string">"new-sheet"</span>]
+
+<span class="hljs-comment"># will delete the older one since it's the first the sheet found with "new-sheet" name</span>
+<span class="hljs-comment"># when there's no name available, Excel file will do nothing.</span>
+
+excel.deleteSheet <span class="hljs-string">"aww-sheet"</span>
+doAssert excel.sheetNames == @[<span class="hljs-string">"Sheet3"</span>, <span class="hljs-string">"new-sheet"</span>]
+
+<span class="hljs-comment"># still same as before.</span>
+<span class="hljs-comment"># Below example we illustrate how to get by sheet name.</span>
+
+anewsheet.row(<span class="hljs-number">1</span>)[<span class="hljs-string">"A"</span>] = <span class="hljs-string">"temptest"</span>
+doAssert anewsheet.row(<span class="hljs-number">1</span>)[<span class="hljs-string">"A"</span>, <span class="hljs-type">string</span>] == <span class="hljs-string">"temptest"</span>
+<span class="hljs-keyword">discard</span> excel.addSheet <span class="hljs-string">"new-sheet"</span> <span class="hljs-comment"># add a new to make it duplicate</span>
+<span class="hljs-keyword">let</span> foundOlderSheet = excel.getSheet <span class="hljs-string">"new-sheet"</span>
+doAssert foundOlderSheet.row(<span class="hljs-number">1</span>)[<span class="hljs-string">"A"</span>, <span class="hljs-type">string</span>] == <span class="hljs-string">"temptest"</span>
+
+<span class="hljs-comment"># Here we get sheet by name, and like deleting the sheet, fetching/getting</span>
+<span class="hljs-comment"># the sheet also returning the older sheet of the same name.</span>
+
+doAssert excel.sheetNames == @[<span class="hljs-string">"Sheet3"</span>, <span class="hljs-string">"new-sheet"</span>, <span class="hljs-string">"new-sheet"</span>]
+excel.writeFile (<span class="hljs-string">"many-sheets.xlsx"</span>)
+
+<span class="hljs-comment"># Write it to file and open it with our favorite Excel viewer to see 3 sheets:</span>
+<span class="hljs-comment"># Sheet3, new-sheet and new-sheet.</span>
+<span class="hljs-comment"># Using libreoffice to view the Excel file, the duplicate name will be appended with</span>
+<span class="hljs-comment"># format {sheetName}-{numDuplicated}.</span>
+<span class="hljs-comment"># We can replicate that behaviour too but currently we support duplicate sheet name.</span></code></pre>
+<p><a href="#readme-examples">Back to examples list</a></p>
+<h2 id="readme-cell-formula">Cell Formula</h2>
 <p>We support rudimentary of filling and fetching cell with format of Formula.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">from</span> <span class="ide">std</span><span class="op">/</span><span class="ide">math</span> <span class="kwd">import</span> <span class="ide">cbrt</span></div></div><div class="line"><div class="line-content"><span class="kwd">from</span> <span class="ide">excelin</span> <span class="kwd">import</span></div></div><div class="line"><div class="line-content">    <span class="ide">newExcel</span>,   <span class="com"># the usual for creating empty excel</span></div></div><div class="line"><div class="line-content">    <span class="ide">row</span>,        <span class="com"># for fetching row from sheet</span></div></div><div class="line"><div class="line-content">    <span class="ide">toCol</span>,      <span class="com"># to get string column from integer</span></div></div><div class="line"><div class="line-content">    <span class="ide">Formula</span>,    <span class="com"># the cell type object this example for.</span></div></div><div class="line"><div class="line-content">    `[]<span class="op">=</span>`,      <span class="com"># fill cell</span></div></div><div class="line"><div class="line-content">    `[]`,       <span class="com"># fetch cell</span></div></div><div class="line"><div class="line-content">    <span class="ide">writeFile</span>,  <span class="com"># finally, to write to file</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> (<span class="ide">excel</span>, <span class="ide">sheet</span>) <span class="op">=</span> <span class="ide">newExcel</span>()</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">row1</span> <span class="op">=</span> <span class="ide">sheet</span><span class="op">.</span><span class="ide">row</span> <span class="num">1</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Let&apos;s setup some simple data in a row 1 with col A..J simple seq of int</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">sum</span> <span class="op">=</span> <span class="num">0</span> <span class="com"># this will be our calculated result</span></div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">i</span> <span class="kwd">in</span> <span class="num">0</span> <span class="op">..</span> <span class="num">9</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">row1</span>[<span class="ide">i</span><span class="op">.</span><span class="ide">toCol</span>] <span class="op">=</span> <span class="ide">i</span></div></div><div class="line"><div class="line-content">    <span class="ide">sum</span> <span class="op">+=</span> <span class="ide">i</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Here, we simply fill A1 = 0, B1 = 1, ... J1 = 9</span></div></div><div class="line"><div class="line-content"><span class="com"># while the equation is to sum values from cell A to J in K1.</span></div></div><div class="line"><div class="line-content"><span class="com"># Additionally, we&apos;ll add another example which depend</span></div></div><div class="line"><div class="line-content"><span class="com"># on another formula cell with equation CUBE(K1) in L1</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">row1</span>[<span class="num">10.</span><span class="ide">toCol</span>] <span class="op">=</span> <span class="ide">Formula</span>(<span class="ide">equation</span>: <span class="str">&quot;SUM(A1:J1)&quot;</span>, <span class="ide">valueStr</span>: <span class="op">$</span><span class="ide">sum</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">cubesum</span> <span class="op">=</span> <span class="ide">cbrt</span>(<span class="ide">float64</span> <span class="ide">sum</span>)</div></div><div class="line"><div class="line-content"><span class="ide">row1</span>[<span class="num">11.</span><span class="ide">toCol</span>] <span class="op">=</span> <span class="ide">Formula</span>(<span class="ide">equation</span>: <span class="str">&quot;CUBE(K1)&quot;</span>, <span class="ide">valueStr</span>: <span class="op">$</span><span class="ide">cubesum</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Formula has two public fields, equation which is the formula string itself</span></div></div><div class="line"><div class="line-content"><span class="com"># and valueStr, the string of calcluated value.</span></div></div><div class="line"><div class="line-content"><span class="com"># Let&apos;s fetch and check it</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">fmr</span> <span class="op">=</span> <span class="ide">row1</span>[<span class="str">&quot;k&quot;</span>, <span class="ide">Formula</span>]</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">fmr</span><span class="op">.</span><span class="ide">equation</span> <span class="op">==</span> <span class="str">&quot;SUM(A1:J1)&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">fmr</span><span class="op">.</span><span class="ide">valueStr</span> <span class="op">==</span> <span class="str">&quot;45&quot;</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">f1l</span> <span class="op">=</span> <span class="ide">row1</span>[<span class="str">&quot;l&quot;</span>, <span class="ide">Formula</span>]</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">f1l</span><span class="op">.</span><span class="ide">equation</span> <span class="op">==</span> <span class="str">&quot;CUBE(K1)&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">f1l</span><span class="op">.</span><span class="ide">valueStr</span> <span class="op">==</span> <span class="op">$</span><span class="ide">cubesum</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># As this is rudimentary support for formula format, the equation itself</span></div></div><div class="line"><div class="line-content"><span class="com"># is simply string that we&apos;ll fill to cell, and the value is something</span></div></div><div class="line"><div class="line-content"><span class="com"># that we calculate manually on our end.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># What if we fill another formula with its equation only? The value is simply</span></div></div><div class="line"><div class="line-content"><span class="com"># nothing since we didn&apos;t fill its value.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">row1</span>[<span class="str">&quot;m&quot;</span>] <span class="op">=</span> <span class="ide">Formula</span>(<span class="ide">equation</span>: <span class="str">&quot;L1&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">f1m</span> <span class="op">=</span> <span class="ide">row1</span>[<span class="str">&quot;m&quot;</span>, <span class="ide">Formula</span>]</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">f1m</span><span class="op">.</span><span class="ide">equation</span> <span class="op">==</span> <span class="str">&quot;L1&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">f1m</span><span class="op">.</span><span class="ide">valueStr</span> <span class="op">==</span> <span class="str">&quot;&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># lastly, as usual, let&apos;s write to file and check it other excel viewer apps.</span></div></div><div class="line"><div class="line-content"><span class="com"># note for cell M1 as we supplied empty value in above.</span></div></div><div class="line"><div class="line-content"><span class="ide">excel</span><span class="op">.</span><span class="ide">writeFile</span> <span class="str">&quot;excelin-sum-example.xlsx&quot;</span></div></div>  </code></pre>
-<p>  <a href="#examples">Back to examples list</a></p>
-<h2>Cell styling</h2>
-<p>In this example we&apos;ll see various styling provided for cells in row.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">std</span><span class="op">/</span><span class="ide">colors</span> <span class="com"># to work with coloring</span></div></div><div class="line"><div class="line-content"><span class="kwd">from</span> <span class="ide">std</span><span class="op">/</span><span class="ide">sequtils</span> <span class="kwd">import</span> <span class="ide">repeat</span></div></div><div class="line"><div class="line-content"><span class="kwd">from</span> <span class="ide">std</span><span class="op">/</span><span class="ide">strutils</span> <span class="kwd">import</span> <span class="ide">join</span></div></div><div class="line"><div class="line-content"><span class="kwd">from</span> <span class="ide">excelin</span> <span class="kwd">import</span></div></div><div class="line"><div class="line-content">    <span class="ide">newExcel</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">row</span>,</div></div><div class="line"><div class="line-content">    `[]<span class="op">=</span>`,</div></div><div class="line"><div class="line-content">    </div></div><div class="line"><div class="line-content">    <span class="ide">BorderProp</span>,  <span class="com"># The object of Border which style is ready to be applied</span></div></div><div class="line"><div class="line-content">    <span class="ide">BorderStyle</span>, <span class="com"># Enum for selecting border style,</span></div></div><div class="line"><div class="line-content">                 <span class="com"># not to confuse with `borderStyle` proc for setting up</span></div></div><div class="line"><div class="line-content">                 <span class="com"># style mentioned below section</span></div></div><div class="line"><div class="line-content">    <span class="ide">PatternType</span>, <span class="com"># Enum for selecting fill style pattern</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="com"># This part of APIs is for setting up the style.</span></div></div><div class="line"><div class="line-content">    <span class="com"># The naming pattern is `{objectTypeName}style` viz.</span></div></div><div class="line"><div class="line-content">    <span class="com"># Font -&gt; fontStyle</span></div></div><div class="line"><div class="line-content">    <span class="com"># Border -&gt; borderStyle</span></div></div><div class="line"><div class="line-content">    <span class="com"># etc</span></div></div><div class="line"><div class="line-content">    <span class="ide">style</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">fontStyle</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">borderStyle</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">borderPropStyle</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">fillStyle</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">patternFillStyle</span>,</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="com"># For linking style between cells</span></div></div><div class="line"><div class="line-content">    <span class="ide">shareStyle</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">copyStyle</span>,</div></div><div class="line"><div class="line-content">    </div></div><div class="line"><div class="line-content">    <span class="com"># This part of APIs is for getting the style.</span></div></div><div class="line"><div class="line-content">    <span class="com"># The naming pattern is `style{ObjectTypeName}` viz.</span></div></div><div class="line"><div class="line-content">    <span class="com"># Font -&gt; styleFont, Fill -&gt; styleFill, Border -&gt; styleBorder</span></div></div><div class="line"><div class="line-content">    <span class="ide">styleFont</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">styleFill</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">styleBorder</span>,</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">height</span>,</div></div><div class="line"><div class="line-content">    `<span class="ide">height</span><span class="op">=</span>`,</div></div><div class="line"><div class="line-content">    <span class="ide">writeFile</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> (<span class="ide">excel</span>, <span class="ide">sheet</span>) <span class="op">=</span> <span class="ide">newExcel</span>()</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">row2</span> <span class="op">=</span> <span class="ide">sheet</span><span class="op">.</span><span class="ide">row</span> <span class="num">2</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com">## Let&apos;s fill some data.</span></div></div><div class="line"><div class="line-content"><span class="ide">row2</span>[<span class="str">&quot;D&quot;</span>] <span class="op">=</span> <span class="str">&quot;temperian temptest&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com">## Now we want to set some style for this particular cell D2.</span></div></div><div class="line"><div class="line-content"><span class="ide">row2</span><span class="op">.</span><span class="ide">style</span>(<span class="str">&quot;D&quot;</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">font</span> <span class="op">=</span> <span class="ide">fontStyle</span>(</div></div><div class="line"><div class="line-content">        <span class="ide">name</span> <span class="op">=</span> <span class="str">&quot;DejaVu Sans Mono&quot;</span>,</div></div><div class="line"><div class="line-content">        <span class="ide">size</span> <span class="op">=</span> <span class="num">11</span>,</div></div><div class="line"><div class="line-content">        <span class="ide">color</span> <span class="op">=</span> <span class="op">$</span><span class="ide">colBlue</span>, <span class="com"># blue font</span></div></div><div class="line"><div class="line-content">    ),</div></div><div class="line"><div class="line-content">    <span class="ide">border</span> <span class="op">=</span> <span class="ide">borderStyle</span>(</div></div><div class="line"><div class="line-content">        <span class="ide">top</span> <span class="op">=</span> <span class="ide">borderPropStyle</span>(<span class="ide">style</span> <span class="op">=</span> <span class="ide">bsMedium</span>, <span class="ide">color</span> <span class="op">=</span> <span class="op">$</span><span class="ide">colRed</span>),</div></div><div class="line"><div class="line-content">        <span class="ide">bottom</span> <span class="op">=</span> <span class="ide">borderPropStyle</span>(<span class="ide">style</span> <span class="op">=</span> <span class="ide">bsMediumDashDot</span>, <span class="ide">color</span> <span class="op">=</span> <span class="op">$</span><span class="ide">colGreen</span>),</div></div><div class="line"><div class="line-content">    ),</div></div><div class="line"><div class="line-content">    <span class="ide">fill</span> <span class="op">=</span> <span class="ide">fillStyle</span>(</div></div><div class="line"><div class="line-content">        <span class="ide">pattern</span> <span class="op">=</span> <span class="ide">patternFillStyle</span>(<span class="ide">patternType</span> <span class="op">=</span> <span class="ide">ptLightGrid</span>, <span class="ide">fgColor</span> <span class="op">=</span> <span class="op">$</span><span class="ide">colRed</span>)</div></div><div class="line"><div class="line-content">    ),</div></div><div class="line"><div class="line-content">    </div></div><div class="line"><div class="line-content">    <span class="com"># Lastly alignment as openarray of pair (string, string),</span></div></div><div class="line"><div class="line-content">    <span class="com"># using openarray for easier to iterate and can be selectively</span></div></div><div class="line"><div class="line-content">    <span class="com"># chosen which style to be applied, other attributes that not recognized</span></div></div><div class="line"><div class="line-content">    <span class="com"># by excel will do nothing.</span></div></div><div class="line"><div class="line-content">    <span class="ide">alignment</span> <span class="op">=</span> {<span class="str">&quot;horizontal&quot;</span>: <span class="str">&quot;center&quot;</span>, <span class="str">&quot;vertical&quot;</span>: <span class="str">&quot;center&quot;</span>,</div></div><div class="line"><div class="line-content">        <span class="str">&quot;wrapText&quot;</span>: <span class="op">$</span><span class="ide">true</span>, <span class="str">&quot;textRotation&quot;</span>: <span class="op">$</span><span class="num">45</span>})</div></div><div class="line"><div class="line-content">        </div></div><div class="line"><div class="line-content"><span class="com"># Libreoffice apparently doesn&apos;t support grid filling hence the bgColor is</span></div></div><div class="line"><div class="line-content"><span class="com"># ignored and only read the fgColor.</span></div></div><div class="line"><div class="line-content"><span class="com"># Above we setup the style after putting the value, the reverse is valid too.</span></div></div><div class="line"><div class="line-content"><span class="com"># i.e. set the style and put the value.</span></div></div><div class="line"><div class="line-content"><span class="com"># For setting up font, border and fill, we&apos;re using object initializer proc</span></div></div><div class="line"><div class="line-content"><span class="com"># with pattern of &quot;{objectName}Style&quot;.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">row2</span><span class="op">.</span><span class="ide">style</span>(<span class="str">&quot;E&quot;</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">border</span> <span class="op">=</span> <span class="ide">borderStyle</span>(`<span class="kwd">end</span>` <span class="op">=</span> <span class="ide">borderPropStyle</span>(<span class="ide">style</span> <span class="op">=</span> <span class="ide">bsDashDot</span>, <span class="ide">color</span> <span class="op">=</span> <span class="op">$</span><span class="ide">colAzure</span>)),</div></div><div class="line"><div class="line-content">    <span class="ide">alignment</span> <span class="op">=</span> {<span class="str">&quot;wrapText&quot;</span>: <span class="op">$</span><span class="ide">true</span>},</div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">longstr</span> <span class="op">=</span> <span class="str">&quot;brown fox jumps over the lazy dog&quot;</span><span class="op">.</span><span class="ide">repeat</span>(<span class="num">5</span>)<span class="op">.</span><span class="ide">join</span>(<span class="str">&quot;;&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">row2</span>[<span class="str">&quot;E&quot;</span>] <span class="op">=</span> <span class="ide">longstr</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># We can also modify set style and change the existing</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">row2</span><span class="op">.</span><span class="ide">style</span> <span class="str">&quot;D&quot;</span>, <span class="ide">alignment</span> <span class="op">=</span> {<span class="str">&quot;textRotation&quot;</span>: <span class="op">$</span><span class="num">90</span>}</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># here, we changed the alignment style from diagonal direction (45∘)  to upstand (90∘).</span></div></div><div class="line"><div class="line-content"><span class="com"># We can also share a cell style to other cells and since it&apos;s shared, any changes to</span></div></div><div class="line"><div class="line-content"><span class="com"># other cells for its styling will affect all others cell it&apos;s related.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">sheet</span><span class="op">.</span><span class="ide">shareStyle</span>(<span class="str">&quot;D2&quot;</span>, <span class="str">&quot;D4&quot;</span>, <span class="str">&quot;E4&quot;</span>, <span class="str">&quot;F4&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">row2</span><span class="op">.</span><span class="ide">shareStyle</span>(<span class="str">&quot;D&quot;</span>, <span class="str">&quot;D4&quot;</span>, <span class="str">&quot;E4&quot;</span>, <span class="str">&quot;F4&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Above, we shares D2 cell style to cells D4, E4, and F4 using two differents</span></div></div><div class="line"><div class="line-content"><span class="com"># proc which work same. This way we can work whether we only have the sheet</span></div></div><div class="line"><div class="line-content"><span class="com"># or we already have the row.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Another way is to copyStyle, as its named so, we copy style from source cell</span></div></div><div class="line"><div class="line-content"><span class="com"># to target cell(s). This way any changes to any cells it&apos;s copied from and to</span></div></div><div class="line"><div class="line-content"><span class="com"># will not affect each others.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">sheet</span><span class="op">.</span><span class="ide">copyStyle</span>(<span class="str">&quot;D2&quot;</span>, <span class="str">&quot;D5&quot;</span>, <span class="str">&quot;E5&quot;</span>, <span class="str">&quot;F5&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">row2</span><span class="op">.</span><span class="ide">copyStyle</span>(<span class="str">&quot;D&quot;</span>, <span class="str">&quot;D5&quot;</span>, <span class="str">&quot;E5&quot;</span>, <span class="str">&quot;F5&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Apart from sharing and/or copying the style, we can actually fetch the specific</span></div></div><div class="line"><div class="line-content"><span class="com"># setting from cell style.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">font</span> <span class="op">=</span> <span class="ide">row2</span><span class="op">.</span><span class="ide">styleFont</span> <span class="str">&quot;D&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">font</span><span class="op">.</span><span class="ide">name</span> <span class="op">==</span> <span class="str">&quot;DejaVu Sans Mono&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">font</span><span class="op">.</span><span class="ide">size</span> <span class="op">==</span> <span class="num">11</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">font</span><span class="op">.</span><span class="ide">color</span> <span class="op">==</span> <span class="op">$</span><span class="ide">colBlue</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">font</span><span class="op">.</span><span class="ide">family</span> <span class="op">==</span> <span class="op">-</span><span class="num">1</span>  <span class="com"># negative value means it will be ignored when applying syle</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">font</span><span class="op">.</span><span class="ide">charset</span> <span class="op">==</span> <span class="op">-</span><span class="num">1</span> <span class="com"># idem</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">fill</span> <span class="op">=</span> <span class="ide">sheet</span><span class="op">.</span><span class="ide">styleFill</span> <span class="str">&quot;D2&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">fill</span><span class="op">.</span><span class="ide">pattern</span><span class="op">.</span><span class="ide">fgColor</span> <span class="op">==</span> <span class="op">$</span><span class="ide">colRed</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">fill</span><span class="op">.</span><span class="ide">pattern</span><span class="op">.</span><span class="ide">patternType</span> <span class="op">==</span> <span class="ide">ptLightGrid</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">fill</span><span class="op">.</span><span class="ide">gradient</span><span class="op">.</span><span class="ide">stop</span><span class="op">.</span><span class="ide">color</span> <span class="op">==</span> <span class="str">&quot;&quot;</span> <span class="com"># we didn&apos;t set the gradient when setting the fillStyle</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">fill</span><span class="op">.</span><span class="ide">gradient</span><span class="op">.</span><span class="ide">stop</span><span class="op">.</span><span class="ide">position</span> <span class="op">==</span> <span class="num">0.0</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">border</span> <span class="op">=</span> <span class="ide">sheet</span><span class="op">.</span><span class="ide">styleBorder</span> <span class="str">&quot;D2&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">border</span><span class="op">.</span><span class="ide">top</span><span class="op">.</span><span class="ide">style</span> <span class="op">==</span> <span class="ide">bsMedium</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">border</span><span class="op">.</span><span class="ide">top</span><span class="op">.</span><span class="ide">color</span> <span class="op">==</span> <span class="op">$</span><span class="ide">colRed</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">border</span><span class="op">.</span><span class="ide">bottom</span><span class="op">.</span><span class="ide">style</span> <span class="op">==</span> <span class="ide">bsMediumDashDot</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">border</span><span class="op">.</span><span class="ide">bottom</span><span class="op">.</span><span class="ide">color</span> <span class="op">==</span> <span class="op">$</span><span class="ide">colGreen</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Above, we fetch specifically for font, fill, and border using two different (which work same)</span></div></div><div class="line"><div class="line-content"><span class="com"># ways, row proc and sheet proc. Sheet proc underlyingly is using row proc too but both</span></div></div><div class="line"><div class="line-content"><span class="com"># are provided in case we only has row or sheet. The only difference that row only needs to</span></div></div><div class="line"><div class="line-content"><span class="com"># specified the column while the sheet needs to to specify column row cell.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Now we want to see the cell in its row.</span></div></div><div class="line"><div class="line-content"><span class="com"># Since the cell E2 is quite long and with its alignment has wrapText true, we can also</span></div></div><div class="line"><div class="line-content"><span class="com"># manually change the row height to see all the text.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">row2</span><span class="op">.</span><span class="ide">height</span> <span class="op">=</span> <span class="num">200</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># By definition, the value is point but it&apos;s not clear the relation what&apos;s the point points.</span></div></div><div class="line"><div class="line-content"><span class="com"># So if we want to leave how the height for other application to read, we can reset by</span></div></div><div class="line"><div class="line-content"><span class="com"># setting the height 0</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">row2</span><span class="op">.</span><span class="ide">height</span> <span class="op">=</span> <span class="num">0</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># But let&apos;s set back to 200 to see how it looks when written to excel file.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">row2</span><span class="op">.</span><span class="ide">height</span> <span class="op">=</span> <span class="num">200</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">row2</span><span class="op">.</span><span class="ide">height</span> <span class="op">==</span> <span class="num">200</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># And of course we can check what&apos;s its set height like above,</span></div></div><div class="line"><div class="line-content"><span class="com"># return 0 if the height reset.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">excel</span><span class="op">.</span><span class="ide">writeFile</span> <span class="str">&quot;excelin-example-row-style.xlsx&quot;</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">from</span> std/math <span class="hljs-keyword">import</span> cbrt
+<span class="hljs-keyword">from</span> excelin <span class="hljs-keyword">import</span>
+    newExcel,   <span class="hljs-comment"># the usual for creating empty excel</span>
+    row,        <span class="hljs-comment"># for fetching row from sheet</span>
+    toCol,      <span class="hljs-comment"># to get string column from integer</span>
+    <span class="hljs-type">Formula</span>,    <span class="hljs-comment"># the cell type object this example for.</span>
+    `[]=`,      <span class="hljs-comment"># fill cell</span>
+    `[]`,       <span class="hljs-comment"># fetch cell</span>
+    writeFile,  <span class="hljs-comment"># finally, to write to file</span>
+
+<span class="hljs-keyword">let</span> (excel, sheet) = newExcel()
+<span class="hljs-keyword">let</span> row1 = sheet.row <span class="hljs-number">1</span>
+
+<span class="hljs-comment"># Let's setup some simple data in a row 1 with col A..J simple seq of int</span>
+
+<span class="hljs-keyword">var</span> sum = <span class="hljs-number">0</span> <span class="hljs-comment"># this will be our calculated result</span>
+<span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> .. <span class="hljs-number">9</span>:
+    row1[i.toCol] = i
+    sum += i
+
+<span class="hljs-comment"># Here, we simply fill A1 = 0, B1 = 1, ... J1 = 9</span>
+<span class="hljs-comment"># while the equation is to sum values from cell A to J in K1.</span>
+<span class="hljs-comment"># Additionally, we'll add another example which depend</span>
+<span class="hljs-comment"># on another formula cell with equation CUBE(K1) in L1</span>
+
+row1[<span class="hljs-number">10</span>.toCol] = <span class="hljs-type">Formula</span>(equation: <span class="hljs-string">"SUM(A1:J1)"</span>, valueStr: $sum)
+<span class="hljs-keyword">let</span> cubesum = cbrt(<span class="hljs-type">float64</span> sum)
+row1[<span class="hljs-number">11</span>.toCol] = <span class="hljs-type">Formula</span>(equation: <span class="hljs-string">"CUBE(K1)"</span>, valueStr: $cubesum)
+
+<span class="hljs-comment"># Formula has two public fields, equation which is the formula string itself</span>
+<span class="hljs-comment"># and valueStr, the string of calcluated value.</span>
+<span class="hljs-comment"># Let's fetch and check it</span>
+
+<span class="hljs-keyword">let</span> fmr = row1[<span class="hljs-string">"k"</span>, <span class="hljs-type">Formula</span>]
+doAssert fmr.equation == <span class="hljs-string">"SUM(A1:J1)"</span>
+doAssert fmr.valueStr == <span class="hljs-string">"45"</span>
+<span class="hljs-keyword">let</span> f1l = row1[<span class="hljs-string">"l"</span>, <span class="hljs-type">Formula</span>]
+doAssert f1l.equation == <span class="hljs-string">"CUBE(K1)"</span>
+doAssert f1l.valueStr == $cubesum
+
+<span class="hljs-comment"># As this is rudimentary support for formula format, the equation itself</span>
+<span class="hljs-comment"># is simply string that we'll fill to cell, and the value is something</span>
+<span class="hljs-comment"># that we calculate manually on our end.</span>
+
+<span class="hljs-comment"># What if we fill another formula with its equation only? The value is simply</span>
+<span class="hljs-comment"># nothing since we didn't fill its value.</span>
+
+<span class="hljs-keyword">let</span> row1[<span class="hljs-string">"m"</span>] = <span class="hljs-type">Formula</span>(equation: <span class="hljs-string">"L1"</span>)
+<span class="hljs-keyword">let</span> f1m = row1[<span class="hljs-string">"m"</span>, <span class="hljs-type">Formula</span>]
+doAssert f1m.equation == <span class="hljs-string">"L1"</span>
+doAssert f1m.valueStr == <span class="hljs-string">""</span>
+
+<span class="hljs-comment"># lastly, as usual, let's write to file and check it other excel viewer apps.</span>
+<span class="hljs-comment"># note for cell M1 as we supplied empty value in above.</span>
+excel.writeFile <span class="hljs-string">"excelin-sum-example.xlsx"</span></code></pre>
+<p><a href="#readme-examples">Back to examples list</a></p>
+<h2 id="readme-cell-styling">Cell styling</h2>
+<p>In this example we'll see various styling provided for cells in row.</p>
+<pre><code><span class="hljs-keyword">import</span> std/colors <span class="hljs-comment"># to work with coloring</span>
+<span class="hljs-keyword">from</span> std/sequtils <span class="hljs-keyword">import</span> repeat
+<span class="hljs-keyword">from</span> std/strutils <span class="hljs-keyword">import</span> join
+<span class="hljs-keyword">from</span> excelin <span class="hljs-keyword">import</span>
+    newExcel,
+    row,
+    `[]=`,
+    
+    <span class="hljs-type">BorderProp</span>,  <span class="hljs-comment"># The object of Border which style is ready to be applied</span>
+    <span class="hljs-type">BorderStyle</span>, <span class="hljs-comment"># Enum for selecting border style,</span>
+                 <span class="hljs-comment"># not to confuse with `borderStyle` proc for setting up</span>
+                 <span class="hljs-comment"># style mentioned below section</span>
+    <span class="hljs-type">PatternType</span>, <span class="hljs-comment"># Enum for selecting fill style pattern</span>
+
+    <span class="hljs-comment"># This part of APIs is for setting up the style.</span>
+    <span class="hljs-comment"># The naming pattern is `{objectTypeName}style` viz.</span>
+    <span class="hljs-comment"># Font -&gt; fontStyle</span>
+    <span class="hljs-comment"># Border -&gt; borderStyle</span>
+    <span class="hljs-comment"># etc</span>
+    style,
+    fontStyle,
+    borderStyle,
+    borderPropStyle,
+    fillStyle,
+    patternFillStyle,
+
+    <span class="hljs-comment"># For linking style between cells</span>
+    shareStyle,
+    copyStyle,
+    
+    <span class="hljs-comment"># This part of APIs is for getting the style.</span>
+    <span class="hljs-comment"># The naming pattern is `style{ObjectTypeName}` viz.</span>
+    <span class="hljs-comment"># Font -&gt; styleFont, Fill -&gt; styleFill, Border -&gt; styleBorder</span>
+    styleFont,
+    styleFill,
+    styleBorder,
+
+    height,
+    `height=`,
+    writeFile
+
+<span class="hljs-keyword">let</span> (excel, sheet) = newExcel()
+<span class="hljs-keyword">let</span> row2 = sheet.row <span class="hljs-number">2</span>
+
+<span class="hljs-comment">## Let's fill some data.</span>
+row2[<span class="hljs-string">"D"</span>] = <span class="hljs-string">"temperian temptest"</span>
+
+<span class="hljs-comment">## Now we want to set some style for this particular cell D2.</span>
+row2.style(<span class="hljs-string">"D"</span>,
+    font = fontStyle(
+        name = <span class="hljs-string">"DejaVu Sans Mono"</span>,
+        size = <span class="hljs-number">11</span>,
+        color = $colBlue, <span class="hljs-comment"># blue font</span>
+    ),
+    border = borderStyle(
+        top = borderPropStyle(style = bsMedium, color = $colRed),
+        bottom = borderPropStyle(style = bsMediumDashDot, color = $colGreen),
+    ),
+    fill = fillStyle(
+        pattern = patternFillStyle(patternType = ptLightGrid, fgColor = $colRed)
+    ),
+    
+    <span class="hljs-comment"># Lastly alignment as openarray of pair (string, string),</span>
+    <span class="hljs-comment"># using openarray for easier to iterate and can be selectively</span>
+    <span class="hljs-comment"># chosen which style to be applied, other attributes that not recognized</span>
+    <span class="hljs-comment"># by excel will do nothing.</span>
+    alignment = {<span class="hljs-string">"horizontal"</span>: <span class="hljs-string">"center"</span>, <span class="hljs-string">"vertical"</span>: <span class="hljs-string">"center"</span>,
+        <span class="hljs-string">"wrapText"</span>: $<span class="hljs-literal">true</span>, <span class="hljs-string">"textRotation"</span>: $<span class="hljs-number">45</span>})
+        
+<span class="hljs-comment"># Libreoffice apparently doesn't support grid filling hence the bgColor is</span>
+<span class="hljs-comment"># ignored and only read the fgColor.</span>
+<span class="hljs-comment"># Above we setup the style after putting the value, the reverse is valid too.</span>
+<span class="hljs-comment"># i.e. set the style and put the value.</span>
+<span class="hljs-comment"># For setting up font, border and fill, we're using object initializer proc</span>
+<span class="hljs-comment"># with pattern of "{objectName}Style".</span>
+
+row2.style(<span class="hljs-string">"E"</span>,
+    border = borderStyle(`<span class="hljs-keyword">end</span>` = borderPropStyle(style = bsDashDot, color = $colAzure)),
+    alignment = {<span class="hljs-string">"wrapText"</span>: $<span class="hljs-literal">true</span>},
+)
+<span class="hljs-keyword">let</span> longstr = <span class="hljs-string">"brown fox jumps over the lazy dog"</span>.repeat(<span class="hljs-number">5</span>).join(<span class="hljs-string">";"</span>)
+row2[<span class="hljs-string">"E"</span>] = longstr
+
+<span class="hljs-comment"># We can also modify set style and change the existing</span>
+
+row2.style <span class="hljs-string">"D"</span>, alignment = {<span class="hljs-string">"textRotation"</span>: $<span class="hljs-number">90</span>}
+
+<span class="hljs-comment"># here, we changed the alignment style from diagonal direction (45∘)  to upstand (90∘).</span>
+<span class="hljs-comment"># We can also share a cell style to other cells and since it's shared, any changes to</span>
+<span class="hljs-comment"># other cells for its styling will affect all others cell it's related.</span>
+
+sheet.shareStyle(<span class="hljs-string">"D2"</span>, <span class="hljs-string">"D4"</span>, <span class="hljs-string">"E4"</span>, <span class="hljs-string">"F4"</span>)
+row2.shareStyle(<span class="hljs-string">"D"</span>, <span class="hljs-string">"D4"</span>, <span class="hljs-string">"E4"</span>, <span class="hljs-string">"F4"</span>)
+
+<span class="hljs-comment"># Above, we shares D2 cell style to cells D4, E4, and F4 using two differents</span>
+<span class="hljs-comment"># proc which work same. This way we can work whether we only have the sheet</span>
+<span class="hljs-comment"># or we already have the row.</span>
+
+<span class="hljs-comment"># Another way is to copyStyle, as its named so, we copy style from source cell</span>
+<span class="hljs-comment"># to target cell(s). This way any changes to any cells it's copied from and to</span>
+<span class="hljs-comment"># will not affect each others.</span>
+
+sheet.copyStyle(<span class="hljs-string">"D2"</span>, <span class="hljs-string">"D5"</span>, <span class="hljs-string">"E5"</span>, <span class="hljs-string">"F5"</span>)
+row2.copyStyle(<span class="hljs-string">"D"</span>, <span class="hljs-string">"D5"</span>, <span class="hljs-string">"E5"</span>, <span class="hljs-string">"F5"</span>)
+
+<span class="hljs-comment"># Apart from sharing and/or copying the style, we can actually fetch the specific</span>
+<span class="hljs-comment"># setting from cell style.</span>
+
+<span class="hljs-keyword">let</span> font = row2.styleFont <span class="hljs-string">"D"</span>
+doAssert font.name == <span class="hljs-string">"DejaVu Sans Mono"</span>
+doAssert font.size == <span class="hljs-number">11</span>
+doAssert font.color == $colBlue
+doAssert font.family == -<span class="hljs-number">1</span>  <span class="hljs-comment"># negative value means it will be ignored when applying syle</span>
+doAssert font.charset == -<span class="hljs-number">1</span> <span class="hljs-comment"># idem</span>
+<span class="hljs-keyword">let</span> fill = sheet.styleFill <span class="hljs-string">"D2"</span>
+doAssert fill.pattern.fgColor == $colRed
+doAssert fill.pattern.patternType == ptLightGrid
+doAssert fill.gradient.stop.color == <span class="hljs-string">""</span> <span class="hljs-comment"># we didn't set the gradient when setting the fillStyle</span>
+doAssert fill.gradient.stop.position == <span class="hljs-number">0</span>.<span class="hljs-number">0</span>
+<span class="hljs-keyword">let</span> border = sheet.styleBorder <span class="hljs-string">"D2"</span>
+doAssert border.top.style == bsMedium
+doAssert border.top.color == $colRed
+doAssert border.bottom.style == bsMediumDashDot
+doAssert border.bottom.color == $colGreen
+
+<span class="hljs-comment"># Above, we fetch specifically for font, fill, and border using two different (which work same)</span>
+<span class="hljs-comment"># ways, row proc and sheet proc. Sheet proc underlyingly is using row proc too but both</span>
+<span class="hljs-comment"># are provided in case we only has row or sheet. The only difference that row only needs to</span>
+<span class="hljs-comment"># specified the column while the sheet needs to to specify column row cell.</span>
+
+<span class="hljs-comment"># Now we want to see the cell in its row.</span>
+<span class="hljs-comment"># Since the cell E2 is quite long and with its alignment has wrapText true, we can also</span>
+<span class="hljs-comment"># manually change the row height to see all the text.</span>
+
+row2.height = <span class="hljs-number">200</span>
+
+<span class="hljs-comment"># By definition, the value is point but it's not clear the relation what's the point points.</span>
+<span class="hljs-comment"># So if we want to leave how the height for other application to read, we can reset by</span>
+<span class="hljs-comment"># setting the height 0</span>
+
+row2.height = <span class="hljs-number">0</span>
+
+<span class="hljs-comment"># But let's set back to 200 to see how it looks when written to excel file.</span>
+
+row2.height = <span class="hljs-number">200</span>
+doAssert row2.height == <span class="hljs-number">200</span>
+
+<span class="hljs-comment"># And of course we can check what's its set height like above,</span>
+<span class="hljs-comment"># return 0 if the height reset.</span>
+
+excel.writeFile <span class="hljs-string">"excelin-example-row-style.xlsx"</span></code></pre>
 <p>This is what it looks like when viewed with Libreoffice.</p>
-<p>  <img src="assets/cell-style.png" style="max-width: 100%;" alt="cell style" /></p>
+<p><img src="https://raw.githubusercontent.com/mashingan/excelin/HEAD/assets/cell-style.png" alt="cell style" loading="lazy" /></p>
 <p>And below is what it looks like when viewed with WPS spreadsheet.</p>
-<p>  <img src="assets/cell-style-wps.png" style="max-width: 100%;" alt="cell style in wps" /></p>
-<p>  <a href="#examples">Back to examples list</a></p>
-<h2>Row display</h2>
-<p>In this example, we&apos;ll see how to hide, adding the outline level and collapse
+<p><img src="https://raw.githubusercontent.com/mashingan/excelin/HEAD/assets/cell-style-wps.png" alt="cell style in wps" loading="lazy" /></p>
+<p><a href="#readme-examples">Back to examples list</a></p>
+<h2 id="readme-row-display">Row display</h2>
+<p>In this example, we'll see how to hide, adding the outline level and collapse
 the row.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">std</span><span class="op">/</span><span class="ide">with</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">excelin</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> (<span class="ide">excel</span>, <span class="ide">sheet</span>) <span class="op">=</span> <span class="ide">newExcel</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">template</span> <span class="ide">hideLevel</span>(<span class="ide">rnum</span>, <span class="ide">olevel</span>: <span class="ide">int</span>): <span class="ide">untyped</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">r</span> <span class="op">=</span> <span class="ide">sheet</span><span class="op">.</span><span class="ide">row</span> <span class="ide">rnum</span></div></div><div class="line"><div class="line-content">  <span class="ide">with</span> <span class="ide">r</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">hide</span> <span class="op">=</span> <span class="ide">true</span></div></div><div class="line"><div class="line-content">    <span class="ide">outlineLevel</span> <span class="op">=</span> <span class="ide">olevel</span></div></div><div class="line"><div class="line-content">  <span class="ide">r</span></div></div><div class="line"><div class="line-content">    </div></div><div class="line"><div class="line-content"><span class="ide">sheet</span><span class="op">.</span><span class="ide">row</span>(<span class="num">2</span>)<span class="op">.</span><span class="ide">hide</span> <span class="op">=</span> <span class="ide">true</span></div></div><div class="line"><div class="line-content"><span class="kwd">discard</span> <span class="num">3.</span><span class="ide">hideLevel</span> <span class="num">3</span></div></div><div class="line"><div class="line-content"><span class="kwd">discard</span> <span class="num">4.</span><span class="ide">hideLevel</span> <span class="num">2</span></div></div><div class="line"><div class="line-content"><span class="kwd">discard</span> <span class="num">5.</span><span class="ide">hideLevel</span> <span class="num">1</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">row6</span> <span class="op">=</span> <span class="num">6.</span><span class="ide">hideLevel</span> <span class="num">1</span></div></div><div class="line"><div class="line-content"><span class="ide">row6</span><span class="op">.</span><span class="ide">collapsed</span> <span class="op">=</span> <span class="ide">true</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">row7</span> <span class="op">=</span> <span class="ide">sheet</span><span class="op">.</span><span class="ide">row</span> <span class="num">7</span></div></div><div class="line"><div class="line-content"><span class="ide">row7</span><span class="op">.</span><span class="ide">outlineLevel</span> <span class="op">=</span> <span class="num">7</span> <span class="com"># we&apos;ll use this to reset the outline below</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Above example we setup 3 rows, row 3 - 5 which each has different</span></div></div><div class="line"><div class="line-content"><span class="com"># outline level decreasing from 3 to 1.</span></div></div><div class="line"><div class="line-content"><span class="com"># For row 6, we set it to be collapsed by setting it true.</span></div></div><div class="line"><div class="line-content"><span class="com"># Let&apos;s reset the row 7 outline level by set it to 0.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">row7</span><span class="op">.</span><span class="ide">outlineLevel</span> <span class="op">=</span> <span class="num">0</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">excel</span><span class="op">.</span><span class="ide">writeFile</span> <span class="str">&quot;excelin-example-row-display.xlsx&quot;</span></div></div>  </code></pre>
-<p>  <img src="assets/rows-outline-collapsing.gif" style="max-width: 100%;" alt="rows outline collapsing" /></p>
-<p>As we can see above, the row 2 is hidden with outline level 0 so we can&apos;t see it anymore.<br />
-While row 3, 4, 5 has different outline level with row 6 has outline level 1 and it&apos;s collapsed.<br />
-So we can expand and collapse due different outline level.</p>
-<p>  <a href="#examples">Back to examples list</a></p>
-<h2>Sheet auto filter</h2>
-<p>In this example, we&apos;ll see how to add auto filter by setting ranges to sheet.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">from</span> <span class="ide">std</span><span class="op">/</span><span class="ide">strformat</span> <span class="kwd">import</span> <span class="ide">fmt</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">excelin</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Let&apos;s add a function for easier to populate data in row.</span></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">populateRow</span>(<span class="ide">row</span>: <span class="ide">Row</span>, <span class="ide">col</span>, <span class="ide">cat</span>: <span class="ide">string</span>, <span class="ide">data</span>: <span class="ide">array</span>[<span class="num">3</span>, <span class="ide">float</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">startcol</span> <span class="op">=</span> <span class="ide">col</span><span class="op">.</span><span class="ide">toNum</span> <span class="op">+</span> <span class="num">1</span></div></div><div class="line"><div class="line-content">  <span class="ide">row</span>[<span class="ide">col</span>] <span class="op">=</span> <span class="ide">cat</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">sum</span> <span class="op">=</span> <span class="num">0.0</span></div></div><div class="line"><div class="line-content">  <span class="kwd">for</span> <span class="ide">i</span>, <span class="ide">d</span> <span class="kwd">in</span> <span class="ide">data</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">row</span>[(<span class="ide">startcol</span><span class="op">+</span><span class="ide">i</span>)<span class="op">.</span><span class="ide">toCol</span>] <span class="op">=</span> <span class="ide">d</span></div></div><div class="line"><div class="line-content">    <span class="ide">sum</span> <span class="op">+=</span> <span class="ide">d</span></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">rnum</span> <span class="op">=</span> <span class="ide">row</span><span class="op">.</span><span class="ide">rowNum</span></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">eqrange</span> <span class="op">=</span> fmt"SUM({col}{rnum}:{(startcol+data.len-1).toCol}{rnum})" </div></div><div class="line"><div class="line-content">  <span class="ide">dump</span> <span class="ide">eqrange</span></div></div><div class="line"><div class="line-content">  <span class="ide">row</span>[(<span class="ide">startcol</span><span class="op">+</span><span class="ide">data</span><span class="op">.</span><span class="ide">len</span>)<span class="op">.</span><span class="ide">toCol</span>] <span class="op">=</span> <span class="ide">Formula</span>(<span class="ide">equation</span>: <span class="ide">eqrange</span>, <span class="ide">valueStr</span>: <span class="op">$</span><span class="ide">sum</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># The row data we will work in will be in format</span></div></div><div class="line"><div class="line-content"><span class="com"># D{rnum}: string (Category)</span></div></div><div class="line"><div class="line-content"><span class="com"># E{rnum}: float (Num1)</span></div></div><div class="line"><div class="line-content"><span class="com"># F{rnum}: float (Num2)</span></div></div><div class="line"><div class="line-content"><span class="com"># G{rnum}: float (Num3)</span></div></div><div class="line"><div class="line-content"><span class="com"># H{rnum}: float (Total) with formula SUM(E{rnum}:G{rnum})</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> (<span class="ide">excel</span>, <span class="ide">sheet</span>) <span class="op">=</span> <span class="ide">newExcel</span>()</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">row5</span> <span class="op">=</span> <span class="ide">sheet</span><span class="op">.</span><span class="ide">row</span> <span class="num">5</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">startcol</span> <span class="op">=</span> <span class="str">&quot;D&quot;</span><span class="op">.</span><span class="ide">toNum</span></div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">i</span>, <span class="ide">s</span> <span class="kwd">in</span> [<span class="str">&quot;Category&quot;</span>, <span class="str">&quot;Num1&quot;</span>, <span class="str">&quot;Num2&quot;</span>, <span class="str">&quot;Num3&quot;</span>, <span class="str">&quot;Total&quot;</span>]:</div></div><div class="line"><div class="line-content">  <span class="ide">row5</span>[(<span class="ide">startcol</span><span class="op">+</span><span class="ide">i</span>)<span class="op">.</span><span class="ide">toCol</span>] <span class="op">=</span> <span class="ide">s</span></div></div><div class="line"><div class="line-content">  </div></div><div class="line"><div class="line-content"><span class="com"># Above, we set the row 5 starting from D to H i.e. D5:H5  </span></div></div><div class="line"><div class="line-content"><span class="com"># as header for data we will work on.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">sheet</span><span class="op">.</span><span class="ide">row</span>(<span class="num">6</span>)<span class="op">.</span><span class="ide">populateRow</span>(<span class="str">&quot;D&quot;</span>, <span class="str">&quot;A&quot;</span>, [<span class="num">0.18460660235998017</span>, <span class="num">0.93463071023892952</span>, <span class="num">0.58647760893211043</span>])</div></div><div class="line"><div class="line-content"><span class="ide">sheet</span><span class="op">.</span><span class="ide">row</span>(<span class="num">7</span>)<span class="op">.</span><span class="ide">populateRow</span>(<span class="str">&quot;D&quot;</span>, <span class="str">&quot;A&quot;</span>, [<span class="num">0.50425224796279555</span>, <span class="num">0.25118866081991786</span>, <span class="num">0.26918159410869791</span>])</div></div><div class="line"><div class="line-content"><span class="ide">sheet</span><span class="op">.</span><span class="ide">row</span>(<span class="num">8</span>)<span class="op">.</span><span class="ide">populateRow</span>(<span class="str">&quot;D&quot;</span>, <span class="str">&quot;A&quot;</span>, [<span class="num">0.6006019062877066</span>, <span class="num">0.18319235857964333</span>, <span class="num">0.12254334000604317</span>])</div></div><div class="line"><div class="line-content"><span class="ide">sheet</span><span class="op">.</span><span class="ide">row</span>(<span class="num">9</span>)<span class="op">.</span><span class="ide">populateRow</span>(<span class="str">&quot;D&quot;</span>, <span class="str">&quot;A&quot;</span>, [<span class="num">0.78015011938458589</span>, <span class="num">0.78159963723670689</span>, <span class="num">6.7448346870105036E-2</span>])</div></div><div class="line"><div class="line-content"><span class="ide">sheet</span><span class="op">.</span><span class="ide">row</span>(<span class="num">10</span>)<span class="op">.</span><span class="ide">populateRow</span>(<span class="str">&quot;D&quot;</span>, <span class="str">&quot;B&quot;</span>, [<span class="num">0.63608141933645479</span>, <span class="num">0.35635845012920608</span>, <span class="num">0.67122053637107193</span>])</div></div><div class="line"><div class="line-content"><span class="ide">sheet</span><span class="op">.</span><span class="ide">row</span>(<span class="num">11</span>)<span class="op">.</span><span class="ide">populateRow</span>(<span class="str">&quot;D&quot;</span>, <span class="str">&quot;B&quot;</span>, [<span class="num">0.33327331908137214</span>, <span class="num">0.2256497329592122</span>, <span class="num">0.5793989116090501</span>])</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">sheet</span><span class="op">.</span><span class="ide">ranges</span> <span class="op">=</span> (<span class="str">&quot;D5&quot;</span>, <span class="str">&quot;H11&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">sheet</span><span class="op">.</span><span class="ide">autoFilter</span> <span class="op">=</span> (<span class="str">&quot;D5&quot;</span>, <span class="str">&quot;H11&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># We set the range to sheet by assigning Range which is (top left cell, bottom right cell).</span></div></div><div class="line"><div class="line-content"><span class="com"># Setting up range will not setup the auto filter but setup the auto filter will setup</span></div></div><div class="line"><div class="line-content"><span class="com"># sheet range.</span></div></div><div class="line"><div class="line-content"><span class="com"># We can remove the auto filter by supplying it with empty range (&quot;&quot;, &quot;&quot;).</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Let&apos;s fill the filtering itself.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">sheet</span><span class="op">.</span><span class="ide">filterCol</span> <span class="num">0</span>, <span class="ide">Filter</span>(<span class="ide">kind</span>: <span class="ide">ftFilter</span>, <span class="ide">valuesStr</span>: <span class="op">@</span>[<span class="str">&quot;A&quot;</span>])</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Here, we setup simple filter that will be equal to what value it&apos;s provided.</span></div></div><div class="line"><div class="line-content"><span class="com"># In above case, we filter the Category column which has value &quot;A&quot;, and &quot;B&quot; so</span></div></div><div class="line"><div class="line-content"><span class="com"># we only get the column that has Category &quot;A&quot;. We can also the valuesStr with</span></div></div><div class="line"><div class="line-content"><span class="com"># @[&quot;A&quot;, &quot;B&quot;] to get both of data. If there&apos;s N data we want to match, supply</span></div></div><div class="line"><div class="line-content"><span class="com"># those all in valuesStr field.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Below we see another supported filter, custom logic filter</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">sheet</span><span class="op">.</span><span class="ide">filterCol</span> <span class="num">1</span>, <span class="ide">Filter</span>(<span class="ide">kind</span>: <span class="ide">ftCustom</span>, <span class="ide">logic</span>: <span class="ide">cflAnd</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">customs</span>: <span class="op">@</span>[(<span class="ide">foGt</span>, <span class="op">$</span><span class="num">0</span>), (<span class="ide">foLt</span>, <span class="op">$</span><span class="num">0.7</span>)])</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># here we provide the filter with filter type custom (ftCustom)</span></div></div><div class="line"><div class="line-content"><span class="com"># with its logic &quot;and&quot; (cflAnd).</span></div></div><div class="line"><div class="line-content"><span class="com"># In this custom filter, we set the column 1, which Num1 to be</span></div></div><div class="line"><div class="line-content"><span class="com"># value greater than 0 (foGt) and less than 0.7 (foLt)</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">excel</span><span class="op">.</span><span class="ide">writeFile</span> <span class="str">&quot;excelin-example-autofilter.xlsx&quot;</span></div></div>  </code></pre>
-<p>  <img src="assets/sheet-autofilter.png" style="max-width: 100%;" alt="resulted sheet auto filter range" /></p>
+<pre><code><span class="hljs-keyword">import</span> std/<span class="hljs-keyword">with</span>
+<span class="hljs-keyword">import</span> excelin
+
+<span class="hljs-keyword">let</span> (excel, sheet) = newExcel()
+
+<span class="hljs-keyword">template</span> hideLevel(rnum, olevel: <span class="hljs-type">int</span>): untyped =
+  <span class="hljs-keyword">let</span> r = sheet.row rnum
+  <span class="hljs-keyword">with</span> r:
+    hide = <span class="hljs-literal">true</span>
+    outlineLevel = olevel
+  r
+    
+sheet.row(<span class="hljs-number">2</span>).hide = <span class="hljs-literal">true</span>
+<span class="hljs-keyword">discard</span> <span class="hljs-number">3</span>.hideLevel <span class="hljs-number">3</span>
+<span class="hljs-keyword">discard</span> <span class="hljs-number">4</span>.hideLevel <span class="hljs-number">2</span>
+<span class="hljs-keyword">discard</span> <span class="hljs-number">5</span>.hideLevel <span class="hljs-number">1</span>
+<span class="hljs-keyword">let</span> row6 = <span class="hljs-number">6</span>.hideLevel <span class="hljs-number">1</span>
+row6.collapsed = <span class="hljs-literal">true</span>
+
+<span class="hljs-keyword">let</span> row7 = sheet.row <span class="hljs-number">7</span>
+row7.outlineLevel = <span class="hljs-number">7</span> <span class="hljs-comment"># we'll use this to reset the outline below</span>
+
+<span class="hljs-comment"># Above example we setup 3 rows, row 3 - 5 which each has different</span>
+<span class="hljs-comment"># outline level decreasing from 3 to 1.</span>
+<span class="hljs-comment"># For row 6, we set it to be collapsed by setting it true.</span>
+<span class="hljs-comment"># Let's reset the row 7 outline level by set it to 0.</span>
+
+row7.outlineLevel = <span class="hljs-number">0</span>
+
+excel.writeFile <span class="hljs-string">"excelin-example-row-display.xlsx"</span></code></pre>
+<p><img src="https://raw.githubusercontent.com/mashingan/excelin/HEAD/assets/rows-outline-collapsing.gif" alt="rows outline collapsing" loading="lazy" /></p>
+<p>As we can see above, the row 2 is hidden with outline level 0 so we can't see it anymore.<br />While row 3, 4, 5 has different outline level with row 6 has outline level 1 and it's collapsed.<br />So we can expand and collapse due different outline level.</p>
+<p><a href="#readme-examples">Back to examples list</a></p>
+<h2 id="readme-sheet-auto-filter">Sheet auto filter</h2>
+<p>In this example, we'll see how to add auto filter by setting ranges to sheet.</p>
+<pre><code><span class="hljs-keyword">from</span> std/strformat <span class="hljs-keyword">import</span> fmt
+<span class="hljs-keyword">import</span> excelin
+
+<span class="hljs-comment"># Let's add a function for easier to populate data in row.</span>
+<span class="hljs-keyword">proc</span> populateRow(row: <span class="hljs-type">Row</span>, col, cat: <span class="hljs-type">string</span>, data: <span class="hljs-type">array</span>[<span class="hljs-number">3</span>, <span class="hljs-type">float</span>]) =
+  <span class="hljs-keyword">let</span> startcol = col.toNum + <span class="hljs-number">1</span>
+  row[col] = cat
+  <span class="hljs-keyword">var</span> sum = <span class="hljs-number">0</span>.<span class="hljs-number">0</span>
+  <span class="hljs-keyword">for</span> i, d <span class="hljs-keyword">in</span> data:
+    row[(startcol+i).toCol] = d
+    sum += d
+  <span class="hljs-keyword">let</span> rnum = row.rowNum
+  <span class="hljs-keyword">let</span> eqrange = <span class="hljs-string">fmt"SUM({col}{rnum}:{(startcol+data.len-1).toCol}{rnum})"</span> 
+  dump eqrange
+  row[(startcol+data.len).toCol] = <span class="hljs-type">Formula</span>(equation: eqrange, valueStr: $sum)
+
+<span class="hljs-comment"># The row data we will work in will be in format</span>
+<span class="hljs-comment"># D{rnum}: string (Category)</span>
+<span class="hljs-comment"># E{rnum}: float (Num1)</span>
+<span class="hljs-comment"># F{rnum}: float (Num2)</span>
+<span class="hljs-comment"># G{rnum}: float (Num3)</span>
+<span class="hljs-comment"># H{rnum}: float (Total) with formula SUM(E{rnum}:G{rnum})</span>
+
+<span class="hljs-keyword">let</span> (excel, sheet) = newExcel()
+<span class="hljs-keyword">let</span> row5 = sheet.row <span class="hljs-number">5</span>
+<span class="hljs-keyword">let</span> startcol = <span class="hljs-string">"D"</span>.toNum
+<span class="hljs-keyword">for</span> i, s <span class="hljs-keyword">in</span> [<span class="hljs-string">"Category"</span>, <span class="hljs-string">"Num1"</span>, <span class="hljs-string">"Num2"</span>, <span class="hljs-string">"Num3"</span>, <span class="hljs-string">"Total"</span>]:
+  row5[(startcol+i).toCol] = s
+  
+<span class="hljs-comment"># Above, we set the row 5 starting from D to H i.e. D5:H5  </span>
+<span class="hljs-comment"># as header for data we will work on.</span>
+
+sheet.row(<span class="hljs-number">6</span>).populateRow(<span class="hljs-string">"D"</span>, <span class="hljs-string">"A"</span>, [<span class="hljs-number">0</span>.<span class="hljs-number">18460660235998017</span>, <span class="hljs-number">0</span>.<span class="hljs-number">93463071023892952</span>, <span class="hljs-number">0</span>.<span class="hljs-number">58647760893211043</span>])
+sheet.row(<span class="hljs-number">7</span>).populateRow(<span class="hljs-string">"D"</span>, <span class="hljs-string">"A"</span>, [<span class="hljs-number">0</span>.<span class="hljs-number">50425224796279555</span>, <span class="hljs-number">0</span>.<span class="hljs-number">25118866081991786</span>, <span class="hljs-number">0</span>.<span class="hljs-number">26918159410869791</span>])
+sheet.row(<span class="hljs-number">8</span>).populateRow(<span class="hljs-string">"D"</span>, <span class="hljs-string">"A"</span>, [<span class="hljs-number">0</span>.<span class="hljs-number">6006019062877066</span>, <span class="hljs-number">0</span>.<span class="hljs-number">18319235857964333</span>, <span class="hljs-number">0</span>.<span class="hljs-number">12254334000604317</span>])
+sheet.row(<span class="hljs-number">9</span>).populateRow(<span class="hljs-string">"D"</span>, <span class="hljs-string">"A"</span>, [<span class="hljs-number">0</span>.<span class="hljs-number">78015011938458589</span>, <span class="hljs-number">0</span>.<span class="hljs-number">78159963723670689</span>, <span class="hljs-number">6</span>.<span class="hljs-number">7448346870105036</span>E-<span class="hljs-number">2</span>])
+sheet.row(<span class="hljs-number">10</span>).populateRow(<span class="hljs-string">"D"</span>, <span class="hljs-string">"B"</span>, [<span class="hljs-number">0</span>.<span class="hljs-number">63608141933645479</span>, <span class="hljs-number">0</span>.<span class="hljs-number">35635845012920608</span>, <span class="hljs-number">0</span>.<span class="hljs-number">67122053637107193</span>])
+sheet.row(<span class="hljs-number">11</span>).populateRow(<span class="hljs-string">"D"</span>, <span class="hljs-string">"B"</span>, [<span class="hljs-number">0</span>.<span class="hljs-number">33327331908137214</span>, <span class="hljs-number">0</span>.<span class="hljs-number">2256497329592122</span>, <span class="hljs-number">0</span>.<span class="hljs-number">5793989116090501</span>])
+
+sheet.ranges = (<span class="hljs-string">"D5"</span>, <span class="hljs-string">"H11"</span>)
+sheet.autoFilter = (<span class="hljs-string">"D5"</span>, <span class="hljs-string">"H11"</span>)
+
+<span class="hljs-comment"># We set the range to sheet by assigning Range which is (top left cell, bottom right cell).</span>
+<span class="hljs-comment"># Setting up range will not setup the auto filter but setup the auto filter will setup</span>
+<span class="hljs-comment"># sheet range.</span>
+<span class="hljs-comment"># We can remove the auto filter by supplying it with empty range ("", "").</span>
+
+
+<span class="hljs-comment"># Let's fill the filtering itself.</span>
+
+sheet.filterCol <span class="hljs-number">0</span>, <span class="hljs-type">Filter</span>(kind: ftFilter, valuesStr: @[<span class="hljs-string">"A"</span>])
+
+<span class="hljs-comment"># Here, we setup simple filter that will be equal to what value it's provided.</span>
+<span class="hljs-comment"># In above case, we filter the Category column which has value "A", and "B" so</span>
+<span class="hljs-comment"># we only get the column that has Category "A". We can also the valuesStr with</span>
+<span class="hljs-comment"># @["A", "B"] to get both of data. If there's N data we want to match, supply</span>
+<span class="hljs-comment"># those all in valuesStr field.</span>
+
+<span class="hljs-comment"># Below we see another supported filter, custom logic filter</span>
+
+sheet.filterCol <span class="hljs-number">1</span>, <span class="hljs-type">Filter</span>(kind: ftCustom, logic: cflAnd,
+  customs: @[(foGt, $<span class="hljs-number">0</span>), (foLt, $<span class="hljs-number">0</span>.<span class="hljs-number">7</span>)])
+
+<span class="hljs-comment"># here we provide the filter with filter type custom (ftCustom)</span>
+<span class="hljs-comment"># with its logic "and" (cflAnd).</span>
+<span class="hljs-comment"># In this custom filter, we set the column 1, which Num1 to be</span>
+<span class="hljs-comment"># value greater than 0 (foGt) and less than 0.7 (foLt)</span>
+
+excel.writeFile <span class="hljs-string">"excelin-example-autofilter.xlsx"</span>
+
+</code></pre>
+<p><img src="https://raw.githubusercontent.com/mashingan/excelin/HEAD/assets/sheet-autofilter.png" alt="resulted sheet auto filter range" loading="lazy" /></p>
 <p>Above is the result from Google sheet.</p>
-<p>  <img src="assets/sheet-autofilter-wps.png" style="max-width: 100%;" alt="resulted sheet auto filter range in wps spreadsheet" /></p>
+<p><img src="https://raw.githubusercontent.com/mashingan/excelin/HEAD/assets/sheet-autofilter-wps.png" alt="resulted sheet auto filter range in wps spreadsheet" loading="lazy" /></p>
 <p>And this is screenshot when checked with WPS spreadsheet. The difference
 with Google sheet that in WPS the column 0 (Category) and column 1 (Num1)
 has different icon because the filtering already defined in those two
 columns in our example.</p>
-<p>  <a href="#examples">Back to examples list</a></p>
-<h2>Cell merge</h2>
-<p>For this example, we&apos;ll see how to merge, reset it and also reset style
+<p><a href="#readme-examples">Back to examples list</a></p>
+<h2 id="readme-cell-merge">Cell merge</h2>
+<p>For this example, we'll see how to merge, reset it and also reset style
 inherited from previous merged cells.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">std</span><span class="op">/</span><span class="ide">colors</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">excelin</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> (<span class="ide">excel</span>, <span class="ide">sheet</span>) <span class="op">=</span> <span class="ide">newExcel</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">cellsToMerge</span> <span class="op">=</span> [</div></div><div class="line"><div class="line-content">  (<span class="str">&quot;DejaVu Sans Mono&quot;</span>, <span class="num">1</span>, <span class="str">&quot;A&quot;</span>, <span class="ide">colGreen</span>, (<span class="str">&quot;A1&quot;</span>, <span class="str">&quot;E1&quot;</span>)), <span class="com"># merge in range A1:E1 with font Dejavu Sans Mono</span></div></div><div class="line"><div class="line-content">  (<span class="str">&quot;Roboto&quot;</span>, <span class="num">3</span>, <span class="str">&quot;A&quot;</span>, <span class="ide">colBlue</span>, (<span class="str">&quot;A3&quot;</span>, <span class="str">&quot;B5&quot;</span>)),</div></div><div class="line"><div class="line-content">  (<span class="str">&quot;Verdana&quot;</span>, <span class="num">3</span>, <span class="str">&quot;D&quot;</span>, <span class="ide">colRed</span>, (<span class="str">&quot;D3&quot;</span>, <span class="str">&quot;E5&quot;</span>)),</div></div><div class="line"><div class="line-content">  (<span class="str">&quot;Consolas&quot;</span>, <span class="num">7</span>, <span class="str">&quot;A&quot;</span>, <span class="ide">colBlack</span>, (<span class="str">&quot;A7&quot;</span>, <span class="str">&quot;E8&quot;</span>))          <span class="com"># used for deleting merged cells example</span></div></div><div class="line"><div class="line-content">]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">for</span> (<span class="ide">fontname</span>, <span class="ide">rownum</span>, <span class="ide">col</span>, <span class="ide">color</span>, `<span class="ide">range</span>`) <span class="kwd">in</span> <span class="ide">cellsToMerge</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">row</span> <span class="op">=</span> <span class="ide">sheet</span><span class="op">.</span><span class="ide">row</span> <span class="ide">rownum</span></div></div><div class="line"><div class="line-content">  <span class="ide">row</span><span class="op">.</span><span class="ide">style</span>(<span class="ide">col</span>,</div></div><div class="line"><div class="line-content">    <span class="com">#font = fontStyle(name = fontname, size = 13, color = $color),</span></div></div><div class="line"><div class="line-content">    <span class="ide">font</span> <span class="op">=</span> <span class="ide">fontStyle</span>(<span class="ide">name</span> <span class="op">=</span> <span class="ide">fontname</span>, <span class="ide">size</span> <span class="op">=</span> <span class="num">13</span>),</div></div><div class="line"><div class="line-content">    <span class="ide">alignment</span> <span class="op">=</span> {<span class="str">&quot;horizontal&quot;</span>: <span class="str">&quot;center&quot;</span>, <span class="str">&quot;vertical&quot;</span>: <span class="str">&quot;center&quot;</span>},</div></div><div class="line"><div class="line-content">    <span class="ide">fill</span> <span class="op">=</span> <span class="ide">fillStyle</span>(</div></div><div class="line"><div class="line-content">      <span class="ide">pattern</span> <span class="op">=</span> <span class="ide">patternFillStyle</span>(<span class="ide">patternType</span> <span class="op">=</span> <span class="ide">ptLightTrellis</span>, <span class="ide">fgColor</span> <span class="op">=</span> <span class="op">$</span><span class="ide">color</span>),</div></div><div class="line"><div class="line-content">    ),</div></div><div class="line"><div class="line-content">  )</div></div><div class="line"><div class="line-content">  <span class="ide">row</span>[<span class="ide">col</span>] <span class="op">=</span> <span class="ide">fontname</span></div></div><div class="line"><div class="line-content">  <span class="ide">sheet</span><span class="op">.</span><span class="ide">mergeCells</span> <span class="op">=</span> `<span class="ide">range</span>`</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Let&apos;s remove the last merged cells.</span></div></div><div class="line"><div class="line-content"><span class="ide">sheet</span><span class="op">.</span><span class="ide">resetMerge</span> <span class="ide">cellsToMerge</span>[<span class="op">^</span><span class="num">1</span>][<span class="num">4</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># By default, when resetting merge, the existing style (top left cell style)</span></div></div><div class="line"><div class="line-content"><span class="com"># is copied to its subsequent cells in the previous range.</span></div></div><div class="line"><div class="line-content"><span class="com"># We can use resetStyle to remove it.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># The reset merge in range A7:E8, we selectively reset cells.</span></div></div><div class="line"><div class="line-content"><span class="ide">sheet</span><span class="op">.</span><span class="ide">resetStyle</span>(<span class="str">&quot;B7&quot;</span>, <span class="str">&quot;D7&quot;</span>, <span class="str">&quot;A8&quot;</span>, <span class="str">&quot;C8&quot;</span>, <span class="str">&quot;E8&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">excel</span><span class="op">.</span><span class="ide">writeFile</span> <span class="str">&quot;excelin-example-merge-cells.xlsx&quot;</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> std/colors
+<span class="hljs-keyword">import</span> excelin
+
+<span class="hljs-keyword">let</span> (excel, sheet) = newExcel()
+
+<span class="hljs-keyword">let</span> cellsToMerge = [
+  (<span class="hljs-string">"DejaVu Sans Mono"</span>, <span class="hljs-number">1</span>, <span class="hljs-string">"A"</span>, colGreen, (<span class="hljs-string">"A1"</span>, <span class="hljs-string">"E1"</span>)), <span class="hljs-comment"># merge in range A1:E1 with font Dejavu Sans Mono</span>
+  (<span class="hljs-string">"Roboto"</span>, <span class="hljs-number">3</span>, <span class="hljs-string">"A"</span>, colBlue, (<span class="hljs-string">"A3"</span>, <span class="hljs-string">"B5"</span>)),
+  (<span class="hljs-string">"Verdana"</span>, <span class="hljs-number">3</span>, <span class="hljs-string">"D"</span>, colRed, (<span class="hljs-string">"D3"</span>, <span class="hljs-string">"E5"</span>)),
+  (<span class="hljs-string">"Consolas"</span>, <span class="hljs-number">7</span>, <span class="hljs-string">"A"</span>, colBlack, (<span class="hljs-string">"A7"</span>, <span class="hljs-string">"E8"</span>))          <span class="hljs-comment"># used for deleting merged cells example</span>
+]
+
+<span class="hljs-keyword">for</span> (fontname, rownum, col, color, `<span class="hljs-type">range</span>`) <span class="hljs-keyword">in</span> cellsToMerge:
+  <span class="hljs-keyword">let</span> row = sheet.row rownum
+  row.style(col,
+    <span class="hljs-comment">#font = fontStyle(name = fontname, size = 13, color = $color),</span>
+    font = fontStyle(name = fontname, size = <span class="hljs-number">13</span>),
+    alignment = {<span class="hljs-string">"horizontal"</span>: <span class="hljs-string">"center"</span>, <span class="hljs-string">"vertical"</span>: <span class="hljs-string">"center"</span>},
+    fill = fillStyle(
+      pattern = patternFillStyle(patternType = ptLightTrellis, fgColor = $color),
+    ),
+  )
+  row[col] = fontname
+  sheet.mergeCells = `<span class="hljs-type">range</span>`
+
+<span class="hljs-comment"># Let's remove the last merged cells.</span>
+sheet.resetMerge cellsToMerge[^<span class="hljs-number">1</span>][<span class="hljs-number">4</span>]
+
+<span class="hljs-comment"># By default, when resetting merge, the existing style (top left cell style)</span>
+<span class="hljs-comment"># is copied to its subsequent cells in the previous range.</span>
+<span class="hljs-comment"># We can use resetStyle to remove it.</span>
+
+<span class="hljs-comment"># The reset merge in range A7:E8, we selectively reset cells.</span>
+sheet.resetStyle(<span class="hljs-string">"B7"</span>, <span class="hljs-string">"D7"</span>, <span class="hljs-string">"A8"</span>, <span class="hljs-string">"C8"</span>, <span class="hljs-string">"E8"</span>)
+
+excel.writeFile <span class="hljs-string">"excelin-example-merge-cells.xlsx"</span></code></pre>
 <p>This is the result when viewed with Libreoffice</p>
-<p>  <img src="assets/merge-cells-libreoffice.png" style="max-width: 100%;" alt="cell merges libreoffice" /></p>
+<p><img src="https://raw.githubusercontent.com/mashingan/excelin/HEAD/assets/merge-cells-libreoffice.png" alt="cell merges libreoffice" loading="lazy" /></p>
 <p>This is the result when viewed with WPS</p>
-<p>  <img src="assets/merge-cells-wps.png" style="max-width: 100%;" alt="cell merges wps" /></p>
-<p>  <a href="#examples">Back to examples list</a></p>
-<h2>Sheet page breaks</h2>
-<p>This example we&apos;ll see how to add page break to our sheet.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">from</span> <span class="ide">std</span><span class="op">/</span><span class="ide">strformat</span> <span class="kwd">import</span> <span class="ide">fmt</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">std</span><span class="op">/</span><span class="ide">colors</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">excelin</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> (<span class="ide">excel</span>, <span class="ide">sheet</span>) <span class="op">=</span> <span class="ide">newExcel</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Let&apos;s add page break inserted at row 10 with some info</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">row10</span> <span class="op">=</span> <span class="ide">sheet</span><span class="op">.</span><span class="ide">row</span> <span class="num">10</span></div></div><div class="line"><div class="line-content"><span class="ide">row10</span><span class="op">.</span><span class="ide">pageBreak</span>()</div></div><div class="line"><div class="line-content"><span class="ide">row10</span>[<span class="str">&quot;A&quot;</span>] <span class="op">=</span> <span class="str">&quot;Above this is the horizontal page break&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">row10</span><span class="op">.</span><span class="ide">style</span>(<span class="str">&quot;A&quot;</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">fill</span> <span class="op">=</span> <span class="ide">fillStyle</span>(</div></div><div class="line"><div class="line-content">    <span class="ide">pattern</span> <span class="op">=</span> <span class="ide">patternFillStyle</span>(<span class="ide">patternType</span> <span class="op">=</span> <span class="ide">ptLightGray</span>, <span class="ide">fgColor</span> <span class="op">=</span> <span class="op">$</span><span class="ide">colRed</span>),</div></div><div class="line"><div class="line-content">  ),</div></div><div class="line"><div class="line-content">  <span class="ide">alignment</span> <span class="op">=</span> {<span class="str">&quot;horizontal&quot;</span>: <span class="str">&quot;center&quot;</span>},</div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># For better illustration, we merge cells from column A to A+3 in</span></div></div><div class="line"><div class="line-content"><span class="com"># row 10, the last cell will be merged vertically</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">sheet</span><span class="op">.</span><span class="ide">mergeCells</span> <span class="op">=</span> (<span class="str">&quot;A10&quot;</span>, fmt"{3.toCol}10") <span class="com"># remember toCol needs 0-based hence 3 is D</span></div></div><div class="line"><div class="line-content"><span class="ide">sheet</span><span class="op">.</span><span class="ide">mergeCells</span> <span class="op">=</span> (<span class="str">&quot;E1&quot;</span>, <span class="str">&quot;E10&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Now let&apos;s add vertical page break after column E or inserted at column F.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">sheet</span><span class="op">.</span><span class="ide">pageBreakCol</span>(<span class="num">5.</span><span class="ide">toCol</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">row1</span> <span class="op">=</span> <span class="ide">sheet</span><span class="op">.</span><span class="ide">row</span> <span class="num">1</span></div></div><div class="line"><div class="line-content"><span class="ide">row1</span>[<span class="num">4.</span><span class="ide">toCol</span>] <span class="op">=</span> <span class="str">&quot;Right this is the vertical page break&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">row1</span><span class="op">.</span><span class="ide">style</span>(<span class="str">&quot;E&quot;</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">fill</span> <span class="op">=</span> <span class="ide">fillStyle</span>(</div></div><div class="line"><div class="line-content">    <span class="ide">pattern</span> <span class="op">=</span> <span class="ide">patternFillStyle</span>(<span class="ide">patternType</span> <span class="op">=</span> <span class="ide">ptLightGray</span>, <span class="ide">fgColor</span> <span class="op">=</span> <span class="op">$</span><span class="ide">colGreen</span>),</div></div><div class="line"><div class="line-content">  ),</div></div><div class="line"><div class="line-content">  <span class="ide">alignment</span> <span class="op">=</span> {<span class="str">&quot;vertical&quot;</span>: <span class="str">&quot;center&quot;</span>, <span class="str">&quot;wrapText&quot;</span>: <span class="op">$</span><span class="ide">true</span>},</div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">excel</span><span class="op">.</span><span class="ide">writeFile</span> <span class="str">&quot;excelin-example-pagebreak.xlsx&quot;</span></div></div>  </code></pre>
+<p><img src="https://raw.githubusercontent.com/mashingan/excelin/HEAD/assets/merge-cells-wps.png" alt="cell merges wps" loading="lazy" /></p>
+<p><a href="#readme-examples">Back to examples list</a></p>
+<h2 id="readme-sheet-page-breaks">Sheet page breaks</h2>
+<p>This example we'll see how to add page break to our sheet.</p>
+<pre><code><span class="hljs-keyword">from</span> std/strformat <span class="hljs-keyword">import</span> fmt
+<span class="hljs-keyword">import</span> std/colors
+<span class="hljs-keyword">import</span> excelin
+
+
+<span class="hljs-keyword">let</span> (excel, sheet) = newExcel()
+
+<span class="hljs-comment"># Let's add page break inserted at row 10 with some info</span>
+
+<span class="hljs-keyword">let</span> row10 = sheet.row <span class="hljs-number">10</span>
+row10.pageBreak()
+row10[<span class="hljs-string">"A"</span>] = <span class="hljs-string">"Above this is the horizontal page break"</span>
+row10.style(<span class="hljs-string">"A"</span>,
+  fill = fillStyle(
+    pattern = patternFillStyle(patternType = ptLightGray, fgColor = $colRed),
+  ),
+  alignment = {<span class="hljs-string">"horizontal"</span>: <span class="hljs-string">"center"</span>},
+)
+
+<span class="hljs-comment"># For better illustration, we merge cells from column A to A+3 in</span>
+<span class="hljs-comment"># row 10, the last cell will be merged vertically</span>
+
+sheet.mergeCells = (<span class="hljs-string">"A10"</span>, <span class="hljs-string">fmt"{3.toCol}10"</span>) <span class="hljs-comment"># remember toCol needs 0-based hence 3 is D</span>
+sheet.mergeCells = (<span class="hljs-string">"E1"</span>, <span class="hljs-string">"E10"</span>)
+
+<span class="hljs-comment"># Now let's add vertical page break after column E or inserted at column F.</span>
+
+sheet.pageBreakCol(<span class="hljs-number">5</span>.toCol)
+<span class="hljs-keyword">let</span> row1 = sheet.row <span class="hljs-number">1</span>
+row1[<span class="hljs-number">4</span>.toCol] = <span class="hljs-string">"Right this is the vertical page break"</span>
+row1.style(<span class="hljs-string">"E"</span>,
+  fill = fillStyle(
+    pattern = patternFillStyle(patternType = ptLightGray, fgColor = $colGreen),
+  ),
+  alignment = {<span class="hljs-string">"vertical"</span>: <span class="hljs-string">"center"</span>, <span class="hljs-string">"wrapText"</span>: $<span class="hljs-literal">true</span>},
+)
+
+excel.writeFile <span class="hljs-string">"excelin-example-pagebreak.xlsx"</span></code></pre>
 <p>The result as we can see below when viewed with Libreoffice</p>
-<p>  <img src="assets/page-breaks-libreoffice.png" style="max-width: 100%;" alt="page breaks libreoffice" /></p>
-<p>  <a href="#examples">Back to examples list</a></p>
-<h1>Install</h1>
-<p>Excelin requires minimum Nim version of <code>v1.4.0</code>.</p>
+<p><img src="https://raw.githubusercontent.com/mashingan/excelin/HEAD/assets/page-breaks-libreoffice.png" alt="page breaks libreoffice" loading="lazy" /></p>
+<p><a href="#readme-examples">Back to examples list</a></p>
+<h1 id="readme-install">Install</h1>
+<p>Excelin requires minimum Nim version of <code>v1.4.0</code>.  </p>
 <p>For installation, we can choose several methods will be mentioned below.</p>
-<p>Using Nimble package (when it&apos;s available):</p>
-<pre>  <code>nimble install excelin
+<p>Using Nimble package (when it's available):</p>
+<pre><code>nimble install excelin
 </code></pre>
 <p>Or to install it locally</p>
-<pre>  <code>git clone https://github.com/mashingan/excelin
+<pre><code>git clone https://github.com/mashingan/excelin
 cd excelin
 nimble develop
 </code></pre>
 <p>or directly from Github repo</p>
-<pre>  <code>nimble install https://github.com/mashingan/excelin 
+<pre><code>nimble install https://github.com/mashingan/excelin 
 </code></pre>
 <p>to install the <code>#head</code> branch</p>
-<pre>  <code>nimble install https://github.com/mashingan/excelin@#head
+<pre><code>nimble install https://github.com/mashingan/excelin@#head
 #or
 nimble install excelin@#head
 </code></pre>
-<h1>License</h1>
+<h1 id="readme-license">License</h1>
 <p>MIT</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/mashingan/excelin">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

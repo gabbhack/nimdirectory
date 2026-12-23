@@ -1,228 +1,374 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>kapsis · Nim Package Directory</title>
+  <meta name="description" content="Build delightful command line interfaces in seconds.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/kapsis.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="kapsis · Nim Package Directory">
+  <meta property="og:description" content="Build delightful command line interfaces in seconds.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/kapsis.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/kapsis.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="kapsis · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="kapsis · Nim Package Directory">
+  <meta name="twitter:description" content="Build delightful command line interfaces in seconds.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/kapsis.jpg">
+  <meta name="twitter:image:alt" content="kapsis · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">kapsis</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">cli</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">cli-toolkit</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">toolkit</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">command-line</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">cli-framework</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">interactive</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Build delightful command line interfaces in seconds.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install kapsis" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:kapsis"
+           data-pagefind-sort="catalog:1144" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">kapsis</h1>
+      <span class="version">0.5.1</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Build delightful command line interfaces in seconds.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=cli">cli</a>
+      
+        <a class="tag" href="/?tag=cli-toolkit">cli-toolkit</a>
+      
+        <a class="tag" href="/?tag=toolkit">toolkit</a>
+      
+        <a class="tag" href="/?tag=command-line">command-line</a>
+      
+        <a class="tag" href="/?tag=cli-framework">cli-framework</a>
+      
+        <a class="tag" href="/?tag=interactive">interactive</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><p align="center">
-  <img src="https://raw.githubusercontent.com/openpeeps/kapsis/main/.github/logo.png" style="max-width: 100%;" width="225px" alt="kapsis framework" /><br />
-  Kapsis — Build delightful &amp; intuitive command line interfaces with Nim language 👑
-</p>
-<p align="center">
-  <code>nimble install kapsis</code>
-</p>
-<p align="center">
-  <a href="https://openpeeps.github.io/kapsis/">API reference</a><br /><br />
-  <img src="https://github.com/openpeeps/kapsis/workflows/test/badge.svg" style="max-width: 100%;" alt="Github Actions" /> <img src="https://github.com/openpeeps/kapsis/workflows/docs/badge.svg" style="max-width: 100%;" alt="Github Actions" />
-</p>
-<h2>😍 Key Features</h2>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use kapsis">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install kapsis">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/openpeeps/kapsis">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>George Lemon</dd>
+          <dt>Owner</dt> <dd>openpeeps</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-12-16</dd>
+          <dt>Stars</dt> <dd>40</dd>
+          
+          <dt>Forks</dt> <dd>3</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/openpeeps/kapsis/blob/HEAD/kapsis.nimble">kapsis.nimble</a></dd>
+          <dt>Aliases</dt> <dd>klymene</dd>
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (8)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
+            
+              <li><a href="/pkg/voodoo.html">voodoo &gt;= 0.2.1</a></li>
+            
+              <li><a href="/pkg/valido.html">valido &gt;= 0.1.1</a></li>
+            
+              <li><a href="/pkg/termstyle.html">termstyle &gt;= 0.1.0</a></li>
+            
+              <li><a href="/pkg/noise.html">noise &gt;= 0.1.10</a></li>
+            
+              <li><a href="/pkg/pluginkit.html">pluginkit &gt;= 0.2.0</a></li>
+            
+              <li><a href="/pkg/threading.html">threading &gt;= 0.3.0</a></li>
+            
+              <li><a href="/pkg/openparser.html">openparser &gt;= 0.3.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (7)</summary>
+          <ul><li><a href="/pkg/madam.html">madam</a></li><li><a href="/pkg/supranim.html">supranim</a></li><li><a href="/pkg/bowdy.html">bowdy</a></li><li><a href="/pkg/groovebox.html">groovebox</a></li><li><a href="/pkg/supra.html">supra</a></li><li><a href="/pkg/spinoza.html">spinoza</a></li><li><a href="/pkg/nimbase.html">nimbase</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/openpeeps/kapsis/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/openpeeps/kapsis/stargazers">40</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/openpeeps/kapsis/forks">3</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/openpeeps/kapsis/issues">2</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/openpeeps/kapsis/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2021-07-02. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 9</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 30 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 9. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2023: 9</title></rect>
+        
+          <rect x="11" y="22" width="8" height="78"><title>2024: 7</title></rect>
+        
+          <rect x="21" y="78" width="8" height="22"><title>2025: 2</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2023</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2023</dt><dd>9</dd><dt>2024</dt><dd>7</dd><dt>2025</dt><dd>2</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <p align="center">
+  Kapsis CLI framework – Your type of CLI ;)
+</p><p align="center">
+  <code>nimble install kapsis</code> / <code>clue install kapsis</code>
+</p><p align="center">
+  <a href="https://github.com/">API reference</a>
+</p><h2 id="readme-key-features">Key features</h2>
 <ul>
-<li>Typed arguments and validation (<code>path</code>, <code>string</code>, <code>int</code>, <code>bool</code>, <code>float</code>, <code>seconds</code> and more)</li>
-<li>Prompters <code>input</code>, <code>dropdown</code>, <code>secret</code>, <code>checkbox</code>, <code>radio</code></li>
-<li>Commands and Sub commands</li>
-<li>Label separators</li>
-<li>Index Auto alignment</li>
-<li>Doc comments</li>
+<li><input checked disabled="disabled" type="checkbox" /> Macro-based CLI definition</li>
+<li><input checked disabled="disabled" type="checkbox" /> Data validation and type checking</li>
+<li><input checked disabled="disabled" type="checkbox" /> Beautified and indented Usage</li>
+<li><input checked disabled="disabled" type="checkbox" /> Shows Extras, version and license in the help message</li>
+<li><input checked disabled="disabled" type="checkbox" /> Supports subcommands and nested subcommands</li>
+<li><input checked disabled="disabled" type="checkbox" /> Supports flags and options with or without values</li>
+<li><input checked disabled="disabled" type="checkbox" /> Repeatable flags via <code>list</code> arguments</li>
+<li><input checked disabled="disabled" type="checkbox" /> Detailed error messages for invalid input</li>
+<li><input checked disabled="disabled" type="checkbox" /> Pluggable Commands via Shared libraries</li>
+<li><input disabled="disabled" type="checkbox" /> Translatable Commands</li>
 </ul>
-<h3>Example</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">commands</span><span class="op">/</span><span class="ide">cli</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">commands</span>:</div></div><div class="line"><div class="line-content">    <span class="op">--</span> <span class="str">&quot;Source-to-Source&quot;</span></div></div><div class="line"><div class="line-content">    <span class="ide">src</span> <span class="ide">string</span>(<span class="op">-</span><span class="ide">s</span>), <span class="ide">path</span>(`<span class="ide">timl</span>`), <span class="ide">bool</span>(<span class="op">--</span><span class="ide">pretty</span>):</div></div><div class="line"><div class="line-content">      <span class="com">## Transpile `timl` code to a specific target source</span></div></div><div class="line"><div class="line-content">    </div></div><div class="line"><div class="line-content">    <span class="ide">ast</span> <span class="ide">path</span>(`<span class="ide">timl</span>`), <span class="ide">filename</span>(`<span class="ide">output</span>`):</div></div><div class="line"><div class="line-content">      <span class="com">## Generate binary AST from a `timl` file</span></div></div>  </code></pre>
-<h3>Command handles</h3>
-<p>Kapsis autolinks CLI commands to their command handles. For example, a command called <code>src</code>
-autolinks to a command handle <code>srcCommand</code></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">kapsis</span><span class="op">/</span>[<span class="ide">app</span>, <span class="ide">cli</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">srcCommand</span><span class="op">*</span>(<span class="ide">v</span>: <span class="ide">Values</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">displayInfo</span>(<span class="str">&quot;Hello&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">astCommand</span><span class="op">*</span>(<span class="ide">v</span>: <span class="ide">Values</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">discard</span></div></div>  </code></pre>
-<p><code>-h</code>, <code>--help</code>, <code>-v</code> and <code>--version</code> are reserved flags.</p>
-<h3>Database</h3>
-<p>todo</p>
-<h3>Plugins</h3>
-<p>todo let others add more commands to your kapsis app via shared libraries.</p>
-<h1>TODO</h1>
+<h2 id="readme-about">About</h2>
+<p>Kapsis is a framework for building extensible and user-friendly command line interfaces. It provides a validation system for user input, alignment and formatting for the <strong>Usage</strong> screen, and a fancy API for defining commands and their data. </p>
+<h3 id="readme-quick-example">Quick Example</h3>
+<pre><code><span class="hljs-keyword">import</span> pkg/kapsis
+
+<span class="hljs-comment">#</span>
+<span class="hljs-comment"># Define your command handlers here</span>
+<span class="hljs-comment">#</span>
+<span class="hljs-keyword">proc</span> helloCommand(v: <span class="hljs-type">Values</span>) =
+  echo v.get(<span class="hljs-string">"pkgname"</span>).getStr
+
+<span class="hljs-keyword">proc</span> greetCommand(v: <span class="hljs-type">Values</span>) =
+  <span class="hljs-keyword">if</span> v.has(<span class="hljs-string">"greeting"</span>):
+    echo v.get(<span class="hljs-string">"greeting"</span>).getStr
+  echo v.get(<span class="hljs-string">"name"</span>).getStr
+
+<span class="hljs-keyword">proc</span> colorsOrangeCommand(v: <span class="hljs-type">Values</span>) =
+  echo <span class="hljs-string">"The one that is orangely out of its head"</span>
+
+<span class="hljs-keyword">proc</span> colorsBlueCommand(v: <span class="hljs-type">Values</span>) =
+  echo <span class="hljs-string">"Now everyone loves the new blue / Cause it’s the truest"</span>
+
+<span class="hljs-comment">#</span>
+<span class="hljs-comment"># Init Kapsis with the defined commands</span>
+<span class="hljs-comment">#</span>
+initKapsis <span class="hljs-keyword">do</span>:
+  commands <span class="hljs-keyword">do</span>:
+    -- <span class="hljs-string">"Crazy stuff"</span>
+    hello name.<span class="hljs-type">string</span>, <span class="hljs-type">int</span>(age), ?<span class="hljs-type">bool</span>(verbose):
+      <span class="hljs-comment">## Describe your command here</span>
+    
+    -- <span class="hljs-string">"Another command"</span>
+    greet name.<span class="hljs-type">string</span>, ?<span class="hljs-type">string</span>(greeting):
+      <span class="hljs-comment">## Greeting someone with an optional greeting message</span>
+
+    -- <span class="hljs-string">"Colors by Ken Nordine"</span>
+    colors:
+      <span class="hljs-comment">## Colors are cool, let's have some fun with them</span>
+      blue <span class="hljs-type">bool</span>(enable):
+        <span class="hljs-comment">## Blue was the bluest blue can be blue</span>
+      orange <span class="hljs-type">bool</span>(enable):
+        <span class="hljs-comment">## The silly old color who lives next to red</span>
+
+    -- <span class="hljs-string">"Shipping"</span>
+    pack ?list(<span class="hljs-string">"--file"</span>), ?<span class="hljs-type">bool</span>(<span class="hljs-string">"--no-apps-link"</span>):
+      <span class="hljs-comment">## Package the build output into a distributable volume</span></code></pre>
+<h3 id="readme-flags-and-options">Flags and Options</h3>
+<p>A <code>?</code>-prefixed argument is optional. Argument types are <code>string</code>, <code>int</code>, <code>float</code>, <code>bool</code>, <code>file</code>, <code>dir</code>, <code>path</code>, <code>url</code>, <code>json</code>, <code>ident</code>, <code>any</code>, <code>list</code> and a few duration types. Flags may be declared long (<code>"--file"</code>), short (<code>"-f"</code>) or both as separate arguments, and a value can be attached either with a space or a separator:</p>
+<pre><code>myapp pack <span class="hljs-attr">--file</span> README.md <span class="hljs-attr">--file</span> LICENSE
+myapp pack <span class="hljs-attr">--file</span>:README.md <span class="hljs-attr">--file</span>:LICENSE
+myapp pack <span class="hljs-attr">-fREADME</span>.md <span class="hljs-attr">-fLICENSE</span></code></pre>
+<p>Boolean flags are switches: they are <code>true</code> when present, so the following two are equivalent.</p>
+<pre><code>myapp pack <span class="hljs-attr">--no-apps-link</span>
+myapp pack <span class="hljs-attr">--no-apps-link</span>:<span class="hljs-literal">true</span></code></pre>
+<p>Pass an explicit value to override this, for example <code>--no-apps-link:false</code> sets the flag to <code>false</code>.</p>
+<h3 id="readme-repeatable-flags">Repeatable Flags</h3>
+<p>A <code>list</code> argument collects every occurrence of the flag instead of keeping only the last one. Inside the command handler its values are read with <code>getItems</code>:</p>
+<pre><code><span class="hljs-keyword">proc</span> packCommand(v: <span class="hljs-type">Values</span>) =
+  <span class="hljs-keyword">for</span> path <span class="hljs-keyword">in</span> v.get(<span class="hljs-string">"--file"</span>).getItems:
+    echo path</code></pre>
+<p><code>list</code> arguments must be flags, not positional arguments. They are currently unsupported in plugin commands.</p>
+<p>Exposing one flag under two spellings means declaring it twice (<code>?list("--file"), ?list("-f")</code>), which produces two separate lists; read both and concatenate. Values therefore group by declared spelling rather than by the order they were typed, which matters only when order is significant.</p>
+<h3 id="readme-metadata">Metadata</h3>
+<p>Kapsis can collect metadata from the provided statements, but if not provided it will try to extract it from the <code>.nimble</code> file, so you can choose to provide it in either place. The metadata includes:</p>
 <ul>
-<li>Fancy Gradientful preloaders</li>
-<li>Fullscreen Session &amp; Keyboard Events</li>
-<li>Auto-generate Bash/Zsh completion scripts</li>
-<li>Pluggable Commands via Shared Libraries</li>
-<li>Built-in database using either <code>JSON</code> or <code>SQLite</code></li>
+<li><code>name</code>: The name of the application, used in the help message and as the default command.</li>
+<li><code>version</code>: The version of the application, shown in the help message.</li>
+<li><code>description</code>: A short description of the application, shown in the help message.</li>
+<li><code>license</code>: The license of the application, shown in the help message.</li>
 </ul>
-<h3>❤ Contributions &amp; Support</h3>
+<h3 id="readme-pluggable-commands">Pluggable Commands</h3>
+<p>Kapsis apps can discover and run subcommands contributed by plugins at runtime. A plugin is a shared library built with <code>--app:lib</code> that imports a Kapsis-specific CLI DSL (<code>kapsis/pluginapi</code>) and exports a JSON command manifest. Enable plugin support in your app with a <code>plugins do:</code> block:</p>
+<pre><code>initKapsis <span class="hljs-keyword">do</span>:
+  plugins <span class="hljs-keyword">do</span>:
+    <span class="hljs-comment"># directory (relative to the app executable) where plugins are distributed</span>
+    dir: <span class="hljs-string">"plugins"</span>
+  commands <span class="hljs-keyword">do</span>:
+    <span class="hljs-comment"># ... built-in commands, as usual</span></code></pre>
+<p>The Kapsis host scans two locations for plugins:</p>
+<ul>
+<li><strong>Global</strong>: <code>~/.kapsis/apps/&lt;app&gt;/plugins</code></li>
+<li><strong>Local</strong>: the directory given to <code>plugins do: dir:</code> (resolved against the app executable's parent directory), when provided</li>
+</ul>
+<p>Each enabled command is merged into the app's routing and appears in the Usage/<code>--help</code> screen, so users run it just like a built-in subcommand, e.g. <code>myapp greet Alice</code>.</p>
+<h4 id="readme-authoring-a-plugin">Authoring a plugin</h4>
+<p>Plugins are written against <code>kapsis/pluginapi</code> (import <code>pkg/pluginkit</code> + <code>pkg/kapsis/pluginapi</code>) and built with <code>--app:lib</code>. They reuse the same Kapsis Values/argument DSL:</p>
+<pre><code><span class="hljs-keyword">import</span> pkg/kapsis/pluginapi
+
+commands <span class="hljs-keyword">do</span>:
+  greet name.<span class="hljs-type">string</span>, ?<span class="hljs-type">string</span>(greeting):
+    <span class="hljs-comment">## Greet someone</span>
+    echo <span class="hljs-string">"hello "</span>, v.get(<span class="hljs-string">"name"</span>).getStr
+
+  colors:
+    blue <span class="hljs-type">bool</span>(enable):
+      echo <span class="hljs-string">"blue = "</span>, v.get(<span class="hljs-string">"enable"</span>).getBool</code></pre>
+<p>The plugin framework emits the runtime manifest and command entrypoints automatically; the host loads the library, reads the manifest, and invokes the matching runner with the raw CLI arguments as JSON.</p>
+<h3 id="readme-create-a-kapsis-plugin">Create a Kapsis plugin</h3>
+<p>Author a plugin as a pluginkit shared library (usually in its own package with a <code>kapsis_plugin.nimble</code>), wrapping the <code>commands do:</code> DSL in pluginkit's <code>plugin</code> macro:</p>
+<pre><code><span class="hljs-keyword">import</span> pkg/pluginkit
+<span class="hljs-keyword">import</span> pkg/kapsis/pluginapi
+
+plugin myplugin, {
+  name: <span class="hljs-string">"MyPlugin"</span>,
+  author: <span class="hljs-string">"Your Name"</span>,
+  description: <span class="hljs-string">"Contributes some subcommands"</span>,
+  license: <span class="hljs-string">"MIT"</span>,
+  version: <span class="hljs-string">"1.0.0"</span>
+}:
+  commands <span class="hljs-keyword">do</span>:
+    greet name.<span class="hljs-type">string</span>, ?<span class="hljs-type">string</span>(greeting):
+      <span class="hljs-comment">## Greet someone</span>
+      echo <span class="hljs-string">"hello "</span>, v.get(<span class="hljs-string">"name"</span>).getStr</code></pre>
+<p>Build it with the library backend:</p>
+<pre><code>nimble c <span class="hljs-attr">--app</span>:lib src/myplugin   <span class="hljs-comment"># produces libmyplugin.dylib / .so / .dll</span></code></pre>
+<p>To load it, drop the built library into your app's plugin directory and enable plugins on the host:</p>
+<pre><code>initKapsis <span class="hljs-keyword">do</span>:
+  plugins <span class="hljs-keyword">do</span>:
+    <span class="hljs-comment"># relative to the app executable; also pick "~/.kapsis/apps/myapp/plugins"</span>
+    dir: <span class="hljs-string">"plugins"</span>
+  commands <span class="hljs-keyword">do</span>:
+    <span class="hljs-comment"># built-in commands as usual</span></code></pre>
+<p>Running the app now exposes the plugin's commands, e.g. <code>myapp greet Alice</code>, and they're listed on the Usage/<code>--help</code> screen alongside any built-in commands.</p>
+<h3 id="readme--contributions--support">❤ Contributions &amp; Support</h3>
 <ul>
 <li>🐛 Found a bug? <a href="https://github.com/openpeeps/kapsis/issues">Create a new Issue</a></li>
 <li>👋 Wanna help? <a href="https://github.com/openpeeps/kapsis/fork">Fork it!</a></li>
-<li>😎 <a href="https://hetzner.cloud/?ref=Hm0mYGM9NxZ4">Get €20 in cloud credits from Hetzner</a></li>
-<li>🥰 <a href="https://www.paypal.com/donate/?hosted_button_id=RJK3ZTDWPL55C">Donate to The Enthusiast via PayPal address</a></li>
 </ul>
-<h3>🎩 License</h3>
-<p><code>MIT</code> license. <a href="https://github.com/openpeeps">Made by Humans from OpenPeeps</a>.<br />
-Copyright © 2024 OpenPeeps &amp; Contributors — All rights reserved.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<h3 id="readme--license">🎩 License</h3>
+<p>MIT license | <a href="https://github.com/openpeeps">Made by Humans from OpenPeeps</a>.<br />
+Copyright OpenPeeps &amp; Contributors — All rights reserved.</p>
 
-                
-                    <p> <a href="https://github.com/openpeeps/kapsis">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

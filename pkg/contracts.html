@@ -1,131 +1,225 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>contracts · Nim Package Directory</title>
+  <meta name="description" content="Design by Contract (DbC) library with minimal runtime.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/contracts.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="contracts · Nim Package Directory">
+  <meta property="og:description" content="Design by Contract (DbC) library with minimal runtime.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/contracts.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/contracts.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="contracts · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="contracts · Nim Package Directory">
+  <meta name="twitter:description" content="Design by Contract (DbC) library with minimal runtime.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/contracts.jpg">
+  <meta name="twitter:image:alt" content="contracts · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">contracts</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">pure</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">contract</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">contracts</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">DbC</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">utility</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">automation</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">documentation</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">safety</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">test</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">tests</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">unit-testing</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Design by Contract (DbC) library with minimal runtime.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install contracts" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:contracts"
+           data-pagefind-sort="catalog:457" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">contracts</h1>
+      <span class="version">0.2.2</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Design by Contract (DbC) library with minimal runtime.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=pure">pure</a>
+      
+        <a class="tag" href="/?tag=contract">contract</a>
+      
+        <a class="tag" href="/?tag=contracts">contracts</a>
+      
+        <a class="tag" href="/?tag=DbC">DbC</a>
+      
+        <a class="tag" href="/?tag=utility">utility</a>
+      
+        <a class="tag" href="/?tag=automation">automation</a>
+      
+        <a class="tag" href="/?tag=documentation">documentation</a>
+      
+        <a class="tag" href="/?tag=safety">safety</a>
+      
+        <a class="tag" href="/?tag=test">test</a>
+      
+        <a class="tag" href="/?tag=tests">tests</a>
+      
+        <a class="tag" href="/?tag=unit-testing">unit-testing</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Contracts</h1>
-<p><a href="https://github.com/Udiknedormin/NimContracts/actions/workflows/test.yml">  <img src="https://github.com/Udiknedormin/NimContracts/actions/workflows/test.yml/badge.svg" style="max-width: 100%;" alt="test" /></a>
-<a href="https://github.com/yglukhov/nimble-tag">  <img src="https://raw.githubusercontent.com/yglukhov/nimble-tag/master/nimble_js.png" style="max-width: 100%;" alt="nimble" /></a></p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use contracts">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install contracts">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/Udiknedormin/NimContracts">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>M. Kotwica</dd>
+          <dt>Owner</dt> <dd>Udiknedormin</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2022-09-26</dd>
+          <dt>Stars</dt> <dd>82</dd>
+          
+          <dt>Forks</dt> <dd>6</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/Udiknedormin/NimContracts/blob/HEAD/contracts.nimble">contracts.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.4.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/nimalyzer.html">nimalyzer</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/Udiknedormin/NimContracts/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/Udiknedormin/NimContracts/stargazers">82</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/Udiknedormin/NimContracts/forks">6</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/Udiknedormin/NimContracts/issues">9</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/Udiknedormin/NimContracts/pulls">1</a></dd></div>
+  </dl>
+  <p>Repository created 2016-08-19. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 14</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 14. Values below.">
+        
+          <rect x="1" y="93" width="8" height="7"><title>2016: 1</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2017: 14</title></rect>
+        
+          <rect x="21" y="57" width="8" height="43"><title>2018: 6</title></rect>
+        
+          <rect x="31" y="0" width="8" height="100"><title>2019: 14</title></rect>
+        
+          <rect x="41" y="0" width="8" height="100"><title>2020: 14</title></rect>
+        
+          <rect x="51" y="50" width="8" height="50"><title>2021: 7</title></rect>
+        
+          <rect x="61" y="14" width="8" height="86"><title>2022: 12</title></rect>
+        
+          <rect x="71" y="57" width="8" height="43"><title>2023: 6</title></rect>
+        
+          <rect x="81" y="50" width="8" height="50"><title>2024: 7</title></rect>
+        
+          <rect x="91" y="71" width="8" height="29"><title>2025: 4</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2016</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2016</dt><dd>1</dd><dt>2017</dt><dd>14</dd><dt>2018</dt><dd>6</dd><dt>2019</dt><dd>14</dd><dt>2020</dt><dd>14</dd><dt>2021</dt><dd>7</dd><dt>2022</dt><dd>12</dd><dt>2023</dt><dd>6</dd><dt>2024</dt><dd>7</dd><dt>2025</dt><dd>4</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-contracts">Contracts</h1>
+<p><a href="https://github.com/Udiknedormin/NimContracts/actions/workflows/test.yml"><img src="https://github.com/Udiknedormin/NimContracts/actions/workflows/test.yml/badge.svg" alt="test" loading="lazy" /></a>
+<a href="https://github.com/yglukhov/nimble-tag"><img src="https://raw.githubusercontent.com/yglukhov/nimble-tag/master/nimble_js.png" alt="nimble" loading="lazy" /></a></p>
 <p>This module is used to make contracts – elegant promises that
 pieces of code will fulfill certain conditions.</p>
 <p>Contracts are essentially value counterparts of type-based concepts,
@@ -134,10 +228,10 @@ work similarly to assertions, as they throw exceptions when broken,
 main reasons for using contracts include elegance of code, clarity
 of exception messages, intuitive semantics and ease of analysis,
 both for human and external tools.</p>
-<p>As usage of this module isn&apos;t typical and some extra rules are
-applied, aside from documentation for each of module&apos;s elements
+<p>As usage of this module isn't typical and some extra rules are
+applied, aside from documentation for each of module's elements
 the description of the module as a whole is included.</p>
-<h2>Where could I hear about it?</h2>
+<h2 id="readme-where-could-i-hear-about-it">Where could I hear about it?</h2>
 <p>Contracts and static analysis were briefly mentioned in
 <a href="https://nim-lang.org/blog/2020/06/08/static-analysis.html">June 8th 2020 Nim blog post</a>
 and
@@ -145,40 +239,74 @@ and
 (it actually uses similar names, <code>requires</code> vs <code>require</code>).
 <a href="https://nim-lang.org/docs/drnim.html">DrNim (by Araq)</a>
 project uses such concepts too.</p>
-<h2>Hello contracts</h2>
+<h2 id="readme-hello-contracts">Hello contracts</h2>
 <p>For most of the features of this module, <code>contractual</code> macro should
 be used. As it generates exception-raising code, some exceptions
 should be imported too. For now, importing whole module is advised
 (at least until the submodules are introduced).</p>
 <p>Example usage (hello world equivalent):</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">contracts</span></div></div><div class="line"><div class="line-content"><span class="kwd">from</span> <span class="ide">math</span> <span class="kwd">import</span> <span class="ide">sqrt</span>, <span class="ide">floor</span></div></div><div class="line"><div class="line-content">    </div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">isqrt</span>[<span class="ide">T</span>: <span class="ide">SomeInteger</span>](<span class="ide">x</span>: <span class="ide">T</span>): <span class="ide">T</span> {<span class="op">.</span><span class="ide">contractual</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">require</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">x</span> <span class="op">&gt;=</span> <span class="num">0</span></div></div><div class="line"><div class="line-content">  <span class="ide">ensure</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">result</span> <span class="op">*</span> <span class="ide">result</span> <span class="op">&lt;=</span> <span class="ide">x</span></div></div><div class="line"><div class="line-content">    (<span class="ide">result</span><span class="op">+</span><span class="num">1</span>) <span class="op">*</span> (<span class="ide">result</span><span class="op">+</span><span class="num">1</span>) <span class="op">&gt;</span> <span class="ide">x</span></div></div><div class="line"><div class="line-content">  <span class="ide">body</span>:</div></div><div class="line"><div class="line-content">    (<span class="ide">T</span>)(<span class="ide">x</span><span class="op">.</span><span class="ide">toBiggestFloat</span>()<span class="op">.</span><span class="ide">sqrt</span>()<span class="op">.</span><span class="ide">floor</span>()<span class="op">.</span><span class="ide">toBiggestInt</span>())</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">isqrt</span>(<span class="num">18</span>)  <span class="com"># prints 4</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">isqrt</span>(<span class="op">-</span><span class="num">8</span>)  <span class="com"># runtime error:</span></div></div><div class="line"><div class="line-content">                <span class="com">#   broke &apos;x &gt;= 0&apos; promised at FILE.nim(LINE,COLUMN)</span></div></div><div class="line"><div class="line-content">                <span class="com">#   [PreConditionError]</span></div></div>  </code></pre>
-<h2>Overview</h2>
+<pre><code><span class="hljs-keyword">import</span> contracts
+<span class="hljs-keyword">from</span> math <span class="hljs-keyword">import</span> sqrt, floor
+    
+<span class="hljs-keyword">proc</span> isqrt[T: <span class="hljs-type">SomeInteger</span>](x: T): T <span class="hljs-meta">{.contractual.}</span> =
+  require:
+    x &gt;= <span class="hljs-number">0</span>
+  ensure:
+    <span class="hljs-built_in">result</span> * <span class="hljs-built_in">result</span> &lt;= x
+    (<span class="hljs-built_in">result</span>+<span class="hljs-number">1</span>) * (<span class="hljs-built_in">result</span>+<span class="hljs-number">1</span>) &gt; x
+  body:
+    (T)(x.toBiggestFloat().sqrt().floor().toBiggestInt())
+
+
+echo isqrt(<span class="hljs-number">18</span>)  <span class="hljs-comment"># prints 4</span>
+
+echo isqrt(-<span class="hljs-number">8</span>)  <span class="hljs-comment"># runtime error:</span>
+                <span class="hljs-comment">#   broke 'x &gt;= 0' promised at FILE.nim(LINE,COLUMN)</span>
+                <span class="hljs-comment">#   [PreConditionError]</span></code></pre>
+<h2 id="readme-overview">Overview</h2>
 <p>It is advised to use contracts as part of a fine documentation.
 Even when disabled by a switch or pragma, they still look good
-and describe one&apos;s intentions well. Thanks to that, the code is
+and describe one's intentions well. Thanks to that, the code is
 often much easier to read even without comments. Also,  a reader
 experienced in contractual design (and prefferably Nim) can read
 them faster than natural language as they are more compact.</p>
-<p>Consider finding key&apos;s position in a sorted array:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">contractual</span>:</div></div><div class="line"><div class="line-content">   <span class="kwd">var</span> <span class="ide">a</span> <span class="op">=</span> <span class="num">0</span></div></div><div class="line"><div class="line-content">   <span class="kwd">var</span> <span class="ide">b</span> <span class="op">=</span> <span class="ide">arr</span><span class="op">.</span><span class="ide">len</span><span class="op">-</span><span class="num">1</span></div></div><div class="line"><div class="line-content">   <span class="kwd">while</span> <span class="ide">a</span> <span class="op">&lt;</span> <span class="ide">b</span>:</div></div><div class="line"><div class="line-content">     <span class="ide">invariant</span>:</div></div><div class="line"><div class="line-content">       <span class="kwd">if</span> <span class="ide">key</span> <span class="kwd">in</span> <span class="ide">arr</span>: <span class="ide">key</span> <span class="kwd">in</span> <span class="ide">arr</span>[<span class="ide">a</span><span class="op">..</span><span class="ide">b</span>]</div></div><div class="line"><div class="line-content">       <span class="ide">abs</span>(<span class="ide">a</span> <span class="op">-</span> <span class="ide">b</span>) <span class="op">&lt;</span> `<span class="ide">abs</span>(<span class="ide">a</span> <span class="op">-</span> <span class="ide">b</span>)`</div></div><div class="line"><div class="line-content">     <span class="ide">ensure</span>:</div></div><div class="line"><div class="line-content">       <span class="kwd">if</span> <span class="ide">key</span> <span class="kwd">in</span> <span class="ide">arr</span>: <span class="ide">key</span> <span class="op">==</span> <span class="ide">arr</span>[<span class="ide">a</span>]</div></div><div class="line"><div class="line-content">     <span class="ide">body</span>:</div></div><div class="line"><div class="line-content">       <span class="kwd">let</span> <span class="ide">mid</span> <span class="op">=</span> (<span class="ide">a</span> <span class="op">+</span> <span class="ide">b</span>) <span class="kwd">div</span> <span class="num">2</span></div></div><div class="line"><div class="line-content">       <span class="kwd">if</span> <span class="ide">arr</span>[<span class="ide">mid</span>] <span class="op">&lt;</span> <span class="ide">key</span>:</div></div><div class="line"><div class="line-content">         <span class="ide">a</span> <span class="op">=</span> <span class="ide">mid</span> <span class="op">+</span> <span class="num">1</span></div></div><div class="line"><div class="line-content">       <span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">         <span class="ide">b</span> <span class="op">=</span> <span class="ide">mid</span></div></div>  </code></pre>
+<p>Consider finding key's position in a sorted array:</p>
+<pre><code> contractual:
+   <span class="hljs-keyword">var</span> a = <span class="hljs-number">0</span>
+   <span class="hljs-keyword">var</span> b = arr.len-<span class="hljs-number">1</span>
+   <span class="hljs-keyword">while</span> a &lt; b:
+     invariant:
+       <span class="hljs-keyword">if</span> key <span class="hljs-keyword">in</span> arr: key <span class="hljs-keyword">in</span> arr[a..b]
+       abs(a - b) &lt; `abs(a - b)`
+     ensure:
+       <span class="hljs-keyword">if</span> key <span class="hljs-keyword">in</span> arr: key == arr[a]
+     body:
+       <span class="hljs-keyword">let</span> mid = (a + b) <span class="hljs-keyword">div</span> <span class="hljs-number">2</span>
+       <span class="hljs-keyword">if</span> arr[mid] &lt; key:
+         a = mid + <span class="hljs-number">1</span>
+       <span class="hljs-keyword">else</span>:
+         b = mid</code></pre>
 <p>The first loop invariant is rather obvious. The other one is also
-intuitive if we know this module uses &apos;`&apos; character meaning roundly
-&quot;previously&quot; (in last iteration or yield, can also be used in postconditions
+intuitive if we know this module uses '`' character meaning roundly
+"previously" (in last iteration or yield, can also be used in postconditions
 to refer to values seen by preconditions). Actually, we could
 strengthen our invariants by adding information about how fast
-the range shrinks but it&apos;s not necessary to prove the algorithm
+the range shrinks but it's not necessary to prove the algorithm
 works (although it is needed to prove how efficient it is).</p>
 <p>While contracts can be of great help, they require care, especially
 when object-oriented behaviour is expected. For present version,
 one has to follow certain rules described in
-<a href="#object-oriented-contracts">Object-Oriented Contracts</a>
+<a href="#readme-object-oriented-contracts">Object-Oriented Contracts</a>
 section (in the future they will be followed automatically).</p>
-<h2>Contractual context</h2>
-<p>As already mentioned, for most of this module&apos;s features to actually
+<h2 id="readme-contractual-context">Contractual context</h2>
+<p>As already mentioned, for most of this module's features to actually
 work, the code has to be inside of a <code>contractual</code> block. For callables,
 it can be applied as a pragma.</p>
 <p>Syntax:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">contractual</span>:</div></div><div class="line"><div class="line-content">   <span class="op">...</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"> <span class="kwd">proc</span> <span class="op">...</span> {<span class="op">.</span><span class="ide">contractual</span><span class="op">.</span>} <span class="op">=</span> <span class="op">...</span></div></div>  </code></pre>
+<pre><code> contractual:
+   ...
+
+ <span class="hljs-keyword">proc</span> ... <span class="hljs-meta">{.contractual.}</span> = ...</code></pre>
 <p>There are several Contractual Contexts (CoCo) inside of <code>contractual</code>
 block. They are bound to plain Nim code blocks, so no additional marking
 is needed. CoCo include:</p>
@@ -189,7 +317,7 @@ is needed. CoCo include:</p>
 </ul>
 <p>It is advised, although not needed, to use <code>contractual</code> block
 for whole modules and any modules that utilize them.</p>
-<h2>Context keywords</h2>
+<h2 id="readme-context-keywords">Context keywords</h2>
 <table>
 <thead>
 <tr>
@@ -201,8 +329,7 @@ for whole modules and any modules that utilize them.</p>
 <th align="center">type</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>require</td>
 <td align="center">PreCondition</td>
 <td align="center">is needed</td>
@@ -213,7 +340,7 @@ for whole modules and any modules that utilize them.</p>
 <tr>
 <td>invariant</td>
 <td align="center">Invariant</td>
-<td align="center">doesn&apos;t change</td>
+<td align="center">doesn't change</td>
 <td align="center">no</td>
 <td align="center">yes</td>
 <td align="center">yes</td>
@@ -233,14 +360,15 @@ for whole modules and any modules that utilize them.</p>
 <td align="center">yes</td>
 <td align="center">yes</td>
 <td align="center">no</td>
-</tr></tbody></table>
+</tr>
+</tbody></table>
 <p>Sections should be used in the same order as in the table above.</p>
 <p>There is also <code>promise</code> keyword (related to CustomContract) which
-describes any conditions and as the only one doesn&apos;t require being
+describes any conditions and as the only one doesn't require being
 used in <code>contractual</code>. Its usage discouraged if any other CoCo
 would do as its less descriptive and have no additional rules to it
 but for the assertion.</p>
-<h2>Other features</h2>
+<h2 id="readme-other-features">Other features</h2>
 <p>This module also includes a few non-context tools:</p>
 <ul>
 <li><code>ghost</code> makes a block of code active only when contracts are turned on</li>
@@ -249,47 +377,55 @@ but for the assertion.</p>
 (no code generated)</li>
 <li><code>promise</code> makes custom contracts</li>
 </ul>
-<h2>Documentation</h2>
+<h2 id="readme-documentation">Documentation</h2>
 <p>Contracts can be treated as a part of the signature of the routine
 or type associated with it. Due to that, this module can generate
-additional code block for the entity&apos;s documentation so that the code
+additional code block for the entity's documentation so that the code
 would blend in with the signature.</p>
 <p>Example code:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">isqrt</span>[<span class="ide">T</span>: <span class="ide">SomeInteger</span>](<span class="ide">x</span>: <span class="ide">T</span>): <span class="ide">T</span> {<span class="op">.</span><span class="ide">contractual</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">   <span class="com">## Integer square root function.</span></div></div><div class="line"><div class="line-content">   <span class="ide">require</span>:</div></div><div class="line"><div class="line-content">     <span class="ide">x</span> <span class="op">&gt;=</span> <span class="num">0</span></div></div><div class="line"><div class="line-content">   <span class="ide">ensure</span>:</div></div><div class="line"><div class="line-content">     <span class="ide">result</span> <span class="op">&gt;=</span> <span class="num">0</span></div></div><div class="line"><div class="line-content">     <span class="ide">result</span> <span class="op">*</span> <span class="ide">result</span> <span class="op">&lt;=</span> <span class="ide">x</span></div></div><div class="line"><div class="line-content">     (<span class="ide">result</span><span class="op">+</span><span class="num">1</span>) <span class="op">*</span> (<span class="ide">result</span><span class="op">+</span><span class="num">1</span>) <span class="op">&gt;</span> <span class="ide">x</span></div></div><div class="line"><div class="line-content">   <span class="ide">body</span>:</div></div><div class="line"><div class="line-content">     (<span class="ide">T</span>)(<span class="ide">x</span><span class="op">.</span><span class="ide">toBiggestFloat</span>()<span class="op">.</span><span class="ide">sqrt</span>()<span class="op">.</span><span class="ide">floor</span>()<span class="op">.</span><span class="ide">toBiggestInt</span>())</div></div>  </code></pre>
+<pre><code> <span class="hljs-keyword">proc</span> isqrt[T: <span class="hljs-type">SomeInteger</span>](x: T): T <span class="hljs-meta">{.contractual.}</span> =
+   <span class="hljs-comment">## Integer square root function.</span>
+   require:
+     x &gt;= <span class="hljs-number">0</span>
+   ensure:
+     <span class="hljs-built_in">result</span> &gt;= <span class="hljs-number">0</span>
+     <span class="hljs-built_in">result</span> * <span class="hljs-built_in">result</span> &lt;= x
+     (<span class="hljs-built_in">result</span>+<span class="hljs-number">1</span>) * (<span class="hljs-built_in">result</span>+<span class="hljs-number">1</span>) &gt; x
+   body:
+     (T)(x.toBiggestFloat().sqrt().floor().toBiggestInt())</code></pre>
 <p>Generated docs:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">isqrt</span>[<span class="ide">T</span>: <span class="ide">SomeInteger</span>](<span class="ide">x</span>: <span class="ide">T</span>): <span class="ide">T</span></div></div>  </code></pre>
+<pre><code> <span class="hljs-keyword">proc</span> isqrt[T: <span class="hljs-type">SomeInteger</span>](x: T): T</code></pre>
 <blockquote>
-<pre>  <code class="language-nim">   requires:
-     x &gt;= 0
+<pre><code>   requires:
+     x &gt;= <span class="hljs-number">0</span>
    ensures:
-     result &gt;= 0
-     result * result &lt;= x
-     (result+1) * (result+1) &gt; x
-</code></pre>
+     <span class="hljs-built_in">result</span> &gt;= <span class="hljs-number">0</span>
+     <span class="hljs-built_in">result</span> * <span class="hljs-built_in">result</span> &lt;= x
+     (<span class="hljs-built_in">result</span>+<span class="hljs-number">1</span>) * (<span class="hljs-built_in">result</span>+<span class="hljs-number">1</span>) &gt; x</code></pre>
 <p>Integer square root function.</p>
 </blockquote>
 <p>Doc comments can be added anywhere between contractual sections,
 they will be treated just like when written in one place.</p>
 <p>Contracts docs generation can be disabled using <code>noContractsDocs</code>
 compilation flag.</p>
-<h2>Diagnostics</h2>
+<h2 id="readme-diagnostics">Diagnostics</h2>
 <p>To diagnose contracts, use <code>explainContracts</code> compile flag.
 It provides diagnostic informations about contracts, according to its
 numerical value:</p>
 <ul>
-<li>0: None (default) --- doesn&apos;t show any diagnostics</li>
+<li>0: None (default) --- doesn't show any diagnostics</li>
 <li>1: Output (when flag defined but has no value) --- show final code</li>
 <li>2: Basic --- show both source and final code</li>
 <li>3: Verbose --- as Basic + show each type
-of contract detected for the entity (directly or indirectly).</li>
+  of contract detected for the entity (directly or indirectly).</li>
 </ul>
-<h2>Non-obvious goodies</h2>
+<h2 id="readme-non-obvious-goodies">Non-obvious goodies</h2>
 <p>Nim has an undocumented problem with JS <code>deepCopy</code> implementation lacking.
 Contracts uses its own implementation of <code>deepCopy</code> for JS backend, thus
-solving the problem. Thanks to that, &quot;previous values&quot; can be used on JS
+solving the problem. Thanks to that, "previous values" can be used on JS
 backend just like on C or C++ ones.</p>
-<h2>Future</h2>
-<h3>Exception awareness</h3>
+<h2 id="readme-future">Future</h2>
+<h3 id="readme-exception-awareness">Exception awareness</h3>
 <p>As for now, contracts cannot refer to exceptions, although it is planned
 for future versions to enable such a feature. In core Nim, it is possible
 to inform about what types of exceptions can be throw in the callable.
@@ -297,8 +433,8 @@ However, there is no possibility to express what conditions should be
 met for these exceptions to be thrown. Additionally, it should be possible
 to specify what conditions will be true if an exception raises (notice they
 are not necessarily the same conditions).</p>
-<h3>Object-Oriented Contracts</h3>
-<p>New context <code>type</code> is planned for future versions. With it&apos;s introduction
+<h3 id="readme-object-oriented-contracts">Object-Oriented Contracts</h3>
+<p>New context <code>type</code> is planned for future versions. With it's introduction
 both <code>proc</code> and <code>loop</code> contexts will be changed to force object-oriented
 rules. For now, user should follow them manually.</p>
 <table>
@@ -309,8 +445,7 @@ rules. For now, user should follow them manually.</p>
 <th align="center">inheritance</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>type invariant</td>
 <td align="center">added</td>
 <td align="center">?</td>
@@ -329,9 +464,10 @@ rules. For now, user should follow them manually.</p>
 <td>post-condition</td>
 <td align="center">added</td>
 <td align="center">added</td>
-</tr></tbody></table>
-<h2>Comparison to other libraries</h2>
-<h3>Nim built-in pragmas</h3>
+</tr>
+</tbody></table>
+<h2 id="readme-comparison-to-other-libraries">Comparison to other libraries</h2>
+<h3 id="readme-nim-built-in-pragmas">Nim built-in pragmas</h3>
 <p>Nim itself defines some contract pragmas, including <code>requires</code>, <code>ensures</code>,
 <code>assume</code>, <code>assert</code>, <code>invariant</code>. Note how many of them are very similar to
 those used by Contracts. However, these do not generate any runtime checks
@@ -339,13 +475,12 @@ and are there only to be inspected by external tools. In comparison,
 Contracts actually generates runtime checks with meaningful errors.</p>
 <p>If some tooling starts actually using these pragmas, Contracts might get an
 option to inject these pragmas too, so that external tooling can use them.</p>
-<h3>Contra</h3>
+<h3 id="readme-contra">Contra</h3>
 <p>Contra is overall a much more minimalistic project when it comes to
 contracts, both feature-wise and user-experience-wise. Listing the
 differences briefly:</p>
 <ul>
-<li>foolproofness
-<ul>
+<li>foolproofness<ul>
 <li>Contra asks the user to use particular code order (preconditions, then
 postconditions, then main code). Contracts actually enforces these
 rules.</li>
@@ -354,26 +489,23 @@ if the user uses features that cannot be supported on the given target,
 and when it does, it generates a meaningful error message.</li>
 </ul>
 </li>
-<li>types of contracts
-<ul>
+<li>types of contracts<ul>
 <li>Contra only provides preconditions and postconditions for procs
 and iterators. Contracts also have loop and iterator invariants (and
 some plans for object and methods inheritance support).</li>
-<li>Contra doesn&apos;t provide the &quot;old/previous value&quot; feature. Contracts does.</li>
+<li>Contra doesn't provide the "old/previous value" feature. Contracts does.</li>
 <li>Contra can only handle unconditional contracts, i.e. returning bools.
 Contracts can also handle conditional contracts (functionally equivalent
 to <code>if contract_cond: cond else: true</code>, but semantically different).</li>
 </ul>
 </li>
-<li>documentation
-<ul>
+<li>documentation<ul>
 <li>Contra can only generate documentation for preconditions (and only
 in some cases). Contracts generate documentation for all signature-like
 contracts (preconditions, postconditions, invariants) by default.</li>
 </ul>
 </li>
-<li>errors
-<ul>
+<li>errors<ul>
 <li>Contra uses <code>AssertionError</code>. Contracts uses a separate error type
 hierarchy with separate types for e.g. preconditions and postconditions.
 That way, the user can treat caller errors (i.e. breaking preconditions)
@@ -381,47 +513,43 @@ differently from the provider errors (i.e. breaking postconditions).</li>
 <li>Contra only shows the number of contract that has been broken and only
 stringifies the condition for preconditions. Contracts stringifies all
 the contracts in its error messages.</li>
-<li>Contra only shows the location of the contract&apos;s code when abused.
+<li>Contra only shows the location of the contract's code when abused.
 Contracts provides it for all contracts by default.</li>
 </ul>
 </li>
-<li>additional contract-related features
-<ul>
-<li>Contra doesn&apos;t have &quot;ghost code&quot; feature (i.e. code that is only
+<li>additional contract-related features<ul>
+<li>Contra doesn't have "ghost code" feature (i.e. code that is only
 generated if runtime contracts checks are enabled), although the user
 can replicate it with a <code>when defined(contracts):</code> statement. Contracts
 does and actually implements <code>ghost</code> in a similar way.</li>
-<li>Contra doesn&apos;t define any contract-related helper functions, such as
+<li>Contra doesn't define any contract-related helper functions, such as
 <code>forall</code> and <code>forsome</code> (although <code>sequtils.allIt</code> and <code>sequtils.anyIt</code>
 can be used). Contracts does.</li>
 </ul>
 </li>
-<li>other features
-<ul>
+<li>other features<ul>
 <li>Contra defines some debug printing optimizations with term rewriting.
-Contracts does not, it&apos;s a library purely for design-by-contract.</li>
+Contracts does not, it's a library purely for design-by-contract.</li>
 <li>Contra defines some assert-and-print-generated-code funcionality.
-Contracts does not, it&apos;s a high-level library.</li>
+Contracts does not, it's a high-level library.</li>
 <li>Contra defines some immutability-related tools.
-Contracts does not, it&apos;s programming style-agnostic.</li>
+Contracts does not, it's programming style-agnostic.</li>
 </ul>
 </li>
-<li>support
-<ul>
+<li>support<ul>
 <li>Both Contra and Contracts fully suppor compile-time execution
 (<code>{.compiletime.}</code> and <code>static</code>)</li>
 <li>Contra seems to have problems for JavaScript target on Nim &gt;1.0.
 Contracts supports all of it features on JavaScript target.</li>
 <li>Contra seems to have problems for NimScript target on Nim &gt; 1.0.
 Contracts supports its basic features on NimScript target
-(&quot;old/previous values&quot; feature cannot be used though).</li>
+("old/previous values" feature cannot be used though).</li>
 </ul>
 </li>
 </ul>
-<h4>FAQ</h4>
+<h4 id="readme-faq">FAQ</h4>
 <ul>
-<li>
-<p>What about <code>assume</code> blocks?</p>
+<li><p>What about <code>assume</code> blocks?</p>
 <ul>
 <li>Contra: Assume blocks produce no code at all and are only meant for
 human reading only, you can do that using discard or similar contruct
@@ -429,34 +557,31 @@ on Nim. KISS.</li>
 <li>Contracts: False. <code>assume</code> blocks are for both humans and static analysis
 tools. They are also checked semantically and type-wise, unlike comments
 or strings, but generate no code whatsoever, unlike actual code put in
-discard (which can but doesn&apos;t have to be optimised away). What&apos;s more,
+discard (which can but doesn't have to be optimised away). What's more,
 no static analysis tool can just guess than some string or discard is
-assumed to represent an assumption. Unless it&apos;s marked by a variable&apos;s
-name or a comment, human readers can&apos;t always do that either.</li>
+assumed to represent an assumption. Unless it's marked by a variable's
+name or a comment, human readers can't always do that either.</li>
 </ul>
 </li>
-<li>
-<p>What about <code>body</code> blocks?</p>
+<li><p>What about <code>body</code> blocks?</p>
 <ul>
 <li>Contra: does NOT uses nor needs body blocks.</li>
-<li>Contracts: does not in fact &quot;need&quot; them. They are used mostly for
+<li>Contracts: does not in fact "need" them. They are used mostly for
 aesthetic reasons and user experience of users coming from languages that
 use them, like Ada or Cobra. It may even get optional in future releases.</li>
 </ul>
 </li>
-<li>
-<p>What about <code>invariant</code> blocks?</p>
+<li><p>What about <code>invariant</code> blocks?</p>
 <ul>
 <li>Contra: You can pass Invariants on the <code>postconditions</code> block.</li>
 <li>Contracts: False. Invariants only make sense for loops and iterators (for
-procs they&apos;re essentially just copying the same condition as both
+procs they're essentially just copying the same condition as both
 precondition and postcondition). Both libraries implement postconditions
 with a <code>defer</code> statement, which means it only runs after the return, not
 after each <code>yield</code>, like an <code>invariant</code> is supposed to.</li>
 </ul>
 </li>
-<li>
-<p>What about <code>forall</code> and <code>forsome</code> blocks?</p>
+<li><p>What about <code>forall</code> and <code>forsome</code> blocks?</p>
 <ul>
 <li>Contra: Use <code>sequtils.filterIt</code>, <code>sequtils.mapIt</code>, <code>sequtils.keepItIf</code>,
 <code>sequtils.allIt</code>, <code>sequtils.anyIt</code>, etc.</li>
@@ -464,13 +589,12 @@ after each <code>yield</code>, like an <code>invariant</code> is supposed to.</l
 close to <code>sequtils.allIt</code> and <code>sequtils.anyIt</code> (even their documentation
 say so). They were created first and foremost to improve readability,
 because Contracts assumes the more readable and self-explanatory
-the better, especially considering it&apos;s part of the docs. It also
+the better, especially considering it's part of the docs. It also
 improves user experience for users coming from language which have such
 features, e.g. Ada and Cobra.</li>
 </ul>
 </li>
-<li>
-<p>What about <code>ghost</code> block?</p>
+<li><p>What about <code>ghost</code> block?</p>
 <ul>
 <li>Contra: Use <code>when defined(release):</code> or <code>when defined(contracts):</code></li>
 <li>Contracts: True. <code>ghost</code> is actually implemented as <code>when ghostly():</code>.
@@ -479,16 +603,14 @@ and to improve user experience for users coming from Ada, which supports
 <code>ghost</code>.</li>
 </ul>
 </li>
-<li>
-<p>Whats the performance and speed cost of using Contra and Contracts?</p>
+<li><p>Whats the performance and speed cost of using Contra and Contracts?</p>
 <ul>
 <li>Contra: Zero cost at runtime, since it produces no code at all when build
 for Release.</li>
 <li>Contracts: True for both, the approach is very similar.</li>
 </ul>
 </li>
-<li>
-<p>How to use Contra and Contracts at Compile Time?</p>
+<li><p>How to use Contra and Contracts at Compile Time?</p>
 <ul>
 <li>Contra: Add <code>{.compiletime.}</code> or <code>static:</code>.</li>
 <li>Contracts: True for both. Note that <code>{.compiletime.}</code> procs cannot be
@@ -498,81 +620,20 @@ a not-so-obvious error <code>request to generate code for .compileTime proc</cod
 </ul>
 </li>
 </ul>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/Udiknedormin/NimContracts">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

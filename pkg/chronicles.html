@@ -1,100 +1,279 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>chronicles · Nim Package Directory</title>
+  <meta name="description" content="A crafty implementation of structured logging for Nim">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/chronicles.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="chronicles · Nim Package Directory">
+  <meta property="og:description" content="A crafty implementation of structured logging for Nim">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/chronicles.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/chronicles.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="chronicles · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="chronicles · Nim Package Directory">
+  <meta name="twitter:description" content="A crafty implementation of structured logging for Nim">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/chronicles.jpg">
+  <meta name="twitter:image:alt" content="chronicles · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">chronicles</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">logging</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">json</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">A crafty implementation of structured logging for Nim</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install chronicles" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:chronicles"
+           data-pagefind-sort="catalog:374" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">chronicles</h1>
+      <span class="version">0.12.4</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>A crafty implementation of structured logging for Nim</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=logging">logging</a>
+      
+        <a class="tag" href="/?tag=json">json</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>nim-chronicles</h1>
-<p><a href="https://opensource.org/licenses/Apache-2.0">  <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" style="max-width: 100%;" alt="License: Apache" /></a>
-<a href="https://opensource.org/licenses/MIT">  <img src="https://img.shields.io/badge/License-MIT-yellow.svg" style="max-width: 100%;" alt="License: MIT" /></a>
-<a href="https://github.com/status-im/nim-chronicles/actions/workflows/ci.yml">  <img src="https://github.com/status-im/nim-chronicles/actions/workflows/ci.yml/badge.svg" style="max-width: 100%;" alt="GH Action" /></a></p>
-<pre>  <code>nimble install chronicles
-</code></pre>
-<h2>Introduction</h2>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use chronicles">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install chronicles">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/status-im/nim-chronicles">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Status Research &amp; Development GmbH</dd>
+          <dt>Owner</dt> <dd>status-im</dd>
+          <dt>License</dt> <dd>Apache License 2.0</dd>
+          <dt>Last commit</dt> <dd>2026-10-19</dd>
+          <dt>Stars</dt> <dd>179</dd>
+          
+          <dt>Forks</dt> <dd>24</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/status-im/nim-chronicles/releases/tag/v0.12.4">v0.12.4</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/status-im/nim-chronicles/blob/HEAD/chronicles.nimble">chronicles.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (6)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.16</a></li>
+            
+              <li><a href="/pkg/faststreams.html">faststreams &gt;= 0.3.0</a></li>
+            
+              <li><a href="/pkg/serialization.html">serialization &gt;= 0.5.0</a></li>
+            
+              <li><a href="/pkg/stew.html">stew &gt;= 0.6.4</a></li>
+            
+              <li><a href="/pkg/json_serialization.html">json_serialization &gt;= 0.4.0</a></li>
+            
+              <li><a href="/pkg/testutils.html">testutils &gt;= 0.8.4</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (14)</summary>
+          <ul><li><a href="/pkg/nexus.html">nexus</a></li><li><a href="/pkg/ethers.html">ethers</a></li><li><a href="/pkg/libp2pdht.html">libp2pdht</a></li><li><a href="/pkg/c4.html">c4</a></li><li><a href="/pkg/mike.html">mike</a></li><li><a href="/pkg/threadButler.html">threadButler</a></li><li><a href="/pkg/quic.html">quic</a></li><li><a href="/pkg/lsquic.html">lsquic</a></li><li><a href="/pkg/nimctx.html">nimctx</a></li><li><a href="/pkg/chronos_smtp.html">chronos_smtp</a></li><li><a href="/pkg/figdraw.html">figdraw</a></li><li><a href="/pkg/brokers.html">brokers</a></li><li><a href="/pkg/ffi.html">ffi</a></li><li><a href="/pkg/merenda.html">merenda</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>5</span></a>
+        
+        <a href="https://github.com/status-im/nim-chronicles/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/status-im/nim-chronicles/stargazers">179</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/status-im/nim-chronicles/forks">24</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/status-im/nim-chronicles/issues">16</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/status-im/nim-chronicles/pulls">3</a></dd></div>
+  </dl>
+  <p>Repository created 2018-04-24. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 40</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 80 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 40. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2018: 40</title></rect>
+        
+          <rect x="11" y="40" width="8" height="60"><title>2019: 24</title></rect>
+        
+          <rect x="21" y="32" width="8" height="68"><title>2020: 27</title></rect>
+        
+          <rect x="31" y="52" width="8" height="48"><title>2021: 19</title></rect>
+        
+          <rect x="41" y="22" width="8" height="78"><title>2022: 31</title></rect>
+        
+          <rect x="51" y="57" width="8" height="43"><title>2023: 17</title></rect>
+        
+          <rect x="61" y="42" width="8" height="58"><title>2024: 23</title></rect>
+        
+          <rect x="71" y="85" width="8" height="15"><title>2025: 6</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2018</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2018</dt><dd>40</dd><dt>2019</dt><dd>24</dd><dt>2020</dt><dd>27</dd><dt>2021</dt><dd>19</dd><dt>2022</dt><dd>31</dd><dt>2023</dt><dd>17</dd><dt>2024</dt><dd>23</dd><dt>2025</dt><dd>6</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/status-im/nim-chronicles/releases/tag/v0.12.4">v0.12.4</a><time datetime="2026-08-25">2026-08-25</time></td>
+          <td>2026-08-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/status-im/nim-chronicles/releases/tag/v0.12.0">v0.12.0</a><time datetime="2025-07-24">2025-07-24</time></td>
+          <td>2025-07-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/status-im/nim-chronicles/releases/tag/v0.11.0">v0.11.0</a><time datetime="2025-05-28">2025-05-28</time></td>
+          <td>2025-05-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/status-im/nim-chronicles/releases/tag/v0.4.2">v0.4.2</a><time datetime="2019-02-13">2019-02-13</time></td>
+          <td>2019-02-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/status-im/nim-chronicles/releases/tag/v0.3.1">v0.3.1</a><time datetime="2018-10-20">2018-10-20</time></td>
+          <td>2018-10-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/status-im/nim-chronicles/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-nim-chronicles">nim-chronicles</h1>
+<p><a href="https://opensource.org/licenses/Apache-2.0"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License: Apache" loading="lazy" /></a>
+<a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT" loading="lazy" /></a>
+<a href="https://github.com/status-im/nim-chronicles/actions/workflows/ci.yml"><img src="https://github.com/status-im/nim-chronicles/actions/workflows/ci.yml/badge.svg" alt="GH Action" loading="lazy" /></a></p>
+<pre><code>nimble install chronicles</code></pre>
+<h2 id="readme-introduction">Introduction</h2>
 <p>Chronicles is a library for structured logging. It adheres to the philosophy
-that log files shouldn&apos;t be based on formatted text strings, but rather on
+that log files shouldn't be based on formatted text strings, but rather on
 well-defined event records with arbitrary properties that are easy to read
-for both humans and machines. Let&apos;s illustrate this with an example:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">net</span>, <span class="ide">chronicles</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">socket</span><span class="op">.</span><span class="ide">accept</span>(<span class="op">...</span>)</div></div><div class="line"><div class="line-content"><span class="op">...</span></div></div><div class="line"><div class="line-content"><span class="ide">debug</span> <span class="str">&quot;Client PSK&quot;</span>, <span class="ide">psk</span> <span class="op">=</span> <span class="ide">client</span><span class="op">.</span><span class="ide">getPskIdentity</span></div></div><div class="line"><div class="line-content"><span class="ide">info</span> <span class="str">&quot;New incoming connection&quot;</span>, <span class="ide">remoteAddr</span> <span class="op">=</span> <span class="ide">ip</span>, <span class="ide">remotePort</span> <span class="op">=</span> <span class="ide">port</span></div></div>  </code></pre>
+for both humans and machines. Let's illustrate this with an example:</p>
+<pre><code><span class="hljs-keyword">import</span> chronicles, chronos/apps/http/httpclient
+
+<span class="hljs-keyword">proc</span> retrievePage*(uri: <span class="hljs-type">string</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">seq</span>[byte]] <span class="hljs-meta">{.async.}</span> =
+  debug <span class="hljs-string">"Fetching page"</span>, uri
+  <span class="hljs-keyword">let</span> httpSession = <span class="hljs-type">HttpSessionRef</span>.new()
+  <span class="hljs-keyword">try</span>:
+    <span class="hljs-keyword">let</span> resp = await httpSession.fetch(parseUri(uri))
+    resp.data
+  <span class="hljs-keyword">finally</span>: <span class="hljs-comment"># Close the session</span>
+    await noCancel(httpSession.closeWait())
+
+<span class="hljs-keyword">let</span> page = waitFor retrievePage(<span class="hljs-string">"https://raw.githubusercontent.com/status-im/nim-chronos/master/README.md"</span>)
+info <span class="hljs-string">"Retrieved page"</span>, bytes = page.len</code></pre>
 <p>Here, <code>debug</code> and <code>info</code> are logging statements, corresponding to different
 severity levels. You can think of their first argument as the name of a
 particular event that happened during the execution of the program, while
@@ -102,28 +281,23 @@ the rest of the arguments are the properties of this event.</p>
 <p>From these logging statements, Chronicles can be configured to produce log
 output in various structured formats. The default format is called <code>textlines</code>
 and it looks like this:</p>
-<p>  <img src="media/textlines.svg" style="max-width: 100%;" alt="textblocks format example" /></p>
+<p><img src="https://raw.githubusercontent.com/status-im/nim-chronicles/HEAD/media/textlines.png" alt="textblocks format example" loading="lazy" /></p>
 <p>This format is compatible with tooling written for
-<a href="https://brandur.org/logfmt">heroku/logfmt</a>.</p>
+<a href="https://brandur.org/logfmt#human">heroku/logfmt</a>.</p>
 <p>Alternatively, you can use a multi-line format called <code>textblocks</code>:</p>
-<p>  <img src="media/textblocks.svg" style="max-width: 100%;" alt="textblocks format example" /></p>
+<p><img src="https://raw.githubusercontent.com/status-im/nim-chronicles/HEAD/media/textblocks.png" alt="textblocks format example" loading="lazy" /></p>
 <p>While these human-readable formats provide a more traditional and familiar
 experience of using a logging library, the true power of Chronicles is
 unlocked only after switching to the <code>JSON</code> format. Then, the same log output
 will look like this:</p>
-<p>  <img src="media/json.svg" style="max-width: 100%;" alt="json format example" /></p>
-<p>At first, switching to JSON may look like a daunting proposition, but
-Chronicles provides a customized log tailing program called <code>chronicles-tail</code>
-which is able to transform the JSON stream back into the familiar human-readable
-form, while also providing additional advanced features such as on on-the-fly
-filtering, sound alerts and more.</p>
+<p><img src="https://raw.githubusercontent.com/status-im/nim-chronicles/HEAD/media/json.png" alt="json format example" loading="lazy" /></p>
 <p>The main advantage of using JSON logging is that this facilitates the storage
 of the log records in specialized databases which are usually able to provide
 search and filtering capabilities and allow you to compute various aggregated
 metrics and time-series data from the accumulated logs.</p>
 <p>Typical log storage choices for the above are open-source search engines such
 as <a href="https://www.elastic.co/">ElasticSearch</a> or specialized providers such as <a href="https://www.loggly.com/">Loggly</a>.</p>
-<h2>Logging Scopes</h2>
+<h2 id="readme-logging-scopes">Logging Scopes</h2>
 <p>In the introduction, we saw <code>debug</code> and <code>info</code> as examples for logging
 statements. Other similar statements include <code>trace</code>, <code>notice</code>, <code>warn</code>, <code>error</code>
 and <code>fatal</code>. All of these statements accept arbitrary key-value pairs.
@@ -133,35 +307,64 @@ a local variable named <code>foo</code> will be translated to the pair <code>foo
 <p>A common practice enforced in other logging libraries is to associate
 the logging records with the name of the component that produced them
 or with a particular run-time property such as <code>RequestID</code>. Chronicles
-provides two general-purpose facilities for assigning such properties
+provides several general-purpose facilities for assigning such properties
 in an automated way:</p>
-<h3>  <code>logScope</code></h3>
+<h3 id="readme-logscope"><code>logScope</code></h3>
 <p><code>logScope</code> can be used to introduce additional properties that will be
 automatically attached to all logging statements in the current lexical
 scope:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">logScope</span>:</div></div><div class="line"><div class="line-content">  <span class="com"># Lexical properties are typically assigned to a constant:</span></div></div><div class="line"><div class="line-content">  <span class="ide">topics</span> <span class="op">=</span> <span class="str">&quot;rendering opengl&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># But you can also assign an expression that will be</span></div></div><div class="line"><div class="line-content">  <span class="com"># evaluated on every log statement:</span></div></div><div class="line"><div class="line-content">  <span class="ide">memoryUsage</span> <span class="op">=</span> <span class="ide">currentMemUsage</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">renderFrame</span>(<span class="op">...</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">inc</span> <span class="ide">frameCounter</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">logScope</span>:</div></div><div class="line"><div class="line-content">    <span class="com"># You can add additional properties in any scope. Only logging</span></div></div><div class="line"><div class="line-content">    <span class="com"># statements that are in the same lexical scope will be affected:</span></div></div><div class="line"><div class="line-content">    <span class="ide">frame</span> <span class="op">=</span> <span class="ide">frameCounter</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">t</span> <span class="op">=</span> <span class="ide">startTimer</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">debug</span> <span class="str">&quot;Frame started&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="op">...</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">glFinish</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">debug</span> <span class="str">&quot;Frame finished&quot;</span>, <span class="ide">totalPrimitives</span>, <span class="ide">frameTime</span> <span class="op">=</span> <span class="ide">t</span><span class="op">.</span><span class="ide">elapsed</span></div></div>  </code></pre>
+<pre><code>logScope:
+  <span class="hljs-comment"># Lexical properties are typically assigned to a constant:</span>
+  topics = <span class="hljs-string">"rendering opengl"</span>
+
+  <span class="hljs-comment"># But you can also assign an expression that will be</span>
+  <span class="hljs-comment"># evaluated on every log statement:</span>
+  memoryUsage = currentMemUsage()
+
+<span class="hljs-keyword">proc</span> renderFrame(...) =
+  inc frameCounter
+
+  logScope:
+    <span class="hljs-comment"># You can add additional properties in any scope. Only logging</span>
+    <span class="hljs-comment"># statements that are in the same lexical scope will be affected:</span>
+    frame = frameCounter
+
+  <span class="hljs-keyword">var</span> t = startTimer()
+  debug <span class="hljs-string">"Frame started"</span>
+
+  ...
+
+  glFinish()
+  debug <span class="hljs-string">"Frame finished"</span>, totalPrimitives, frameTime = t.elapsed</code></pre>
 <p>A <code>logScope</code> is usually put near the top of a Nim module and used to
 specify statically assigned properties such as message origin, component
 name, etc. The special <code>topics</code> property demonstrated here is important
 for the log filtering mechanism, which will be explained in more details
 later. If present, this property will always appear first in the formatted
 log output.</p>
-<h3>  <code>publicLogScope</code></h3>
+<h3 id="readme-publiclogscope"><code>publicLogScope</code></h3>
 <p>While a <code>logScope</code> affects only the current module, a <code>publicLogScope</code>
 allows you to specify a set of custom properties that may affect your
 entire program. For example, if you have an application running in a
 server cluster, you may want to assign a property such as <code>serverId</code>
 to every record. To achieve this, create a proxy logging module
 importing <code>chronicles</code> and setting up a <code>publicLogScope</code>:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com"># logging.nim</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">chronicles</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">getServerId</span><span class="op">*</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">publicLogScope</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">serverId</span> <span class="op">=</span> <span class="ide">getServerId</span>()</div></div>  </code></pre>
+<pre><code><span class="hljs-comment"># logging.nim</span>
+
+<span class="hljs-keyword">import</span> chronicles
+
+<span class="hljs-keyword">proc</span> getServerId*()
+
+publicLogScope:
+  serverId = getServerId()</code></pre>
 <p>Every other module importing the proxy module will be able to use the
 entire Chronicles API and will be affected by the public scope.
 In fact, you should not import <code>chronicles</code> from such modules, because
 this will lead to ambiguous symbols such as <code>activeChroniclesScope</code> and
 <code>activeChroniclesStream</code>.</p>
-<p>Using Nim&apos;s <code>--import:</code> option may be a good way to enforce the use of
+<p>Using Nim's <code>--import:</code> option may be a good way to enforce the use of
 the proxy module in your entire program.</p>
-<h3>  <code>dynamicLogScope</code></h3>
+<h3 id="readme-dynamiclogscope"><code>dynamicLogScope</code></h3>
 <p>A <code>dynamicLogScope</code> is a construct accepting a block of code that can be
 used to attach properties to all logging statements that will be executed
 anywhere within the tree of calls originating from the said block. The key
@@ -170,75 +373,84 @@ logging statements from other modules, which are not within the lexical
 scope of the <code>dynamicLogScope</code> statement.</p>
 <p>If you still find the distinction between lexical and dynamic scopes confusing,
 reading the following explanation may help you:</p>
-<p>http://wiki.c2.com/?DynamicScoping</p>
+<p><a href="http://wiki.c2.com/?DynamicScoping">http://wiki.c2.com/?DynamicScoping</a></p>
 <p>A dynamic scope is usually used to track the reason why a particular
 library function is being called (e.g. you are opening a file as a result
 of a particular network request):</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">onNewRequest</span>(<span class="ide">req</span>: <span class="ide">Request</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">inc</span> <span class="ide">reqID</span></div></div><div class="line"><div class="line-content">  <span class="ide">info</span> <span class="str">&quot;request received&quot;</span>, <span class="ide">reqID</span>, <span class="ide">origin</span> <span class="op">=</span> <span class="ide">req</span><span class="op">.</span><span class="ide">remoteAddress</span></div></div><div class="line"><div class="line-content">  <span class="ide">dynamicLogScope</span>(<span class="ide">reqID</span>):</div></div><div class="line"><div class="line-content">    <span class="com"># All logging statements triggered before the current block returns</span></div></div><div class="line"><div class="line-content">    <span class="com"># will feature the reqID property. This includes logging statements</span></div></div><div class="line"><div class="line-content">    <span class="com"># from other modules.</span></div></div><div class="line"><div class="line-content">    <span class="ide">handleRequest</span>(<span class="ide">req</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> onNewRequest(req: <span class="hljs-type">Request</span>) =
+  inc reqID
+  info <span class="hljs-string">"request received"</span>, reqID, origin = req.remoteAddress
+  dynamicLogScope(reqID):
+    <span class="hljs-comment"># All logging statements triggered before the current block returns</span>
+    <span class="hljs-comment"># will feature the reqID property. This includes logging statements</span>
+    <span class="hljs-comment"># from other modules.</span>
+    handleRequest(req)</code></pre>
 <p>Just like regular log statements, <code>dynamicLogScope</code> accepts a list of arbitrary
 key-value pairs. The use of <code>reqID</code> in the example above is a convenient short
 form for specifying the pair <code>reqID = reqID</code>.</p>
 <p>While the properties associated with lexical scopes are lazily evaluated as
 previously demonstrated, all expressions at the beginning of a dynamic scope
 will be eagerly evaluated before the block is entered.</p>
-<h2>Compile-Time Configuration</h2>
-<p>Almost everything about Chronicles in configured at compile-time, through the
-mechanism of Nim&apos;s <code>-d:</code> flags. For example, you can completely remove all of
+<h2 id="readme-compile-time-configuration">Compile-Time Configuration</h2>
+<p>Almost everything about Chronicles can be configured at compile-time, through the
+mechanism of Nim's <code>-d:</code> flags. For example, you can completely remove all of
 the code related to logging by simply setting <code>chronicles_enabled</code> to <code>off</code>:</p>
-<pre>  <code>nim c -d:chronicles_enabled=off myprogram.nim
-</code></pre>
-<p>Chronicles comes with a very reasonable default configuration, but let&apos;s look
+<pre><code>nim c <span class="hljs-attr">-d</span>:chronicles_enabled=off myprogram.nim</code></pre>
+<p>The compile-time configuration also determines what options are available at
+runtime. When <a href="#readme-chronicles_runtime_filtering">runtime filtering</a> is enabled, the
+same effect can be achieved at runtime with:</p>
+<pre><code>setLogEnabled(<span class="hljs-literal">false</span>)</code></pre>
+<p>Chronicles comes with a very reasonable default configuration, but let's look
 at some of the other supported options:</p>
-<h3>chronicles_sinks</h3>
+<h3 id="readme-chronicles_sinks">chronicles_sinks</h3>
 <p>Chronicles supports producing log records in multiple formats and writing
-those to various destinations such as the std streams, the system&apos;s syslog
+those to various destinations such as the std streams, the system's syslog
 daemon, or to one or more log files.</p>
 <p>The combination of a log format and one or more associated log destinations
-is called a &apos;sink&apos;. You can use the <code>chronicles_sinks</code> option to provide the
+is called a 'sink'. You can use the <code>chronicles_sinks</code> option to provide the
 list of sinks that will be used in your program.</p>
 <p>The sinks are specified as a comma-separated list of valid Nim expressions
 that will be better illustrated by the following examples:</p>
 <ul>
-<li>
-<p>  <code>json</code></p>
+<li><p><code>json</code></p>
 <p>Write JSON-records to stdout</p>
 </li>
-<li>
-<p>  <code>json[file]</code></p>
+<li><p><code>json[file]</code></p>
 <p>Write JSON-records to a file in the current directory named after the
 application itself.</p>
 </li>
-<li>
-<p>  <code>textblocks[stdout,file(/var/log/myapp.log)]</code></p>
-<p>Use the &apos;textblocks&apos; format and send the output both to stdout and
-to a file with an absolute path /var/log/myapp.log</p>
+<li><p><code>textblocks[stdout,file(/var/log/myapp.log)]</code></p>
+<p>Use the 'textblocks' format and send the output both to stdout and
+to a file with an absolute path /var/log/myapp.log. If stdout is a terminal,
+colors will be used both for stdout and the file!</p>
 </li>
-<li>
-<p>  <code>textlines[notimestamps,file(myapp.txt),syslog]</code></p>
-<p>Use the &apos;textlines&apos; format, but don&apos;t include timestamps and write
-both to a file named &apos;myapp.txt&apos; with a relative path to the current
+<li><p><code>textblocks[stdout],textblocks[nocolors,file(/var/log/myapp.log)]</code></p>
+<p>Same as above, but always write the file without colors.</p>
+</li>
+<li><p><code>textlines[notimestamps,file(myapp.txt),syslog]</code></p>
+<p>Use the 'textlines' format, but don't include timestamps and write
+both to a file named 'myapp.txt' with a relative path to the current
 working directory and also to syslog.</p>
 </li>
-<li>
-<p>  <code>textlines[nocolors],json[file(logs/myapp.json,truncate)]</code></p>
-<p>Send the output both in the &apos;textlines&apos; format to stdout (but without
+<li><p><code>textlines[nocolors],json[file(logs/myapp.json,truncate)]</code></p>
+<p>Send the output both in the 'textlines' format to stdout (but without
 using colors) and to a JSON file named myapp.json in the relative
-directory &apos;logs&apos;. The  myapp.json file will be truncated on each
+directory 'logs'. The <code>myapp.json</code> file will be truncated on each
 program execution.</p>
 </li>
 </ul>
 <p>The built-in formats include <code>json</code>, <code>textlines</code> and <code>textblocks</code>, which
 support options for specifying the use of colors and timestamps (for more
 info see <code>chronicles_colors</code> and <code>chronicles_timestamps</code>).</p>
-<p>The possible log destinations are <code>stdout</code>, <code>stderr</code>, <code>file</code>, <code>syslog</code>
-and <code>dynamic</code>.</p>
+<p>The possible log destinations are <code>stdout</code>, <code>stderr</code>, <code>file</code>, <code>syslog</code>, <code>logcat</code> and <code>dynamic</code>.</p>
 <p>Please note that Chronicles also allows you to implement custom logging
-formats through the use of the <code>customLogStream</code> facility.</p>
-<h3>chronicles_default_output_device</h3>
-<p>When a sink doesn&apos;t explicitly specify a particular log destination,
-Chronicles will log to &quot;stdout&quot; by default. Use this define to specify
-a different default choice.</p>
-<h3>chronicles_streams</h3>
+formats through the use of the <code>customLogStream</code> facility, or by passing in
+a module name that implements <code>LogRecord</code>, as is done in the <code>tests/xml_records</code> -
+see below.</p>
+<h3 id="readme-chronicles_default_output_device">chronicles_default_output_device</h3>
+<p>When a sink doesn't explicitly specify a particular log destination,
+Chronicles will log to "stdout" by default on all platforms except Android. Use this define to specify a different default choice.</p>
+<h3 id="readme-chronicles_streams">chronicles_streams</h3>
 <p>While having multiple log sinks enables you to record the same stream of
 events in multiple formats and destinations, <code>chronicles_streams</code> allows
 you to define additional independent streams of events identified by their
@@ -247,17 +459,18 @@ log stream, which in turn has an associated list of sinks.</p>
 <p>The syntax for defining streams closely resembles the syntax for defining
 sinks:</p>
 <ul>
-<li>  <code>textlog[textlines],transactions[json[file(transactions.json)]]</code></li>
+<li><code>textlog[textlines],transactions[json[file(transactions.json)]]</code></li>
 </ul>
 <p>This will create two streams, called <code>textlog</code> and <code>transactions</code>.
 The former will be considered the default stream associated with unqualified
 logging statements, but each of the streams will exist as a separate symbol
 in the code, supporting the full set of logging operations:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">textlog</span><span class="op">.</span><span class="ide">debug</span> <span class="str">&quot;about to create a transaction&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">transactions</span><span class="op">.</span><span class="ide">info</span> <span class="str">&quot;transaction created&quot;</span>, <span class="ide">buyer</span> <span class="op">=</span> <span class="ide">alice</span>, <span class="ide">seller</span> <span class="op">=</span> <span class="ide">bob</span></div></div>  </code></pre>
+<pre><code>textlog.debug <span class="hljs-string">"about to create a transaction"</span>
+transactions.info <span class="hljs-string">"transaction created"</span>, buyer = alice, seller = bob</code></pre>
 <p>The streams created through <code>chronicles_streams</code> will be exported by the
 <code>chronicles</code> module itself, but you can also introduce additional streams
 in your own modules by using the helpers <code>logStream</code> and <code>customLogStream</code>.</p>
-<h3>chronicles_enabled_topics</h3>
+<h3 id="readme-chronicles_enabled_topics">chronicles_enabled_topics</h3>
 <p>All logging statements may be associated with a statically known list of
 topics. Usually, this is done by specifying the <code>topics</code> property in a
 particular <code>logScope</code>, but you can also specify it for individual log
@@ -275,214 +488,334 @@ topic, separated with a colon from the topic. If a log level is provided it will
 overrule the <code>chronicles_log_level</code> setting. The log level can be defined as
 <code>LogLevel</code> values or directly as the corresponding integer values.</p>
 <p>e.g. <code>-d:chronicles_enabled_topics:MyTopic:DEBUG,AnotherTopic:5</code></p>
-<h3>chronicles_required_topics</h3>
+<h3 id="readme-chronicles_required_topics">chronicles_required_topics</h3>
 <p>Similar to <code>chronicles_enabled_topics</code>, but requires the logging statements
 to have all of the topics specified in this list.</p>
 <p>You cannot specify <code>chronicles_enabled_topics</code> and <code>chronicles_required_topics</code>
 at the same time.</p>
-<h3>chronicles_disabled_topics</h3>
+<h3 id="readme-chronicles_disabled_topics">chronicles_disabled_topics</h3>
 <p>The dual of <code>chronicles_enabled_topics</code>. This option specifies a black-list
 of topics for which the associated logging statements should be erased from
 the program.</p>
 <p>Topics in <code>chronicles_disabled_topics</code> have precedence over the ones in
 <code>chronicles_enabled_topics</code> or <code>chronicles_required_topics</code>.</p>
-<h3>chronicles_disable_thread_id</h3>
-<p>Disable log thread(tid)</p>
-<h3>chronicles_log_level</h3>
+<h3 id="readme-chronicles_thread_ids">chronicles_thread_ids</h3>
+<p>Enables or disables logging of the thread id. Can also be set in each log line:</p>
+<pre><code>info <span class="hljs-string">"with thread id"</span>, chroniclesThreadIds = <span class="hljs-literal">true</span></code></pre>
+<h3 id="readme-chronicles_line_endings">chronicles_line_endings</h3>
+<p>Your choice of <code>posix</code> (<code>\n</code>), <code>windows</code> (<code>\r\n</code>) or <code>native</code> (default) line
+endings.</p>
+<h3 id="readme-chronicles_log_level">chronicles_log_level</h3>
 <p>This option can be used to erase at compile-time all log statements, not
 matching the specified minimum log level.</p>
 <p>Possible values are <code>TRACE</code>, <code>DEBUG</code>, <code>INFO</code>, <code>NOTICE</code>, <code>WARN</code>, <code>ERROR</code>, <code>FATAL</code>,
 and <code>NONE</code>. The default value is <code>DEBUG</code> in debug builds and <code>INFO</code> in
 release mode.</p>
-<h3>chronicles_runtime_filtering</h3>
+<h3 id="readme-chronicles_runtime_filtering">chronicles_runtime_filtering</h3>
 <p>This option enables the run-filtering capabilities of Chronicles.
-The run-time filtering is controlled through the procs <code>setLogLevel</code>
-and <code>setTopicState</code>:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">type</span> <span class="ide">LogLevel</span> <span class="op">=</span> <span class="kwd">enum</span></div></div><div class="line"><div class="line-content">  <span class="ide">NONE</span>, <span class="ide">TRACE</span>, <span class="ide">DEBUG</span>, <span class="ide">INFO</span>, <span class="ide">NOTICE</span>, <span class="ide">WARN</span>, <span class="ide">ERROR</span>, <span class="ide">FATAL</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">setLogLevel</span><span class="op">*</span>(<span class="ide">level</span>: <span class="ide">LogLevel</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span> <span class="ide">TopicState</span> <span class="op">=</span> <span class="kwd">enum</span></div></div><div class="line"><div class="line-content">  <span class="ide">Normal</span>, <span class="ide">Enabled</span>, <span class="ide">Required</span>, <span class="ide">Disabled</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">setTopicState</span><span class="op">*</span>(<span class="ide">name</span>: <span class="ide">string</span>,</div></div><div class="line"><div class="line-content">                    <span class="ide">newState</span>: <span class="ide">TopicState</span>,</div></div><div class="line"><div class="line-content">                    <span class="ide">logLevel</span> <span class="op">=</span> <span class="ide">LogLevel</span><span class="op">.</span><span class="ide">NONE</span>): <span class="ide">bool</span></div></div>  </code></pre>
-<p>The log levels available at runtime - and therefor to <code>setLogLevel()</code> - are
+The run-time filtering is controlled through the procs <code>setLogEnabled</code>,
+<code>setLogLevel</code> and <code>setTopicState</code>, corresponding to their respective compile-time
+options:</p>
+<pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">LogLevel</span> = <span class="hljs-keyword">enum</span>
+  <span class="hljs-type">NONE</span>, <span class="hljs-type">TRACE</span>, <span class="hljs-type">DEBUG</span>, <span class="hljs-type">INFO</span>, <span class="hljs-type">NOTICE</span>, <span class="hljs-type">WARN</span>, <span class="hljs-type">ERROR</span>, <span class="hljs-type">FATAL</span>
+<span class="hljs-keyword">type</span> <span class="hljs-type">TopicState</span> = <span class="hljs-keyword">enum</span>
+  <span class="hljs-type">Normal</span>, <span class="hljs-type">Enabled</span>, <span class="hljs-type">Required</span>, <span class="hljs-type">Disabled</span>
+
+<span class="hljs-keyword">proc</span> setLogEnabled*(enabled: <span class="hljs-type">bool</span>)
+<span class="hljs-keyword">proc</span> setLogLevel*(level: <span class="hljs-type">LogLevel</span>)
+<span class="hljs-keyword">proc</span> setTopicState*(
+    name: <span class="hljs-type">string</span>, newState: <span class="hljs-type">TopicState</span>, logLevel = <span class="hljs-type">LogLevel</span>.<span class="hljs-type">NONE</span>
+): <span class="hljs-type">bool</span>
+
+<span class="hljs-comment"># Per-sink version, when using multiple sinks</span>
+<span class="hljs-keyword">proc</span> setLogEnabled*(enabled: <span class="hljs-type">bool</span>, sinkIdx: <span class="hljs-type">int</span>)
+<span class="hljs-keyword">proc</span> setLogLevel*(level: <span class="hljs-type">LogLevel</span>, sinkIdx: <span class="hljs-type">int</span>)
+<span class="hljs-keyword">proc</span> setTopicState*(
+    name: <span class="hljs-type">string</span>, sinkIdx: <span class="hljs-type">int</span>, newState: <span class="hljs-type">TopicState</span>, logLevel = <span class="hljs-type">LogLevel</span>.<span class="hljs-type">NONE</span>
+): <span class="hljs-type">bool</span>
+
+</code></pre>
+<p>The log levels available at runtime - and therefore to <code>setLogLevel()</code> - are
 those greater than or equal to the one set at compile time by
 <code>chronicles_log_level</code>.</p>
 <p>It is also possible for a specific topic to overrule the global <code>LogLevel</code>, set
 by <code>setLogLevel</code>, by setting the optional <code>logLevel</code> parameter in
 <code>setTopicState</code> to a valid <code>LogLevel</code>.</p>
-<p>The option is disabled by default because we recommend filtering the
-log output in a tailing program. This allows you to still look at all
-logged events in case this becomes necessary. Set the option to <code>on</code>
-to enable it.</p>
-<h3>chronicles_timestamps</h3>
+<p>Runtime filtering is disabled by default - enable it using command line or <code>nim.cfg</code>:</p>
+<pre><code>-d:chronicles_runtime_filtering:on</code></pre>
+<p>Runtime filtering is performed before evaluating log parameters - in the following
+example, <code>foo()</code> will not be called:</p>
+<pre><code><span class="hljs-keyword">proc</span> foo(): <span class="hljs-type">int</span> =
+  debugEcho <span class="hljs-string">"in foo"</span>
+  <span class="hljs-number">2</span>
+
+setLogEnabled(<span class="hljs-literal">false</span>)
+info <span class="hljs-string">"test"</span>, value = foo()</code></pre>
+<h3 id="readme-chronicles_timestamps">chronicles_timestamps</h3>
 <p>This option controls the use of timestamps in the log output.
 Possible values are:</p>
 <ul>
-<li>
-<p><code>RfcTime</code> (used by default)</p>
+<li><p><code>RfcTime</code> (used by default)</p>
 <p>Chronicles will use the human-readable format specified in
 RFC 3339: Date and Time on the Internet: Timestamps</p>
-<p>https://tools.ietf.org/html/rfc3339</p>
+<p><a href="https://tools.ietf.org/html/rfc3339">https://tools.ietf.org/html/rfc3339</a></p>
 </li>
-<li>
-<p>  <code>RfcUtcTime</code></p>
+<li><p><code>RfcUtcTime</code></p>
 <p>Chronicles will use the UTC but in human-readable format specified in
 RFC 3339: Date and Time on the Internet: Timestamps</p>
-<p>https://tools.ietf.org/html/rfc3339</p>
+<p><a href="https://tools.ietf.org/html/rfc3339">https://tools.ietf.org/html/rfc3339</a></p>
 </li>
-<li>
-<p>  <code>UnixTime</code></p>
+<li><p><code>UnixTime</code></p>
 <p>Chronicles will write a single float value for the number
-of seconds since the &quot;Unix epoch&quot;</p>
-<p>https://en.wikipedia.org/wiki/Unix_time</p>
+of seconds since the "Unix epoch"</p>
+<p><a href="https://en.wikipedia.org/wiki/Unix_time">https://en.wikipedia.org/wiki/Unix_time</a></p>
 </li>
-<li>
-<p><code>None</code> or <code>NoTimestamps</code></p>
+<li><p><code>None</code> or <code>NoTimestamps</code></p>
 <p>Chronicles will not include timestamps in the log output.</p>
 </li>
 </ul>
 <p>Please note that the timestamp format can also be specified
 for individual sinks (see <code>chronicles_sinks</code>).</p>
-<h3>chronicles_line_numbers</h3>
+<h3 id="readme-chronicles_line_numbers">chronicles_line_numbers</h3>
 <p>This option, disabled by default, enables the display of filename and line number
 where each record was instantiated. It adds a property <code>file</code> to the output, for example:</p>
-<pre>  <code>file: example.nim:15
+<pre><code>file: example.nim:15
 </code></pre>
 <p>While <code>chronicles_line_numbers</code> sets the default option for all records, it is
 also possible to control the same property in a lexical scope or for a particular
 log statement with <code>chroniclesLineNumbers</code>, which can be either <code>true</code> or <code>false</code>.</p>
-<h3>chronicles_colors</h3>
+<h3 id="readme-chronicles_colors">chronicles_colors</h3>
 <p>This option controls the default color scheme used by Chronicles for
 its human-readable text formats when sent to the standard output streams.</p>
 <p>Possible values are:</p>
 <ul>
-<li>
-<p><code>NativeColors</code> (used by default)</p>
-<p>In this mode, Windows builds will produce output suitable for the console
-application in older versions of Windows. On Unix-like systems, ANSI codes
-are still used.</p>
+<li><p><code>auto</code> or <code>AutoColors</code> (used by default)</p>
+<p>In this mode, colors are used when at least one destination is a terminal and
+disabled otherwise. Take care to use separate sinks for stdout and files when
+using this option or the file will receive colored output when stdout is a
+terminal.</p>
+<p>Automatic mode respects the <a href="https://no-color.org/"><code>NO_COLOR=1</code></a> environment
+variable.</p>
 </li>
-<li>
-<p>  <code>AnsiColors</code></p>
+<li><p><code>ansi</code> or <code>AnsiColors</code></p>
 <p>Output suitable for terminals supporting the standard ANSI escape codes:
-https://en.wikipedia.org/wiki/ANSI_escape_code</p>
+<a href="https://en.wikipedia.org/wiki/ANSI_escape_code">https://en.wikipedia.org/wiki/ANSI_escape_code</a></p>
 <p>This includes most terminal emulators on modern Unix-like systems,
 Windows console replacements such as ConEmu, and the native Console
 and PowerShell applications on Windows 10.</p>
+<p>In this mode, colors codes are always emitted, ie even for files</p>
 </li>
-<li>
-<p><code>None</code> or <code>NoColors</code></p>
+<li><p><code>no</code> or <code>NoColors</code></p>
 <p>Chronicles will produce color-less output. Please note that this is the
 default mode for sinks logging only to files or for sinks using the json
 format.</p>
 </li>
 </ul>
-<p>Current known limitations:</p>
-<ul>
-<li>Chronicles will not try to detect if the standard outputs
-of the program are being redirected to another program or a file.
-It&apos;s typical for the colored output to be disabled in such circumstances.
-(<a href="https://github.com/status-im/nim-chronicles/issues/1">issue</a>)</li>
-</ul>
-<h3>chronicles_indent</h3>
+<h3 id="readme-chronicles_indent">chronicles_indent</h3>
 <p>This option sets the desired number of spaces that Chronicles should
 use as indentation in the <code>textblocks</code> format.</p>
 <hr />
 <p>All of the discussed options are case-insensitive and accept a number of
 truthy and falsy values such as <code>on</code>, <code>off</code>, <code>true</code>, <code>false</code>, <code>0</code>, <code>1</code>,
 <code>yes</code>, <code>no</code> or <code>none</code>.</p>
-<h2>Working with <code>file</code> outputs</h2>
+<h2 id="readme-working-with-file-outputs">Working with <code>file</code> outputs</h2>
 <p>When a stream has <code>file</code> outputs, you may choose to provide the log file
 location at run-time. Chronicles will create each log file lazily when the
 first log record is written. This gives you a chance to modify the default
 compile-time path associated with each file output by calling the <code>open</code>
 proc on an <code>output</code> symbol associated with the stream:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com"># my_program.nim</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">config</span> <span class="op">=</span> <span class="ide">loadConfiguration</span>()</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">success</span> <span class="op">=</span> <span class="ide">defaultChroniclesStream</span><span class="op">.</span><span class="ide">output</span><span class="op">.</span><span class="ide">open</span>(<span class="ide">config</span><span class="op">.</span><span class="ide">logFile</span>, <span class="ide">fmAppend</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">info</span> <span class="str">&quot;APPLICATION STARTED&quot;</span></div></div>  </code></pre>
+<pre><code><span class="hljs-comment"># my_program.nim</span>
+
+<span class="hljs-keyword">var</span> config = loadConfiguration()
+<span class="hljs-keyword">let</span> success = defaultChroniclesStream.output.open(config.logFile, fmAppend)
+
+info <span class="hljs-string">"APPLICATION STARTED"</span></code></pre>
 <p>Compiled with:</p>
-<pre>  <code>nim c -d:chronicles_sinks=textlines[file] my_program.nim
-</code></pre>
+<pre><code>nim c <span class="hljs-attr">-d</span>:chronicles_sinks=textlines[file] my_program.nim</code></pre>
 <p>As you can see above, the default stream in Chronicles is called
 <code>defaultChroniclesStream</code>. If the stream had multiple file outputs,
 they would have been accessible separately as <code>outputs[0]</code>, <code>outputs[1]</code>
 and so on. <code>output</code> is a simple short-cut referring to the first of them.</p>
-<p>When the compile-time configuration doesn&apos;t specify a default file name for
+<p>When the compile-time configuration doesn't specify a default file name for
 a particular file output, Chronicles will use the following rules for picking
 the default automatically:</p>
 <ol>
-<li>
-<p>The log file is created in the current working directory and its name
+<li><p>The log file is created in the current working directory and its name
 matches the name of the stream (plus a <code>.log</code> extension). The exception
 for this rule is the default stream, for which the log file will be
 assigned the name of the application binary.</p>
 </li>
-<li>
-<p>If more than one unnamed file outputs exist for a given stream,
+<li><p>If more than one unnamed file outputs exist for a given stream,
 chronicles will add an index such as <code>.2.log</code>, <code>.3.log</code> .. <code>.N.log</code>
 to the final file name.</p>
 </li>
 </ol>
-<h2>Working with <code>dynamic</code> outputs</h2>
+<h2 id="readme-working-with-dynamic-outputs">Working with <code>dynamic</code> outputs</h2>
 <p>A <code>dynamic</code> output redirects all logged messages to a closure supplied by
-the host application. Similar to working with file ouputs <a href="#working-with-file-outputs">file outputs</a>,
+the host application. Similar to working with file ouputs <a href="#readme-working-with-file-outputs">file outputs</a>,
 you can use the <code>output</code> and <code>outputs</code> properties of a Chronicles stream
-to specify a gcsafe closure:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">defaultChroniclesStream</span><span class="op">.</span><span class="ide">output</span><span class="op">.</span><span class="ide">writer</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">proc</span> (<span class="ide">logLevel</span>: <span class="ide">LogLevel</span>, <span class="ide">msg</span>: <span class="ide">LogOutputStr</span>) {<span class="op">.</span><span class="ide">gcsafe</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">database</span><span class="op">.</span><span class="ide">writeLogEntry</span>(<span class="ide">msg</span>)</div></div>  </code></pre>
-<h2>Using Chronicles with <code>{.noSideEffect.}</code></h2>
+to specify a gcsafe closure that will be called from any thread that does
+logging.</p>
+<p>Assuming you have a single dynamic output (<code>-d:chronicles_sinks=dynamic</code>):</p>
+<pre><code>defaultChroniclesStream.output.writer =
+  <span class="hljs-keyword">proc</span> (logLevel: <span class="hljs-type">LogLevel</span>, msg: <span class="hljs-type">LogOutputStr</span>) <span class="hljs-meta">{.gcsafe.}</span> =
+    database.writeLogEntry(msg)
+<span class="hljs-comment"># Control colors (in autocolors mode)</span>
+defaultChroniclesStream.output.colors = <span class="hljs-literal">false</span></code></pre>
+<h2 id="readme-using-chronicles-with-nosideeffect">Using Chronicles with <code>{.noSideEffect.}</code></h2>
 <p>Usage of Chronicles from <code>noSideEffect</code> procs (or <code>func</code>) is limited to the
 <code>trace</code> statement. Normal logging can be considered a side effect, but <code>trace</code>
-is meant as a debugging aid. It&apos;s analogous to Nim&apos;s <code>debugEcho</code>, which also
+is meant as a debugging aid. It's analogous to Nim's <code>debugEcho</code>, which also
 bypasses the effect system.</p>
-<h2>Teaching Chronicles about your types</h2>
-<p>Chronicles can output log records in any of the formats supported by the Nim
-<a href="https://github.com/status-im/nim-serialization">  <code>serialization</code></a> package.
-When you specify a named format such as <code>json</code>, Chronicles will expect that
-your project also depends on the respective serialization package (e.g.
-<a href="https://github.com/status-im/nim-json-serialization">  <code>json_serialization</code></a>).</p>
-<p>In the text formats (<code>textlines</code> and <code>textblocks</code>), the Nim&apos;s standard <code>$</code>
-operator will be used to convert the logged properties to strings.</p>
-<h3>  <code>formatIt</code></h3>
+<h2 id="readme-teaching-chronicles-about-your-types">Teaching Chronicles about your types</h2>
+<p>Properties logged by <code>chronicles</code> go through a formatting pipeline that can be
+customized, depending on the log format.</p>
+<p>For example, a <code>git</code> logger would use the short hash in text formats and the
+full SHA1 hash in <code>json</code>.</p>
+<p>How <code>chronicles</code> presents a property can be customized using <code>formatIt</code> and
+<code>expandIt</code>, though which each property is passed before formatting.</p>
+<p>When choosing how to log a type, prioritise brevity in text outputs and
+completeness in <code>json</code>.</p>
+<h3 id="readme-formatting-transformation">Formatting transformation</h3>
+<p>Before properties are passed to log outputs like <code>textlines</code> and <code>json</code>, they
+are transformed using the <code>expandIt</code> and <code>formatIt</code> transformations.</p>
+<p>The default transformation simply passes the property to the output unaltered,
+letting the output format it using its own defaults.</p>
+<h4 id="readme-formatit"><code>formatIt</code></h4>
 <p>You can instruct Chronicles to alter this default behavior for a particular
 type by providing a <code>chronicles.formatIt</code> override:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">type</span> <span class="ide">Dollar</span> <span class="op">=</span> <span class="kwd">distinct</span> <span class="ide">int</span></div></div><div class="line"><div class="line-content"><span class="ide">chronicles</span><span class="op">.</span><span class="ide">formatIt</span>(<span class="ide">Dollar</span>): <span class="str">&quot;$&quot;</span> <span class="op">&amp;</span> <span class="op">$</span>(<span class="ide">it</span><span class="op">.</span><span class="ide">int</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Dollar</span> = <span class="hljs-keyword">distinct</span> <span class="hljs-type">int</span>
+chronicles.formatIt(<span class="hljs-type">Dollar</span>): <span class="hljs-string">"$"</span> &amp; $(it.<span class="hljs-type">int</span>)</code></pre>
 <p>The <code>formatIt</code> block can evaluate to any expression that will be then
-subjected to the standard serialization logic described above.</p>
-<h3>  <code>expandIt</code></h3>
+subjected to the standard serialization logic described above, such as when
+returning a <code>tuple</code> - logging <code>value = DivMod3(13)</code> now results in
+<code>value = (4, 1)</code> being written to the log.</p>
+<pre><code><span class="hljs-keyword">import</span> chronicles/formats <span class="hljs-keyword">as</span> chronicles
+<span class="hljs-keyword">type</span> <span class="hljs-type">DivMod3</span> = <span class="hljs-keyword">distinct</span> <span class="hljs-type">int</span>
+chronicles.formatIt(<span class="hljs-type">DivMod3</span>): (<span class="hljs-type">int</span>(it) <span class="hljs-keyword">div</span> <span class="hljs-number">3</span>, <span class="hljs-type">int</span>(it) <span class="hljs-keyword">mod</span> <span class="hljs-number">3</span>)</code></pre>
+<p>Note how <code>chronicles/formats</code> is used for the import this time - this technique
+is useful if you want to avoid importing the full library in a module that
+itself doesn't do any logging.</p>
+<p>This technique can also be used to mask passwords and other sensitive
+information in logs.</p>
+<pre><code><span class="hljs-keyword">import</span> chronicles/formats <span class="hljs-keyword">as</span> chronicles
+<span class="hljs-keyword">type</span> <span class="hljs-type">Password</span> = <span class="hljs-keyword">distinct</span> <span class="hljs-type">string</span>
+chronicles.formatIt(<span class="hljs-type">Password</span>): <span class="hljs-string">"***"</span></code></pre>
+<h4 id="readme-expandit"><code>expandIt</code></h4>
 <p>The <code>expandIt</code> override can be used to turn any logged property of a
 particular type into multiple properties:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">chronicles</span><span class="op">.</span><span class="ide">expandIt</span>(<span class="ide">EncryptedEnvelope</span>):</div></div><div class="line"><div class="line-content">  <span class="ide">peer</span> <span class="op">=</span> <span class="ide">it</span><span class="op">.</span><span class="ide">fromAddress</span></div></div><div class="line"><div class="line-content">  <span class="ide">msg</span>  <span class="op">=</span> <span class="ide">it</span><span class="op">.</span><span class="ide">decryptMsg</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="op">...</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">e</span> <span class="op">=</span> <span class="ide">EncryptedEnvelope</span>(<span class="op">...</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># The following two statements are equivalent:</span></div></div><div class="line"><div class="line-content"><span class="ide">info</span> <span class="str">&quot;Received message&quot;</span>, <span class="ide">e</span></div></div><div class="line"><div class="line-content"><span class="ide">info</span> <span class="str">&quot;Received message&quot;</span>, <span class="ide">peer</span> <span class="op">=</span> <span class="ide">e</span><span class="op">.</span><span class="ide">fromAddress</span>, <span class="ide">msg</span> <span class="op">=</span> <span class="ide">e</span><span class="op">.</span><span class="ide">decryptMsg</span></div></div>  </code></pre>
+<pre><code>chronicles.expandIt(<span class="hljs-type">EncryptedEnvelope</span>):
+  peer = it.fromAddress
+  msg  = it.decryptMsg
+
+...
+
+<span class="hljs-keyword">var</span> e = <span class="hljs-type">EncryptedEnvelope</span>(...)
+
+<span class="hljs-comment"># The following two statements are equivalent:</span>
+info <span class="hljs-string">"Received message"</span>, e
+info <span class="hljs-string">"Received message"</span>, peer = e.fromAddress, msg = e.decryptMsg</code></pre>
 <p>You can also derive the names of the expanded properties from the name of
-the original logged property. This is achieved by using the Nim&apos;s backticks
+the original logged property. This is achieved by using the Nim's backticks
 syntax to construct the expanded property names:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">chronicles</span><span class="op">.</span><span class="ide">expandIt</span>(<span class="ide">User</span>):</div></div><div class="line"><div class="line-content">  <span class="com"># You can use both identifiers and string literals:</span></div></div><div class="line"><div class="line-content">  `<span class="ide">it</span> <span class="ide">Name</span>` <span class="op">=</span> <span class="ide">it</span><span class="op">.</span><span class="ide">name</span></div></div><div class="line"><div class="line-content">  `<span class="ide">it</span> <span class="str">&quot;LastSeen&quot;</span>` <span class="op">=</span> <span class="ide">it</span><span class="op">.</span><span class="ide">lastSeen</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="op">...</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">alice</span> <span class="op">=</span> <span class="ide">User</span>(<span class="ide">name</span>: <span class="str">&quot;Alice&quot;</span>, <span class="op">...</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># The following two statements are equivalent:</span></div></div><div class="line"><div class="line-content"><span class="ide">info</span> <span class="str">&quot;Sending message&quot;</span>, <span class="ide">recipient</span> <span class="op">=</span> <span class="ide">alice</span></div></div><div class="line"><div class="line-content"><span class="ide">info</span> <span class="str">&quot;Sending message&quot;</span>, <span class="ide">recipientName</span> <span class="op">=</span> <span class="ide">alice</span><span class="op">.</span><span class="ide">name</span>, <span class="ide">recipientLastSeen</span> <span class="op">=</span> <span class="ide">alice</span><span class="op">.</span><span class="ide">lastSeen</span></div></div>  </code></pre>
-<h2>Custom Log Streams</h2>
-<h3>  <code>logStream</code></h3>
+<pre><code>chronicles.expandIt(<span class="hljs-type">User</span>):
+  <span class="hljs-comment"># You can use both identifiers and string literals:</span>
+  `it <span class="hljs-type">Name</span>` = it.name
+  `it <span class="hljs-string">"LastSeen"</span>` = it.lastSeen
+
+...
+
+<span class="hljs-keyword">var</span> alice = <span class="hljs-type">User</span>(name: <span class="hljs-string">"Alice"</span>, ...)
+
+<span class="hljs-comment"># The following two statements are equivalent:</span>
+info <span class="hljs-string">"Sending message"</span>, recipient = alice
+info <span class="hljs-string">"Sending message"</span>, recipientName = alice.name, recipientLastSeen = alice.lastSeen</code></pre>
+<h3 id="readme-per-output-customization">Per-output customization</h3>
+<p>Once a property been formatted or expanded, outputs are responsible for turning
+the value into an output-appropriate format. For example, <code>json</code> will render
+<code>object</code> types as JSON objects etc.</p>
+<h4 id="readme-customizing-textlines-textblocks">Customizing <code>textlines</code>, <code>textblocks</code></h4>
+<p>In the text formats (<code>textlines</code> and <code>textblocks</code>), the Nim's standard <code>$</code>
+operator will be used to convert the logged properties to strings.</p>
+<p>Fields of objects and tuples are each passed through <code>formatIt</code> and the outcome
+is formatted recursively, printing the instance similar to how <code>$</code> would print
+it.</p>
+<h4 id="readme-customizing-json">Customizing <code>json</code></h4>
+<p>In the <code>json</code> format, <a href="https://github.com/status-im/nim-json-serialization"><code>json_serialization</code></a>
+is used to write log entries. To customize, provide a <a href="https://status-im.github.io/nim-json-serialization/reference.html#custom-parsers-and-writers"><code>writeValue</code></a>
+overload for the default flavor:</p>
+<pre><code><span class="hljs-keyword">proc</span> writeValue(w: <span class="hljs-keyword">var</span> <span class="hljs-type">JsonWriter</span>, value: <span class="hljs-type">MyType</span>) <span class="hljs-meta">{.raises: [IOError].}</span> =
+  w.write($value)</code></pre>
+<p>While it's a good idea to provide a corresponding <code>readValue</code> implementation,
+this is not needed for <code>chronicles</code>.</p>
+<p>To avoid a hard dependency on <code>json_serialization</code> in libraries, :</p>
+<pre><code><span class="hljs-keyword">import</span> stew/importops
+
+<span class="hljs-keyword">when</span> tryImport json_serialization:
+  <span class="hljs-keyword">proc</span> writeValue(w: <span class="hljs-keyword">var</span> <span class="hljs-type">JsonWriter</span>, value: <span class="hljs-type">MyType</span>) <span class="hljs-meta">{.raises: [IOError].}</span> =
+    w.write($value)</code></pre>
+<h2 id="readme-custom-log-streams">Custom Log Streams</h2>
+<h3 id="readme-logstream"><code>logStream</code></h3>
 <p>As an alternative to specifying multiple output streams with the
 <code>chronicles_streams</code> option, you can also introduce additional
 streams within the code of your program. A typical way to do this
 would be to introduce a proxy module that imports and re-exports
 <code>chronicles</code> while adding additional streams with <code>logStream</code>:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">chronicles</span></div></div><div class="line"><div class="line-content"><span class="kwd">export</span> <span class="ide">chronicles</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">logStream</span> <span class="ide">transactions</span>[<span class="ide">json</span>[<span class="ide">file</span>(<span class="ide">transactions</span><span class="op">.</span><span class="ide">json</span>)]]</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> chronicles
+<span class="hljs-keyword">export</span> chronicles
+
+logStream transactions[json[file(transactions.json)]]</code></pre>
 <p>The expression expected by <code>logStream</code> has exactly the same format
 as the compile-time option and produces the same effect. In this particular
 example, it will create a new stream called <code>transactions</code> that will be sent
 to a JSON file named <code>transactions.json</code>.</p>
-<p>After importing the proxy module, you&apos;ll be able to create records with any
+<p>After importing the proxy module, you'll be able to create records with any
 of the logging statements in the usual way:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">transactions_log</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="op">...</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">transactions</span><span class="op">.</span><span class="ide">error</span> <span class="str">&quot;payment gateway time-out&quot;</span>, <span class="ide">orderId</span>,</div></div><div class="line"><div class="line-content">                    <span class="ide">networkStatus</span> <span class="op">=</span> <span class="ide">obtainNetworkStatus</span>()</div></div>  </code></pre>
-<h3>  <code>customLogStream</code></h3>
+<pre><code><span class="hljs-keyword">import</span> transactions_log
+
+...
+
+transactions.error <span class="hljs-string">"payment gateway time-out"</span>, orderId,
+                    networkStatus = obtainNetworkStatus()</code></pre>
+<h3 id="readme-customlogstream"><code>customLogStream</code></h3>
 <p><code>customLogStream</code> enables you to implement arbitrary log formats and
 destinations.</p>
 <p>Each logging statement is translated to a set of calls operating over
-a structure called &quot;Log Record&quot; (with one instance created per logging
+a structure called "Log Record" (with one instance created per logging
 statement). New log formats can be implemented by defining a suitable
-log record type. Let&apos;s demonstrate this by implementing a simple XML logger:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">xmltree</span>, <span class="ide">chronicles</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span> <span class="ide">XmlRecord</span>[<span class="ide">Output</span>] <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">  <span class="ide">output</span>: <span class="ide">Output</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">template</span> <span class="ide">initLogRecord</span><span class="op">*</span>(<span class="ide">r</span>: <span class="kwd">var</span> <span class="ide">XmlRecord</span>, <span class="ide">lvl</span>: <span class="ide">LogLevel</span>,</div></div><div class="line"><div class="line-content">                        <span class="ide">topics</span>: <span class="ide">string</span>, <span class="ide">name</span>: <span class="ide">string</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">r</span><span class="op">.</span><span class="ide">output</span><span class="op">.</span><span class="ide">append</span> <span class="str">&quot;&lt;event name=</span>\"<span class="str">&quot;</span>, <span class="ide">escape</span>(<span class="ide">name</span>), <span class="str">&quot;</span>\"<span class="str"> severity=</span>\"<span class="str">&quot;</span>, <span class="op">$</span><span class="ide">lvl</span>, <span class="str">&quot;</span>\"<span class="str">&gt;</span>\n<span class="str">&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">template</span> <span class="ide">setProperty</span><span class="op">*</span>(<span class="ide">r</span>: <span class="kwd">var</span> <span class="ide">XmlRecord</span>, <span class="ide">key</span>: <span class="ide">string</span>, <span class="ide">val</span>: <span class="ide">auto</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">r</span><span class="op">.</span><span class="ide">output</span><span class="op">.</span><span class="ide">append</span> <span class="ide">textBlockIndent</span>, <span class="str">&quot;&lt;&quot;</span>, <span class="ide">key</span>, <span class="str">&quot;&gt;&quot;</span>, <span class="ide">escape</span>(<span class="op">$</span><span class="ide">val</span>), <span class="str">&quot;&lt;/&quot;</span>, <span class="ide">key</span>, <span class="str">&quot;&gt;</span>\n<span class="str">&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">template</span> <span class="ide">setFirstProperty</span><span class="op">*</span>(<span class="ide">r</span>: <span class="kwd">var</span> <span class="ide">XmlRecord</span>, <span class="ide">key</span>: <span class="ide">string</span>, <span class="ide">val</span>: <span class="ide">auto</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">r</span><span class="op">.</span><span class="ide">setProperty</span> <span class="ide">key</span>, <span class="ide">val</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">template</span> <span class="ide">flushRecord</span><span class="op">*</span>(<span class="ide">r</span>: <span class="kwd">var</span> <span class="ide">XmlRecord</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">r</span><span class="op">.</span><span class="ide">output</span><span class="op">.</span><span class="ide">append</span> <span class="str">&quot;&lt;/event&gt;</span>\n<span class="str">&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">r</span><span class="op">.</span><span class="ide">output</span><span class="op">.</span><span class="ide">flushOutput</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">customLogStream</span> <span class="ide">xmlout</span>[<span class="ide">XmlRecord</span>[<span class="ide">StdOutOutput</span>]]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">publicLogScope</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">stream</span> <span class="op">=</span> <span class="ide">xmlout</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">info</span> <span class="str">&quot;New Video&quot;</span>, <span class="ide">franchise</span> <span class="op">=</span> <span class="str">&quot;Tom &amp; Jerry&quot;</span>, <span class="ide">episode</span> <span class="op">=</span> <span class="str">&quot;Smarty Cat&quot;</span></div></div>  </code></pre>
+log record type. Let's demonstrate this by implementing a simple XML logger:</p>
+<pre><code><span class="hljs-keyword">import</span> xmltree, chronicles
+
+<span class="hljs-keyword">type</span> <span class="hljs-type">XmlRecord</span>[<span class="hljs-type">Output</span>] = <span class="hljs-keyword">object</span>
+  output: <span class="hljs-type">Output</span>
+
+<span class="hljs-keyword">template</span> initLogRecord*(r: <span class="hljs-keyword">var</span> <span class="hljs-type">XmlRecord</span>, lvl: <span class="hljs-type">LogLevel</span>,
+                        topics: <span class="hljs-type">string</span>, name: <span class="hljs-type">string</span>) =
+  r.output.append <span class="hljs-string">"&lt;event name=\""</span>, escape(name), <span class="hljs-string">"\" severity=\""</span>, $lvl, <span class="hljs-string">"\"&gt;\n"</span>
+
+<span class="hljs-keyword">template</span> setProperty*(r: <span class="hljs-keyword">var</span> <span class="hljs-type">XmlRecord</span>, key: <span class="hljs-type">string</span>, val: <span class="hljs-type">auto</span>) =
+  r.output.append textBlockIndent, <span class="hljs-string">"&lt;"</span>, key, <span class="hljs-string">"&gt;"</span>, escape($val), <span class="hljs-string">"&lt;/"</span>, key, <span class="hljs-string">"&gt;\n"</span>
+
+<span class="hljs-keyword">template</span> flushRecord*(r: <span class="hljs-keyword">var</span> <span class="hljs-type">XmlRecord</span>) =
+  r.output.append <span class="hljs-string">"&lt;/event&gt;\n"</span>
+  r.output.flushOutput
+
+customLogStream xmlout[<span class="hljs-type">XmlRecord</span>[<span class="hljs-type">StdOutOutput</span>]]
+
+publicLogScope:
+  stream = xmlout
+
+info <span class="hljs-string">"New Video"</span>, franchise = <span class="hljs-string">"Tom &amp; Jerry"</span>, episode = <span class="hljs-string">"Smarty Cat"</span></code></pre>
 <p>The produced output from the example will be:</p>
-<pre>  <code class="language-xml">&lt;event name=&quot;New Video&quot; severity=&quot;INFO&quot;&gt;
-  &lt;tid&gt;0&lt;/tid&gt;
-  &lt;episode&gt;Smarty Cat&lt;/episode&gt;
-  &lt;franchise&gt;Tom &amp;amp; Jerry&lt;/franchise&gt;
-&lt;/event&gt;
-</code></pre>
+<pre><code><span class="hljs-tag">&lt;<span class="hljs-name">event</span> <span class="hljs-attr">name</span>=<span class="hljs-string">"New Video"</span> <span class="hljs-attr">severity</span>=<span class="hljs-string">"INFO"</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">tid</span>&gt;</span>0<span class="hljs-tag">&lt;/<span class="hljs-name">tid</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">episode</span>&gt;</span>Smarty Cat<span class="hljs-tag">&lt;/<span class="hljs-name">episode</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">franchise</span>&gt;</span>Tom <span class="hljs-symbol">&amp;amp;</span> Jerry<span class="hljs-tag">&lt;/<span class="hljs-name">franchise</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">event</span>&gt;</span></code></pre>
 <p>As you can see, <code>customLogStream</code> looks similar to a regular <code>logStream</code>,
 but it expects a log record type as its only argument.</p>
 <p>The record type is implemented by providing suitable definitons for
-<code>initLogRecord</code>, <code>setFirstProperty</code>, <code>setProperty</code> and <code>flushRecord</code>.
+<code>initLogRecord</code>, <code>setProperty</code> and <code>flushRecord</code>.
 We recommend defining these operations as templates because this will
 facilitate the aggressive constant-folding employed by Chronicles (discussed
 in more details in the next section). We also recommend making your log
@@ -492,7 +825,21 @@ itself (see the module <code>log_output</code> for a list of those).</p>
 <p>As demonstrated in the example above, you can set the <code>stream</code> property in
 a Chronicles lexical scope to redirect all unqualified log statements to a
 particular default stream.</p>
-<h2>Cost of Abstractions and Implementation Details</h2>
+<h3 id="readme-custom-sinks">Custom sinks</h3>
+<p>Custom sinks are modules that export a <code>LogRecord</code> type with the following
+minimal API:</p>
+<pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">LogRecord</span>*[<span class="hljs-type">Output</span>; format: <span class="hljs-keyword">static</span>[<span class="hljs-type">FormatSpec</span>]] = <span class="hljs-keyword">object</span>
+  output*: <span class="hljs-type">Output</span>
+<span class="hljs-keyword">proc</span> initLogRecord*(r: <span class="hljs-keyword">var</span> <span class="hljs-type">LogRecord</span>, lvl: <span class="hljs-type">LogLevel</span>, topics, name: <span class="hljs-type">string</span>)
+<span class="hljs-keyword">proc</span> setProperty*(r: <span class="hljs-keyword">var</span> <span class="hljs-type">LogRecord</span>, key: <span class="hljs-type">string</span>, val: <span class="hljs-type">auto</span>)
+<span class="hljs-keyword">proc</span> flushRecord*(r: <span class="hljs-keyword">var</span> <span class="hljs-type">LogRecord</span>)</code></pre>
+<p>Assuming a module named <code>my_log_record.nim</code> with the above declarations, it
+can be plugged into <code>chronicles_sinks</code> like so:</p>
+<pre><code>nim c <span class="hljs-attr">-d</span>:chronicles_sinks=my_log_record ...</code></pre>
+<p>Outputs (<code>stdout</code>, <code>file</code> etc) and options (<code>nocolors</code> etc) can be passed to the
+sink definition as usual.</p>
+<p>See <code>tests/xml_records.nim</code> for a practical example.</p>
+<h2 id="readme-cost-of-abstractions-and-implementation-details">Cost of Abstractions and Implementation Details</h2>
 <p>Chronicles makes use of advanced compile-time programming techniques to
 produce very efficient run-time code with minimal footprint.</p>
 <p>The properties from lexical scopes are merged at compile-time with the
@@ -506,7 +853,7 @@ statement and each active property leads to one dynamically dispatched call.</p>
 scopes, Chronicles consumes a large amount of thread-local memory, roughly
 proportional to the number of unique topic names and property names used
 in the program.</p>
-<h2>Future Directions</h2>
+<h2 id="readme-future-directions">Future Directions</h2>
 <p>At the moment, Chronicles intentionally omits certain features expected
 from a logging library such as log rotation and archival. We recommend
 following the guidelines set in the <a href="https://12factor.net/logs">12-factor app methodology</a>
@@ -517,98 +864,35 @@ file sinks provided by Chronicles and these users may benefit from the
 aforementioned features. If the Nim community provides a package for
 a low-level abstraction of an automatically rotated and archived log
 file, Chronicles will provide options for using it.</p>
-<h2>Contributing</h2>
-<p>The development of Chronicles is sponsored by <a href="https://status.im/">Status.im</a>
-through the use of <a href="https://gitcoin.co/">GitCoin</a>. Please take a look at our
-tracker for any issues having the <a href="https://github.com/status-im/nim-chronicles/issues?q=is%3Aissue+is%3Aopen+label%3Abounty">bounty</a> tag.</p>
+<h2 id="readme-contributing">Contributing</h2>
+<p>Contributions are welcome and should follow the <a href="https://status-im.github.io/nim-style-guide">Status Nim style guide</a>.</p>
 <p>When submitting pull requests, please add test cases for any new features
 or fixes and make sure <code>nimble test</code> is still able to execute the entire
 test suite successfully.</p>
-<h2>License</h2>
+<h2 id="readme-license">License</h2>
 <p>Licensed and distributed under either of</p>
 <ul>
-<li>MIT license: <a href="LICENSE-MIT">LICENSE-MIT</a> or http://opensource.org/licenses/MIT</li>
+<li>MIT license: <a href="https://github.com/status-im/nim-chronicles/blob/HEAD/LICENSE-MIT">LICENSE-MIT</a> or <a href="http://opensource.org/licenses/MIT">http://opensource.org/licenses/MIT</a></li>
 </ul>
 <p>or</p>
 <ul>
-<li>Apache License, Version 2.0, (<a href="LICENSE-APACHEv2">LICENSE-APACHEv2</a> or http://www.apache.org/licenses/LICENSE-2.0)</li>
+<li>Apache License, Version 2.0, (<a href="https://github.com/status-im/nim-chronicles/blob/HEAD/LICENSE-APACHEv2">LICENSE-APACHEv2</a> or <a href="http://www.apache.org/licenses/LICENSE-2.0">http://www.apache.org/licenses/LICENSE-2.0</a>)</li>
 </ul>
 <p>at your option. This file may not be copied, modified, or distributed except according to those terms.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        Apache License 2.0
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/status-im/nim-chronicles">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

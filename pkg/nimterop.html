@@ -1,126 +1,226 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>nimterop · Nim Package Directory</title>
+  <meta name="description" content="Nimterop makes C/C++ interop within Nim seamless">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/nimterop.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="nimterop · Nim Package Directory">
+  <meta property="og:description" content="Nimterop makes C/C++ interop within Nim seamless">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/nimterop.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nimterop.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="nimterop · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="nimterop · Nim Package Directory">
+  <meta name="twitter:description" content="Nimterop makes C/C++ interop within Nim seamless">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nimterop.jpg">
+  <meta name="twitter:image:alt" content="nimterop · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">nimterop</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">c</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">c++</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">c2nim</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">interop</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">parser</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">language</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">code</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Nimterop makes C/C++ interop within Nim seamless</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install nimterop" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nimterop"
+           data-pagefind-sort="catalog:1853" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">nimterop</h1>
+      <span class="version">0.6.13</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Nimterop makes C/C++ interop within Nim seamless</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=c">c</a>
+      
+        <a class="tag" href="/?tag=c%2B%2B">c++</a>
+      
+        <a class="tag" href="/?tag=c2nim">c2nim</a>
+      
+        <a class="tag" href="/?tag=interop">interop</a>
+      
+        <a class="tag" href="/?tag=parser">parser</a>
+      
+        <a class="tag" href="/?tag=language">language</a>
+      
+        <a class="tag" href="/?tag=code">code</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><p><a href="https://gitter.im/nimterop/Lobby">  <img src="https://badges.gitter.im/gitterHQ/gitter.png" style="max-width: 100%;" alt="Chat on Gitter" /></a>
-<a href="https://ci.appveyor.com/project/genotrance/nimterop-8jcj7/branch/master">  <img src="https://ci.appveyor.com/api/projects/status/hol1yvqbp6hq4ao8/branch/master?svg=true" style="max-width: 100%;" alt="Build status" /></a>
-<a href="https://travis-ci.org/nimterop/nimterop">  <img src="https://travis-ci.org/nimterop/nimterop.svg?branch=master" style="max-width: 100%;" alt="Build Status" /></a></p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use nimterop">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install nimterop">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/genotrance/nimterop">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>genotrance</dd>
+          <dt>Owner</dt> <dd>genotrance</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2023-04-03</dd>
+          <dt>Stars</dt> <dd>375</dd>
+          
+          <dt>Forks</dt> <dd>42</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/genotrance/nimterop/blob/HEAD/nimterop.nimble">nimterop.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (3)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 0.20.2</a></li>
+            
+              <li><a href="/pkg/regex.html">regex &gt;= 0.15.0</a></li>
+            
+              <li><a href="/pkg/cligen.html">cligen &gt;= 1.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (22)</summary>
+          <ul><li><a href="/pkg/libsvm.html">libsvm</a></li><li><a href="/pkg/nimbass.html">nimbass</a></li><li><a href="/pkg/nimssl.html">nimssl</a></li><li><a href="/pkg/nimarchive.html">nimarchive</a></li><li><a href="/pkg/nimpcre.html">nimpcre</a></li><li><a href="/pkg/kmod.html">kmod</a></li><li><a href="/pkg/simpleot.html">simpleot</a></li><li><a href="/pkg/cmake.html">cmake</a></li><li><a href="/pkg/golden.html">golden</a></li><li><a href="/pkg/nimgit2.html">nimgit2</a></li><li><a href="/pkg/nimodpi.html">nimodpi</a></li><li><a href="/pkg/nimbpf.html">nimbpf</a></li><li><a href="/pkg/nimgraphql.html">nimgraphql</a></li><li><a href="/pkg/euwren.html">euwren</a></li><li><a href="/pkg/cpuwhat.html">cpuwhat</a></li><li><a href="/pkg/nimpari.html">nimpari</a></li><li><a href="/pkg/opus.html">opus</a></li><li><a href="/pkg/nestegg.html">nestegg</a></li><li><a href="/pkg/meow.html">meow</a></li><li><a href="/pkg/NimDBX.html">NimDBX</a></li><li><a href="/pkg/svvpi.html">svvpi</a></li><li><a href="/pkg/mpv.html">mpv</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/genotrance/nimterop/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/genotrance/nimterop/stargazers">375</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/genotrance/nimterop/forks">42</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/genotrance/nimterop/issues">57</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/genotrance/nimterop/pulls">6</a></dd></div>
+  </dl>
+  <p>Repository created 2018-11-20. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 119</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 70 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 119. Values below.">
+        
+          <rect x="1" y="7" width="8" height="93"><title>2019: 111</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2020: 119</title></rect>
+        
+          <rect x="21" y="53" width="8" height="47"><title>2021: 56</title></rect>
+        
+          <rect x="31" y="61" width="8" height="39"><title>2022: 47</title></rect>
+        
+          <rect x="41" y="76" width="8" height="24"><title>2023: 28</title></rect>
+        
+          <rect x="51" y="79" width="8" height="21"><title>2024: 25</title></rect>
+        
+          <rect x="61" y="92" width="8" height="8"><title>2025: 9</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2019</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2019</dt><dd>111</dd><dt>2020</dt><dd>119</dd><dt>2021</dt><dd>56</dd><dt>2022</dt><dd>47</dd><dt>2023</dt><dd>28</dd><dt>2024</dt><dd>25</dd><dt>2025</dt><dd>9</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <p><a href="https://gitter.im/nimterop/Lobby"><img src="https://badges.gitter.im/gitterHQ/gitter.png" alt="Chat on Gitter" loading="lazy" /></a>
+<a href="https://ci.appveyor.com/project/genotrance/nimterop-8jcj7/branch/master"><img src="https://ci.appveyor.com/api/projects/status/hol1yvqbp6hq4ao8/branch/master?svg=true" alt="Build status" loading="lazy" /></a>
+<a href="https://travis-ci.org/nimterop/nimterop"><img src="https://travis-ci.org/nimterop/nimterop.svg?branch=master" alt="Build Status" loading="lazy" /></a></p>
 <p>Nimterop is a <a href="https://nim-lang.org/">Nim</a> package that aims to make C/C++ interop seamless</p>
 <p>Most of the wrapping functionality is contained within the <code>toast</code> binary that is built when nimterop is installed and can be used standalone similar to how <code>c2nim</code> can be used today. In addition, nimterop also offers an API to pull in the generated Nim content directly into an application and other functionality that helps in automating the wrapping process. There is also support to statically or dynamically link to system installed libraries or downloading and building them with <code>autoconf</code> or <code>cmake</code> from a Git repo or source archive.</p>
 <p>The nimterop wrapping functionality is still limited to C but is constantly expanding. C++ support will be added once most popular C libraries can be wrapped seamlessly. Meanwhile, <code>c2nim</code> can also be used in place of <code>toast</code> with the <code>c2nImport()</code> API call.</p>
 <p>The goal is to make interop seamless so nimterop will focus on wrapping headers and not the outright conversion of C/C++ implementation.</p>
-<h2>Installation</h2>
+<h2 id="readme-installation">Installation</h2>
 <p>Nimterop can be installed via <a href="https://github.com/nim-lang/nimble">Nimble</a>:</p>
-<pre>  <code class="language-bash">nimble install nimterop -y
-</code></pre>
+<pre><code>nimble install nimterop <span class="hljs-attr">-y</span></code></pre>
 <p>or:</p>
-<pre>  <code class="language-bash">git clone http://github.com/nimterop/nimterop &amp;&amp; cd nimterop
-nimble develop -y
-nimble build -d:danger
-</code></pre>
+<pre><code>git <span class="hljs-built_in">clone</span> http://github.com/nimterop/nimterop &amp;&amp; <span class="hljs-built_in">cd</span> nimterop
+nimble develop <span class="hljs-attr">-y</span>
+nimble build <span class="hljs-attr">-d</span>:danger</code></pre>
 <p>This will download and install nimterop in the standard Nimble package location, typically <code>~/.nimble</code>. Once installed, it can be imported into any Nim program.</p>
-<h2>Usage</h2>
+<h2 id="readme-usage">Usage</h2>
 <p>Nimterop can be used in three ways:</p>
 <ul>
 <li>Creating a wrapper file - a <code>.nim</code> file that contains calls to the high-level API that can download and build the C library as well as generate the required Nim code to interface with the library. This wrapper file can then be imported into Nim code like any other module and it will be processed at compile time.</li>
@@ -128,29 +228,53 @@ nimble build -d:danger
 <li>Using the command line <code>toast</code> tool to generate the Nim code which can then be stored into a file and imported separately.</li>
 </ul>
 <p>Any combination of the above is possible - only download, build or wrapping and nimterop avoids imposing any particular workflow.</p>
-<p>Refer to <a href="CHANGES.md">CHANGES.md</a> for history and information around breaking changes.</p>
-<h3>Build API</h3>
+<p>Refer to <a href="https://github.com/genotrance/nimterop/blob/HEAD/CHANGES.md">CHANGES.md</a> for history and information around breaking changes.</p>
+<h3 id="readme-build-api">Build API</h3>
 <p>Creating a wrapper has two parts, the first is to setup the C library. This includes downloading it or finding it if already installed, and building it if applicable. The <code>getHeader()</code> high-level API provides all of this functionality as a convenience. The following <code>.nim</code> wrapper file is an example of using the high-level <code>getHeader()</code> API to perform all building, wrapping and linking automatically:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nimterop</span><span class="op">/</span>[<span class="ide">build</span>, <span class="ide">cimport</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">static</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">cDebug</span>()                                                <span class="com"># Print wrapper to stdout</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">const</span></div></div><div class="line"><div class="line-content">  <span class="ide">baseDir</span> <span class="op">=</span> <span class="ide">getProjectCacheDir</span>(<span class="str">&quot;testwrapper&quot;</span>)             <span class="com"># Download library within nimcache</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">getHeader</span>(</div></div><div class="line"><div class="line-content">  <span class="str">&quot;header.h&quot;</span>,                                             <span class="com"># The header file to wrap, full path is returned in `headerPath`</span></div></div><div class="line"><div class="line-content">  <span class="ide">giturl</span> <span class="op">=</span> <span class="str">&quot;https://github.com/username/repo&quot;</span>,            <span class="com"># Git repo URL</span></div></div><div class="line"><div class="line-content">  <span class="ide">dlurl</span> <span class="op">=</span> <span class="str">&quot;https://website.org/download/repo-$1.tar.gz&quot;</span>,  <span class="com"># Download URL for archive or raw file</span></div></div><div class="line"><div class="line-content">  <span class="ide">conanuri</span> <span class="op">=</span> <span class="str">&quot;repo/$1&quot;</span>,                                   <span class="com"># Conan.io URI</span></div></div><div class="line"><div class="line-content">  <span class="ide">jbburi</span> <span class="op">=</span> <span class="str">&quot;repo/$1&quot;</span>,                                     <span class="com"># BinaryBuilder.org URI</span></div></div><div class="line"><div class="line-content">  <span class="ide">outdir</span> <span class="op">=</span> <span class="ide">baseDir</span>,                                       <span class="com"># Where to download/build/search</span></div></div><div class="line"><div class="line-content">  <span class="ide">conFlags</span> <span class="op">=</span> <span class="str">&quot;--disable-comp --enable-feature&quot;</span>,           <span class="com"># Flags to pass configure script</span></div></div><div class="line"><div class="line-content">  <span class="ide">cmakeFlags</span> <span class="op">=</span> <span class="str">&quot;-DENABLE_STATIC_LIB=ON&quot;</span>                   <span class="com"># Flags to pass to Cmake</span></div></div><div class="line"><div class="line-content">  <span class="ide">altNames</span> <span class="op">=</span> <span class="str">&quot;hdr&quot;</span>                                        <span class="com"># Alterate names of the library binary, full path returned in `headerLPath`</span></div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Wrap headerPath as returned from getHeader() and link statically</span></div></div><div class="line"><div class="line-content"><span class="com"># or dynamically depending on user input</span></div></div><div class="line"><div class="line-content"><span class="kwd">when</span> <span class="kwd">not</span> <span class="ide">isDefined</span>(<span class="ide">headerStatic</span>):</div></div><div class="line"><div class="line-content">  <span class="ide">cImport</span>(<span class="ide">headerPath</span>, <span class="ide">recurse</span> <span class="op">=</span> <span class="ide">true</span>, <span class="ide">dynlib</span> <span class="op">=</span> <span class="str">&quot;headerLPath&quot;</span>)       <span class="com"># Pass dynlib if not static link</span></div></div><div class="line"><div class="line-content"><span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">cImport</span>(<span class="ide">headerPath</span>, <span class="ide">recurse</span> <span class="op">=</span> <span class="ide">true</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> nimterop/[build, cimport]
+
+<span class="hljs-keyword">static</span>:
+  cDebug()                                                <span class="hljs-comment"># Print wrapper to stdout</span>
+
+<span class="hljs-keyword">const</span>
+  baseDir = getProjectCacheDir(<span class="hljs-string">"testwrapper"</span>)             <span class="hljs-comment"># Download library within nimcache</span>
+
+getHeader(
+  <span class="hljs-string">"header.h"</span>,                                             <span class="hljs-comment"># The header file to wrap, full path is returned in `headerPath`</span>
+  giturl = <span class="hljs-string">"https://github.com/username/repo"</span>,            <span class="hljs-comment"># Git repo URL</span>
+  dlurl = <span class="hljs-string">"https://website.org/download/repo-$1.tar.gz"</span>,  <span class="hljs-comment"># Download URL for archive or raw file</span>
+  conanuri = <span class="hljs-string">"repo/$1"</span>,                                   <span class="hljs-comment"># Conan.io URI</span>
+  jbburi = <span class="hljs-string">"repo/$1"</span>,                                     <span class="hljs-comment"># BinaryBuilder.org URI</span>
+  outdir = baseDir,                                       <span class="hljs-comment"># Where to download/build/search</span>
+  conFlags = <span class="hljs-string">"--disable-comp --enable-feature"</span>,           <span class="hljs-comment"># Flags to pass configure script</span>
+  cmakeFlags = <span class="hljs-string">"-DENABLE_STATIC_LIB=ON"</span>                   <span class="hljs-comment"># Flags to pass to Cmake</span>
+  altNames = <span class="hljs-string">"hdr"</span>                                        <span class="hljs-comment"># Alterate names of the library binary, full path returned in `headerLPath`</span>
+)
+
+<span class="hljs-comment"># Wrap headerPath as returned from getHeader() and link statically</span>
+<span class="hljs-comment"># or dynamically depending on user input</span>
+<span class="hljs-keyword">when</span> <span class="hljs-keyword">not</span> isDefined(headerStatic):
+  cImport(headerPath, recurse = <span class="hljs-literal">true</span>, dynlib = <span class="hljs-string">"headerLPath"</span>)       <span class="hljs-comment"># Pass dynlib if not static link</span>
+<span class="hljs-keyword">else</span>:
+  cImport(headerPath, recurse = <span class="hljs-literal">true</span>)</code></pre>
 <p>Module documentation for the build API can be found <a href="https://nimterop.github.io/nimterop/build.html">here</a>. Refer to the <code>tests</code> directory for additional examples on how the library can be used. Also, check out the <a href="https://github.com/nimterop/nimterop/wiki/Wrappers">wiki</a> for a list of all known wrappers that have been created using nimterop. They will provide real world examples of how to wrap libraries. Please do add your project once you are done so that others can benefit from your work.</p>
-<h4>Download / Search</h4>
+<h4 id="readme-download--search">Download / Search</h4>
 <p>The above wrapper is generic and allows the end user to control how it works. Note that <code>headerPath</code> is derived from <code>header.h</code> so if you have <code>SDL.h</code> as the argument to <code>getHeader()</code>, it generates <code>SDLPath</code> and <code>SDLLPath</code> and is controlled by <code>-d:SDLStatic</code>, <code>-d:SDLGit</code> and so forth.</p>
 <ul>
 <li>If the library is already installed in <code>/usr/include</code> then the <code>-d:headerStd</code> define to Nim can be used to instruct <code>getHeader()</code> to search for <code>header.h</code> in the standard system path.</li>
-<li>If the library needs to be downloaded, the user can use <code>-d:headerGit</code> to clone the source from the specified git URL, <code>-d:headerDL</code> to get the source from download URL, <code>-d:headerConan</code> to download from https://conan.io/center or <code>-d:headerJBB</code> to download from https://binarybuilder.org.
-<ul>
+<li>If the library needs to be downloaded, the user can use <code>-d:headerGit</code> to clone the source from the specified git URL, <code>-d:headerDL</code> to get the source from download URL, <code>-d:headerConan</code> to download from <a href="https://conan.io/center">https://conan.io/center</a> or <code>-d:headerJBB</code> to download from <a href="https://binarybuilder.org/">https://binarybuilder.org</a>.<ul>
 <li>The <code>-d:headerSetVer=X.Y.Z</code> flag can be used to specify which version to download. It is used as the tag name for Git and for DL, Conan and JBB, it replaces <code>$1</code> in the URL if specified.</li>
 </ul>
 </li>
 <li>If no flag is provided, <code>getHeader()</code> simply looks for the library in <code>outdir</code>. The user could use Git submodules or manually download or check-in the library to that directory and <code>getHeader()</code> will use it directly.</li>
 </ul>
-<h4>Pre build</h4>
+<h4 id="readme-pre-build">Pre build</h4>
 <p><code>getHeader()</code> provides a <code>headerPreBuild()</code> hook that gets called after the library is downloaded but before it is built. This allows for any manipulations of the source files or build scripts before build. <a href="https://github.com/genotrance/nimarchive/blob/master/nimarchive/archive.nim">archive</a> has such an example.</p>
 <p>The build API also includes various compile time helper procs that aid in file manipulation, Cmake shortcuts, library linking, etc. Refer to <a href="https://nimterop.github.io/nimterop/build.html">build</a> for more details.</p>
-<h4>Build</h4>
+<h4 id="readme-build">Build</h4>
 <p>Nimterop currently supports <code>configure</code> and <code>cmake</code> based building of libraries, with <code>cmake</code> taking precedence if a project supports both. Nimterop verifies that the tool selected is available and notifies the user if any issues are found. Bash is required on Windows for <code>configure</code> and the binary shipped with Git has been tested.</p>
 <p>Flags can be specified to these tools via <code>getHeader()</code> or directly via the underlying <code>configure()</code> and <code>cmake()</code> calls. Once the build scripts are ready, <code>getHeader()</code> then calls <code>make()</code>. At every step, <code>getHeader()</code> checks for the presence of created artifacts and does not redo steps that have been successfully completed.</p>
-<h4>Linking</h4>
+<h4 id="readme-linking">Linking</h4>
 <p>If <code>-d:headerStatic</code> is specified, <code>getHeader()</code> will return the static library path in <code>headerLPath</code>. The wrapper writer can check for this and call <code>cImport()</code> accordingly as in the example above. If <code>-d:headerStatic</code> is omitted, the dynamic library is returned in <code>headerLPath</code>.</p>
 <p>All dependency libraries (supported by Conan and JBB) will be returned in <code>headerLDeps</code>. Static libraries and dependencies are automatically linked using <code>cPassL()</code>. Conan shared libs typically include dependencies compiled in whereas JBB shared libs expect the required dependencies to be in the same location or in <code>LD_LIBRARY_PATH</code>. <code>conanFlags</code> and <code>jbbFlags</code> can be used to skip required dependencies from being downloaded in case another source is preferred. This can be done with <code>skip=pkg1,pkg2</code> to these flags.</p>
 <p><code>getHeader()</code> searches for libraries based on the header name by default:</p>
@@ -161,40 +285,54 @@ nimble build -d:danger
 </ul>
 <p>If a library has a different header and library binary name, <code>altNames</code> can be used to configure an alternate name of library binary.</p>
 <ul>
-<li>For example, Bzip2 has <code>bzlib.h</code> but the library is <code>libbz2.so</code> so <code>altNames = &quot;bz2&quot;</code>.</li>
-<li>In the example above, <code>altNames = &quot;hdr&quot;</code> so <code>getHeader()</code> will look for <code>libhdr.so</code>, <code>hdr.dll</code>, etc.</li>
+<li>For example, Bzip2 has <code>bzlib.h</code> but the library is <code>libbz2.so</code> so <code>altNames = "bz2"</code>.</li>
+<li>In the example above, <code>altNames = "hdr"</code> so <code>getHeader()</code> will look for <code>libhdr.so</code>, <code>hdr.dll</code>, etc.</li>
 <li>See <a href="https://github.com/genotrance/nimarchive/blob/master/nimarchive/bzlib.nim">bzlib.nim</a> for an example.</li>
 </ul>
 <p><a href="https://github.com/nimterop/nimterop/blob/master/tests/lzma.nim">lzma.nim</a> is an example of a library that allows both static and dynamic linking.</p>
-<h4>User control</h4>
+<h4 id="readme-user-control">User control</h4>
 <p>The <code>-d:xxxYYY</code> Nim define flags have already been described above and can be specified on the command line or in a nim.cfg file. It is also possible to specify them within the wrapper itself using <code>setDefines()</code> if required. Further, all defines, regardless of how they are specified, can be generically checked using <code>isDefined()</code>.</p>
 <p>If more fine-tuned control is desired over the build process, it is possible to manually control all steps that <code>getHeader()</code> performs by directly using the API provided by <a href="https://nimterop.github.io/nimterop/build.html">build</a>. Note also that there is no requirement to use these APIs to setup the library. Any other established mechanisms can be used to do so any limitations imposed by Nimterop are unintentional and feedback is most welcome.</p>
-<h3>Wrapper API</h3>
+<h3 id="readme-wrapper-api">Wrapper API</h3>
 <p>Once the C library is setup, the next step is to generate code that inform Nim of all the types and functions that are available. Following is a simple example covering the API:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nimterop</span><span class="op">/</span><span class="ide">cimport</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">static</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">cDebug</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">cDisableCaching</span>()           <span class="com"># Regenerate Nim wrapper every time</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">cDefine</span>(<span class="str">&quot;HAS_ABC&quot;</span>)            <span class="com"># Set #defines for preprocessor and compiler</span></div></div><div class="line"><div class="line-content"><span class="ide">cDefine</span>(<span class="str">&quot;HAS_ABC&quot;</span>, <span class="str">&quot;DEF&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">cIncludeDir</span>(<span class="str">&quot;clib/include&quot;</span>)   <span class="com"># Setup any include directories</span></div></div><div class="line"><div class="line-content"><span class="ide">cExclude</span>(<span class="str">&quot;clib/file.h&quot;</span>)       <span class="com"># Exclude file from wrapped output</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">cImport</span>(<span class="str">&quot;clib.h&quot;</span>)             <span class="com"># Generate wrappers for header specified</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">cCompile</span>(<span class="str">&quot;clib/src/*.c&quot;</span>)      <span class="com"># Compile in any implementation source files</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> nimterop/cimport
+
+<span class="hljs-keyword">static</span>:
+  cDebug()
+  cDisableCaching()           <span class="hljs-comment"># Regenerate Nim wrapper every time</span>
+
+cDefine(<span class="hljs-string">"HAS_ABC"</span>)            <span class="hljs-comment"># Set #defines for preprocessor and compiler</span>
+cDefine(<span class="hljs-string">"HAS_ABC"</span>, <span class="hljs-string">"DEF"</span>)
+
+cIncludeDir(<span class="hljs-string">"clib/include"</span>)   <span class="hljs-comment"># Setup any include directories</span>
+cExclude(<span class="hljs-string">"clib/file.h"</span>)       <span class="hljs-comment"># Exclude file from wrapped output</span>
+
+cImport(<span class="hljs-string">"clib.h"</span>)             <span class="hljs-comment"># Generate wrappers for header specified</span>
+
+cCompile(<span class="hljs-string">"clib/src/*.c"</span>)      <span class="hljs-comment"># Compile in any implementation source files</span></code></pre>
 <p>All <code>{.compileTime.}</code> procs must be used in a compile time context, like <code>cDebug()</code> and <code>cDisableCaching()</code> above.</p>
 <p>Module documentation for the wrapper API can be found <a href="https://nimterop.github.io/nimterop/cimport.html">here</a>.</p>
-<h4>Preprocessing</h4>
+<h4 id="readme-preprocessing">Preprocessing</h4>
 <p>In order to leverage the preprocessor, certain projects might need <code>cDefine()</code> calls to set <code>#define</code> values. Simpler library may have documentation that cover this but larger ones will rely on build tools that discover and set values in a <code>config.h</code> which is loaded with <code>#include</code>. Projects might also require some <code>cIncludeDir()</code> calls to specify paths to directories that contain other headers. This might be within the library or refer to another library.</p>
 <p>The wrapper API always runs headers through the C preprocessor before wrapping. Details on why are discussed further down.</p>
 <p>By default, the <code>$CC</code> environment variable is used for the compiler path. If not found, <code>toast</code> defaults to <code>gcc</code>.</p>
-<h4>Wrapping</h4>
+<h4 id="readme-wrapping">Wrapping</h4>
 <p>The <code>cImport()</code> call invokes the <code>toast</code> binary with appropriate command line flags including any <code>cDefine()</code> and <code>cInclude()</code> parameters configured. The output of <code>toast</code> is then pulled into the module as Nim code and printed if <code>cDebug()</code> is specified. This allows for an end user to simply import the wrapper into their code and access the library API as Nim types and procs. Output is cached to save time on subsequent runs. It is also possible to just redirect the output to a file and import that instead if preferred.</p>
-<p>The <code>recurse</code> flag can be set to enable the recursion capability which runs through all #include files in the header. If the library needs to be dyamically linked using Nim&apos;s <code>dynlib</code> pragma, the <code>dynlib = &quot;constName&quot;</code> attribute can be set to generate wrappers that load the DLL automatically. Without <code>dynlib</code>, static link is assumed so it is the user&apos;s responsibility to link the library.</p>
+<p>The <code>recurse</code> flag can be set to enable the recursion capability which runs through all #include files in the header. If the library needs to be dyamically linked using Nim's <code>dynlib</code> pragma, the <code>dynlib = "constName"</code> attribute can be set to generate wrappers that load the DLL automatically. Without <code>dynlib</code>, static link is assumed so it is the user's responsibility to link the library.</p>
 <p>There may be cases where the wrapper generated by <code>toast</code> for certain types or procs is not preferred, or may be skipped or altogether wrong due to limitations or bugs. In these instances, the <code>cOverride()</code> macro can be used to define consts, types or procs to use in place of the wrapper generated output. <code>cImport()</code> will forward this information to <code>toast</code> and the values will be inserted in context in the generated wrapper. This allows wrapper authors to work around tool limitations or to improve the wrapper output - say change <code>ptr X</code> to <code>var X</code> or to create more Nim friendly types or proc signatures.</p>
-<p>Several C libraries also use leading and/or trailing <code>_</code> in identifiers and since Nim does not allow this, the <code>cPlugin()</code> macro can be used to modify such symbols or <code>cSkipSymbol()</code> them altogether. Instead of a full <code>cPlugin()</code> section, it might also be preferred to set <code>flags = &quot;-E_ -F_&quot;</code> to the <code>cImport()</code> call to trim out such characters. These features can also be used to remove common prefixes like <code>SDL_</code> to generate a cleaner wrapper. The <code>--replace | -G</code> flag can be used for replacements. <code>cPlugin()</code> is real Nim code though so anything Nim allows is fair game. Note that <code>cPlugin()</code> overrides any <code>-E -F -G</code> flags. Also, behind the scenes, <code>cOverride()</code> is communicated to <code>toast</code> via <code>cPlugin()</code>.</p>
+<p>Several C libraries also use leading and/or trailing <code>_</code> in identifiers and since Nim does not allow this, the <code>cPlugin()</code> macro can be used to modify such symbols or <code>cSkipSymbol()</code> them altogether. Instead of a full <code>cPlugin()</code> section, it might also be preferred to set <code>flags = "-E_ -F_"</code> to the <code>cImport()</code> call to trim out such characters. These features can also be used to remove common prefixes like <code>SDL_</code> to generate a cleaner wrapper. The <code>--replace | -G</code> flag can be used for replacements. <code>cPlugin()</code> is real Nim code though so anything Nim allows is fair game. Note that <code>cPlugin()</code> overrides any <code>-E -F -G</code> flags. Also, behind the scenes, <code>cOverride()</code> is communicated to <code>toast</code> via <code>cPlugin()</code>.</p>
 <p>If the same <code>cPlugin()</code> is needed in multiple wrapper files, the code can be moved into a standalone file and be used with the <code>cPluginPath()</code> call.</p>
 <p>Lastly, <code>c2nImport()</code> provides access to calling <code>c2nim</code> from the wrapper instead of <code>toast</code>. Note that <code>c2nImport()</code> does not use any of the above described features like <code>cPlugin()</code> and needs to be controlled with <code>c2nim</code> specific flags via the <code>flags</code> param.</p>
-<h4>Header vs. Dynlib</h4>
+<h4 id="readme-header-vs-dynlib">Header vs. Dynlib</h4>
 <p>Nim provides some flexibility when it comes to using C/C++ libraries. In order to understand this better, some Nim pragmas need to be introduced. The main one is <code>{.importc.}</code> which informs Nim to use a symbol defined in a C library. This applies to both types and procs but how Nim should find the symbol is slightly different for each.</p>
-<p>For types, <code>{.header: &quot;header.h&quot;.}</code> informs Nim that <code>header.h</code> has the symbol and to <code>#include &quot;header.h&quot;</code> in the generated code. However, types can be mostly recreated in pure Nim so it is also possible to omit both <code>{.importc.}</code> and <code>{.header}</code> and it will work just fine except with a different name in the generated C code. This allows the user to compile the wrapper without requiring <code>header.h</code> to be present.</p>
+<p>For types, <code>{.header: "header.h".}</code> informs Nim that <code>header.h</code> has the symbol and to <code>#include "header.h"</code> in the generated code. However, types can be mostly recreated in pure Nim so it is also possible to omit both <code>{.importc.}</code> and <code>{.header}</code> and it will work just fine except with a different name in the generated C code. This allows the user to compile the wrapper without requiring <code>header.h</code> to be present.</p>
 <p>For functions, <code>{.header.}</code> works the same as types and can be omitted if preferred. The <code>{.importc.}</code> pragma is still required, unlike types since functions need to be linked to the implementation in the library. The user will need to provide this information at link time with <code>cPassL()</code> and linking to a library with <code>-lheader</code> or <code>path/to/libheader.a</code>. It is also possible to just use <code>cCompile()</code> or <code>{.compile.}</code> to compile some C source files which contain the implementation.</p>
 <p>While <code>{.header.}</code> can be omitted for convenience, it does prevent wrapping of <code>static inline</code> functions as well as type checking of the wrapper ABI with <code>-d:checkAbi</code> at compile time. Further, anonymous nested structs/unions within unions will be rendered incorrectly by Nim since it is unaware of the true memory structure of the type. The user will need to choose based on the library in question.</p>
-<p>Going further, the <code>{.dynlib: &quot;path/to/libheader.so&quot;.}</code> pragma can be used to inform Nim to load the library at runtime and link the function instead of linking at compile time. This enables creation of a wrapper that does not need the library present at compile time.</p>
+<p>Going further, the <code>{.dynlib: "path/to/libheader.so".}</code> pragma can be used to inform Nim to load the library at runtime and link the function instead of linking at compile time. This enables creation of a wrapper that does not need the library present at compile time.</p>
 <p>Now that this is understood, a user might want any combination of the above in the wrapper rendered by Nimterop. This can be controlled with various flags to <code>cImport()</code> and <code>toast</code>.</p>
 <ul>
-<li>By default, generated wrappers will include the <code>{.header, importc.}</code> pragmas for types and procs. This can be disabled with the <code>--noHeader | -H</code> flag to <code>toast</code> or <code>flags = &quot;-H&quot;</code> param to <code>cImport()</code> which will remove <code>{.header}</code> for both and <code>{.importc.}</code> for types only.</li>
-<li>By default, generated wrappers will assume that the user will link the library implementation themselves. The <code>--dynlib | -l</code> flag to <code>toast</code> or <code>dynlib = &quot;headerLPath&quot;</code> param to <code>cImport()</code> will configure the wrapper to generate <code>{.dynlib.}</code> pragmas for procs.</li>
+<li>By default, generated wrappers will include the <code>{.header, importc.}</code> pragmas for types and procs. This can be disabled with the <code>--noHeader | -H</code> flag to <code>toast</code> or <code>flags = "-H"</code> param to <code>cImport()</code> which will remove <code>{.header}</code> for both and <code>{.importc.}</code> for types only.</li>
+<li>By default, generated wrappers will assume that the user will link the library implementation themselves. The <code>--dynlib | -l</code> flag to <code>toast</code> or <code>dynlib = "headerLPath"</code> param to <code>cImport()</code> will configure the wrapper to generate <code>{.dynlib.}</code> pragmas for procs.</li>
 </ul>
 <p>This results in four supported cases:</p>
 <ol>
@@ -206,20 +344,20 @@ nimble build -d:danger
 <p>Creation of a standalone wrapper (case 4) which does not require the header or library at compile time will require an explicit <code>--noHeader</code> and <code>--dynlib</code>.</p>
 <p>More documentation on on these pragmas can be found in the Nim manual:</p>
 <ul>
-<li>  <a href="https://nim-lang.org/docs/manual.html#foreign-function-interface-importc-pragma">{.importc.}</a></li>
-<li>  <a href="https://nim-lang.org/docs/manual.html#implementation-specific-pragmas-header-pragma">{.header.}</a></li>
-<li>  <a href="https://nim-lang.org/docs/manual.html#foreign-function-interface-dynlib-pragma-for-import">{.dynlib.}</a></li>
-<li>  <a href="https://nim-lang.org/docs/manual.html#implementation-specific-pragmas-passl-pragma">{.passL.}</a></li>
-<li>  <a href="https://nim-lang.org/docs/manual.html#implementation-specific-pragmas-compile-pragma">{.compile.}</a></li>
+<li><a href="https://nim-lang.org/docs/manual.html#foreign-function-interface-importc-pragma">{.importc.}</a></li>
+<li><a href="https://nim-lang.org/docs/manual.html#implementation-specific-pragmas-header-pragma">{.header.}</a></li>
+<li><a href="https://nim-lang.org/docs/manual.html#foreign-function-interface-dynlib-pragma-for-import">{.dynlib.}</a></li>
+<li><a href="https://nim-lang.org/docs/manual.html#implementation-specific-pragmas-passl-pragma">{.passL.}</a></li>
+<li><a href="https://nim-lang.org/docs/manual.html#implementation-specific-pragmas-compile-pragma">{.compile.}</a></li>
 </ul>
-<h4>Compiling the source</h4>
+<h4 id="readme-compiling-the-source">Compiling the source</h4>
 <p>The job of building and compiling the underlying C library is best left to the build mechanism selected by the library author so using <code>getHeader()</code> is recommended. For simpler projects with a few <code>.c</code> files though, <code>cCompile()</code> should be more than enough. It is not recommended for larger projects which heavily rely on functionality offered by build tools. Recreating reliable logic in Nim can be tedious and one can expect minimal support from that author if their tested build mechanism is not used.</p>
-<h3>Docs API</h3>
+<h3 id="readme-docs-api">Docs API</h3>
 <p>Nimterop also provides a <a href="https://nimterop.github.io/nimterop/docs.html">docs</a> API which can be used to generate documentation from the generated wrappers. This can be added as a task in the <code>.nimble</code> or <code>.nims</code> file for convenience. See <a href="https://github.com/genotrance/nimarchive/blob/master/nimarchive.nimble">nimarchive.nimble</a> for an example.</p>
-<h3>Command line API</h3>
+<h3 id="readme-command-line-api">Command line API</h3>
 <p>The <code>toast</code> binary can also be used directly on the CLI, similar to <code>c2nim</code>. These flags can be specified on the command line or via a file, one or more flags per line, and the path provided to <code>toast</code> instead, or a combination. The file contents will be expanded in place.</p>
 <p>Note: unlike the wrapper API, the <code>-p | --preprocess</code> flag is not enabled by default but is <em>highly</em> recommended.</p>
-<pre>  <code>&gt; toast -h
+<pre><code>&gt; toast -h
 Usage:
   main [optional-params] C/C++ source/header(s) and command line file(s)
 Options:
@@ -227,23 +365,23 @@ Options:
   --help-syntax                           advanced: prepend,plurals,..
   -k, --check          bool      false    check generated wrapper with compiler
   --compile=           strings   {}       create {.compile.} entries in generated wrapper
-  -C=, --convention=   string    &quot;cdecl&quot;  calling convention for wrapped procs
+  -C=, --convention=   string    "cdecl"  calling convention for wrapped procs
   -d, --debug          bool      false    enable debug output
   -D=, --defines=      strings   {}       definitions to pass to preprocessor
-  -l=, --dynlib=       string    &quot;&quot;       {.dynlib.} pragma to import symbols - Nim const string or
+  -l=, --dynlib=       string    ""       {.dynlib.} pragma to import symbols - Nim const string or
                                           file path
   -X=, --exclude=      strings   {}       files or directories to exclude from the wrapped output
   -f=, --feature=      Features  {}       flags to enable experimental features
   -I=, --includeDirs=  strings   {}       include directory to pass to preprocessor
-  -m=, --mode=         string    &quot;&quot;       language parser: c or cpp
-  --nim=               string    &quot;nim&quot;    use a particular Nim executable
+  -m=, --mode=         string    ""       language parser: c or cpp
+  --nim=               string    "nim"    use a particular Nim executable
   -c, --noComments     bool      false    exclude top-level comments from output
   -H, --noHeader       bool      false    skip {.header.} pragma in wrapper
-  -o=, --output=       string    &quot;&quot;       file to output content - default: stdout
+  -o=, --output=       string    ""       file to output content - default: stdout
   --passC=             strings   {}       create {.passC.} entries in generated wrapper
   --passL=             strings   {}       create {.passL.} entries in generated wrapper
   -a, --past           bool      false    print AST output
-  --pluginSourcePath=  string    &quot;&quot;       nim file to build and load as a plugin
+  --pluginSourcePath=  string    ""       nim file to build and load as a plugin
   -n, --pnim           bool      false    print Nim output
   -E=, --prefix=       strings   {}       strip prefix from identifiers
   -p, --preprocess     bool      false    run preprocessor on header
@@ -254,100 +392,39 @@ Options:
   -O=, --symOverride=  strings   {}       skip generating specified symbols
   -T=, --typeMap=      strings   {}       map instances of type X to Y - e.g. ABC=cint
 </code></pre>
-<h2>Why nimterop</h2>
+<h2 id="readme-why-nimterop">Why nimterop</h2>
 <p>Nim has one of the best FFI you can find - importing C/C++ is supported out of the box. All you need to provide is type and proc definitions for Nim to interop with C/C++ binaries. Generation of these wrappers is easy for simple libraries but can quickly get out of hand. <a href="https://github.com/nim-lang/c2nim">c2nim</a> greatly helps here by parsing and converting C/C++ into Nim but is limited due to the complex and constantly evolving C/C++ grammar. <a href="https://github.com/genotrance/nimgen">nimgen</a> mainly focused on automating the wrapping process with <code>c2nim</code> and filled some holes but is again limited to <code>c2nim</code> capabilities.</p>
 <p>The goal of nimterop is to leverage the <a href="http://tree-sitter.github.io/tree-sitter/">tree-sitter</a> engine to parse C/C++ code and then convert relevant portions of the AST into Nim definitions. <a href="https://github.com/tree-sitter">tree-sitter</a> is a Github sponsored project that can parse a variety of languages into an AST which is then leveraged by the <a href="https://atom.io/">Atom</a> editor for syntax highlighting and code folding. The advantages of this approach are multifold:</p>
 <ul>
-<li>Benefit from the tree-sitter community&apos;s ongoing investment into language parsing</li>
+<li>Benefit from the tree-sitter community's ongoing investment into language parsing</li>
 <li>Wrap what is recognized in the AST rather than completely failing due to parsing errors</li>
 </ul>
 <p>The tree-sitter library is limited though - it may fail on some advanced language constructs but is designed to handle them gracefully since it is expected to have bad code while actively typing in an editor. When an error is detected, tree-sitter includes an ERROR node at that location in the AST. At this time, <code>cImport()</code> will complain and continue if it encounters any errors. Depending on how severe the errors are, compilation may succeed or fail. Glaring issues will be communicated to the tree-sitter team but their goals may not always align with those of this project.</p>
 <p>It is debatable whether a syntax highlighting engine like <code>tree-sitter</code> is the most reliable method to convert C code into AST. However, it is lightweight, cross-platform with no dependencies and handles error conditions gracefully. It has produced usable wrappers for C libraries though things could get murky when considering C++ but that will be a topic for another day. Nimterop relies heavily on the preprocessor, as discussed next, so having an engine which can run anywhere has been worth the compromise. Only time will tell though.</p>
-<h3>Preprocessing</h3>
+<h3 id="readme-preprocessing-1">Preprocessing</h3>
 <p>The wrapper API always runs headers through the C preprocessor before wrapping, unlike the command line interface where the <code>-p | --preprocess</code> flag is not set by default but <em>highly</em> recommended. This is because almost all platform, compiler and package discovery is handled by build tools like <code>configure</code> and <code>cmake</code> which then use preprocessor <code>#define</code> values to tweak what C code is applicable for that platform. While parsing preprocessor macros is possible in tools like <code>toast</code>, given how dependent the <code>#ifdef</code> branches are on values provided by these and many other build tools, preprocessing seems is best left to them than attempting to self-discover or intercept that information.</p>
 <p>Nimterop is still able to wrap most relevant <code>#define</code> like numbers and strings thanks to <code>gcc -E</code> providing the sufficient detail in its output. Many C libraries also use <code>#define</code> templates for some of their user facing API and providing that functionality in Nim is on the Nimterop roadmap.</p>
 <p>The con of this approach of delegating to the preprocessor is that the Nim wrapper generated by Nimterop is no longer portable despite being Nim code. A wrapper rendered on Linux might not work on Windows since some APIs may not be available or inappropriate, integer sizes might be wrong, types could be missing and many other possible issues. But none of this is easily or accurately known at the Nim level since it would require input from the build tools which already work well with the preprocessor or have to be completely reimplemented within Nim. Neither approach that bypasses such build tools would be supported by the library author.</p>
 <p>This is part of the reason why Nimterop provides a wrapper API so that the generation of wrappers is Nim code that can be rendered as part of the build process on the target platform. It helps to think of Nimterop as a build time tool like <code>cmake</code> that renders artifacts on the target rather than a tool whose generated artifacts should be checked into source control. Regardless, both the wrapper API and the <code>toast</code> command line still allow saving the wrapper output to a file to be stored in source control since it might work well enough for many projects.</p>
-<h2>Credits</h2>
+<h2 id="readme-credits">Credits</h2>
 <p>Nimterop depends on <a href="http://tree-sitter.github.io/tree-sitter/">tree-sitter</a> and all licensing terms of <a href="https://github.com/tree-sitter/tree-sitter/blob/master/LICENSE">tree-sitter</a> apply to the usage of this package. The tree-sitter functionality is pulled and wrapped using nimterop itself.</p>
-<p>Thank you to all the <a href="https://github.com/nimterop/nimterop/graphs/contributors">contributors</a>, issue submitters, various people in <a href="irc://freenode.net/nim">#nim</a> and users for helping improve Nimterop over the years.</p>
-<h2>Feedback</h2>
+<p>Thank you to all the <a href="https://github.com/nimterop/nimterop/graphs/contributors">contributors</a>, issue submitters, various people in <a>#nim</a> and users for helping improve Nimterop over the years.</p>
+<h2 id="readme-feedback">Feedback</h2>
 <p>Nimterop is a work in progress and any feedback or suggestions are welcome. It is hosted on <a href="https://github.com/nimterop/nimterop">GitHub</a> with an MIT license so issues, forks and PRs are most appreciated.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/genotrance/nimterop">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

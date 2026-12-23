@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>lockfree · Nim Package Directory</title>
+  <meta name="description" content="Lock-free queues, SMR, and managed-payload types for Nim.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/lockfree.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="lockfree · Nim Package Directory">
+  <meta property="og:description" content="Lock-free queues, SMR, and managed-payload types for Nim.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/lockfree.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/lockfree.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="lockfree · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="lockfree · Nim Package Directory">
+  <meta name="twitter:description" content="Lock-free queues, SMR, and managed-payload types for Nim.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/lockfree.jpg">
+  <meta name="twitter:image:alt" content="lockfree · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  
+  <script src="/js/app.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:lockfree"
+           data-pagefind-sort="catalog:1279" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">lockfree</h1>
+      <span class="version">0.6.7</span>
+      
+      
+    </div>
+    <p>Lock-free queues, SMR, and managed-payload types for Nim.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=concurrency">concurrency</a>
+      
+        <a class="tag" href="/?tag=lock-free">lock-free</a>
+      
+        <a class="tag" href="/?tag=queues">queues</a>
+      
+        <a class="tag" href="/?tag=smr">smr</a>
+      
+        <a class="tag" href="/?tag=ebr">ebr</a>
+      
+        <a class="tag" href="/?tag=spmc">spmc</a>
+      
+        <a class="tag" href="/?tag=mpsc">mpsc</a>
+      
+        <a class="tag" href="/?tag=mpmc">mpmc</a>
+      
+        <a class="tag" href="/?tag=spsc">spsc</a>
+      
+        <a class="tag" href="/?tag=channels">channels</a>
+      
+        <a class="tag" href="/?tag=ring-buffer">ring-buffer</a>
+      
+        <a class="tag" href="/?tag=c-abi">c-abi</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
+            
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use lockfree">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install lockfree">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/elijahr/lockfree">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Elijah Shaw-Rutschman</dd>
+          <dt>Owner</dt> <dd>elijahr</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-12-14</dd>
+          <dt>Stars</dt> <dd>2</dd>
+          
+          <dt>Forks</dt> <dd>2</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/elijahr/lockfree/releases/tag/v0.6.7">v0.6.7</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/elijahr/lockfree/blob/HEAD/lockfree.nimble">lockfree.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (3)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.2.10</a></li>
+            
+              <li><a href="/pkg/unittest2.html">unittest2</a></li>
+            
+              <li><a href="/pkg/typestates.html">typestates &gt;= 0.14.0 &amp; &lt; 0.15.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (2)</summary>
+          <ul><li><a href="/pkg/debra.html">debra</a></li><li><a href="/pkg/lockfreequeues.html">lockfreequeues</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>13</span></a>
+        
+        <a href="https://github.com/elijahr/lockfree/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/elijahr/lockfree/stargazers">2</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/elijahr/lockfree/forks">2</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/elijahr/lockfree/issues">1</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/elijahr/lockfree/pulls">10</a></dd></div>
+  </dl>
+  <p>Repository created 2026-06-14. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+  <p>No historical observations available yet.</p>
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/elijahr/lockfree/releases/tag/v0.6.7">v0.6.7</a><time datetime="2026-11-03">2026-11-03</time></td>
+          <td>2026-11-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elijahr/lockfree/releases/tag/v0.6.6">v0.6.6</a><time datetime="2026-10-30">2026-10-30</time></td>
+          <td>2026-10-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elijahr/lockfree/releases/tag/v0.6.5">v0.6.5</a><time datetime="2026-10-30">2026-10-30</time></td>
+          <td>2026-10-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elijahr/lockfree/releases/tag/v0.6.4">v0.6.4</a><time datetime="2026-10-30">2026-10-30</time></td>
+          <td>2026-10-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elijahr/lockfree/releases/tag/v0.6.3">v0.6.3</a><time datetime="2026-10-27">2026-10-27</time></td>
+          <td>2026-10-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elijahr/lockfree/releases/tag/v0.6.2">v0.6.2</a><time datetime="2026-10-25">2026-10-25</time></td>
+          <td>2026-10-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elijahr/lockfree/releases/tag/v0.6.1">v0.6.1</a><time datetime="2026-10-25">2026-10-25</time></td>
+          <td>2026-10-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elijahr/lockfree/releases/tag/v0.6.0">v0.6.0</a><time datetime="2026-10-22">2026-10-22</time></td>
+          <td>2026-10-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elijahr/lockfree/releases/tag/v0.5.0">v0.5.0</a><time datetime="2026-10-18">2026-10-18</time></td>
+          <td>2026-10-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elijahr/lockfree/releases/tag/v0.4.0">v0.4.0</a><time datetime="2026-10-17">2026-10-17</time></td>
+          <td>2026-10-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elijahr/lockfree/releases/tag/v0.3.0">v0.3.0</a><time datetime="2026-10-14">2026-10-14</time></td>
+          <td>2026-10-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elijahr/lockfree/releases/tag/v0.2.0">v0.2.0</a><time datetime="2026-10-12">2026-10-12</time></td>
+          <td>2026-10-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elijahr/lockfree/releases/tag/v0.1.0">v0.1.0</a><time datetime="2026-10-08">2026-10-08</time></td>
+          <td>2026-10-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/elijahr/lockfree/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <p><a href="https://github.com/elijahr/lockfree/actions/workflows/ci.yml"><img src="https://github.com/elijahr/lockfree/actions/workflows/ci.yml/badge.svg" alt="ci" loading="lazy" /></a>
+<a href="https://elijahr.github.io/lockfree"><img src="https://img.shields.io/badge/docs-latest-blue.svg" alt="docs" loading="lazy" /></a>
+<a href="https://github.com/elijahr/lockfree/blob/HEAD/LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT" loading="lazy" /></a>
+<a href="https://nim-lang.org/"><img src="https://img.shields.io/badge/nim-%3E%3D2.2.10-orange.svg" alt="Nim" loading="lazy" /></a>
+<a href="https://github.com/elijahr/lockfree/blob/HEAD/tests/"><img src="https://img.shields.io/badge/tests-500%2B%20passing-brightgreen.svg" alt="Tests" loading="lazy" /></a>
+<a href="https://github.com/elijahr/lockfree/blob/HEAD/tests/"><img src="https://img.shields.io/badge/sanitizers-TSAN%20%7C%20ASAN%20clean-success.svg" alt="Sanitizers" loading="lazy" /></a></p>
+<h1 id="readme-lockfree">lockfree</h1>
+<p>Lock-free concurrent data structures, communication channels, and safe memory reclamation for Nim and C.</p>
+<p>The <code>lockfree</code> library provides non-blocking concurrent programming primitives across single-producer, multi-producer, single-consumer, and multi-consumer topologies. It consolidates the implementations previously published under <code>lockfreequeues</code> and <code>nim-debra</code>.</p>
+<p>The package provides:</p>
+<ul>
+<li>Bounded ring buffers (<code>BQueue</code>) with static memory allocation and cache-line padded cells.</li>
+<li>128-bit hardware DWCAS bounded ring buffers (<code>BQueue128</code>) with single-instruction atomic publish and dense 16-byte slots.</li>
+<li>Unbounded dynamic-segment queues (<code>Queue</code>) using Morrison-Afek strict-LCRQ with 128-bit DWCAS.</li>
+<li>Communication channels (<code>Channel</code>) with automatic thread-local registration.</li>
+<li>Synchronous zero-buffer dual queues (<code>RendezvousChannel</code>) with kernel futex wait/wake.</li>
+<li>Associative maps (<code>Ctrie</code>, <code>SkipListMap</code>) and concurrent sets (<code>SkipListSet</code>).</li>
+<li>LIFO stacks (<code>TreiberStack</code>) with elimination backoff and work-stealing deques (<code>ChaseLevDeque</code>).</li>
+<li>Multicast fan-out rings (<code>BroadcastRing</code>, <code>TopicBus</code>) with configurable overflow policies.</li>
+<li>Work-stealing task pool and scheduler (<code>TaskPool</code>).</li>
+<li>Rate limiters (<code>TokenBucket</code>, <code>LeakyBucket</code>) and circular byte streaming (<code>StreamBuffer</code>).</li>
+<li>Safe memory reclamation via Neutralization-Enhanced Bounded Epoch Reclamation (<code>lockfree/smr/nebr</code>).</li>
+<li>Foreign function interface exports via C ABI headers (<code>include/lockfree.h</code> and <code>include/lockfree_bqueue128.h</code>).</li>
+<li>Verified safety with 500+ tests under ThreadSanitizer (TSAN) and AddressSanitizer (ASAN), with 32 negative compile-time rejection controls.</li>
+</ul>
+<hr />
+<h2 id="readme-compatibility">Compatibility</h2>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Supported</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Nim Version</strong></td>
+<td><code>&gt;= 2.2.10</code></td>
+</tr>
+<tr>
+<td><strong>Memory Managers</strong></td>
+<td><code>orc</code> (default), <code>arc</code>, <code>atomicArc</code> (<code>refc</code> retired)</td>
+</tr>
+<tr>
+<td><strong>Backends</strong></td>
+<td>C (<code>nim c</code>), C++ (<code>nim cpp</code>)</td>
+</tr>
+<tr>
+<td><strong>Threading</strong></td>
+<td><code>--threads:on</code> required (default in Nim 2.2+)</td>
+</tr>
+<tr>
+<td><strong>Platforms (CI-verified)</strong></td>
+<td>Linux x86_64, Linux arm64, macOS Apple Silicon (arm64)</td>
+</tr>
+<tr>
+<td><strong>Sanitizers (CI-verified)</strong></td>
+<td>ThreadSanitizer (under <code>atomicArc</code>), AddressSanitizer</td>
+</tr>
+<tr>
+<td><strong>Dependencies</strong></td>
+<td><a href="https://github.com/elijahr/nim-typestates"><code>typestates</code></a> <code>&gt;= 0.12.0</code></td>
+</tr>
+<tr>
+<td><strong>License</strong></td>
+<td>MIT</td>
+</tr>
+</tbody></table>
+<hr />
+<h2 id="readme-installation">Installation</h2>
+<pre><code>nimble install lockfree</code></pre>
+<hr />
+<h2 id="readme-quick-start">Quick Start</h2>
+<h3 id="readme-1-high-level-channel-facade">1. High-Level Channel Facade</h3>
+<p>The <code>Channel[T]</code> facade provides an ergonomic, Go/Rust-style communication channel built on top of the lock-free queue engines:</p>
+<pre><code><span class="hljs-keyword">import</span> std/options
+<span class="hljs-keyword">import</span> lockfree/channel
+
+<span class="hljs-comment"># Create a bounded channel with capacity 64</span>
+<span class="hljs-keyword">var</span> chan = newBoundedChannel[<span class="hljs-type">int</span>](<span class="hljs-number">64</span>)
+
+<span class="hljs-comment"># Multi-producer, multi-consumer safe</span>
+<span class="hljs-keyword">var</span> sender = chan.clone()
+<span class="hljs-keyword">var</span> receiver = chan.clone()
+
+<span class="hljs-comment"># Send values (returns false if full or closed)</span>
+assert sender.send(<span class="hljs-number">42</span>)
+assert sender.send(<span class="hljs-number">100</span>)
+
+<span class="hljs-comment"># Receive values</span>
+<span class="hljs-keyword">let</span> val = receiver.tryRecv()
+assert val == some(<span class="hljs-number">42</span>)
+
+<span class="hljs-comment"># When all senders drop, receivers unblock cleanly</span>
+sender.close()
+assert receiver.isClosed()</code></pre>
+<h3 id="readme-2-bounded-queues">2. Bounded Queues</h3>
+<p>Bounded queues are pre-allocated ring buffers with compile-time capacity. Single-cardinality sides push/pop directly on the queue; multi-cardinality sides operate through endpoint handles:</p>
+<pre><code><span class="hljs-keyword">import</span> std/options
+<span class="hljs-keyword">import</span> lockfree
+
+<span class="hljs-comment"># Bounded single-producer, single-consumer (SPSC) queue of capacity 16:</span>
+<span class="hljs-keyword">var</span> spsc = newSpscQueue[<span class="hljs-type">int</span>, <span class="hljs-number">16</span>]()
+assert spsc.push(<span class="hljs-number">42</span>)
+assert spsc.pop() == some(<span class="hljs-number">42</span>)
+
+<span class="hljs-comment"># Bounded multi-producer, multi-consumer (MPMC) queue:</span>
+<span class="hljs-keyword">var</span> mpmc = newMpmcQueue[<span class="hljs-type">int</span>, <span class="hljs-number">64</span>, <span class="hljs-number">4</span>, <span class="hljs-number">4</span>]() <span class="hljs-comment"># Capacity 64, 4 producers, 4 consumers</span>
+<span class="hljs-keyword">var</span> prod = mpmc.getProducer()
+<span class="hljs-keyword">var</span> cons = mpmc.getConsumer()
+
+assert prod.push(<span class="hljs-number">101</span>)
+assert cons.pop() == some(<span class="hljs-number">101</span>)
+
+<span class="hljs-comment"># 128-bit hardware DWCAS bounded queue (16-byte dense slots, single-instruction publish):</span>
+<span class="hljs-keyword">var</span> dwcasQ = initBQueue128[<span class="hljs-type">int</span>, <span class="hljs-number">1024</span>]()
+assert dwcasQ.tryPush(<span class="hljs-number">200</span>)
+<span class="hljs-keyword">var</span> poppedVal: <span class="hljs-type">int</span>
+assert dwcasQ.tryPop(poppedVal) <span class="hljs-keyword">and</span> poppedVal == <span class="hljs-number">200</span></code></pre>
+<h3 id="readme-3-unbounded-queues-queue--nebr">3. Unbounded Queues (<code>Queue</code> + NEBR)</h3>
+<p>Unbounded queues allocate linked segments dynamically and use NEBR epoch-based memory reclamation for safe segment deallocation:</p>
+<pre><code><span class="hljs-keyword">import</span> std/options
+<span class="hljs-keyword">import</span> lockfree
+
+<span class="hljs-comment"># Unbounded MPMC queue: segment size 8, registry sized for up to 4 lifetime threads.</span>
+<span class="hljs-comment"># An internal DebraManager is automatically provisioned.</span>
+<span class="hljs-keyword">var</span> queue = newUnboundedMpmcQueue[<span class="hljs-type">int</span>, stEager, <span class="hljs-number">8</span>, <span class="hljs-number">4</span>]()
+
+<span class="hljs-keyword">var</span> producer = queue.getProducer()
+producer.attach()           <span class="hljs-comment"># Call on the operating thread prior to first push</span>
+producer.push(<span class="hljs-number">42</span>)           <span class="hljs-comment"># Unbounded push never blocks on capacity</span>
+
+<span class="hljs-keyword">var</span> consumer = queue.getConsumer()
+consumer.attach()           <span class="hljs-comment"># Call on the operating thread prior to first pop</span>
+assert consumer.pop() == some(<span class="hljs-number">42</span>)</code></pre>
+<h3 id="readme-4-cross-language-c-abi-includelockfreeh">4. Cross-Language C ABI (<code>include/lockfree.h</code>)</h3>
+<p><code>lockfree</code> exports a C-linkable ABI for high-performance cross-language messaging:</p>
+<pre><code><span class="hljs-meta">#<span class="hljs-keyword">include</span> <span class="hljs-string">"lockfree.h"</span></span>
+<span class="hljs-meta">#<span class="hljs-keyword">include</span> <span class="hljs-string">&lt;assert.h&gt;</span></span>
+
+<span class="hljs-type">int</span> <span class="hljs-title">main</span><span class="hljs-params">()</span> {
+    <span class="hljs-type">lfq_queue_t</span>* queue = <span class="hljs-literal">NULL</span>;
+    <span class="hljs-type">lfq_config_t</span> config = {
+        .cardinality = LFQ_CARDINALITY_MPMC,
+        .capacity = <span class="hljs-number">1024</span>,
+        .elem_size = <span class="hljs-keyword">sizeof</span>(<span class="hljs-type">int64_t</span>),
+        .max_producers = <span class="hljs-number">4</span>,
+        .max_consumers = <span class="hljs-number">4</span>
+    };
+    
+    assert(lfq_queue_create(&amp;config, &amp;queue) == LFQ_OK);
+    
+    <span class="hljs-type">lfq_producer_t</span>* prod = <span class="hljs-literal">NULL</span>;
+    <span class="hljs-type">lfq_consumer_t</span>* cons = <span class="hljs-literal">NULL</span>;
+    assert(lfq_producer_attach(queue, &amp;prod) == LFQ_OK);
+    assert(lfq_consumer_attach(queue, &amp;cons) == LFQ_OK);
+    
+    <span class="hljs-type">int64_t</span> val = <span class="hljs-number">42</span>;
+    assert(lfq_push(prod, &amp;val) == LFQ_OK);
+    
+    <span class="hljs-type">int64_t</span> out = <span class="hljs-number">0</span>;
+    assert(lfq_pop(cons, &amp;out) == LFQ_OK);
+    assert(out == <span class="hljs-number">42</span>);
+    
+    lfq_producer_release(prod);
+    lfq_consumer_release(cons);
+    lfq_queue_destroy(queue);
+    <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
+}</code></pre>
+<hr />
+<h2 id="readme-128-bit-hardware-atomics-engine">128-Bit Hardware Atomics Engine</h2>
+<p>At the core of <code>lockfree</code>'s Morrison-Afek LCRQ unbounded MPMC queue and NEBR reclaimer is a high-performance 128-bit (Double-Word CAS / DWCAS) hardware atomics engine (<code>lockfree/atomics</code>). Unlike naive implementations that downgrade to non-atomic spinlocks under contention, <code>lockfree</code> generates native, lock-free 16-byte CPU instructions across all primary compiler backends and architectures:</p>
+<ul>
+<li><strong>x86_64 (<code>cmpxchg16b</code>)</strong>: Emits native <code>lock cmpxchg16b</code> with <code>-mcx16</code> via GCC/Clang builtins (<code>__sync_val_compare_and_swap</code> / <code>__atomic_compare_exchange_n</code>), providing hardware-level atomic verification on 16-byte pair cells (<code>Pair[uint, T]</code>).</li>
+<li><strong>AArch64 / ARM64 (ARMv8.1-A+ LSE &amp; Apple Silicon)</strong>: Emits native hardware <code>casp</code> / <code>caspal</code> (Large System Extensions). Objdump-verified on Apple Silicon (M1/M2/M3/M4) to produce zero spurious failures, with automated fallback to <code>ldxp</code>/<code>stxp</code> exclusive pairs on legacy ARMv8.0 cores.</li>
+<li><strong>Windows / MSVC (<code>vcc</code>)</strong>: Leverages Microsoft <code>&lt;intrin.h&gt;</code> <code>_InterlockedCompareExchange128</code> intrinsics with sequentially-consistent hardware barrier semantics, synthesizing lock-free 128-bit load, store, exchange, and CAS primitives without external dependencies.</li>
+<li><strong>Static Alignment Guarantee</strong>: Statically enforces 16-byte alignment (<code>alignof &gt;= 16</code>) across all 128-bit atomic cells, guaranteeing zero hardware bus faults or split-lock performance degradation.</li>
+</ul>
+<hr />
+<h2 id="readme-concurrency-topology--collections">Concurrency Topology &amp; Collections</h2>
+<p><code>lockfree</code> organizes collections across topologies, progress guarantees, and memory models. All collections share the Path-C zero-race memory model:</p>
+<table>
+<thead>
+<tr>
+<th align="left">Topology</th>
+<th align="left">Collection Type</th>
+<th align="left">Constructor / Alias</th>
+<th align="left">Progress (Push / Pop)</th>
+<th align="left">Allocation</th>
+<th align="left">Memory Reclamation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>SPSC</strong></td>
+<td align="left"><code>BQueue</code></td>
+<td align="left"><code>newSpscQueue[T, N]()</code> / <code>BoundedSpscQueue</code></td>
+<td align="left">Wait-free / Wait-free</td>
+<td align="left">Zero-alloc (Ring buffer)</td>
+<td align="left">None (Static slots)</td>
+</tr>
+<tr>
+<td align="left"><strong>SPSC</strong></td>
+<td align="left"><code>Queue</code></td>
+<td align="left"><code>newUnboundedSpscQueue[T, S]()</code></td>
+<td align="left">Wait-free / Wait-free</td>
+<td align="left">Linked Segments</td>
+<td align="left">Inline Segment Free</td>
+</tr>
+<tr>
+<td align="left"><strong>SPMC</strong></td>
+<td align="left"><code>BQueue</code></td>
+<td align="left"><code>newSpmcQueue[T, N, C]()</code> / <code>BoundedSpmcQueue</code></td>
+<td align="left">Wait-free / Lock-free</td>
+<td align="left">Zero-alloc (Ring buffer)</td>
+<td align="left">None (Static slots)</td>
+</tr>
+<tr>
+<td align="left"><strong>SPMC</strong></td>
+<td align="left"><code>Queue</code></td>
+<td align="left"><code>newUnboundedSpmcQueue[T, Strategy, S, MaxT]()</code></td>
+<td align="left">Wait-free / Lock-free</td>
+<td align="left">Linked Segments</td>
+<td align="left">NEBR Epoch SMR</td>
+</tr>
+<tr>
+<td align="left"><strong>MPSC</strong></td>
+<td align="left"><code>BQueue</code></td>
+<td align="left"><code>newMpscQueue[T, N, P]()</code> / <code>BoundedMpscQueue</code></td>
+<td align="left">Lock-free / Wait-free</td>
+<td align="left">Zero-alloc (Ring buffer)</td>
+<td align="left">None (Static slots)</td>
+</tr>
+<tr>
+<td align="left"><strong>MPSC</strong></td>
+<td align="left"><code>Queue</code></td>
+<td align="left"><code>newUnboundedMpscQueue[T, Strategy, S, MaxT]()</code></td>
+<td align="left">Lock-free / Wait-free</td>
+<td align="left">Linked Segments</td>
+<td align="left">NEBR Epoch SMR</td>
+</tr>
+<tr>
+<td align="left"><strong>MPMC</strong></td>
+<td align="left"><code>BQueue</code></td>
+<td align="left"><code>newMpmcQueue[T, N, P, C]()</code> / <code>BoundedMpmcQueue</code></td>
+<td align="left">Lock-free / Lock-free</td>
+<td align="left">Zero-alloc (Ring buffer)</td>
+<td align="left">None (Static slots)</td>
+</tr>
+<tr>
+<td align="left"><strong>MPMC / SPSC</strong></td>
+<td align="left"><code>BQueue128</code></td>
+<td align="left"><code>initBQueue128[T, N]()</code> / <code>allocAlignedBQueue128[T, N]()</code></td>
+<td align="left">Lock-free (DWCAS) / Lock-free (DWCAS)</td>
+<td align="left">Zero-alloc (Ring buffer)</td>
+<td align="left">None (Static 16B slots)</td>
+</tr>
+<tr>
+<td align="left"><strong>MPMC</strong></td>
+<td align="left"><code>Queue</code></td>
+<td align="left"><code>newUnboundedMpmcQueue[T, Strategy, S, MaxT]()</code></td>
+<td align="left">Lock-free (LCRQ DWCAS) / Lock-free</td>
+<td align="left">Linked Segments</td>
+<td align="left">NEBR Epoch SMR</td>
+</tr>
+<tr>
+<td align="left"><strong>MPMC</strong></td>
+<td align="left"><code>BStack</code></td>
+<td align="left"><code>initBStack[T, Cap]()</code> / <code>BoundedStack</code></td>
+<td align="left">Lock-free / Lock-free</td>
+<td align="left">Zero-alloc (Indexed pool)</td>
+<td align="left">None (64-bit ABA tag)</td>
+</tr>
+<tr>
+<td align="left"><strong>MPMC</strong></td>
+<td align="left"><code>Stack</code></td>
+<td align="left"><code>initTreiberStack[T]()</code> / <code>ConcurrentStack</code></td>
+<td align="left">Lock-free / Lock-free</td>
+<td align="left">Dynamic Heap Nodes</td>
+<td align="left">NEBR Epoch SMR + Tagged DWCAS</td>
+</tr>
+<tr>
+<td align="left"><strong>MPMC</strong></td>
+<td align="left"><code>BPriorityQueue</code></td>
+<td align="left"><code>initBPriorityQueue[T, Cap]()</code> / <code>BoundedPriorityQueue</code></td>
+<td align="left">Flat-Combined Delegation</td>
+<td align="left">Zero-alloc (Binary heap)</td>
+<td align="left">None (Static array)</td>
+</tr>
+<tr>
+<td align="left"><strong>MPMC</strong></td>
+<td align="left"><code>SkipListPriorityQueue</code></td>
+<td align="left"><code>newSkipListPriorityQueue[T]()</code> / <code>PriorityQueue</code></td>
+<td align="left">Lock-free / Lock-free</td>
+<td align="left">Dynamically Unbounded</td>
+<td align="left">NEBR Epoch SMR</td>
+</tr>
+<tr>
+<td align="left"><strong>Worker / Thief</strong></td>
+<td align="left"><code>Deque</code></td>
+<td align="left"><code>initChaseLevDeque[T]()</code> / <code>ConcurrentDeque</code></td>
+<td align="left">Lock-free (Bottom) / Lock-free (Top)</td>
+<td align="left">Dynamic Circular Buffer</td>
+<td align="left">Retired-Chain SMR</td>
+</tr>
+<tr>
+<td align="left"><strong>MPMC</strong></td>
+<td align="left"><code>BTable</code></td>
+<td align="left"><code>initBTable[K, V, Cap]()</code> / <code>BoundedTable</code></td>
+<td align="left">Wait-free (<code>len</code>/<code>isEmpty</code>) / Flat-Combined (<code>tryGet</code>/<code>tryPut</code>)</td>
+<td align="left">Zero-alloc (Open address)</td>
+<td align="left">None (Per-slot seq counter)</td>
+</tr>
+<tr>
+<td align="left"><strong>MPMC</strong></td>
+<td align="left"><code>Ctrie</code></td>
+<td align="left"><code>newCtrie[K, V]()</code> / <code>Table</code> / <code>ConcurrentTable</code></td>
+<td align="left">Lock-free / Wait-free ($O(1)$ Snapshot)</td>
+<td align="left">Dynamically Unbounded</td>
+<td align="left">NEBR Epoch SMR</td>
+</tr>
+<tr>
+<td align="left"><strong>MPMC</strong></td>
+<td align="left"><code>SkipListMap</code></td>
+<td align="left"><code>newSkipListMap[K, V]()</code> / <code>SortedTable</code></td>
+<td align="left">Lock-free (Put/Del) / Wait-free (Get)</td>
+<td align="left">Dynamically Unbounded</td>
+<td align="left">NEBR Epoch SMR</td>
+</tr>
+<tr>
+<td align="left"><strong>MPMC</strong></td>
+<td align="left"><code>SkipListSet</code></td>
+<td align="left"><code>newSkipListSet[T]()</code> / <code>ConcurrentSet</code></td>
+<td align="left">Lock-free (Ins/Rem) / Wait-free (Has)</td>
+<td align="left">Dynamically Unbounded</td>
+<td align="left">NEBR Epoch SMR</td>
+</tr>
+<tr>
+<td align="left"><strong>MPMC</strong></td>
+<td align="left"><code>FlatCombiner</code></td>
+<td align="left"><code>newFlatCombiner[T, Op, Res]()</code></td>
+<td align="left">Flat-Combined Delegation</td>
+<td align="left">Static 64-Slot Array</td>
+<td align="left">Thread-Local Slot Reuse</td>
+</tr>
+<tr>
+<td align="left"><strong>SPMC / MPMC</strong></td>
+<td align="left"><code>BroadcastRing</code></td>
+<td align="left"><code>newBroadcastRing[T](cap)</code> / <code>TopicBus</code></td>
+<td align="left">Wait-free (SPMC) / Lock-free (MPMC)</td>
+<td align="left">Zero-alloc (Ring buffer)</td>
+<td align="left">Sequence Overwrite</td>
+</tr>
+<tr>
+<td align="left"><strong>MPMC</strong></td>
+<td align="left"><code>RateLimiter</code></td>
+<td align="left"><code>initTokenBucket</code> / <code>initLeakyBucket</code></td>
+<td align="left">Lock-free (128-bit DWCAS)</td>
+<td align="left">Zero-alloc (16B state)</td>
+<td align="left">None (In-place state)</td>
+</tr>
+<tr>
+<td align="left"><strong>SPSC / MPSC</strong></td>
+<td align="left"><code>StreamBuffer</code></td>
+<td align="left"><code>newStreamBuffer(cap)</code></td>
+<td align="left">Lock-free</td>
+<td align="left">Zero-alloc (Byte ring)</td>
+<td align="left">None (In-place ring)</td>
+</tr>
+<tr>
+<td align="left"><strong>CSP</strong></td>
+<td align="left"><code>Channel</code></td>
+<td align="left"><code>newBoundedChannel[T](cap)</code> / <code>newChannel[T]</code></td>
+<td align="left">Lock-free / Lock-free</td>
+<td align="left">Dynamic Tiers (64, 1024, 65536)</td>
+<td align="left">None (BQueue-backed)</td>
+</tr>
+<tr>
+<td align="left"><strong>CSP</strong></td>
+<td align="left"><code>Channel</code></td>
+<td align="left"><code>newUnboundedChannel[T](segSize)</code></td>
+<td align="left">Lock-free / Lock-free</td>
+<td align="left">Linked Segments</td>
+<td align="left">NEBR Epoch SMR</td>
+</tr>
+<tr>
+<td align="left"><strong>CSP (0-Buf)</strong></td>
+<td align="left"><code>RendezvousChannel</code></td>
+<td align="left"><code>newRendezvousChannel[T]()</code></td>
+<td align="left">Lock-free Fast Path + Futex</td>
+<td align="left">Dynamic Waiter Nodes</td>
+<td align="left">Refcounted / Wait-Queue</td>
+</tr>
+<tr>
+<td align="left"><strong>Work-Stealing</strong></td>
+<td align="left"><code>TaskPool</code></td>
+<td align="left"><code>newTaskPool(numThreads)</code></td>
+<td align="left">Lock-free Work-Stealing</td>
+<td align="left">Pinned Deques + Stack</td>
+<td align="left">Task Arena / Retired Array</td>
+</tr>
+<tr>
+<td align="left"><strong>Shared Ptr</strong></td>
+<td align="left"><code>AtomicArc</code></td>
+<td align="left"><code>newAtomicArc[T](val)</code> / <code>AtomicWeak[T]</code></td>
+<td align="left">Wait-free (Clone) / Lock-free (Upgrade)</td>
+<td align="left">ControlBlock Allocation</td>
+<td align="left">Split Strong/Weak Refcount</td>
+</tr>
+<tr>
+<td align="left"><strong>C ABI</strong></td>
+<td align="left"><code>lf_*</code> / <code>lfq_*</code></td>
+<td align="left"><code>lf_queue_*</code>, <code>lf_bqueue128_*</code>, <code>lf_stack_*</code>, <code>lf_deque_*</code>, <code>lf_table_*</code>, <code>lf_set_*</code>, <code>lf_pqueue_*</code>, <code>lf_flat_combiner_*</code>, <code>lf_atomic_arc_*</code></td>
+<td align="left">Topology-dependent</td>
+<td align="left">C Heap (Cacheline Aligned)</td>
+<td align="left">NEBR / Internal</td>
+</tr>
+</tbody></table>
+<h3 id="readme-sizing-and-topology-guidance">Sizing and Topology Guidance:</h3>
+<ul>
+<li><strong><code>BQueue128</code> (128-Bit DWCAS Bounded Zero-SMR)</strong>: Uses single-instruction 128-bit hardware compare-and-swap (<code>cmpxchg16b</code> on x86_64, <code>casp</code> on ARM64/Apple Silicon) to atomically commit tag and payload in a dense 16-byte slot. Delivers <strong>~129.4M ops/sec</strong> (2.13x faster than classical <code>BQueue</code> on 1p1c workloads) and completely eliminates producer stalls. Recommended for 1p1c / 2p2c topologies or memory-constrained buffers; for 4+ threads under heavy contention, classical <code>BQueue</code> with cacheline-padded cells is recommended.</li>
+<li><strong><code>BQueue</code>, <code>BStack</code>, <code>BPriorityQueue</code>, <code>BTable</code> (Bounded Zero-SMR)</strong>: Pre-allocated structures with compile-time capacity and zero heap allocations in steady state. Enforce non-copyable invariants (<code>=copy {.error.}</code>) and strict cacheline alignment (<code>allocAligned</code> / <code>freeAligned</code>). Ideal for embedded, real-time audio, bounded caches, and high-frequency packet loops.</li>
+<li><strong><code>Queue</code> (Unbounded)</strong>: Segmented queues that expand under burst loads without blocking producers. Multi-consumer variants employ Morrison-Afek LCRQ and NEBR epoch reclamation.</li>
+<li><strong><code>Stack</code> (Treiber LIFO)</strong>: High-concurrency stack featuring an Elimination-Backoff Array where overlapping push/pop pairs exchange data directly without serializing on the stack top.</li>
+<li><strong><code>Deque</code> (Chase-Lev Work-Stealing)</strong>: Single-worker (bottom LIFO) and concurrent multi-thief (top FIFO) circular deque for fork-join parallelism, work-stealing schedulers, and task pools.</li>
+<li><strong><code>Ctrie</code>, <code>SkipListMap</code>, <code>SkipListSet</code> &amp; <code>SkipListPriorityQueue</code> (Dynamic Associative &amp; Priority)</strong>: Lock-free dynamic structures backed by NEBR epoch reclamation—<code>Ctrie</code> provides $O(1)$ linearizable snapshots, while SkipList variants maintain total key/priority ordering at level 0 with Harris-style logical deletion marking.</li>
+<li><strong><code>FlatCombiner</code> (Batch Delegation)</strong>: Converts sequential data structures into high-throughput concurrent primitives by electing a combiner thread to execute up to 64 thread-local publication-list requests per pass.</li>
+<li><strong><code>Channel</code> &amp; <code>RendezvousChannel</code> (Actor Facade)</strong>: Ergonomic <code>Sender[T]</code> / <code>Receiver[T]</code> handles with split refcounting, automatic thread registration via thread-local storage (<code>{.threadvar.}</code>), and zero-buffer synchronous handoffs.</li>
+<li><strong><code>lf_*</code> / <code>lfq_*</code> (C ABI)</strong>: Clean C99 FFI surface (<code>include/lockfree.h</code> and <code>include/lockfree_bqueue128.h</code>) with standardized modern <code>lf_</code> prefix and 100% backward-compatible <code>lfq_</code> macro aliases, exportable to C, C++, Rust, Zig, and Python with cacheline-aligned allocation (<code>allocAligned</code>).</li>
+</ul>
+<hr />
+
+<h2 id="readme-performance-benchmarks">Performance Benchmarks</h2>
+<blockquote>
+<p>Continuous verification measured on <code>Apple M4 Pro, 12 cores, macosx arm64</code>.
+Throughput numbers reflect 1,000,000 messages across active producer and consumer threads.</p>
+</blockquote>
+<h3 id="readme-high-contention-throughput-matrix">High-Contention Throughput Matrix</h3>
+<table>
+<thead>
+<tr>
+<th align="left">Topology</th>
+<th align="left">Engine</th>
+<th align="left">Shape</th>
+<th align="center">Throughput (ops/ms)</th>
+<th align="center">Throughput (ops/sec)</th>
+<th align="center">vs Nim stdlib <code>system/Channel</code></th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>MPMC</strong></td>
+<td align="left"><code>BQueue</code> (Bounded)</td>
+<td align="left">4 producers, 4 consumers</td>
+<td align="center"><strong>9,771 ops/ms</strong></td>
+<td align="center"><strong>9,770,998 ops/s</strong></td>
+<td align="center"><strong>0.5x faster</strong> (17,903 ops/ms)</td>
+</tr>
+<tr>
+<td align="left"><strong>SPMC</strong></td>
+<td align="left"><code>BQueue</code> (Bounded)</td>
+<td align="left">1 producer, 2 consumers</td>
+<td align="center"><strong>19,353 ops/ms</strong></td>
+<td align="center"><strong>19,352,600 ops/s</strong></td>
+<td align="center">— <em>(stdlib has no SPMC)</em></td>
+</tr>
+<tr>
+<td align="left"><strong>MPSC</strong></td>
+<td align="left"><code>BQueue</code> (Bounded)</td>
+<td align="left">4 producers, 1 consumer</td>
+<td align="center"><strong>8,682 ops/ms</strong></td>
+<td align="center"><strong>8,682,489 ops/s</strong></td>
+<td align="center"><strong>0.9x faster</strong> (9,933 ops/ms)</td>
+</tr>
+<tr>
+<td align="left"><strong>SPSC</strong></td>
+<td align="left"><code>Queue</code> (Unbounded)</td>
+<td align="left">1 producer, 1 consumer</td>
+<td align="center"><strong>123,926 ops/ms</strong></td>
+<td align="center"><strong>123,926,029 ops/s</strong></td>
+<td align="center">— <em>(stdlib has no SPSC)</em></td>
+</tr>
+</tbody></table>
+<p><em>Run benchmarks locally with <code>nimble benchmarks</code> or explore multi-language comparisons, interactive filters, and latency curves on the <a href="https://elijahr.github.io/lockfree/latest/guide/queues/benchmarks/">Interactive Benchmarks Portal</a>.</em></p>
+<hr />
+<h2 id="readme-verification--testing-matrix">Verification &amp; Testing Matrix</h2>
+<p>The codebase is protected by a continuous verification matrix executing on every commit:</p>
+<pre><code>nimble <span class="hljs-built_in">test</span>          <span class="hljs-comment"># Runs 32 compile-fail negative controls + 480+ unit tests (0.20s)</span>
+nimble channel       <span class="hljs-comment"># Runs 25 Channel facade lifecycle &amp; worker tests (0.06s)</span>
+nimble cabi          <span class="hljs-comment"># Runs 36 C ABI interop &amp; checksum verification tests (0.07s)</span>
+nimble testStress    <span class="hljs-comment"># Runs 21 100k-item high-volume contention sweeps (0.63s)</span>
+nimble testTSan      <span class="hljs-comment"># Full matrix ThreadSanitizer sweep (0 data races)</span>
+nimble testASan      <span class="hljs-comment"># Full matrix AddressSanitizer sweep (0 leaks, 0 use-after-free)</span></code></pre>
+<hr />
+<h2 id="readme-documentation">Documentation</h2>
+<p>Full architectural guides, typestate diagrams, and API references are hosted at:<br />👉 <strong><a href="https://elijahr.github.io/lockfree">https://elijahr.github.io/lockfree</a></strong></p>
+<ul>
+<li><a href="https://github.com/elijahr/lockfree/blob/HEAD/docs/guide/architecture_taxonomy.md">Concurrency Architecture &amp; Taxonomy Guide</a></li>
+<li><a href="https://elijahr.github.io/lockfree/guide/getting-started/">Getting Started &amp; Core Concepts</a></li>
+<li><a href="https://elijahr.github.io/lockfree/guide/safety-model/">Safety Model &amp; Path-C ManagedRef</a></li>
+<li><a href="https://elijahr.github.io/lockfree/guide/slot-ownership-typestates/">Typestate Slot-Ownership Machine</a></li>
+<li><a href="https://github.com/elijahr/lockfree/blob/HEAD/docs/guide/smr_nebr_lifecycle.md">SMR &amp; NEBR Lifecycle Guide</a></li>
+<li><a href="https://elijahr.github.io/lockfree/api/smr/nebr/">NEBR Safe Memory Reclamation</a></li>
+<li><a href="https://elijahr.github.io/lockfree/api/cabi/">C ABI Specification &amp; Header Guide</a></li>
+<li><a href="https://elijahr.github.io/lockfree/migration/">Migration Guide from lockfreequeues &amp; nim-debra</a></li>
+</ul>
+<hr />
+<h2 id="readme-references">References</h2>
+<ul>
+<li><strong>LCRQ (Linked Concurrent Ring Queue)</strong>: Adam Morrison and Yehuda Afek, <em>"Fast Concurrent Queues for x86 Processors"</em>, PPoPP 2013 (<a href="https://doi.org/10.1145/2442516.2442527">DOI 10.1145/2442516.2442527</a>).</li>
+<li><strong>DEBRA+ (Epoch-Based Reclamation with Neutralization)</strong>: Trevor Brown, <em>"Reclaiming Memory for Lock-Free Data Structures: There Has to Be a Better Way"</em>, PODC 2015 (<a href="https://doi.org/10.1145/2767386.2767436">DOI 10.1145/2767386.2767436</a>).</li>
+<li><strong>Vyukov Bounded MPMC</strong>: Dmitry Vyukov, <em>"Bounded MPMC queue"</em>, 1024cores, 2011.</li>
+<li><strong>Michael-Scott Queue</strong>: Maged M. Michael and Michael L. Scott, <em>"Simple, Fast, and Practical Non-Blocking and Blocking Concurrent Queue Algorithms"</em>, PODC 1996 (<a href="https://doi.org/10.1145/248052.248106">DOI 10.1145/248052.248106</a>).</li>
+</ul>
+<hr />
+<h2 id="readme-license">License</h2>
+<p>MIT © Elijah Shaw-Rutschman and contributors. See <a href="https://github.com/elijahr/lockfree/blob/HEAD/LICENSE">LICENSE</a> for details.</p>
+
+        
+      </article>
+    </section>
+  </div>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

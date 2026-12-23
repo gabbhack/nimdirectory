@@ -1,131 +1,268 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>nimnews · Nim Package Directory</title>
+  <meta name="description" content="Immature Newsgroup NNTP server using SQLite as backend">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/nimnews.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="nimnews · Nim Package Directory">
+  <meta property="og:description" content="Immature Newsgroup NNTP server using SQLite as backend">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/nimnews.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nimnews.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="nimnews · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="nimnews · Nim Package Directory">
+  <meta name="twitter:description" content="Immature Newsgroup NNTP server using SQLite as backend">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nimnews.jpg">
+  <meta name="twitter:image:alt" content="nimnews · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">nimnews</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">nntp</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">newsgroups</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Immature Newsgroup NNTP server using SQLite as backend</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install nimnews" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nimnews"
+           data-pagefind-sort="catalog:1747" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">nimnews</h1>
+      <span class="version">0.1.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Immature Newsgroup NNTP server using SQLite as backend</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=nntp">nntp</a>
+      
+        <a class="tag" href="/?tag=newsgroups">newsgroups</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>NimNews</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use nimnews">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install nimnews">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/mildred/nimnews">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Mildred Ki&#39;Lya</dd>
+          <dt>Owner</dt> <dd>mildred</dd>
+          <dt>License</dt> <dd>GPL-3.0</dd>
+          <dt>Last commit</dt> <dd>2022-07-23</dd>
+          <dt>Stars</dt> <dd>6</dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">8</a></dd>
+          <dt>Forks</dt> <dd>0</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/mildred/nimnews/blob/HEAD/nimnews.nimble">nimnews.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (10)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.2.0</a></li>
+            
+              <li><a href="/pkg/docopt.html">docopt</a></li>
+            
+              <li><a href="/pkg/nuuid.html">nuuid</a></li>
+            
+              <li><a href="/pkg/passgen.html">passgen</a></li>
+            
+              <li><a href="/pkg/npeg.html">npeg</a></li>
+            
+              <li>https://github.com/mildred/scram.nim.git#mildred-fix-scram</li>
+            
+              <li><a href="/pkg/nimassets.html">nimassets</a></li>
+            
+              <li><a href="/pkg/prologue.html">prologue</a></li>
+            
+              <li><a href="/pkg/templates.html">templates</a></li>
+            
+              <li><a href="/pkg/asynctools.html">asynctools</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>1</span></a>
+        
+        <a href="https://github.com/mildred/nimnews/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/mildred/nimnews/stargazers">6</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/mildred/nimnews/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/mildred/nimnews/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/mildred/nimnews/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2020-07-18. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+    <p><a href="#releases">8 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 3</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 50 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 3. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2020: 3</title></rect>
+        
+          <rect x="31" y="67" width="8" height="33"><title>2023: 1</title></rect>
+        
+          <rect x="41" y="67" width="8" height="33"><title>2024: 1</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2020</span><span>2024</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2020</dt><dd>3</dd><dt>2023</dt><dd>1</dd><dt>2024</dt><dd>1</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <div class="download-summary">
+        <div>
+          <h2>Release file downloads</h2>
+          <strong>8</strong>
+          <span>All versions · all time</span>
+        </div>
+        
+      </div>
+      <p>GitHub release files only. Excludes automatic source archives and doesn’t measure installs.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th><th>Share</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/mildred/nimnews/releases/tag/latest-master">latest-master</a> <small>Pre-release</small><time datetime="2020-07-29">2020-07-29</time></td>
+          <td>2020-07-29</td>
+          <td>8</td>
+          <td>100%</td>
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/mildred/nimnews/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-nimnews">NimNews</h1>
 <p>Immature Newsgroup NNTP server using Nim and SQLite</p>
 <p>The goal of this server is to provide a flexible NNTP interface to whatever you
 want. Articles are stored in SQLite and the server itself is simple enough to be
 flexible if you need it to be. It is not designed to peer with Usenet although
 it could be considered for a future improvement. No policy is implemented and
 all commands are accepted even to logged-out users</p>
-<h2>Implementation status and RFCs</h2>
+<h2 id="readme-implementation-status-and-rfcs">Implementation status and RFCs</h2>
 <ul>
 <li><a href="https://tools.ietf.org/html/rfc977">RFC-977</a> should be implemented in full except distributions in NEWNEWS and
 NEWGROUPS</li>
 <li><a href="https://tools.ietf.org/html/rfc2980">RFC-2980</a> to be implemented (defining XOVER)</li>
 <li><a href="https://tools.ietf.org/html/rfc3977">RFC-3977</a> in implemented in part (missing XOVER kind of requests and many
 others)</li>
-<li>
-extension is drafted (not tested, might not be secure)</li>
-<li>
-extension is drafted with USER/PASS, SASL PLAIN (<a href="https://tools.ietf.org/html/rfc4616">RFC-4616</a>)
+<li><a href="https://tools.ietf.org/html/rfc4642">RFC-4642</a>: STARTTLS extension is drafted (not tested, might not be secure)</li>
+<li><a href="https://tools.ietf.org/html/rfc4643">RFC-4643</a>: AUTH extension is drafted with USER/PASS, SASL PLAIN (<a href="https://tools.ietf.org/html/rfc4616">RFC-4616</a>)
 and SASL <a href="https://nimble.directory/pkg/scram">SCRAM</a> <a href="https://tools.ietf.org/html/rfc5802">RFC-5802</a> (missing user database yet!)</li>
-<li>
-structure, control messages, not implemented at all except
+<li><a href="https://tools.ietf.org/html/rfc850">RFC-850</a>: Message structure, control messages, not implemented at all except
 very basic parsing of headers and body following mostly <a href="https://tools.ietf.org/html/rfc822">RFC-822</a> <a href="https://tools.ietf.org/html/rfc2822">RFC-2822</a>
 and <a href="https://tools.ietf.org/html/rfc5322">RFC-5322</a></li>
 <li><a href="https://tools.ietf.org/html/rfc2919">RFC-2919</a> and <a href="https://tools.ietf.org/html/rfc2369">RFC-2369</a>: List-Id and other List headers on feed email list</li>
 <li><a href="https://tools.ietf.org/html/rfc2033">RFC-2033</a> (LMTP), <a href="https://tools.ietf.org/html/rfc821">RFC-821</a>, <a href="https://tools.ietf.org/html/rfc1869">RFC-1869</a> (SMTP and ESMTP)</li>
 <li><a href="https://tools.ietf.org/html/rfc2047">RFC-2047</a> encoded words</li>
 </ul>
-<h2>Goals</h2>
+<h2 id="readme-goals">Goals</h2>
 <ul>
-<li>
-<p>Newsgroup server which can serve as a backend to Web UI as well as public
+<li><p>Newsgroup server which can serve as a backend to Web UI as well as public
 server for classic clients</p>
 </li>
-<li>
-<p>Open federation with other servers using SMTP as transfer protocol between
+<li><p>Open federation with other servers using SMTP as transfer protocol between
 instances using e-mail subscriptions</p>
 </li>
-<li>
-<p>Handles authentication so only verified accounts and verified e-mail address
+<li><p>Handles authentication so only verified accounts and verified e-mail address
 can POST messages, ensuring that there is no abuse</p>
 </li>
 </ul>
-<h2>Architecture</h2>
+<h2 id="readme-architecture">Architecture</h2>
 <p>NimNews works with a SMTP server to handle:</p>
 <ul>
 <li>outgoing e-mail feed subscriptions</li>
@@ -134,7 +271,7 @@ can POST messages, ensuring that there is no abuse</p>
 <code>group-alt.xyz@fqdn.example.net</code>)</li>
 </ul>
 <p>Connection is performed using standard LMTP.</p>
-<pre>  <code>     ,---(feed)---------&gt; [Remote nimnews]
+<pre><code>     ,---(feed)---------&gt; [Remote nimnews]
      |
      |
      v
@@ -146,51 +283,42 @@ can POST messages, ensuring that there is no abuse</p>
 |               |
 |    nimnews    | &lt;-------------------&gt; [NNTP User Agent]
 |               |
-`---------------&apos;
+`---------------'
        ^
        |
        v
     [SQLite]
 </code></pre>
-<h2>TODO</h2>
+<h2 id="readme-todo">TODO</h2>
 <ul>
-<li>
-<p>[ ] Do not mangle Form header if DMARC is not enabled on the author domain</p>
+<li><p><input disabled="disabled" type="checkbox" /> Do not mangle Form header if DMARC is not enabled on the author domain</p>
 </li>
-<li>
-<p>[ ] Handle user permission, only allow posting if the From header matches the user
+<li><p><input disabled="disabled" type="checkbox" /> Handle user permission, only allow posting if the From header matches the user
 name</p>
 </li>
-<li>
-<p>[ ] Handle authentication when feeding messages (the sending server should tell
+<li><p><input disabled="disabled" type="checkbox" /> Handle authentication when feeding messages (the sending server should tell
 the receiving one that the newsgroup came from itself and not some random
 party, could be via specific DKIM)</p>
 </li>
-<li>
-<p>[ ] Handle NimNews issuing <code>FEED EMAIL</code> commands to servers it wants to receive
+<li><p><input disabled="disabled" type="checkbox" /> Handle NimNews issuing <code>FEED EMAIL</code> commands to servers it wants to receive
 feeds from (currently, the newsmaster has to do this manually)</p>
 </li>
-<li>
-<p>[ ] Add <code>console</code> command to CLI where NNTP prompt is provided in admin mode.
+<li><p><input disabled="disabled" type="checkbox" /> Add <code>console</code> command to CLI where NNTP prompt is provided in admin mode.
 useful to manage subscriptions and accounts.</p>
 </li>
-<li>
-<p>[ ] Include the SMTP server, probably as a process spawned from NimNews.</p>
+<li><p><input disabled="disabled" type="checkbox" /> Include the SMTP server, probably as a process spawned from NimNews.</p>
 </li>
-<li>
-<p>[ ] Be binary safe, end line markers are probably to blame here.</p>
+<li><p><input disabled="disabled" type="checkbox" /> Be binary safe, end line markers are probably to blame here.</p>
 </li>
 </ul>
-<h3>More ideas</h3>
+<h3 id="readme-more-ideas">More ideas</h3>
 <ul>
-<li>
-<p>HTTP interface to handle the registering and log-in process by e-mail. It
+<li><p>HTTP interface to handle the registering and log-in process by e-mail. It
 might just be NimNews getting the NewsWeb domain name and integrating it with
 e-mails that are sent for login. Do not reuse the password sent by e-mail and
 invalidate them.</p>
 </li>
-<li>
-<p>Handle private groups</p>
+<li><p>Handle private groups</p>
 <ul>
 <li>Initial message with specific control header creates the group</li>
 <li>To belong to the group, a message must have a specific header with the
@@ -201,8 +329,7 @@ this header.</li>
 <li>Control messages can add new members or remove members</li>
 </ul>
 </li>
-<li>
-<p>Secure messages</p>
+<li><p>Secure messages</p>
 <ul>
 <li>Each user is associated with keypairs</li>
 <li>Private groups have a keypair</li>
@@ -217,13 +344,11 @@ notifying the banned user of the new key. The new key is encrypted for all
 non-banned users.</li>
 </ul>
 </li>
-<li>
-<p>Summarizing NNTP server</p>
+<li><p>Summarizing NNTP server</p>
 <ul>
 <li>A separate server that gets feed from a classic NimNews server</li>
 <li>Can have the private keys to some groups it needs to access</li>
-<li>Takes all messages in groups and present them better
-<ul>
+<li>Takes all messages in groups and present them better<ul>
 <li>Provides summary of current members in private groups by collecting
 all control messages</li>
 <li>Adds headers to existing messages to mark reactions (votes, emotes)</li>
@@ -234,20 +359,20 @@ content</li>
 </ul>
 </li>
 </ul>
-<h2>Build</h2>
-<pre>  <code>nimble install -d
+<h2 id="readme-build">Build</h2>
+<pre><code>nimble install -d
 nimble c src/nimnews
 </code></pre>
 <p>This will compile with <code>-d:ssl</code>, compiling without it might work but is not well
 tested.</p>
-<h2>Run</h2>
+<h2 id="readme-run">Run</h2>
 <p>Try it out:</p>
-<pre>  <code>./gen-cert.sh
+<pre><code>./gen-cert.sh
 ./run-exim.sh
 ./run-nimnews.sh
 </code></pre>
 <p>Options are:</p>
-<pre>  <code>Nimnews is a simple newsgroup NNTP server
+<pre><code>Nimnews is a simple newsgroup NNTP server
 
 Usage: nimnews [options]
 
@@ -272,18 +397,18 @@ Options:
   --cert &lt;pemfile&gt;      PEM certificate for STARTTLS
   --skey &lt;pemfile&gt;      PEM secret key for STARTTLS
 </code></pre>
-<h1>NewsWeb web interface</h1>
+<h1 id="readme-newsweb-web-interface">NewsWeb web interface</h1>
 <p>This package also contains the newsweb web interface that is a forum interface
 for the Web designed to work with nimnews.</p>
-<h2>Build</h2>
-<pre>  <code>nim c -d:ssl src/web/newsweb
+<h2 id="readme-build-1">Build</h2>
+<pre><code>nim c -d:ssl src/web/newsweb
 </code></pre>
-<h2>Run</h2>
-<pre>  <code>./run-newsweb.sh
+<h2 id="readme-run-1">Run</h2>
+<pre><code>./run-newsweb.sh
 </code></pre>
-<h1>X-NIMNEWS Extension</h1>
+<h1 id="readme-x-nimnews-extension">X-NIMNEWS Extension</h1>
 <p>Nimnews advertise <code>X-NIMNEWS</code> extension with the following commands:</p>
-<h2>FEED EMAIL</h2>
+<h2 id="readme-feed-email">FEED EMAIL</h2>
 <p>Syntax: <code>FEED EMAIL [LIST] &lt;hello@example.net&gt; [WILDMAT [&lt;site-id&gt;]]</code></p>
 <p>The feed command registers a new feed using e-mail. A feed is a link with
 another system happening over e-mail using the provided e-mail address. If the
@@ -308,17 +433,17 @@ command. Else, only the user e-mail is allowed.</p>
 <li><code>412</code> No selected group if wildmat is not defined and no group is selected</li>
 <li><code>480</code> Disallowed (user not matching address, not registered or not admin)</li>
 </ul>
-<h2>LIST FEEDS</h2>
+<h2 id="readme-list-feeds">LIST FEEDS</h2>
 <p>Return a list of feeds registered by the current user. The list is formatted as
 follows:</p>
-<pre>  <code>&lt;num&gt; EMAIL &lt;email@example.net&gt; &lt;wildmat-or-group&gt; &lt;site-id&gt;
+<pre><code>&lt;num&gt; EMAIL &lt;email@example.net&gt; &lt;wildmat-or-group&gt; &lt;site-id&gt;
 </code></pre>
 <p>Responses:</p>
 <ul>
 <li><code>295</code> List follows</li>
 <li><code>480</code> User not registered</li>
 </ul>
-<h2>STOP FEED</h2>
+<h2 id="readme-stop-feed">STOP FEED</h2>
 <p>Syntax: <code>FEED STOP &lt;num&gt;</code></p>
 <p>Stop a given feed (removing it)</p>
 <p>Responses:</p>
@@ -327,7 +452,7 @@ follows:</p>
 <li><code>490</code> No such feed</li>
 <li><code>480</code> User not registered</li>
 </ul>
-<h2>LIST USERS</h2>
+<h2 id="readme-list-users">LIST USERS</h2>
 <p>Return a list of users registered on the system. This is intended for
 interactive use and the list format is not defined.</p>
 <p>Responses:</p>
@@ -335,7 +460,7 @@ interactive use and the list format is not defined.</p>
 <li><code>295</code> List follows</li>
 <li><code>480</code> Disallowed unless the user is administrator</li>
 </ul>
-<h2>AUTHINFO X-LOGIN</h2>
+<h2 id="readme-authinfo-x-login">AUTHINFO X-LOGIN</h2>
 <p>Syntax: <code>AUTHINFO X-LOGIN</code></p>
 <p>Tells the server that this is a login attempt with valid credentials.
 Credentials should not be reset upon authentication failure. This should be
@@ -344,7 +469,7 @@ followed by another <code>AUTHINFO</code> command.</p>
 <ul>
 <li><code>381</code> Continue with login attempt</li>
 </ul>
-<h2>AUTHINFO X-REGISTER</h2>
+<h2 id="readme-authinfo-x-register">AUTHINFO X-REGISTER</h2>
 <p>Syntax: <code>AUTHINFO X-REGISTER &lt;email&gt;</code></p>
 <p>Tells the server that this is a register/recovery attempt for the given e-mail
 address. Credentials should be sent to this address for future login.</p>
@@ -352,81 +477,20 @@ address. Credentials should be sent to this address for future login.</p>
 <ul>
 <li><code>381</code> Registration in progress</li>
 </ul>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        GPL-3.0
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/mildred/nimnews">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

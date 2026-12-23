@@ -1,214 +1,288 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>csvql · Nim Package Directory</title>
+  <meta name="description" content="csvql.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/csvql.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="csvql · Nim Package Directory">
+  <meta property="og:description" content="csvql.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/csvql.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/csvql.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="csvql · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="csvql · Nim Package Directory">
+  <meta name="twitter:description" content="csvql.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/csvql.jpg">
+  <meta name="twitter:image:alt" content="csvql · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">csvql</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">csv</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">read</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">ansisql</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">query</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">database</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">files</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">csvql.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install csvql" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:csvql"
+           data-pagefind-sort="catalog:506" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">csvql</h1>
+      <span class="version">3.0.2</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>csvql.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=csv">csv</a>
+      
+        <a class="tag" href="/?tag=read">read</a>
+      
+        <a class="tag" href="/?tag=ansisql">ansisql</a>
+      
+        <a class="tag" href="/?tag=query">query</a>
+      
+        <a class="tag" href="/?tag=database">database</a>
+      
+        <a class="tag" href="/?tag=files">files</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>CSVql - Nim</h1>
-<p>Query You&apos;r CSVs data like a boss.</p>
-<pre>  <code class="language-bash">  Options(opt-arg sep :|=|spc):
-  -h, --help                               write this help to stdout
-  -q=, --query=       string     REQUIRED  Placing the query as an ANSI-SQL the table name should be replaced with the path
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use csvql">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install csvql">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/Bennyelg/csvql">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Benny Elgazar</dd>
+          <dt>Owner</dt> <dd>Bennyelg</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2019-12-13</dd>
+          <dt>Stars</dt> <dd>17</dd>
+          
+          <dt>Forks</dt> <dd>3</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/Bennyelg/csvql/releases/tag/3.0">3.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/Bennyelg/csvql/blob/HEAD/csvql.nimble">csvql.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.0.2</a></li>
+            
+              <li><a href="/pkg/cligen.html">cligen &gt;= 0.9.41</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>4</span></a>
+        
+        <a href="https://github.com/Bennyelg/csvql/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/Bennyelg/csvql/stargazers">17</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/Bennyelg/csvql/forks">3</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/Bennyelg/csvql/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/Bennyelg/csvql/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2017-09-05. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 9</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 90 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 9. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2017: 9</title></rect>
+        
+          <rect x="11" y="44" width="8" height="56"><title>2018: 5</title></rect>
+        
+          <rect x="21" y="78" width="8" height="22"><title>2019: 2</title></rect>
+        
+          <rect x="41" y="89" width="8" height="11"><title>2021: 1</title></rect>
+        
+          <rect x="51" y="78" width="8" height="22"><title>2022: 2</title></rect>
+        
+          <rect x="81" y="89" width="8" height="11"><title>2025: 1</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2017</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2017</dt><dd>9</dd><dt>2018</dt><dd>5</dd><dt>2019</dt><dd>2</dd><dt>2021</dt><dd>1</dd><dt>2022</dt><dd>2</dd><dt>2025</dt><dd>1</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/Bennyelg/csvql/releases/tag/3.0">3.0</a><time datetime="2018-09-12">2018-09-12</time></td>
+          <td>2018-09-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Bennyelg/csvql/releases/tag/2.0.1">2.0.1</a><time datetime="2018-09-10">2018-09-10</time></td>
+          <td>2018-09-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Bennyelg/csvql/releases/tag/2.0v">2.0v</a><time datetime="2018-09-08">2018-09-08</time></td>
+          <td>2018-09-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Bennyelg/csvql/releases/tag/1.0">1.0</a><time datetime="2017-09-21">2017-09-21</time></td>
+          <td>2017-09-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/Bennyelg/csvql/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-csvql---nim">CSVql - Nim</h1>
+<p>Query You'r CSVs data like a boss.</p>
+<pre><code>  Options(opt-arg sep :|=|spc):
+  <span class="hljs-attr">-h</span>, <span class="hljs-attr">--help</span>                               write this <span class="hljs-built_in">help</span> to stdout
+  <span class="hljs-attr">-q</span>=, <span class="hljs-attr">--query</span>=       string     REQUIRED  Placing the query as an ANSI-SQL the table name should be replaced with the path
   to the csv instead
   i.e:
-  1) SELECT name, day, hour FROM &apos;/path/to/csv/test.csv&apos; as
+  1) SELECT name, day, hour FROM <span class="hljs-string">'/path/to/csv/test.csv'</span> as
   t1 LIMIT 10
-  2) SELECT name, lastname, birthday FROM &apos;/path/to/csv/test.csv&apos; as
-  t1 LEFT JOIN &apos;/path/to/csv/test2.csv&apos; as t2 ON t1.name = t2.name
-</code></pre>
+  2) SELECT name, lastname, birthday FROM <span class="hljs-string">'/path/to/csv/test.csv'</span> as
+  t1 LEFT JOIN <span class="hljs-string">'/path/to/csv/test2.csv'</span> as t2 ON t1.name = t2.name</code></pre>
 <ul>
 <li>Delimiter are gussed so no need to specified.</li>
 </ul>
 <p>Query over CSV with simple AnsiSQL.</p>
 <kbd>
-  <img src="https://rawgit.com/Bennyelg/csvql/master/demo.svg" style="max-width: 100%;" />
-</kbd>
-<h1>Limitations:</h1>
-<h2>  <i> 1. Header must be present. </i></h2>
-<p>If you&apos;r header is with spaces / special chars they will be replaced.
-</p><code>_</code>) and special chars will be removed.
-
-<code>#</code> char will be written as no (# of drivers -&gt; no_of_drivers)
-<h2>  <i>2. Delimiter is guessed in app so the delimiters are limited to the following:</i></h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">const</span> <span class="ide">possibleDelimiters</span> <span class="op">=</span> <span class="op">@</span>[<span class="str">&quot;;&quot;</span>, <span class="str">&quot;,&quot;</span>, <span class="str">&quot;:&quot;</span>, <span class="str">&quot;~&quot;</span>, <span class="str">&quot;*&quot;</span>, <span class="str">&quot;$&quot;</span>, <span class="str">&quot;#&quot;</span>, <span class="str">&quot;@&quot;</span>, <span class="str">&quot;/&quot;</span>, <span class="str">&quot;%&quot;</span>, <span class="str">&quot;^&quot;</span>, <span class="str">&quot;</span>\t<span class="str">&quot;</span>]</div></div>  </code></pre>
+  <img src="https://rawgit.com/Bennyelg/csvql/master/demo.svg" loading="lazy" />
+</kbd><h1 id="readme-limitations">Limitations:</h1>
+<h2 id="readme--1-header-must-be-present-"><i> 1. Header must be present. </i></h2>
+<p>If you'r header is with spaces / special chars they will be replaced.
+<br />
+Space will replace to (dash <code>_</code>) and special chars will be removed.
+<br />
+<code>#</code> char will be written as no (# of drivers -&gt; no_of_drivers) </p>
+<h2 id="readme-2-delimiter-is-guessed-in-app-so-the-delimiters-are-limited-to-the-following"><i>2. Delimiter is guessed in app so the delimiters are limited to the following:</i></h2>
+<pre><code><span class="hljs-keyword">const</span> possibleDelimiters = @[<span class="hljs-string">";"</span>, <span class="hljs-string">","</span>, <span class="hljs-string">":"</span>, <span class="hljs-string">"~"</span>, <span class="hljs-string">"*"</span>, <span class="hljs-string">"$"</span>, <span class="hljs-string">"#"</span>, <span class="hljs-string">"@"</span>, <span class="hljs-string">"/"</span>, <span class="hljs-string">"%"</span>, <span class="hljs-string">"^"</span>, <span class="hljs-string">"\t"</span>]</code></pre>
 <p>Please make sure its one of the following delimiters.</p>
-<h2>  <i> 3. Fit to memory. </i></h2>
+<h2 id="readme--3-fit-to-memory-"><i> 3. Fit to memory. </i></h2>
 <p>As you may already know - sqlite is used to store your data in-memory. so the CSV/s should be fit.</p>
-<h2>  <i>4. SQLite should be installed.</i></h2>
-<h1>TODOs:</h1>
+<h2 id="readme-4-sqlite-should-be-installed"><i>4. SQLite should be installed.</i></h2>
+<h1 id="readme-todos">TODOs:</h1>
 <ol>
 <li>Tests.</li>
 </ol>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/Bennyelg/csvql">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

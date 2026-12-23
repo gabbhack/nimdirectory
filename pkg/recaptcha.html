@@ -1,202 +1,282 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>recaptcha · Nim Package Directory</title>
+  <meta name="description" content="reCAPTCHA support for Nim, supporting rendering a capctcha and verifying a user&#39;s response.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/recaptcha.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="recaptcha · Nim Package Directory">
+  <meta property="og:description" content="reCAPTCHA support for Nim, supporting rendering a capctcha and verifying a user&#39;s response.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/recaptcha.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/recaptcha.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="recaptcha · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="recaptcha · Nim Package Directory">
+  <meta name="twitter:description" content="reCAPTCHA support for Nim, supporting rendering a capctcha and verifying a user&#39;s response.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/recaptcha.jpg">
+  <meta name="twitter:image:alt" content="recaptcha · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">recaptcha</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">recaptcha</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">captcha</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">reCAPTCHA support for Nim, supporting rendering a capctcha and verifying a user's response.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install recaptcha" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:recaptcha"
+           data-pagefind-sort="catalog:2271" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">recaptcha</h1>
+      <span class="version">1.0.3</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>reCAPTCHA support for Nim, supporting rendering a capctcha and verifying a user&#39;s response.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=recaptcha">recaptcha</a>
+      
+        <a class="tag" href="/?tag=captcha">captcha</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>reCAPTCHA</h1>
-<p>reCAPTCHA support for Nim, supporting rendering a capctcha and verifying a user&apos;s response. This library supports reCaptcha from:</p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use recaptcha">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install recaptcha">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/euantorano/recaptcha.nim">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Euan T</dd>
+          <dt>Owner</dt> <dd>euantorano</dd>
+          <dt>License</dt> <dd>BSD3</dd>
+          <dt>Last commit</dt> <dd>2020-04-15</dd>
+          <dt>Stars</dt> <dd>15</dd>
+          
+          <dt>Forks</dt> <dd>3</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/euantorano/recaptcha.nim/blob/HEAD/recaptcha.nimble">recaptcha.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (2)</summary>
+          <ul><li><a href="/pkg/nimwc.html">nimwc</a></li><li><a href="/pkg/nimha.html">nimha</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/euantorano/recaptcha.nim/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/euantorano/recaptcha.nim/stargazers">15</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/euantorano/recaptcha.nim/forks">3</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/euantorano/recaptcha.nim/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/euantorano/recaptcha.nim/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2017-03-06. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 5</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 70 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 5. Values below.">
+        
+          <rect x="1" y="60" width="8" height="40"><title>2017: 2</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2018: 5</title></rect>
+        
+          <rect x="21" y="40" width="8" height="60"><title>2019: 3</title></rect>
+        
+          <rect x="31" y="60" width="8" height="40"><title>2020: 2</title></rect>
+        
+          <rect x="41" y="40" width="8" height="60"><title>2021: 3</title></rect>
+        
+          <rect x="61" y="80" width="8" height="20"><title>2023: 1</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2017</span><span>2023</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2017</dt><dd>2</dd><dt>2018</dt><dd>5</dd><dt>2019</dt><dd>3</dd><dt>2020</dt><dd>2</dd><dt>2021</dt><dd>3</dd><dt>2023</dt><dd>1</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-recaptcha">reCAPTCHA</h1>
+<p>reCAPTCHA support for Nim, supporting rendering a capctcha and verifying a user's response. This library supports reCaptcha from:</p>
 <ul>
-<li>https://www.google.com/recaptcha/admin</li>
-<li>https://recaptcha.net</li>
-<li>https://hcaptcha.com</li>
+<li><a href="https://www.google.com/recaptcha/admin">https://www.google.com/recaptcha/admin</a></li>
+<li><a href="https://recaptcha.net/">https://recaptcha.net</a></li>
+<li><a href="https://hcaptcha.com/">https://hcaptcha.com</a></li>
 </ul>
-<h2>Installation</h2>
-<pre>  <code>nimble install recaptcha
+<h2 id="readme-installation">Installation</h2>
+<pre><code>nimble install recaptcha
 </code></pre>
-<h2>Usage</h2>
+<h2 id="readme-usage">Usage</h2>
 <p>Before using this modul, be sure to register at the reCaptcha providers website in order to get your client secret and site key. These are required to use this module. Register at:</p>
 <ul>
-<li>  <a href="https://www.google.com/recaptcha/admin">Google reCaptcha</a></li>
-<li>  <a href="https://hcaptcha.com">hCaptcha</a></li>
+<li><a href="https://www.google.com/recaptcha/admin">Google reCaptcha</a></li>
+<li><a href="https://hcaptcha.com/">hCaptcha</a></li>
 </ul>
 <p>Once you have your client secret and site key, you should create an instance of <code>ReCaptcha</code>:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">recaptcha</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">captcha</span> <span class="op">=</span> <span class="ide">initReCaptcha</span>(<span class="str">&quot;MY_SECRET_KEY&quot;</span>, <span class="str">&quot;MY_SITE_KEY&quot;</span>, <span class="ide">Google</span>)</div></div><div class="line"><div class="line-content"><span class="com">#let captcha = initReCaptcha(&quot;MY_SECRET_KEY&quot;, &quot;MY_SITE_KEY&quot;, RecaptchaNet) &lt;-- using recaptcha.net</span></div></div><div class="line"><div class="line-content"><span class="com">#let captcha = initReCaptcha(&quot;MY_SECRET_KEY&quot;, &quot;MY_SITE_KEY&quot;, Hcaptcha)     &lt;-- using hcaptcha.com</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> recaptcha
+
+<span class="hljs-keyword">let</span> captcha = initReCaptcha(<span class="hljs-string">"MY_SECRET_KEY"</span>, <span class="hljs-string">"MY_SITE_KEY"</span>, <span class="hljs-type">Google</span>)
+<span class="hljs-comment">#let captcha = initReCaptcha("MY_SECRET_KEY", "MY_SITE_KEY", RecaptchaNet) &lt;-- using recaptcha.net</span>
+<span class="hljs-comment">#let captcha = initReCaptcha("MY_SECRET_KEY", "MY_SITE_KEY", Hcaptcha)     &lt;-- using hcaptcha.com</span></code></pre>
 <p>You can print out the required HTML code to show the reCAPTCHA element on the page using the <code>render</code> method:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">recaptcha</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">captcha</span> <span class="op">=</span> <span class="ide">initReCaptcha</span>(<span class="str">&quot;MY_SECRET_KEY&quot;</span>, <span class="str">&quot;MY_SITE_KEY&quot;</span>, <span class="ide">Google</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">captcha</span><span class="op">.</span><span class="ide">render</span>()</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> recaptcha
+
+<span class="hljs-keyword">let</span> captcha = initReCaptcha(<span class="hljs-string">"MY_SECRET_KEY"</span>, <span class="hljs-string">"MY_SITE_KEY"</span>, <span class="hljs-type">Google</span>)
+
+echo captcha.render()</code></pre>
 <p>(or you can use the <code>$</code> stringify shortcut to achieve the same thing)</p>
 <p>Once the user has submitted the captcha back to you, you should verify their response:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">recaptcha</span>, <span class="ide">asyncdispatch</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">captcha</span> <span class="op">=</span> <span class="ide">initReCaptcha</span>(<span class="str">&quot;MY_SECRET_KEY&quot;</span>, <span class="str">&quot;MY_SITE_KEY&quot;</span>, <span class="ide">Google</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">response</span> <span class="op">=</span> <span class="ide">await</span> <span class="ide">captcha</span><span class="op">.</span><span class="ide">verify</span>(<span class="ide">THEIR_RESPONSE</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> recaptcha, asyncdispatch
+
+<span class="hljs-keyword">let</span> captcha = initReCaptcha(<span class="hljs-string">"MY_SECRET_KEY"</span>, <span class="hljs-string">"MY_SITE_KEY"</span>, <span class="hljs-type">Google</span>)
+
+<span class="hljs-keyword">let</span> response = await captcha.verify(<span class="hljs-type">THEIR_RESPONSE</span>)</code></pre>
 <p>If the user is a valid user, <code>response</code> will be <code>true</code>. Otherwise, it will be <code>false</code>.</p>
 <p>Should there be an issue with the data sent to the reCAPTCHA service, an exception of type <code>CaptchaVerificationError</code> will be thrown.</p>
-<p>In most cases, captchas are used within a HTML <code>&lt;form&gt;</code> element. In this case, the user&apos;s response will be available within form parameter named <code>g-recaptcha-response</code> for <code>Google</code> and <code>reCaptha.net</code> and within <code>h-recaptcha-repsonse</code> for <code>hCaptcha</code>.</p>
-<p>You may also optionally pass the user&apos;s IP address along to reCAPTCHA during verification as an extra check:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">recaptcha</span>, <span class="ide">asyncdispatch</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">captcha</span> <span class="op">=</span> <span class="ide">initReCaptcha</span>(<span class="str">&quot;MY_SECRET_KEY&quot;</span>, <span class="str">&quot;MY_SITE_KEY&quot;</span>, <span class="ide">Google</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">response</span> <span class="op">=</span> <span class="ide">await</span> <span class="ide">captcha</span><span class="op">.</span><span class="ide">verify</span>(<span class="ide">THEIR_RESPONSE</span>, <span class="ide">USERS_IP_ADDRESS</span>)</div></div>  </code></pre>
-<h1>Example</h1>
+<p>In most cases, captchas are used within a HTML <code>&lt;form&gt;</code> element. In this case, the user's response will be available within form parameter named <code>g-recaptcha-response</code> for <code>Google</code> and <code>reCaptha.net</code> and within <code>h-recaptcha-repsonse</code> for <code>hCaptcha</code>.</p>
+<p>You may also optionally pass the user's IP address along to reCAPTCHA during verification as an extra check:</p>
+<pre><code><span class="hljs-keyword">import</span> recaptcha, asyncdispatch
+
+<span class="hljs-keyword">let</span> captcha = initReCaptcha(<span class="hljs-string">"MY_SECRET_KEY"</span>, <span class="hljs-string">"MY_SITE_KEY"</span>, <span class="hljs-type">Google</span>)
+
+<span class="hljs-keyword">let</span> response = await captcha.verify(<span class="hljs-type">THEIR_RESPONSE</span>, <span class="hljs-type">USERS_IP_ADDRESS</span>)</code></pre>
+<h1 id="readme-example">Example</h1>
 <p>The example below uses <code>Google</code> as validator.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">recaptcha</span>, <span class="ide">asyncdispatch</span>, <span class="ide">jester</span></div></div><div class="line"><div class="line-content"><span class="kwd">from</span> <span class="ide">strutils</span> <span class="kwd">import</span> <span class="ide">format</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">const</span> <span class="ide">htmlForm</span> <span class="op">=</span> """
-<form method="POST" action="/verify">
-  <input type="text" name="email">
-  <input type="password" name="password">
-  <div class="g-recaptcha" data-sitekey="$1"></div>
-  <button type="submit">Verify</button>
-  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
-</form>
-"""</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> </div></div><div class="line"><div class="line-content">  <span class="ide">secretKey</span> <span class="op">=</span> <span class="str">&quot;123456789&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">siteKey</span>   <span class="op">=</span> <span class="str">&quot;987654321&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">captcha</span>   <span class="op">=</span> <span class="ide">initReCaptcha</span>(<span class="ide">secretKey</span>, <span class="ide">siteKey</span>, <span class="ide">Google</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">routes</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">get</span> <span class="str">&quot;/login&quot;</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">resp</span>(<span class="ide">htmlForm</span><span class="op">.</span><span class="ide">format</span>(<span class="ide">siteKey</span>))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">post</span> <span class="str">&quot;/verify&quot;</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> <span class="ide">checkCap</span> <span class="op">=</span> <span class="ide">await</span> <span class="ide">captcha</span><span class="op">.</span><span class="ide">verify</span>(<span class="op">@</span><span class="str">&quot;g-recaptcha-response&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> <span class="ide">checkCap</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">resp</span>(<span class="str">&quot;Welcome&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">resp</span>(<span class="str">&quot;You failed the captcha&quot;</span>)</div></div>  </code></pre>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        BSD3
-                    </p>
-                
+<pre><code><span class="hljs-keyword">import</span> recaptcha, asyncdispatch, jester
+<span class="hljs-keyword">from</span> strutils <span class="hljs-keyword">import</span> format
 
-                
-                    <p> <a href="https://github.com/euantorano/recaptcha.nim">Project website</a> </p>
-                
+<span class="hljs-keyword">const</span> htmlForm = <span class="hljs-string">"""
+&lt;form method="POST" action="/verify"&gt;
+  &lt;input type="text" name="email"&gt;
+  &lt;input type="password" name="password"&gt;
+  &lt;div class="g-recaptcha" data-sitekey="$1"&gt;&lt;/div&gt;
+  &lt;button type="submit"&gt;Verify&lt;/button&gt;
+  &lt;script src="https://www.google.com/recaptcha/api.js" async defer&gt;&lt;/script&gt;
+&lt;/form&gt;
+"""</span>
 
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
+<span class="hljs-keyword">let</span> 
+  secretKey = <span class="hljs-string">"123456789"</span>
+  siteKey   = <span class="hljs-string">"987654321"</span>
+  captcha   = initReCaptcha(secretKey, siteKey, <span class="hljs-type">Google</span>)
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+routes:
+  get <span class="hljs-string">"/login"</span>:
+    resp(htmlForm.format(siteKey))
+
+  post <span class="hljs-string">"/verify"</span>:
+    <span class="hljs-keyword">let</span> checkCap = await captcha.verify(@<span class="hljs-string">"g-recaptcha-response"</span>)
+    <span class="hljs-keyword">if</span> checkCap:
+      resp(<span class="hljs-string">"Welcome"</span>)
+    <span class="hljs-keyword">else</span>:
+      resp(<span class="hljs-string">"You failed the captcha"</span>)</code></pre>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

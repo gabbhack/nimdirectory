@@ -1,114 +1,221 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>gatabase · Nim Package Directory</title>
+  <meta name="description" content="Postgres Database ORM for Nim">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/gatabase.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="gatabase · Nim Package Directory">
+  <meta property="og:description" content="Postgres Database ORM for Nim">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/gatabase.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/gatabase.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="gatabase · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="gatabase · Nim Package Directory">
+  <meta name="twitter:description" content="Postgres Database ORM for Nim">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/gatabase.jpg">
+  <meta name="twitter:image:alt" content="gatabase · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">gatabase</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">database</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">orm</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">postgres</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">sql</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Postgres Database ORM for Nim</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install gatabase" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:gatabase"
+           data-pagefind-sort="catalog:816" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">gatabase</h1>
+      <span class="version">0.9.9</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Postgres Database ORM for Nim</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=database">database</a>
+      
+        <a class="tag" href="/?tag=orm">orm</a>
+      
+        <a class="tag" href="/?tag=postgres">postgres</a>
+      
+        <a class="tag" href="/?tag=sql">sql</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Gatabase</h1>
-<p>  <img src="https://raw.githubusercontent.com/juancarlospaco/nim-gatabase/master/gatabase.png" style="max-width: 100%;" alt="screenshot" title="Connection-Pooling Compile-Time ORM for Nim" /></p>
-<p>  <img src="https://img.shields.io/github/languages/count/juancarlospaco/nim-gatabase?logoColor=green&amp;style=for-the-badge" style="max-width: 100%;" alt="" />  <img src="https://img.shields.io/github/languages/top/juancarlospaco/nim-gatabase?style=for-the-badge" style="max-width: 100%;" alt="" />  <img src="https://img.shields.io/github/stars/juancarlospaco/nim-gatabase?style=for-the-badge" style="max-width: 100%;" alt="" />  <img src="https://img.shields.io/github/languages/code-size/juancarlospaco/nim-gatabase?style=for-the-badge" style="max-width: 100%;" alt="" />  <img src="https://img.shields.io/github/issues-raw/juancarlospaco/nim-gatabase?style=for-the-badge" style="max-width: 100%;" alt="" />  <img src="https://img.shields.io/github/issues-pr-raw/juancarlospaco/nim-gatabase?style=for-the-badge" style="max-width: 100%;" alt="" />  <img src="https://img.shields.io/github/last-commit/juancarlospaco/nim-gatabase?style=for-the-badge" style="max-width: 100%;" alt="" />  <img src="https://img.shields.io/liberapay/patrons/juancarlospaco?style=for-the-badge" style="max-width: 100%;" alt="" />  <img src="https://img.shields.io/twitch/status/juancarlospaco?style=for-the-badge" style="max-width: 100%;" alt="" /></p>
-<p>  <img src="https://raw.githubusercontent.com/juancarlospaco/nim-gatabase/master/temp.jpg" style="max-width: 100%;" alt="screenshot" title="Connection-Pooling Compile-Time ORM for Nim" /></p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use gatabase">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install gatabase">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/juancarlospaco/nim-gatabase">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Juan Carlos</dd>
+          <dt>Owner</dt> <dd>juancarlospaco</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2022-10-10</dd>
+          <dt>Stars</dt> <dd>123</dd>
+          
+          <dt>Forks</dt> <dd>5</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/juancarlospaco/nim-gatabase/blob/HEAD/gatabase.nimble">gatabase.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.2.6</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/juancarlospaco/nim-gatabase/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/juancarlospaco/nim-gatabase/stargazers">123</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/juancarlospaco/nim-gatabase/forks">5</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/juancarlospaco/nim-gatabase/issues">3</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/juancarlospaco/nim-gatabase/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2018-11-21. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 47</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 70 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 47. Values below.">
+        
+          <rect x="1" y="94" width="8" height="6"><title>2018: 3</title></rect>
+        
+          <rect x="11" y="43" width="8" height="57"><title>2019: 27</title></rect>
+        
+          <rect x="21" y="0" width="8" height="100"><title>2020: 47</title></rect>
+        
+          <rect x="31" y="57" width="8" height="43"><title>2021: 20</title></rect>
+        
+          <rect x="41" y="49" width="8" height="51"><title>2022: 24</title></rect>
+        
+          <rect x="51" y="77" width="8" height="23"><title>2023: 11</title></rect>
+        
+          <rect x="61" y="85" width="8" height="15"><title>2024: 7</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2018</span><span>2024</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2018</dt><dd>3</dd><dt>2019</dt><dd>27</dd><dt>2020</dt><dd>47</dd><dt>2021</dt><dd>20</dd><dt>2022</dt><dd>24</dd><dt>2023</dt><dd>11</dd><dt>2024</dt><dd>7</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-gatabase">Gatabase</h1>
+<p><img src="https://raw.githubusercontent.com/juancarlospaco/nim-gatabase/master/gatabase.png" alt="screenshot" title="Connection-Pooling Compile-Time ORM for Nim" loading="lazy" /></p>
+<p><img src="https://img.shields.io/github/languages/count/juancarlospaco/nim-gatabase?logoColor=green&amp;style=for-the-badge" alt="" loading="lazy" />
+<img src="https://img.shields.io/github/languages/top/juancarlospaco/nim-gatabase?style=for-the-badge" alt="" loading="lazy" />
+<img src="https://img.shields.io/github/stars/juancarlospaco/nim-gatabase?style=for-the-badge" alt="" loading="lazy" />
+<img src="https://img.shields.io/github/languages/code-size/juancarlospaco/nim-gatabase?style=for-the-badge" alt="" loading="lazy" />
+<img src="https://img.shields.io/github/issues-raw/juancarlospaco/nim-gatabase?style=for-the-badge" alt="" loading="lazy" />
+<img src="https://img.shields.io/github/issues-pr-raw/juancarlospaco/nim-gatabase?style=for-the-badge" alt="" loading="lazy" />
+<img src="https://img.shields.io/github/last-commit/juancarlospaco/nim-gatabase?style=for-the-badge" alt="" loading="lazy" />
+<img src="https://img.shields.io/liberapay/patrons/juancarlospaco?style=for-the-badge" alt="" loading="lazy" />
+<img src="https://img.shields.io/twitch/status/juancarlospaco?style=for-the-badge" alt="" loading="lazy" /></p>
+<p><img src="https://raw.githubusercontent.com/juancarlospaco/nim-gatabase/master/temp.jpg" alt="screenshot" title="Connection-Pooling Compile-Time ORM for Nim" loading="lazy" /></p>
 <ul>
 <li>Works with ARC, ORC, <code>--panics:on</code>, <code>--experimental:strictFuncs</code>.</li>
 </ul>
-<h1>Use</h1>
+<h1 id="readme-use">Use</h1>
 <ul>
 <li>Gatabase is designed as 1 simplified <a href="https://en.wikipedia.org/wiki/Type_system#Static_type_checking">Strong Static Typed</a> Connection-Pooling <a href="https://wikipedia.org/wiki/Compile_time">Compile-Time</a> <a href="https://wikipedia.org/wiki/SQL">SQL</a> <a href="https://wikipedia.org/wiki/Domain-specific_language">DSL</a> <a href="https://en.wikipedia.org/wiki/Syntactic_sugar">Sugar</a>. Nim mimics SQL. ~1000 LoC.</li>
 <li>Gatabase syntax is almost the same as SQL syntax, <a href="https://pgexercises.com/questions/basic/selectall.html">no new ORM to learn ever again</a>, any <a href="https://pgmodeler.io/screenshots">SQL WYSIWYG is your GUI</a>.</li>
 <li>You can literally <a href="https://stackoverflow.com/questions/tagged/postgresql?tab=Frequent">Copy&amp;Paste a SQL query from StackOverflow</a> to Gatabase and with few tiny syntax tweaks is running.</li>
 <li>SQL is Minified when build for Release, Pretty-Printed when build for Debug. It can be assigned to <code>let</code> and <code>const</code>.</li>
-<li>  <strong>Static Connection Pooling Array with 100+ ORM Queries.</strong></li>
-<li>  <strong>Uses only   <code>system.nim</code>, everything done via   <code>template</code>/  <code>macro</code>,   <code>strutils</code> is not imported, future-proof your code.</strong></li>
+<li><strong>Static Connection Pooling Array with 100+ ORM Queries.</strong></li>
+<li><strong>Uses only <code>system.nim</code>, everything done via <code>template</code>/<code>macro</code>, <code>strutils</code> is not imported, future-proof your code.</strong></li>
 </ul>
-<p>  <img src="https://raw.githubusercontent.com/juancarlospaco/nim-gatabase/master/multigata.png" style="max-width: 100%;" alt="" /></p>
-<h3>Support</h3>
+<p><img src="https://raw.githubusercontent.com/juancarlospaco/nim-gatabase/master/multigata.png" alt="" loading="lazy" /></p>
+<h3 id="readme-support">Support</h3>
 <ul>
 <li>All SQL standard syntax is supported.</li>
 <li>✅ <code>--</code> Human readable comments, multi-line comments produce multi-line SQL comments, requires <a href="https://en.wikipedia.org/wiki/Stropping_(syntax)#Modern_use">Stropping</a>.</li>
@@ -143,7 +250,7 @@
 <li><code>TRUNCATE</code>, because is the same as <code>DELETE FROM</code> without a <code>WHERE</code>.</li>
 <li><code>WHERE IN</code>, <code>WHERE NOT IN</code>, because is the same as <code>JOIN</code>, but <code>JOIN</code> is a lot faster.</li>
 </ul>
-<h2>API Equivalents</h2>
+<h2 id="readme-api-equivalents">API Equivalents</h2>
 <table>
 <thead>
 <tr>
@@ -151,40 +258,40 @@
 <th>Gatabase ORM API</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td>  <code>tryExec</code></td>
-<td>  <a href="https://juancarlospaco.github.io/nim-gatabase/#tryExec.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped">    <code>tryExec</code>  </a></td>
+<tbody><tr>
+<td><code>tryExec</code></td>
+<td><a href="https://juancarlospaco.github.io/nim-gatabase/#tryExec.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped"><code>tryExec</code></a></td>
 </tr>
 <tr>
-<td>  <code>exec</code></td>
-<td>  <a href="https://juancarlospaco.github.io/nim-gatabase/#exec.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped">    <code>exec</code>  </a></td>
+<td><code>exec</code></td>
+<td><a href="https://juancarlospaco.github.io/nim-gatabase/#exec.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped"><code>exec</code></a></td>
 </tr>
 <tr>
-<td>  <code>getRow</code></td>
-<td>  <a href="https://juancarlospaco.github.io/nim-gatabase/#getRow.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped">    <code>getRow</code>  </a></td>
+<td><code>getRow</code></td>
+<td><a href="https://juancarlospaco.github.io/nim-gatabase/#getRow.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped"><code>getRow</code></a></td>
 </tr>
 <tr>
-<td>  <code>getAllRows</code></td>
-<td>  <a href="https://juancarlospaco.github.io/nim-gatabase/#getAllRows.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped">    <code>getAllRows</code>  </a></td>
+<td><code>getAllRows</code></td>
+<td><a href="https://juancarlospaco.github.io/nim-gatabase/#getAllRows.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped"><code>getAllRows</code></a></td>
 </tr>
 <tr>
-<td>  <code>getValue</code></td>
-<td>  <a href="https://juancarlospaco.github.io/nim-gatabase/#getValue.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped">    <code>getValue</code>  </a></td>
+<td><code>getValue</code></td>
+<td><a href="https://juancarlospaco.github.io/nim-gatabase/#getValue.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped"><code>getValue</code></a></td>
 </tr>
 <tr>
-<td>  <code>tryInsertID</code></td>
-<td>  <a href="https://juancarlospaco.github.io/nim-gatabase/#tryInsertID.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped">    <code>tryInsertID</code>  </a></td>
+<td><code>tryInsertID</code></td>
+<td><a href="https://juancarlospaco.github.io/nim-gatabase/#tryInsertID.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped"><code>tryInsertID</code></a></td>
 </tr>
 <tr>
-<td>  <code>insertID</code></td>
-<td>  <a href="https://juancarlospaco.github.io/nim-gatabase/#insertID.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped">    <code>insertID</code>  </a></td>
+<td><code>insertID</code></td>
+<td><a href="https://juancarlospaco.github.io/nim-gatabase/#insertID.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped"><code>insertID</code></a></td>
 </tr>
 <tr>
-<td>  <code>execAffectedRows</code></td>
-<td>  <a href="https://juancarlospaco.github.io/nim-gatabase/#execAffectedRows.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped">    <code>execAffectedRows</code>  </a></td>
-</tr></tbody></table>
-<h1>Output</h1>
+<td><code>execAffectedRows</code></td>
+<td><a href="https://juancarlospaco.github.io/nim-gatabase/#execAffectedRows.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped"><code>execAffectedRows</code></a></td>
+</tr>
+</tbody></table>
+<h1 id="readme-output">Output</h1>
 <table>
 <thead>
 <tr>
@@ -192,407 +299,474 @@
 <th>Gatabase ORM API</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td>  <code>bool</code></td>
-<td>  <a href="https://juancarlospaco.github.io/nim-gatabase/#tryExec.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped">    <code>tryExec</code>  </a></td>
+<tbody><tr>
+<td><code>bool</code></td>
+<td><a href="https://juancarlospaco.github.io/nim-gatabase/#tryExec.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped"><code>tryExec</code></a></td>
 </tr>
 <tr>
-<td>  <code>Row</code></td>
-<td>  <a href="https://juancarlospaco.github.io/nim-gatabase/#getRow.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped">    <code>getRow</code>  </a></td>
+<td><code>Row</code></td>
+<td><a href="https://juancarlospaco.github.io/nim-gatabase/#getRow.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped"><code>getRow</code></a></td>
 </tr>
 <tr>
-<td>  <code>seq[Row]</code></td>
-<td>  <a href="https://juancarlospaco.github.io/nim-gatabase/#getAllRows.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped">    <code>getAllRows</code>  </a></td>
+<td><code>seq[Row]</code></td>
+<td><a href="https://juancarlospaco.github.io/nim-gatabase/#getAllRows.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped"><code>getAllRows</code></a></td>
 </tr>
 <tr>
-<td>  <code>int64</code></td>
-<td>  <a href="https://juancarlospaco.github.io/nim-gatabase/#tryInsertID.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped">    <code>tryInsertID</code>  </a></td>
+<td><code>int64</code></td>
+<td><a href="https://juancarlospaco.github.io/nim-gatabase/#tryInsertID.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped"><code>tryInsertID</code></a></td>
 </tr>
 <tr>
-<td>  <code>int64</code></td>
-<td>  <a href="https://juancarlospaco.github.io/nim-gatabase/#insertID.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped">    <code>insertID</code>  </a></td>
+<td><code>int64</code></td>
+<td><a href="https://juancarlospaco.github.io/nim-gatabase/#insertID.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped"><code>insertID</code></a></td>
 </tr>
 <tr>
-<td>  <code>int64</code></td>
-<td>  <a href="https://juancarlospaco.github.io/nim-gatabase/#execAffectedRows.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped">    <code>execAffectedRows</code>  </a></td>
+<td><code>int64</code></td>
+<td><a href="https://juancarlospaco.github.io/nim-gatabase/#execAffectedRows.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped"><code>execAffectedRows</code></a></td>
 </tr>
 <tr>
-<td>  <code>SqlQuery</code></td>
-<td>  <a href="https://juancarlospaco.github.io/nim-gatabase/#sqls.t%2Cuntyped">    <code>sqls</code>  </a></td>
+<td><code>SqlQuery</code></td>
+<td><a href="https://juancarlospaco.github.io/nim-gatabase/#sqls.t%2Cuntyped"><code>sqls</code></a></td>
 </tr>
 <tr>
-<td>  <code>any</code></td>
-<td>  <a href="https://juancarlospaco.github.io/nim-gatabase/#getValue.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped">    <code>getValue</code>  </a></td>
+<td><code>any</code></td>
+<td><a href="https://juancarlospaco.github.io/nim-gatabase/#getValue.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped"><code>getValue</code></a></td>
 </tr>
 <tr>
-<td />
-<td>  <a href="https://juancarlospaco.github.io/nim-gatabase/#exec.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped">    <code>exec</code>  </a></td>
-</tr></tbody></table>
+<td></td>
+<td><a href="https://juancarlospaco.github.io/nim-gatabase/#exec.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped"><code>exec</code></a></td>
+</tr>
+</tbody></table>
 <ul>
-<li><a href="https://juancarlospaco.github.io/nim-gatabase/#getValue.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped">  <code>getValue</code></a> can return any specific arbitrary concrete type, depending on the arguments used (Optional).</li>
-<li>  <a href="https://juancarlospaco.github.io/nim-gatabase/sugar.html#18">Gatabase Sugar can return very specific concrete types (Optional).</a></li>
+<li><a href="https://juancarlospaco.github.io/nim-gatabase/#getValue.t%2Cvarargs%5Bstring%2C%5D%2Cuntyped"><code>getValue</code></a> can return any specific arbitrary concrete type, depending on the arguments used (Optional).</li>
+<li><a href="https://juancarlospaco.github.io/nim-gatabase/sugar.html#18">Gatabase Sugar can return very specific concrete types (Optional).</a></li>
 </ul>
-<h1>Install</h1>
+<h1 id="readme-install">Install</h1>
 <ul>
-<li>  <a href="https://nimble.directory/pkg/gatabase" title="nimble install gatabase 👑 https://nimble.directory/pkg/gatabase">    <code>nimble install gatabase</code>  </a></li>
+<li><a href="https://nimble.directory/pkg/gatabase" title="nimble install gatabase 👑 https://nimble.directory/pkg/gatabase"><code>nimble install gatabase</code></a></li>
 </ul>
-<h3>Comments</h3>
-<pre>  <code class="language-sql">-- SQL Comments are supported, but stripped when build for Release. This is SQL.
-</code></pre>
+<h3 id="readme-comments">Comments</h3>
+<pre><code><span class="hljs-comment">-- SQL Comments are supported, but stripped when build for Release. This is SQL.</span></code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content">`<span class="op">--</span>` <span class="str">&quot;SQL Comments are supported, but stripped when build for Release. This is Nim.&quot;</span></div></div>  </code></pre>
-<h3>SELECT &amp; FROM</h3>
-<pre>  <code class="language-sql">SELECT *
-FROM sometable
-</code></pre>
+<pre><code>`--` <span class="hljs-string">"SQL Comments are supported, but stripped when build for Release. This is Nim."</span></code></pre>
+<h3 id="readme-select--from">SELECT &amp; FROM</h3>
+<pre><code><span class="hljs-keyword">SELECT</span> <span class="hljs-operator">*</span>
+<span class="hljs-keyword">FROM</span> sometable</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">select</span> '*'</div></div><div class="line"><div class="line-content">`<span class="kwd">from</span>` <span class="str">&quot;sometable&quot;</span></div></div>  </code></pre>
+<pre><code>select '*'
+`<span class="hljs-keyword">from</span>` <span class="hljs-string">"sometable"</span></code></pre>
 <hr />
-<pre>  <code class="language-sql">SELECT somecolumn
-FROM sometable
-</code></pre>
+<pre><code><span class="hljs-keyword">SELECT</span> somecolumn
+<span class="hljs-keyword">FROM</span> sometable</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">select</span> <span class="str">&quot;somecolumn&quot;</span></div></div><div class="line"><div class="line-content">`<span class="kwd">from</span>` <span class="str">&quot;sometable&quot;</span></div></div>  </code></pre>
+<pre><code>select <span class="hljs-string">"somecolumn"</span>
+`<span class="hljs-keyword">from</span>` <span class="hljs-string">"sometable"</span></code></pre>
 <hr />
-<pre>  <code class="language-sql">SELECT DISTINCT somecolumn
-</code></pre>
+<pre><code><span class="hljs-keyword">SELECT</span> <span class="hljs-keyword">DISTINCT</span> somecolumn</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">selectdistinct</span> <span class="str">&quot;somecolumn&quot;</span></div></div>  </code></pre>
-<h3>MIN &amp; MAX</h3>
-<pre>  <code class="language-sql">SELECT MIN(somecolumn)
-</code></pre>
+<pre><code>selectdistinct <span class="hljs-string">"somecolumn"</span></code></pre>
+<h3 id="readme-min--max">MIN &amp; MAX</h3>
+<pre><code><span class="hljs-keyword">SELECT</span> <span class="hljs-built_in">MIN</span>(somecolumn)</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">selectmin</span> <span class="str">&quot;somecolumn&quot;</span></div></div>  </code></pre>
+<pre><code>selectmin <span class="hljs-string">"somecolumn"</span></code></pre>
 <hr />
-<pre>  <code class="language-sql">SELECT MAX(somecolumn)
-</code></pre>
+<pre><code><span class="hljs-keyword">SELECT</span> <span class="hljs-built_in">MAX</span>(somecolumn)</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">selectmax</span> <span class="str">&quot;somecolumn&quot;</span></div></div>  </code></pre>
-<h3>COUNT &amp; AVG &amp; SUM</h3>
-<pre>  <code class="language-sql">SELECT COUNT(somecolumn)
-</code></pre>
+<pre><code>selectmax <span class="hljs-string">"somecolumn"</span></code></pre>
+<h3 id="readme-count--avg--sum">COUNT &amp; AVG &amp; SUM</h3>
+<pre><code><span class="hljs-keyword">SELECT</span> <span class="hljs-built_in">COUNT</span>(somecolumn)</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">selectcount</span> <span class="str">&quot;somecolumn&quot;</span></div></div>  </code></pre>
+<pre><code>selectcount <span class="hljs-string">"somecolumn"</span></code></pre>
 <hr />
-<pre>  <code class="language-sql">SELECT AVG(somecolumn)
-</code></pre>
+<pre><code><span class="hljs-keyword">SELECT</span> <span class="hljs-built_in">AVG</span>(somecolumn)</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">selectavg</span> <span class="str">&quot;somecolumn&quot;</span></div></div>  </code></pre>
+<pre><code>selectavg <span class="hljs-string">"somecolumn"</span></code></pre>
 <hr />
-<pre>  <code class="language-sql">SELECT SUM(somecolumn)
-</code></pre>
+<pre><code><span class="hljs-keyword">SELECT</span> <span class="hljs-built_in">SUM</span>(somecolumn)</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">selectsum</span> <span class="str">&quot;somecolumn&quot;</span></div></div>  </code></pre>
-<h3>TRIM &amp; LOWER</h3>
-<pre>  <code class="language-sql">SELECT trim(lower(somestringcolumn))
-</code></pre>
+<pre><code>selectsum <span class="hljs-string">"somecolumn"</span></code></pre>
+<h3 id="readme-trim--lower">TRIM &amp; LOWER</h3>
+<pre><code><span class="hljs-keyword">SELECT</span> <span class="hljs-built_in">trim</span>(<span class="hljs-built_in">lower</span>(somestringcolumn))</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">selecttrim</span> <span class="str">&quot;somestringcolumn&quot;</span></div></div>  </code></pre>
-<h3>ROUND</h3>
-<pre>  <code class="language-sql">SELECT round(somefloatcolumn, 2)
-</code></pre>
+<pre><code>selecttrim <span class="hljs-string">"somestringcolumn"</span></code></pre>
+<h3 id="readme-round">ROUND</h3>
+<pre><code><span class="hljs-keyword">SELECT</span> round(somefloatcolumn, <span class="hljs-number">2</span>)</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">selectround2</span> <span class="str">&quot;somefloatcolumn&quot;</span></div></div>  </code></pre>
+<pre><code>selectround2 <span class="hljs-string">"somefloatcolumn"</span></code></pre>
 <hr />
-<pre>  <code class="language-sql">SELECT round(somefloatcolumn, 4)
-</code></pre>
+<pre><code><span class="hljs-keyword">SELECT</span> round(somefloatcolumn, <span class="hljs-number">4</span>)</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">selectround4</span> <span class="str">&quot;somefloatcolumn&quot;</span></div></div>  </code></pre>
+<pre><code>selectround4 <span class="hljs-string">"somefloatcolumn"</span></code></pre>
 <hr />
-<pre>  <code class="language-sql">SELECT round(somefloatcolumn, 6)
-</code></pre>
+<pre><code><span class="hljs-keyword">SELECT</span> round(somefloatcolumn, <span class="hljs-number">6</span>)</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">selectround6</span> <span class="str">&quot;somefloatcolumn&quot;</span></div></div>  </code></pre>
-<h3>TOP</h3>
-<pre>  <code class="language-sql">SELECT TOP 5 *
-</code></pre>
+<pre><code>selectround6 <span class="hljs-string">"somefloatcolumn"</span></code></pre>
+<h3 id="readme-top">TOP</h3>
+<pre><code><span class="hljs-keyword">SELECT</span> TOP <span class="hljs-number">5</span> <span class="hljs-operator">*</span></code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">selecttop</span> <span class="num">5</span></div></div>  </code></pre>
-<h3>WHERE</h3>
-<pre>  <code class="language-sql">SELECT somecolumn
-FROM sometable
-WHERE power &gt; 9000
-</code></pre>
+<pre><code>selecttop <span class="hljs-number">5</span></code></pre>
+<h3 id="readme-where">WHERE</h3>
+<pre><code><span class="hljs-keyword">SELECT</span> somecolumn
+<span class="hljs-keyword">FROM</span> sometable
+<span class="hljs-keyword">WHERE</span> power <span class="hljs-operator">&gt;</span> <span class="hljs-number">9000</span></code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">select</span> <span class="str">&quot;somecolumn&quot;</span></div></div><div class="line"><div class="line-content">`<span class="kwd">from</span>` <span class="str">&quot;sometable&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">where</span> <span class="str">&quot;power &gt; 9000&quot;</span></div></div>  </code></pre>
-<h3>LIMIT &amp; OFFSET</h3>
-<pre>  <code class="language-sql">OFFSET 9
-LIMIT 42
-</code></pre>
+<pre><code>select <span class="hljs-string">"somecolumn"</span>
+`<span class="hljs-keyword">from</span>` <span class="hljs-string">"sometable"</span>
+where <span class="hljs-string">"power &gt; 9000"</span></code></pre>
+<h3 id="readme-limit--offset">LIMIT &amp; OFFSET</h3>
+<pre><code><span class="hljs-keyword">OFFSET</span> <span class="hljs-number">9</span>
+LIMIT <span class="hljs-number">42</span></code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">offset</span> <span class="num">9</span></div></div><div class="line"><div class="line-content"><span class="ide">limit</span> <span class="num">42</span></div></div>  </code></pre>
-<h3>INSERT</h3>
-<pre>  <code class="language-sql">INSERT INTO person
-VALUES (42, &apos;Nikola Tesla&apos;, true, &apos;nikola.tesla@nim-lang.org&apos;, 9.6)
-</code></pre>
+<pre><code>offset <span class="hljs-number">9</span>
+limit <span class="hljs-number">42</span></code></pre>
+<h3 id="readme-insert">INSERT</h3>
+<pre><code><span class="hljs-keyword">INSERT INTO</span> person
+<span class="hljs-keyword">VALUES</span> (<span class="hljs-number">42</span>, <span class="hljs-string">'Nikola Tesla'</span>, <span class="hljs-literal">true</span>, <span class="hljs-string">'nikola.tesla@nim-lang.org'</span>, <span class="hljs-number">9.6</span>)</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">insertinto</span> <span class="str">&quot;person&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">values</span> <span class="num">5</span></div></div>  </code></pre>
-<p>  <strong>Example:</strong></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">insertinto</span> <span class="str">&quot;person&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">values</span> <span class="num">5</span></div></div>  </code></pre>
+<pre><code>insertinto <span class="hljs-string">"person"</span>
+values <span class="hljs-number">5</span></code></pre>
+<p><strong>Example:</strong></p>
+<pre><code>insertinto <span class="hljs-string">"person"</span>
+values <span class="hljs-number">5</span></code></pre>
 <p>⬆️ Nim ⬆️          ⬇️ Generated SQL ⬇️</p>
-<pre>  <code class="language-sql">INSERT INTO person
-VALUES ( ?, ?, ?, ?, ? )
-</code></pre>
+<pre><code><span class="hljs-keyword">INSERT INTO</span> person
+<span class="hljs-keyword">VALUES</span> ( ?, ?, ?, ?, ? )</code></pre>
 <ul>
 <li>The actual values are passed via <code>varargs</code> directly using stdlib, Gatabase does not format values ever.</li>
 <li>Nim code <code>values 5</code> generates <code>VALUES ( ?, ?, ?, ?, ? )</code>.</li>
 </ul>
-<h3>UPDATE</h3>
-<pre>  <code class="language-sql">UPDATE person
-SET name = &apos;Nikola Tesla&apos;, mail = &apos;nikola.tesla@nim-lang.org&apos;
-</code></pre>
+<h3 id="readme-update">UPDATE</h3>
+<pre><code><span class="hljs-keyword">UPDATE</span> person
+<span class="hljs-keyword">SET</span> name <span class="hljs-operator">=</span> <span class="hljs-string">'Nikola Tesla'</span>, mail <span class="hljs-operator">=</span> <span class="hljs-string">'nikola.tesla@nim-lang.org'</span></code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">update</span> <span class="str">&quot;person&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">set</span> [<span class="str">&quot;name&quot;</span>, <span class="str">&quot;mail&quot;</span>]</div></div>  </code></pre>
-<p>  <strong>Example:</strong></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">update</span> <span class="str">&quot;person&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">set</span> [<span class="str">&quot;name&quot;</span>, <span class="str">&quot;mail&quot;</span>]</div></div>  </code></pre>
+<pre><code>update <span class="hljs-string">"person"</span>
+<span class="hljs-type">set</span> [<span class="hljs-string">"name"</span>, <span class="hljs-string">"mail"</span>]</code></pre>
+<p><strong>Example:</strong></p>
+<pre><code>update <span class="hljs-string">"person"</span>
+<span class="hljs-type">set</span> [<span class="hljs-string">"name"</span>, <span class="hljs-string">"mail"</span>]</code></pre>
 <p>⬆️ Nim ⬆️          ⬇️ Generated SQL ⬇️</p>
-<pre>  <code class="language-sql">UPDATE person
-SET name = ?, mail = ?
-</code></pre>
+<pre><code><span class="hljs-keyword">UPDATE</span> person
+<span class="hljs-keyword">SET</span> name <span class="hljs-operator">=</span> ?, mail <span class="hljs-operator">=</span> ?</code></pre>
 <ul>
 <li>The actual values are passed via <code>varargs</code> directly using stdlib, Gatabase does not format values ever.</li>
-<li>Nim code <code>set [&quot;key&quot;, &quot;other&quot;, &quot;another&quot;]</code> generates <code>SET key = ?, other = ?, another = ?</code>.</li>
+<li>Nim code <code>set ["key", "other", "another"]</code> generates <code>SET key = ?, other = ?, another = ?</code>.</li>
 </ul>
-<h3>DELETE</h3>
-<pre>  <code class="language-sql">DELETE debts
-</code></pre>
+<h3 id="readme-delete">DELETE</h3>
+<pre><code><span class="hljs-keyword">DELETE</span> debts</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">delete</span> <span class="str">&quot;debts&quot;</span></div></div>  </code></pre>
-<h3>ORDER BY</h3>
-<pre>  <code class="language-sql">ORDER BY ASC
-</code></pre>
+<pre><code>delete <span class="hljs-string">"debts"</span></code></pre>
+<h3 id="readme-order-by">ORDER BY</h3>
+<pre><code><span class="hljs-keyword">ORDER</span> <span class="hljs-keyword">BY</span> <span class="hljs-keyword">ASC</span></code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">orderby</span> <span class="str">&quot;asc&quot;</span></div></div>  </code></pre>
+<pre><code>orderby <span class="hljs-string">"asc"</span></code></pre>
 <hr />
-<pre>  <code class="language-sql">ORDER BY DESC
-</code></pre>
+<pre><code><span class="hljs-keyword">ORDER</span> <span class="hljs-keyword">BY</span> <span class="hljs-keyword">DESC</span></code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">orderby</span> <span class="str">&quot;desc&quot;</span></div></div>  </code></pre>
-<h3>CASE</h3>
-<pre>  <code class="language-sql">CASE
-  WHEN foo &gt; 10 THEN 9
-  WHEN bar &lt; 42 THEN 5
-  ELSE 0
-END
-</code></pre>
+<pre><code>orderby <span class="hljs-string">"desc"</span></code></pre>
+<h3 id="readme-case">CASE</h3>
+<pre><code><span class="hljs-keyword">CASE</span>
+  <span class="hljs-keyword">WHEN</span> foo <span class="hljs-operator">&gt;</span> <span class="hljs-number">10</span> <span class="hljs-keyword">THEN</span> <span class="hljs-number">9</span>
+  <span class="hljs-keyword">WHEN</span> bar <span class="hljs-operator">&lt;</span> <span class="hljs-number">42</span> <span class="hljs-keyword">THEN</span> <span class="hljs-number">5</span>
+  <span class="hljs-keyword">ELSE</span> <span class="hljs-number">0</span>
+<span class="hljs-keyword">END</span></code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content">`<span class="kwd">case</span>` {</div></div><div class="line"><div class="line-content">  <span class="str">&quot;foo &gt; 10&quot;</span>: <span class="str">&quot;9&quot;</span>,</div></div><div class="line"><div class="line-content">  <span class="str">&quot;bar &lt; 42&quot;</span>: <span class="str">&quot;5&quot;</span>,</div></div><div class="line"><div class="line-content">  <span class="str">&quot;else&quot;</span>:     <span class="str">&quot;0&quot;</span></div></div><div class="line"><div class="line-content">}</div></div>  </code></pre>
-<h3>COMMENT</h3>
-<pre>  <code class="language-sql">COMMENT ON TABLE myTable IS &apos;This is an SQL COMMENT on a TABLE&apos;
-</code></pre>
+<pre><code>`<span class="hljs-keyword">case</span>` {
+  <span class="hljs-string">"foo &gt; 10"</span>: <span class="hljs-string">"9"</span>,
+  <span class="hljs-string">"bar &lt; 42"</span>: <span class="hljs-string">"5"</span>,
+  <span class="hljs-string">"else"</span>:     <span class="hljs-string">"0"</span>
+}</code></pre>
+<h3 id="readme-comment">COMMENT</h3>
+<pre><code>COMMENT <span class="hljs-keyword">ON</span> <span class="hljs-keyword">TABLE</span> myTable <span class="hljs-keyword">IS</span> <span class="hljs-string">'This is an SQL COMMENT on a TABLE'</span></code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">commentontable</span> {<span class="str">&quot;myTable&quot;</span>: <span class="str">&quot;This is an SQL COMMENT on a TABLE&quot;</span>}</div></div>  </code></pre>
+<pre><code>commentontable {<span class="hljs-string">"myTable"</span>: <span class="hljs-string">"This is an SQL COMMENT on a TABLE"</span>}</code></pre>
 <hr />
-<pre>  <code class="language-sql">COMMENT ON COLUMN myColumn IS &apos;This is an SQL COMMENT on a COLUMN&apos;
-</code></pre>
+<pre><code>COMMENT <span class="hljs-keyword">ON</span> <span class="hljs-keyword">COLUMN</span> myColumn <span class="hljs-keyword">IS</span> <span class="hljs-string">'This is an SQL COMMENT on a COLUMN'</span></code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">commentoncolumn</span> {<span class="str">&quot;myColumn&quot;</span>: <span class="str">&quot;This is an SQL COMMENT on a COLUMN&quot;</span>}</div></div>  </code></pre>
+<pre><code>commentoncolumn {<span class="hljs-string">"myColumn"</span>: <span class="hljs-string">"This is an SQL COMMENT on a COLUMN"</span>}</code></pre>
 <hr />
-<pre>  <code class="language-sql">COMMENT ON DATABASE myDatabase IS &apos;This is an SQL COMMENT on a DATABASE&apos;
-</code></pre>
+<pre><code>COMMENT <span class="hljs-keyword">ON</span> DATABASE myDatabase <span class="hljs-keyword">IS</span> <span class="hljs-string">'This is an SQL COMMENT on a DATABASE'</span></code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">commentondatabase</span> {<span class="str">&quot;myDatabase&quot;</span>: <span class="str">&quot;This is an SQL COMMENT on a DATABASE&quot;</span>}</div></div>  </code></pre>
-<h3>GROUP BY</h3>
-<pre>  <code class="language-sql">GROUP BY country
-</code></pre>
+<pre><code>commentondatabase {<span class="hljs-string">"myDatabase"</span>: <span class="hljs-string">"This is an SQL COMMENT on a DATABASE"</span>}</code></pre>
+<h3 id="readme-group-by">GROUP BY</h3>
+<pre><code><span class="hljs-keyword">GROUP</span> <span class="hljs-keyword">BY</span> country</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">groupby</span> <span class="str">&quot;country&quot;</span></div></div>  </code></pre>
-<h3>JOIN</h3>
-<pre>  <code class="language-sql">FULL JOIN tablename
-</code></pre>
+<pre><code>groupby <span class="hljs-string">"country"</span></code></pre>
+<h3 id="readme-join">JOIN</h3>
+<pre><code><span class="hljs-keyword">FULL</span> <span class="hljs-keyword">JOIN</span> tablename</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">fulljoin</span> <span class="str">&quot;tablename&quot;</span></div></div>  </code></pre>
+<pre><code>fulljoin <span class="hljs-string">"tablename"</span></code></pre>
 <hr />
-<pre>  <code class="language-sql">INNER JOIN tablename
-</code></pre>
+<pre><code><span class="hljs-keyword">INNER</span> <span class="hljs-keyword">JOIN</span> tablename</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">innerjoin</span> <span class="str">&quot;tablename&quot;</span></div></div>  </code></pre>
+<pre><code>innerjoin <span class="hljs-string">"tablename"</span></code></pre>
 <hr />
-<pre>  <code class="language-sql">LEFT JOIN tablename
-</code></pre>
+<pre><code><span class="hljs-keyword">LEFT</span> <span class="hljs-keyword">JOIN</span> tablename</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">leftjoin</span> <span class="str">&quot;tablename&quot;</span></div></div>  </code></pre>
+<pre><code>leftjoin <span class="hljs-string">"tablename"</span></code></pre>
 <hr />
-<pre>  <code class="language-sql">RIGHT JOIN tablename
-</code></pre>
+<pre><code><span class="hljs-keyword">RIGHT</span> <span class="hljs-keyword">JOIN</span> tablename</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">rightjoin</span> <span class="str">&quot;tablename&quot;</span></div></div>  </code></pre>
-<h3>HAVING</h3>
-<pre>  <code class="language-sql">HAVING beer &gt; 5
-</code></pre>
+<pre><code>rightjoin <span class="hljs-string">"tablename"</span></code></pre>
+<h3 id="readme-having">HAVING</h3>
+<pre><code><span class="hljs-keyword">HAVING</span> beer <span class="hljs-operator">&gt;</span> <span class="hljs-number">5</span></code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">having</span> <span class="str">&quot;beer &gt; 5&quot;</span></div></div>  </code></pre>
-<h3>UNION</h3>
-<pre>  <code class="language-sql">UNION ALL
-</code></pre>
+<pre><code>having <span class="hljs-string">"beer &gt; 5"</span></code></pre>
+<h3 id="readme-union">UNION</h3>
+<pre><code><span class="hljs-keyword">UNION</span> <span class="hljs-keyword">ALL</span></code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">union</span> <span class="ide">true</span></div></div>  </code></pre>
+<pre><code>union <span class="hljs-literal">true</span></code></pre>
 <hr />
-<pre>  <code class="language-sql">UNION
-</code></pre>
+<pre><code><span class="hljs-keyword">UNION</span></code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">union</span> <span class="ide">false</span></div></div>  </code></pre>
-<h3>INTERSECT</h3>
-<pre>  <code class="language-sql">INTERSECT ALL
-</code></pre>
+<pre><code>union <span class="hljs-literal">false</span></code></pre>
+<h3 id="readme-intersect">INTERSECT</h3>
+<pre><code><span class="hljs-keyword">INTERSECT</span> <span class="hljs-keyword">ALL</span></code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">intersect</span> <span class="ide">true</span></div></div>  </code></pre>
+<pre><code>intersect <span class="hljs-literal">true</span></code></pre>
 <hr />
-<pre>  <code class="language-sql">INTERSECT
-</code></pre>
+<pre><code><span class="hljs-keyword">INTERSECT</span></code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">intersect</span> <span class="ide">false</span></div></div>  </code></pre>
-<h3>EXCEPT</h3>
-<pre>  <code class="language-sql">EXCEPT ALL
-</code></pre>
+<pre><code>intersect <span class="hljs-literal">false</span></code></pre>
+<h3 id="readme-except">EXCEPT</h3>
+<pre><code><span class="hljs-keyword">EXCEPT</span> <span class="hljs-keyword">ALL</span></code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content">`<span class="kwd">except</span>` <span class="ide">true</span></div></div>  </code></pre>
+<pre><code>`<span class="hljs-keyword">except</span>` <span class="hljs-literal">true</span></code></pre>
 <hr />
-<pre>  <code class="language-sql">EXCEPT
-</code></pre>
+<pre><code><span class="hljs-keyword">EXCEPT</span></code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content">`<span class="kwd">except</span>` <span class="ide">false</span></div></div>  </code></pre>
-<h3>IS NULL</h3>
-<pre>  <code class="language-sql">IS NULL
-</code></pre>
+<pre><code>`<span class="hljs-keyword">except</span>` <span class="hljs-literal">false</span></code></pre>
+<h3 id="readme-is-null">IS NULL</h3>
+<pre><code><span class="hljs-keyword">IS</span> <span class="hljs-keyword">NULL</span></code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">isnull</span> <span class="ide">true</span></div></div>  </code></pre>
+<pre><code>isnull <span class="hljs-literal">true</span></code></pre>
 <hr />
-<pre>  <code class="language-sql">IS NOT NULL
-</code></pre>
+<pre><code><span class="hljs-keyword">IS</span> <span class="hljs-keyword">NOT NULL</span></code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">isnull</span> <span class="ide">false</span></div></div>  </code></pre>
+<pre><code>isnull <span class="hljs-literal">false</span></code></pre>
 <hr />
-<h3>DROP TABLE</h3>
-<pre>  <code class="language-sql">DROP TABLE IF EXISTS tablename
-</code></pre>
+<h3 id="readme-drop-table">DROP TABLE</h3>
+<pre><code><span class="hljs-keyword">DROP</span> <span class="hljs-keyword">TABLE</span> IF <span class="hljs-keyword">EXISTS</span> tablename</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">dropTable</span> <span class="str">&quot;tablename&quot;</span></div></div>  </code></pre>
+<pre><code>dropTable <span class="hljs-string">"tablename"</span></code></pre>
 <ul>
 <li><code>dropTable</code> is part of <a href="https://juancarlospaco.github.io/nim-gatabase/sugar.html">Gatabase Sugar (Optional).</a></li>
 </ul>
 <hr />
-<h3>CREATE TABLE</h3>
-<p>  <img src="https://raw.githubusercontent.com/juancarlospaco/nim-gatabase/master/create_table.png" style="max-width: 100%;" alt="" /></p>
-<pre>  <code class="language-sql">CREATE TABLE IF NOT EXISTS kitten(
-  id    INTEGER     PRIMARY KEY,
-  age   INTEGER     NOT NULL  DEFAULT 1,
-  sex   VARCHAR(1)  NOT NULL  DEFAULT &apos;f&apos;,
-  name  TEXT        NOT NULL  DEFAULT &apos;fluffy&apos;,
-  rank  REAL        NOT NULL  DEFAULT 3.14,
-);
-</code></pre>
+<h3 id="readme-create-table">CREATE TABLE</h3>
+<p><img src="https://raw.githubusercontent.com/juancarlospaco/nim-gatabase/master/create_table.png" alt="" loading="lazy" /></p>
+<pre><code><span class="hljs-keyword">CREATE TABLE</span> IF <span class="hljs-keyword">NOT</span> <span class="hljs-keyword">EXISTS</span> kitten(
+  id    <span class="hljs-type">INTEGER</span>     <span class="hljs-keyword">PRIMARY KEY</span>,
+  age   <span class="hljs-type">INTEGER</span>     <span class="hljs-keyword">NOT NULL</span>  <span class="hljs-keyword">DEFAULT</span> <span class="hljs-number">1</span>,
+  sex   <span class="hljs-type">VARCHAR</span>(<span class="hljs-number">1</span>)  <span class="hljs-keyword">NOT NULL</span>  <span class="hljs-keyword">DEFAULT</span> <span class="hljs-string">'f'</span>,
+  name  TEXT        <span class="hljs-keyword">NOT NULL</span>  <span class="hljs-keyword">DEFAULT</span> <span class="hljs-string">'fluffy'</span>,
+  rank  <span class="hljs-type">REAL</span>        <span class="hljs-keyword">NOT NULL</span>  <span class="hljs-keyword">DEFAULT</span> <span class="hljs-number">3.14</span>,
+);</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">myTable</span> <span class="op">=</span> <span class="ide">createTable</span> <span class="str">&quot;kitten&quot;</span>: [</div></div><div class="line"><div class="line-content">  <span class="str">&quot;age&quot;</span>  :<span class="op">=</span> <span class="num">1</span>,</div></div><div class="line"><div class="line-content">  <span class="str">&quot;sex&quot;</span>  :<span class="op">=</span> 'f',</div></div><div class="line"><div class="line-content">  <span class="str">&quot;name&quot;</span> :<span class="op">=</span> <span class="str">&quot;fluffy&quot;</span>,</div></div><div class="line"><div class="line-content">  <span class="str">&quot;rank&quot;</span> :<span class="op">=</span> <span class="num">3.14</span>,</div></div><div class="line"><div class="line-content">]</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span> myTable = createTable <span class="hljs-string">"kitten"</span>: [
+  <span class="hljs-string">"age"</span>  := <span class="hljs-number">1</span>,
+  <span class="hljs-string">"sex"</span>  := 'f',
+  <span class="hljs-string">"name"</span> := <span class="hljs-string">"fluffy"</span>,
+  <span class="hljs-string">"rank"</span> := <span class="hljs-number">3</span>.<span class="hljs-number">14</span>,
+]</code></pre>
 <p>No default values:</p>
-<pre>  <code class="language-sql">CREATE TABLE IF NOT EXISTS kitten(
-  id    INTEGER     PRIMARY KEY,
-  age   INTEGER,
-  sex   VARCHAR(1),
+<pre><code><span class="hljs-keyword">CREATE TABLE</span> IF <span class="hljs-keyword">NOT</span> <span class="hljs-keyword">EXISTS</span> kitten(
+  id    <span class="hljs-type">INTEGER</span>     <span class="hljs-keyword">PRIMARY KEY</span>,
+  age   <span class="hljs-type">INTEGER</span>,
+  sex   <span class="hljs-type">VARCHAR</span>(<span class="hljs-number">1</span>),
   name  TEXT,
-  rank  REAL,
-);
-</code></pre>
+  rank  <span class="hljs-type">REAL</span>,
+);</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">myTable</span> <span class="op">=</span> <span class="ide">createTable</span> <span class="str">&quot;kitten&quot;</span>: [</div></div><div class="line"><div class="line-content">  <span class="str">&quot;age&quot;</span>  :<span class="op">=</span> <span class="ide">int</span>,</div></div><div class="line"><div class="line-content">  <span class="str">&quot;sex&quot;</span>  :<span class="op">=</span> <span class="ide">char</span>,</div></div><div class="line"><div class="line-content">  <span class="str">&quot;name&quot;</span> :<span class="op">=</span> <span class="ide">string</span>,</div></div><div class="line"><div class="line-content">  <span class="str">&quot;rank&quot;</span> :<span class="op">=</span> <span class="ide">float</span>,</div></div><div class="line"><div class="line-content">]</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span> myTable = createTable <span class="hljs-string">"kitten"</span>: [
+  <span class="hljs-string">"age"</span>  := <span class="hljs-type">int</span>,
+  <span class="hljs-string">"sex"</span>  := <span class="hljs-type">char</span>,
+  <span class="hljs-string">"name"</span> := <span class="hljs-type">string</span>,
+  <span class="hljs-string">"rank"</span> := <span class="hljs-type">float</span>,
+]</code></pre>
 <p>More examples:</p>
-<pre>  <code class="language-sql">CREATE TABLE IF NOT EXISTS kitten(
-  id    INTEGER     PRIMARY KEY,
-  age   INTEGER     NOT NULL  DEFAULT 1,
-  sex   VARCHAR(1),
-);
-</code></pre>
+<pre><code><span class="hljs-keyword">CREATE TABLE</span> IF <span class="hljs-keyword">NOT</span> <span class="hljs-keyword">EXISTS</span> kitten(
+  id    <span class="hljs-type">INTEGER</span>     <span class="hljs-keyword">PRIMARY KEY</span>,
+  age   <span class="hljs-type">INTEGER</span>     <span class="hljs-keyword">NOT NULL</span>  <span class="hljs-keyword">DEFAULT</span> <span class="hljs-number">1</span>,
+  sex   <span class="hljs-type">VARCHAR</span>(<span class="hljs-number">1</span>),
+);</code></pre>
 <p>⬆️ SQL ⬆️          ⬇️ Nim ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">myTable</span> <span class="op">=</span> <span class="ide">createTable</span> <span class="str">&quot;kitten&quot;</span>: [</div></div><div class="line"><div class="line-content">  <span class="str">&quot;age&quot;</span>  :<span class="op">=</span> <span class="num">1</span>,</div></div><div class="line"><div class="line-content">  <span class="str">&quot;sex&quot;</span>  :<span class="op">=</span> <span class="ide">char</span>,</div></div><div class="line"><div class="line-content">]</div></div>  </code></pre>
-<p>And more examples: https://github.com/juancarlospaco/nim-gatabase/blob/master/examples/database_fields_example.nim#L1</p>
+<pre><code><span class="hljs-keyword">let</span> myTable = createTable <span class="hljs-string">"kitten"</span>: [
+  <span class="hljs-string">"age"</span>  := <span class="hljs-number">1</span>,
+  <span class="hljs-string">"sex"</span>  := <span class="hljs-type">char</span>,
+]</code></pre>
+<p>And more examples: <a href="https://github.com/juancarlospaco/nim-gatabase/blob/master/examples/database_fields_example.nim#L1">https://github.com/juancarlospaco/nim-gatabase/blob/master/examples/database_fields_example.nim#L1</a></p>
 <ul>
 <li><code>createTable</code> is part of <a href="https://juancarlospaco.github.io/nim-gatabase/sugar.html">Gatabase Sugar (Optional).</a></li>
 </ul>
 <hr />
-<h3>Wildcards</h3>
+<h3 id="readme-wildcards">Wildcards</h3>
 <ul>
-<li>Nim <code>&apos;*&apos;</code> ➡️ SQL <code>*</code>.</li>
-<li>Nim <code>&apos;?&apos;</code> ➡️ SQL <code>?</code>.</li>
+<li>Nim <code>'*'</code> ➡️ SQL <code>*</code>.</li>
+<li>Nim <code>'?'</code> ➡️ SQL <code>?</code>.</li>
 </ul>
-<h1>Anti-Obfuscation</h1>
+<h1 id="readme-anti-obfuscation">Anti-Obfuscation</h1>
 <p>Gatabase wont like Obfuscation, its code is easy to read and similar to Pretty-Printed SQL. <a href="https://nim-lang.github.io/Nim/tools.html"><code>nimpretty</code> friendly</a>. Very <a href="https://en.wikipedia.org/wiki/KISS_principle">KISS</a>.</p>
-<p>  <strong>Compiles Ok:</strong></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">variable</span> <span class="op">=</span> <span class="ide">sqls</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">select</span>  '*'</div></div><div class="line"><div class="line-content">  `<span class="kwd">from</span>`  <span class="str">&quot;clients&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">groupby</span> <span class="str">&quot;country&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">orderby</span> <span class="ide">AscNullsLast</span></div></div>  </code></pre>
-<p>  <strong>Fails to Compile:</strong></p>
+<p><strong>Compiles Ok:</strong></p>
+<pre><code><span class="hljs-keyword">let</span> variable = sqls:
+  select  '*'
+  `<span class="hljs-keyword">from</span>`  <span class="hljs-string">"clients"</span>
+  groupby <span class="hljs-string">"country"</span>
+  orderby <span class="hljs-type">AscNullsLast</span></code></pre>
+<p><strong>Fails to Compile:</strong></p>
 <ul>
-<li>  <code>let variable = sqls: select(&apos;*&apos;) from(&quot;clients&quot;) groupby(&quot;country&quot;) orderby(AscNullsLast)</code></li>
-<li>  <code>let variable = sqls: &apos;*&apos;.select() &quot;clients&quot;.from() &quot;country&quot;.groupby() AscNullsLast.orderby()</code></li>
-<li>  <code>let variable = sqls: select &apos;*&apos; from &quot;clients&quot; groupby &quot;country&quot; orderby AscNullsLast</code></li>
-<li>  <code>let variable = sqls:select&apos;*&apos; from&quot;clients&quot; groupby&quot;country&quot; orderby AscNullsLast</code></li>
+<li><code>let variable = sqls: select('*') from("clients") groupby("country") orderby(AscNullsLast)</code></li>
+<li><code>let variable = sqls: '*'.select() "clients".from() "country".groupby() AscNullsLast.orderby()</code></li>
+<li><code>let variable = sqls: select '*' from "clients" groupby "country" orderby AscNullsLast</code></li>
+<li><code>let variable = sqls:select'*' from"clients" groupby"country" orderby AscNullsLast</code></li>
 </ul>
-<p>  <em>This helps on big projects where each developer tries to use a different code style.</em></p>
-<h1>Your data, your way</h1>
+<p><em>This helps on big projects where each developer tries to use a different code style.</em></p>
+<h1 id="readme-your-data-your-way">Your data, your way</h1>
 <p>Nim has <code>template</code> is like a literal copy&amp;paste of code in-place with no performance cost,
 that allows you to create your own custom ORM function callbacks on-the-fly,
 like the ones used on scripting languages.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">template</span> <span class="ide">getMemes</span>(): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">result</span> <span class="op">=</span> []<span class="op">.</span><span class="ide">getValue</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">select</span> <span class="str">&quot;url&quot;</span></div></div><div class="line"><div class="line-content">    `<span class="kwd">from</span>` <span class="str">&quot;memes&quot;</span></div></div><div class="line"><div class="line-content">    <span class="ide">limit</span> <span class="num">1</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">template</span> getMemes(): <span class="hljs-type">string</span> =
+  <span class="hljs-built_in">result</span> = [].getValue:
+    select <span class="hljs-string">"url"</span>
+    `<span class="hljs-keyword">from</span>` <span class="hljs-string">"memes"</span>
+    limit <span class="hljs-number">1</span></code></pre>
 <p>Then you do <code>getMemes()</code> when you need it❕. The API that fits your ideas.</p>
 <p>From this <code>MyClass.meta.Session.query(Memes).all().filter().first()</code> to this <code>getMemes()</code>.</p>
-<h1>For Python Devs</h1>
-<p>Remember on Python2 you had like <code>print &quot;value&quot;</code>?, on Nim you can do the same for any function,
-then we made functions to mimic basic standard SQL, like <code>select &quot;value&quot;</code> and it worked,
+<h1 id="readme-for-python-devs">For Python Devs</h1>
+<p>Remember on Python2 you had like <code>print "value"</code>?, on Nim you can do the same for any function,
+then we made functions to mimic basic standard SQL, like <code>select "value"</code> and it worked,
 its Type-Safe and valid Nim code, you have an ORM that gives you the freedom and power,
 this allows to support interesting features, like <code>CASE</code>, <code>UNION</code>, <code>INTERSECT</code>, <code>COMMENT</code>, etc.</p>
 <p>When you get used to <code>template</code> it requires a lot less code to do the same than SQLAlchemy.</p>
-<pre>  <code class="language-python"><div class="line"><div class="line-content"><span class="com">#!/usr/bin/env python3</span></div></div><div class="line"><div class="line-content"><span class="com"># -*- coding: utf-8 -*-</span></div></div><div class="line"><div class="line-content"><span class="kwd">from</span> sqlalchemy <span class="kwd">import</span> create_engine, MetaData, Table</div></div><div class="line"><div class="line-content"><span class="kwd">from</span> sqlalchemy <span class="kwd">import</span> Column, Integer, String, Boolean, Float</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">engine <span class="op">=</span> create_engine(<span class="str">&quot;sqlite:///:memory:&quot;</span>, echo<span class="op">=</span><span class="kwd">False</span>)</div></div><div class="line"><div class="line-content">engine<span class="op">.</span><span class="op">execute</span>("""
+<pre><code><span class="hljs-comment">#!/usr/bin/env python3</span>
+<span class="hljs-comment"># -*- coding: utf-8 -*-</span>
+<span class="hljs-keyword">from</span> sqlalchemy <span class="hljs-keyword">import</span> create_engine, MetaData, Table
+<span class="hljs-keyword">from</span> sqlalchemy <span class="hljs-keyword">import</span> Column, Integer, String, Boolean, Float
+
+engine = create_engine(<span class="hljs-string">"sqlite:///:memory:"</span>, echo=<span class="hljs-literal">False</span>)
+engine.<span class="hljs-title">execute</span>(<span class="hljs-string">"""
   create table if not exists person(
     id      integer     primary key,
     name    varchar(9)  not null unique,
     active  bool        not null default true,
     rank    float       not null default 0.0
-  ); """</div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">meta <span class="op">=</span> MetaData()</div></div><div class="line"><div class="line-content">persons <span class="op">=</span> Table(</div></div><div class="line"><div class="line-content">  <span class="str">&quot;person&quot;</span>, meta,</div></div><div class="line"><div class="line-content">  Column(<span class="str">&quot;id&quot;</span>, Integer, primary_key <span class="op">=</span> <span class="kwd">True</span>),</div></div><div class="line"><div class="line-content">  Column(<span class="str">&quot;name&quot;</span>, String, nullable <span class="op">=</span> <span class="kwd">False</span>, unique <span class="op">=</span> <span class="kwd">True</span>),</div></div><div class="line"><div class="line-content">  Column(<span class="str">&quot;active&quot;</span>, Boolean, nullable <span class="op">=</span> <span class="kwd">False</span>, default <span class="op">=</span> <span class="kwd">True</span>),</div></div><div class="line"><div class="line-content">  Column(<span class="str">&quot;rank&quot;</span>, Float, nullable <span class="op">=</span> <span class="kwd">False</span>, default <span class="op">=</span> <span class="num">0.0</span>),</div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">conn <span class="op">=</span> engine<span class="op">.</span><span class="op">connect</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">ins <span class="op">=</span> persons<span class="op">.</span><span class="op">insert</span>()</div></div><div class="line"><div class="line-content">ins <span class="op">=</span> persons<span class="op">.</span><span class="op">insert</span>()<span class="op">.</span><span class="op">values</span>(id <span class="op">=</span> <span class="num">42</span>, name <span class="op">=</span> <span class="str">&quot;Pepe&quot;</span>, active <span class="op">=</span> <span class="kwd">True</span>, rank <span class="op">=</span> <span class="num">9.6</span>)</div></div><div class="line"><div class="line-content">result <span class="op">=</span> conn<span class="op">.</span><span class="op">execute</span>(ins)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">persons_query <span class="op">=</span> persons<span class="op">.</span><span class="op">select</span>()</div></div><div class="line"><div class="line-content">result <span class="op">=</span> conn<span class="op">.</span><span class="op">execute</span>(persons_query)</div></div><div class="line"><div class="line-content">row <span class="op">=</span> result<span class="op">.</span><span class="op">fetchone</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">print(row)</div></div>  </code></pre>
+  ); """</span>
+)
+
+
+meta = MetaData()
+persons = Table(
+  <span class="hljs-string">"person"</span>, meta,
+  Column(<span class="hljs-string">"id"</span>, Integer, primary_key = <span class="hljs-literal">True</span>),
+  Column(<span class="hljs-string">"name"</span>, String, nullable = <span class="hljs-literal">False</span>, unique = <span class="hljs-literal">True</span>),
+  Column(<span class="hljs-string">"active"</span>, Boolean, nullable = <span class="hljs-literal">False</span>, default = <span class="hljs-literal">True</span>),
+  Column(<span class="hljs-string">"rank"</span>, Float, nullable = <span class="hljs-literal">False</span>, default = <span class="hljs-number">0.0</span>),
+)
+
+
+conn = engine.<span class="hljs-title">connect</span>()
+
+
+ins = persons.<span class="hljs-title">insert</span>()
+ins = persons.<span class="hljs-title">insert</span>().<span class="hljs-title">values</span>(<span class="hljs-built_in">id</span> = <span class="hljs-number">42</span>, name = <span class="hljs-string">"Pepe"</span>, active = <span class="hljs-literal">True</span>, rank = <span class="hljs-number">9.6</span>)
+result = conn.<span class="hljs-title">execute</span>(ins)
+
+
+persons_query = persons.<span class="hljs-title">select</span>()
+result = conn.<span class="hljs-title">execute</span>(persons_query)
+row = result.<span class="hljs-title">fetchone</span>()
+
+<span class="hljs-built_in">print</span>(row)
+
+</code></pre>
 <p>⬆️ CPython 3 + SQLAlchemy ⬆️          ⬇️ Nim 1.0 + Gatabase ⬇️</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">db_sqlite</span>, <span class="ide">gatabase</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">db</span> <span class="op">=</span> <span class="ide">open</span>(<span class="str">&quot;:memory:&quot;</span>, <span class="str">&quot;&quot;</span>, <span class="str">&quot;&quot;</span>, <span class="str">&quot;&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">db</span><span class="op">.</span><span class="ide">exec</span>(sql"""
+<pre><code><span class="hljs-keyword">import</span> db_sqlite, gatabase
+
+<span class="hljs-keyword">let</span> db = open(<span class="hljs-string">":memory:"</span>, <span class="hljs-string">""</span>, <span class="hljs-string">""</span>, <span class="hljs-string">""</span>)
+db.exec(<span class="hljs-string">sql"""
   create table if not exists person(
     id      integer     primary key,
     name    varchar(9)  not null unique,
     active  bool        not null default true,
     rank    float       not null default 0.0
-  ); """)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">exec</span> [<span class="num">42</span>, <span class="str">&quot;Pepe&quot;</span>, <span class="ide">true</span>, <span class="num">9.6</span>]:</div></div><div class="line"><div class="line-content">  <span class="ide">insertinto</span> <span class="str">&quot;person&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">values</span> <span class="num">4</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">row</span> <span class="op">=</span> []<span class="op">.</span><span class="ide">getRow</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">select</span> '*'</div></div><div class="line"><div class="line-content">  `<span class="kwd">from</span>` <span class="str">&quot;person&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">row</span></div></div>  </code></pre>
-<h1>Smart SQL Checking</h1>
-<p>  <img src="https://raw.githubusercontent.com/juancarlospaco/nim-gatabase/master/sql_checking.png" style="max-width: 100%;" alt="screenshot" title="Smart SQL Checking" /></p>
+  ); """</span>)
+
+
+exec [<span class="hljs-number">42</span>, <span class="hljs-string">"Pepe"</span>, <span class="hljs-literal">true</span>, <span class="hljs-number">9</span>.<span class="hljs-number">6</span>]:
+  insertinto <span class="hljs-string">"person"</span>
+  values <span class="hljs-number">4</span>
+
+
+<span class="hljs-keyword">let</span> row = [].getRow:
+  select '*'
+  `<span class="hljs-keyword">from</span>` <span class="hljs-string">"person"</span>
+
+echo row</code></pre>
+<h1 id="readme-smart-sql-checking">Smart SQL Checking</h1>
+<p><img src="https://raw.githubusercontent.com/juancarlospaco/nim-gatabase/master/sql_checking.png" alt="screenshot" title="Smart SQL Checking" loading="lazy" /></p>
 <p>It will perform a SQL Syntax checking at compile-time. Examples here Fail <strong>intentionally</strong> as expected:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">exec</span> []:</div></div><div class="line"><div class="line-content">  <span class="ide">where</span> <span class="str">&quot;failure&quot;</span></div></div>  </code></pre>
+<pre><code>exec []:
+  where <span class="hljs-string">"failure"</span></code></pre>
 <p>Fails to compile as expected, with a friendly error:</p>
-<pre>  <code>gatabase.nim(48, 16) Warning: WHERE without SELECT nor INSERT nor UPDATE nor DELETE.
+<pre><code>gatabase.nim(48, 16) Warning: WHERE without SELECT nor INSERT nor UPDATE nor DELETE.
 </code></pre>
 <p>Typical error of making a <code>DELETE FROM</code> without <code>WHERE</code> that deletes all your data:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">exec</span> []:</div></div><div class="line"><div class="line-content">  <span class="ide">delete</span> <span class="str">&quot;users&quot;</span></div></div>  </code></pre>
+<pre><code>exec []:
+  delete <span class="hljs-string">"users"</span></code></pre>
 <p>Compiles but prints a friendly warning:</p>
-<pre>  <code>gatabase.nim(207, 57) Warning: DELETE FROM without WHERE.
+<pre><code>gatabase.nim(207, 57) Warning: DELETE FROM without WHERE.
 </code></pre>
 <p>Typical <a href="https://stackoverflow.com/a/3639964">bad practice of using <code>SELECT *</code> everywhere</a>:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">exec</span> []:</div></div><div class="line"><div class="line-content">  <span class="ide">select</span> '*'</div></div>  </code></pre>
+<pre><code>exec []:
+  select '*'</code></pre>
 <p>Compiles but prints a friendly warning:</p>
-<pre>  <code>gatabase.nim(20, 50) Warning: SELECT * is bad practice.
+<pre><code>gatabase.nim(20, 50) Warning: SELECT * is bad practice.
 </code></pre>
 <p>Non-SQL wont compile, even if its valid Nim:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">sqls</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">discard</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">sqls</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;This is not SQL, wont compile&quot;</span></div></div>  </code></pre>
-<h3>Gatabase Diagrams</h3>
+<pre><code>sqls:
+  <span class="hljs-keyword">discard</span>
+
+sqls:
+  echo <span class="hljs-string">"This is not SQL, wont compile"</span></code></pre>
+<h3 id="readme-gatabase-diagrams">Gatabase Diagrams</h3>
 <ul>
-<li>https://twitter.com/drawio/status/1271774136126275584</li>
+<li><a href="https://twitter.com/drawio/status/1271774136126275584">https://twitter.com/drawio/status/1271774136126275584</a></li>
 </ul>
-<h3>Tests</h3>
-<pre>  <code class="language-console"><div class="line"><div class="line-content">$ <span class="kwd">nimble</span> test</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="out">[Suite] Gatabase ORM Tests</span></div></div><div class="line"><div class="line-content">  <span class="out">[OK] let   INSERT INTO</span></div></div><div class="line"><div class="line-content">  <span class="out">[OK] let   SELECT ... FROM ... WHERE</span></div></div><div class="line"><div class="line-content">  <span class="out">[OK] let   SELECT ... (comment) ... FROM ... COMMENT</span></div></div><div class="line"><div class="line-content">  <span class="out">[OK] let   SELECT ... FROM ... LIMIT ... OFFSET</span></div></div><div class="line"><div class="line-content">  <span class="out">[OK] let   INSERT INTO</span></div></div><div class="line"><div class="line-content">  <span class="out">[OK] let   UNION ALL ... ORBER BY ... IS NOT NULL</span></div></div><div class="line"><div class="line-content">  <span class="out">[OK] let   SELECT DISTINCT ... FROM ... WHERE</span></div></div><div class="line"><div class="line-content">  <span class="out">[OK] let INSERT INTO</span></div></div><div class="line"><div class="line-content">  <span class="out">[OK] const SELECT ... FROM ... WHERE</span></div></div><div class="line"><div class="line-content">  <span class="out">[OK] const SELECT ... (comment) ... FROM ... COMMENT</span></div></div><div class="line"><div class="line-content">  <span class="out">[OK] const SELECT ... FROM ... LIMIT ... OFFSET</span></div></div><div class="line"><div class="line-content">  <span class="out">[OK] const INSERT INTO</span></div></div><div class="line"><div class="line-content">  <span class="out">[OK] const UNION ALL ... ORBER BY ... IS NOT NULL</span></div></div><div class="line"><div class="line-content">  <span class="out">[OK] const INTERSECT ALL</span></div></div><div class="line"><div class="line-content">  <span class="out">[OK] const EXCEPT ALL</span></div></div><div class="line"><div class="line-content">  <span class="out">[OK] const SELECT DISTINCT ... FROM ... WHERE</span></div></div><div class="line"><div class="line-content">  <span class="out">[OK] var   CASE</span></div></div><div class="line"><div class="line-content">  <span class="out">[OK] var   SELECT MAX .. WHERE EXISTS ... OFFSET ... LIMIT ... ORDER BY</span></div></div><div class="line"><div class="line-content">  <span class="out">[OK] SELECT TRIM</span></div></div><div class="line"><div class="line-content">  <span class="out">[OK] SELECT ROUND</span></div></div><div class="line"><div class="line-content">  <span class="out">[OK] var   DELETE FROM WHERE</span></div></div>  </code></pre>
+<h3 id="readme-tests">Tests</h3>
+<pre><code><span class="hljs-meta">$ </span><span>nimble <span class="hljs-built_in">test</span></span>
+
+[Suite] Gatabase ORM Tests
+  [OK] let   INSERT INTO
+  [OK] let   SELECT ... FROM ... WHERE
+  [OK] let   SELECT ... (comment) ... FROM ... COMMENT
+  [OK] let   SELECT ... FROM ... LIMIT ... OFFSET
+  [OK] let   INSERT INTO
+  [OK] let   UNION ALL ... ORBER BY ... IS NOT NULL
+  [OK] let   SELECT DISTINCT ... FROM ... WHERE
+  [OK] let INSERT INTO
+  [OK] const SELECT ... FROM ... WHERE
+  [OK] const SELECT ... (comment) ... FROM ... COMMENT
+  [OK] const SELECT ... FROM ... LIMIT ... OFFSET
+  [OK] const INSERT INTO
+  [OK] const UNION ALL ... ORBER BY ... IS NOT NULL
+  [OK] const INTERSECT ALL
+  [OK] const EXCEPT ALL
+  [OK] const SELECT DISTINCT ... FROM ... WHERE
+  [OK] var   CASE
+  [OK] var   SELECT MAX .. WHERE EXISTS ... OFFSET ... LIMIT ... ORDER BY
+  [OK] SELECT TRIM
+  [OK] SELECT ROUND
+  [OK] var   DELETE FROM WHERE</code></pre>
 <ul>
-<li>Tests use a real database SQLite on RAM <code>&quot;:memory:&quot;</code> with a <code>&quot;person&quot;</code> table. +20 Tests.</li>
-<li>  <a href="https://github.com/juancarlospaco/nim-gatabase/actions">CI uses GitHub Actions CI.</a></li>
+<li>Tests use a real database SQLite on RAM <code>":memory:"</code> with a <code>"person"</code> table. +20 Tests.</li>
+<li><a href="https://github.com/juancarlospaco/nim-gatabase/actions">CI uses GitHub Actions CI.</a></li>
 </ul>
-<h1>Requisites</h1>
+<h1 id="readme-requisites">Requisites</h1>
 <ul>
-<li>  <strong>None.</strong></li>
+<li><strong>None.</strong></li>
 </ul>
-<h2>Stars</h2>
-<p>  <img src="https://starchart.cc/juancarlospaco/nim-gatabase.svg" style="max-width: 100%;" alt="Stars over time" /></p>
-<h1>FAQ</h1>
-<details>
-<ul>
+<h2 id="readme-stars">Stars</h2>
+<p><img src="https://starchart.cc/juancarlospaco/nim-gatabase.svg" alt="Stars over time" loading="lazy" /></p>
+<h1 id="readme-faq">FAQ</h1>
+<details><ul>
 <li>This is not an ORM ?.</li>
 </ul>
 <p><a href="https://en.wikipedia.org/wiki/Object-relational_mapping">Wikipedia defines ORM</a> as:</p>
@@ -637,83 +811,21 @@ data between incompatible type systems using object-oriented programming languag
 <li>SQLite mode dont support some stuff ?.</li>
 </ul>
 <p>We try to keep as similar as possible, but SQLite is very limited.</p>
-</details>
-<p>  <a href="#Gatabase" title="Go to top">  ⬆️  ⬆️  ⬆️  ⬆�</a></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+</details><p><a href="#readme-gatabase" title="Go to top">  ⬆️  ⬆️  ⬆️  ⬆️  </a></p>
 
-                
-                    <p> <a href="https://github.com/juancarlospaco/nim-gatabase">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

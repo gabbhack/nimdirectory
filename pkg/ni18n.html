@@ -1,199 +1,338 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>ni18n · Nim Package Directory</title>
+  <meta name="description" content="Super Fast Nim Macros For Internationalization and Localization">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/ni18n.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="ni18n · Nim Package Directory">
+  <meta property="og:description" content="Super Fast Nim Macros For Internationalization and Localization">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/ni18n.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/ni18n.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ni18n · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ni18n · Nim Package Directory">
+  <meta name="twitter:description" content="Super Fast Nim Macros For Internationalization and Localization">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/ni18n.jpg">
+  <meta name="twitter:image:alt" content="ni18n · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">ni18n</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">i18n</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">l10n</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">internationalization</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">localization</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">translation</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Super Fast Nim Macros For Internationalization and Localization</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install ni18n" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:ni18n"
+           data-pagefind-sort="catalog:1541" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">ni18n</h1>
+      <span class="version">0.1.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Super Fast Nim Macros For Internationalization and Localization</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=i18n">i18n</a>
+      
+        <a class="tag" href="/?tag=l10n">l10n</a>
+      
+        <a class="tag" href="/?tag=internationalization">internationalization</a>
+      
+        <a class="tag" href="/?tag=localization">localization</a>
+      
+        <a class="tag" href="/?tag=translation">translation</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>ni18n ( nim + i18n )</h1>
-<p>Super Fast Nim Macros For Internationalization and Localization. It can prevent missing locales, duplicated translation names and invalid string interpolation at compile-time. But implementation is super simple!</p>
-<p>I was attempting to create a programming language in our local language ( Myanmar ) and I realized that I need to develop interpreter with multi-language approach because terminals can&apos;t render our language properly and I need to use English until I have a proper custom monospace font. This is the main motivation of creating this package.</p>
-<h2>Installation</h2>
-<p>You can add package name or repo URL to <code>.nimble</code> file</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">requires</span> <span class="str">&quot;ni18n &gt;= 0.1.0&quot;</span></div></div>  </code></pre>
-<h2>Quick Start</h2>
-<p>Super simple, Super Fast. No runtime lookup for translation: all translations are compiled down to Nim functions ( except we still have a runtime <code>case</code> statement for <code>locale</code> to call locale-suffixed function we generated - see <a href="#behind-the-scene">Behind The Scene</a> )</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">ni18n</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">Locale</span> <span class="op">=</span> <span class="kwd">enum</span></div></div><div class="line"><div class="line-content">        <span class="ide">English</span></div></div><div class="line"><div class="line-content">        <span class="ide">Chinese</span></div></div><div class="line"><div class="line-content">        <span class="ide">Myanmar</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">i18nInit</span> <span class="ide">Locale</span>, <span class="ide">true</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">hello</span>:</div></div><div class="line"><div class="line-content">        <span class="com"># translations can be string literal</span></div></div><div class="line"><div class="line-content">        <span class="ide">English</span> <span class="op">=</span> <span class="str">&quot;Hello, $name!&quot;</span></div></div><div class="line"><div class="line-content">        <span class="ide">Chinese</span> <span class="op">=</span> <span class="str">&quot;你好, $name!&quot;</span></div></div><div class="line"><div class="line-content">        <span class="ide">Myanmar</span> <span class="op">=</span> <span class="str">&quot;မင်္ဂလာပါ၊ $name ရေ။&quot;</span></div></div><div class="line"><div class="line-content">    <span class="ide">ihaveCat</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">English</span> <span class="op">=</span> <span class="str">&quot;I&apos;ve many cats.&quot;</span></div></div><div class="line"><div class="line-content">        <span class="ide">Chinese</span> <span class="op">=</span> <span class="str">&quot;我有很多小猫。&quot;</span></div></div><div class="line"><div class="line-content">        <span class="ide">Myanmar</span> <span class="op">=</span> <span class="str">&quot;ငါ့ဆီမှာ ကြောင် အများကြီးရှိတယ်။&quot;</span></div></div><div class="line"><div class="line-content">        <span class="com"># translation definition can have sub-translation definition</span></div></div><div class="line"><div class="line-content">        <span class="ide">withCount</span>:</div></div><div class="line"><div class="line-content">            <span class="com"># translations can be lambda / closure</span></div></div><div class="line"><div class="line-content">            <span class="ide">English</span> <span class="op">=</span> <span class="kwd">proc</span>(<span class="ide">count</span>: <span class="ide">int</span>): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">                <span class="kwd">case</span> <span class="ide">count</span></div></div><div class="line"><div class="line-content">                <span class="kwd">of</span> <span class="num">0</span>: <span class="str">&quot;I don&apos;t have a cat.&quot;</span></div></div><div class="line"><div class="line-content">                <span class="kwd">of</span> <span class="num">1</span>: <span class="str">&quot;I have one cat.&quot;</span></div></div><div class="line"><div class="line-content">                <span class="kwd">else</span>: <span class="str">&quot;I have &quot;</span> <span class="op">&amp;</span> <span class="op">$</span><span class="ide">count</span> <span class="op">&amp;</span> <span class="str">&quot; cats.&quot;</span></div></div><div class="line"><div class="line-content">            <span class="ide">Chinese</span> <span class="op">=</span> <span class="kwd">proc</span>(<span class="ide">count</span>: <span class="ide">int</span>): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">                <span class="kwd">proc</span> <span class="ide">translateCount</span>(<span class="ide">count</span>: <span class="ide">int</span>): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">                    <span class="kwd">case</span> <span class="ide">count</span></div></div><div class="line"><div class="line-content">                    <span class="kwd">of</span> <span class="num">2</span>: <span class="str">&quot;二&quot;</span></div></div><div class="line"><div class="line-content">                    <span class="kwd">of</span> <span class="num">3</span>: <span class="str">&quot;三&quot;</span></div></div><div class="line"><div class="line-content">                    <span class="kwd">of</span> <span class="num">4</span>: <span class="str">&quot;四&quot;</span></div></div><div class="line"><div class="line-content">                    <span class="kwd">of</span> <span class="num">5</span>: <span class="str">&quot;五&quot;</span></div></div><div class="line"><div class="line-content">                    <span class="kwd">else</span>: <span class="op">$</span><span class="ide">count</span> <span class="com"># so on ...</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">                <span class="kwd">return</span> <span class="kwd">case</span> <span class="ide">count</span></div></div><div class="line"><div class="line-content">                    <span class="kwd">of</span> <span class="num">0</span>: <span class="str">&quot;我没有猫。&quot;</span></div></div><div class="line"><div class="line-content">                    <span class="kwd">of</span> <span class="num">1</span>: <span class="str">&quot;我有一只猫。&quot;</span></div></div><div class="line"><div class="line-content">                    <span class="kwd">else</span>: <span class="str">&quot;我有&quot;</span> <span class="op">&amp;</span> <span class="ide">translateCount</span>(<span class="ide">count</span>) <span class="op">&amp;</span> <span class="str">&quot;只猫。&quot;</span></div></div><div class="line"><div class="line-content">            <span class="ide">Myanmar</span> <span class="op">=</span> <span class="kwd">proc</span>(<span class="ide">count</span>: <span class="ide">int</span>): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">                <span class="kwd">proc</span> <span class="ide">translateCount</span>(<span class="ide">count</span>: <span class="ide">int</span>): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">                    <span class="kwd">case</span> <span class="ide">count</span></div></div><div class="line"><div class="line-content">                    <span class="kwd">of</span> <span class="num">2</span>: <span class="str">&quot;နှစ်&quot;</span></div></div><div class="line"><div class="line-content">                    <span class="kwd">of</span> <span class="num">3</span>: <span class="str">&quot;သုံး&quot;</span></div></div><div class="line"><div class="line-content">                    <span class="kwd">of</span> <span class="num">4</span>: <span class="str">&quot;လေး&quot;</span></div></div><div class="line"><div class="line-content">                    <span class="kwd">of</span> <span class="num">5</span>: <span class="str">&quot;ငါး&quot;</span></div></div><div class="line"><div class="line-content">                    <span class="kwd">else</span>: <span class="op">$</span><span class="ide">count</span> <span class="com"># so on ...</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">                <span class="kwd">return</span> <span class="kwd">case</span> <span class="ide">count</span></div></div><div class="line"><div class="line-content">                    <span class="kwd">of</span> <span class="num">0</span>: <span class="str">&quot;ငါ့မှာ ကြောင်တစ်ကောင်မှ မရှိဘူး။&quot;</span></div></div><div class="line"><div class="line-content">                    <span class="kwd">of</span> <span class="num">1</span>: <span class="str">&quot;ငါ့မှာ ကြောင်တစ်ကောင် ရှိတယ်။&quot;</span></div></div><div class="line"><div class="line-content">                    <span class="kwd">else</span>: <span class="str">&quot;ငါ့မှာ ကြောင်&quot;</span> <span class="op">&amp;</span> <span class="ide">translateCount</span>(<span class="ide">count</span>) <span class="op">&amp;</span> <span class="str">&quot;ကောင် ရှိတယ်။&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># prints &quot;你好, 黄小姐!&quot;. This function behave the same as `strutils.format`</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">hello</span>(<span class="ide">Chinese</span>, <span class="str">&quot;name&quot;</span>, <span class="str">&quot;黄小姐&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># prints 我有猫</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">ihaveCat</span>(<span class="ide">Chinese</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># prints 我有五只猫</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">ihaveCat_withCount</span>(<span class="ide">Chinese</span>, <span class="num">5</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># or like this ( because Nim compiler is smart! )</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">ihaveCatWithCount</span>(<span class="ide">Chinese</span>, <span class="num">5</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># print ငါ့မှာ ကြောင်သုံးကောင် ရှိတယ်။&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">ihaveCatWithCount</span>(<span class="ide">Myanmar</span>, <span class="num">3</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># compiler error here since each function is generated with the same signature from lambda</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">ihaveCat_withCount</span>(<span class="ide">Chinese</span>, <span class="str">&quot;some str&quot;</span>)</div></div>  </code></pre>
-<h2>Behind the Scene</h2>
-<p>Imagine u write this code:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">Locale</span> <span class="op">=</span> <span class="kwd">enum</span></div></div><div class="line"><div class="line-content">        <span class="ide">English</span></div></div><div class="line"><div class="line-content">        <span class="ide">Chinese</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">i18nInit</span> <span class="ide">Locale</span>, <span class="ide">true</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">hello</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">English</span> <span class="op">=</span> <span class="str">&quot;Hello, $name!&quot;</span></div></div><div class="line"><div class="line-content">        <span class="ide">Chinese</span> <span class="op">=</span> <span class="str">&quot;你好, $name!&quot;</span></div></div>  </code></pre>
-<p>Magic macro will convert that code into this:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">Locale</span> <span class="op">=</span> <span class="kwd">enum</span></div></div><div class="line"><div class="line-content">        <span class="ide">English</span></div></div><div class="line"><div class="line-content">        <span class="ide">Chinese</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">hello_English</span>(<span class="ide">args</span>: <span class="ide">varargs</span>[<span class="ide">string</span>, `<span class="op">$</span>`]): <span class="ide">string</span> {<span class="op">.</span><span class="ide">inline</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">format</span>(<span class="str">&quot;Hello, $name!&quot;</span>, <span class="ide">args</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">hello_Chinese</span>(<span class="ide">args</span>: <span class="ide">varargs</span>[<span class="ide">string</span>, `<span class="op">$</span>`]): <span class="ide">string</span> {<span class="op">.</span><span class="ide">inline</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">format</span>(<span class="str">&quot;你好, $name!&quot;</span>, <span class="ide">args</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">hello</span><span class="op">*</span>(<span class="ide">locale</span>: <span class="ide">Locale</span>, <span class="ide">args</span>: <span class="ide">varargs</span>[<span class="ide">string</span>, `<span class="op">$</span>`]): <span class="ide">string</span> {<span class="op">.</span><span class="ide">inline</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">case</span> <span class="ide">locale</span></div></div><div class="line"><div class="line-content">    <span class="kwd">of</span> <span class="ide">English</span>: <span class="ide">hello_English</span>(<span class="ide">args</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">of</span> <span class="ide">Chinese</span>: <span class="ide">hello_Chinese</span>(<span class="ide">args</span>)</div></div>  </code></pre>
-<p>So, we have just locale runtime check, but since that&apos;s enum, we&apos;re still going fast!</p>
-<h2>Roadmap / Todos</h2>
-<ul>
-<li>[ ] set locale at compile time for multiple ( single locale ) binaries</li>
-<li>[ ] write extensive test cases</li>
-</ul>
-<h2>Contribution and Other</h2>
-<p>Contributions, Ideas are welcome! For now, we&apos;re missing extensive test cases.</p>
-<h2>License</h2>
-<p>ni18n is licensed under MIT License. See <a href="LICENSE">LICENSE</a> for more.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
-
-                
-                    <p> <a href="https://github.com/heinthanth/ni18n">Project website</a> </p>
-                
-
-                
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use ni18n">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
             </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install ni18n">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/heinthanth/ni18n">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
         </div>
-    </div>
-</div>
-</div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Hein Thant Maung Maung</dd>
+          <dt>Owner</dt> <dd>heinthanth</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2023-03-01</dd>
+          <dt>Stars</dt> <dd>30</dd>
+          
+          <dt>Forks</dt> <dd>0</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/heinthanth/ni18n/releases/tag/v0.1.0">v0.1.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/heinthanth/ni18n/blob/HEAD/ni18n.nimble">ni18n.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>1</span></a>
+        
+        <a href="https://github.com/heinthanth/ni18n/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/heinthanth/ni18n/stargazers">30</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/heinthanth/ni18n/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/heinthanth/ni18n/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/heinthanth/ni18n/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2023-02-21. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 22</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 30 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 22. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2023: 22</title></rect>
+        
+          <rect x="11" y="73" width="8" height="27"><title>2024: 6</title></rect>
+        
+          <rect x="21" y="82" width="8" height="18"><title>2025: 4</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2023</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2023</dt><dd>22</dd><dt>2024</dt><dd>6</dd><dt>2025</dt><dd>4</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/heinthanth/ni18n/releases/tag/v0.1.0">v0.1.0</a><time datetime="2023-02-22">2023-02-22</time></td>
+          <td>2023-02-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/heinthanth/ni18n/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-ni18n--nim--i18n-">ni18n ( nim + i18n )</h1>
+<p>Super Fast Nim Macros For Internationalization and Localization. It can prevent missing locales, duplicated translation names and invalid string interpolation at compile-time. But implementation is super simple!</p>
+<p>I was attempting to create a programming language in our local language ( Myanmar ) and I realized that I need to develop interpreter with multi-language approach because terminals can't render our language properly and I need to use English until I have a proper custom monospace font. This is the main motivation of creating this package.</p>
+<h2 id="readme-installation">Installation</h2>
+<p>You can add package name or repo URL to <code>.nimble</code> file</p>
+<pre><code>requires <span class="hljs-string">"ni18n &gt;= 0.1.0"</span></code></pre>
+<h2 id="readme-quick-start">Quick Start</h2>
+<p>Super simple, Super Fast. No runtime lookup for translation: all translations are compiled down to Nim functions ( except we still have a runtime <code>case</code> statement for <code>locale</code> to call locale-suffixed function we generated - see <a href="#readme-behind-the-scene">Behind The Scene</a> )</p>
+<pre><code><span class="hljs-keyword">import</span> ni18n
+
+<span class="hljs-keyword">type</span>
+    <span class="hljs-type">Locale</span> = <span class="hljs-keyword">enum</span>
+        <span class="hljs-type">English</span>
+        <span class="hljs-type">Chinese</span>
+        <span class="hljs-type">Myanmar</span>
+
+i18nInit <span class="hljs-type">Locale</span>, <span class="hljs-literal">true</span>:
+    hello:
+        <span class="hljs-comment"># translations can be string literal</span>
+        <span class="hljs-type">English</span> = <span class="hljs-string">"Hello, $name!"</span>
+        <span class="hljs-type">Chinese</span> = <span class="hljs-string">"你好, $name!"</span>
+        <span class="hljs-type">Myanmar</span> = <span class="hljs-string">"မင်္ဂလာပါ၊ $name ရေ။"</span>
+    ihaveCat:
+        <span class="hljs-type">English</span> = <span class="hljs-string">"I've many cats."</span>
+        <span class="hljs-type">Chinese</span> = <span class="hljs-string">"我有很多小猫。"</span>
+        <span class="hljs-type">Myanmar</span> = <span class="hljs-string">"ငါ့ဆီမှာ ကြောင် အများကြီးရှိတယ်။"</span>
+        <span class="hljs-comment"># translation definition can have sub-translation definition</span>
+        withCount:
+            <span class="hljs-comment"># translations can be lambda / closure</span>
+            <span class="hljs-type">English</span> = <span class="hljs-keyword">proc</span>(count: <span class="hljs-type">int</span>): <span class="hljs-type">string</span> =
+                <span class="hljs-keyword">case</span> count
+                <span class="hljs-keyword">of</span> <span class="hljs-number">0</span>: <span class="hljs-string">"I don't have a cat."</span>
+                <span class="hljs-keyword">of</span> <span class="hljs-number">1</span>: <span class="hljs-string">"I have one cat."</span>
+                <span class="hljs-keyword">else</span>: <span class="hljs-string">"I have "</span> &amp; $count &amp; <span class="hljs-string">" cats."</span>
+            <span class="hljs-type">Chinese</span> = <span class="hljs-keyword">proc</span>(count: <span class="hljs-type">int</span>): <span class="hljs-type">string</span> =
+                <span class="hljs-keyword">proc</span> translateCount(count: <span class="hljs-type">int</span>): <span class="hljs-type">string</span> =
+                    <span class="hljs-keyword">case</span> count
+                    <span class="hljs-keyword">of</span> <span class="hljs-number">2</span>: <span class="hljs-string">"二"</span>
+                    <span class="hljs-keyword">of</span> <span class="hljs-number">3</span>: <span class="hljs-string">"三"</span>
+                    <span class="hljs-keyword">of</span> <span class="hljs-number">4</span>: <span class="hljs-string">"四"</span>
+                    <span class="hljs-keyword">of</span> <span class="hljs-number">5</span>: <span class="hljs-string">"五"</span>
+                    <span class="hljs-keyword">else</span>: $count <span class="hljs-comment"># so on ...</span>
+
+                <span class="hljs-keyword">return</span> <span class="hljs-keyword">case</span> count
+                    <span class="hljs-keyword">of</span> <span class="hljs-number">0</span>: <span class="hljs-string">"我没有猫。"</span>
+                    <span class="hljs-keyword">of</span> <span class="hljs-number">1</span>: <span class="hljs-string">"我有一只猫。"</span>
+                    <span class="hljs-keyword">else</span>: <span class="hljs-string">"我有"</span> &amp; translateCount(count) &amp; <span class="hljs-string">"只猫。"</span>
+            <span class="hljs-type">Myanmar</span> = <span class="hljs-keyword">proc</span>(count: <span class="hljs-type">int</span>): <span class="hljs-type">string</span> =
+                <span class="hljs-keyword">proc</span> translateCount(count: <span class="hljs-type">int</span>): <span class="hljs-type">string</span> =
+                    <span class="hljs-keyword">case</span> count
+                    <span class="hljs-keyword">of</span> <span class="hljs-number">2</span>: <span class="hljs-string">"နှစ်"</span>
+                    <span class="hljs-keyword">of</span> <span class="hljs-number">3</span>: <span class="hljs-string">"သုံး"</span>
+                    <span class="hljs-keyword">of</span> <span class="hljs-number">4</span>: <span class="hljs-string">"လေး"</span>
+                    <span class="hljs-keyword">of</span> <span class="hljs-number">5</span>: <span class="hljs-string">"ငါး"</span>
+                    <span class="hljs-keyword">else</span>: $count <span class="hljs-comment"># so on ...</span>
+
+                <span class="hljs-keyword">return</span> <span class="hljs-keyword">case</span> count
+                    <span class="hljs-keyword">of</span> <span class="hljs-number">0</span>: <span class="hljs-string">"ငါ့မှာ ကြောင်တစ်ကောင်မှ မရှိဘူး။"</span>
+                    <span class="hljs-keyword">of</span> <span class="hljs-number">1</span>: <span class="hljs-string">"ငါ့မှာ ကြောင်တစ်ကောင် ရှိတယ်။"</span>
+                    <span class="hljs-keyword">else</span>: <span class="hljs-string">"ငါ့မှာ ကြောင်"</span> &amp; translateCount(count) &amp; <span class="hljs-string">"ကောင် ရှိတယ်။"</span>
+
+<span class="hljs-comment"># prints "你好, 黄小姐!". This function behave the same as `strutils.format`</span>
+echo hello(<span class="hljs-type">Chinese</span>, <span class="hljs-string">"name"</span>, <span class="hljs-string">"黄小姐"</span>)
+
+<span class="hljs-comment"># prints 我有猫</span>
+echo ihaveCat(<span class="hljs-type">Chinese</span>)
+
+<span class="hljs-comment"># prints 我有五只猫</span>
+echo ihaveCat_withCount(<span class="hljs-type">Chinese</span>, <span class="hljs-number">5</span>)
+
+<span class="hljs-comment"># or like this ( because Nim compiler is smart! )</span>
+echo ihaveCatWithCount(<span class="hljs-type">Chinese</span>, <span class="hljs-number">5</span>)
+
+<span class="hljs-comment"># print ငါ့မှာ ကြောင်သုံးကောင် ရှိတယ်။"</span>
+echo ihaveCatWithCount(<span class="hljs-type">Myanmar</span>, <span class="hljs-number">3</span>)
+
+<span class="hljs-comment"># compiler error here since each function is generated with the same signature from lambda</span>
+echo ihaveCat_withCount(<span class="hljs-type">Chinese</span>, <span class="hljs-string">"some str"</span>) </code></pre>
+<h2 id="readme-behind-the-scene">Behind the Scene</h2>
+<p>Imagine u write this code:</p>
+<pre><code><span class="hljs-keyword">type</span>
+    <span class="hljs-type">Locale</span> = <span class="hljs-keyword">enum</span>
+        <span class="hljs-type">English</span>
+        <span class="hljs-type">Chinese</span>
+
+i18nInit <span class="hljs-type">Locale</span>, <span class="hljs-literal">true</span>:
+    hello:
+        <span class="hljs-type">English</span> = <span class="hljs-string">"Hello, $name!"</span>
+        <span class="hljs-type">Chinese</span> = <span class="hljs-string">"你好, $name!"</span></code></pre>
+<p>Magic macro will convert that code into this:</p>
+<pre><code><span class="hljs-keyword">type</span>
+    <span class="hljs-type">Locale</span> = <span class="hljs-keyword">enum</span>
+        <span class="hljs-type">English</span>
+        <span class="hljs-type">Chinese</span>
+
+<span class="hljs-keyword">proc</span> hello_English(args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">string</span> <span class="hljs-meta">{.inline.}</span> =
+    format(<span class="hljs-string">"Hello, $name!"</span>, args)
+
+<span class="hljs-keyword">proc</span> hello_Chinese(args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">string</span> <span class="hljs-meta">{.inline.}</span> =
+    format(<span class="hljs-string">"你好, $name!"</span>, args)
+
+<span class="hljs-keyword">proc</span> hello*(locale: <span class="hljs-type">Locale</span>, args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">string</span> <span class="hljs-meta">{.inline.}</span> =
+    <span class="hljs-keyword">case</span> locale
+    <span class="hljs-keyword">of</span> <span class="hljs-type">English</span>: hello_English(args)
+    <span class="hljs-keyword">of</span> <span class="hljs-type">Chinese</span>: hello_Chinese(args)</code></pre>
+<p>So, we have just locale runtime check, but since that's enum, we're still going fast!</p>
+<h2 id="readme-roadmap--todos">Roadmap / Todos</h2>
+<ul>
+<li><input disabled="disabled" type="checkbox" /> set locale at compile time for multiple ( single locale ) binaries</li>
+<li><input disabled="disabled" type="checkbox" /> write extensive test cases</li>
+</ul>
+<h2 id="readme-contribution-and-other">Contribution and Other</h2>
+<p>Contributions, Ideas are welcome! For now, we're missing extensive test cases.</p>
+<h2 id="readme-license">License</h2>
+<p>ni18n is licensed under MIT License. See <a href="https://github.com/heinthanth/ni18n/blob/HEAD/LICENSE">LICENSE</a> for more.</p>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

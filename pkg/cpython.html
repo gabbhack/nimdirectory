@@ -1,196 +1,305 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>cpython · Nim Package Directory</title>
+  <meta name="description" content="Alternative StdLib for Nim for Python targets">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/cpython.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="cpython · Nim Package Directory">
+  <meta property="og:description" content="Alternative StdLib for Nim for Python targets">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/cpython.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/cpython.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="cpython · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="cpython · Nim Package Directory">
+  <meta name="twitter:description" content="Alternative StdLib for Nim for Python targets">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/cpython.jpg">
+  <meta name="twitter:image:alt" content="cpython · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">cpython</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">python</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Alternative StdLib for Nim for Python targets</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install cpython" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:cpython"
+           data-pagefind-sort="catalog:484" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">cpython</h1>
+      <span class="version">3.12.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Alternative StdLib for Nim for Python targets</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=python">python</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Alternative StdLib for Nim for Python targets</h1>
-<p>  <img src="nim-python-hybrid0.png" style="max-width: 100%;" alt="" /></p>
-<p>  <img src="https://img.shields.io/github/languages/top/juancarlospaco/cpython?style=for-the-badge" style="max-width: 100%;" alt="" />  <img src="https://img.shields.io/github/stars/juancarlospaco/cpython?style=for-the-badge" style="max-width: 100%;" alt="" />  <img src="https://img.shields.io/github/languages/code-size/juancarlospaco/cpython?style=for-the-badge" style="max-width: 100%;" alt="" />  <img src="https://img.shields.io/github/issues-raw/juancarlospaco/cpython?style=for-the-badge" style="max-width: 100%;" alt="" title="Bugs" />  <img src="https://img.shields.io/github/issues-pr-raw/juancarlospaco/cpython?style=for-the-badge" style="max-width: 100%;" alt="" title="PRs" />  <img src="https://img.shields.io/github/last-commit/juancarlospaco/cpython?style=for-the-badge" style="max-width: 100%;" alt="" title="Commits" />  <img src="https://github.com/juancarlospaco/cpython/workflows/Build/badge.svg?branch=nim" style="max-width: 100%;" alt="" /></p>
-<h1>Documentation</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use cpython">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install cpython">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/juancarlospaco/cpython">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Juan_Carlos.nim</dd>
+          <dt>Owner</dt> <dd>juancarlospaco</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-12-16</dd>
+          <dt>Stars</dt> <dd>168</dd>
+          
+          <dt>Forks</dt> <dd>3</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/juancarlospaco/cpython/blob/HEAD/cpython.nimble">cpython.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.0.0</a></li>
+            
+              <li><a href="/pkg/nimpy.html">nimpy</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/juancarlospaco/cpython/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/juancarlospaco/cpython/stargazers">168</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/juancarlospaco/cpython/forks">3</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/juancarlospaco/cpython/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/juancarlospaco/cpython/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2021-07-14. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 60</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 50 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 60. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2021: 60</title></rect>
+        
+          <rect x="11" y="32" width="8" height="68"><title>2022: 41</title></rect>
+        
+          <rect x="21" y="50" width="8" height="50"><title>2023: 30</title></rect>
+        
+          <rect x="31" y="78" width="8" height="22"><title>2024: 13</title></rect>
+        
+          <rect x="41" y="88" width="8" height="12"><title>2025: 7</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2021</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2021</dt><dd>60</dd><dt>2022</dt><dd>41</dd><dt>2023</dt><dd>30</dd><dt>2024</dt><dd>13</dd><dt>2025</dt><dd>7</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-alternative-stdlib-for-nim-for-python-targets">Alternative StdLib for Nim for Python targets</h1>
+<p><img src="https://raw.githubusercontent.com/juancarlospaco/cpython/HEAD/nim-python-hybrid0.png" alt="" loading="lazy" /></p>
+<p><img src="https://img.shields.io/github/languages/top/juancarlospaco/cpython?style=for-the-badge" alt="" loading="lazy" />
+<img src="https://img.shields.io/github/stars/juancarlospaco/cpython?style=for-the-badge" alt="" loading="lazy" />
+<img src="https://img.shields.io/github/languages/code-size/juancarlospaco/cpython?style=for-the-badge" alt="" loading="lazy" />
+<img src="https://img.shields.io/github/issues-raw/juancarlospaco/cpython?style=for-the-badge" alt="" title="Bugs" loading="lazy" />
+<img src="https://img.shields.io/github/issues-pr-raw/juancarlospaco/cpython?style=for-the-badge" alt="" title="PRs" loading="lazy" />
+<img src="https://img.shields.io/github/last-commit/juancarlospaco/cpython?style=for-the-badge" alt="" title="Commits" loading="lazy" />
+<img src="https://github.com/juancarlospaco/cpython/workflows/Build/badge.svg?branch=nim" alt="" loading="lazy" /></p>
+<h1 id="readme-documentation">Documentation</h1>
 <ul>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/atexit">atexit</a> :arrow_right: https://juancarlospaco.github.io/cpython/atexit</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/base64">base64</a> :arrow_right: https://juancarlospaco.github.io/cpython/base64</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/binascii">binascii</a> :arrow_right: https://juancarlospaco.github.io/cpython/binascii</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/binhex">binhex</a> :arrow_right: https://juancarlospaco.github.io/cpython/binhex</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/builtins">builtins</a> :arrow_right: https://juancarlospaco.github.io/cpython/builtins</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/bz2">bz2</a> :arrow_right: https://juancarlospaco.github.io/cpython/bz2</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/cmath">cmath</a> :arrow_right: https://juancarlospaco.github.io/cpython/cmath</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/codecs">codecs</a> :arrow_right: https://juancarlospaco.github.io/cpython/codecs</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/codeop">codeop</a> :arrow_right: https://juancarlospaco.github.io/cpython/codeop</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/colorsys">colorsys</a> :arrow_right: https://juancarlospaco.github.io/cpython/colorsys</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/compileall">compileall</a> :arrow_right: https://juancarlospaco.github.io/cpython/compileall</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/copy">copy</a> :arrow_right: https://juancarlospaco.github.io/cpython/copy</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/crypt">crypt</a> :arrow_right: https://juancarlospaco.github.io/cpython/crypt</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/curses">curses</a> :arrow_right: https://juancarlospaco.github.io/cpython/curses</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/decimal">decimal</a> :arrow_right: https://juancarlospaco.github.io/cpython/decimal</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/dbd">dbd</a> :arrow_right: https://juancarlospaco.github.io/cpython/dbd</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/dis">dis</a> :arrow_right: https://juancarlospaco.github.io/cpython/dis</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/doctest">doctest</a> :arrow_right: https://juancarlospaco.github.io/cpython/doctest</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/ensurepip">ensurepip</a> :arrow_right: https://juancarlospaco.github.io/cpython/ensurepip</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/errno">errno</a> :arrow_right: https://juancarlospaco.github.io/cpython/errno</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/faulthandler">faulthandler</a> :arrow_right: https://juancarlospaco.github.io/cpython/faulthandler</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/fcntl">fcntl</a> :arrow_right: https://juancarlospaco.github.io/cpython/fcntl</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/filecmp">filecmp</a> :arrow_right: https://juancarlospaco.github.io/cpython/filecmp</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/fnmatch">fnmatch</a> :arrow_right: https://juancarlospaco.github.io/cpython/fnmatch</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/gc">gc</a> :arrow_right: https://juancarlospaco.github.io/cpython/gc</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/getopt">getopt</a> :arrow_right: https://juancarlospaco.github.io/cpython/getopt</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/getpass">getpass</a> :arrow_right: https://juancarlospaco.github.io/cpython/getpass</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/gettext">gettext</a> :arrow_right: https://juancarlospaco.github.io/cpython/gettext</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/glob">glob</a> :arrow_right: https://juancarlospaco.github.io/cpython/glob</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/grp">grp</a> :arrow_right: https://juancarlospaco.github.io/cpython/grp</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/gzip">gzip</a> :arrow_right: https://juancarlospaco.github.io/cpython/gzip</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/hashlib">hashlib</a> :arrow_right: https://juancarlospaco.github.io/cpython/hashlib</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/hmac">hmac</a> :arrow_right: https://juancarlospaco.github.io/cpython/hmac</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/html.entities">html.entities</a> :arrow_right: https://juancarlospaco.github.io/cpython/html_entities</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/imghdr">imghdr</a> :arrow_right: https://juancarlospaco.github.io/cpython/imghdr</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/imp">imp</a> :arrow_right: https://juancarlospaco.github.io/cpython/imp</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/importlib">importlib</a> :arrow_right: https://juancarlospaco.github.io/cpython/importlib</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/keyword">keyword</a> :arrow_right: https://juancarlospaco.github.io/cpython/keyword</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/linecache">linecache</a> :arrow_right: https://juancarlospaco.github.io/cpython/linecache</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/logging">logging</a> :arrow_right: https://juancarlospaco.github.io/cpython/logging</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/lzma">lzma</a> :arrow_right: https://juancarlospaco.github.io/cpython/lzma</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/marshal">marshal</a> :arrow_right: https://juancarlospaco.github.io/cpython/marshal</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/math">math</a> :arrow_right: https://juancarlospaco.github.io/cpython/math</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/mimetypes">mimetypes</a> :arrow_right: https://juancarlospaco.github.io/cpython/mimetypes</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/ntpath">ntpath</a> :arrow_right: https://juancarlospaco.github.io/cpython/ntpath</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/nis">nis</a> :arrow_right: https://juancarlospaco.github.io/cpython/nis</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/operator">operator</a> :arrow_right: https://juancarlospaco.github.io/cpython/operator</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/os">os</a> :arrow_right: https://juancarlospaco.github.io/cpython/os</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/pickle">pickle</a> :arrow_right: https://juancarlospaco.github.io/cpython/pickle</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/pickletools">pickletools</a> :arrow_right: https://juancarlospaco.github.io/cpython/pickletools</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/pkgutil">pkgutil</a> :arrow_right: https://juancarlospaco.github.io/cpython/pkgutil</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/posixpath">posixpath</a> :arrow_right: https://juancarlospaco.github.io/cpython/posixpath</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/pprint">pprint</a> :arrow_right: https://juancarlospaco.github.io/cpython/pprint</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/pwd">pwd</a> :arrow_right: https://juancarlospaco.github.io/cpython/pwd</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/py_compile">py_compile</a> :arrow_right: https://juancarlospaco.github.io/cpython/py_compile</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/quopri">quopri</a> :arrow_right: https://juancarlospaco.github.io/cpython/quopri</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/random">random</a> :arrow_right: https://juancarlospaco.github.io/cpython/random</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/re">re</a> :arrow_right: https://juancarlospaco.github.io/cpython/re</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/readline">readline</a> :arrow_right: https://juancarlospaco.github.io/cpython/readline</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/reprlib">reprlib</a> :arrow_right: https://juancarlospaco.github.io/cpython/reprlib</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/resource">resource</a> :arrow_right: https://juancarlospaco.github.io/cpython/resource</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/runpy">runpy</a> :arrow_right: https://juancarlospaco.github.io/cpython/runpy</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/secrets">secrets</a> :arrow_right: https://juancarlospaco.github.io/cpython/secrets</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/shutil">shutil</a> :arrow_right: https://juancarlospaco.github.io/cpython/shutil</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/signal">signal</a> :arrow_right: https://juancarlospaco.github.io/cpython/signal</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/site">site</a> :arrow_right: https://juancarlospaco.github.io/cpython/site</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/sndhdr">sndhdr</a> :arrow_right: https://juancarlospaco.github.io/cpython/sndhdr</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/spwd">spwd</a> :arrow_right: https://juancarlospaco.github.io/cpython/spwd</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/statistics">statistics</a> :arrow_right: https://juancarlospaco.github.io/cpython/statistics</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/struct">struct</a> :arrow_right: https://juancarlospaco.github.io/cpython/struct</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/ssl">ssl</a> :arrow_right: https://juancarlospaco.github.io/cpython/ssl</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/subprocess">subprocess</a> :arrow_right: https://juancarlospaco.github.io/cpython/subprocess</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/sys">sys</a> :arrow_right: https://juancarlospaco.github.io/cpython/sys</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/sysconfig">sysconfig</a> :arrow_right: https://juancarlospaco.github.io/cpython/sysconfig</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/syslog">syslog</a> :arrow_right: https://juancarlospaco.github.io/cpython/syslog</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/tabnanny">tabnanny</a> :arrow_right: https://juancarlospaco.github.io/cpython/tabnanny</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/tempfile">tempfile</a> :arrow_right: https://juancarlospaco.github.io/cpython/tempfile</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/termios">termios</a> :arrow_right: https://juancarlospaco.github.io/cpython/termios</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/textwrap">textwrap</a> :arrow_right: https://juancarlospaco.github.io/cpython/textwrap</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/timeit">timeit</a> :arrow_right: https://juancarlospaco.github.io/cpython/timeit</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/token">token</a> :arrow_right: https://juancarlospaco.github.io/cpython/token</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/tty">tty</a> :arrow_right: https://juancarlospaco.github.io/cpython/tty</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/turtle">turtle</a> :arrow_right: https://juancarlospaco.github.io/cpython/turtle</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/typing">typing</a> :arrow_right: https://juancarlospaco.github.io/cpython/typing</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/unicodedata">unicodedata</a> :arrow_right: https://juancarlospaco.github.io/cpython/unicodedata</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/uu">uu</a> :arrow_right: https://juancarlospaco.github.io/cpython/uu</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/uuid">uuid</a> :arrow_right: https://juancarlospaco.github.io/cpython/uuid</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/venv">venv</a> :arrow_right: https://juancarlospaco.github.io/cpython/venv</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/warnings">warnings</a> :arrow_right: https://juancarlospaco.github.io/cpython/warnings</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/webbrowser">webbrowser</a> :arrow_right: https://juancarlospaco.github.io/cpython/webbrowser</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/winsound">winsound</a> :arrow_right: https://juancarlospaco.github.io/cpython/winsound</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/zipapp">zipapp</a> :arrow_right: https://juancarlospaco.github.io/cpython/zipapp</li>
-<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/zlib">zlib</a> :arrow_right: https://juancarlospaco.github.io/cpython/zlib</li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/atexit">atexit</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/atexit">https://juancarlospaco.github.io/cpython/atexit</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/base64">base64</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/base64">https://juancarlospaco.github.io/cpython/base64</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/binascii">binascii</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/binascii">https://juancarlospaco.github.io/cpython/binascii</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/binhex">binhex</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/binhex">https://juancarlospaco.github.io/cpython/binhex</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/builtins">builtins</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/builtins">https://juancarlospaco.github.io/cpython/builtins</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/bz2">bz2</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/bz2">https://juancarlospaco.github.io/cpython/bz2</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/cmath">cmath</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/cmath">https://juancarlospaco.github.io/cpython/cmath</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/codecs">codecs</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/codecs">https://juancarlospaco.github.io/cpython/codecs</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/codeop">codeop</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/codeop">https://juancarlospaco.github.io/cpython/codeop</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/colorsys">colorsys</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/colorsys">https://juancarlospaco.github.io/cpython/colorsys</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/compileall">compileall</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/compileall">https://juancarlospaco.github.io/cpython/compileall</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/copy">copy</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/copy">https://juancarlospaco.github.io/cpython/copy</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/crypt">crypt</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/crypt">https://juancarlospaco.github.io/cpython/crypt</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/curses">curses</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/curses">https://juancarlospaco.github.io/cpython/curses</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/decimal">decimal</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/decimal">https://juancarlospaco.github.io/cpython/decimal</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/dbd">dbd</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/dbd">https://juancarlospaco.github.io/cpython/dbd</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/dis">dis</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/dis">https://juancarlospaco.github.io/cpython/dis</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/doctest">doctest</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/doctest">https://juancarlospaco.github.io/cpython/doctest</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/ensurepip">ensurepip</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/ensurepip">https://juancarlospaco.github.io/cpython/ensurepip</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/errno">errno</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/errno">https://juancarlospaco.github.io/cpython/errno</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/faulthandler">faulthandler</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/faulthandler">https://juancarlospaco.github.io/cpython/faulthandler</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/fcntl">fcntl</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/fcntl">https://juancarlospaco.github.io/cpython/fcntl</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/filecmp">filecmp</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/filecmp">https://juancarlospaco.github.io/cpython/filecmp</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/fnmatch">fnmatch</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/fnmatch">https://juancarlospaco.github.io/cpython/fnmatch</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/gc">gc</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/gc">https://juancarlospaco.github.io/cpython/gc</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/getopt">getopt</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/getopt">https://juancarlospaco.github.io/cpython/getopt</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/getpass">getpass</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/getpass">https://juancarlospaco.github.io/cpython/getpass</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/gettext">gettext</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/gettext">https://juancarlospaco.github.io/cpython/gettext</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/glob">glob</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/glob">https://juancarlospaco.github.io/cpython/glob</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/grp">grp</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/grp">https://juancarlospaco.github.io/cpython/grp</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/gzip">gzip</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/gzip">https://juancarlospaco.github.io/cpython/gzip</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/hashlib">hashlib</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/hashlib">https://juancarlospaco.github.io/cpython/hashlib</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/hmac">hmac</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/hmac">https://juancarlospaco.github.io/cpython/hmac</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/html.entities">html.entities</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/html_entities">https://juancarlospaco.github.io/cpython/html_entities</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/imghdr">imghdr</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/imghdr">https://juancarlospaco.github.io/cpython/imghdr</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/imp">imp</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/imp">https://juancarlospaco.github.io/cpython/imp</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/importlib">importlib</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/importlib">https://juancarlospaco.github.io/cpython/importlib</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/keyword">keyword</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/keyword">https://juancarlospaco.github.io/cpython/keyword</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/linecache">linecache</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/linecache">https://juancarlospaco.github.io/cpython/linecache</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/logging">logging</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/logging">https://juancarlospaco.github.io/cpython/logging</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/lzma">lzma</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/lzma">https://juancarlospaco.github.io/cpython/lzma</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/marshal">marshal</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/marshal">https://juancarlospaco.github.io/cpython/marshal</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/math">math</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/math">https://juancarlospaco.github.io/cpython/math</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/mimetypes">mimetypes</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/mimetypes">https://juancarlospaco.github.io/cpython/mimetypes</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/ntpath">ntpath</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/ntpath">https://juancarlospaco.github.io/cpython/ntpath</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/nis">nis</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/nis">https://juancarlospaco.github.io/cpython/nis</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/operator">operator</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/operator">https://juancarlospaco.github.io/cpython/operator</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/os">os</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/os">https://juancarlospaco.github.io/cpython/os</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/pickle">pickle</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/pickle">https://juancarlospaco.github.io/cpython/pickle</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/pickletools">pickletools</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/pickletools">https://juancarlospaco.github.io/cpython/pickletools</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/pkgutil">pkgutil</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/pkgutil">https://juancarlospaco.github.io/cpython/pkgutil</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/posixpath">posixpath</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/posixpath">https://juancarlospaco.github.io/cpython/posixpath</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/pprint">pprint</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/pprint">https://juancarlospaco.github.io/cpython/pprint</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/pwd">pwd</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/pwd">https://juancarlospaco.github.io/cpython/pwd</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/py_compile">py_compile</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/py_compile">https://juancarlospaco.github.io/cpython/py_compile</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/quopri">quopri</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/quopri">https://juancarlospaco.github.io/cpython/quopri</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/random">random</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/random">https://juancarlospaco.github.io/cpython/random</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/re">re</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/re">https://juancarlospaco.github.io/cpython/re</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/readline">readline</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/readline">https://juancarlospaco.github.io/cpython/readline</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/reprlib">reprlib</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/reprlib">https://juancarlospaco.github.io/cpython/reprlib</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/resource">resource</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/resource">https://juancarlospaco.github.io/cpython/resource</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/runpy">runpy</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/runpy">https://juancarlospaco.github.io/cpython/runpy</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/secrets">secrets</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/secrets">https://juancarlospaco.github.io/cpython/secrets</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/shutil">shutil</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/shutil">https://juancarlospaco.github.io/cpython/shutil</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/signal">signal</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/signal">https://juancarlospaco.github.io/cpython/signal</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/site">site</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/site">https://juancarlospaco.github.io/cpython/site</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/sndhdr">sndhdr</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/sndhdr">https://juancarlospaco.github.io/cpython/sndhdr</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/spwd">spwd</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/spwd">https://juancarlospaco.github.io/cpython/spwd</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/statistics">statistics</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/statistics">https://juancarlospaco.github.io/cpython/statistics</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/struct">struct</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/struct">https://juancarlospaco.github.io/cpython/struct</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/ssl">ssl</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/ssl">https://juancarlospaco.github.io/cpython/ssl</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/subprocess">subprocess</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/subprocess">https://juancarlospaco.github.io/cpython/subprocess</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/sys">sys</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/sys">https://juancarlospaco.github.io/cpython/sys</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/sysconfig">sysconfig</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/sysconfig">https://juancarlospaco.github.io/cpython/sysconfig</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/syslog">syslog</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/syslog">https://juancarlospaco.github.io/cpython/syslog</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/tabnanny">tabnanny</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/tabnanny">https://juancarlospaco.github.io/cpython/tabnanny</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/tempfile">tempfile</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/tempfile">https://juancarlospaco.github.io/cpython/tempfile</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/termios">termios</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/termios">https://juancarlospaco.github.io/cpython/termios</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/textwrap">textwrap</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/textwrap">https://juancarlospaco.github.io/cpython/textwrap</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/timeit">timeit</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/timeit">https://juancarlospaco.github.io/cpython/timeit</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/token">token</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/token">https://juancarlospaco.github.io/cpython/token</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/tty">tty</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/tty">https://juancarlospaco.github.io/cpython/tty</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/turtle">turtle</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/turtle">https://juancarlospaco.github.io/cpython/turtle</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/typing">typing</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/typing">https://juancarlospaco.github.io/cpython/typing</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/unicodedata">unicodedata</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/unicodedata">https://juancarlospaco.github.io/cpython/unicodedata</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/uu">uu</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/uu">https://juancarlospaco.github.io/cpython/uu</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/uuid">uuid</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/uuid">https://juancarlospaco.github.io/cpython/uuid</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/venv">venv</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/venv">https://juancarlospaco.github.io/cpython/venv</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/warnings">warnings</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/warnings">https://juancarlospaco.github.io/cpython/warnings</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/webbrowser">webbrowser</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/webbrowser">https://juancarlospaco.github.io/cpython/webbrowser</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/winsound">winsound</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/winsound">https://juancarlospaco.github.io/cpython/winsound</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/zipapp">zipapp</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/zipapp">https://juancarlospaco.github.io/cpython/zipapp</a></li>
+<li>:heavy_check_mark: <a href="https://docs.python.org/3.10/library/zlib">zlib</a> :arrow_right: <a href="https://juancarlospaco.github.io/cpython/zlib">https://juancarlospaco.github.io/cpython/zlib</a></li>
 <li>:trollface: More supported modules soon...</li>
-<li>  <a href="https://docs.python.org/3.10/py-modindex">For more documentation, use Python official documentation, works too.</a></li>
+<li><a href="https://docs.python.org/3.10/py-modindex">For more documentation, use Python official documentation, works too.</a></li>
 </ul>
-<h1>UPBGE</h1>
-<p><a href="https://upbge.org">UPBGE</a> API is supported out of the box, new <a href="https://upbge.org">UPBGE</a> features will be integrated.</p>
+<h1 id="readme-upbge">UPBGE</h1>
+<p><a href="https://upbge.org/">UPBGE</a> API is supported out of the box, new <a href="https://upbge.org/">UPBGE</a> features will be integrated.</p>
 <p>3D Games, GUI with OpenGL and shaders, audio, video, and more...</p>
-<p>  <img src="upbge.gif" style="max-width: 100%;" alt="" /></p>
-<p>  <em>Are you Gamedev?, Pull Requests welcome!.</em></p>
-<h1>Design</h1>
+<p><img src="https://raw.githubusercontent.com/juancarlospaco/cpython/HEAD/upbge.gif" alt="" loading="lazy" /></p>
+<p><em>Are you Gamedev?, Pull Requests welcome!.</em></p>
+<h1 id="readme-design">Design</h1>
 <ul>
 <li>1 Dependency only.</li>
 <li>1 Nim module per 1 Python module.</li>
 <li>Module files are &lt;200 lines each of pure Nim code.</li>
-<li>  <a href="https://juancarlospaco.github.io/cpython/decimal">Arbitrary precision big Decimals with all the operators for Nim.</a></li>
+<li><a href="https://juancarlospaco.github.io/cpython/decimal">Arbitrary precision big Decimals with all the operators for Nim.</a></li>
 <li>Compatible with ARC and ORC deterministic memory nanagement.</li>
 <li>Enforces real strong inferred static typing with UFCS for Python.</li>
 <li>Same API as Python StdLib, same function names, same argument names
@@ -207,120 +316,110 @@
 (uses <a href="https://github.com/yglukhov/nimpy">Nimpy</a> for Python-Nim interop,
 but other than that they are thin wrappers, with minimal dependency on StdLib).</li>
 <li>Package version == Python version.</li>
-<li>  <a href="https://juancarlospaco.github.io/cpython/turtle">Pet the turtle.</a></li>
+<li><a href="https://juancarlospaco.github.io/cpython/turtle">Pet the turtle.</a></li>
 </ul>
-<h1>Requisites</h1>
+<h1 id="readme-requisites">Requisites</h1>
 <ul>
 <li>Python ( &gt;<code>2.7</code> works but unsupported, &gt;<code>3.5</code> minimal, &gt;=<code>3.10</code> recommended ).</li>
 </ul>
-<h1>Install</h1>
-<pre>  <code>nimble install cpython
+<h1 id="readme-install">Install</h1>
+<pre><code>nimble install cpython
 </code></pre>
 <p>OR</p>
-<pre>  <code>nimble install https://github.com/juancarlospaco/cpython.git
+<pre><code>nimble install https://github.com/juancarlospaco/cpython.git
 </code></pre>
-<h1>Doing JavaScript or Web Dev ?</h1>
+<h1 id="readme-doing-javascript-or-web-dev-">Doing JavaScript or Web Dev ?</h1>
 <ul>
-<li>  <a href="https://github.com/juancarlospaco/nodejs#alternative-stdlib-for-nim-for-nodejsjavascript-targets">Alternative StdLib for Nim for NodeJS/JavaScript targets, hijacks NodeJS StdLib for Nim.</a></li>
+<li><a href="https://github.com/juancarlospaco/nodejs#alternative-stdlib-for-nim-for-nodejsjavascript-targets">Alternative StdLib for Nim for NodeJS/JavaScript targets, hijacks NodeJS StdLib for Nim.</a></li>
 </ul>
-<h2>Why?</h2>
-<p>The idea comes from <a href="https://t.me/NimArgentina">the community of &quot;Nim en Espanol&quot; Telegram group (Spanish).</a></p>
-<p>  <a href="https://t.me/NimArgentina">    <img src="poll.png" style="max-width: 100%;" alt="" />  </a></p>
+<h2 id="readme-why">Why?</h2>
+<p>The idea comes from <a href="https://t.me/NimArgentina">the community of "Nim en Espanol" Telegram group (Spanish).</a></p>
+<p><a href="https://t.me/NimArgentina"><img src="https://raw.githubusercontent.com/juancarlospaco/cpython/HEAD/poll.png" alt="" loading="lazy" /></a></p>
 <p>Also...</p>
 <ul>
 <li>Whole new StdLib becomes usable for Nim, without Nim having to spend resources.</li>
 <li>Showcase easy interoperability of Nim (CTypes is harder, Python is verbose, etc).</li>
-<li>  <a href="https://juancarlospaco.github.io/cpython/decimal">Arbitrary precision big Decimals for Nim.</a></li>
+<li><a href="https://juancarlospaco.github.io/cpython/decimal">Arbitrary precision big Decimals for Nim.</a></li>
 <li>Others do it too (Scala/Kotlin uses Java StbLib, Swift uses Objective-C StdLib, etc).</li>
 <li>Python does it too, Python is written in C therefore using C StdLib.</li>
 <li>Make others work improving libs that you can use in Nim.</li>
-<li>A place to pile up &quot;Nim-ified&quot; Python stuff.</li>
+<li>A place to pile up "Nim-ified" Python stuff.</li>
 </ul>
-<h1>See also</h1>
+<h1 id="readme-see-also">See also</h1>
 <ul>
-<li>  <a href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers#table-of-contents">    <strong>For Python Programmers</strong>  </a></li>
-<li>  <a href="https://github.com/juancarlospaco/choosenim_install#nim-integration-for-python-pip">Nim integration for Python PIP</a></li>
+<li><a href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers#table-of-contents"><strong>For Python Programmers</strong></a></li>
+<li><a href="https://github.com/juancarlospaco/choosenim_install#nim-integration-for-python-pip">Nim integration for Python PIP</a></li>
 <li><a href="https://github.com/tiran/legacylib">Python modules Deprecated from Python StdLib for download</a> (<a href="https://www.python.org/dev/peps/pep-0594">PEP594</a>)</li>
 </ul>
-<h1>💰➡️🍕</h1>
+<h1 id="readme-️">💰➡️🍕</h1>
 <details>
-<summary title="Send Bitcoin">  <kbd> Bitcoin BTC </kbd></summary>
-<p>  <strong>BEP20 Binance Smart Chain Network BSC</strong></p>
-<pre>  <code>0xb78c4cf63274bb22f83481986157d234105ac17e
+<summary><kbd> Bitcoin BTC </kbd></summary><p><strong>BEP20 Binance Smart Chain Network BSC</strong></p>
+<pre><code>0xb78c4cf63274bb22f83481986157d234105ac17e
 </code></pre>
-<p>  <strong>BTC Bitcoin Network</strong></p>
-<pre>  <code>1Pnf45MgGgY32X4KDNJbutnpx96E4FxqVi
+<p><strong>BTC Bitcoin Network</strong></p>
+<pre><code>1Pnf45MgGgY32X4KDNJbutnpx96E4FxqVi
 </code></pre>
-<p>  <strong>Lightning Network</strong></p>
-<pre>  <code>juancarlospaco@bitrefill.me
+<p><strong>Lightning Network</strong></p>
+<pre><code>juancarlospaco@bitrefill.me
+</code></pre>
+</details><details>
+<summary><kbd> Ethereum ETH </kbd> <kbd> Dai DAI </kbd> <kbd> Uniswap UNI </kbd> <kbd> Axie Infinity AXS </kbd> <kbd> Smooth Love Potion SLP </kbd> <kbd> Uniswap UNI </kbd> <kbd> USDC </kbd> </summary><p><strong>BEP20 Binance Smart Chain Network BSC</strong></p>
+<pre><code>0xb78c4cf63274bb22f83481986157d234105ac17e
+</code></pre>
+<p><strong>ERC20 Ethereum Network</strong></p>
+<pre><code>0xb78c4cf63274bb22f83481986157d234105ac17e
 </code></pre>
 </details>
 <details>
-<summary title="Send Ethereum and DAI"><kbd> Ethereum ETH </kbd> <kbd> Dai DAI </kbd> <kbd> Uniswap UNI </kbd> <kbd> Axie Infinity AXS </kbd> <kbd> Smooth Love Potion SLP </kbd> <kbd> Uniswap UNI </kbd> <kbd> USDC </kbd> </summary>
-<p>  <strong>BEP20 Binance Smart Chain Network BSC</strong></p>
-<pre>  <code>0xb78c4cf63274bb22f83481986157d234105ac17e
+<summary><kbd> Tether USDT </kbd></summary><p><strong>BEP20 Binance Smart Chain Network BSC</strong></p>
+<pre><code>0xb78c4cf63274bb22f83481986157d234105ac17e
 </code></pre>
-<p>  <strong>ERC20 Ethereum Network</strong></p>
-<pre>  <code>0xb78c4cf63274bb22f83481986157d234105ac17e
+<p><strong>ERC20 Ethereum Network</strong></p>
+<pre><code>0xb78c4cf63274bb22f83481986157d234105ac17e
 </code></pre>
-</details>
-<details>
-<summary title="Send Tether">  <kbd> Tether USDT </kbd></summary>
-<p>  <strong>BEP20 Binance Smart Chain Network BSC</strong></p>
-<pre>  <code>0xb78c4cf63274bb22f83481986157d234105ac17e
-</code></pre>
-<p>  <strong>ERC20 Ethereum Network</strong></p>
-<pre>  <code>0xb78c4cf63274bb22f83481986157d234105ac17e
-</code></pre>
-<p>  <strong>TRC20 Tron Network</strong></p>
-<pre>  <code>TWGft53WgWvH2mnqR8ZUXq1GD8M4gZ4Yfu
+<p><strong>TRC20 Tron Network</strong></p>
+<pre><code>TWGft53WgWvH2mnqR8ZUXq1GD8M4gZ4Yfu
 </code></pre>
 </details>
 <details>
-<summary title="Send Solana">  <kbd> Solana SOL </kbd></summary>
-<p>  <strong>BEP20 Binance Smart Chain Network BSC</strong></p>
-<pre>  <code>0xb78c4cf63274bb22f83481986157d234105ac17e
+<summary><kbd> Solana SOL </kbd></summary><p><strong>BEP20 Binance Smart Chain Network BSC</strong></p>
+<pre><code>0xb78c4cf63274bb22f83481986157d234105ac17e
 </code></pre>
-<p>  <strong>SOL Solana Network</strong></p>
-<pre>  <code>FKaPSd8kTUpH7Q76d77toy1jjPGpZSxR4xbhQHyCMSGq
-</code></pre>
-</details>
-<details>
-<summary title="Send Cardano">  <kbd> Cardano ADA </kbd></summary>
-<p>  <strong>BEP20 Binance Smart Chain Network BSC</strong></p>
-<pre>  <code>0xb78c4cf63274bb22f83481986157d234105ac17e
-</code></pre>
-<p>  <strong>ADA Cardano Network</strong></p>
-<pre>  <code>DdzFFzCqrht9Y1r4Yx7ouqG9yJNWeXFt69xavLdaeXdu4cQi2yXgNWagzh52o9k9YRh3ussHnBnDrg7v7W2hSXWXfBhbo2ooUKRFMieM
+<p><strong>SOL Solana Network</strong></p>
+<pre><code>FKaPSd8kTUpH7Q76d77toy1jjPGpZSxR4xbhQHyCMSGq
 </code></pre>
 </details>
 <details>
-<summary title="Send Sandbox"><kbd> Sandbox SAND </kbd> <kbd> Decentraland MANA </kbd></summary>
-<p>  <strong>ERC20 Ethereum Network</strong></p>
-<pre>  <code>0xb78c4cf63274bb22f83481986157d234105ac17e
+<summary><kbd> Cardano ADA </kbd></summary><p><strong>BEP20 Binance Smart Chain Network BSC</strong></p>
+<pre><code>0xb78c4cf63274bb22f83481986157d234105ac17e
+</code></pre>
+<p><strong>ADA Cardano Network</strong></p>
+<pre><code>DdzFFzCqrht9Y1r4Yx7ouqG9yJNWeXFt69xavLdaeXdu4cQi2yXgNWagzh52o9k9YRh3ussHnBnDrg7v7W2hSXWXfBhbo2ooUKRFMieM
 </code></pre>
 </details>
 <details>
-<summary title="Send Algorand">  <kbd> Algorand ALGO </kbd></summary>
-<p>  <strong>ALGO Algorand Network</strong></p>
-<pre>  <code>WM54DHVZQIQDVTHMPOH6FEZ4U2AU3OBPGAFTHSCYWMFE7ETKCUUOYAW24Q
+<summary><kbd> Sandbox SAND </kbd> <kbd> Decentraland MANA </kbd></summary><p><strong>ERC20 Ethereum Network</strong></p>
+<pre><code>0xb78c4cf63274bb22f83481986157d234105ac17e
 </code></pre>
 </details>
 <details>
-<summary title="Send Polkadot">  <kbd> Polkadot DOT </kbd></summary>
-<p>  <strong>DOT Network</strong></p>
-<pre>  <code>13GdxHQbQA1K6i7Ctf781nQkhQhoVhGgUnrjn9EvcJnYWCEd
-</code></pre>
-<p>  <strong>BEP20 Binance Smart Chain Network BSC</strong></p>
-<pre>  <code>0xb78c4cf63274bb22f83481986157d234105ac17e
+<summary><kbd> Algorand ALGO </kbd></summary><p><strong>ALGO Algorand Network</strong></p>
+<pre><code>WM54DHVZQIQDVTHMPOH6FEZ4U2AU3OBPGAFTHSCYWMFE7ETKCUUOYAW24Q
 </code></pre>
 </details>
 <details>
-<summary title="Send via Binance Pay"> Binance </summary>
-<p>  <a href="https://pay.binance.com/en/checkout/e92e536210fd4f62b426ea7ee65b49c3" title="Send via Binance Pay">https://pay.binance.com/en/checkout/e92e536210fd4f62b426ea7ee65b49c3</a></p>
+<summary><kbd> Polkadot DOT </kbd></summary><p><strong>DOT Network</strong></p>
+<pre><code>13GdxHQbQA1K6i7Ctf781nQkhQhoVhGgUnrjn9EvcJnYWCEd
+</code></pre>
+<p><strong>BEP20 Binance Smart Chain Network BSC</strong></p>
+<pre><code>0xb78c4cf63274bb22f83481986157d234105ac17e
+</code></pre>
 </details>
-<h1>Stars</h1>
-<p><img src="https://starchart.cc/juancarlospaco/cpython.svg" style="max-width: 100%;" alt="" />:star: <a href="https://github.com/juancarlospaco" title="2022-02-15">@juancarlospaco</a>
+<details>
+<summary> Binance </summary><p><a href="https://pay.binance.com/en/checkout/e92e536210fd4f62b426ea7ee65b49c3" title="Send via Binance Pay">https://pay.binance.com/en/checkout/e92e536210fd4f62b426ea7ee65b49c3</a></p>
+</details><h1 id="readme-stars">Stars</h1>
+<p><img src="https://starchart.cc/juancarlospaco/cpython.svg" alt="" loading="lazy" />
+:star: <a href="https://github.com/juancarlospaco" title="2022-02-15">@juancarlospaco</a>
 :star: <a href="https://github.com/aguspiza" title="2022-02-20">@aguspiza</a>
 :star: <a href="https://github.com/AndrielFR" title="2022-02-27">@AndrielFR</a>
 :star: <a href="https://github.com/S0Sbrigade8" title="2022-03-15">@S0Sbrigade8</a>
@@ -411,82 +510,46 @@ but other than that they are thin wrappers, with minimal dependency on StdLib).<
 :star: <a href="https://github.com/seruman" title="2024-07-17">@seruman</a>	
 :star: <a href="https://github.com/corv89" title="2024-10-26">@corv89</a>	
 :star: <a href="https://github.com/pkulev" title="2024-12-12">@pkulev</a>	
-:star: <a href="https://github.com/marioboi3112" title="2024-12-15">@marioboi3112</a></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+:star: <a href="https://github.com/marioboi3112" title="2024-12-15">@marioboi3112</a>	
+:star: <a href="https://github.com/planetis-m" title="2025-01-24">@planetis-m</a>	
+:star: <a href="https://github.com/shaneish" title="2025-02-18">@shaneish</a>	
+:star: <a href="https://github.com/trinhminhtriet" title="2025-03-27">@trinhminhtriet</a>	
+:star: <a href="https://github.com/jtonsing" title="2025-05-24">@jtonsing</a>	
+:star: <a href="https://github.com/kalaverin" title="2025-07-03">@kalaverin</a>	
+:star: <a href="https://github.com/svaite" title="2025-10-21">@svaite</a>	
+:star: <a href="https://github.com/hasansezertasan" title="2025-10-30">@hasansezertasan</a>	
+:star: <a href="https://github.com/moncefdhk999" title="2025-11-23">@moncefdhk999</a>	
+:star: <a href="https://github.com/jeansossmeier" title="2025-11-27">@jeansossmeier</a>	
+:star: <a href="https://github.com/seanstrom" title="2025-12-06">@seanstrom</a>	
+:star: <a href="https://github.com/Miqueas" title="2026-01-18">@Miqueas</a>	
+:star: <a href="https://github.com/fmalina" title="2026-02-07">@fmalina</a>	
+:star: <a href="https://github.com/Dregacorp" title="2026-02-12">@Dregacorp</a>	
+:star: <a href="https://github.com/kylesinlynn" title="2026-03-19">@kylesinlynn</a>	
+:star: <a href="https://github.com/nilslindemann" title="2026-05-05">@nilslindemann</a>	
+:star: <a href="https://github.com/vvsagar" title="2026-05-10">@vvsagar</a>	
+:star: <a href="https://github.com/a07087263-cmyk" title="2026-05-22">@a07087263-cmyk</a>	
+:star: <a href="https://github.com/dkapt" title="2026-06-04">@dkapt</a>	
+:star: <a href="https://github.com/prospero78" title="2026-06-16">@prospero78</a>	
+:star: <a href="https://github.com/slegrand45" title="2026-06-22">@slegrand45</a>	
+:star: <a href="https://github.com/toffeeframe" title="2026-07-14">@toffeeframe</a>	
+:star: <a href="https://github.com/alexcochran" title="2026-07-30">@alexcochran</a>	
+:star: <a href="https://github.com/Ignatz-CastroR" title="2026-09-07">@Ignatz-CastroR</a>	
+:star: <a href="https://github.com/emansije" title="2026-09-22">@emansije</a>	
+:star: <a href="https://github.com/mardon86" title="2026-12-16">@mardon86</a>	</p>
 
-                
-                    <p> <a href="https://github.com/juancarlospaco/cpython">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

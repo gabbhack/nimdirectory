@@ -1,223 +1,590 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>valido · Nim Package Directory</title>
+  <meta name="description" content="A library of string validators and sanitizers.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/valido.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="valido · Nim Package Directory">
+  <meta property="og:description" content="A library of string validators and sanitizers.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/valido.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/valido.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="valido · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="valido · Nim Package Directory">
+  <meta name="twitter:description" content="A library of string validators and sanitizers.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/valido.jpg">
+  <meta name="twitter:image:alt" content="valido · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">valido</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">validation</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">strings</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">validator</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">input</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">sanitizer</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">A library of string validators and sanitizers.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install valido" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:valido"
+           data-pagefind-sort="catalog:2867" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">valido</h1>
+      <span class="version">0.2.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>A library of string validators and sanitizers.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=validation">validation</a>
+      
+        <a class="tag" href="/?tag=strings">strings</a>
+      
+        <a class="tag" href="/?tag=validator">validator</a>
+      
+        <a class="tag" href="/?tag=input">input</a>
+      
+        <a class="tag" href="/?tag=sanitizer">sanitizer</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><p align="center">
-  <img src="https://github.com/openpeeps/valido/blob/main/.github/logo.png" style="max-width: 100%;" width="64px" /><br />
-  A library of string validators and sanitizers.<br />👑 Written in Nim language
-</p>
-<p align="center">
-  <code>nimble install valido</code>
-</p>
-<p align="center">
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use valido">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install valido">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/openpeeps/valido">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>George Lemon</dd>
+          <dt>Owner</dt> <dd>openpeeps</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-12-11</dd>
+          <dt>Stars</dt> <dd>16</dd>
+          
+          <dt>Forks</dt> <dd>0</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/openpeeps/valido/blob/HEAD/valido.nimble">valido.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (6)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
+            
+              <li><a href="/pkg/bigints.html">bigints &gt;= 0.1.0</a></li>
+            
+              <li><a href="/pkg/blackpaper.html">blackpaper &gt;= 0.1.0</a></li>
+            
+              <li><a href="/pkg/openparser.html">openparser &gt;= 0.2.0</a></li>
+            
+              <li><a href="/pkg/punycode.html">punycode &gt;= 0.1.0</a></li>
+            
+              <li><a href="/pkg/unicodedb.html">unicodedb &gt;= 0.14.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (3)</summary>
+          <ul><li><a href="/pkg/kapsis.html">kapsis</a></li><li><a href="/pkg/bag.html">bag</a></li><li><a href="/pkg/supra.html">supra</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/openpeeps/valido/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/openpeeps/valido/stargazers">16</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/openpeeps/valido/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/openpeeps/valido/issues">1</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/openpeeps/valido/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2023-01-30. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 2</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 20 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 2. Values below.">
+        
+          <rect x="1" y="50" width="8" height="50"><title>2023: 1</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2024: 2</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2023</span><span>2024</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2023</dt><dd>1</dd><dt>2024</dt><dd>2</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <p align="center">
+  <img src="https://github.com/openpeeps/valido/blob/main/.github/logo.png" width="64px" loading="lazy" /><br />
+  A library of string validators.<br />👑 Written in Nim language
+</p><p align="center">
+  <code>nimble install valido</code> / <code>clue install valido</code>
+</p><p align="center">
   <a href="https://openpeeps.github.io/valido/">API reference</a><br />
-  <img src="https://github.com/openpeeps/valido/workflows/test/badge.svg" style="max-width: 100%;" alt="Github Actions" /> <img src="https://github.com/openpeeps/valido/workflows/docs/badge.svg" style="max-width: 100%;" alt="Github Actions" />
-</p>
-<h2>😍 Key Features</h2>
+  <img src="https://github.com/openpeeps/valido/workflows/test/badge.svg" alt="Github Actions" loading="lazy" /> <img src="https://github.com/openpeeps/valido/workflows/docs/badge.svg" alt="Github Actions" loading="lazy" />
+</p><h2 id="readme--key-features">😍 Key Features</h2>
 <ul>
-<li>[x] Framework agnostic</li>
-<li>[ ] Zero RegExp</li>
-<li>[x] is <code>Base32</code>, <code>Base58</code>, <code>Base64</code></li>
-<li>[x] is <code>Email</code></li>
-<li>[x] is <code>IP4</code>, <code>IP6</code></li>
-<li>[ ] is <code>IBAN</code></li>
-<li>[x] is <code>CARD</code> (BIN/IIN support for <code>Visa</code>, <code>MasterCard</code>, <code>Maestro</code>, <code>Discovery</code>, etc.)</li>
-<li>[x] is Strong <code>Password</code></li>
-<li>[x] is <code>Port</code></li>
-<li>[x] is <code>URI</code></li>
-<li>[x] is <code>UUID</code></li>
-<li>[x] is <code>JSON</code></li>
-<li>[x] is <code>Lowercase</code>, <code>Uppercase</code>, <code>Alpha</code>, <code>Alphanumerical</code>, <code>Digits</code></li>
-<li>[x] is <code>Boolean</code>, <code>Int</code>, <code>Float</code>, <code>Hex</code>, <code>Regex</code></li>
-<li>[ ] is Country</li>
-<li>[x] Open Source | <code>MIT</code> License</li>
-<li>[x] Written in Nim language</li>
+<li><input checked disabled="disabled" type="checkbox" /> Framework agnostic</li>
+<li><input checked disabled="disabled" type="checkbox" /> Mostly zero RegExp (format validators delegate to <a href="https://github.com/openpeeps/openparser">openparser</a>)</li>
+<li><input checked disabled="disabled" type="checkbox" /> is <code>Base32</code>, <code>Base58</code>, <code>Base64</code> (standard and URL-safe)</li>
+<li><input checked disabled="disabled" type="checkbox" /> is <code>MD5</code></li>
+<li><input checked disabled="disabled" type="checkbox" /> is <code>Email</code></li>
+<li><input checked disabled="disabled" type="checkbox" /> is <code>Domain</code> and <code>SubDomain</code>, with full IDN support (<a href="https://unicode.org/reports/tr46">UTS #46</a>, Punycode, NFC)</li>
+<li><input checked disabled="disabled" type="checkbox" /> is <code>IP4</code>, <code>IP6</code> (plus reachability checks)</li>
+<li><input checked disabled="disabled" type="checkbox" /> is <code>IBAN</code></li>
+<li><input checked disabled="disabled" type="checkbox" /> is <code>EAN8</code>, <code>EAN13</code> (with type detection via <code>isEAN</code>)</li>
+<li><input checked disabled="disabled" type="checkbox" /> is <code>CARD</code> (BIN/IIN support for <code>Visa</code>, <code>MasterCard</code>, <code>Maestro</code>, <code>Discovery</code>, <code>JCB</code>, <code>DinersClub</code>, <code>Mir</code>, <code>ChinaUnionPay</code>, <code>AmericanExpress</code>)</li>
+<li><input checked disabled="disabled" type="checkbox" /> is Strong <code>Password</code></li>
+<li><input checked disabled="disabled" type="checkbox" /> is <code>Port</code></li>
+<li><input checked disabled="disabled" type="checkbox" /> is <code>URI</code>, <code>URL</code> with 23+ per-scheme format validators</li>
+<li><input checked disabled="disabled" type="checkbox" /> is <code>UUID</code> (versions 1 through 8, dashed or dashless, nil UUID)</li>
+<li><input checked disabled="disabled" type="checkbox" /> is <code>JSON</code>, <code>YAML</code>, <code>TOML</code></li>
+<li><input checked disabled="disabled" type="checkbox" /> is <code>Regex</code> pattern and match</li>
+<li><input checked disabled="disabled" type="checkbox" /> is <code>Date</code>, <code>PastDate</code>, <code>FutureDate</code>, <code>Today</code> with custom formats</li>
+<li><input checked disabled="disabled" type="checkbox" /> is <code>Lowercase</code>, <code>Uppercase</code>, <code>Alpha</code>, <code>Alphanumerical</code>, <code>Digits</code>, <code>Boolean</code>, <code>Int</code>, <code>Float</code>, <code>HexStr</code></li>
+<li><input checked disabled="disabled" type="checkbox" /> is <code>Slug</code>, <code>Username</code>, <code>KebabCase</code>, <code>SnakeCase</code>, <code>CamelCase</code>, <code>PascalCase</code></li>
+<li><input checked disabled="disabled" type="checkbox" /> is <code>Numeric</code>, <code>Binary</code>, <code>Octal</code>, <code>Scientific</code>, <code>Ascii</code>, <code>Blank</code>, <code>ExactLength</code></li>
+<li><input checked disabled="disabled" type="checkbox" /> is <code>Base16</code>, <code>SHA1</code>, <code>SHA256</code>, <code>SHA512</code>, <code>JWT</code>, <code>Token</code></li>
+<li><input checked disabled="disabled" type="checkbox" /> is <code>MAC</code>, <code>Hostname</code>, <code>PhoneE164</code>, <code>SemVer</code></li>
+<li><input checked disabled="disabled" type="checkbox" /> is <code>Length</code>: <code>isEmpty</code>, <code>isNotEmpty</code>, <code>isMin</code>, <code>isMax</code>, <code>isBetween</code></li>
+<li><input checked disabled="disabled" type="checkbox" /> is <code>Color</code>: <code>Hex</code>, <code>Rgb</code>, <code>Rgba</code>, <code>Hsl</code>, <code>Hsla</code>, <code>Hsv</code>, <code>Hwb</code>, <code>Cmyk</code>, <code>Lab</code>, <code>Lch</code>, <code>Oklab</code>, <code>Oklch</code>, <code>NamedColor</code>, <code>Transparent</code> (CSS Color 4)</li>
+<li><input checked disabled="disabled" type="checkbox" /> is <code>Country</code> and <code>Swift</code> (needs <code>-d:validoExtras</code>)</li>
+<li><input checked disabled="disabled" type="checkbox" /> Open Source | <code>MIT</code> License</li>
+<li><input checked disabled="disabled" type="checkbox" /> Written in Nim language</li>
 </ul>
-<h2>Examples</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">valido</span><span class="op">/</span>[<span class="ide">email</span>, <span class="ide">ip</span>, <span class="ide">password</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">assert</span> <span class="ide">isEmail</span>(<span class="str">&quot;office@example.com&quot;</span>) <span class="op">==</span> <span class="ide">true</span></div></div><div class="line"><div class="line-content"><span class="ide">assert</span> <span class="ide">isIP4</span>(<span class="str">&quot;127.0.0.1&quot;</span>, <span class="ide">allowLoopback</span> <span class="op">=</span> <span class="ide">false</span>) <span class="op">==</span> <span class="ide">false</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">assert</span> <span class="ide">isStrongPassword</span>(<span class="str">&quot;123adminAdmin&quot;</span>) <span class="op">==</span> <span class="ide">false</span></div></div>  </code></pre>
-<h2>Extra features</h2>
-<p><code>todo</code> Enable extra features by passing <code>-d:validoCountries</code>. This includes information
-about all <code>countries</code>, <code>currency</code>, <code>languages</code>, <code>phone</code> codes/prefixes/length, <code>postal</code> information and <code>states</code>.</p>
-<h2>IBAN with SWIFT information</h2>
-<p><code>todo</code> Enable IBAN validation by passing <code>-d:validoSwiftCodes</code></p>
-<h3>❤ Contributions &amp; Support</h3>
+<h2 id="readme-examples">Examples</h2>
+<h3 id="readme-quick-start">Quick start</h3>
+<pre><code><span class="hljs-keyword">import</span> valido
+
+assert isEmail(<span class="hljs-string">"office@example.com"</span>)
+assert <span class="hljs-keyword">not</span> isIP4(<span class="hljs-string">"127.0.0.1"</span>)          <span class="hljs-comment"># loopback is opt-in</span>
+assert isIP4(<span class="hljs-string">"127.0.0.1"</span>, allowLoopback = <span class="hljs-literal">true</span>)
+assert <span class="hljs-keyword">not</span> isStrongPassword(<span class="hljs-string">"123adminAdmin"</span>)</code></pre>
+<p>Most validators return a plain <code>bool</code>. <code>isUUID</code> additionally accepts a version
+selector, <code>isUri</code> accepts a scheme selector, and <code>isEAN</code> returns a
+<code>(status, type)</code> tuple.</p>
+<h3 id="readme-text-and-strings">Text and strings</h3>
+<pre><code><span class="hljs-keyword">import</span> valido
+
+assert isLowercase(<span class="hljs-string">"lorem"</span>)
+assert isLowercase(<span class="hljs-string">"lorem ipsum"</span>, withWhitespaces = <span class="hljs-literal">true</span>)
+assert isLowercase(<span class="hljs-string">"lorem ipsum 2023"</span>, <span class="hljs-literal">true</span>, <span class="hljs-literal">true</span>)
+assert isUppercase(<span class="hljs-string">"LOREM IPSUM"</span>, withWhitespaces = <span class="hljs-literal">true</span>)
+
+assert isAlpha(<span class="hljs-string">"abcdefgh"</span>)
+assert isAlpha(<span class="hljs-string">"no more lorem"</span>, withWhitespaces = <span class="hljs-literal">true</span>)
+assert isAlphaNumeric(<span class="hljs-string">"mystuff2"</span>)
+assert isAlphaNumeric(<span class="hljs-string">"one 2 3"</span>, withWhitespaces = <span class="hljs-literal">true</span>)
+
+assert isDigits(<span class="hljs-string">"1234554321"</span>)
+assert isDigits(<span class="hljs-string">"1234-554-321"</span>, '-')    <span class="hljs-comment"># allow a separator</span>
+
+assert isBoolean(<span class="hljs-string">"true"</span>)
+assert isFloat(<span class="hljs-string">"20.99"</span>)
+assert isInt(<span class="hljs-string">"42"</span>)
+assert isHexStr(<span class="hljs-string">"48656c6c6f20576f726c64"</span>)
+
+assert isEmpty(<span class="hljs-string">""</span>)
+assert isNotEmpty(<span class="hljs-string">"x"</span>)
+assert isMin(<span class="hljs-string">"hello"</span>, <span class="hljs-number">3</span>)
+assert isMax(<span class="hljs-string">"hello"</span>, <span class="hljs-number">10</span>)
+assert isBetween(<span class="hljs-string">"hello"</span>, (<span class="hljs-number">2</span>, <span class="hljs-number">8</span>))
+assert isExactLength(<span class="hljs-string">"hello"</span>, <span class="hljs-number">5</span>)
+
+assert isSlug(<span class="hljs-string">"hello-world-123"</span>)
+assert isUsername(<span class="hljs-string">"john_doe.99"</span>)
+assert isKebabCase(<span class="hljs-string">"hello-world"</span>)
+assert isSnakeCase(<span class="hljs-string">"hello_world"</span>)
+assert isCamelCase(<span class="hljs-string">"helloWorld"</span>)
+assert isPascalCase(<span class="hljs-string">"HelloWorld"</span>)
+
+assert isNumeric(<span class="hljs-string">"-42.5"</span>)
+assert isBinary(<span class="hljs-string">"0b1010"</span>)
+assert isOctal(<span class="hljs-string">"0o755"</span>)
+assert isScientific(<span class="hljs-string">"1.5E-3"</span>)
+
+assert isAscii(<span class="hljs-string">"hello"</span>)
+assert isBlank(<span class="hljs-string">"   "</span>)
+assert isWhitespace(<span class="hljs-string">"   "</span>)
+assert <span class="hljs-keyword">not</span> isWhitespace(<span class="hljs-string">""</span>)
+
+assert isBase16(<span class="hljs-string">"ff00AB"</span>)
+assert isSHA1(<span class="hljs-string">"da39a3ee5e6b4b0d3255bfef95601890afd80709"</span>)
+assert isSHA256(<span class="hljs-string">"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"</span>)
+assert isJWT(<span class="hljs-string">"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxMjM0In0.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"</span>)
+assert isToken(<span class="hljs-string">"aB3_-xYz12345678"</span>)
+
+assert isMAC(<span class="hljs-string">"AA:BB:CC:DD:EE:FF"</span>)
+assert isHostname(<span class="hljs-string">"my-host-1.example.com"</span>)
+assert isPhoneE164(<span class="hljs-string">"+1 (201) 555-0123"</span>)
+assert isSemVer(<span class="hljs-string">"2.1.0-rc.1"</span>)</code></pre>
+<h3 id="readme-encodings">Encodings</h3>
+<pre><code><span class="hljs-keyword">import</span> valido
+
+assert isBase32(<span class="hljs-string">"JBSWY3DPEBLW64TMMQQQ===="</span>)
+assert isBase58(<span class="hljs-string">"2NEpo7TZRRrLZSi2U"</span>)
+assert isBase64(<span class="hljs-string">"SGVsbG8gV29ybGQhIE5pbSBpcyBBd2Vzb21lIQ=="</span>)
+assert isBase64(<span class="hljs-string">"a-b_c"</span>, urlSafe = <span class="hljs-literal">true</span>)
+assert isMD5(<span class="hljs-string">"900150983cd24fb0d6963f7d28e17f72"</span>)</code></pre>
+<h3 id="readme-network-email-and-hosts">Network, email and hosts</h3>
+<pre><code><span class="hljs-keyword">import</span> valido
+
+assert isEmail(<span class="hljs-string">"john-john@domain.dev"</span>)
+assert isEmail(<span class="hljs-string">"hey+2@example.com"</span>)
+assert isEmail(<span class="hljs-string">"x!y@example.com"</span>, allowSpecialChars = <span class="hljs-literal">true</span>)
+assert isEmail(<span class="hljs-string">"test@xn--mnchen-3ya.de"</span>)             <span class="hljs-comment"># Punycode is fine</span>
+assert isEmail(<span class="hljs-string">"test@münchen.de"</span>, allowIdn = <span class="hljs-literal">true</span>)   <span class="hljs-comment"># SMTPUTF8</span>
+assert isDomain(<span class="hljs-string">"example.com"</span>)
+
+assert isIP4(<span class="hljs-string">"8.8.8.8"</span>)
+assert isIP6(<span class="hljs-string">"2a00:1450:400d:80c::200e"</span>)
+assert <span class="hljs-keyword">not</span> isIP4Reachable(<span class="hljs-string">"0.0.0.0"</span>, timeout = <span class="hljs-number">1000</span>)  <span class="hljs-comment"># performs a socket connect</span>
+
+assert isPort(<span class="hljs-number">8080</span>)
+assert isPort(<span class="hljs-string">"3000"</span>)
+assert isPort(<span class="hljs-number">80</span>, strict = <span class="hljs-literal">false</span>)      <span class="hljs-comment"># 0..65535</span>
+assert isPort(<span class="hljs-number">8443</span>, strict = <span class="hljs-literal">true</span>)     <span class="hljs-comment"># 1024..65535</span></code></pre>
+<h3 id="readme-domains-and-idn">Domains and IDN</h3>
+<p><code>isDomain</code> validates a domain name with its Top-Level Domain, <code>isSubDomain</code> a
+name that has a parent domain. Both run the input through
+<a href="https://unicode.org/reports/tr46">UTS #46</a> (Unicode IDNA Compatibility
+Processing) with the tables of the current Unicode release, so internationalized
+names are accepted in Unicode and in Punycode form, complete with NFC
+normalization, Punycode round trips, right-to-left rules and the contextual
+joiner rules.</p>
+<pre><code><span class="hljs-keyword">import</span> valido
+
+<span class="hljs-comment"># two labels, a name and a known TLD</span>
+assert isDomain(<span class="hljs-string">"example.com"</span>)
+assert isDomain(<span class="hljs-string">"münchen.de"</span>)
+assert isDomain(<span class="hljs-string">"xn--mnchen-3ya.de"</span>)     <span class="hljs-comment"># the same name in Punycode</span>
+assert isDomain(<span class="hljs-string">"XN--MNCHEN-3YA.DE"</span>)     <span class="hljs-comment"># DNS is case insensitive</span>
+assert isDomain(<span class="hljs-string">"ｅｘａｍｐｌｅ.com"</span>)     <span class="hljs-comment"># fullwidth forms are mapped</span>
+assert isDomain(<span class="hljs-string">"日本語.jp"</span>)
+
+assert <span class="hljs-keyword">not</span> isDomain(<span class="hljs-string">"sub.example.com"</span>)   <span class="hljs-comment"># three labels, see isSubDomain</span>
+assert <span class="hljs-keyword">not</span> isDomain(<span class="hljs-string">"exam ple.com"</span>)
+assert <span class="hljs-keyword">not</span> isDomain(<span class="hljs-string">"example.invalid"</span>)   <span class="hljs-comment"># unknown TLD</span>
+assert <span class="hljs-keyword">not</span> isDomain(<span class="hljs-string">"-example.com"</span>)
+assert <span class="hljs-keyword">not</span> isDomain(<span class="hljs-string">"xn--ls8h.com"</span>)      <span class="hljs-comment"># an emoji label, IDNA2008 forbids it</span>
+
+<span class="hljs-comment"># three labels or more, with a parent domain</span>
+assert isSubDomain(<span class="hljs-string">"sub.example.com"</span>)
+assert isSubDomain(<span class="hljs-string">"a.b.c.example.com"</span>)
+assert isSubDomain(<span class="hljs-string">"www.münchen.de"</span>)
+assert isSubDomain(<span class="hljs-string">"example.co.uk"</span>)      <span class="hljs-comment"># country code suffixes</span>
+assert <span class="hljs-keyword">not</span> isSubDomain(<span class="hljs-string">"example.com"</span>)
+
+<span class="hljs-comment"># flags</span>
+assert isDomain(<span class="hljs-string">"example.invalid"</span>, checkTld = <span class="hljs-literal">false</span>)      <span class="hljs-comment"># any TLD</span>
+assert isDomain(<span class="hljs-string">"example.com."</span>, allowTrailingDot = <span class="hljs-literal">true</span>)   <span class="hljs-comment"># fully qualified</span>
+assert isDomain(<span class="hljs-string">"*.example.com"</span>, allowWildcard = <span class="hljs-literal">true</span>)    <span class="hljs-comment"># wildcard</span>
+assert isSubDomain(<span class="hljs-string">"_dmarc.example.com"</span>, allowUnderscore = <span class="hljs-literal">true</span>)
+assert isDomain(<span class="hljs-string">"xn--ls8h.com"</span>, strict = <span class="hljs-literal">false</span>)  <span class="hljs-comment"># plain UTS #46, emoji allowed</span>
+assert toAscii(<span class="hljs-string">"faß.de"</span>) == <span class="hljs-string">"xn--fa-hia.de"</span>      <span class="hljs-comment"># nontransitional</span>
+assert toAscii(<span class="hljs-string">"faß.de"</span>, transitional = <span class="hljs-literal">true</span>) == <span class="hljs-string">"fass.de"</span></code></pre>
+<p>The UTS #46 operations are available on their own:</p>
+<pre><code><span class="hljs-keyword">import</span> valido
+
+assert toAscii(<span class="hljs-string">"münchen.de"</span>) == <span class="hljs-string">"xn--mnchen-3ya.de"</span>
+assert toUnicode(<span class="hljs-string">"xn--mnchen-3ya.de"</span>) == <span class="hljs-string">"münchen.de"</span>
+assert toNfc(<span class="hljs-string">"a\u0308"</span>) == <span class="hljs-string">"ä"</span>
+assert punycodeEncode(<span class="hljs-string">"münchen"</span>) == <span class="hljs-string">"xn--mnchen-3ya"</span>
+assert punycodeDecode(<span class="hljs-string">"xn--mnchen-3ya"</span>) == <span class="hljs-string">"münchen"</span>
+assert isAce(<span class="hljs-string">"xn--mnchen-3ya"</span>)
+assert isIdn(<span class="hljs-string">"münchen.de"</span>)
+assert isNfc(<span class="hljs-string">"ä"</span>)
+
+<span class="hljs-comment"># `toAscii` returns "" when a name cannot be processed, `tryToAscii` says why</span>
+<span class="hljs-keyword">let</span> (ascii, ok) = tryToAscii(<span class="hljs-string">"exam ple.de"</span>)
+assert <span class="hljs-keyword">not</span> ok
+assert ascii == <span class="hljs-string">""</span></code></pre>
+<h3 id="readme-uris-and-urls">URIs and URLs</h3>
+<p><code>isUri</code> and <code>isUrl</code> dispatch to a per-scheme validator that checks the full
+string format, not just the scheme name.</p>
+<pre><code><span class="hljs-keyword">import</span> valido
+
+assert isUri(<span class="hljs-string">"https://example.com/path?q=1#frag"</span>)
+assert isUri(<span class="hljs-string">"bitcoin:1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa"</span>, <span class="hljs-type">SchemeURI</span>.<span class="hljs-type">Bitcoin</span>)
+assert isUri(<span class="hljs-string">"ftp://user@example.com/file.txt"</span>, <span class="hljs-type">SchemeURI</span>.<span class="hljs-type">Ftp</span>)
+
+assert isWebUrl(<span class="hljs-string">"https://user:pass@example.com:8080/path"</span>)
+assert isUrl(<span class="hljs-string">"http://example.com"</span>)            <span class="hljs-comment"># alias of isWebUrl</span>
+assert getScheme(<span class="hljs-string">"https://example.com"</span>) == <span class="hljs-type">SchemeURI</span>.<span class="hljs-type">Https</span>
+
+assert isFtpUri(<span class="hljs-string">"ftp://user:pass@example.com:21/files"</span>)
+assert isSftpUri(<span class="hljs-string">"sftp://deploy@example.com/var/www/index.html"</span>)
+assert isSshUri(<span class="hljs-string">"ssh://deploy@192.168.1.1:22/var/www"</span>)
+assert isGitUri(<span class="hljs-string">"git://github.com/user/repo.git"</span>)
+assert isGitUri(<span class="hljs-string">"https://github.com/user/repo.git"</span>)
+assert isMailto(<span class="hljs-string">"mailto:hello@example.com"</span>)
+assert isFileUri(<span class="hljs-string">"file:///home/user/docs/file.txt"</span>)
+
+assert isAndroidUri(<span class="hljs-string">"android://com.example.app"</span>)
+assert isBitcoinUri(<span class="hljs-string">"bitcoin:1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa?amount=0.1&amp;label=test"</span>)
+assert isBitcoinCashUri(<span class="hljs-string">"bitcoincash:qpm2qsznhks23z7629mms6s4cwef74vcwvy22gdx6a"</span>)
+assert isChromeUri(<span class="hljs-string">"chrome://browser/content/browser.xul"</span>)
+assert isChromeExtensionUri(<span class="hljs-string">"chrome-extension://abcdefghijklmnopqrstuvwxyzabcdef/index.html"</span>)
+assert isFaceTimeUri(<span class="hljs-string">"facetime://+19995551234"</span>)
+assert isFeedUri(<span class="hljs-string">"feed://example.com/feed.xml"</span>)
+assert isIrcUri(<span class="hljs-string">"irc://irc.example.com:6697/#channel"</span>)
+assert isIrc6Uri(<span class="hljs-string">"irc6://irc.example.com/#channel"</span>)
+assert isIrcsUri(<span class="hljs-string">"ircs://irc.example.com/#channel"</span>)
+assert isLdapsUri(<span class="hljs-string">"ldaps://ldap.example.com:636/dc=example,dc=com"</span>)
+assert isMongoDbUri(<span class="hljs-string">"mongodb://user:pass@host1:27017,host2:27017/mydb?replicaSet=rs0"</span>)
+assert isMarketUri(<span class="hljs-string">"market://details?id=com.example.app"</span>)
+assert isMessageUri(<span class="hljs-string">"message:&lt;1234@example.com&gt;"</span>)</code></pre>
+<h3 id="readme-data-formats">Data formats</h3>
+<pre><code><span class="hljs-keyword">import</span> valido
+
+assert isJSON(<span class="hljs-string">"""{"name":"Albush","age":40}"""</span>)
+assert isYaml(<span class="hljs-string">"host: localhost\nport: 8080"</span>)
+assert isYaml(<span class="hljs-string">"- a\n- b\n- c"</span>)
+assert isYamlStream(<span class="hljs-string">"a: 1\n---\nb: 2"</span>)
+assert isToml(<span class="hljs-string">"[server]\nhost = \"localhost\"\nport = 8080"</span>)</code></pre>
+<p><code>isYaml</code> and <code>isToml</code> delegate to openparser, so strictness follows those
+parsers. A YAML plain scalar such as <code>"hello"</code> is valid YAML.</p>
+<h3 id="readme-regular-expressions">Regular expressions</h3>
+<pre><code><span class="hljs-keyword">import</span> valido
+
+assert isRegex(<span class="hljs-string">"""(\w+)=(\w+)"""</span>)
+assert <span class="hljs-keyword">not</span> isRegex(<span class="hljs-string">"*"</span>)
+assert isRegexMatch(<span class="hljs-string">"""(\w+)=(\w+)"""</span>, <span class="hljs-string">"foo=bar"</span>)   <span class="hljs-comment"># full input match</span>
+assert <span class="hljs-keyword">not</span> isRegexMatch(<span class="hljs-string">"""(\w+)=(\w+)"""</span>, <span class="hljs-string">"hello world"</span>)</code></pre>
+<h3 id="readme-uuids">UUIDs</h3>
+<pre><code><span class="hljs-keyword">import</span> valido
+
+assert isUUID(<span class="hljs-string">"550e8400-e29b-41d4-a716-446655440000"</span>)
+assert isUUID(<span class="hljs-string">"550e8400-e29b-41d4-a716-446655440000"</span>, <span class="hljs-type">V4</span>)
+assert isUUID(<span class="hljs-string">"550e8400e29b41d4a716446655440000"</span>)            <span class="hljs-comment"># dashless</span>
+assert <span class="hljs-keyword">not</span> isUUID(<span class="hljs-string">"550e8400e29b41d4a716446655440000"</span>, strictDashes = <span class="hljs-literal">true</span>)
+assert isNilUUID(<span class="hljs-string">"00000000-0000-0000-0000-000000000000"</span>)</code></pre>
+<h3 id="readme-colors">Colors</h3>
+<p>CSS Color 4 is supported through openparser. <code>isColor</code> accepts any supported
+notation, while the granular helpers only accept their own syntax.</p>
+<pre><code><span class="hljs-keyword">import</span> valido
+
+assert isColor(<span class="hljs-string">"red"</span>)
+assert isColor(<span class="hljs-string">"rebeccapurple"</span>)
+assert isColor(<span class="hljs-string">"#ff0000"</span>)
+assert isColor(<span class="hljs-string">"rgb(255 0 0 / 0.5)"</span>)
+assert isColor(<span class="hljs-string">"hsl(0 100% 50%)"</span>)
+assert isColor(<span class="hljs-string">"oklch(0.7 0.15 180)"</span>)
+assert isColor(<span class="hljs-string">"transparent"</span>)
+
+assert isHex(<span class="hljs-string">"#ff0000"</span>)
+assert isHex(<span class="hljs-string">"f00"</span>)            <span class="hljs-comment"># 3, 4, 6 or 8 digits, `#` optional</span>
+assert isHexColor(<span class="hljs-string">"#ff000080"</span>)
+
+assert isRgb(<span class="hljs-string">"rgb(255, 0, 0)"</span>)
+assert isRgba(<span class="hljs-string">"rgba(255, 0, 0, 0.5)"</span>)
+assert isRgba(<span class="hljs-string">"rgb(255 0 0 / 0.5)"</span>)
+assert isHsl(<span class="hljs-string">"hsl(0, 100%, 50%)"</span>)
+assert isHsla(<span class="hljs-string">"hsla(0, 100%, 50%, 0.5)"</span>)
+assert isHsv(<span class="hljs-string">"hsv(120, 100%, 100%)"</span>)
+assert isHwb(<span class="hljs-string">"hwb(120 20% 20%)"</span>)
+assert isCmyk(<span class="hljs-string">"cmyk(0%, 100%, 100%, 0%)"</span>)
+assert isLab(<span class="hljs-string">"lab(53.2 80.1 67.2)"</span>)
+assert isLch(<span class="hljs-string">"lch(54.3 106.8 40.9)"</span>)
+assert isOklab(<span class="hljs-string">"oklab(0.628 0.225 0.126)"</span>)
+assert isOklch(<span class="hljs-string">"oklch(0.7 0.15 180)"</span>)
+assert isNamedColor(<span class="hljs-string">"RebeccaPurple"</span>)   <span class="hljs-comment"># case-insensitive</span>
+assert isTransparent(<span class="hljs-string">"transparent"</span>)</code></pre>
+<h3 id="readme-dates">Dates</h3>
+<pre><code><span class="hljs-keyword">import</span> valido
+
+assert isDate(<span class="hljs-string">"2023-01-05"</span>)
+assert isDate(<span class="hljs-string">"2023-01-05 2:30pm"</span>, <span class="hljs-string">"yyyy-MM-dd h:mtt"</span>)
+assert isPastDate(<span class="hljs-string">"2022-01-03"</span>)
+assert isFutureDate(<span class="hljs-string">"2030-03-03"</span>)
+assert isToday(<span class="hljs-string">"2026-09-24"</span>)</code></pre>
+<h3 id="readme-finance-and-commerce">Finance and commerce</h3>
+<pre><code><span class="hljs-keyword">import</span> valido
+
+assert isIBAN(<span class="hljs-string">"BE71096123456769"</span>)
+
+assert isEAN8(<span class="hljs-string">"40123455"</span>)
+assert isEAN13(<span class="hljs-string">"1234567690124"</span>)
+assert isEAN(<span class="hljs-string">"1234567690124"</span>) == (<span class="hljs-literal">true</span>, <span class="hljs-type">EAN13</span>)   <span class="hljs-comment"># returns status and type</span>
+
+assert isCard(<span class="hljs-string">"4111111111111111"</span>)   <span class="hljs-comment"># Luhn check</span>
+assert isVisa(<span class="hljs-string">"4111111111111111"</span>)
+assert isMasterCard(<span class="hljs-string">"2222400050000009"</span>)
+assert isMaestro(<span class="hljs-string">"6759649826438453"</span>)
+assert isAmericanExpress(<span class="hljs-string">"371449635398431"</span>)
+assert isAMEX(<span class="hljs-string">"340000000000009"</span>)
+assert isDiscover(<span class="hljs-string">"6011111111111117"</span>)
+assert isJCB(<span class="hljs-string">"3530111333300000"</span>)
+assert isDinersClub(<span class="hljs-string">"30569309025904"</span>)
+assert isMir(<span class="hljs-string">"2200000000000004"</span>)
+assert isChinaUnionPay(<span class="hljs-string">"6221260000000000"</span>)</code></pre>
+<h3 id="readme-security">Security</h3>
+<pre><code><span class="hljs-keyword">import</span> valido
+
+assert isStrongPassword(<span class="hljs-string">"x6y2C8D@#$(t5Lgg"</span>)
+assert <span class="hljs-keyword">not</span> isStrongPassword(<span class="hljs-string">"123adminAdmin"</span>)
+assert isStrongPassword(<span class="hljs-string">"correct-horse-Battery-9!"</span>, defaultEntropy = <span class="hljs-number">4</span>.<span class="hljs-number">0</span>)</code></pre>
+<h2 id="readme-extra-features">Extra features</h2>
+<p>The country and SWIFT reference data is opt-in, because it embeds a few
+megabytes of data into your binary. Enable it at compile time:</p>
+<pre><code>nimble c <span class="hljs-attr">-d</span>:validoExtras</code></pre>
+<p>Without the flag none of the names below exist, so a default build stays
+small. With it enabled you get full country reference data (names, ISO and
+IOC codes, capitals, TLDs, languages, currencies, phone codes, mobile
+prefixes, postal formats and subdivisions) and validation for over 110,000
+SWIFT/BIC codes.</p>
+<p>The data is embedded at compile time, so nothing is read from disk at
+runtime. It is parsed on first use, not at program start, so a program that
+never calls these functions pays nothing. The first call takes roughly half
+a second in a release build and is noticeably slower in a debug build.</p>
+<p>A program that actually uses these validators grows by about 12MB, the size
+of the embedded data. A program that enables the flag but never calls into
+it is unaffected, because the data is dropped at link time.</p>
+<pre><code><span class="hljs-keyword">import</span> valido
+
+<span class="hljs-comment"># Country codes: alpha-2, alpha-3, ISO numeric and IOC</span>
+assert isCountry(<span class="hljs-string">"US"</span>)
+assert isCountry(<span class="hljs-string">"usa"</span>)
+assert isCountry(<span class="hljs-string">"840"</span>)
+assert <span class="hljs-keyword">not</span> isCountry(<span class="hljs-string">"XX"</span>)
+
+<span class="hljs-comment"># Names, capitals, TLDs, currencies and languages</span>
+assert isCountryName(<span class="hljs-string">"Canada"</span>)
+assert isCapital(<span class="hljs-string">"Washington"</span>)
+assert isCountryTld(<span class="hljs-string">".us"</span>)
+assert isCurrencyCode(<span class="hljs-string">"USD"</span>)
+assert isLanguageCode(<span class="hljs-string">"eng"</span>)
+assert isPhoneCode(<span class="hljs-string">"1"</span>)
+
+<span class="hljs-comment"># Full record access</span>
+<span class="hljs-keyword">let</span> us = getCountry(<span class="hljs-string">"US"</span>)
+assert us.info.alpha3 == <span class="hljs-string">"USA"</span>
+assert us.info.capital == <span class="hljs-string">"Washington"</span>
+assert <span class="hljs-string">"USD"</span> <span class="hljs-keyword">in</span> us.currency.code
+assert <span class="hljs-number">10</span> <span class="hljs-keyword">in</span> us.phone.length
+assert us.postal.regex == <span class="hljs-string">"^[0-9]{5}([0-9]{4})?$"</span>
+assert us.states[<span class="hljs-string">"NY"</span>] == <span class="hljs-string">"New York"</span>
+assert getCountries().len &gt; <span class="hljs-number">250</span>
+
+<span class="hljs-comment"># Country-aware formats</span>
+assert isState(<span class="hljs-string">"NY"</span>, <span class="hljs-string">"US"</span>)
+assert isPostalCode(<span class="hljs-string">"10001"</span>, <span class="hljs-string">"US"</span>)
+assert isPostalCode(<span class="hljs-string">"K1A 0B1"</span>, <span class="hljs-string">"CA"</span>)
+assert isMobile(<span class="hljs-string">"+1 201 555 0123"</span>, <span class="hljs-string">"US"</span>)
+
+<span class="hljs-comment"># SWIFT / BIC</span>
+assert isSwift(<span class="hljs-string">"BOFAUS3N"</span>)
+assert isSwift(<span class="hljs-string">"bofa us3n"</span>)
+assert <span class="hljs-keyword">not</span> isSwift(<span class="hljs-string">"ZZZZZZZZ"</span>)
+
+<span class="hljs-keyword">let</span> bank = getSwift(<span class="hljs-string">"BOFAUS3N"</span>)
+assert bank.name == <span class="hljs-string">"BANK OF AMERICA, N.A."</span>
+assert bank.city == <span class="hljs-string">"NEW YORK,NY"</span></code></pre>
+<h3 id="readme--contributions--support">❤ Contributions &amp; Support</h3>
 <ul>
 <li>🐛 Found a bug? <a href="https://github.com/openpeeps/valido/issues">Create a new Issue</a></li>
 <li>👋 Wanna help? <a href="https://github.com/openpeeps/valido/fork">Fork it!</a></li>
-<li>😎 <a href="https://hetzner.cloud/?ref=Hm0mYGM9NxZ4">Get €20 in cloud credits from Hetzner</a></li>
-<li>🥰 <a href="https://www.paypal.com/donate/?hosted_button_id=RJK3ZTDWPL55C">Donate via PayPal address</a></li>
 </ul>
-<h3>🎩 License</h3>
+<h3 id="readme--license">🎩 License</h3>
 <p>Valido | MIT license. <a href="https://github.com/openpeeps">Made by Humans from OpenPeeps</a>.<br />
-Copyright © 2023 OpenPeeps &amp; Contributors — All rights reserved.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+Copyright © OpenPeeps &amp; Contributors — All rights reserved.</p>
 
-                
-                    <p> <a href="https://github.com/openpeeps/valido">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

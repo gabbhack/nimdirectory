@@ -1,235 +1,407 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>dimscord · Nim Package Directory</title>
+  <meta name="description" content="A Discord Bot &amp; REST Library.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/dimscord.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="dimscord · Nim Package Directory">
+  <meta property="og:description" content="A Discord Bot &amp; REST Library.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/dimscord.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/dimscord.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="dimscord · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="dimscord · Nim Package Directory">
+  <meta name="twitter:description" content="A Discord Bot &amp; REST Library.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/dimscord.jpg">
+  <meta name="twitter:image:alt" content="dimscord · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">dimscord</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">discord</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">api</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">rest</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">gateway</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">client</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">A Discord Bot & REST Library.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install dimscord" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:dimscord"
+           data-pagefind-sort="catalog:579" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">dimscord</h1>
+      <span class="version">1.8.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>A Discord Bot &amp; REST Library.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=discord">discord</a>
+      
+        <a class="tag" href="/?tag=api">api</a>
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=rest">rest</a>
+      
+        <a class="tag" href="/?tag=gateway">gateway</a>
+      
+        <a class="tag" href="/?tag=client">client</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1><img src="assets/dimscord.png" style="max-width: 100%;" width="42px" height="32px" />  Dimscord</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use dimscord">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install dimscord">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/krisppurg/dimscord">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>KrispPurg</dd>
+          <dt>Owner</dt> <dd>krisppurg</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-06-21</dd>
+          <dt>Stars</dt> <dd>241</dd>
+          
+          <dt>Forks</dt> <dd>22</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/krisppurg/dimscord/releases/tag/v1.8.0">v1.8.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/krisppurg/dimscord/blob/HEAD/dimscord.nimble">dimscord.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (9)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.6</a></li>
+            
+              <li><a href="/pkg/zippy.html">zippy &gt;= 0.2.1</a></li>
+            
+              <li><a href="/pkg/ws.html">ws &gt;= 0.5.0</a></li>
+            
+              <li><a href="/pkg/regex.html">regex &gt;= 0.15.0</a></li>
+            
+              <li><a href="/pkg/libsodium.html">libsodium &lt;= 0.6.0</a></li>
+            
+              <li><a href="/pkg/flatty.html">flatty &gt;= 0.1.2</a></li>
+            
+              <li><a href="/pkg/jsony.html">jsony &gt;= 1.1.3</a></li>
+            
+              <li><a href="/pkg/opussum.html">opussum &gt;= 0.6.0</a></li>
+            
+              <li><a href="/pkg/etf.html">etf#e0b77f7</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (2)</summary>
+          <ul><li><a href="/pkg/dimscmd.html">dimscmd</a></li><li><a href="/pkg/dimslash.html">dimslash</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>11</span></a>
+        
+        <a href="https://github.com/krisppurg/dimscord/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/krisppurg/dimscord/stargazers">241</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/krisppurg/dimscord/forks">22</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/krisppurg/dimscord/issues">5</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/krisppurg/dimscord/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2020-04-23. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 79</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 60 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 79. Values below.">
+        
+          <rect x="1" y="33" width="8" height="67"><title>2020: 53</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2021: 79</title></rect>
+        
+          <rect x="21" y="35" width="8" height="65"><title>2022: 51</title></rect>
+        
+          <rect x="31" y="41" width="8" height="59"><title>2023: 47</title></rect>
+        
+          <rect x="41" y="57" width="8" height="43"><title>2024: 34</title></rect>
+        
+          <rect x="51" y="81" width="8" height="19"><title>2025: 15</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2020</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2020</dt><dd>53</dd><dt>2021</dt><dd>79</dd><dt>2022</dt><dd>51</dd><dt>2023</dt><dd>47</dd><dt>2024</dt><dd>34</dd><dt>2025</dt><dd>15</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/krisppurg/dimscord/releases/tag/v1.8.0">v1.8.0</a><time datetime="2025-09-28">2025-09-28</time></td>
+          <td>2025-09-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/krisppurg/dimscord/releases/tag/v1.6.0">v1.6.0</a><time datetime="2023-08-24">2023-08-24</time></td>
+          <td>2023-08-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/krisppurg/dimscord/releases/tag/v1.4.0">v1.4.0</a><time datetime="2022-08-18">2022-08-18</time></td>
+          <td>2022-08-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/krisppurg/dimscord/releases/tag/v1.3.0">v1.3.0</a><time datetime="2021-08-26">2021-08-26</time></td>
+          <td>2021-08-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/krisppurg/dimscord/releases/tag/v1.2.5">v1.2.5</a><time datetime="2020-12-26">2020-12-26</time></td>
+          <td>2020-12-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/krisppurg/dimscord/releases/tag/v1.2.1">v1.2.1</a><time datetime="2020-11-02">2020-11-02</time></td>
+          <td>2020-11-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/krisppurg/dimscord/releases/tag/v1.2.0">v1.2.0</a><time datetime="2020-11-01">2020-11-01</time></td>
+          <td>2020-11-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/krisppurg/dimscord/releases/tag/v1.0.7">v1.0.7</a><time datetime="2020-09-11">2020-09-11</time></td>
+          <td>2020-09-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/krisppurg/dimscord/releases/tag/v1.0.6">v1.0.6</a><time datetime="2020-09-10">2020-09-10</time></td>
+          <td>2020-09-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/krisppurg/dimscord/releases/tag/v1.0.1">v1.0.1</a><time datetime="2020-08-07">2020-08-07</time></td>
+          <td>2020-08-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/krisppurg/dimscord/releases/tag/v1.0.0">v1.0.0</a><time datetime="2020-07-16">2020-07-16</time></td>
+          <td>2020-07-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/krisppurg/dimscord/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme---dimscord"><img src="https://raw.githubusercontent.com/krisppurg/dimscord/HEAD/assets/dimscord.png" width="42px" loading="lazy" />  Dimscord</h1>
 <p>A Discord Bot &amp; REST Library for Nim. <a href="https://discord.gg/7jgdC9E">Discord API Channel</a> and <a href="https://discord.gg/dimscord">Dimscord Server for help</a></p>
 <p>Why Dimscord?</p>
 <ul>
-<li>It is minimalistic and efficient.</li>
+<li>It is minimalistic and efficient. </li>
 <li>Nim is a good programming language and I believe that Nim should stand a chance on having an up-to-date, substantial discord library.</li>
-<li>It has a REST-mode only feature, which isn&apos;t cache-reliant.</li>
-<li>The other Nim Discord library (discordnim) has bunch of issues, and it&apos;s unmaintained.</li>
+<li>It has a REST-mode only feature, which isn't cache-reliant.</li>
+<li>The other Nim Discord library (discordnim) has bunch of issues, and it's unmaintained.</li>
 </ul>
-<h2>FAQ:</h2>
+<h2 id="readme-faq">FAQ:</h2>
 <ul>
-<li>What is Nim?
-<ul>
+<li>What is Nim?<ul>
 <li>Nim is a statically-typed programming language (older than Go and Rust) that compiles to C/C++/JavaScript.
-It is similar to Python, easier to learn, and it&apos;s flexible. <a href="https://nim-lang.org">You can read it more in the official website for Nim.</a></li>
+It is similar to Python, easier to learn, and it's flexible. <a href="https://nim-lang.org/">You can read it more in the official website for Nim.</a></li>
 </ul>
 </li>
-<li>Why use Nim for Discord bots?
-<ul>
-<li>Since it&apos;s easier to learn, it&apos;s faster than any other interpreted languages,
-which is beneficial for the performance of larger discord bots.</li>
+<li>Why use Nim for Discord bots?<ul>
+<li>Since it's easier to learn, it's faster than any other interpreted languages,
+ which is beneficial for the performance of larger discord bots.
+ <a href="https://nim-lang.org/faq.html">You can read the Nim FAQ here</a></li>
 </ul>
-<a href="https://nim-lang.org/faq.html">You can read the Nim FAQ here</a></li>
-<li>Is there a command handler for Dimscord?
-<ul>
+</li>
+<li>Is there a command handler for Dimscord?<ul>
 <li><a href="https://github.com/ire4ever1190/dimscmd">Yes</a>, but not in this library.</li>
 </ul>
 </li>
 </ul>
-<h2>Getting Started:</h2>
+<h2 id="readme-getting-started">Getting Started:</h2>
 <ol>
-<li>
-<p>Install Nim using <a href="https://github.com/dom96/choosenim">choosenim</a> or <a href="https://nim-lang.org/install.html">Nim&apos;s website</a></p>
+<li><p>Install Nim using <a href="https://github.com/dom96/choosenim">choosenim</a> or <a href="https://nim-lang.org/install.html">Nim's website</a></p>
 </li>
-<li>
-<p>Install Dimscord via Nimble using <code>nimble install dimscord</code> or GitHub <code>git clone https://github.com/krisppurg/dimscord</code></p>
+<li><p>Install Dimscord via Nimble using <code>nimble install dimscord</code> or GitHub <code>git clone https://github.com/krisppurg/dimscord</code></p>
 <ul>
-<li>You will need at least Nim 1.2.0 to install dimscord</li>
+<li>You will need at least Nim 2.0.6 to install dimscord</li>
 </ul>
 </li>
-<li>
-<p>Read the Wiki or Examples for referencing. Maybe even rewrite your bot if you want to switch.</p>
+<li><p>Read the Wiki or Examples for referencing. Maybe even rewrite your bot if you want to switch.</p>
 </li>
-<li>
-<p>Start coding! Stay up-to-date with the latest Dimscord release and stuff.</p>
+<li><p>Start coding! Stay up-to-date with the latest Dimscord release and stuff.</p>
 </li>
 </ol>
-<h2>Quick Example:</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">dimscord</span>, <span class="ide">asyncdispatch</span>, <span class="ide">times</span>, <span class="ide">options</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">discord</span> <span class="op">=</span> <span class="ide">newDiscordClient</span>(<span class="str">&quot;&lt;your bot token goes here&gt;&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Handle event for on_ready.</span></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">onReady</span>(<span class="ide">s</span>: <span class="ide">Shard</span>, <span class="ide">r</span>: <span class="ide">Ready</span>) {<span class="op">.</span><span class="ide">event</span>(<span class="ide">discord</span>)<span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;Ready as &quot;</span> <span class="op">&amp;</span> <span class="op">$</span><span class="ide">r</span><span class="op">.</span><span class="ide">user</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Handle event for message_create.</span></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">messageCreate</span>(<span class="ide">s</span>: <span class="ide">Shard</span>, <span class="ide">m</span>: <span class="ide">Message</span>) {<span class="op">.</span><span class="ide">event</span>(<span class="ide">discord</span>)<span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> <span class="ide">m</span><span class="op">.</span><span class="ide">author</span><span class="op">.</span><span class="ide">bot</span>: <span class="kwd">return</span></div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> <span class="ide">m</span><span class="op">.</span><span class="ide">content</span> <span class="op">==</span> <span class="str">&quot;!ping&quot;</span>: <span class="com"># If message content is &quot;!ping&quot;.</span></div></div><div class="line"><div class="line-content">        <span class="kwd">let</span></div></div><div class="line"><div class="line-content">            <span class="ide">before</span> <span class="op">=</span> <span class="ide">epochTime</span>() <span class="op">*</span> <span class="num">1000</span></div></div><div class="line"><div class="line-content">            <span class="ide">msg</span> <span class="op">=</span> <span class="ide">await</span> <span class="ide">discord</span><span class="op">.</span><span class="ide">api</span><span class="op">.</span><span class="ide">sendMessage</span>(<span class="ide">m</span><span class="op">.</span><span class="ide">channel_id</span>, <span class="str">&quot;ping?&quot;</span>)</div></div><div class="line"><div class="line-content">            <span class="ide">after</span> <span class="op">=</span> <span class="ide">epochTime</span>() <span class="op">*</span> <span class="num">1000</span></div></div><div class="line"><div class="line-content">        <span class="com"># Now edit the message.</span></div></div><div class="line"><div class="line-content">        <span class="com"># Use &apos;discard&apos; because editMessage returns a new message.</span></div></div><div class="line"><div class="line-content">        <span class="kwd">discard</span> <span class="ide">await</span> <span class="ide">discord</span><span class="op">.</span><span class="ide">api</span><span class="op">.</span><span class="ide">editMessage</span>(</div></div><div class="line"><div class="line-content">            <span class="ide">m</span><span class="op">.</span><span class="ide">channel_id</span>,</div></div><div class="line"><div class="line-content">            <span class="ide">msg</span><span class="op">.</span><span class="ide">id</span>, </div></div><div class="line"><div class="line-content">            <span class="str">&quot;Pong! took &quot;</span> <span class="op">&amp;</span> <span class="op">$</span><span class="ide">int</span>(<span class="ide">after</span> <span class="op">-</span> <span class="ide">before</span>) <span class="op">&amp;</span> <span class="str">&quot;ms | &quot;</span> <span class="op">&amp;</span> <span class="op">$</span><span class="ide">s</span><span class="op">.</span><span class="ide">latency</span>() <span class="op">&amp;</span> <span class="str">&quot;ms.&quot;</span></div></div><div class="line"><div class="line-content">        )</div></div><div class="line"><div class="line-content">    <span class="kwd">elif</span> <span class="ide">m</span><span class="op">.</span><span class="ide">content</span> <span class="op">==</span> <span class="str">&quot;!embed&quot;</span>: <span class="com"># Otherwise if message content is &quot;!embed&quot;.</span></div></div><div class="line"><div class="line-content">        <span class="com"># Sends a message with embed.</span></div></div><div class="line"><div class="line-content">        <span class="kwd">discard</span> <span class="ide">await</span> <span class="ide">discord</span><span class="op">.</span><span class="ide">api</span><span class="op">.</span><span class="ide">sendMessage</span>(</div></div><div class="line"><div class="line-content">            <span class="ide">m</span><span class="op">.</span><span class="ide">channel_id</span>,</div></div><div class="line"><div class="line-content">            <span class="ide">embeds</span> <span class="op">=</span> <span class="op">@</span>[<span class="ide">Embed</span>(</div></div><div class="line"><div class="line-content">                <span class="ide">title</span>: <span class="ide">some</span> <span class="str">&quot;Hello there!&quot;</span>, </div></div><div class="line"><div class="line-content">                <span class="ide">description</span>: <span class="ide">some</span> <span class="str">&quot;This is description&quot;</span>,</div></div><div class="line"><div class="line-content">                <span class="ide">color</span>: <span class="ide">some</span> <span class="num">0x7789ec</span></div></div><div class="line"><div class="line-content">            )]</div></div><div class="line"><div class="line-content">        )</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Connect to Discord and run the bot.</span></div></div><div class="line"><div class="line-content"><span class="ide">waitFor</span> <span class="ide">discord</span><span class="op">.</span><span class="ide">startSession</span>()</div></div>  </code></pre>
+<h2 id="readme-quick-example">Quick Example:</h2>
+<pre><code><span class="hljs-keyword">import</span> dimscord, asyncdispatch, times, options
+
+<span class="hljs-keyword">let</span> discord = newDiscordClient(<span class="hljs-string">"&lt;your bot token goes here&gt;"</span>)
+
+<span class="hljs-comment"># Handle event for on_ready.</span>
+<span class="hljs-keyword">proc</span> onReady(s: <span class="hljs-type">Shard</span>, r: <span class="hljs-type">Ready</span>) <span class="hljs-meta">{.event(discord).}</span> =
+    echo <span class="hljs-string">"Ready as "</span> &amp; $r.user
+
+<span class="hljs-comment"># Handle event for message_create.</span>
+<span class="hljs-keyword">proc</span> messageCreate(s: <span class="hljs-type">Shard</span>, m: <span class="hljs-type">Message</span>) <span class="hljs-meta">{.event(discord).}</span> =
+    <span class="hljs-keyword">if</span> m.author.bot: <span class="hljs-keyword">return</span>
+    <span class="hljs-keyword">if</span> m.content == <span class="hljs-string">"!ping"</span>: <span class="hljs-comment"># If message content is "!ping".</span>
+        <span class="hljs-keyword">let</span>
+            before = epochTime() * <span class="hljs-number">1000</span>
+            msg = await discord.api.sendMessage(m.channel_id, <span class="hljs-string">"ping?"</span>)
+            after = epochTime() * <span class="hljs-number">1000</span>
+        <span class="hljs-comment"># Now edit the message.</span>
+        <span class="hljs-comment"># Use 'discard' because editMessage returns a new message.</span>
+        <span class="hljs-keyword">discard</span> await discord.api.editMessage(
+            m.channel_id,
+            msg.id, 
+            <span class="hljs-string">"Pong! took "</span> &amp; $<span class="hljs-type">int</span>(after - before) &amp; <span class="hljs-string">"ms | "</span> &amp; $s.latency() &amp; <span class="hljs-string">"ms."</span>
+        )
+    <span class="hljs-keyword">elif</span> m.content == <span class="hljs-string">"!embed"</span>: <span class="hljs-comment"># Otherwise if message content is "!embed".</span>
+        <span class="hljs-comment"># Sends a message with embed.</span>
+        <span class="hljs-keyword">discard</span> await discord.api.sendMessage(
+            m.channel_id,
+            embeds = @[<span class="hljs-type">Embed</span>(
+                title: some <span class="hljs-string">"Hello there!"</span>, 
+                description: some <span class="hljs-string">"This is description"</span>,
+                color: some <span class="hljs-number">0x7789ec</span>
+            )]
+        )
+
+<span class="hljs-comment"># Connect to Discord and run the bot.</span>
+waitFor discord.startSession(gateway_intents={giMessageContent, giGuildMessages}) <span class="hljs-comment"># Don't forget to specify the gateway_intent argument and double check your priviliged intent</span></code></pre>
 <p>Please note that you need to define <code>-d:ssl</code> if you are importing httpclient before importing dimscord.
 You can use -d:dimscordDebug, if you want to debug.</p>
 <p>If you want to use voice then you can use <code>-d:dimscordVoice</code>, this requires libsodium, libopus, ffmpeg and optionally yt-dlp (by default)</p>
-<h2>Contributing</h2>
+<h2 id="readme-contributing">Contributing</h2>
 <ul>
-<li>If you are interested in contributing to Dimscord, I&apos;d recommend reading the CONTRIBUTING.md file.</li>
+<li>If you are interested in contributing to Dimscord, I'd recommend reading the CONTRIBUTING.md file.</li>
 </ul>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/krisppurg/dimscord">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

@@ -1,198 +1,235 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>formatstr · Nim Package Directory</title>
+  <meta name="description" content="string interpolation, complement of std/strformat for runtime strings">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/formatstr.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="formatstr · Nim Package Directory">
+  <meta property="og:description" content="string interpolation, complement of std/strformat for runtime strings">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/formatstr.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/formatstr.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="formatstr · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="formatstr · Nim Package Directory">
+  <meta name="twitter:description" content="string interpolation, complement of std/strformat for runtime strings">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/formatstr.jpg">
+  <meta name="twitter:image:alt" content="formatstr · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">formatstr</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">string</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">format</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">string interpolation, complement of std/strformat for runtime strings</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install formatstr" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:formatstr"
+           data-pagefind-sort="catalog:778" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">formatstr</h1>
+      <span class="version">0.2.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>string interpolation, complement of std/strformat for runtime strings</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=string">string</a>
+      
+        <a class="tag" href="/?tag=format">format</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>formatstr</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use formatstr">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install formatstr">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/guibar64/formatstr">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>G. Bareigts</dd>
+          <dt>Owner</dt> <dd>guibar64</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2023-01-18</dd>
+          <dt>Stars</dt> <dd>6</dd>
+          
+          <dt>Forks</dt> <dd>1</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/guibar64/formatstr/blob/HEAD/formatstr.nimble">formatstr.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/guibar64/formatstr/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/guibar64/formatstr/stargazers">6</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/guibar64/formatstr/forks">1</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/guibar64/formatstr/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/guibar64/formatstr/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2022-10-29. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 7</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 10 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 7. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2022: 7</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2022</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2022</dt><dd>7</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-formatstr">formatstr</h1>
 <p>String interpolation library, complement of <a href="https://nim-lang.org/docs/strformat.html">std/strformat</a> for runtime pattern.</p>
-<p>The main differences are that the arguments are to be called by <code>format()</code>, similarly to Python&apos;s <code>str.format()</code>, and that the pattern string can be set at runtime.</p>
+<p>The main differences are that the arguments are to be called by <code>format()</code>, similarly to Python's <code>str.format()</code>, and that the pattern string can be set at runtime.</p>
 <p>For example:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">formatstr</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">str</span> <span class="op">=</span> <span class="str">&quot;{} lives {:.1f} km from {:&gt;10}.&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">str</span><span class="op">.</span><span class="ide">format</span>(<span class="str">&quot;Peio&quot;</span>, <span class="num">8</span> <span class="op">/</span> <span class="num">3</span>, <span class="str">&quot;Garazi.&quot;</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> formatstr
+
+<span class="hljs-keyword">var</span> str = <span class="hljs-string">"{} lives {:.1f} km from {:&gt;10}."</span>
+echo str.format(<span class="hljs-string">"Peio"</span>, <span class="hljs-number">8</span> / <span class="hljs-number">3</span>, <span class="hljs-string">"Garazi."</span>)</code></pre>
 <p>gives</p>
-<pre>  <code>Peio lives 2.7 km from     Garazi.
+<pre><code>Peio lives 2.7 km from     Garazi.
 </code></pre>
-<h2>Numbered arguments</h2>
+<h2 id="readme-numbered-arguments">Numbered arguments</h2>
 <p>You can use numbers to indicate the argument to use (numbers start from 1):</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">str</span> <span class="op">=</span> <span class="kwd">if</span> <span class="ide">character</span> <span class="op">==</span> <span class="str">&quot;Yoda&quot;</span>: <span class="str">&quot;In {2}, {1} is&quot;</span> <span class="kwd">else</span>: <span class="str">&quot;{1} is in {2}&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">str</span><span class="op">.</span><span class="ide">format</span>(<span class="str">&quot;Yoda&quot;</span>, <span class="str">&quot;Ryan&quot;</span>, <span class="str">&quot;the kitchen&quot;</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span> str = <span class="hljs-keyword">if</span> character == <span class="hljs-string">"Yoda"</span>: <span class="hljs-string">"In {2}, {1} is"</span> <span class="hljs-keyword">else</span>: <span class="hljs-string">"{1} is in {2}"</span>
+echo str.format(<span class="hljs-string">"Yoda"</span>, <span class="hljs-string">"Ryan"</span>, <span class="hljs-string">"the kitchen"</span>)</code></pre>
 <p><strong>Warning</strong> : You cannot use unnumbered formats after the first numbered format</p>
-<h2>String arguments</h2>
+<h2 id="readme-string-arguments">String arguments</h2>
 <p>By passing a table constructor with string literals as keys, arguments can be given by a string inside <code>{}</code></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;Hello {his name}, I am number {my number}&quot;</span><span class="op">.</span><span class="ide">format</span>({<span class="str">&quot;my number&quot;</span>: <span class="num">33</span>, <span class="str">&quot;his name&quot;</span>: <span class="str">&quot;Bob&quot;</span>})</div></div>  </code></pre>
-<p>Keys must not contain <code>&apos;:&apos;</code> (characters after that become part of the specifier).</p>
+<pre><code>echo <span class="hljs-string">"Hello {his name}, I am number {my number}"</span>.format({<span class="hljs-string">"my number"</span>: <span class="hljs-number">33</span>, <span class="hljs-string">"his name"</span>: <span class="hljs-string">"Bob"</span>})</code></pre>
+<p>Keys must not contain <code>':'</code> (characters after that become part of the specifier).</p>
 <p><strong>Warning</strong> : String arguments and other arguments are mutually exclusive</p>
-<h2>Format specifiers</h2>
+<h2 id="readme-format-specifiers">Format specifiers</h2>
 <p>The specification of standard format specifiers (after the <code>:</code>) is exactly the same as in <a href="https://nim-lang.org/docs/strformat.html#standard-format-specifiers-for-strings-integers-and-floats">strformat</a>,
 as the library uses the same procedure <code>formatValue</code>.</p>
 <p>Similarly to <code>strformat</code>, one can provide <code>formatValue</code> for a custom type:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">formatstr</span></div></div><div class="line"><div class="line-content"><span class="kwd">type</span> <span class="ide">Person</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">  <span class="ide">name</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">  <span class="ide">age</span>: <span class="ide">int</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">formatValue</span>(<span class="ide">result</span>: <span class="kwd">var</span> <span class="ide">string</span>, <span class="ide">arg</span>: <span class="ide">Person</span>, <span class="ide">spec</span>: <span class="ide">string</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">result</span><span class="op">.</span><span class="ide">add</span>(<span class="ide">arg</span><span class="op">.</span><span class="ide">name</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> 'a' <span class="kwd">in</span> <span class="ide">spec</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">result</span><span class="op">.</span><span class="ide">add</span> <span class="str">&quot;(&quot;</span> <span class="op">&amp;</span> <span class="op">$</span><span class="ide">arg</span><span class="op">.</span><span class="ide">age</span> <span class="op">&amp;</span> <span class="str">&quot; years old)&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">person</span> <span class="op">=</span> <span class="ide">Person</span>(<span class="ide">name</span>: <span class="str">&quot;Alice&quot;</span>, <span class="ide">age</span>: <span class="num">42</span>)</div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="str">&quot;{}&quot;</span><span class="op">.</span><span class="ide">format</span>(<span class="ide">person</span>) <span class="op">==</span> <span class="str">&quot;Alice&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="str">&quot;{:a}&quot;</span><span class="op">.</span><span class="ide">format</span>(<span class="ide">person</span>) <span class="op">==</span> <span class="str">&quot;Alice(42 years old)&quot;</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> formatstr
+<span class="hljs-keyword">type</span> <span class="hljs-type">Person</span> = <span class="hljs-keyword">object</span>
+  name: <span class="hljs-type">string</span>
+  age: <span class="hljs-type">int</span>
+
+<span class="hljs-keyword">proc</span> formatValue(<span class="hljs-built_in">result</span>: <span class="hljs-keyword">var</span> <span class="hljs-type">string</span>, arg: <span class="hljs-type">Person</span>, spec: <span class="hljs-type">string</span>) =
+  <span class="hljs-built_in">result</span>.add(arg.name)
+  <span class="hljs-keyword">if</span> 'a' <span class="hljs-keyword">in</span> spec:
+    <span class="hljs-built_in">result</span>.add <span class="hljs-string">"("</span> &amp; $arg.age &amp; <span class="hljs-string">" years old)"</span>
+
+<span class="hljs-keyword">let</span> person = <span class="hljs-type">Person</span>(name: <span class="hljs-string">"Alice"</span>, age: <span class="hljs-number">42</span>)
+check <span class="hljs-string">"{}"</span>.format(person) == <span class="hljs-string">"Alice"</span>
+check <span class="hljs-string">"{:a}"</span>.format(person) == <span class="hljs-string">"Alice(42 years old)"</span></code></pre>
 <p>should give</p>
-<pre>  <code>Alice
+<pre><code>Alice
 Alice(42 years old)
 </code></pre>
-<h1>Installation</h1>
-<pre>  <code>nimble install formatstr
+<h1 id="readme-installation">Installation</h1>
+<pre><code>nimble install formatstr
 </code></pre>
-<h2>Requirements</h2>
+<h2 id="readme-requirements">Requirements</h2>
 <ul>
-<li>  <a href="https://nim-lang.org/">Nim</a></li>
+<li><a href="https://nim-lang.org/">Nim</a></li>
 </ul>
-<h2>License</h2>
+<h2 id="readme-license">License</h2>
 <p>MIT</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/guibar64/formatstr">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

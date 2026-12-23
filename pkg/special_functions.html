@@ -1,210 +1,341 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>special_functions · Nim Package Directory</title>
+  <meta name="description" content="Special mathematical functions in Nim">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/special_functions.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="special_functions · Nim Package Directory">
+  <meta property="og:description" content="Special mathematical functions in Nim">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/special_functions.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/special_functions.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="special_functions · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="special_functions · Nim Package Directory">
+  <meta name="twitter:description" content="Special mathematical functions in Nim">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/special_functions.jpg">
+  <meta name="twitter:image:alt" content="special_functions · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">special_functions</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">math</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">statistics</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Special mathematical functions in Nim</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install special_functions" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:special_functions"
+           data-pagefind-sort="catalog:2520" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">special_functions</h1>
+      <span class="version">1.0.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Special mathematical functions in Nim</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=math">math</a>
+      
+        <a class="tag" href="/?tag=statistics">statistics</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><p>  <img src="https://github.com/ayman-albaz/special-functions/actions/workflows/install_and_test.yml/badge.svg" style="max-width: 100%;" alt="Linux Build Status (Github Actions)" />  <a href="https://opensource.org/licenses/Apache-2.0">    <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" style="max-width: 100%;" alt="License" />  </a></p>
-<h1>Special Functions</h1>
-<p>Special functions is a Nim library for calculating &apos;special&apos; mathematical functions that are not found in Nim math.</p>
-<h2>Supported Functions</h2>
-<p>Below are the supported gamma functions:</p>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">special_functions</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">x1</span>: <span class="ide">float</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Incomplete gamma functions</span></div></div><div class="line"><div class="line-content"><span class="ide">x1</span> <span class="op">=</span> <span class="ide">lower_incomplete_gamma</span>(<span class="num">2.0</span>, <span class="num">0.25</span>)</div></div><div class="line"><div class="line-content"><span class="ide">x1</span> <span class="op">=</span> <span class="ide">upper_incomplete_gamma</span>(<span class="num">2.0</span>, <span class="num">0.25</span>)</div></div><div class="line"><div class="line-content"><span class="ide">x1</span> <span class="op">=</span> <span class="ide">regularized_lower_incomplete_gamma</span>(<span class="num">2.0</span>, <span class="num">0.25</span>)</div></div><div class="line"><div class="line-content"><span class="ide">x1</span> <span class="op">=</span> <span class="ide">regularized_upper_incomplete_gamma</span>(<span class="num">2.0</span>, <span class="num">0.25</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Inverse Incomplete gamma functions</span></div></div><div class="line"><div class="line-content"><span class="ide">x1</span> <span class="op">=</span> <span class="ide">inverse_lower_incomplete_gamma</span>(<span class="num">2.0</span>, <span class="num">0.25</span>)</div></div><div class="line"><div class="line-content"><span class="ide">x1</span> <span class="op">=</span> <span class="ide">inverse_upper_incomplete_gamma</span>(<span class="num">2.0</span>, <span class="num">0.25</span>)</div></div><div class="line"><div class="line-content"><span class="ide">x1</span> <span class="op">=</span> <span class="ide">inverse_regularized_lower_incomplete_gamma</span>(<span class="num">2.0</span>, <span class="num">0.25</span>)</div></div><div class="line"><div class="line-content"><span class="ide">x1</span> <span class="op">=</span> <span class="ide">inverse_regularized_upper_incomplete_gamma</span>(<span class="num">2.0</span>, <span class="num">0.25</span>)</div></div>  </code></pre>
-<p>Below are the supported beta functions:</p>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">special_functions</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">x1</span>: <span class="ide">float</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Incomplete beta functions</span></div></div><div class="line"><div class="line-content"><span class="ide">x1</span> <span class="op">=</span> <span class="ide">lower_incomplete_beta</span>(<span class="num">2.0</span>, <span class="num">2.0</span>, <span class="num">0.25</span>)</div></div><div class="line"><div class="line-content"><span class="ide">x1</span> <span class="op">=</span> <span class="ide">upper_incomplete_beta</span>(<span class="num">2.0</span>, <span class="num">2.0</span>, <span class="num">0.25</span>)</div></div><div class="line"><div class="line-content"><span class="ide">x1</span> <span class="op">=</span> <span class="ide">regularized_lower_incomplete_beta</span>(<span class="num">2.0</span>, <span class="num">2.0</span>, <span class="num">0.25</span>)</div></div><div class="line"><div class="line-content"><span class="ide">x1</span> <span class="op">=</span> <span class="ide">regularized_upper_incomplete_beta</span>(<span class="num">2.0</span>, <span class="num">2.0</span>, <span class="num">0.25</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Inverse Incomplete beta functions</span></div></div><div class="line"><div class="line-content"><span class="ide">x1</span> <span class="op">=</span> <span class="ide">inverse_lower_incomplete_beta</span>(<span class="num">2.0</span>, <span class="num">2.0</span>, <span class="num">0.25</span>)</div></div><div class="line"><div class="line-content"><span class="ide">x1</span> <span class="op">=</span> <span class="ide">inverse_upper_incomplete_beta</span>(<span class="num">2.0</span>, <span class="num">2.0</span>, <span class="num">0.25</span>)</div></div><div class="line"><div class="line-content"><span class="ide">x1</span> <span class="op">=</span> <span class="ide">inverse_regularized_lower_incomplete_beta</span>(<span class="num">2.0</span>, <span class="num">2.0</span>, <span class="num">0.25</span>)</div></div><div class="line"><div class="line-content"><span class="ide">x1</span> <span class="op">=</span> <span class="ide">inverse_regularized_upper_incomplete_beta</span>(<span class="num">2.0</span>, <span class="num">2.0</span>, <span class="num">0.25</span>)</div></div>  </code></pre>
-<p>Below are the supported erf functions:</p>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">special_functions</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">x1</span>: <span class="ide">float</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Erf functions</span></div></div><div class="line"><div class="line-content"><span class="ide">x1</span> <span class="op">=</span> <span class="ide">inverse_erf</span>(<span class="num">0.25</span>)</div></div>  </code></pre>
-<h2>Future Directions:</h2>
-<p>There are really two directions this library can grow.</p>
-<ol>
-<li>Write more special functions in Nim.
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use special_functions">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install special_functions">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/ayman-albaz/special-functions">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>ayman albaz</dd>
+          <dt>Owner</dt> <dd>ayman-albaz</dd>
+          <dt>License</dt> <dd>Apache-2.0 License</dd>
+          <dt>Last commit</dt> <dd>2026-07-18</dd>
+          <dt>Stars</dt> <dd>11</dd>
+          
+          <dt>Forks</dt> <dd>0</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/ayman-albaz/special-functions/blob/HEAD/special_functions.nimble">special_functions.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (2)</summary>
+          <ul><li><a href="/pkg/distributions.html">distributions</a></li><li><a href="/pkg/statistical_tests.html">statistical_tests</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/ayman-albaz/special-functions/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/ayman-albaz/special-functions/stargazers">11</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/ayman-albaz/special-functions/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/ayman-albaz/special-functions/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/ayman-albaz/special-functions/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2021-06-06. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 12</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 10 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 12. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2021: 12</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2021</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2021</dt><dd>12</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <p><img src="https://github.com/ayman-albaz/special-functions/actions/workflows/install_and_test.yml/badge.svg" alt="Linux Build Status (Github Actions)" loading="lazy" /> <a href="https://opensource.org/licenses/Apache-2.0"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License" loading="lazy" /></a></p>
+<h1 id="readme-special-functions">Special Functions</h1>
+<p>Special functions is a Nim library for calculating special mathematical functions
+that are not found in Nim's standard <code>math</code> module.</p>
+<p>All functions are <strong>generic over <code>SomeFloat</code></strong>, supporting both <code>float32</code> and
+<code>float64</code>.  On <code>float64</code>, <code>lgamma</code>, <code>gamma</code>, <code>erf</code>, and <code>erfc</code>
+delegate directly to the C standard library.  On <code>float32</code>, the library
+provides native Nim implementations (Lanczos approximation for <code>lgamma</code>,
+A&amp;S 7.1.26 for <code>erf</code>).</p>
+<p>Functions return <code>NaN</code> when given out-of-domain inputs or when iterative
+algorithms fail to converge. Use <code>isNaN</code> from <code>math</code> to detect failures.</p>
+<h2 id="readme-requirements">Requirements</h2>
 <ul>
-<li>Pros: Library is in Nim.</li>
-<li>Cons: Longer dev time, calculations are more error prone.</li>
+<li>Nim &gt;= 2.0.0</li>
 </ul>
-</li>
-<li>Implement all special functions using a C-wrapper around the Rmath library.
+<h2 id="readme-supported-functions">Supported Functions</h2>
+<p>All functions are generic over <code>SomeFloat</code>.  Literals default to
+<code>float64</code>; use <code>'f32</code> suffix for <code>float32</code>.</p>
+<h3 id="readme-gamma-functions">Gamma Functions</h3>
+<pre><code><span class="hljs-keyword">import</span> special_functions
+
+<span class="hljs-keyword">let</span> x1 = lowerIncompleteGamma(<span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">25</span>)         <span class="hljs-comment"># γ(a, x)  — float64</span>
+<span class="hljs-keyword">let</span> x1f = lowerIncompleteGamma(<span class="hljs-number">2</span>.<span class="hljs-number">0'f32</span>, <span class="hljs-number">0</span>.<span class="hljs-number">25'f32</span>)  <span class="hljs-comment"># γ(a, x)  — float32</span>
+<span class="hljs-keyword">let</span> x2 = upperIncompleteGamma(<span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">25</span>)         <span class="hljs-comment"># Γ(a, x)</span>
+<span class="hljs-keyword">let</span> x3 = regularizedLowerIncompleteGamma(<span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">25</span>)  <span class="hljs-comment"># P(a, x)</span>
+<span class="hljs-keyword">let</span> x4 = regularizedUpperIncompleteGamma(<span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">25</span>)  <span class="hljs-comment"># Q(a, x)</span>
+
+<span class="hljs-keyword">let</span> x5 = inverseLowerIncompleteGamma(<span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">25</span>)
+<span class="hljs-keyword">let</span> x6 = inverseUpperIncompleteGamma(<span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">25</span>)
+<span class="hljs-keyword">let</span> x7 = inverseRegularizedLowerIncompleteGamma(<span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">25</span>)
+<span class="hljs-keyword">let</span> x8 = inverseRegularizedUpperIncompleteGamma(<span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">25</span>)</code></pre>
+<p>For batch operations with the same shape parameter, use the precomputed <code>G</code>
+overloads to avoid recomputing <code>gamma(a)</code>:</p>
+<pre><code><span class="hljs-keyword">let</span> G = gamma(<span class="hljs-number">3</span>.<span class="hljs-number">5</span>)
+<span class="hljs-keyword">for</span> x <span class="hljs-keyword">in</span> values:
+  <span class="hljs-keyword">let</span> y = lowerIncompleteGamma(<span class="hljs-number">3</span>.<span class="hljs-number">5</span>, x, G)</code></pre>
+<h3 id="readme-beta-functions">Beta Functions</h3>
+<pre><code><span class="hljs-keyword">import</span> special_functions
+
+<span class="hljs-keyword">let</span> b  = beta(<span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">0</span>)          <span class="hljs-comment"># B(a, b)</span>
+<span class="hljs-keyword">let</span> lb = lbeta(<span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">0</span>)        <span class="hljs-comment"># ln B(a, b)</span>
+
+<span class="hljs-keyword">let</span> y1 = lowerIncompleteBeta(<span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">25</span>)
+<span class="hljs-keyword">let</span> y2 = upperIncompleteBeta(<span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">25</span>)
+<span class="hljs-keyword">let</span> y3 = regularizedLowerIncompleteBeta(<span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">25</span>)
+<span class="hljs-keyword">let</span> y4 = regularizedUpperIncompleteBeta(<span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">25</span>)
+
+<span class="hljs-keyword">let</span> y5 = inverseLowerIncompleteBeta(<span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">25</span>)
+<span class="hljs-keyword">let</span> y6 = inverseUpperIncompleteBeta(<span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">25</span>)
+<span class="hljs-keyword">let</span> y7 = inverseRegularizedLowerIncompleteBeta(<span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">25</span>)
+<span class="hljs-keyword">let</span> y8 = inverseRegularizedUpperIncompleteBeta(<span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">25</span>)</code></pre>
+<p>Precomputed <code>B</code> overloads are also available:</p>
+<pre><code><span class="hljs-keyword">let</span> B = beta(<span class="hljs-number">3</span>.<span class="hljs-number">0</span>, <span class="hljs-number">1</span>.<span class="hljs-number">5</span>)
+<span class="hljs-keyword">for</span> x <span class="hljs-keyword">in</span> values:
+  <span class="hljs-keyword">let</span> y = lowerIncompleteBeta(<span class="hljs-number">3</span>.<span class="hljs-number">0</span>, <span class="hljs-number">1</span>.<span class="hljs-number">5</span>, x, B)</code></pre>
+<h3 id="readme-error-functions">Error Functions</h3>
+<pre><code><span class="hljs-keyword">import</span> special_functions
+
+<span class="hljs-keyword">let</span> e   = erf(<span class="hljs-number">1</span>.<span class="hljs-number">0</span>)          <span class="hljs-comment"># generic — float64 → C stdlib</span>
+<span class="hljs-keyword">let</span> ef  = erf(<span class="hljs-number">1</span>.<span class="hljs-number">0'f32</span>)       <span class="hljs-comment"># generic — float32 → native A&amp;S 7.1.26</span>
+<span class="hljs-keyword">let</span> ec  = erfc(<span class="hljs-number">1</span>.<span class="hljs-number">0</span>)         <span class="hljs-comment"># generic</span>
+<span class="hljs-keyword">let</span> ecx = erfcx(<span class="hljs-number">1</span>.<span class="hljs-number">0</span>)        <span class="hljs-comment"># exp(x²)·erfc(x)</span>
+<span class="hljs-keyword">let</span> z   = inverseErf(<span class="hljs-number">0</span>.<span class="hljs-number">25</span>)</code></pre>
+<h3 id="readme-polygamma-functions">Polygamma Functions</h3>
+<pre><code><span class="hljs-keyword">import</span> special_functions
+
+<span class="hljs-keyword">let</span> d = digamma(<span class="hljs-number">1</span>.<span class="hljs-number">0</span>)        <span class="hljs-comment"># ψ(x) = Γ'(x)/Γ(x)</span>
+<span class="hljs-keyword">let</span> t = trigamma(<span class="hljs-number">1</span>.<span class="hljs-number">0</span>)       <span class="hljs-comment"># ψ₁(x) = ψ'(x)</span></code></pre>
+<h3 id="readme-log-gamma--gamma">Log Gamma / Gamma</h3>
+<pre><code><span class="hljs-keyword">import</span> special_functions
+
+<span class="hljs-keyword">let</span> lg = lgamma(<span class="hljs-number">2</span>.<span class="hljs-number">0</span>)        <span class="hljs-comment"># generic — float64 → C stdlib</span>
+<span class="hljs-keyword">let</span> lg32 = lgamma(<span class="hljs-number">2</span>.<span class="hljs-number">0'f32</span>)   <span class="hljs-comment"># generic — float32 → native Lanczos</span>
+<span class="hljs-keyword">let</span> g  = gamma(<span class="hljs-number">5</span>.<span class="hljs-number">0</span>)         <span class="hljs-comment"># generic</span></code></pre>
+<h2 id="readme-accuracy">Accuracy</h2>
+<p>All functions achieve ~1e-13 relative accuracy where convergent (float64).
+On float32, accuracy is ~1e-5 relative (approximately 1 ULP for most
+inputs).  The asymptotic branches (<code>erfcx</code> for <code>x &gt;= 10</code>, inverse
+Newton iterations) may reach ~1e-12 in adverse regimes; consult the test
+suite for exact tolerances per function.  Reference values are validated
+against SciPy (Python).</p>
+<h2 id="readme-performance">Performance</h2>
+<p>Representative timings for 100,000 iterations each (--d:release, Nim 2.x;
+SciPy 1.9, Python 3.11).  Lower is better.</p>
+<h3 id="readme-nim">Nim</h3>
+<pre><code>lowerIncompleteGamma(2, 0.5):          5.6 ms
+regularizedLowerIncompleteGamma(2, 0.5):  5.6 ms
+inverseLowerIncompleteGamma(2, 0.5):     42.2 ms
+lgamma(5):                              1.8 ms
+beta(2, 2):                             3.5 ms
+regularizedLowerIncompleteBeta(2, 2, 0.5): 15.0 ms
+inverseRegLowerIncompleteBeta(2, 2, 0.5):  33.8 ms
+erf(1):                               &lt; 0.1 ms
+erfcx(3):                               2.7 ms
+inverseErf(0.5):                        5.5 ms
+digamma(1):                             3.6 ms
+trigamma(1):                            2.1 ms
+</code></pre>
+<p>Precomputed <code>G</code>/<code>B</code> overloads cut cost for batch use:</p>
+<pre><code>lowerIncompleteGamma(2, 0.5, G):       3.5 ms  (40% faster)
+lowerIncompleteBeta(2, 2, 0.5, B):    11.3 ms  (25% faster)
+</code></pre>
+<h3 id="readme-scipy-python-311">SciPy (Python 3.11)</h3>
+<pre><code>gammainc(0.5, 2)           [lower reg]:  91.9 ms
+gammaincc(0.5, 2)          [upper reg]:  91.5 ms
+gammaincinv(0.5, 2)       [lower inv reg]: 849 ms
+gamma(2)                   [scalar gamma]:  55.1 ms
+gammaln(5)                [log gamma]:      50.2 ms
+beta(2, 2)                [beta]:           72.0 ms
+betainc(2, 2, 0.5)        [lower reg]:     104 ms
+betaincinv(2, 2, 0.5)     [lower inv reg]: 105 ms
+erf(1):                    52.2 ms
+erfcx(3):                  52.8 ms
+erfinv(0.5)               [inverse erf]:    54.1 ms
+digamma(1):                59.5 ms
+polygamma(1, 1)           [trigamma]:      979 ms
+</code></pre>
+<p>To reproduce:</p>
+<pre><code>nim r <span class="hljs-attr">-d</span>:release <span class="hljs-attr">--path</span>:src benchmarks/bench.nim
+python3 benchmarks/scipy_bench.py</code></pre>
+<h2 id="readme-returning-nan">Returning NaN</h2>
+<p>All fallible functions in this library return <code>NaN</code> when given out-of-domain
+inputs or when iterative algorithms fail to converge. Examples:</p>
 <ul>
-<li>Pros: Reduced dev time, calculations are less error prone.</li>
-<li>Cons: Library is written in C and hard to read (its filled with macros).</li>
+<li><code>digamma(0)</code> — pole at zero → <code>NaN</code></li>
+<li><code>inverseErf(2.0)</code> — out of domain → <code>NaN</code></li>
+<li>Non-convergence of an iterative solver → <code>NaN</code></li>
 </ul>
-</li>
-</ol>
-<p>I don&apos;t have a preferred direction and I prefer to leave the answer for the Nim scientific community to answer.</p>
-<h2>Accuracy</h2>
-<p>All functions in this library are accurate up-to 14 decimal places (float64).</p>
-<h2>Performance</h2>
-<p>This library was written with accuracy as a top priority as opposed to performance, however almost all implementations here are faster than SciPy&apos;s implementations and equal to, slower, or faster than Julia&apos;s Special Functions implementations.</p>
-<h2>TODO</h2>
-<p>List is organized from most important to least important:</p>
+<p>Use <code>isNaN</code> from <code>math</code> to detect failures at the call site.</p>
+<h2 id="readme-todo">TODO</h2>
 <ul>
-<li>Add more special functions on an as-need-bases.</li>
-<li>Some functions do not have a unittest because I couldn&apos;t find a source of truth to compare them against. Finding a source of truth and adding a unittest is the next step.</li>
+<li>Add more special functions on an as-needed basis.</li>
 </ul>
-<p>Performance, feature, and documentation PR&apos;s are always welcome.</p>
-<h2>Acknowledgments</h2>
-<p>Many of the algorithms used here are based off of different peoples&apos; code.
+<p>Performance, feature, and documentation PRs are always welcome.</p>
+<h2 id="readme-acknowledgments">Acknowledgments</h2>
+<p>Many of the algorithms used here are based off of different peoples' code.
 Thank you to:</p>
 <ul>
-<li>https://github.com/jkovacic/math/</li>
-<li>http://libit.sourceforge.net/math_8c-source.html</li>
+<li><a href="https://github.com/jkovacic/math/">https://github.com/jkovacic/math/</a></li>
+<li><a href="http://libit.sourceforge.net/math_8c-source.html">http://libit.sourceforge.net/math_8c-source.html</a></li>
 </ul>
-<h2>Contact</h2>
-<p>I can be reached at aymanalbaz98@gmail.com</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        Apache-2.0 License
-                    </p>
-                
+<h2 id="readme-contact">Contact</h2>
+<p>I can be reached at <a href="mailto:aymanalbaz98@gmail.com">aymanalbaz98@gmail.com</a></p>
 
-                
-                    <p> <a href="https://github.com/ayman-albaz/special-functions">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

@@ -1,107 +1,335 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>playdate · Nim Package Directory</title>
+  <meta name="description" content="Playdate Nim bindings with extra features.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/playdate.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="playdate · Nim Package Directory">
+  <meta property="og:description" content="Playdate Nim bindings with extra features.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/playdate.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/playdate.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="playdate · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="playdate · Nim Package Directory">
+  <meta name="twitter:description" content="Playdate Nim bindings with extra features.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/playdate.jpg">
+  <meta name="twitter:image:alt" content="playdate · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">playdate</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">playdate</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">bindings</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">wrapper</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">game</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">sdk</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">gamedev</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Playdate Nim bindings with extra features.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install playdate" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:playdate"
+           data-pagefind-sort="catalog:2133" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">playdate</h1>
+      <span class="version">0.26.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Playdate Nim bindings with extra features.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=playdate">playdate</a>
+      
+        <a class="tag" href="/?tag=bindings">bindings</a>
+      
+        <a class="tag" href="/?tag=wrapper">wrapper</a>
+      
+        <a class="tag" href="/?tag=game">game</a>
+      
+        <a class="tag" href="/?tag=sdk">sdk</a>
+      
+        <a class="tag" href="/?tag=gamedev">gamedev</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Nim Playdate <img src="https://github.com/samdze/playdate-nim/actions/workflows/build.yml/badge.svg" style="max-width: 100%;" alt="build workflow" /></h1>
-<p>  <img src="https://user-images.githubusercontent.com/19392104/211077589-09d1c9ee-02a4-4804-8c2b-6a8ad1850ec3.png" style="max-width: 100%;" alt="Playdate Simulator 2023-01-06 at 19 41 01" /></p>
-<h2>About</h2>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use playdate">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install playdate">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/samdze/playdate-nim">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Samuele Zolfanelli</dd>
+          <dt>Owner</dt> <dd>samdze</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-11-09</dd>
+          <dt>Stars</dt> <dd>81</dd>
+          
+          <dt>Forks</dt> <dd>3</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/samdze/playdate-nim/releases/tag/v0.26.0">v0.26.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/samdze/playdate-nim/blob/HEAD/playdate.nimble">playdate.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
+            
+              <li><a href="/pkg/argparse.html">argparse &gt;= 4.0.2</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>18</span></a>
+        
+        <a href="https://github.com/samdze/playdate-nim/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/samdze/playdate-nim/stargazers">81</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/samdze/playdate-nim/forks">3</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/samdze/playdate-nim/issues">4</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/samdze/playdate-nim/pulls">1</a></dd></div>
+  </dl>
+  <p>Repository created 2023-01-05. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 48</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 30 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 48. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2023: 48</title></rect>
+        
+          <rect x="11" y="60" width="8" height="40"><title>2024: 19</title></rect>
+        
+          <rect x="21" y="77" width="8" height="23"><title>2025: 11</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2023</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2023</dt><dd>48</dd><dt>2024</dt><dd>19</dd><dt>2025</dt><dd>11</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/samdze/playdate-nim/releases/tag/v0.26.0">v0.26.0</a><time datetime="2026-11-09">2026-11-09</time></td>
+          <td>2026-11-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/samdze/playdate-nim/releases/tag/v0.25.0">v0.25.0</a><time datetime="2026-07-29">2026-07-29</time></td>
+          <td>2026-07-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/samdze/playdate-nim/releases/tag/v0.24.0">v0.24.0</a><time datetime="2026-07-29">2026-07-29</time></td>
+          <td>2026-07-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/samdze/playdate-nim/releases/tag/v0.23.0">v0.23.0</a><time datetime="2026-01-08">2026-01-08</time></td>
+          <td>2026-01-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/samdze/playdate-nim/releases/tag/v0.22.0">v0.22.0</a><time datetime="2025-02-15">2025-02-15</time></td>
+          <td>2025-02-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/samdze/playdate-nim/releases/tag/v0.21.0">v0.21.0</a><time datetime="2024-12-28">2024-12-28</time></td>
+          <td>2024-12-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/samdze/playdate-nim/releases/tag/v0.20.0">v0.20.0</a><time datetime="2024-10-01">2024-10-01</time></td>
+          <td>2024-10-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/samdze/playdate-nim/releases/tag/v0.13.0">v0.13.0</a><time datetime="2024-01-18">2024-01-18</time></td>
+          <td>2024-01-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/samdze/playdate-nim/releases/tag/v0.12.0">v0.12.0</a><time datetime="2023-11-29">2023-11-29</time></td>
+          <td>2023-11-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/samdze/playdate-nim/releases/tag/v0.11.2">v0.11.2</a><time datetime="2023-11-18">2023-11-18</time></td>
+          <td>2023-11-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/samdze/playdate-nim/releases/tag/v0.11.0">v0.11.0</a><time datetime="2023-11-16">2023-11-16</time></td>
+          <td>2023-11-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/samdze/playdate-nim/releases/tag/v0.10.0">v0.10.0</a><time datetime="2023-08-03">2023-08-03</time></td>
+          <td>2023-08-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/samdze/playdate-nim/releases/tag/v0.9.3">v0.9.3</a><time datetime="2023-07-31">2023-07-31</time></td>
+          <td>2023-07-31</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/samdze/playdate-nim/releases/tag/v0.9.0">v0.9.0</a><time datetime="2023-07-29">2023-07-29</time></td>
+          <td>2023-07-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/samdze/playdate-nim/releases/tag/v0.8.5">v0.8.5</a><time datetime="2023-07-28">2023-07-28</time></td>
+          <td>2023-07-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/samdze/playdate-nim/releases/tag/v0.8.1">v0.8.1</a><time datetime="2023-07-12">2023-07-12</time></td>
+          <td>2023-07-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/samdze/playdate-nim/releases/tag/v0.7.2">v0.7.2</a><time datetime="2023-02-23">2023-02-23</time></td>
+          <td>2023-02-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/samdze/playdate-nim/releases/tag/v0.7.0">v0.7.0</a><time datetime="2023-02-04">2023-02-04</time></td>
+          <td>2023-02-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/samdze/playdate-nim/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-nim-playdate-">Nim Playdate <img src="https://github.com/samdze/playdate-nim/actions/workflows/build.yml/badge.svg" alt="build workflow" loading="lazy" /></h1>
+<p><img src="https://user-images.githubusercontent.com/19392104/211077589-09d1c9ee-02a4-4804-8c2b-6a8ad1850ec3.png" alt="Playdate Simulator 2023-01-06 at 19 41 01" loading="lazy" /></p>
+<h2 id="readme-about">About</h2>
 <p>Playdate Nim bindings, aiming to provide:</p>
 <ul>
 <li>C comparable performance</li>
@@ -111,21 +339,68 @@
 </ul>
 <p>The main takeaway is that, while this is to some extent a 1 to 1 mapping of the C API, it also adds extra features such as reference counted memory, OOP syntax, many other nice to haves and enhanced developer experience.</p>
 <p>The bindings are perfectly usable but a few breaking changes are expected on the road to v1.0.</p>
-<hr />
-<p>Here&apos;s a quick comparison between the main languages usable on the Playdate:
-Language | C | Lua | Nim  |
-:---- | ---- | ---- | ----
-<strong>Performance</strong> | ✔ Great | Decent | ✔ Great
-<strong>Memory Management</strong> | ✖ No management | ✔ Garbage collected | ✔ Reference counted
-<strong>Memory usage</strong> | ✔ Lowest | Acceptable | ✔ Low
-<strong>Typing</strong> | Static | Dynamic | Static
-<strong>API</strong> | Low level | High level | Mixed
-<strong>Syntax</strong> | Quite easy | ✔ Easiest &amp; concise | ✔ Easy &amp; concise
-<strong>Error checking</strong> | Basic compile + runtime | ✖ Mostly runtime | ✔ Compile time + runtime
-<strong>OOP</strong> | ✖ Not supported | ✔ Supported | ✔ Supported</p>
+<hr /><p>Here's a quick comparison between the main languages usable on the Playdate:</p>
+<table>
+<thead>
+<tr>
+<th align="left">Language</th>
+<th>C</th>
+<th>Lua</th>
+<th>Nim</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>Performance</strong></td>
+<td>✔ Great</td>
+<td>Decent</td>
+<td>✔ Great</td>
+</tr>
+<tr>
+<td align="left"><strong>Memory Management</strong></td>
+<td>✖ No management</td>
+<td>✔ Garbage collected</td>
+<td>✔ Reference counted</td>
+</tr>
+<tr>
+<td align="left"><strong>Memory usage</strong></td>
+<td>✔ Lowest</td>
+<td>Acceptable</td>
+<td>✔ Low</td>
+</tr>
+<tr>
+<td align="left"><strong>Typing</strong></td>
+<td>Static</td>
+<td>Dynamic</td>
+<td>Static</td>
+</tr>
+<tr>
+<td align="left"><strong>API</strong></td>
+<td>Low level</td>
+<td>High level</td>
+<td>Mixed</td>
+</tr>
+<tr>
+<td align="left"><strong>Syntax</strong></td>
+<td>Quite easy</td>
+<td>✔ Easiest &amp; concise</td>
+<td>✔ Easy &amp; concise</td>
+</tr>
+<tr>
+<td align="left"><strong>Error checking</strong></td>
+<td>Basic compile + runtime</td>
+<td>✖ Mostly runtime</td>
+<td>✔ Compile time + runtime</td>
+</tr>
+<tr>
+<td align="left"><strong>OOP</strong></td>
+<td>✖ Not supported</td>
+<td>✔ Supported</td>
+<td>✔ Supported</td>
+</tr>
+</tbody></table>
 <p>This package is an independent bindings library, not affiliated with Panic.</p>
-<h2>Getting Started</h2>
-<h3>Prerequisites</h3>
+<h2 id="readme-getting-started">Getting Started</h2>
+<h3 id="readme-prerequisites">Prerequisites</h3>
 <ul>
 <li>Playdate SDK</li>
 <li>Nim 2+ (<a href="https://marketplace.visualstudio.com/items?itemName=NimLang.nimlang">recommended extension for VSCode</a>)</li>
@@ -134,58 +409,78 @@ Language | C | Lua | Nim  |
 <li><a href="https://sdk.play.date/Inside%20Playdate%20with%20C.html#_prerequisites">SDK Prerequisites</a> based on OS, and <a href="https://code.visualstudio.com/docs/cpp/config-mingw">MinGW on Windows</a>.</li>
 </ul>
 <p>Make sure the <code>gcc-arm-none-eabi</code> toolchain being used is the one shipped with the Playdate SDK.
-If you&apos;re using a package manager like Homebrew, another <code>gcc-arm-none-eabi</code> installation could shadow the SDK toolchain.</p>
-<h3>Installation</h3>
+If you're using a package manager like Homebrew, another <code>gcc-arm-none-eabi</code> installation could shadow the SDK toolchain.</p>
+<h3 id="readme-installation">Installation</h3>
 <p>You can quickly start using the bindings opening the <code>playdate_example</code> project included in this repository.<br />
 If you want to start from scratch, here are the steps to follow:</p>
 <ol>
-<li>If you haven&apos;t done it already, start creating a folder (snake_case) and initializing your nimble package inside it running:</li>
-</ol>
-<pre>  <code>nimble init
-</code></pre>
+<li><p>If you haven't done it already, start creating a folder (snake_case) and initializing your nimble package inside it running:</p>
+<pre><code>nimble init</code></pre>
 <p>Choose <code>binary</code> as the package type.</p>
-<ol start="2">
-<li>Install the <code>playdate</code> package:</li>
+</li>
+<li><p>Install the <code>playdate</code> package:</p>
+<pre><code>nimble install playdate</code></pre>
+</li>
+<li><p>Add the <code>playdate</code> package as a dependency in your nimble file:</p>
+<pre><code>echo 'requires "playdate"' &gt;&gt; *.nimble;</code></pre>
+</li>
 </ol>
-<pre>  <code>nimble install playdate
-</code></pre>
-<ol start="3">
-<li>Add the <code>playdate</code> package as a dependency and configure the build tasks by running the following:</li>
-</ol>
-<pre>  <code>echo &apos;requires &quot;playdate&quot;&apos; &gt;&gt; *.nimble;
-echo &apos;include playdate/build/nimble&apos; &gt;&gt; *.nimble;
-echo &apos;include playdate/build/config&apos; &gt; config.nims;
-</code></pre>
-<ol start="4">
-<li>Finally, run this command to setup the structure of the project, which prepares your application to be compiled and bundled correctly:</li>
-</ol>
-<pre>  <code>nimble configure
-</code></pre>
-<h2>Usage</h2>
-<p>If you haven&apos;t done it already, install the package:</p>
-<pre>  <code>nimble install playdate
-</code></pre>
+<h2 id="readme-usage">Usage</h2>
 <p><code>playdate_example</code> contains a basic example of the bindings utilization.
 The example code is in <code>playdate_example/src/playdate_example.nim</code>.</p>
-<p>Here&apos;s also a minimal snippet to make a Nim application:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">playdate</span><span class="op">/</span><span class="ide">api</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">nimLogoBitmap</span>: <span class="ide">LCDBitmap</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">update</span>(): <span class="ide">int</span> {<span class="op">.</span><span class="ide">raises</span>: []<span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">nimLogoBitmap</span><span class="op">.</span><span class="ide">draw</span>(<span class="num">168</span>, <span class="num">88</span>, <span class="ide">kBitmapUnflipped</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># This is the application entrypoint and event handler</span></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">handler</span>(<span class="ide">event</span>: <span class="ide">PDSystemEvent</span>, <span class="ide">keycode</span>: <span class="ide">uint</span>) {<span class="op">.</span><span class="ide">raises</span>: []<span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> <span class="ide">event</span> <span class="op">==</span> <span class="ide">kEventInit</span>:</div></div><div class="line"><div class="line-content">        <span class="com"># Errors are handled through exceptions, this is an inline try/except</span></div></div><div class="line"><div class="line-content">        <span class="ide">nimLogoBitmap</span> <span class="op">=</span> <span class="kwd">try</span>: <span class="ide">playdate</span><span class="op">.</span><span class="ide">graphics</span><span class="op">.</span><span class="ide">newBitmap</span>(<span class="str">&quot;/images/nim_logo&quot;</span>) <span class="kwd">except</span>: <span class="kwd">nil</span></div></div><div class="line"><div class="line-content">        <span class="com"># playdate is the global PlaydateAPI instance, available when playdate/api is imported </span></div></div><div class="line"><div class="line-content">        <span class="ide">playdate</span><span class="op">.</span><span class="ide">system</span><span class="op">.</span><span class="ide">setUpdateCallback</span>(<span class="ide">update</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Used to setup the SDK entrypoint</span></div></div><div class="line"><div class="line-content"><span class="ide">initSDK</span>()</div></div>  </code></pre>
-<p>Compile the project (pdx) for the simulator using:</p>
-<pre>  <code class="language-sh">nimble simulator
-</code></pre>
+<p>Here's also a minimal snippet to make a Nim application:</p>
+<pre><code><span class="hljs-keyword">import</span> playdate/api
+
+<span class="hljs-keyword">var</span> nimLogoBitmap: <span class="hljs-type">LCDBitmap</span>
+
+<span class="hljs-keyword">proc</span> update(): <span class="hljs-type">int</span> <span class="hljs-meta">{.raises: [].}</span> =
+    nimLogoBitmap.draw(<span class="hljs-number">168</span>, <span class="hljs-number">88</span>, kBitmapUnflipped)
+
+<span class="hljs-comment"># This is the application entrypoint and event handler</span>
+<span class="hljs-keyword">proc</span> handler(event: <span class="hljs-type">PDSystemEvent</span>, keycode: <span class="hljs-type">uint</span>) <span class="hljs-meta">{.raises: [].}</span> =
+    <span class="hljs-keyword">if</span> event == kEventInit:
+        <span class="hljs-comment"># Errors are handled through exceptions, this is an inline try/except</span>
+        nimLogoBitmap = <span class="hljs-keyword">try</span>: playdate.graphics.newBitmap(<span class="hljs-string">"/images/nim_logo"</span>) <span class="hljs-keyword">except</span>: <span class="hljs-keyword">nil</span>
+        <span class="hljs-comment"># playdate is the global PlaydateAPI instance, available when playdate/api is imported</span>
+        playdate.system.setUpdateCallback(update)
+
+<span class="hljs-comment"># Used to setup the SDK entrypoint</span>
+initSDK()</code></pre>
+<p>Compile the project (pdx) for the simulator using the <code>pdn</code> binary that gets added when
+you ran <code>nimble install playdate</code>:</p>
+<pre><code>pdn simulator</code></pre>
 <p>For the device (pdx):</p>
-<pre>  <code class="language-sh">nimble device
-</code></pre>
-<p>For simulator + device (pdx):</p>
-<pre>  <code class="language-sh">nimble all
-</code></pre>
+<pre><code>pdn device</code></pre>
 <p>You can also build for simulator and launch it in one command:</p>
-<pre>  <code class="language-sh">nimble simulate
-</code></pre>
+<pre><code>pdn simulate</code></pre>
+<p>Note that the <code>pdn</code> command attempts to configure your environment as needed to
+complete the build. This includes creating a <code>pdxinfo</code> file automatically, updating your
+<code>config.nims</code>, and adding entries to your <code>.gitignore</code>. If you don't want this behavior, you
+can add the <code>--no-auto-config</code> flag, which will disable this.</p>
+<h3 id="readme-custom-pdxinfo-values">Custom pdxinfo values</h3>
+<p>Running <code>pdn</code> will automatically generate a <code>pdxinfo</code> file based on the project
+details in your packages <code>nimble</code> file. If you need to customize these values, you can
+add a <code>pdxinfo</code> file to the root of your package.</p>
+<h2 id="readme-examples">Examples</h2>
 <p>The example project <code>playdate_example</code> also contains VSCode launch configurations to build, start and debug your Nim application from the editor.</p>
-<p>Each project contains a <code>config.nims</code> file that can be edited to customize how the project should be built, e.g. adding libraries or other external code.<br />
-Here&apos;s an example of a <code>config.nims</code> that links a pre-built static library called chipmunk:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">include</span> <span class="ide">playdate</span><span class="op">/</span><span class="ide">build</span><span class="op">/</span><span class="ide">config</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Add a search path for libraries based on OS.</span></div></div><div class="line"><div class="line-content"><span class="kwd">if</span> <span class="ide">defined</span>(<span class="ide">device</span>):</div></div><div class="line"><div class="line-content">    <span class="ide">switch</span>(<span class="str">&quot;passL&quot;</span>, <span class="str">&quot;-L&quot;</span> <span class="op">&amp;</span> <span class="ide">getCurrentDir</span>() <span class="op">/</span> <span class="str">&quot;lib&quot;</span> <span class="op">/</span> <span class="str">&quot;device&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">elif</span> <span class="ide">defined</span>(<span class="ide">windows</span>):</div></div><div class="line"><div class="line-content">    <span class="ide">switch</span>(<span class="str">&quot;passL&quot;</span>, <span class="str">&quot;-L&quot;</span> <span class="op">&amp;</span> <span class="ide">getCurrentDir</span>() <span class="op">/</span> <span class="str">&quot;lib&quot;</span> <span class="op">/</span> <span class="str">&quot;windows&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">elif</span> <span class="ide">defined</span>(<span class="ide">macosx</span>):</div></div><div class="line"><div class="line-content">    <span class="ide">switch</span>(<span class="str">&quot;passL&quot;</span>, <span class="str">&quot;-L&quot;</span> <span class="op">&amp;</span> <span class="ide">getCurrentDir</span>() <span class="op">/</span> <span class="str">&quot;lib&quot;</span> <span class="op">/</span> <span class="str">&quot;macos&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">elif</span> <span class="ide">defined</span>(<span class="ide">linux</span>):</div></div><div class="line"><div class="line-content">    <span class="ide">switch</span>(<span class="str">&quot;passL&quot;</span>, <span class="str">&quot;-L&quot;</span> <span class="op">&amp;</span> <span class="ide">getCurrentDir</span>() <span class="op">/</span> <span class="str">&quot;lib&quot;</span> <span class="op">/</span> <span class="str">&quot;linux&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;Platform not supported!&quot;</span></div></div><div class="line"><div class="line-content"><span class="com"># Link the chipmunk library.</span></div></div><div class="line"><div class="line-content"><span class="ide">switch</span>(<span class="str">&quot;passL&quot;</span>, <span class="str">&quot;-lchipmunk&quot;</span>)</div></div>  </code></pre>
-<h2>Interoperability with Lua</h2>
+<p>Each project contains a <code>config.nims</code> file that can be edited to customize how the project should be built, e.g. adding libraries or other external code.</p>
+<p>Here's an example of a <code>config.nims</code> that links a pre-built static library called chipmunk:</p>
+<pre><code><span class="hljs-keyword">include</span> playdate/build/config
+
+<span class="hljs-comment"># Add a search path for libraries based on OS.</span>
+<span class="hljs-keyword">if</span> defined(device):
+    switch(<span class="hljs-string">"passL"</span>, <span class="hljs-string">"-L"</span> &amp; getCurrentDir() / <span class="hljs-string">"lib"</span> / <span class="hljs-string">"device"</span>)
+<span class="hljs-keyword">elif</span> defined(windows):
+    switch(<span class="hljs-string">"passL"</span>, <span class="hljs-string">"-L"</span> &amp; getCurrentDir() / <span class="hljs-string">"lib"</span> / <span class="hljs-string">"windows"</span>)
+<span class="hljs-keyword">elif</span> defined(macosx):
+    switch(<span class="hljs-string">"passL"</span>, <span class="hljs-string">"-L"</span> &amp; getCurrentDir() / <span class="hljs-string">"lib"</span> / <span class="hljs-string">"macos"</span>)
+<span class="hljs-keyword">elif</span> defined(linux):
+    switch(<span class="hljs-string">"passL"</span>, <span class="hljs-string">"-L"</span> &amp; getCurrentDir() / <span class="hljs-string">"lib"</span> / <span class="hljs-string">"linux"</span>)
+<span class="hljs-keyword">else</span>:
+    echo <span class="hljs-string">"Platform not supported!"</span>
+<span class="hljs-comment"># Link the chipmunk library.</span>
+switch(<span class="hljs-string">"passL"</span>, <span class="hljs-string">"-lchipmunk"</span>)</code></pre>
+<h2 id="readme-interoperability-with-lua">Interoperability with Lua</h2>
 <p>Nim can be used together with Lua.
 There are two ways you can use Nim and Lua in the same project:</p>
 <ol>
@@ -193,91 +488,43 @@ There are two ways you can use Nim and Lua in the same project:</p>
 <li>The main loop is defined in Lua, but you want to call Nim functions.</li>
 </ol>
 <p>Either way, you can provide Lua with your Nim functions during Lua initialization:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">nimInsideLua</span>(<span class="ide">state</span>: <span class="ide">LuaStatePtr</span>): <span class="ide">cint</span> {<span class="op">.</span><span class="ide">cdecl</span>, <span class="ide">raises</span>: []<span class="op">.</span>} <span class="op">=</span> <span class="op">...</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Application entrypoint and event handler</span></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">handler</span>(<span class="ide">event</span>: <span class="ide">PDSystemEvent</span>, <span class="ide">keycode</span>: <span class="ide">uint</span>) {<span class="op">.</span><span class="ide">raises</span>: []<span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> <span class="ide">event</span> <span class="op">==</span> <span class="ide">kEventInitLua</span>: <span class="com"># Lua initialization event</span></div></div><div class="line"><div class="line-content">        <span class="com"># Add a function `nimInsideLua` to the Lua environment</span></div></div><div class="line"><div class="line-content">        <span class="ide">playdate</span><span class="op">.</span><span class="ide">lua</span><span class="op">.</span><span class="ide">addFunction</span>(<span class="ide">nimInsideLua</span>, <span class="str">&quot;nimInsideLua&quot;</span>)</div></div><div class="line"><div class="line-content">        <span class="com"># If you want to use Nim to define the main loop, set the update callback</span></div></div><div class="line"><div class="line-content">        <span class="ide">playdate</span><span class="op">.</span><span class="ide">system</span><span class="op">.</span><span class="ide">setUpdateCallback</span>(<span class="ide">update</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> nimInsideLua(state: <span class="hljs-type">LuaStatePtr</span>): <span class="hljs-type">cint</span> <span class="hljs-meta">{.cdecl, raises: [].}</span> = ...
+
+<span class="hljs-comment"># Application entrypoint and event handler</span>
+<span class="hljs-keyword">proc</span> handler(event: <span class="hljs-type">PDSystemEvent</span>, keycode: <span class="hljs-type">uint</span>) <span class="hljs-meta">{.raises: [].}</span> =
+    <span class="hljs-keyword">if</span> event == kEventInitLua: <span class="hljs-comment"># Lua initialization event</span>
+        <span class="hljs-comment"># Add a function `nimInsideLua` to the Lua environment</span>
+        playdate.lua.addFunction(nimInsideLua, <span class="hljs-string">"nimInsideLua"</span>)
+        <span class="hljs-comment"># If you want to use Nim to define the main loop, set the update callback</span>
+        playdate.system.setUpdateCallback(update)</code></pre>
 <p>Calling a Lua function from Nim:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">try</span>:</div></div><div class="line"><div class="line-content">    <span class="com"># Push the argument first </span></div></div><div class="line"><div class="line-content">    <span class="ide">playdate</span><span class="op">.</span><span class="ide">lua</span><span class="op">.</span><span class="ide">pushInt</span>(<span class="num">5</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">playdate</span><span class="op">.</span><span class="ide">lua</span><span class="op">.</span><span class="ide">callFunction</span>(<span class="str">&quot;funcWithOneArgument&quot;</span>, <span class="num">1</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">except</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">playdate</span><span class="op">.</span><span class="ide">system</span><span class="op">.</span><span class="ide">logToConsole</span>(<span class="ide">getCurrentExceptionMsg</span>())</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">try</span>:
+    <span class="hljs-comment"># Push the argument first</span>
+    playdate.lua.pushInt(<span class="hljs-number">5</span>)
+    playdate.lua.callFunction(<span class="hljs-string">"funcWithOneArgument"</span>, <span class="hljs-number">1</span>)
+<span class="hljs-keyword">except</span>:
+    playdate.system.logToConsole(getCurrentExceptionMsg())</code></pre>
 <hr />
-<p>This project is a work in progress, here&apos;s what is missing right now:</p>
+<p>This project is a work in progress, here's what is missing right now:</p>
 <ul>
 <li>various playdate.sound funcionalities (but FilePlayer, SamplePlayer and SoundSequence are available)</li>
 <li>playdate.json, but you can use Nim std/json, which is very convenient</li>
 <li>advanced playdate.lua features, but basic Lua interop is available</li>
 </ul>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/samdze/playdate-nim">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

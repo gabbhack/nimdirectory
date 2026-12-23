@@ -1,112 +1,442 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>nimjl · Nim Package Directory</title>
+  <meta name="description" content="Nim Julia bridge">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/nimjl.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="nimjl · Nim Package Directory">
+  <meta property="og:description" content="Nim Julia bridge">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/nimjl.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nimjl.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="nimjl · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="nimjl · Nim Package Directory">
+  <meta name="twitter:description" content="Nim Julia bridge">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nimjl.jpg">
+  <meta name="twitter:image:alt" content="nimjl · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">nimjl</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">Julia</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">Nim</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">Bridge</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">SciNim</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">Scientific</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">Computing</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Nim Julia bridge</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install nimjl" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nimjl"
+           data-pagefind-sort="catalog:1720" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">nimjl</h1>
+      <span class="version">0.9.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Nim Julia bridge</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=Julia">Julia</a>
+      
+        <a class="tag" href="/?tag=Nim">Nim</a>
+      
+        <a class="tag" href="/?tag=Bridge">Bridge</a>
+      
+        <a class="tag" href="/?tag=SciNim">SciNim</a>
+      
+        <a class="tag" href="/?tag=Scientific">Scientific</a>
+      
+        <a class="tag" href="/?tag=Computing">Computing</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Nim-Julia bridge</h1>
-<p>  <img src="https://github.com/Clonkk/nimjl/actions/workflows/ci.yml/badge.svg" style="max-width: 100%;" alt="workflow" /></p>
-<h2>Prerequisite</h2>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use nimjl">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install nimjl">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/SciNim/nimjl">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Regis Caillaud</dd>
+          <dt>Owner</dt> <dd>SciNim</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-01-20</dd>
+          <dt>Stars</dt> <dd>56</dd>
+          
+          <dt>Forks</dt> <dd>2</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/SciNim/nimjl/releases/tag/v0.9.0">v0.9.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/SciNim/nimjl/blob/HEAD/nimjl.nimble">nimjl.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.4.0</a></li>
+            
+              <li><a href="/pkg/arraymancer.html">arraymancer &gt;= 0.7.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>33</span></a>
+        
+        <a href="https://github.com/SciNim/nimjl/blob/HEAD/readme.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/SciNim/nimjl/stargazers">56</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/SciNim/nimjl/forks">2</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/SciNim/nimjl/issues">1</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/SciNim/nimjl/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2020-06-16. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 12</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 20 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 12. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2024: 12</title></rect>
+        
+          <rect x="11" y="67" width="8" height="33"><title>2025: 4</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2024</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2024</dt><dd>12</dd><dt>2025</dt><dd>4</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.9.0">v0.9.0</a><time datetime="2026-01-20">2026-01-20</time></td>
+          <td>2026-01-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.8.4">v0.8.4</a><time datetime="2024-11-04">2024-11-04</time></td>
+          <td>2024-11-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.8.3">v0.8.3</a><time datetime="2024-05-29">2024-05-29</time></td>
+          <td>2024-05-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.8.2">v0.8.2</a><time datetime="2024-03-27">2024-03-27</time></td>
+          <td>2024-03-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.8.0">v0.8.0</a><time datetime="2023-08-30">2023-08-30</time></td>
+          <td>2023-08-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.7.6">v0.7.6</a><time datetime="2023-02-22">2023-02-22</time></td>
+          <td>2023-02-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.7.5">v0.7.5</a><time datetime="2022-07-07">2022-07-07</time></td>
+          <td>2022-07-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.7.4">v0.7.4</a><time datetime="2022-06-14">2022-06-14</time></td>
+          <td>2022-06-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.7.3">v0.7.3</a><time datetime="2022-04-11">2022-04-11</time></td>
+          <td>2022-04-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.7.2">v0.7.2</a><time datetime="2022-04-06">2022-04-06</time></td>
+          <td>2022-04-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.7.1">v0.7.1</a><time datetime="2022-04-04">2022-04-04</time></td>
+          <td>2022-04-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.7.0">v0.7.0</a><time datetime="2022-01-04">2022-01-04</time></td>
+          <td>2022-01-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.6.3">v0.6.3</a><time datetime="2021-11-05">2021-11-05</time></td>
+          <td>2021-11-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.6.2">v0.6.2</a><time datetime="2021-10-25">2021-10-25</time></td>
+          <td>2021-10-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.6.1">v0.6.1</a><time datetime="2021-10-14">2021-10-14</time></td>
+          <td>2021-10-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.6.0">v0.6.0</a><time datetime="2021-10-08">2021-10-08</time></td>
+          <td>2021-10-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.5.9">v0.5.9</a><time datetime="2021-10-05">2021-10-05</time></td>
+          <td>2021-10-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.5.8">v0.5.8</a><time datetime="2021-09-29">2021-09-29</time></td>
+          <td>2021-09-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.5.7">v0.5.7</a><time datetime="2021-08-16">2021-08-16</time></td>
+          <td>2021-08-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.5.6">v0.5.6</a><time datetime="2021-07-22">2021-07-22</time></td>
+          <td>2021-07-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.5.5">v0.5.5</a><time datetime="2021-07-15">2021-07-15</time></td>
+          <td>2021-07-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.5.4">v0.5.4</a><time datetime="2021-07-01">2021-07-01</time></td>
+          <td>2021-07-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.5.3">v0.5.3</a><time datetime="2021-06-24">2021-06-24</time></td>
+          <td>2021-06-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.5.2">v0.5.2</a><time datetime="2021-05-25">2021-05-25</time></td>
+          <td>2021-05-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.5.1">v0.5.1</a><time datetime="2021-05-21">2021-05-21</time></td>
+          <td>2021-05-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.5.0">v0.5.0</a><time datetime="2021-05-19">2021-05-19</time></td>
+          <td>2021-05-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.4.5">v0.4.5</a><time datetime="2021-04-02">2021-04-02</time></td>
+          <td>2021-04-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.4.4">v0.4.4</a><time datetime="2021-03-25">2021-03-25</time></td>
+          <td>2021-03-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.4.3">v0.4.3</a><time datetime="2021-03-22">2021-03-22</time></td>
+          <td>2021-03-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.4.2">v0.4.2</a><time datetime="2021-03-18">2021-03-18</time></td>
+          <td>2021-03-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.4.1">v0.4.1</a><time datetime="2021-03-10">2021-03-10</time></td>
+          <td>2021-03-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.4.0">v0.4.0</a><time datetime="2021-03-08">2021-03-08</time></td>
+          <td>2021-03-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/nimjl/releases/tag/v0.3.0">v0.3.0</a> <small>Pre-release</small><time datetime="2021-02-26">2021-02-26</time></td>
+          <td>2021-02-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/SciNim/nimjl/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-nim-julia-bridge">Nim-Julia bridge</h1>
+<p><img src="https://github.com/Clonkk/nimjl/actions/workflows/ci.yml/badge.svg" alt="workflow" loading="lazy" /></p>
+<h2 id="readme-prerequisite">Prerequisite</h2>
 <ul>
 <li>Install Julia version 1.5.3 or above. Version 1.6.6 or above is recommended.</li>
-<li><code>julia</code> executable must be in your path.
-<ul>
-<li>By-default, <code>nimjl</code> will use Julia&apos;s <code>Sys.BINDIR</code> parent directory as the installation folder of Julia.</li>
+<li><code>julia</code> executable must be in your path.<ul>
+<li>By-default, <code>nimjl</code> will use Julia's <code>Sys.BINDIR</code> parent directory as the installation folder of Julia.</li>
 <li>If you want <code>nimjl</code> to use a specific Julia installation, set the environment variable <code>JULIA_PATH</code> to the root of the installation folder.</li>
 </ul>
 </li>
@@ -114,68 +444,56 @@
 </ul>
 <p>After this steps, <code>$JULIA_PATH/include</code> should points to Julia header and <code>$JULIA_PATH/lib</code> should point to <code>libjulia.so</code></p>
 <p>You can also install Julia locally by running <code>nimble install julia</code>, in that case it will install Julia in the <code>third_party</code> folder</p>
-<h2>Ressources</h2>
+<h2 id="readme-ressources">Ressources</h2>
 <p>How to embed Julia w/ C :</p>
 <ul>
-<li>
-<p>https://docs.julialang.org/en/v1/manual/embedding/index.html#Working-with-Arrays-1</p>
+<li><p><a href="https://docs.julialang.org/en/v1/manual/embedding/index.html#Working-with-Arrays-1">https://docs.julialang.org/en/v1/manual/embedding/index.html#Working-with-Arrays-1</a></p>
 </li>
-<li>
-<p>https://github.com/JuliaLang/julia/tree/master/test/embedding</p>
+<li><p><a href="https://github.com/JuliaLang/julia/tree/master/test/embedding">https://github.com/JuliaLang/julia/tree/master/test/embedding</a></p>
 </li>
-<li>
-<p>Read the Scinim getting-started <a href="https://scinim.github.io/getting-started/external_language_integration/julia/basics.html">chapter on Nimjl</a></p>
+<li><p>Read the Scinim getting-started <a href="https://scinim.github.io/getting-started/external_language_integration/julia/basics.html">chapter on Nimjl</a></p>
 </li>
-<li>
-<p><code>legacy/</code> folder contains previous experiment and examples of wrapping in C.</p>
+<li><p><code>legacy/</code> folder contains previous experiment and examples of wrapping in C.</p>
 </li>
-<li>
-<p><code>tests/testfull.nim</code> is thet test suite</p>
+<li><p><code>tests/testfull.nim</code> is thet test suite</p>
 </li>
-<li>
-<p><code>examples/</code> contains several examples</p>
+<li><p><code>examples/</code> contains several examples</p>
 </li>
 </ul>
-<h2>Next steps</h2>
+<h2 id="readme-next-steps">Next steps</h2>
 <p>Julia is mostly oriented towards numerical computing so Arrays are THE most important data structure to support</p>
-<h3>In-progress</h3>
+<h3 id="readme-in-progress">In-progress</h3>
 <p>Mostly quality-of-life improvements, especially when handling arrays.</p>
 <ul>
-<li>Improve Julia Arrays interop. from Nim.
-<ul>
+<li>Improve Julia Arrays interop. from Nim.<ul>
 <li>Supports complex Arrays</li>
 <li>map / apply / reduce /fold</li>
 </ul>
 </li>
 </ul>
-<h3>Backlog</h3>
+<h3 id="readme-backlog">Backlog</h3>
 <ul>
 <li>Support Julia chaining syntax</li>
 <li>Add support for Enum types</li>
 </ul>
-<h2>Limitations</h2>
+<h2 id="readme-limitations">Limitations</h2>
 <ul>
-<li>
-<p>Avoid using global scope for Julia function call. Always have everything inse proc / func. It&apos;s good practice anyway</p>
+<li><p>Avoid using global scope for Julia function call. Always have everything inse proc / func. It's good practice anyway</p>
 </li>
-<li>
-<p>Value conversion Nim -&gt; Julia are done <strong>by copy</strong>.</p>
+<li><p>Value conversion Nim -&gt; Julia are done <strong>by copy</strong>.</p>
 <ul>
 <li>Arrays are an exception to this rule and can be created from buffer / are accessible using a buffer.</li>
 </ul>
 </li>
-<li>
-<p>Value conversion Julia -&gt; Nim s always done <strong>by copy</strong></p>
+<li><p>Value conversion Julia -&gt; Nim s always done <strong>by copy</strong></p>
 <ul>
 <li>When using Arrays you can access the buffer as <code>ptr UncheckedArray</code> of the Julia Arrays with <code>rawData()</code>.</li>
 <li>Using <code>to(seq[T])</code> or <code>to(Tensor[T])</code> perform a <code>copyMem</code> of <code>jlArray.rawData()</code> in your seq/Tensor</li>
 </ul>
 </li>
-<li>
-<p>Julia allocated arrays only goes up to 3 dimensions (but Arrays can be allocated in Nim)</p>
+<li><p>Julia allocated arrays only goes up to 3 dimensions (but Arrays can be allocated in Nim)</p>
 </li>
-<li>
-<p>Linux / WSL supports only</p>
+<li><p>Linux / WSL supports only</p>
 <ul>
 <li>Windows dynamic library linking is different than Linux.</li>
 <li>If you need Windows support, consider opening an issue or a PR :).</li>
@@ -183,117 +501,171 @@
 </ul>
 </li>
 </ul>
-<h1>Examples &amp; tips</h1>
-<h2>Examples</h2>
+<h1 id="readme-examples--tips">Examples &amp; tips</h1>
+<h2 id="readme-examples">Examples</h2>
 <p>Here is the basic example:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nimjl</span></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">main</span>() <span class="op">=</span></div></div><div class="line"><div class="line-content"> <span class="ide">Julia</span><span class="op">.</span><span class="ide">init</span>() <span class="com"># Initialize Julia VM. Subsequent call will be ignored</span></div></div><div class="line"><div class="line-content"> </div></div><div class="line"><div class="line-content"> <span class="kwd">var</span> <span class="ide">myval</span> <span class="op">=</span> <span class="num">4.0&apos;f64</span></div></div><div class="line"><div class="line-content"> <span class="com"># Call Julia function &quot;sqrt&quot; and convert the result to a float</span></div></div><div class="line"><div class="line-content"> <span class="kwd">var</span> <span class="ide">res</span> <span class="op">=</span> <span class="ide">Julia</span><span class="op">.</span><span class="ide">sqrt</span>(<span class="ide">myval</span>)<span class="op">.</span><span class="ide">to</span>(<span class="ide">float64</span>)</div></div><div class="line"><div class="line-content"> <span class="ide">echo</span> <span class="ide">res</span> <span class="com"># 2.0</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">when</span> <span class="ide">isMainModule</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">main</span>()</div></div>  </code></pre>
-<p>JlVmExit() seems optionnal. It&apos;s present in the C API but not calling it doesn&apos;t seem to cause any problem.</p>
+<pre><code><span class="hljs-keyword">import</span> nimjl
+<span class="hljs-keyword">proc</span> main() =
+ <span class="hljs-type">Julia</span>.init() <span class="hljs-comment"># Initialize Julia VM. Subsequent call will be ignored</span>
+
+ <span class="hljs-keyword">var</span> myval = <span class="hljs-number">4</span>.<span class="hljs-number">0'f64</span>
+ <span class="hljs-comment"># Call Julia function "sqrt" and convert the result to a float</span>
+ <span class="hljs-keyword">var</span> res = <span class="hljs-type">Julia</span>.sqrt(myval).to(<span class="hljs-type">float64</span>)
+ echo res <span class="hljs-comment"># 2.0</span>
+
+<span class="hljs-keyword">when</span> isMainModule:
+  main()
+
+</code></pre>
+<p>JlVmExit() seems optionnal. It's present in the C API but not calling it doesn't seem to cause any problem.</p>
 <p>Nonetheless, if you use OS resources from Julia it is probably better to call Julia.exit() / JlVmExit() for a clean exit.</p>
-<h2>Setting up Julia dependency</h2>
+<h2 id="readme-system-images-v090">System Images (v0.9.0+)</h2>
+<p>For faster startup times, you can create and load precompiled Julia system images:</p>
+<pre><code><span class="hljs-keyword">import</span> nimjl/sysimage
+
+<span class="hljs-comment"># Create a system image with packages and code</span>
+createAppSysImage(
+  <span class="hljs-string">"myapp.so"</span>,
+  packages = [<span class="hljs-string">"DataFrames"</span>, <span class="hljs-string">"Plots"</span>],
+  sourceFiles = [<span class="hljs-string">"init.jl"</span>],
+  sourceDirs = [<span class="hljs-string">"src/"</span>]  <span class="hljs-comment"># Includes all .jl files recursively</span>
+)
+
+<span class="hljs-comment"># Initialize Julia with the custom image</span>
+initWithSysImage(<span class="hljs-string">"myapp.so"</span>)</code></pre>
+<p>System images eliminate recompilation overhead and allow distributing precompiled binaries.</p>
+<h2 id="readme-error-handling-v090">Error Handling (v0.9.0+)</h2>
+<p>Enhanced error messages with Julia stack traces in debug mode:</p>
+<pre><code><span class="hljs-keyword">try</span>:
+  <span class="hljs-keyword">discard</span> <span class="hljs-type">Julia</span>.myFunction(<span class="hljs-number">42</span>)
+<span class="hljs-keyword">except</span> <span class="hljs-type">JlError</span> <span class="hljs-keyword">as</span> e:
+  echo <span class="hljs-string">"Julia error: "</span>, e.msg  <span class="hljs-comment"># Includes context and stack trace</span>
+<span class="hljs-keyword">except</span> <span class="hljs-type">JlInitError</span> <span class="hljs-keyword">as</span> e:
+  echo <span class="hljs-string">"VM not initialized: "</span>, e.msg</code></pre>
+<h2 id="readme-setting-up-julia-dependency">Setting up Julia dependency</h2>
 <ul>
-<li>It is now possible to embed Julia files inside a Nim compiled binary to easily distribute Julia code. To make distribution possible, an API to call <code>Pkg.add(&quot;...&quot;)</code> has also been added <strong>with version number easy to specify</strong>.</li>
+<li>It is now possible to embed Julia files inside a Nim compiled binary to easily distribute Julia code. To make distribution possible, an API to call <code>Pkg.add("...")</code> has also been added <strong>with version number easy to specify</strong>.</li>
 </ul>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nimjl</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">Julia</span><span class="op">.</span><span class="ide">init</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">Pkg</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">add</span>(<span class="ide">name</span><span class="op">=</span><span class="str">&quot;Polynomials&quot;</span>, <span class="ide">version</span><span class="op">=</span><span class="str">&quot;3.0.0&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">add</span>(<span class="ide">name</span><span class="op">=</span><span class="str">&quot;LinearAlgebra&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">add</span>(<span class="str">&quot;DSP&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">add</span>(<span class="ide">name</span><span class="op">=</span><span class="str">&quot;Wavelets&quot;</span>, <span class="ide">version</span><span class="op">=</span><span class="str">&quot;0.9.4&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">Embed</span>:</div></div><div class="line"><div class="line-content">    <span class="com"># embed all files with &apos;*.jl&apos; extension in folder ``JuliaToolBox/``</span></div></div><div class="line"><div class="line-content">    <span class="ide">dir</span>(<span class="str">&quot;JuliaToolBox/&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="com"># embed all files with &apos;*.jl&apos; extension in the folder of he source file (at compilation) i.e. ``getProjectPath()`` </span></div></div><div class="line"><div class="line-content">    <span class="ide">thisDir</span>()</div></div><div class="line"><div class="line-content">    <span class="com"># embed specific file; path should be relative to ``getProjectPath()``</span></div></div><div class="line"><div class="line-content">    <span class="ide">file</span>(<span class="str">&quot;localfile.jl&quot;</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> nimjl
+
+<span class="hljs-type">Julia</span>.init:
+  <span class="hljs-type">Pkg</span>:
+    add(name=<span class="hljs-string">"Polynomials"</span>, version=<span class="hljs-string">"3.0.0"</span>)
+    add(name=<span class="hljs-string">"LinearAlgebra"</span>)
+    add(<span class="hljs-string">"DSP"</span>)
+    add(name=<span class="hljs-string">"Wavelets"</span>, version=<span class="hljs-string">"0.9.4"</span>)
+
+  <span class="hljs-type">Embed</span>:
+    <span class="hljs-comment"># embed all files with '*.jl' extension in folder ``JuliaToolBox/``</span>
+    dir(<span class="hljs-string">"JuliaToolBox/"</span>)
+    <span class="hljs-comment"># embed all files with '*.jl' extension in the folder of he source file (at compilation) i.e. ``getProjectPath()``</span>
+    thisDir()
+    <span class="hljs-comment"># embed specific file; path should be relative to ``getProjectPath()``</span>
+    file(<span class="hljs-string">"localfile.jl"</span>)</code></pre>
 <p>Note that the order of the file matters.
 See examples/ex09_embed_file.nim for a concrete example.</p>
 <p>Take a look at <code>tests/</code> or <code>examples/</code> folder for typical examples.</p>
 <ul>
-<li>You can use Pkg: activate() to setup a virtual env
-<ul>
+<li>You can use Pkg: activate() to setup a virtual env<ul>
 <li>Alternatively, you can embed a Julia file that setup your environment and dependencies and embed it <strong>first</strong>.</li>
 <li>Because files are evaluated in the order they are embedded, it will deterine the env for all the other files.</li>
 </ul>
 </li>
 </ul>
-<h2>Debugging</h2>
+<h2 id="readme-cross-compilation">Cross-Compilation</h2>
+<p><code>nimjl</code> supports cross-compilation for scenarios where you need to compile for a different architecture than your host machine (e.g., compiling on x86_64 for ARM64, or on macOS for Linux).</p>
+<h3 id="readme-prerequisites">Prerequisites</h3>
+<p><strong>Important</strong>: Cross-compilation requires the target architecture Julia libraries to be available on your build machine. You must specify the path using either:</p>
 <ul>
-<li>
-<p>Most error will come from incorrect type passed between Julia and Nim. Check function interface and return type first.</p>
+<li>The <code>-d:JuliaPath="/path/to/target-julia"</code> compile flag, OR</li>
+<li>The <code>JULIA_PATH</code> environment variable</li>
+</ul>
+<h3 id="readme-usage">Usage</h3>
+<p>Enable cross-compilation mode by adding the <code>-d:nimjl_cross_compile</code> flag:</p>
+<pre><code><span class="hljs-comment"># Using compile flag (recommended for explicit control)</span>
+nim c <span class="hljs-attr">-d</span>:nimjl_cross_compile \
+     <span class="hljs-attr">-d</span>:JuliaPath=<span class="hljs-string">"/path/to/arm64-julia"</span> \
+     <span class="hljs-attr">--cpu</span>:arm64 <span class="hljs-attr">--os</span>:linux \
+     myapp.nim
+
+<span class="hljs-comment"># Using environment variable</span>
+<span class="hljs-built_in">export</span> JULIA_PATH=/path/to/arm64-julia
+nim c <span class="hljs-attr">-d</span>:nimjl_cross_compile <span class="hljs-attr">--cpu</span>:arm64 <span class="hljs-attr">--os</span>:linux myapp.nim</code></pre>
+<h3 id="readme-how-it-works">How It Works</h3>
+<p><strong>Normal Mode</strong> (default):</p>
+<ul>
+<li>Queries the Julia binary at compile time: <code>julia -E VERSION</code></li>
+<li>Most reliable, but requires Julia to be installed and runnable on the host</li>
+<li>Auto-detects Julia from <code>julia</code> in PATH if not specified</li>
+</ul>
+<p><strong>Cross-Compilation Mode</strong> (<code>-d:nimjl_cross_compile</code>):</p>
+<ul>
+<li>Extracts Julia version from the library filename instead</li>
+<li>macOS: <code>libjulia.1.11.7.dylib</code> → version 1.11.7</li>
+<li>Linux: <code>libjulia.so.1.11.7</code> → version 1.11.7</li>
+<li>Allows compilation when target Julia binary isn't runnable on host</li>
+<li><strong>Requires explicit path</strong> via <code>-d:JuliaPath</code> or <code>JULIA_PATH</code> environment variable</li>
+</ul>
+<h3 id="readme-example-compiling-for-arm64-linux-from-x86_64-macos">Example: Compiling for ARM64 Linux from x86_64 macOS</h3>
+<pre><code><span class="hljs-comment"># Install ARM64 Julia libraries in a known location</span>
+<span class="hljs-built_in">export</span> JULIA_PATH=/path/to/arm64-julia
+
+<span class="hljs-comment"># Cross-compile with Nim</span>
+nim c <span class="hljs-attr">-d</span>:nimjl_cross_compile \
+     <span class="hljs-attr">--cpu</span>:arm64 \
+     <span class="hljs-attr">--os</span>:linux \
+     <span class="hljs-attr">-d</span>:JuliaPath=<span class="hljs-string">"/path/to/arm64-julia"</span> \
+     myapp.nim</code></pre>
+<h3 id="readme-validation">Validation</h3>
+<p>To validate cross-compilation worked correctly:</p>
+<ol>
+<li><p><strong>Check library dependencies</strong>:</p>
+<pre><code><span class="hljs-comment"># On Linux:</span>
+ldd myapp | grep julia
+<span class="hljs-comment"># On macOS:</span>
+otool <span class="hljs-attr">-L</span> myapp | grep julia</code></pre>
+<p>Should show paths to the correct Julia libraries</p>
 </li>
-<li>
-<p>If you have random segfault that are non-reproductible, that may be a cause of the Julia GC cleaning memory that Nim uses. Consider using jlGcRoot.</p>
+<li><p><strong>Verify architecture</strong>:</p>
+<pre><code><span class="hljs-comment"># On Linux:</span>
+file myapp
+<span class="hljs-comment"># On macOS:</span>
+lipo <span class="hljs-attr">-info</span> myapp</code></pre>
+<p>Should show the target architecture (e.g., ARM64, x86_64)</p>
 </li>
-<li>
-<p>If you do not work with fixed version package for Julia, you are at risk of code breaking when packages are updated / upgraded.</p>
+<li><p><strong>Check embedded version</strong>:</p>
+<pre><code>strings myapp | grep <span class="hljs-string">"Nimjl&gt; Using"</span></code></pre>
+<p>Should show the Julia version extracted from the library</p>
+</li>
+<li><p><strong>Runtime test</strong>:
+Transfer the binary to the target platform and run it. If Julia initialization succeeds, the cross-compilation worked correctly.</p>
+</li>
+</ol>
+<h2 id="readme-debugging">Debugging</h2>
+<ul>
+<li><p>Most error will come from incorrect type passed between Julia and Nim. Check function interface and return type first.</p>
+</li>
+<li><p>If you have random segfault that are non-reproductible, that may be a cause of the Julia GC cleaning memory that Nim uses. Consider using jlGcRoot.</p>
+</li>
+<li><p>If you do not work with fixed version package for Julia, you are at risk of code breaking when packages are updated / upgraded.</p>
 </li>
 </ul>
-<h1>License</h1>
+<h1 id="readme-license">License</h1>
 <p>This project is released under MIT License.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/SciNim/nimjl">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

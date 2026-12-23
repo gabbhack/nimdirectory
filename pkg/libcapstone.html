@@ -1,181 +1,477 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>libcapstone · Nim Package Directory</title>
+  <meta name="description" content="Futhark generated wrapper around libcapstone">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/libcapstone.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="libcapstone · Nim Package Directory">
+  <meta property="og:description" content="Futhark generated wrapper around libcapstone">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/libcapstone.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/libcapstone.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="libcapstone · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="libcapstone · Nim Package Directory">
+  <meta name="twitter:description" content="Futhark generated wrapper around libcapstone">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/libcapstone.jpg">
+  <meta name="twitter:image:alt" content="libcapstone · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">libcapstone</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">capstone</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">disassembly</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">disassembler</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">futhark</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">wrapper</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Futhark generated wrapper around libcapstone</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install libcapstone" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:libcapstone"
+           data-pagefind-sort="catalog:1207" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">libcapstone</h1>
+      <span class="version">0.2.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Futhark generated wrapper around libcapstone</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=capstone">capstone</a>
+      
+        <a class="tag" href="/?tag=disassembly">disassembly</a>
+      
+        <a class="tag" href="/?tag=disassembler">disassembler</a>
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=futhark">futhark</a>
+      
+        <a class="tag" href="/?tag=wrapper">wrapper</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>libcapstone-nim</h1>
-<p>Futhark generated wrapper around libcapstone</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
-
-                
-                    <p> <a href="https://github.com/m4ul3r/libcapstone-nim">Project website</a> </p>
-                
-
-                
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use libcapstone">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
             </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install libcapstone">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/m4ul3r/libcapstone-nim">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
         </div>
-    </div>
-</div>
-</div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>m4ul3r</dd>
+          <dt>Owner</dt> <dd>m4ul3r</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-11-21</dd>
+          <dt>Stars</dt> <dd>5</dd>
+          
+          <dt>Forks</dt> <dd>0</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/m4ul3r/libcapstone-nim/blob/HEAD/libcapstone.nimble">libcapstone.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/m4ul3r/libcapstone-nim/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/m4ul3r/libcapstone-nim/stargazers">5</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/m4ul3r/libcapstone-nim/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/m4ul3r/libcapstone-nim/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/m4ul3r/libcapstone-nim/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2024-06-12. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 2</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 10 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 2. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2024: 2</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2024</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2024</dt><dd>2</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-libcapstone-nim">libcapstone-nim</h1>
+<p>Nim bindings for the <a href="https://www.capstone-engine.org/">Capstone</a> disassembly framework, versions 4.0.x and 5.0.x:</p>
+<ul>
+<li>the C API under its C names, generated with <a href="https://github.com/PMunch/futhark">Futhark</a>;</li>
+<li>a small Nim API on top: a disassembler object that closes itself, iteration over instructions, checked access to instruction detail, exceptions instead of error codes.</li>
+</ul>
+<pre><code><span class="hljs-keyword">import</span> libcapstone
+
+<span class="hljs-keyword">let</span> cs = initCapstone(<span class="hljs-type">CS_ARCH_X86</span>, <span class="hljs-type">CS_MODE_64</span>, detail = <span class="hljs-literal">true</span>)
+
+<span class="hljs-keyword">for</span> insn <span class="hljs-keyword">in</span> cs.disasm([<span class="hljs-number">0x55'u8</span>, <span class="hljs-number">0x48</span>, <span class="hljs-number">0x89</span>, <span class="hljs-number">0xe5</span>, <span class="hljs-number">0xc3</span>], address = <span class="hljs-number">0x1000</span>):
+  echo insn                                  <span class="hljs-comment"># 0x1001: mov rbp, rsp</span>
+  <span class="hljs-keyword">for</span> op <span class="hljs-keyword">in</span> insn.x86.ops:
+    <span class="hljs-keyword">if</span> op.kind == <span class="hljs-type">X86_OP_REG</span>:
+      echo <span class="hljs-string">"  "</span>, cs.regName(op.value.reg)</code></pre>
+<h2 id="readme-install">Install</h2>
+<p>Capstone itself comes from the system:</p>
+<table>
+<thead>
+<tr>
+<th>System</th>
+<th>Package</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Debian, Ubuntu</td>
+<td><code>libcapstone-dev</code></td>
+</tr>
+<tr>
+<td>Fedora</td>
+<td><code>capstone-devel</code></td>
+</tr>
+<tr>
+<td>Arch, Homebrew, MSYS2</td>
+<td><code>capstone</code></td>
+</tr>
+</tbody></table>
+<p>Then <code>nimble install libcapstone</code>. The build finds Capstone through <code>pkg-config</code>; see <a href="#readme-build-options">Build options</a> for the other cases.</p>
+<p>Needs Nim 2.0 or later. Tested on Linux x86-64 with Nim 2.0.16, 2.2.10 and 2.4.2 against Capstone 4.0.2 and 5.0.9, and cross-compiled to Windows with MinGW (run under Wine). macOS is untested.</p>
+<h2 id="readme-the-nim-api">The Nim API</h2>
+<p>Needs <code>--mm:orc</code> or <code>--mm:arc</code>, the defaults. <code>nimble docs</code> builds the full reference; <code>examples/basic.nim</code> and <code>examples/x86_detail.nim</code> show it in use, and <code>examples/cstool.nim</code> is a small command-line disassembler:</p>
+<pre><code>$ nim c -p:src examples/cstool.nim
+$ examples/cstool -d x64 "55 48 89 e5 c3" 0x1000
+</code></pre>
+<pre><code><span class="hljs-keyword">import</span> libcapstone
+
+<span class="hljs-keyword">let</span> code = <span class="hljs-string">"\x55\x48\x89\xe5\xe8\x00\x00\x00\x00\xc3"</span>   <span class="hljs-comment"># an openArray[byte] works too</span>
+
+<span class="hljs-keyword">var</span> cs = initCapstone(<span class="hljs-type">CS_ARCH_X86</span>, <span class="hljs-type">CS_MODE_64</span>)
+
+<span class="hljs-comment"># Options.</span>
+cs.detail = <span class="hljs-literal">true</span>
+cs.syntax = <span class="hljs-type">CS_OPT_SYNTAX_ATT</span>
+cs.enableSkipdata(mnemonic = <span class="hljs-string">"db"</span>)      <span class="hljs-comment"># keep going over bytes that do not decode</span>
+cs.setMnemonic(<span class="hljs-type">X86_INS_RET</span>, <span class="hljs-string">"return"</span>)
+
+<span class="hljs-comment"># One instruction at a time, in constant memory.</span>
+<span class="hljs-keyword">for</span> insn <span class="hljs-keyword">in</span> cs.disasm(code, address = <span class="hljs-number">0x1000</span>):
+  echo insn.address, <span class="hljs-string">" "</span>, insn.size, <span class="hljs-string">" "</span>, insn.mnemonic, <span class="hljs-string">" "</span>, insn.opStr   <span class="hljs-comment"># cstrings; `$` to keep</span>
+  echo insn.bytes                       <span class="hljs-comment"># openArray[byte] of `size` bytes</span>
+  <span class="hljs-keyword">if</span> insn.id(x86_insn) == <span class="hljs-type">X86_INS_CALL</span>: echo <span class="hljs-string">"a call"</span>
+  <span class="hljs-keyword">if</span> insn.inGroup(<span class="hljs-type">X86_GRP_RET</span>): echo <span class="hljs-string">"a return"</span>
+
+<span class="hljs-comment"># All at once; the result owns the instructions.</span>
+<span class="hljs-keyword">let</span> insns = cs.disasmAll(code, address = <span class="hljs-number">0x1000</span>)
+echo insns.len, <span class="hljs-string">" instructions, the first is "</span>, insns[<span class="hljs-number">0</span>]
+
+<span class="hljs-comment"># Keep single instructions past the loop.</span>
+<span class="hljs-keyword">var</span> calls: <span class="hljs-type">seq</span>[<span class="hljs-type">OwnedInsn</span>]
+<span class="hljs-keyword">for</span> insn <span class="hljs-keyword">in</span> cs.disasm(code, address = <span class="hljs-number">0x1000</span>):
+  <span class="hljs-keyword">if</span> insn.inGroup(<span class="hljs-type">X86_GRP_CALL</span>): calls.add insn.clone
+echo calls[<span class="hljs-number">0</span>]
+
+<span class="hljs-comment"># Step by step, deciding what to do with bytes that do not decode.</span>
+<span class="hljs-keyword">let</span> slot = cs.newInsn()
+<span class="hljs-keyword">var</span>
+  offset = <span class="hljs-number">0</span>
+  address = <span class="hljs-number">0x1000'u64</span>
+<span class="hljs-keyword">while</span> offset &lt; code.len:
+  <span class="hljs-keyword">if</span> cs.decode(slot, code, offset, address):
+    echo slot
+  <span class="hljs-keyword">else</span>:
+    inc offset      <span class="hljs-comment"># skip one byte and try again</span>
+    inc address
+
+<span class="hljs-comment"># Modes combine with `or`.</span>
+<span class="hljs-keyword">let</span> mips = initCapstone(<span class="hljs-type">CS_ARCH_MIPS</span>, <span class="hljs-type">CS_MODE_MIPS32</span> <span class="hljs-keyword">or</span> <span class="hljs-type">CS_MODE_BIG_ENDIAN</span>)</code></pre>
+<ul>
+<li><strong>Lifetime.</strong> <code>Capstone</code> and <code>Instructions</code> free what they own when they go out of scope and cannot be copied. An <code>Insn</code> is a view: inside <code>disasm</code> it is overwritten by the next step, and one taken from <code>Instructions</code> dies with them. <code>insn.clone</code> gives an <code>OwnedInsn</code>, a copy with its detail that lives as long as it is referenced and works wherever an <code>Insn</code> does.</li>
+<li><strong>Detail.</strong> <code>insn.detail</code>, <code>insn.groups</code>, <code>insn.regsRead</code>, <code>insn.regsWrite</code> and the per-architecture accessors (<code>insn.x86</code>, <code>insn.arm</code>, <code>insn.arm64</code>, <code>insn.mips</code>, <code>insn.ppc</code>, ...) raise <code>CapstoneError</code> when there is nothing to read: detail is off, the item is skipped data, or the instruction is of another architecture. <code>insn.hasDetail</code> asks first. <code>cs.regsAccess(insn)</code> lists every register read and written.</li>
+<li><strong>Errors.</strong> <code>CapstoneError</code> carries Capstone's error code in <code>code</code>.</li>
+<li><strong>Disassembly stops</strong> at the first bytes that do not decode unless skipdata is on. Skipped data comes out as items with <code>id == 0</code>. For full control use <code>cs.decode</code>, which decodes one instruction at an offset and reports failure instead of stopping.</li>
+<li><strong>Threads.</strong> One <code>Capstone</code> per thread. Capstone keeps unsynchronised state per handle.</li>
+<li><code>cs.handle</code> gives the C handle, and <code>cs.toInsn(ptr)</code> wraps a <code>ptr cs_insn</code>, so both APIs can be mixed.</li>
+</ul>
+<h2 id="readme-the-c-api">The C API</h2>
+<p><code>import libcapstone</code> (or only <code>import libcapstone/raw</code>) gives Capstone's own names and signatures, so C code and the Capstone documentation carry over. <code>examples/raw_api.nim</code> is a complete program. It works with every memory manager.</p>
+<p>Where it differs from C:</p>
+<table>
+<thead>
+<tr>
+<th>C</th>
+<th>Here</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>cs_open</code></td>
+<td>returns <code>CS_ERR_VERSION</code> if the loaded library is not the version the bindings are for</td>
+<td>struct layouts differ between versions; see below</td>
+</tr>
+<tr>
+<td><code>cs_mode</code> enum</td>
+<td><code>distinct uint32</code>; combine with <code>or</code></td>
+<td>a Nim enum cannot hold <code>CS_MODE_MIPS32 | CS_MODE_BIG_ENDIAN</code></td>
+</tr>
+<tr>
+<td>field <code>type</code></td>
+<td><code>kind</code></td>
+<td><code>type</code> is a keyword in Nim</td>
+</tr>
+<tr>
+<td>anonymous unions</td>
+<td><code>detail.arch.x86</code>, <code>op.value.reg</code> / <code>.imm</code> / <code>.mem</code>, <code>x86.flags.eflags</code>, <code>m68k_op_size.size</code></td>
+<td>Nim needs a name for them</td>
+</tr>
+<tr>
+<td><code>cs_regs_access(..., cs_regs regs_read, ...)</code></td>
+<td>takes <code>var cs_regs</code></td>
+<td>C writes into the arrays</td>
+</tr>
+<tr>
+<td><code>cs_disasm_ex</code></td>
+<td>not available</td>
+<td>deprecated in Capstone 4, removed in 5</td>
+</tr>
+<tr>
+<td><code>MIPS_INS_DIV_U</code>, <code>MIPS_INS_MAX_A</code>, <code>MIPS_INS_MIN_A</code>, <code>MIPS_INS_MOD_U</code>, <code>PPC_INS_DCBZ_L</code></td>
+<td>carry the suffix <code>_enumval</code></td>
+<td>Nim ignores underscores in names, so they collide with <code>MIPS_INS_DIVU</code> and friends</td>
+</tr>
+</tbody></table>
+<p>Added on top, because C takes plain integers and pointers:</p>
+<ul>
+<li><code>$insn.mnemonic</code> and <code>$insn.op_str</code> give the text of the fixed C buffers.</li>
+<li><code>cs_disasm(handle, code, address, count, addr insn)</code> takes an <code>openArray[byte]</code>.</li>
+<li><code>cs_option(handle, CS_OPT_DETAIL, CS_OPT_ON)</code> takes the option constant; struct options take a pointer.</li>
+<li><code>cs_reg_name</code>, <code>cs_insn_name</code>, <code>cs_group_name</code>, <code>cs_insn_group</code>, <code>cs_reg_read</code>, <code>cs_reg_write</code>, <code>cs_op_count</code>, <code>cs_op_index</code> and <code>cs_support</code> accept the enums the ids come from.</li>
+<li>The macros the generator cannot translate are written by hand: <code>X86_EFLAGS_*</code>, <code>X86_FPU_FLAGS_*</code>, <code>CS_SUPPORT_DIET</code>, <code>CS_SUPPORT_X86_REDUCE</code>, <code>CS_MAKE_VERSION</code>, <code>CS_INSN_OFFSET</code>, <code>X86_REL_ADDR</code>.</li>
+</ul>
+<h2 id="readme-supported-capstone-versions">Supported Capstone versions</h2>
+<table>
+<thead>
+<tr>
+<th>Capstone</th>
+<th>Status</th>
+<th>Shipped by (late 2026)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4.0.x</td>
+<td>supported</td>
+<td>Ubuntu 22.04 and 24.04, Debian 11 and 12</td>
+</tr>
+<tr>
+<td>5.0.2 and later 5.0.x</td>
+<td>supported</td>
+<td>Ubuntu 25.04 and later, Debian 13, Fedora 43 and later, Arch, Homebrew, MSYS2, vcpkg</td>
+</tr>
+<tr>
+<td>5.0, 5.0.1</td>
+<td>refused</td>
+<td>Fedora 40 to 42, CentOS Stream 10, Alpine 3.19 and 3.20</td>
+</tr>
+<tr>
+<td>6.x</td>
+<td>refused until 6.0.0 is released</td>
+<td>none</td>
+</tr>
+</tbody></table>
+<p>Capstone changes struct layouts and renumbers enums between major versions, and 5.0 / 5.0.1 number two operand-type constants differently from later 5.0.x. Bindings for one version used with a library of another read garbage, so this package checks three times:</p>
+<ol>
+<li><strong>Build time, pkg-config.</strong> The reported version selects the bindings; an unsupported one stops the build.</li>
+<li><strong>Build time, headers.</strong> A small C file compares <code>capstone.h</code> with the bindings (struct sizes, enum sentinels).</li>
+<li><strong>Run time.</strong> <code>cs_open</code> and <code>initCapstone</code> fail with <code>CS_ERR_VERSION</code> when the library actually loaded is another version. <code>libraryMatchesBindings()</code> tells without opening anything.</li>
+</ol>
+<h2 id="readme-build-options">Build options</h2>
+<table>
+<thead>
+<tr>
+<th>Define</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>-d:capstoneStatic</code></td>
+<td>link <code>libcapstone.a</code> from pkg-config's library directory instead of the shared library</td>
+</tr>
+<tr>
+<td><code>-d:capstoneLibs="..."</code></td>
+<td>linker flags to use; pkg-config is not consulted at all</td>
+</tr>
+<tr>
+<td><code>-d:capstoneMajor=4</code> or <code>5</code></td>
+<td>major version of that library; required with <code>capstoneLibs</code></td>
+</tr>
+<tr>
+<td><code>-d:capstoneCflags="..."</code></td>
+<td>where that library's headers are; without it the header check is skipped</td>
+</tr>
+<tr>
+<td><code>-d:capstoneNoHeaderCheck</code></td>
+<td>skip the header check</td>
+</tr>
+</tbody></table>
+<p>Cross-compiling uses the last three, because pkg-config describes the host. For Windows from Linux, with a Capstone built by MinGW in <code>$CS</code>:</p>
+<pre><code>nim c -d:mingw --cpu:amd64 \
+  -d:capstoneLibs="$CS/lib/libcapstone.a" -d:capstoneMajor=5 \
+  -d:capstoneCflags="-I$CS/include/capstone" app.nim
+</code></pre>
+<p><code>nim check</code> and nimsuggest cannot run pkg-config; there the Capstone 5 bindings are assumed unless <code>-d:capstoneMajor</code> says otherwise.</p>
+<h2 id="readme-development">Development</h2>
+<pre><code>nimble test        # needs pkg-config and a C compiler; the layout test also needs clang
+nimble examples
+nimble docs        # into htmldocs/
+</code></pre>
+<p>To test against another Capstone than the system one:</p>
+<pre><code>PKG_CONFIG_PATH=&lt;prefix&gt;/lib/pkgconfig LD_LIBRARY_PATH=&lt;prefix&gt;/lib nimble test
+</code></pre>
+<p>Layout:</p>
+<table>
+<thead>
+<tr>
+<th>Path</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>src/libcapstone.nim</code></td>
+<td>the Nim API; re-exports the C API</td>
+</tr>
+<tr>
+<td><code>src/libcapstone/raw.nim</code></td>
+<td>selects the bindings for the installed Capstone, version checks, corrections and overloads</td>
+</tr>
+<tr>
+<td><code>src/libcapstone/gen_v4.nim</code>, <code>gen_v5.nim</code></td>
+<td>generated bindings; do not edit</td>
+</tr>
+<tr>
+<td><code>src/libcapstone/cmacros.nim</code></td>
+<td>hand-written C macros</td>
+</tr>
+<tr>
+<td><code>src/libcapstone/private/</code></td>
+<td>build configuration, header check</td>
+</tr>
+<tr>
+<td><code>tools/gen.nim</code></td>
+<td>the generator</td>
+</tr>
+</tbody></table>
+<h3 id="readme-regenerating-the-bindings">Regenerating the bindings</h3>
+<p><code>nimble regen</code> rewrites <code>src/libcapstone/gen_v&lt;major&gt;.nim</code> from the headers pkg-config points at; set <code>PKG_CONFIG_PATH</code> to generate for another Capstone. It takes a few seconds and its output is reproducible. Run the tests afterwards: <code>tests/tlayout.nim</code> compares every struct with the C compiler's layout.</p>
+<p>It needs:</p>
+<ul>
+<li>Nim 2.4 or later;</li>
+<li>Futhark 0.16.1 (the nimble task pins it) with its <code>opir</code> helper on the <code>PATH</code>;</li>
+<li>a <code>clang</code> on the <code>PATH</code> whose major version matches the libclang <code>opir</code> was linked against; otherwise the headers fail to parse (<code>unknown type name 'intmax_t'</code>).</li>
+</ul>
+<p>Installing Futhark needs an unversioned <code>libclang.so</code>. On Debian and Ubuntu that comes with <code>libclang-dev</code>; without it:</p>
+<pre><code>ln -s /usr/lib/llvm-18/lib/libclang.so.1 &lt;dir&gt;/libclang.so
+nimble install --passL:"-L&lt;dir&gt;" futhark@0.16.1
+</code></pre>
+<h2 id="readme-license">License</h2>
+<p>MIT, see <code>LICENSE</code>. Capstone has its own license (BSD 3-clause).</p>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

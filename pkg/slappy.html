@@ -1,94 +1,256 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>slappy · Nim Package Directory</title>
+  <meta name="description" content="A 3d sound API for nim.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/slappy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="slappy · Nim Package Directory">
+  <meta property="og:description" content="A 3d sound API for nim.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/slappy.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/slappy.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="slappy · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="slappy · Nim Package Directory">
+  <meta name="twitter:description" content="A 3d sound API for nim.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/slappy.jpg">
+  <meta name="twitter:image:alt" content="slappy · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">slappy</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">sound</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">OpenAL</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">A 3d sound API for nim.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install slappy" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:slappy"
+           data-pagefind-sort="catalog:2480" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">slappy</h1>
+      <span class="version">0.4.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>A 3d sound API for nim.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=sound">sound</a>
+      
+        <a class="tag" href="/?tag=OpenAL">OpenAL</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Slappy - 3D Sound API for Nim.</h1>
-<p>  <code>nimble install slappy</code></p>
-<p>  <img src="https://github.com/treeform/slappy/workflows/Github%20Actions/badge.svg" style="max-width: 100%;" alt="Github Actions" /></p>
-<p>  <a href="https://treeform.github.io/slappy">API reference</a></p>
-<h2>About</h2>
-<p>Big thanks to <a href="https://github.com/yglukhov/sound">yglukhov&apos;s sound</a> library!</p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use slappy">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install slappy">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/treeform/slappy">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Andre von Houck</dd>
+          <dt>Owner</dt> <dd>treeform</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-11-15</dd>
+          <dt>Stars</dt> <dd>50</dd>
+          
+          <dt>Forks</dt> <dd>5</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/treeform/slappy/releases/tag/0.4.0">0.4.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/treeform/slappy/blob/HEAD/slappy.nimble">slappy.nimble</a></dd>
+          <dt>Aliases</dt> <dd>euphony</dd>
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (4)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.0.0</a></li>
+            
+              <li><a href="/pkg/openal.html">openal &gt;= 0.2.0</a></li>
+            
+              <li><a href="/pkg/vmath.html">vmath &gt;= 1.1.4</a></li>
+            
+              <li><a href="/pkg/supersnappy.html">supersnappy &gt;= 2.1.3</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>6</span></a>
+        
+        <a href="https://github.com/treeform/slappy/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/treeform/slappy/stargazers">50</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/treeform/slappy/forks">5</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/treeform/slappy/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/treeform/slappy/pulls">1</a></dd></div>
+  </dl>
+  <p>Repository created 2018-09-01. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 9</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 60 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 9. Values below.">
+        
+          <rect x="1" y="33" width="8" height="67"><title>2020: 6</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2021: 9</title></rect>
+        
+          <rect x="21" y="0" width="8" height="100"><title>2022: 9</title></rect>
+        
+          <rect x="31" y="44" width="8" height="56"><title>2023: 5</title></rect>
+        
+          <rect x="41" y="22" width="8" height="78"><title>2024: 7</title></rect>
+        
+          <rect x="51" y="78" width="8" height="22"><title>2025: 2</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2020</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2020</dt><dd>6</dd><dt>2021</dt><dd>9</dd><dt>2022</dt><dd>9</dd><dt>2023</dt><dd>5</dd><dt>2024</dt><dd>7</dd><dt>2025</dt><dd>2</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/slappy/releases/tag/0.4.0">0.4.0</a><time datetime="2026-05-25">2026-05-25</time></td>
+          <td>2026-05-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/slappy/releases/tag/0.3.3">0.3.3</a><time datetime="2023-11-18">2023-11-18</time></td>
+          <td>2023-11-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/slappy/releases/tag/0.3.2">0.3.2</a><time datetime="2023-11-18">2023-11-18</time></td>
+          <td>2023-11-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/slappy/releases/tag/0.3.1">0.3.1</a><time datetime="2021-09-19">2021-09-19</time></td>
+          <td>2021-09-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/slappy/releases/tag/0.3.0">0.3.0</a><time datetime="2020-05-29">2020-05-29</time></td>
+          <td>2020-05-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/slappy/releases/tag/v0.1.0">v0.1.0</a><time datetime="2020-01-18">2020-01-18</time></td>
+          <td>2020-01-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/treeform/slappy/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-slappy---3d-sound-api-for-nim">Slappy - 3D Sound API for Nim.</h1>
+<p><code>nimble install slappy</code></p>
+<p><img src="https://github.com/treeform/slappy/workflows/Github%20Actions/badge.svg" alt="Github Actions" loading="lazy" /></p>
+<p><a href="https://treeform.github.io/slappy">API reference</a></p>
+<h2 id="readme-about">About</h2>
+<p>Big thanks to <a href="https://github.com/yglukhov/sound">yglukhov's sound</a> library!</p>
 <p>This library provides higher level interface to the <a href="https://github.com/treeform/openal">OpenAL</a> library.</p>
 <p>Slappy provides the standard features of:</p>
 <ul>
@@ -106,11 +268,21 @@
 <li>Fade in and fade out. (in progress)</li>
 <li>Ability to queued sounds. (in progress)</li>
 </ul>
-<h2>Example:</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com"># rotate sound in 3d</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">sound</span> <span class="op">=</span> <span class="ide">newSound</span>(<span class="str">&quot;tests/drums.mono.wav&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">source</span> <span class="op">=</span> <span class="ide">sound</span><span class="op">.</span><span class="ide">play</span>()</div></div><div class="line"><div class="line-content"><span class="ide">source</span><span class="op">.</span><span class="ide">looping</span> <span class="op">=</span> <span class="ide">true</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;rotating sound in 3d, 1 rotation&quot;</span></div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">i</span> <span class="kwd">in</span> <span class="num">0.</span><span class="op">.</span><span class="num">360</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">a</span> <span class="op">=</span> <span class="ide">float</span>(<span class="ide">i</span>) <span class="op">/</span> <span class="num">180</span> <span class="op">*</span> <span class="ide">PI</span></div></div><div class="line"><div class="line-content">  <span class="ide">source</span><span class="op">.</span><span class="ide">pos</span> <span class="op">=</span> <span class="ide">vec3</span>(<span class="ide">sin</span>(<span class="ide">a</span>), <span class="ide">cos</span>(<span class="ide">a</span>), <span class="num">0</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">sleep</span>(<span class="num">20</span>)</div></div><div class="line"><div class="line-content"><span class="ide">source</span><span class="op">.</span><span class="ide">stop</span>()</div></div><div class="line"><div class="line-content"><span class="ide">sleep</span>(<span class="num">500</span>)</div></div>  </code></pre>
+<h2 id="readme-example">Example:</h2>
+<pre><code><span class="hljs-comment"># rotate sound in 3d</span>
+<span class="hljs-keyword">let</span> sound = newSound(<span class="hljs-string">"tests/drums.mono.wav"</span>)
+<span class="hljs-keyword">var</span> source = sound.play()
+source.looping = <span class="hljs-literal">true</span>
+echo <span class="hljs-string">"rotating sound in 3d, 1 rotation"</span>
+<span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span>..<span class="hljs-number">360</span>:
+  <span class="hljs-keyword">let</span> a = <span class="hljs-type">float</span>(i) / <span class="hljs-number">180</span> * <span class="hljs-type">PI</span>
+  source.pos = vec3(sin(a), cos(a), <span class="hljs-number">0</span>)
+  sleep(<span class="hljs-number">20</span>)
+source.stop()
+sleep(<span class="hljs-number">500</span>)</code></pre>
 <p>See <a href="https://github.com/treeform/Slappy/blob/master/tests/test.nim">test.nim</a> for more details.</p>
-<h2>Basic concepts</h2>
-<h3>Listener</h3>
+<h2 id="readme-basic-concepts">Basic concepts</h2>
+<h3 id="readme-listener">Listener</h3>
 <p><strong>Listener</strong> is the main ear of abstract person in the 3d world.</p>
 <p>Listener has the following properties:</p>
 <ul>
@@ -120,10 +292,10 @@
 <li>mat - Orientation matrix</li>
 </ul>
 <p>You get one global Listener.</p>
-<h3>Sound</h3>
+<h3 id="readme-sound">Sound</h3>
 <p><strong>Sound</strong> the recording of the sound that can be played.</p>
 <p>Sound can be loaded with:
-<code>sound = newSound(&quot;path/to/wav.or.ogg&quot;)</code></p>
+<code>sound = newSound("path/to/wav.or.ogg")</code></p>
 <p>Sound has the following functions:</p>
 <ul>
 <li>play() - Creates a <code>Source</code> objects that has the sound playing.</li>
@@ -133,11 +305,11 @@
 <li>bits - Bit rate or number of bits per sample.</li>
 <li>size - Number of byte the sound takes up.</li>
 <li>freq - Frequency or the samples per second rate.</li>
-<li>channels - Number of channels, only 1 or 2 supported. <code>WARNING</code>: 2 channel sounds can&apos;t be positioned in 3d</li>
+<li>channels - Number of channels, only 1 or 2 supported. <code>WARNING</code>: 2 channel sounds can't be positioned in 3d</li>
 <li>samples - Number of samples, a sample is a single integer that sets the position of the speaker membrane.</li>
 <li>duration - duration of the sound in seconds.</li>
 </ul>
-<h3>Source</h3>
+<h3 id="readme-source">Source</h3>
 <p><strong>Source</strong> represents the sound playing in a 3d world, kind of like an abstract speaker.</p>
 <p>Source has the following functions:</p>
 <ul>
@@ -160,225 +332,166 @@
 <li>mat - Orientation matrix</li>
 <li>playback - playback position in seconds (offset)</li>
 </ul>
-<h1>API: slappy</h1>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">slappy</span></div></div>  </code></pre>
-<h2><strong>type</strong> Listener</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">Listener</span> <span class="op">=</span> <span class="kwd">object</span></div></div>  </code></pre>
-<h2><strong>type</strong> Sound</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">Sound</span> <span class="op">=</span> <span class="kwd">ref</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content"> <span class="ide">id</span>: <span class="ide">ALuint</span></div></div>  </code></pre>
-<h2><strong>type</strong> Source</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">Source</span> <span class="op">=</span> <span class="kwd">ref</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content"> <span class="ide">id</span>: <span class="ide">ALuint</span></div></div>  </code></pre>
-<h2><strong>var</strong> listener</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">listener</span> <span class="op">=</span> <span class="ide">Listener</span>()</div></div>  </code></pre>
-<h2><strong>proc</strong> gain=</h2>
+<h1 id="readme-api-slappy">API: slappy</h1>
+<pre><code><span class="hljs-keyword">import</span> slappy</code></pre>
+<h2 id="readme-type-listener"><strong>type</strong> Listener</h2>
+<pre><code><span class="hljs-type">Listener</span> = <span class="hljs-keyword">object</span></code></pre>
+<h2 id="readme-type-sound"><strong>type</strong> Sound</h2>
+<pre><code><span class="hljs-type">Sound</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
+ id: <span class="hljs-type">ALuint</span></code></pre>
+<h2 id="readme-type-source"><strong>type</strong> Source</h2>
+<pre><code><span class="hljs-type">Source</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
+ id: <span class="hljs-type">ALuint</span></code></pre>
+<h2 id="readme-var-listener"><strong>var</strong> listener</h2>
+<pre><code>listener = <span class="hljs-type">Listener</span>()</code></pre>
+<h2 id="readme-proc-gain"><strong>proc</strong> gain=</h2>
 <p>Set Master gain. Value should be positive.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">gain</span><span class="op">=</span>(<span class="ide">listener</span>: <span class="ide">Listener</span>; <span class="ide">v</span>: <span class="ide">float32</span>)</div></div>  </code></pre>
-<h2><strong>proc</strong> gain</h2>
+<pre><code><span class="hljs-keyword">proc</span> gain=(listener: <span class="hljs-type">Listener</span>; v: <span class="hljs-type">float32</span>)</code></pre>
+<h2 id="readme-proc-gain-1"><strong>proc</strong> gain</h2>
 <p>Get master gain.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">gain</span>(<span class="ide">listener</span>: <span class="ide">Listener</span>): <span class="ide">float32</span></div></div>  </code></pre>
-<h2><strong>proc</strong> pos=</h2>
+<pre><code><span class="hljs-keyword">proc</span> gain(listener: <span class="hljs-type">Listener</span>): <span class="hljs-type">float32</span></code></pre>
+<h2 id="readme-proc-pos"><strong>proc</strong> pos=</h2>
 <p>Set position of the main listener.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">pos</span><span class="op">=</span>(<span class="ide">listener</span>: <span class="ide">Listener</span>; <span class="ide">pos</span>: <span class="ide">Vec3</span>)</div></div>  </code></pre>
-<h2><strong>proc</strong> pos</h2>
+<pre><code><span class="hljs-keyword">proc</span> pos=(listener: <span class="hljs-type">Listener</span>; pos: <span class="hljs-type">Vec3</span>)</code></pre>
+<h2 id="readme-proc-pos-1"><strong>proc</strong> pos</h2>
 <p>Get position of the main listener.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">pos</span>(<span class="ide">listener</span>: <span class="ide">Listener</span>): <span class="ide">Vec3</span></div></div>  </code></pre>
-<h2><strong>proc</strong> vel=</h2>
+<pre><code><span class="hljs-keyword">proc</span> pos(listener: <span class="hljs-type">Listener</span>): <span class="hljs-type">Vec3</span></code></pre>
+<h2 id="readme-proc-vel"><strong>proc</strong> vel=</h2>
 <p>Set velocity of the main listener.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">vel</span><span class="op">=</span>(<span class="ide">listener</span>: <span class="ide">Listener</span>; <span class="ide">vel</span>: <span class="ide">Vec3</span>)</div></div>  </code></pre>
-<h2><strong>proc</strong> vel</h2>
+<pre><code><span class="hljs-keyword">proc</span> vel=(listener: <span class="hljs-type">Listener</span>; vel: <span class="hljs-type">Vec3</span>)</code></pre>
+<h2 id="readme-proc-vel-1"><strong>proc</strong> vel</h2>
 <p>Get velocity of the main listener.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">vel</span>(<span class="ide">listener</span>: <span class="ide">Listener</span>): <span class="ide">Vec3</span></div></div>  </code></pre>
-<h2><strong>proc</strong> mat=</h2>
+<pre><code><span class="hljs-keyword">proc</span> vel(listener: <span class="hljs-type">Listener</span>): <span class="hljs-type">Vec3</span></code></pre>
+<h2 id="readme-proc-mat"><strong>proc</strong> mat=</h2>
 <p>Set orientation of the main listener.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">mat</span><span class="op">=</span>(<span class="ide">listener</span>: <span class="ide">Listener</span>; <span class="ide">mat</span>: <span class="ide">Mat4</span>)</div></div>  </code></pre>
-<h2><strong>proc</strong> mat</h2>
+<pre><code><span class="hljs-keyword">proc</span> mat=(listener: <span class="hljs-type">Listener</span>; mat: <span class="hljs-type">Mat4</span>)</code></pre>
+<h2 id="readme-proc-mat-1"><strong>proc</strong> mat</h2>
 <p>Get orientation of the main listener.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">mat</span>(<span class="ide">listener</span>: <span class="ide">Listener</span>): <span class="ide">Mat4</span></div></div>  </code></pre>
-<h2><strong>proc</strong> playing</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">playing</span>(<span class="ide">source</span>: <span class="ide">Source</span>): <span class="ide">bool</span> {<span class="op">.</span><span class="ide">inline</span><span class="op">.</span>}</div></div>  </code></pre>
-<h2><strong>proc</strong> stop</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">stop</span>(<span class="ide">source</span>: <span class="ide">Source</span>)</div></div>  </code></pre>
-<h2><strong>proc</strong> play</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">play</span>(<span class="ide">source</span>: <span class="ide">Source</span>)</div></div>  </code></pre>
-<h2><strong>proc</strong> pitch=</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">pitch</span><span class="op">=</span>(<span class="ide">source</span>: <span class="ide">Source</span>; <span class="ide">v</span>: <span class="ide">float32</span>)</div></div>  </code></pre>
-<h2><strong>proc</strong> pitch</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">pitch</span>(<span class="ide">source</span>: <span class="ide">Source</span>): <span class="ide">float32</span></div></div>  </code></pre>
-<h2><strong>proc</strong> gain=</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">gain</span><span class="op">=</span>(<span class="ide">source</span>: <span class="ide">Source</span>; <span class="ide">v</span>: <span class="ide">float32</span>)</div></div>  </code></pre>
-<h2><strong>proc</strong> gain</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">gain</span>(<span class="ide">source</span>: <span class="ide">Source</span>): <span class="ide">float32</span></div></div>  </code></pre>
-<h2><strong>proc</strong> maxDistance=</h2>
+<pre><code><span class="hljs-keyword">proc</span> mat(listener: <span class="hljs-type">Listener</span>): <span class="hljs-type">Mat4</span></code></pre>
+<h2 id="readme-proc-playing"><strong>proc</strong> playing</h2>
+<pre><code><span class="hljs-keyword">proc</span> playing(source: <span class="hljs-type">Source</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+<h2 id="readme-proc-stop"><strong>proc</strong> stop</h2>
+<pre><code><span class="hljs-keyword">proc</span> stop(source: <span class="hljs-type">Source</span>)</code></pre>
+<h2 id="readme-proc-play"><strong>proc</strong> play</h2>
+<pre><code><span class="hljs-keyword">proc</span> play(source: <span class="hljs-type">Source</span>)</code></pre>
+<h2 id="readme-proc-pitch"><strong>proc</strong> pitch=</h2>
+<pre><code><span class="hljs-keyword">proc</span> pitch=(source: <span class="hljs-type">Source</span>; v: <span class="hljs-type">float32</span>)</code></pre>
+<h2 id="readme-proc-pitch-1"><strong>proc</strong> pitch</h2>
+<pre><code><span class="hljs-keyword">proc</span> pitch(source: <span class="hljs-type">Source</span>): <span class="hljs-type">float32</span></code></pre>
+<h2 id="readme-proc-gain-2"><strong>proc</strong> gain=</h2>
+<pre><code><span class="hljs-keyword">proc</span> gain=(source: <span class="hljs-type">Source</span>; v: <span class="hljs-type">float32</span>)</code></pre>
+<h2 id="readme-proc-gain-3"><strong>proc</strong> gain</h2>
+<pre><code><span class="hljs-keyword">proc</span> gain(source: <span class="hljs-type">Source</span>): <span class="hljs-type">float32</span></code></pre>
+<h2 id="readme-proc-maxdistance"><strong>proc</strong> maxDistance=</h2>
 <p>Set the Inverse Clamped Distance Model to set the distance where there will no longer be any attenuation of the source.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">maxDistance</span><span class="op">=</span>(<span class="ide">source</span>: <span class="ide">Source</span>; <span class="ide">v</span>: <span class="ide">float32</span>)</div></div>  </code></pre>
-<h2><strong>proc</strong> maxDistance</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">maxDistance</span>(<span class="ide">source</span>: <span class="ide">Source</span>): <span class="ide">float32</span></div></div>  </code></pre>
-<h2><strong>proc</strong> rolloffFactor=</h2>
+<pre><code><span class="hljs-keyword">proc</span> maxDistance=(source: <span class="hljs-type">Source</span>; v: <span class="hljs-type">float32</span>)</code></pre>
+<h2 id="readme-proc-maxdistance-1"><strong>proc</strong> maxDistance</h2>
+<pre><code><span class="hljs-keyword">proc</span> maxDistance(source: <span class="hljs-type">Source</span>): <span class="hljs-type">float32</span></code></pre>
+<h2 id="readme-proc-rollofffactor"><strong>proc</strong> rolloffFactor=</h2>
 <p>Set rolloff rate for the source. Default is 1.0.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">rolloffFactor</span><span class="op">=</span>(<span class="ide">source</span>: <span class="ide">Source</span>; <span class="ide">v</span>: <span class="ide">float32</span>)</div></div>  </code></pre>
-<h2><strong>proc</strong> rolloffFactor</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">rolloffFactor</span>(<span class="ide">source</span>: <span class="ide">Source</span>): <span class="ide">float32</span></div></div>  </code></pre>
-<h2><strong>proc</strong> halfDistance=</h2>
+<pre><code><span class="hljs-keyword">proc</span> rolloffFactor=(source: <span class="hljs-type">Source</span>; v: <span class="hljs-type">float32</span>)</code></pre>
+<h2 id="readme-proc-rollofffactor-1"><strong>proc</strong> rolloffFactor</h2>
+<pre><code><span class="hljs-keyword">proc</span> rolloffFactor(source: <span class="hljs-type">Source</span>): <span class="hljs-type">float32</span></code></pre>
+<h2 id="readme-proc-halfdistance"><strong>proc</strong> halfDistance=</h2>
 <p>The distance under which the volume for the source would normally drop by half (before being influenced by rolloff factor or maxDistance).</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">halfDistance</span><span class="op">=</span>(<span class="ide">source</span>: <span class="ide">Source</span>; <span class="ide">v</span>: <span class="ide">float32</span>)</div></div>  </code></pre>
-<h2><strong>proc</strong> halfDistance</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">halfDistance</span>(<span class="ide">source</span>: <span class="ide">Source</span>): <span class="ide">float32</span></div></div>  </code></pre>
-<h2><strong>proc</strong> minGain=</h2>
+<pre><code><span class="hljs-keyword">proc</span> halfDistance=(source: <span class="hljs-type">Source</span>; v: <span class="hljs-type">float32</span>)</code></pre>
+<h2 id="readme-proc-halfdistance-1"><strong>proc</strong> halfDistance</h2>
+<pre><code><span class="hljs-keyword">proc</span> halfDistance(source: <span class="hljs-type">Source</span>): <span class="hljs-type">float32</span></code></pre>
+<h2 id="readme-proc-mingain"><strong>proc</strong> minGain=</h2>
 <p>The minimum gain for this source.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">minGain</span><span class="op">=</span>(<span class="ide">source</span>: <span class="ide">Source</span>; <span class="ide">v</span>: <span class="ide">float32</span>)</div></div>  </code></pre>
-<h2><strong>proc</strong> minGain</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">minGain</span>(<span class="ide">source</span>: <span class="ide">Source</span>): <span class="ide">float32</span></div></div>  </code></pre>
-<h2><strong>proc</strong> maxGain=</h2>
+<pre><code><span class="hljs-keyword">proc</span> minGain=(source: <span class="hljs-type">Source</span>; v: <span class="hljs-type">float32</span>)</code></pre>
+<h2 id="readme-proc-mingain-1"><strong>proc</strong> minGain</h2>
+<pre><code><span class="hljs-keyword">proc</span> minGain(source: <span class="hljs-type">Source</span>): <span class="hljs-type">float32</span></code></pre>
+<h2 id="readme-proc-maxgain"><strong>proc</strong> maxGain=</h2>
 <p>The minimum gain for this source.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">maxGain</span><span class="op">=</span>(<span class="ide">source</span>: <span class="ide">Source</span>; <span class="ide">v</span>: <span class="ide">float32</span>)</div></div>  </code></pre>
-<h2><strong>proc</strong> maxGain</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">maxGain</span>(<span class="ide">source</span>: <span class="ide">Source</span>): <span class="ide">float32</span></div></div>  </code></pre>
-<h2><strong>proc</strong> coneOuterGain=</h2>
+<pre><code><span class="hljs-keyword">proc</span> maxGain=(source: <span class="hljs-type">Source</span>; v: <span class="hljs-type">float32</span>)</code></pre>
+<h2 id="readme-proc-maxgain-1"><strong>proc</strong> maxGain</h2>
+<pre><code><span class="hljs-keyword">proc</span> maxGain(source: <span class="hljs-type">Source</span>): <span class="hljs-type">float32</span></code></pre>
+<h2 id="readme-proc-coneoutergain"><strong>proc</strong> coneOuterGain=</h2>
 <p>The gain when outside the oriented cone.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">coneOuterGain</span><span class="op">=</span>(<span class="ide">source</span>: <span class="ide">Source</span>; <span class="ide">v</span>: <span class="ide">float32</span>)</div></div>  </code></pre>
-<h2><strong>proc</strong> coneOuterGain</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">coneOuterGain</span>(<span class="ide">source</span>: <span class="ide">Source</span>): <span class="ide">float32</span></div></div>  </code></pre>
-<h2><strong>proc</strong> coneInnerAngle=</h2>
+<pre><code><span class="hljs-keyword">proc</span> coneOuterGain=(source: <span class="hljs-type">Source</span>; v: <span class="hljs-type">float32</span>)</code></pre>
+<h2 id="readme-proc-coneoutergain-1"><strong>proc</strong> coneOuterGain</h2>
+<pre><code><span class="hljs-keyword">proc</span> coneOuterGain(source: <span class="hljs-type">Source</span>): <span class="hljs-type">float32</span></code></pre>
+<h2 id="readme-proc-coneinnerangle"><strong>proc</strong> coneInnerAngle=</h2>
 <p>Inner angle of the sound cone, in degrees. Default is 360.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">coneInnerAngle</span><span class="op">=</span>(<span class="ide">source</span>: <span class="ide">Source</span>; <span class="ide">v</span>: <span class="ide">float32</span>)</div></div>  </code></pre>
-<h2><strong>proc</strong> coneInnerAngle</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">coneInnerAngle</span>(<span class="ide">source</span>: <span class="ide">Source</span>): <span class="ide">float32</span></div></div>  </code></pre>
-<h2><strong>proc</strong> coneOuterAngle=</h2>
+<pre><code><span class="hljs-keyword">proc</span> coneInnerAngle=(source: <span class="hljs-type">Source</span>; v: <span class="hljs-type">float32</span>)</code></pre>
+<h2 id="readme-proc-coneinnerangle-1"><strong>proc</strong> coneInnerAngle</h2>
+<pre><code><span class="hljs-keyword">proc</span> coneInnerAngle(source: <span class="hljs-type">Source</span>): <span class="hljs-type">float32</span></code></pre>
+<h2 id="readme-proc-coneouterangle"><strong>proc</strong> coneOuterAngle=</h2>
 <p>Outer angle of the sound cone, in degrees. Default is 360.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">coneOuterAngle</span><span class="op">=</span>(<span class="ide">source</span>: <span class="ide">Source</span>; <span class="ide">v</span>: <span class="ide">float32</span>)</div></div>  </code></pre>
-<h2><strong>proc</strong> coneOuterAngle</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">coneOuterAngle</span>(<span class="ide">source</span>: <span class="ide">Source</span>): <span class="ide">float32</span></div></div>  </code></pre>
-<h2><strong>proc</strong> looping=</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">looping</span><span class="op">=</span>(<span class="ide">source</span>: <span class="ide">Source</span>; <span class="ide">v</span>: <span class="ide">bool</span>)</div></div>  </code></pre>
-<h2><strong>proc</strong> looping</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">looping</span>(<span class="ide">source</span>: <span class="ide">Source</span>): <span class="ide">bool</span></div></div>  </code></pre>
-<h2><strong>proc</strong> playback=</h2>
+<pre><code><span class="hljs-keyword">proc</span> coneOuterAngle=(source: <span class="hljs-type">Source</span>; v: <span class="hljs-type">float32</span>)</code></pre>
+<h2 id="readme-proc-coneouterangle-1"><strong>proc</strong> coneOuterAngle</h2>
+<pre><code><span class="hljs-keyword">proc</span> coneOuterAngle(source: <span class="hljs-type">Source</span>): <span class="hljs-type">float32</span></code></pre>
+<h2 id="readme-proc-looping"><strong>proc</strong> looping=</h2>
+<pre><code><span class="hljs-keyword">proc</span> looping=(source: <span class="hljs-type">Source</span>; v: <span class="hljs-type">bool</span>)</code></pre>
+<h2 id="readme-proc-looping-1"><strong>proc</strong> looping</h2>
+<pre><code><span class="hljs-keyword">proc</span> looping(source: <span class="hljs-type">Source</span>): <span class="hljs-type">bool</span></code></pre>
+<h2 id="readme-proc-playback"><strong>proc</strong> playback=</h2>
 <p>Set playback position in seconds (offset).</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">playback</span><span class="op">=</span>(<span class="ide">source</span>: <span class="ide">Source</span>; <span class="ide">v</span>: <span class="ide">float32</span>)</div></div>  </code></pre>
-<h2><strong>proc</strong> playback</h2>
+<pre><code><span class="hljs-keyword">proc</span> playback=(source: <span class="hljs-type">Source</span>; v: <span class="hljs-type">float32</span>)</code></pre>
+<h2 id="readme-proc-playback-1"><strong>proc</strong> playback</h2>
 <p>Get the playback position in seconds (offset).</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">playback</span>(<span class="ide">source</span>: <span class="ide">Source</span>): <span class="ide">float32</span></div></div>  </code></pre>
-<h2><strong>proc</strong> pos=</h2>
+<pre><code><span class="hljs-keyword">proc</span> playback(source: <span class="hljs-type">Source</span>): <span class="hljs-type">float32</span></code></pre>
+<h2 id="readme-proc-pos-2"><strong>proc</strong> pos=</h2>
 <p>Set source position.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">pos</span><span class="op">=</span>(<span class="ide">source</span>: <span class="ide">Source</span>; <span class="ide">pos</span>: <span class="ide">Vec3</span>)</div></div>  </code></pre>
-<h2><strong>proc</strong> pos</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">pos</span>(<span class="ide">source</span>: <span class="ide">Source</span>): <span class="ide">Vec3</span></div></div>  </code></pre>
-<h2><strong>proc</strong> vel=</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">vel</span><span class="op">=</span>(<span class="ide">source</span>: <span class="ide">Source</span>; <span class="ide">vel</span>: <span class="ide">Vec3</span>)</div></div>  </code></pre>
-<h2><strong>proc</strong> vel</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">vel</span>(<span class="ide">source</span>: <span class="ide">Source</span>): <span class="ide">Vec3</span></div></div>  </code></pre>
-<h2><strong>proc</strong> mat=</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">mat</span><span class="op">=</span>(<span class="ide">source</span>: <span class="ide">Source</span>; <span class="ide">mat</span>: <span class="ide">Mat4</span>)</div></div>  </code></pre>
-<h2><strong>proc</strong> mat</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">mat</span>(<span class="ide">source</span>: <span class="ide">Source</span>): <span class="ide">Mat4</span></div></div>  </code></pre>
-<h2><strong>proc</strong> slappyInit</h2>
+<pre><code><span class="hljs-keyword">proc</span> pos=(source: <span class="hljs-type">Source</span>; pos: <span class="hljs-type">Vec3</span>)</code></pre>
+<h2 id="readme-proc-pos-3"><strong>proc</strong> pos</h2>
+<pre><code><span class="hljs-keyword">proc</span> pos(source: <span class="hljs-type">Source</span>): <span class="hljs-type">Vec3</span></code></pre>
+<h2 id="readme-proc-vel-2"><strong>proc</strong> vel=</h2>
+<pre><code><span class="hljs-keyword">proc</span> vel=(source: <span class="hljs-type">Source</span>; vel: <span class="hljs-type">Vec3</span>)</code></pre>
+<h2 id="readme-proc-vel-3"><strong>proc</strong> vel</h2>
+<pre><code><span class="hljs-keyword">proc</span> vel(source: <span class="hljs-type">Source</span>): <span class="hljs-type">Vec3</span></code></pre>
+<h2 id="readme-proc-mat-2"><strong>proc</strong> mat=</h2>
+<pre><code><span class="hljs-keyword">proc</span> mat=(source: <span class="hljs-type">Source</span>; mat: <span class="hljs-type">Mat4</span>)</code></pre>
+<h2 id="readme-proc-mat-3"><strong>proc</strong> mat</h2>
+<pre><code><span class="hljs-keyword">proc</span> mat(source: <span class="hljs-type">Source</span>): <span class="hljs-type">Mat4</span></code></pre>
+<h2 id="readme-proc-slappyinit"><strong>proc</strong> slappyInit</h2>
 <p>Call this on start of your program.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">slappyInit</span>()</div></div>  </code></pre>
-<h2><strong>proc</strong> slappyClose</h2>
+<pre><code><span class="hljs-keyword">proc</span> slappyInit()</code></pre>
+<h2 id="readme-proc-slappyclose"><strong>proc</strong> slappyClose</h2>
 <p>Call this on exit.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">slappyClose</span>()</div></div>  </code></pre>
-<h2><strong>proc</strong> slappyTick</h2>
+<pre><code><span class="hljs-keyword">proc</span> slappyClose()</code></pre>
+<h2 id="readme-proc-slappytick"><strong>proc</strong> slappyTick</h2>
 <p>Updates all sources and sounds.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">slappyTick</span>()</div></div>  </code></pre>
-<h2><strong>proc</strong> newSound</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">newSound</span>(): <span class="ide">Sound</span></div></div>  </code></pre>
-<h2><strong>proc</strong> newSound</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">newSound</span>(<span class="ide">filePath</span>: <span class="ide">string</span>): <span class="ide">Sound</span> {<span class="op">.</span><span class="ide">raises</span>: [<span class="ide">Defect</span>, <span class="ide">IOError</span>, <span class="ide">OSError</span>, <span class="ide">Exception</span>, <span class="ide">ValueError</span>], <span class="ide">tags</span>: [<span class="ide">ReadIOEffect</span>, <span class="ide">WriteIOEffect</span>]<span class="op">.</span>}</div></div>  </code></pre>
-<h2><strong>proc</strong> bits</h2>
+<pre><code><span class="hljs-keyword">proc</span> slappyTick()</code></pre>
+<h2 id="readme-proc-newsound"><strong>proc</strong> newSound</h2>
+<pre><code><span class="hljs-keyword">proc</span> newSound(): <span class="hljs-type">Sound</span></code></pre>
+<h2 id="readme-proc-newsound-1"><strong>proc</strong> newSound</h2>
+<pre><code><span class="hljs-keyword">proc</span> newSound(filePath: <span class="hljs-type">string</span>): <span class="hljs-type">Sound</span> <span class="hljs-meta">{.raises: [Defect, IOError, OSError, Exception, ValueError], tags: [ReadIOEffect, WriteIOEffect].}</span></code></pre>
+<h2 id="readme-proc-bits"><strong>proc</strong> bits</h2>
 <p>Gets the bit rate or bits per sample, only 8bits and 16bits per sample supported.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">bits</span>(<span class="ide">sound</span>: <span class="ide">Sound</span>): <span class="ide">int</span> {<span class="op">.</span><span class="ide">inline</span><span class="op">.</span>}</div></div>  </code></pre>
-<h2><strong>proc</strong> size</h2>
+<pre><code><span class="hljs-keyword">proc</span> bits(sound: <span class="hljs-type">Sound</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+<h2 id="readme-proc-size"><strong>proc</strong> size</h2>
 <p>Gets the size of the sound buffer in bytes.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">size</span>(<span class="ide">sound</span>: <span class="ide">Sound</span>): <span class="ide">int</span> {<span class="op">.</span><span class="ide">inline</span><span class="op">.</span>}</div></div>  </code></pre>
-<h2><strong>proc</strong> freq</h2>
+<pre><code><span class="hljs-keyword">proc</span> size(sound: <span class="hljs-type">Sound</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+<h2 id="readme-proc-freq"><strong>proc</strong> freq</h2>
 <p>Gets the frequency or the samples per second rate.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">freq</span>(<span class="ide">sound</span>: <span class="ide">Sound</span>): <span class="ide">int</span> {<span class="op">.</span><span class="ide">inline</span><span class="op">.</span>}</div></div>  </code></pre>
-<h2><strong>proc</strong> channels</h2>
-<p>Gets number of channels, only 1 or 2 are supported. WARNING: 2 channel sounds can&apos;t be positioned in 3d.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">channels</span>(<span class="ide">sound</span>: <span class="ide">Sound</span>): <span class="ide">int</span> {<span class="op">.</span><span class="ide">inline</span><span class="op">.</span>}</div></div>  </code></pre>
-<h2><strong>proc</strong> samples</h2>
+<pre><code><span class="hljs-keyword">proc</span> freq(sound: <span class="hljs-type">Sound</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+<h2 id="readme-proc-channels"><strong>proc</strong> channels</h2>
+<p>Gets number of channels, only 1 or 2 are supported. WARNING: 2 channel sounds can't be positioned in 3d.</p>
+<pre><code><span class="hljs-keyword">proc</span> channels(sound: <span class="hljs-type">Sound</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+<h2 id="readme-proc-samples"><strong>proc</strong> samples</h2>
 <p>Gets number of samples.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">samples</span>(<span class="ide">sound</span>: <span class="ide">Sound</span>): <span class="ide">int</span> {<span class="op">.</span><span class="ide">inline</span><span class="op">.</span>}</div></div>  </code></pre>
-<h2><strong>proc</strong> duration</h2>
+<pre><code><span class="hljs-keyword">proc</span> samples(sound: <span class="hljs-type">Sound</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+<h2 id="readme-proc-duration"><strong>proc</strong> duration</h2>
 <p>Gets duration of the sound in seconds.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">duration</span>(<span class="ide">sound</span>: <span class="ide">Sound</span>): <span class="ide">float32</span> {<span class="op">.</span><span class="ide">inline</span><span class="op">.</span>}</div></div>  </code></pre>
-<h2><strong>proc</strong> play</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">play</span>(<span class="ide">sound</span>: <span class="ide">Sound</span>): <span class="ide">Source</span></div></div>  </code></pre>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<pre><code><span class="hljs-keyword">proc</span> duration(sound: <span class="hljs-type">Sound</span>): <span class="hljs-type">float32</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+<h2 id="readme-proc-play-1"><strong>proc</strong> play</h2>
+<pre><code><span class="hljs-keyword">proc</span> play(sound: <span class="hljs-type">Sound</span>): <span class="hljs-type">Source</span></code></pre>
 
-                
-                    <p> <a href="https://github.com/treeform/slappy">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

@@ -1,129 +1,533 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>futhark · Nim Package Directory</title>
+  <meta name="description" content="Zero-wrapping C imports in Nim">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/futhark.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="futhark · Nim Package Directory">
+  <meta property="og:description" content="Zero-wrapping C imports in Nim">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/futhark.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/futhark.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="futhark · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="futhark · Nim Package Directory">
+  <meta name="twitter:description" content="Zero-wrapping C imports in Nim">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/futhark.jpg">
+  <meta name="twitter:image:alt" content="futhark · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">futhark</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">c</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">c2nim</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">interop</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">language</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">code</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Zero-wrapping C imports in Nim</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install futhark" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:futhark"
+           data-pagefind-sort="catalog:807" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">futhark</h1>
+      <span class="version">0.16.1</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Zero-wrapping C imports in Nim</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=c">c</a>
+      
+        <a class="tag" href="/?tag=c2nim">c2nim</a>
+      
+        <a class="tag" href="/?tag=interop">interop</a>
+      
+        <a class="tag" href="/?tag=language">language</a>
+      
+        <a class="tag" href="/?tag=code">code</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><p>  <img src="https://github.com/PMunch/futhark/blob/master/futhark.png" style="max-width: 100%;" alt="Futhark logo" /></p>
-<p>Have your eyes set on the perfect C library for your project? Can&apos;t find a
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use futhark">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install futhark">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/PMunch/futhark">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>PMunch</dd>
+          <dt>Owner</dt> <dd>PMunch</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-10-29</dd>
+          <dt>Stars</dt> <dd>517</dd>
+          
+          <dt>Forks</dt> <dd>40</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/PMunch/futhark/releases/tag/v0.16.0">v0.16.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/PMunch/futhark/blob/HEAD/futhark.nimble">futhark.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (4)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.4.8</a></li>
+            
+              <li><a href="/pkg/termstyle.html">termstyle</a></li>
+            
+              <li><a href="/pkg/macroutils.html">macroutils</a></li>
+            
+              <li>https://github.com/PMunch/nimbleutils &gt;= 0.3.4</li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (2)</summary>
+          <ul><li><a href="/pkg/libvlc.html">libvlc</a></li><li><a href="/pkg/whisper.html">whisper</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>37</span></a>
+        
+        <a href="https://github.com/PMunch/futhark/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/PMunch/futhark/stargazers">517</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/PMunch/futhark/forks">40</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/PMunch/futhark/issues">45</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/PMunch/futhark/pulls">3</a></dd></div>
+  </dl>
+  <p>Repository created 2021-09-22. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 109</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 50 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 109. Values below.">
+        
+          <rect x="1" y="28" width="8" height="72"><title>2021: 79</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2022: 109</title></rect>
+        
+          <rect x="21" y="7" width="8" height="93"><title>2023: 101</title></rect>
+        
+          <rect x="31" y="6" width="8" height="94"><title>2024: 103</title></rect>
+        
+          <rect x="41" y="35" width="8" height="65"><title>2025: 71</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2021</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2021</dt><dd>79</dd><dt>2022</dt><dd>109</dd><dt>2023</dt><dd>101</dd><dt>2024</dt><dd>103</dd><dt>2025</dt><dd>71</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.16.0">v0.16.0</a><time datetime="2026-05-23">2026-05-23</time></td>
+          <td>2026-05-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.15.0">v0.15.0</a><time datetime="2025-02-11">2025-02-11</time></td>
+          <td>2025-02-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.14.1">v0.14.1</a><time datetime="2025-02-10">2025-02-10</time></td>
+          <td>2025-02-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.13.9">v0.13.9</a><time datetime="2025-02-10">2025-02-10</time></td>
+          <td>2025-02-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.13.8">v0.13.8</a><time datetime="2025-02-10">2025-02-10</time></td>
+          <td>2025-02-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.14.0">v0.14.0</a><time datetime="2025-02-10">2025-02-10</time></td>
+          <td>2025-02-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.13.7">v0.13.7</a><time datetime="2024-11-01">2024-11-01</time></td>
+          <td>2024-11-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.13.6">v0.13.6</a><time datetime="2024-11-01">2024-11-01</time></td>
+          <td>2024-11-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.13.5">v0.13.5</a><time datetime="2024-11-01">2024-11-01</time></td>
+          <td>2024-11-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.13.4">v0.13.4</a><time datetime="2024-08-17">2024-08-17</time></td>
+          <td>2024-08-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.13.3">v0.13.3</a><time datetime="2024-08-02">2024-08-02</time></td>
+          <td>2024-08-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.13.2">v0.13.2</a><time datetime="2024-06-30">2024-06-30</time></td>
+          <td>2024-06-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.13.1">v0.13.1</a><time datetime="2024-05-06">2024-05-06</time></td>
+          <td>2024-05-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.13.0">v0.13.0</a><time datetime="2024-05-05">2024-05-05</time></td>
+          <td>2024-05-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.12.5">v0.12.5</a><time datetime="2024-03-21">2024-03-21</time></td>
+          <td>2024-03-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.12.4">v0.12.4</a><time datetime="2024-03-20">2024-03-20</time></td>
+          <td>2024-03-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.12.3">v0.12.3</a><time datetime="2024-03-20">2024-03-20</time></td>
+          <td>2024-03-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.12.2">v0.12.2</a><time datetime="2024-01-31">2024-01-31</time></td>
+          <td>2024-01-31</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.12.1">v0.12.1</a><time datetime="2024-01-31">2024-01-31</time></td>
+          <td>2024-01-31</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.12.0">v0.12.0</a><time datetime="2023-10-27">2023-10-27</time></td>
+          <td>2023-10-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.11.1">v0.11.1</a><time datetime="2023-10-26">2023-10-26</time></td>
+          <td>2023-10-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.11.0">v0.11.0</a><time datetime="2023-10-25">2023-10-25</time></td>
+          <td>2023-10-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.10.0">v0.10.0</a><time datetime="2023-10-25">2023-10-25</time></td>
+          <td>2023-10-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.9.3">v0.9.3</a><time datetime="2023-07-12">2023-07-12</time></td>
+          <td>2023-07-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.9.2">v0.9.2</a><time datetime="2023-06-13">2023-06-13</time></td>
+          <td>2023-06-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.9.1">v0.9.1</a><time datetime="2023-03-04">2023-03-04</time></td>
+          <td>2023-03-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.9.0">v0.9.0</a><time datetime="2023-02-28">2023-02-28</time></td>
+          <td>2023-02-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.8.0">v0.8.0</a><time datetime="2023-02-12">2023-02-12</time></td>
+          <td>2023-02-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.7.4">v0.7.4</a><time datetime="2023-01-31">2023-01-31</time></td>
+          <td>2023-01-31</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.7.3">v0.7.3</a><time datetime="2023-01-07">2023-01-07</time></td>
+          <td>2023-01-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.7.2">v0.7.2</a><time datetime="2023-01-07">2023-01-07</time></td>
+          <td>2023-01-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.7.1">v0.7.1</a><time datetime="2023-01-07">2023-01-07</time></td>
+          <td>2023-01-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.7.0">v0.7.0</a><time datetime="2023-01-07">2023-01-07</time></td>
+          <td>2023-01-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.6.1">v0.6.1</a><time datetime="2022-05-04">2022-05-04</time></td>
+          <td>2022-05-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.5.0">v0.5.0</a><time datetime="2022-03-09">2022-03-09</time></td>
+          <td>2022-03-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.4.0">v0.4.0</a><time datetime="2022-03-03">2022-03-03</time></td>
+          <td>2022-03-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/PMunch/futhark/releases/tag/v0.3.0">v0.3.0</a><time datetime="2021-10-08">2021-10-08</time></td>
+          <td>2021-10-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/PMunch/futhark/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <p><img src="https://github.com/PMunch/futhark/blob/master/futhark.png" alt="Futhark logo" loading="lazy" /></p>
+<p>Have your eyes set on the perfect C library for your project? Can't find a
 wrapper for it in Nim? Look no further! Futhark aims to allow you to simply
 import C header files directly into Nim, and allow you to use them like you
-would from C without any manual intervention. It&apos;s still in a beta state, but it
+would from C without any manual intervention. It's still in a beta state, but it
 already wraps most header files without any rewrites or pre-processing and has
 successfully been used to wrap complex projects.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">futhark</span>, <span class="ide">strutils</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Remove the `stbi_` prefix since Nim doesn&apos;t struggle as much with collisions as C</span></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">renameCb</span>(<span class="ide">n</span>, <span class="ide">k</span>: <span class="ide">string</span>, <span class="ide">p</span> <span class="op">=</span> <span class="str">&quot;&quot;</span>): <span class="ide">string</span> <span class="op">=</span> <span class="ide">n</span><span class="op">.</span><span class="ide">replace</span> <span class="str">&quot;stbi_&quot;</span>, <span class="str">&quot;&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Tell futhark where to find the C libraries you will compile with, and what</span></div></div><div class="line"><div class="line-content"><span class="com"># header files you wish to import.</span></div></div><div class="line"><div class="line-content"><span class="ide">importc</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">path</span> <span class="str">&quot;./stb&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">define</span> <span class="ide">STB_IMAGE_IMPLEMENTATION</span> <span class="com"># This define is required by the STB library</span></div></div><div class="line"><div class="line-content">  <span class="ide">renameCallback</span> <span class="ide">renameCb</span></div></div><div class="line"><div class="line-content">  <span class="ide">rename</span> <span class="ide">FILE</span>, <span class="ide">CFile</span> <span class="com"># Rename `FILE` that STB uses to `CFile` which is the Nim equivalent</span></div></div><div class="line"><div class="line-content">  <span class="str">&quot;stb_image.h&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Tell Nim how to compile against the library. If you have a dynamic library</span></div></div><div class="line"><div class="line-content"><span class="com"># this would simply be a `--passL:&quot;-l&lt;library name&gt;`</span></div></div><div class="line"><div class="line-content"><span class="kwd">static</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">writeFile</span>(<span class="str">&quot;test.c&quot;</span>, """
+<pre><code><span class="hljs-keyword">import</span> futhark, strutils
+
+<span class="hljs-comment"># Remove the `stbi_` prefix since Nim doesn't struggle as much with collisions as C</span>
+<span class="hljs-keyword">proc</span> renameCb(n: <span class="hljs-type">string</span>, k: <span class="hljs-type">SymbolKind</span>, p: <span class="hljs-type">string</span>, overloading: <span class="hljs-keyword">var</span> <span class="hljs-type">bool</span>): <span class="hljs-type">string</span> =
+  n.replace <span class="hljs-string">"stbi_"</span>, <span class="hljs-string">""</span>
+
+<span class="hljs-comment"># Tell futhark where to find the C libraries you will compile with, and what</span>
+<span class="hljs-comment"># header files you wish to import.</span>
+importc:
+  path <span class="hljs-string">"./stb"</span>
+  define <span class="hljs-type">STB_IMAGE_IMPLEMENTATION</span> <span class="hljs-comment"># This define is required by the STB library</span>
+  renameCallback renameCb
+  rename <span class="hljs-type">FILE</span>, <span class="hljs-type">CFile</span> <span class="hljs-comment"># Rename `FILE` that STB uses to `CFile` which is the Nim equivalent</span>
+  <span class="hljs-string">"stb_image.h"</span>
+
+<span class="hljs-comment"># Tell Nim how to compile against the library. If you have a dynamic library</span>
+<span class="hljs-comment"># this would simply be a `--passL:"-l&lt;library name&gt;`</span>
+<span class="hljs-keyword">static</span>:
+  writeFile(<span class="hljs-string">"test.c"</span>, <span class="hljs-string">"""
   #define STB_IMAGE_IMPLEMENTATION
   #include "./stb/stb_image.h"
-  """)</div></div><div class="line"><div class="line-content">{<span class="op">.</span><span class="ide">compile</span>: <span class="str">&quot;test.c&quot;</span><span class="op">.</span>}</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Use the library just like you would in C!</span></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">width</span>, <span class="ide">height</span>, <span class="ide">channels</span>: <span class="ide">cint</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">image</span> <span class="op">=</span> <span class="ide">load</span>(<span class="str">&quot;futhark.png&quot;</span>, <span class="ide">width</span><span class="op">.</span><span class="kwd">addr</span>, <span class="ide">height</span><span class="op">.</span><span class="kwd">addr</span>, <span class="ide">channels</span><span class="op">.</span><span class="kwd">addr</span>, <span class="ide">STBI_default</span><span class="op">.</span><span class="ide">cint</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">if</span> <span class="ide">image</span><span class="op">.</span><span class="ide">isNil</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;Error in loading the image&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">quit</span> <span class="num">1</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;Loaded image with a width of &quot;</span>, <span class="ide">width</span>, <span class="str">&quot;, a height of &quot;</span>, <span class="ide">height</span>, <span class="str">&quot; and &quot;</span>, <span class="ide">channels</span>, <span class="str">&quot; channels&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">image_free</span>(<span class="ide">image</span>)</div></div>  </code></pre>
-<h1>So are all C wrappers now obsolete?</h1>
+  """</span>)
+<span class="hljs-meta">{.compile: "test.c".}</span>
+
+<span class="hljs-comment"># Use the library just like you would in C!</span>
+<span class="hljs-keyword">var</span> width, height, channels: <span class="hljs-type">cint</span>
+
+<span class="hljs-keyword">var</span> image = load(<span class="hljs-string">"futhark.png"</span>, width.<span class="hljs-keyword">addr</span>, height.<span class="hljs-keyword">addr</span>, channels.<span class="hljs-keyword">addr</span>, <span class="hljs-type">STBI_default</span>.<span class="hljs-type">cint</span>)
+<span class="hljs-keyword">if</span> image.isNil:
+  echo <span class="hljs-string">"Error in loading the image"</span>
+  quit <span class="hljs-number">1</span>
+
+echo <span class="hljs-string">"Loaded image with a width of "</span>, width, <span class="hljs-string">", a height of "</span>, height, <span class="hljs-string">" and "</span>, channels, <span class="hljs-string">" channels"</span>
+image_free(image)</code></pre>
+<h1 id="readme-so-are-all-c-wrappers-now-obsolete">So are all C wrappers now obsolete?</h1>
 <p>Not quite. Futhark only tells you what the C headers define and allows you to
 use them. This means that the interface is still very C-like. A lot of great
 Nim wrappers will take a C library and wrap it into something that is a little
 more simple to use from Nim land. But Futhark can definitely be used to help
 with wrapping C libraries. Since it reads the C files directly you are
 guaranteed that all the types match up with their C counterparts, no matter
-what platform you&apos;re on, or what defines you want to pass. This is a huge
+what platform you're on, or what defines you want to pass. This is a huge
 benefit over hand-wrapped code. Futhark and Øpir will also cache their results,
-so after the initial compilation it&apos;s just as fast to use as it simply grabs
+so after the initial compilation it's just as fast to use as it simply grabs
 the pre-generated Nim file from the cache. Both files could of course also be
 edited or included as-is in a project if you want users to not have to run Øpir
 or Futhark themselves.</p>
-<h1>How does it work?</h1>
+<h1 id="readme-how-does-it-work">How does it work?</h1>
 <p>Basically Futhark comprises of two parts, a helper program called Øpir (or
 <code>opir</code> just to ensure that it works everywhere) and a module called <code>futhark</code>
 that exposes a <code>importc</code> macro. Øpir is compiled with libclang and uses Clang
@@ -131,7 +535,7 @@ to parse and understand the C files, it then creates a big JSON output of
 everything that is defined in the headers with Nim friendly types. The macro
 then reads this file and applies any overrides to types and names before it
 generates all the Nim definitions.</p>
-<h2>Basic usage</h2>
+<h2 id="readme-basic-usage">Basic usage</h2>
 <p>A lot of people coming from other wrapping tools start out a bit confused about
 Futhark. With other tools it is common to wrap things into a Nim module first,
 then import that module into your program. This is not the way Futhark is
@@ -139,23 +543,23 @@ supposed to be used. With Futhark you handle your C imports in the <code>importc
 block and just import the module in which you have that block. This is to ensure
 that all defines, configurations, and platform specific things will match up
 between your code and the C code. It is however possible to use Futhark to
-generate a wrapper, this is detailed in the &quot;Shipping wrappers&quot; section of this
+generate a wrapper, this is detailed in the "Shipping wrappers" section of this
 README.</p>
 <p>The four main things you need to know to use Futhark is <code>sysPath</code>, <code>path</code>,
-<code>compilerArgs</code>, and normal imports (the <code>&quot;stb_image.h&quot;</code> part in the above
+<code>compilerArgs</code>, and normal imports (the <code>"stb_image.h"</code> part in the above
 example).</p>
 <ul>
 <li><code>sysPath</code> denotes system paths, these will be passed to Øpir to make sure
 Clang knows where to find all the definitions. This can also be passed with
 <code>-d:sysPath:&lt;path 1&gt;:&lt;path 2&gt;</code> if you want to automatically generate these. By
-default Futhark tries to find the <code>sysPath</code> automatically and you don&apos;t need
+default Futhark tries to find the <code>sysPath</code> automatically and you don't need
 to specify this yourself.</li>
 <li><code>path</code> denotes library paths, these will also be passed to Øpir, but anything
 found in these files which is used by anything in the explicitly imported
 files will be wrapped by Futhark as well.</li>
 <li><code>compilerArgs</code> specifies additional flags that should be passed to Clang
 when parsing the C headers.</li>
-<li>Files listed in quotes in the importc are equivalent to <code>#include &quot;file.h&quot;</code>
+<li>Files listed in quotes in the importc are equivalent to <code>#include "file.h"</code>
 in C. Futhark will generate all definitions in these files, and if <code>file.h</code>
 imports more files found in any of the paths passed in by <code>path</code> these files
 will also be imported.</li>
@@ -164,13 +568,13 @@ will also be imported.</li>
 handles definitions found in these paths. <code>sysPath</code> are paths which are fed to
 Øpir and Clang in order to make Clang able to read all the types. <code>path</code> are
 the paths Futhark takes into account when generating definitions. This
-difference exists to make sure Futhark doesn&apos;t import all kinds of low-level
+difference exists to make sure Futhark doesn't import all kinds of low-level
 system stuff which is already available in Nim. A subpath of <code>sysPath</code> can be
-passed in with <code>path</code> without trouble. So <code>sysPath &quot;/usr/include&quot;</code> followed by
-<code>path &quot;/usr/include/X11&quot;</code> is fine and Futhark will only generate code for the
+passed in with <code>path</code> without trouble. So <code>sysPath "/usr/include"</code> followed by
+<code>path "/usr/include/X11"</code> is fine and Futhark will only generate code for the
 explicitly mentioned files, and any files it requires from <code>/usr/include/X11</code>.</p>
-<h2>Hard names and overrides</h2>
-<p>Nim, unlike C, is case and underscore insensitive and doesn&apos;t allow you to have
+<h2 id="readme-hard-names-and-overrides">Hard names and overrides</h2>
+<p>Nim, unlike C, is case and underscore insensitive and doesn't allow you to have
 identifiers starting or ending with <code>_</code>, or identifiers that have more than one
 consecutive <code>_</code> in them. Nim also has a set of reserved keywords like <code>proc</code>,
 <code>addr</code>, and <code>type</code> which would be inconvenient to have as names. Because of
@@ -182,8 +586,7 @@ this Futhark will rename these according to some fairly simple rules.</p>
 <th>Nim rename</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>struct type</td>
 <td><code>struct_</code> prefix</td>
 </tr>
@@ -214,13 +617,14 @@ this Futhark will rename these according to some fairly simple rules.</p>
 <tr>
 <td>Reserved keyword</td>
 <td>Append kind to name, <code>proc</code>, <code>const</code>, <code>struct</code> etc.</td>
-</tr></tbody></table>
+</tr>
+</tbody></table>
 <p>Apart from this the name is kept as it appears in the C sources, but note that
 because of Nims style insensitivity you can still call <code>some_proc</code> as <code>someProc</code>
 without any issues. This renaming scheme, along with Nims style-insensitivity,
 does however mean that some identifiers might collide. In this case the name
 will further have the kind appended, and if it still collides it will append
-the hash of the original identifier. This shouldn&apos;t happen often in real
+the hash of the original identifier. This shouldn't happen often in real
 projects and exists mostly to create a foolproof renaming scheme. Note that
 struct and union types also get a prefix, this is normally resolved
 automatically by C typedef-ing the <code>struct struct_name</code> to <code>struct_name_t</code>, but
@@ -237,8 +641,9 @@ directive and pass in a callback function that takes the original name, a
 string denoting what kind of identifier this is, and an optional string
 denoting which object or procedure this identifier occurs in, and which returns
 a new string. This callback will be inserted into the renaming logic and will
-be called on the original C identifier before all the other rules are applied.</p>
-<h2>Redefining types</h2>
+be called on the original C identifier before all the other rules are applied.
+See the Deeper control &gt; Rename callback section for more information.</p>
+<h2 id="readme-redefining-types">Redefining types</h2>
 <p>C tends to use a lot of void pointers, pointers to characters, and pointers to
 a single element which is supposed to be a collection of said element. In Nim
 we like to be a bit more strict about our types. For this you can use the
@@ -251,13 +656,13 @@ for the object and field are both their renamed Nim identifiers.</p>
 Futhark by default also guards every type and procedure definiton in simple
 <code>when declared(SomeType)</code> statements so that if you want to override a
 definition you can simply define your type before the <code>importc</code> macro
-invocation and Futhark won&apos;t override your definition. It is up to you however
+invocation and Futhark won't override your definition. It is up to you however
 to ensure that this type actually matches in size and layout with the original
 C type.</p>
-<h2>Compatibility features and readability</h2>
+<h2 id="readme-compatibility-features-and-readability">Compatibility features and readability</h2>
 <p>Futhark by default tries to ensure the highest amount of compatibility with
 pre-wrapped libraries (e.g. the <code>posix</code> standard library module) and other user
-code. Because of this the output which Futhark generates isn&apos;t very pretty,
+code. Because of this the output which Futhark generates isn't very pretty,
 being littered with <code>when defined</code> statements and weird numbered
 identifiers for renaming things. These features are intended to make Futhark
 easier to use in a mostly automatic fashion, but you might not need them. If
@@ -272,8 +677,7 @@ to disable some of these features for a prettier, more readable output.</p>
 <th>Effect</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>nodeclguards</td>
 <td>Disables the object rename/override functionality</td>
 </tr>
@@ -284,16 +688,17 @@ to disable some of these features for a prettier, more readable output.</p>
 <tr>
 <td>exportall</td>
 <td>Exports all fields (including renamed ones)</td>
-</tr></tbody></table>
-<h3>Object rename/override functionality</h3>
+</tr>
+</tbody></table>
+<h3 id="readme-object-renameoverride-functionality">Object rename/override functionality</h3>
 <p>This declares types in such a way that earlier declarations by the same name
 will not be overriden or collide. With this feature you can declare an object,
 function, enum, etc. before the call to Futhark and these declarations will be
 used instead of the auto-generated ones. This is also what enables the feature
-at the end of the &quot;Redifining types&quot; section. Disabling this feature will
+at the end of the "Redifining types" section. Disabling this feature will
 remove all of the <code>when declared</code> but you might run into Futhark trying to
 redeclare existing things, including built in types and names.</p>
-<h3>Opaque type functionality</h3>
+<h3 id="readme-opaque-type-functionality">Opaque type functionality</h3>
 <p>If a type is not fully declared in your C headers but is still required for
 your project Futhark will generate a <code>type SomeType = object</code> dummy
 type for it. Since most C libraries will pass things by pointer this makes sure
@@ -302,22 +707,22 @@ anything about <code>SomeType</code>. Disabling this feature will remove these d
 but might mean some procedure definitions now have invalid parameters or return
 types. This is mostly useful in conjunction with <code>nodeclguards</code> and manually
 declaring these types.</p>
-<h3>Hiding symbols functionality</h3>
+<h3 id="readme-hiding-symbols-functionality">Hiding symbols functionality</h3>
 <p>To avoid editors showing the renamed identifiers used by the object
 rename/override functionality they are hidden by default. If however you want
-to generate documentation for a Futhark generated module these fields won&apos;t be
+to generate documentation for a Futhark generated module these fields won't be
 visible and the documentation mostly useless. With <code>exportall</code> these symbols
 will be exported as well and documentation will be readable. This is mostly
-useful if you want to export documentation but can&apos;t use <code>nodeclguards</code> (which
+useful if you want to export documentation but can't use <code>nodeclguards</code> (which
 makes even more readable documentation).</p>
-<h2>Inline functions</h2>
-<p>When using Futhark with dynamic libraries it doesn&apos;t make sense to wrap inline
+<h2 id="readme-inline-functions">Inline functions</h2>
+<p>When using Futhark with dynamic libraries it doesn't make sense to wrap inline
 functions. However if you are compiling your code directly against some C code
 these might be useful to you. In this case you can pass <code>-d:generateInline</code> to
 generate function definitions for inline functions.</p>
-<h2>Pre-ANSI C function declarations</h2>
+<h2 id="readme-pre-ansi-c-function-declarations">Pre-ANSI C function declarations</h2>
 <p>Also known as K&amp;R style functions. By definition C code like</p>
-<pre>  <code class="language-c"><div class="line"><div class="line-content"><span class="kwd">int</span><span class="op">*</span> <span class="ide">myfunc</span>();</div></div>  </code></pre>
+<pre><code><span class="hljs-type">int</span>* <span class="hljs-title">myfunc</span><span class="hljs-params">()</span>;</code></pre>
 <p>is a pre-ansi C function declaration that says <code>myfunc</code> returns a pointer to an
 integer <em>and takes any number of arguments</em>. This last part is a historic thing
 you can read more about <a href="https://jameshfisher.com/2016/11/27/c-k-and-r/">here</a>,
@@ -326,36 +731,60 @@ the function takes no arguments. Since this is fairly obscure, and Nim will
 create bad C code if the varargs pragma is attached to a function without
 arguments this is ignored by default. However if you for some reason require
 this you might add <code>-d:preAnsiFuncDecl</code> while compiling.</p>
-<h2>Deeper control</h2>
-<h3>Rename callback</h3>
+<h2 id="readme-deeper-control">Deeper control</h2>
+<h3 id="readme-rename-callback">Rename callback</h3>
 <p>If you want to rename identifiers, for example removing common prefixes,
 postfixes, or other similar things you can use a rename callback. This can be
 defined by adding <code>renameCallback &lt;procedure name&gt;</code> to your <code>importc</code> block. The
 signature of the callback is:</p>
-<pre>  <code>proc(name: string, kind: string, partof = &quot;&quot;): string
+<pre><code>proc(name: string, kind: SymbolKind, partof: string, overloading: var bool): string
 </code></pre>
 <p>where <code>name</code> is the original name as present in the C code, <code>kind</code> is the kind
-of the identifier such as &quot;enum&quot;, &quot;proc&quot;, &quot;arg&quot;, &quot;field&quot;, etc. The argument
+of the identifier such as <code>Enum</code>, <code>Proc</code>, <code>Arg</code>, <code>Field</code>, etc. The argument
 <code>partof</code> is only used for field names in a structure.</p>
-<p>Please note that in order to avoid name collisions the normal anti-collision
-transformations are done after the rename callback.</p>
-<h3>Øpir callbacks</h3>
-<p>In case you face issues that aren&apos;t easily solveable there is one last option
+<p>In order to avoid name collisions the normal anti-collision transformations are
+done after the rename callback. And if not disabled the resulting checks would
+also have declaration guards preventing overloading. To circumvent this you can
+set <code>overloading = true</code> in your <code>renameCallback</code> on a per-identifier level to
+allow for example functions to overload each other or other pre-existing
+identifiers.</p>
+<h3 id="readme-pragma-callback">Pragma callback</h3>
+<p>If you want to add a pragma to anything Futhark outputs you can add
+<code>pragmasCallback &lt;procedure name&gt;</code> to your <code>importc</code> block. The signature of the
+callback is:</p>
+<pre><code>proc(name: string, kind: SymbolKind, pragmas: var seq[NimNode])
+</code></pre>
+<p>The <code>name</code> and <code>kind</code> arguments are the same as for the <code>renameCallback</code>, and
+<code>pragmas</code> is a list of pragmas that will be added. This list will be
+pre-populated with the pragmas Futhark already attaches, and can be completely
+modified in the callback. Futhark will not perform any further checks on the
+pragmas you put in the sequence. This can be useful if you want to e.g. add
+<code>discardable</code> to procedures that would be safe to ignore the return value of. It
+would also be possible to attach custom pragmas or macros and this way
+completely redefine the definition.</p>
+<h3 id="readme-øpir-callbacks">Øpir callbacks</h3>
+<p>In case you face issues that aren't easily solveable there is one last option
 for making modifications, and this is Øpir hooks. Since Øpir converts your C
-imports to a JSON format you&apos;re able to register hooks that will be run before
+imports to a JSON format you're able to register hooks that will be run before
 Futhark consumes this JSON. These are simple procedures which takes a <code>JsonNode</code>
-and returns a <code>JsonNode</code>. With this you&apos;re able to change every aspect of the
+and returns a <code>JsonNode</code>. With this you're able to change every aspect of the
 JSON, and even add or remove definitions. The callbacks are a list, so modules
 to perform certain commonly done transformations (e.g. combine similarly named
 constants into an enum) could be added to the list of callbacks easily. To add
 these simply add in <code>addOpirCallback &lt;procedure name&gt;</code> to your <code>importc</code> block.</p>
-<h2>Destructors</h2>
+<h2 id="readme-destructors">Destructors</h2>
 <p>If you are using a C library you will probably want to wrap destructor calls.
 Futhark makes all C objects <code>{.pure, inheritable.}</code> which means you can quite
 easily use somewhat idiomatic Nim to achieve destructors.</p>
 <p>An example usecase from MiniAudio bindings is as follows:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">type</span> <span class="ide">TAudioEngine</span> <span class="op">=</span> <span class="kwd">object</span> <span class="kwd">of</span> <span class="ide">maEngine</span> <span class="com"># Creates a new object in this scope</span></div></div><div class="line"><div class="line-content">                                       <span class="com"># maEngine is a type wrapped by Futhark</span></div></div><div class="line"><div class="line-content">                                       <span class="com"># TAudioEngine can now have a destructor</span></div></div><div class="line"><div class="line-content">                                       <span class="com"># attached to it</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> `<span class="op">=</span><span class="ide">destroy</span>`(<span class="ide">engine</span>: <span class="kwd">var</span> <span class="ide">TAudioEngine</span>) <span class="op">=</span> <span class="com"># Define a destructor as normal</span></div></div><div class="line"><div class="line-content">  <span class="ide">maEngineUninit</span>(<span class="ide">engine</span><span class="op">.</span><span class="kwd">addr</span>)</div></div>  </code></pre>
-<h2>Dynamic libraries and implementing headers</h2>
+<pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">TAudioEngine</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> maEngine <span class="hljs-comment"># Creates a new object in this scope</span>
+                                       <span class="hljs-comment"># maEngine is a type wrapped by Futhark</span>
+                                       <span class="hljs-comment"># TAudioEngine can now have a destructor</span>
+                                       <span class="hljs-comment"># attached to it</span>
+
+<span class="hljs-keyword">proc</span> `=destroy`(engine: <span class="hljs-keyword">var</span> <span class="hljs-type">TAudioEngine</span>) = <span class="hljs-comment"># Define a destructor as normal</span>
+  maEngineUninit(engine.<span class="hljs-keyword">addr</span>)</code></pre>
+<h2 id="readme-dynamic-libraries-and-implementing-headers">Dynamic libraries and implementing headers</h2>
 <p>If you are making a dynamic or static library to be loaded or linked with
 another program you are often given a header file to implement. This file
 typically includes the types and functions you are able to call from the main
@@ -365,27 +794,33 @@ the assumption that things will be made available from C while compiling, ie.
 it adds the <code>importc</code> pragma to them. But in order to support this scenario you
 can also get it to create forward declarations with the <code>exportc</code> pragma. This
 allows Nim to know that there has to exist an implementation for a given
-procedure in your application, and as such will fail to compile if you&apos;re
+procedure in your application, and as such will fail to compile if you're
 missing an implementation. It will also make sure that your signature is
 exported correctly and matches the intended C header. To do this simply define
 the procedures to be forward declared like this along with your other options:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">importc</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">forward</span> <span class="str">&quot;proc_to_forward&quot;</span></div></div>  </code></pre>
-<p>Futark will automatically add the <code>dynlib</code> pragma to this declaration if you&apos;re
+<pre><code>importc:
+  forward <span class="hljs-string">"proc_to_forward"</span></code></pre>
+<p>Futark will automatically add the <code>dynlib</code> pragma to this declaration if you're
 buildin with <code>--app:lib</code>, but if you need to add more pragmas you can list them
 after the name like so:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">macro</span> <span class="ide">customPragma</span>(<span class="ide">msg</span>: <span class="kwd">static</span>[<span class="ide">string</span>], <span class="ide">body</span>: <span class="ide">untyped</span>): <span class="ide">untyped</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;Saying: &quot;</span>, <span class="ide">msg</span></div></div><div class="line"><div class="line-content">  <span class="kwd">return</span> <span class="ide">body</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">importc</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">forward</span> <span class="str">&quot;proc_to_forward&quot;</span>, <span class="ide">customPragma</span>(<span class="str">&quot;Hello world&quot;</span>), <span class="ide">used</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">macro</span> customPragma(msg: <span class="hljs-keyword">static</span>[<span class="hljs-type">string</span>], body: untyped): untyped =
+  echo <span class="hljs-string">"Saying: "</span>, msg
+  <span class="hljs-keyword">return</span> body
+
+importc:
+  forward <span class="hljs-string">"proc_to_forward"</span>, customPragma(<span class="hljs-string">"Hello world"</span>), used</code></pre>
 <p>If you want to see what code Futhark generated for your forward declarations,
 and therefore the signature you need to match (even the argument names), you
 can pass <code>-d:echoForwards</code> and they will be written out in the terminal while
 compiling.</p>
 <p>NOTE: Since the forward declaration has all the pragmas for passing it on as C
-compatible symbols you don&apos;t actually need to have these pragmas attached to
+compatible symbols you don't actually need to have these pragmas attached to
 your implementation which makes it a bit cleaner. And the procedure can of
 course be written in camelCase if you prefer, it will still match the forward
 declaration.</p>
-<h1>Shipping wrappers</h1>
-<p>You&apos;ve built wrappers with Futhark, expanded them with a nice Nim interface and
-it&apos;s time to share them with the world! This section will give some
+<h1 id="readme-shipping-wrappers">Shipping wrappers</h1>
+<p>You've built wrappers with Futhark, expanded them with a nice Nim interface and
+it's time to share them with the world! This section will give some
 best-practices on how to ship wrappers. Since the Øpir tool requires Clang to
 be installed it can be a bit tricky to get Futhark installed. In addition to
 this Futhark obviously requires access to the C header files, which might be
@@ -410,86 +845,98 @@ also uses Futhark). If you want to give the user the option to switch on
 Futhark for only your project it is recommended to use an additional switch
 with <code>useFutharkFor&lt;project name&gt;</code>.</p>
 <p>A complete sample would look a bit something like this:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">when</span> <span class="ide">defined</span>(<span class="ide">useFuthark</span>) <span class="kwd">or</span> <span class="ide">defined</span>(<span class="ide">useFutharkForExample</span>):</div></div><div class="line"><div class="line-content">  <span class="kwd">import</span> <span class="ide">futhark</span>, <span class="ide">os</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">importc</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">outputPath</span> <span class="ide">currentSourcePath</span><span class="op">.</span><span class="ide">parentDir</span> <span class="op">/</span> <span class="str">&quot;generated.nim&quot;</span></div></div><div class="line"><div class="line-content">    <span class="ide">path</span> <span class="str">&quot;&lt;path to library&gt;&quot;</span></div></div><div class="line"><div class="line-content">    <span class="str">&quot;libfile.h&quot;</span></div></div><div class="line"><div class="line-content"><span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">include</span> <span class="str">&quot;generated.nim&quot;</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">when</span> defined(useFuthark) <span class="hljs-keyword">or</span> defined(useFutharkForExample):
+  <span class="hljs-keyword">import</span> futhark, os
+
+  importc:
+    outputPath currentSourcePath.parentDir / <span class="hljs-string">"generated.nim"</span>
+    path <span class="hljs-string">"&lt;path to library&gt;"</span>
+    <span class="hljs-string">"libfile.h"</span>
+<span class="hljs-keyword">else</span>:
+  <span class="hljs-keyword">include</span> <span class="hljs-string">"generated.nim"</span></code></pre>
 <p>Keep in mind that when your package is installed the generated Futhark output
 would be placed in the folder of your package using this code. If the
-<code>/ &quot;generated.nim&quot;</code> part is left of then the file would be named
+<code>/ "generated.nim"</code> part is left of then the file would be named
 <code>futhark_&lt;hash&gt;.nim</code> as described above, this means that your <code>include</code> could
 use the one specified in your package installation, while users doing
 <code>useFuthark</code> would generate one based on its hash (or reuse yours if the hash
 matches).</p>
-<h2>Project mode</h2>
+<h2 id="readme-project-mode">Project mode</h2>
 <p>Futhark is best used when it is allowed to see the C files while compiling. This
 allows it to make sure that all platform specific stuff matches up perfectly.
 However this is not always possible, or for whatever other reason wanted. One
 scenario where this is the case is for embedded projects. The Futhark macro
-doesn&apos;t work when targeting platforms without proper OS support, so using it the
+doesn't work when targeting platforms without proper OS support, so using it the
 recommended way is simply not possible.</p>
-<p>Because of this it is also possible to use Futhark in &quot;project mode&quot;. In project
-mode you simply don&apos;t specify any files to import. Instead you only specify
-which <code>path</code>&apos;s you want to search. Futhark will then recreate the original
+<p>Because of this it is also possible to use Futhark in "project mode". In project
+mode you simply don't specify any files to import. Instead you only specify
+which <code>path</code>'s you want to search. Futhark will then recreate the original
 folder structure of the header files it finds and generate Nim files in their
 place. These try to properly import and export each other so the behaviour is as
 similar to C and if Futhark finds <code>.c</code> files next to the <code>.h</code> files of the same
-name it also adds <code>{.passL:&quot;-I&lt;path&gt;&quot;.}</code> and <code>{.compile: &quot;&lt;file&gt;&quot;.}</code> pragmas to
+name it also adds <code>{.passL:"-I&lt;path&gt;".}</code> and <code>{.compile: "&lt;file&gt;".}</code> pragmas to
 automatically import and compile the required C files. This means that a
 separate dummy wrapper project can be set up which just generates this folder
 structure, and the main project can simply import files from this folder as if
 they where normal modules.</p>
-<p>While this is quite a nice feature it isn&apos;t as bullet-proof as the traditional
+<p>While this is quite a nice feature it isn't as bullet-proof as the traditional
 way to use Futhark. It might require some pre-processing of the C project, and
 it often means more work with getting everything compiled properly. But when
-normal Futhark usage isn&apos;t possible or desired this is a decent option.</p>
+normal Futhark usage isn't possible or desired this is a decent option.</p>
 <p>To minimize the pre-processing burden this mode also adds a new option <code>ignore</code>
 to the <code>importc</code> block. This is simply a file or folder to ignore while
 traversing the given paths. Futhark will not try to generate any input for this
 file/folder, but it will look at the headers inside to resolve other parts of
 the project. This is mainly useful if you have folders with examples or other
-code you&apos;re not actually supposed to import.</p>
-<h1>But why not use c2nim or nimterop?</h1>
+code you're not actually supposed to import.</p>
+<h1 id="readme-but-why-not-use-c2nim-or-nimterop">But why not use c2nim or nimterop?</h1>
 <p>Both c2nim and nimterop have failed me in the past when wrapping headers. This
 boils down to how they are built. c2nim tries to read and understand C files
 on its own, something which might appear simple, but C is notoriously hard to
 parse and c2nim fails on macros and other slightly complex things. nimterop
 uses treesitter and performs slightly better. It is theoretically able to parse
 all C syntax, but the C semantics is still up to nimterop to implement. Which
-means it can&apos;t do macros or things like IFDEF automatically.</p>
+means it can't do macros or things like IFDEF automatically.</p>
 <p>Futhark on the other hand uses clang, which is very good at both understand C
 syntax, but also C semantics. This means that it resolves all macros and IFDEF
 statements, and just gives us the definitions for everything. This means much
 less work in actually trying to understand C, which means that all this work
 can be spent on quality Nim translation.</p>
-<h1>Sounds great, what&apos;s the catch?</h1>
+<h1 id="readme-sounds-great-whats-the-catch">Sounds great, what's the catch?</h1>
 <p>Futhark is currently in an beta state, it works really well but you might run
-into occasional bugs or hickups. It also doesn&apos;t support C++ at the moment, and
-it doesn&apos;t understand things like function-style macros. It might also mess up
-on strange C things which haven&apos;t been encountered yet, although this is more
+into occasional bugs or hickups. It also doesn't support C++ at the moment, and
+it doesn't understand things like function-style macros. It might also mess up
+on strange C things which haven't been encountered yet, although this is more
 and more rare as people use it. All of these shortcomings are things I hope to
 get fixed up over time.</p>
-<h1>Installation</h1>
+<h1 id="readme-installation">Installation</h1>
 <p>To install Futhark you first need to have clang installed. Installing clang on
-Linux is as simple as just grabbing it from your package manager (e.g.
-(Debian-based distributions: <code>sudo apt install clang libclang-dev</code>,
-Void Linux: <code>sudo xbps-install clang clang17-devel libclang</code>).
+Linux is as simple as just grabbing it from your package manager (e.g. 
+Debian-based distributions: <code>sudo apt install clang libclang-dev</code>,
+Void Linux: <code>sudo xbps-install clang clang21-devel libclang</code>). To install on
+FreeBSD or OpenBSD, you need to install a port of LLVM from your package
+manager. On FreeBSD, Opir get the location of libclang using the output of
+<code>llvm-config --libdir</code>. On OpenBSD, Opir will use the output of
+<code>pkg_info -L llvm</code> to grab the path of libclang. 
 To install clang on Windows you need to install
 <a href="https://github.com/llvm/llvm-project/releases/tag/llvmorg-15.0.7">LLVM</a> (you
 probably want to grab the <code>LLVM-15.0.7-win64.exe</code> version). To install clang on
 macOS, run <code>xcode-select --install</code> in the terminal. Opir should then detect
-it automatically. Have a look at <a href="src/futhark/opir.nims">opir.nims</a> if you&apos;re
+it automatically. Have a look at <a href="https://github.com/PMunch/futhark/blob/HEAD/src/futhark/opir.nims">opir.nims</a> if you're
 curious how the Windows and macOS detection works.</p>
 <p>If you have Clang installed in your system path you can now simply run:</p>
-<pre>  <code>nimble install futhark
+<pre><code>nimble install futhark
 </code></pre>
 <p>Otherwise you need to tell Opir how to link with libclang. Do this by either
 copying the <code>libclang.lib</code> and <code>libclang.dll</code> into the Futhark project dir or
 use <code>passL</code> to pass the folder that <code>libclang.lib</code> (or libclang.so on Linux
 machines) lives in to the linker:</p>
-<pre>  <code>nimble install --passL:&quot;-L&lt;path to lib directory containing libclang.so file&gt;&quot; futhark
-#e.g.: nimble install --passL:&quot;-L/usr/lib/llvm-6.0/lib&quot; futhark
+<pre><code>nimble install --passL:"-L&lt;path to lib directory containing libclang.so file&gt;" futhark
+#e.g.: nimble install --passL:"-L/usr/lib/llvm-6.0/lib" futhark
 </code></pre>
-<h1>Known wrappers made with Futhark</h1>
+<h1 id="readme-known-wrappers-made-with-futhark">Known wrappers made with Futhark</h1>
 <p>By the nature of Futhark wrappers can be made on the fly for a specific project.
-I&apos;ve wrapped many large C projects with Futhark, but just for use in specific,
+I've wrapped many large C projects with Futhark, but just for use in specific,
 and sometimes proprietary, codebases. That being said this list contains
 wrappers that are made with Futhark which have been published in some shape or
 form. These can very from just a simple file with some Futhark instructions, to
@@ -497,91 +944,30 @@ full projects that add nice-to-have features on top of an existing C library. If
 you have a project of your own you want to show off, please make a PR!</p>
 <ul>
 <li><a href="https://github.com/PMunch/mapm-nim">MAPM</a>: Fully wrapped with destructors and a nice Nim interface</li>
-<li><a href="https://github.com/PMunch/libfuse-nim/blob/master/libfuse.nim">libfuse</a>: Quick and dirty wrapper for libfuse to play around with filesystems</li>
+<li><a href="https://github.com/PMunch/libfuse-nim/blob/master/src/libfuse.nim">libfuse</a>: Quick and dirty wrapper for libfuse to play around with filesystems</li>
 <li><a href="https://github.com/mantielero/vs.nim">VapourSynth</a>: Uses Futhark to create the initial wrapper, then builds a nice Nim library on top</li>
-<li><a href="https://github.com/Hypnootika/python_nim_libmem">python_nim_libmem</a>: Futhark and helper scripts to generate Nim and Python bindings for &quot;Libmem&quot;</li>
-<li><a href="https://github.com/jon-edward/box2d.nim">box2d.nim</a>: Nim bindings for Erin Catto&apos;s Box2D physics engine.</li>
+<li><a href="https://github.com/Hypnootika/python_nim_libmem">python_nim_libmem</a>: Futhark and helper scripts to generate Nim and Python bindings for "Libmem"</li>
+<li><a href="https://github.com/jon-edward/box2d.nim">box2d.nim</a>: Nim bindings for Erin Catto's Box2D physics engine.</li>
 </ul>
-<h2>TODO</h2>
+<h2 id="readme-todo">TODO</h2>
 <ul>
 <li>Proper handling of C macros (inherently hard because C macros are typeless)</li>
 <li>Find way to not require C compiler include paths</li>
 </ul>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/PMunch/futhark">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

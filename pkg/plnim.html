@@ -1,222 +1,497 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>plnim · Nim Package Directory</title>
+  <meta name="description" content="Language Handler for executing Nim inside postgres as a procedural language">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/plnim.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="plnim · Nim Package Directory">
+  <meta property="og:description" content="Language Handler for executing Nim inside postgres as a procedural language">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/plnim.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/plnim.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="plnim · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="plnim · Nim Package Directory">
+  <meta name="twitter:description" content="Language Handler for executing Nim inside postgres as a procedural language">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/plnim.jpg">
+  <meta name="twitter:image:alt" content="plnim · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">plnim</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">pgxcrown-extension</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">postgresql</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">language-handler</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Language Handler for executing Nim inside postgres as a procedural language</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install plnim" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:plnim"
+           data-pagefind-sort="catalog:2138" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">plnim</h1>
+      <span class="version">0.9.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Language Handler for executing Nim inside postgres as a procedural language</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=pgxcrown-extension">pgxcrown-extension</a>
+      
+        <a class="tag" href="/?tag=postgresql">postgresql</a>
+      
+        <a class="tag" href="/?tag=language-handler">language-handler</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>PL/Nim</h1>
-<p>Language Handler for executing Nim as a procedural language for postgresql</p>
-<h1>Usage</h1>
-<h2>Installation</h2>
-<h3>1- Install plnim</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">nimble</span> <span class="ide">install</span> <span class="ide">plnim</span><span class="op">@</span><span class="com">#head</span></div></div>  </code></pre>
-<h3>2- Compile plnim source code</h3>
-<pre>  <code class="language-bash">
-nim c -d:release --app:lib -o:libplnim.so ~/.nimble/pkgs/plnim-#head/plnim
-</code></pre>
-<h3>3- Copy libplnim.so to pkglibdir</h3>
-<pre>  <code class="language-bash">cp libplnim.so $(pg_config --pkglibdir)
-</code></pre>
-<h3>4- Execute extension.sql</h3>
-<p>This file contains information for building the language_handler for plnim using the libplnim.so file you created before.</p>
-<pre>  <code class="language-bash">psql [username] [dbname] -f ~/.nimble/pkgs/plnim-#head/plnim/sql/extension.sql
-
-#CREATE FUNCTION
-#CREATE LANGUAGE
-#COMMENT
-
-</code></pre>
-<h2>Writing PL/Nim code</h2>
-<pre>  <code class="language-sql">create or replace function add_one(integer) returns integer
-language plnim 
-as
-$$
-result = $1 + 1
-$$
-;
-</code></pre>
-<p>The first time you execute your function, the language handler will emit the next message</p>
-<pre>  <code class="language-sql">select add_one(1);
-
-WARNING:  Need Compile to Dynlib
-DETAIL:  /var/lib/postgresql/{pg_version}/main/plnim/src/{function_name}.nim was created.
-HINT:  nim c -d:release --app:lib [filename]
-
-</code></pre>
-<h4>Compile the nim file</h4>
-<pre>  <code class="language-bash">[sudo] nim c -d:release --app:lib [filename]
-
-Copy the produced dynlib file to /usr/lib
-[sudo] cp lib{function_name}.so /usr/lib
-
-</code></pre>
-<h4>Execute your function</h4>
-<pre>  <code class="language-sql">select add_one(1);
-
- add_one
----------
-       2
-(1 row)
-
-</code></pre>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
-
-                
-                    <p> <a href="https://github.com/luisacosta828/plnim">Project website</a> </p>
-                
-
-                
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use plnim">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
             </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install plnim">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/luisacosta828/plnim">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
         </div>
-    </div>
-</div>
-</div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>luisacosta</dd>
+          <dt>Owner</dt> <dd>luisacosta828</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-10-19</dd>
+          <dt>Stars</dt> <dd>10</dd>
+          
+          <dt>Forks</dt> <dd>0</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/luisacosta828/plnim/blob/HEAD/plnim.nimble">plnim.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0</a></li>
+            
+              <li><a href="/pkg/pgxcrown.html">pgxcrown &gt;= 0.24.1</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/luisacosta828/plnim/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/luisacosta828/plnim/stargazers">10</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/luisacosta828/plnim/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/luisacosta828/plnim/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/luisacosta828/plnim/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2021-05-21. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 6</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 40 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 6. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2021: 6</title></rect>
+        
+          <rect x="11" y="50" width="8" height="50"><title>2022: 3</title></rect>
+        
+          <rect x="31" y="83" width="8" height="17"><title>2024: 1</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2021</span><span>2024</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2021</dt><dd>6</dd><dt>2022</dt><dd>3</dd><dt>2024</dt><dd>1</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <div align="center"><h1 id="readme-plnim-">PL/Nim ⚡</h1>
+<h3 id="readme-native-high-performance-nim-procedural-language-for-postgresql">Native, High-Performance Nim Procedural Language for PostgreSQL</h3>
+<h4 id="readme-write-expressive-memory-safe-compiled-nim-functions-directly-inside-postgresql"><em>Write expressive, memory-safe, compiled Nim functions directly inside PostgreSQL.</em></h4>
+<p><a href="https://nim-lang.org/"><img src="https://img.shields.io/badge/Nim-2.0%2B-FFE953?logo=nim&amp;logoColor=white" alt="Nim Version" loading="lazy" /></a>
+<a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-13%20--%2017-336791?logo=postgresql&amp;logoColor=white" alt="PostgreSQL Support" loading="lazy" /></a>
+<a href="https://github.com/luisacosta828/plnim/releases"><img src="https://img.shields.io/badge/Release-v0.9.0-00E599?logo=github" alt="Release" loading="lazy" /></a>
+<a href="https://github.com/luisacosta828/pgxcrown"><img src="https://img.shields.io/badge/Powered%20By-Pgxcrown%20%F0%9F%91%91-00E599" alt="Core Engine" loading="lazy" /></a>
+<a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" loading="lazy" /></a>
+<a href="#readme--panic-shield--exception-safety"><img src="https://img.shields.io/badge/Safety-Panic%20Shield-success" alt="Memory Safety" loading="lazy" /></a></p>
+</div><hr />
+<h2 id="readme--what-is-plnim">⚡ What is PL/Nim?</h2>
+<p><strong>PL/Nim</strong> is a high-performance PostgreSQL procedural language handler that allows developers to write stored functions and procedures using <a href="https://nim-lang.org/">Nim</a>. </p>
+<p>Built on top of the <a href="https://github.com/luisacosta828/pgxcrown">Pgxcrown</a> compilation and FFI engine, <strong>PL/Nim</strong> compiles your Nim code on-the-fly into native shared libraries with zero-overhead C interop, deterministic ORC memory management, and enterprise-grade panic protection.</p>
+<hr />
+<h2 id="readme-️-architectural-design-principles">🏛️ Architectural Design Principles</h2>
+<p>PL/Nim is designed from first principles for mission-critical database environments:</p>
+<ul>
+<li><strong>⚡ Zero-Overhead C Compilation:</strong> Functions are compiled into native shared objects (<code>.so</code> / <code>.dll</code>) via Nim's C code generator. There is no runtime VM, no bytecode interpreter, and no language server overhead.</li>
+<li><strong>🧠 Deterministic ARC/ORC Memory Management:</strong> Memory is allocated and reclaimed deterministically without stop-the-world garbage collector pauses, ensuring predictable microsecond query execution.</li>
+<li><strong>⚡ Sub-Second JIT UDF Compilation:</strong> High-speed function compilation allows stored procedures to be defined and updated on-the-fly inside PostgreSQL with minimal turnaround time.</li>
+<li><strong>🧬 Deep Catalog Introspection:</strong> Automatically inspects PostgreSQL's catalog to construct native Nim types for composite objects (<code>CREATE TYPE</code>), native arrays (<code>seq[T]</code>), and JSONB (<code>JsonNode</code>) without boilerplate glue code.</li>
+<li><strong>🛡️ Panic Shield Isolation:</strong> Built-in exception wrappers catch runtime defects (out-of-bounds access, nil dereferences, overflows) and safely translate them into PostgreSQL transaction rollbacks without crashing backend workers.</li>
+</ul>
+<hr />
+<h2 id="readme--key-highlights">✨ Key Highlights</h2>
+<ul>
+<li><strong>🚀 Native C Performance:</strong> Compiles to optimized machine code via C backend. No interpreter overhead or heavy runtime VM.</li>
+<li><strong>🧠 Automatic Import Hoisting:</strong> Write <code>import std/math</code> or <code>from std/strutils import ...</code> anywhere inside your SQL function body—PL/Nim automatically hoists imports to the module level.</li>
+<li><strong>🧬 Zero-Boilerplate Composite Types:</strong> Query-time catalog introspection automatically discovers PostgreSQL <code>CREATE TYPE</code> definitions and maps them directly to Nim <code>object</code> types.</li>
+<li><strong>📦 Native JSON &amp; JSONB:</strong> First-class mapping of <code>json</code> and <code>jsonb</code> to Nim's <code>JsonNode</code>, with access to constructors (<code>%*</code>), indexing, and mutators.</li>
+<li><strong>🛡️ Panic Shield (100% Crash Proof):</strong> Built-in exception interceptors catch all Nim <code>Defect</code> exceptions (overflows, out-of-bounds, nil dereferences) and translate them safely to PostgreSQL <code>ERROR</code> reports without crashing backend workers.</li>
+<li><strong>🐳 One-Command Docker Setup:</strong> Try PL/Nim across PostgreSQL 13, 14, 15, 16, and 17 with pre-configured Docker images.</li>
+</ul>
+<hr />
+<h2 id="readme--quick-start-try-in-30-seconds-with-docker">🚀 Quick Start (Try in 30 Seconds with Docker)</h2>
+<p>Run a complete PostgreSQL instance with PL/Nim pre-installed in one command:</p>
+<pre><code><span class="hljs-comment"># Clone the repository</span>
+git <span class="hljs-built_in">clone</span> https://github.com/luisacosta828/plnim.git
+<span class="hljs-built_in">cd</span> plnim
+
+<span class="hljs-comment"># Start PostgreSQL with PL/Nim enabled</span>
+docker-compose <span class="hljs-attr">-f</span> docker/docker-compose.yml up <span class="hljs-attr">-d</span></code></pre>
+<p>Connect with <code>psql</code>:</p>
+<pre><code>psql <span class="hljs-attr">-h</span> localhost <span class="hljs-attr">-p</span> 5445 <span class="hljs-attr">-U</span> postgres</code></pre>
+<p>Execute your first Nim function inside PostgreSQL:</p>
+<pre><code><span class="hljs-keyword">CREATE</span> <span class="hljs-keyword">FUNCTION</span> hello_nim(name text) <span class="hljs-keyword">RETURNS</span> text <span class="hljs-keyword">AS</span> $$
+  <span class="hljs-keyword">return</span> "Hello, " <span class="hljs-operator">&amp;</span> name <span class="hljs-operator">&amp;</span> "! Powered by PL/Nim ⚡"
+$$ <span class="hljs-keyword">LANGUAGE</span> plnim;
+
+<span class="hljs-keyword">SELECT</span> hello_nim(<span class="hljs-string">'Developer'</span>);
+<span class="hljs-comment">-- Output: "Hello, Developer! Powered by PL/Nim ⚡"</span></code></pre>
+<h3 id="readme--automated-host-installation-installsh">📦 Automated Host Installation (<code>install.sh</code>)</h3>
+<p>Deploy PL/Nim directly into your host PostgreSQL installation:</p>
+<pre><code><span class="hljs-comment"># Build and install core library and extension definitions:</span>
+./install.sh
+
+<span class="hljs-comment"># Or install and automatically enable in a target database:</span>
+./install.sh <span class="hljs-attr">-d</span> my_database</code></pre>
+<p>Once installed, enable it in any database via standard PostgreSQL SQL:</p>
+<pre><code><span class="hljs-keyword">CREATE</span> EXTENSION plnim;</code></pre>
+<hr />
+<h2 id="readme--real-world-use-cases--live-code-tour">📚 Real-World Use Cases &amp; Live Code Tour</h2>
+<h3 id="readme-1-ai--vector-embeddings-cosine-similarity">1. AI &amp; Vector Embeddings (Cosine Similarity)</h3>
+<p>Calculate vector distance metrics directly inside PostgreSQL without heavyweight external extensions:</p>
+<pre><code><span class="hljs-keyword">CREATE</span> <span class="hljs-keyword">FUNCTION</span> cosine_similarity(v1 float8[], v2 float8[]) <span class="hljs-keyword">RETURNS</span> float8 <span class="hljs-keyword">AS</span> $$
+  import std<span class="hljs-operator">/</span>math
+  var dotProduct <span class="hljs-operator">=</span> <span class="hljs-number">0.0</span>
+  var normA <span class="hljs-operator">=</span> <span class="hljs-number">0.0</span>
+  var normB <span class="hljs-operator">=</span> <span class="hljs-number">0.0</span>
+  <span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> ..<span class="hljs-operator">&lt;</span> <span class="hljs-built_in">min</span>(v1.len, v2.len):
+    dotProduct <span class="hljs-operator">+</span><span class="hljs-operator">=</span> v1[i] <span class="hljs-operator">*</span> v2[i]
+    normA <span class="hljs-operator">+</span><span class="hljs-operator">=</span> v1[i] <span class="hljs-operator">*</span> v1[i]
+    normB <span class="hljs-operator">+</span><span class="hljs-operator">=</span> v2[i] <span class="hljs-operator">*</span> v2[i]
+  let denominator <span class="hljs-operator">=</span> <span class="hljs-built_in">sqrt</span>(normA) <span class="hljs-operator">*</span> <span class="hljs-built_in">sqrt</span>(normB)
+  <span class="hljs-keyword">return</span> if denominator <span class="hljs-operator">=</span><span class="hljs-operator">=</span> <span class="hljs-number">0.0</span>: <span class="hljs-number">0.0</span> <span class="hljs-keyword">else</span>: dotProduct <span class="hljs-operator">/</span> denominator
+$$ <span class="hljs-keyword">LANGUAGE</span> plnim;
+
+<span class="hljs-keyword">SELECT</span> cosine_similarity(<span class="hljs-keyword">ARRAY</span>[<span class="hljs-number">0.1</span>, <span class="hljs-number">0.8</span>, <span class="hljs-number">0.3</span>], <span class="hljs-keyword">ARRAY</span>[<span class="hljs-number">0.2</span>, <span class="hljs-number">0.7</span>, <span class="hljs-number">0.4</span>]);
+<span class="hljs-comment">-- Output: 0.957297</span></code></pre>
+<hr />
+<h3 id="readme-2-high-speed-fuzzy-string-matching-levenshtein-distance">2. High-Speed Fuzzy String Matching (Levenshtein Distance)</h3>
+<p>Execute string distance algorithms at bare-metal speed across thousands of rows:</p>
+<pre><code><span class="hljs-keyword">CREATE</span> <span class="hljs-keyword">FUNCTION</span> levenshtein_dist(s1 text, s2 text) <span class="hljs-keyword">RETURNS</span> <span class="hljs-type">int</span> <span class="hljs-keyword">AS</span> $$
+  import std<span class="hljs-operator">/</span>editdistance
+  <span class="hljs-keyword">return</span> editDistance(s1, s2).int32
+$$ <span class="hljs-keyword">LANGUAGE</span> plnim;
+
+<span class="hljs-keyword">SELECT</span> levenshtein_dist(<span class="hljs-string">'PostgreSQL'</span>, <span class="hljs-string">'Postgres'</span>);
+<span class="hljs-comment">-- Output: 3</span></code></pre>
+<hr />
+<h3 id="readme-3-fast-cryptographic--token-hashing">3. Fast Cryptographic &amp; Token Hashing</h3>
+<p>Perform fast 64-bit hashing using Nim's standard library:</p>
+<pre><code><span class="hljs-keyword">CREATE</span> <span class="hljs-keyword">FUNCTION</span> fast_hash(key text) <span class="hljs-keyword">RETURNS</span> <span class="hljs-type">bigint</span> <span class="hljs-keyword">AS</span> $$
+  import std<span class="hljs-operator">/</span>hashes
+  <span class="hljs-keyword">return</span> hash(key).int64
+$$ <span class="hljs-keyword">LANGUAGE</span> plnim;
+
+<span class="hljs-keyword">SELECT</span> fast_hash(<span class="hljs-string">'user_session_token_xyz987'</span>);
+<span class="hljs-comment">-- Output: 3487291847120938472</span></code></pre>
+<hr />
+<h3 id="readme-4-zero-boilerplate-composite-types-create-type-in--out">4. Zero-Boilerplate Composite Types (<code>CREATE TYPE</code> In &amp; Out)</h3>
+<p>PL/Nim automatically inspects PostgreSQL's catalog and constructs corresponding Nim <code>object</code> types:</p>
+<pre><code><span class="hljs-keyword">CREATE</span> TYPE geo_point <span class="hljs-keyword">AS</span> (
+  x float8,
+  y float8
+);
+
+<span class="hljs-comment">-- Input composite types: Calculate Euclidean distance</span>
+<span class="hljs-keyword">CREATE</span> <span class="hljs-keyword">FUNCTION</span> point_distance(p1 geo_point, p2 geo_point) <span class="hljs-keyword">RETURNS</span> float8 <span class="hljs-keyword">AS</span> $$
+  import std<span class="hljs-operator">/</span>math
+  let dx <span class="hljs-operator">=</span> p1.x <span class="hljs-operator">-</span> p2.x
+  let dy <span class="hljs-operator">=</span> p1.y <span class="hljs-operator">-</span> p2.y
+  <span class="hljs-keyword">return</span> <span class="hljs-built_in">sqrt</span>(dx <span class="hljs-operator">*</span> dx <span class="hljs-operator">+</span> dy <span class="hljs-operator">*</span> dy)
+$$ <span class="hljs-keyword">LANGUAGE</span> plnim;
+
+<span class="hljs-keyword">SELECT</span> point_distance(<span class="hljs-type">ROW</span>(<span class="hljs-number">1.0</span>, <span class="hljs-number">2.0</span>)::geo_point, <span class="hljs-type">ROW</span>(<span class="hljs-number">4.0</span>, <span class="hljs-number">6.0</span>)::geo_point);
+<span class="hljs-comment">-- Output: 5.0</span>
+
+<span class="hljs-comment">-- Output composite type: Transform and return struct</span>
+<span class="hljs-keyword">CREATE</span> <span class="hljs-keyword">FUNCTION</span> scale_point(p geo_point, factor float8) <span class="hljs-keyword">RETURNS</span> geo_point <span class="hljs-keyword">AS</span> $$
+  result.x <span class="hljs-operator">=</span> p.x <span class="hljs-operator">*</span> factor
+  result.y <span class="hljs-operator">=</span> p.y <span class="hljs-operator">*</span> factor
+$$ <span class="hljs-keyword">LANGUAGE</span> plnim;
+
+<span class="hljs-keyword">SELECT</span> <span class="hljs-operator">*</span> <span class="hljs-keyword">FROM</span> scale_point(<span class="hljs-type">ROW</span>(<span class="hljs-number">10.0</span>, <span class="hljs-number">20.0</span>)::geo_point, <span class="hljs-number">2.5</span>);
+<span class="hljs-comment">-- Output: x = 25.0 | y = 50.0</span></code></pre>
+<hr />
+<h3 id="readme-5-native-json--jsonb-data-pipelines">5. Native JSON &amp; JSONB Data Pipelines</h3>
+<p>Direct integration with Nim's <code>std/json</code> and <code>%*</code> syntax:</p>
+<pre><code><span class="hljs-comment">-- Parse and extract data from JSONB</span>
+<span class="hljs-keyword">CREATE</span> <span class="hljs-keyword">FUNCTION</span> parse_user_payload(doc jsonb) <span class="hljs-keyword">RETURNS</span> text <span class="hljs-keyword">AS</span> $$
+  if doc.hasKey("name") <span class="hljs-keyword">and</span> doc.hasKey("age"):
+    <span class="hljs-keyword">return</span> "User: " <span class="hljs-operator">&amp;</span> doc["name"].getStr() <span class="hljs-operator">&amp;</span> " (Age: " <span class="hljs-operator">&amp;</span> $doc["age"].getInt() <span class="hljs-operator">&amp;</span> ")"
+  <span class="hljs-keyword">return</span> "Invalid Payload"
+$$ <span class="hljs-keyword">LANGUAGE</span> plnim;
+
+<span class="hljs-keyword">SELECT</span> parse_user_payload(<span class="hljs-string">'{"name": "Luis Acosta", "age": 30}'</span>::jsonb);
+<span class="hljs-comment">-- Output: "User: Luis Acosta (Age: 30)"</span>
+
+<span class="hljs-comment">-- Construct and return dynamic JSONB telemetry payloads</span>
+<span class="hljs-keyword">CREATE</span> <span class="hljs-keyword">FUNCTION</span> generate_telemetry(server text, cpu float8, mem float8) <span class="hljs-keyword">RETURNS</span> jsonb <span class="hljs-keyword">AS</span> $$
+  <span class="hljs-keyword">return</span> <span class="hljs-operator">%</span><span class="hljs-operator">*</span>{
+    "server": server,
+    "metrics": {
+      "cpu_pct": cpu,
+      "mem_pct": mem
+    },
+    "healthy": cpu <span class="hljs-operator">&lt;</span> <span class="hljs-number">85.0</span>
+  }
+$$ <span class="hljs-keyword">LANGUAGE</span> plnim;
+
+<span class="hljs-keyword">SELECT</span> generate_telemetry(<span class="hljs-string">'db-node-01'</span>, <span class="hljs-number">42.1</span>, <span class="hljs-number">68.4</span>);
+<span class="hljs-comment">-- Output: {"healthy": true, "metrics": {"cpu_pct": 42.1, "mem_pct": 68.4}, "server": "db-node-01"}</span></code></pre>
+<hr />
+<h3 id="readme-6-native-postgresql-arrays-seqt">6. Native PostgreSQL Arrays (<code>seq[T]</code>)</h3>
+<p>PostgreSQL arrays map automatically to Nim's standard sequences:</p>
+<pre><code><span class="hljs-keyword">CREATE</span> <span class="hljs-keyword">FUNCTION</span> sum_numbers(nums <span class="hljs-type">int</span>[]) <span class="hljs-keyword">RETURNS</span> <span class="hljs-type">int</span> <span class="hljs-keyword">AS</span> $$
+  import std<span class="hljs-operator">/</span>sequtils
+  <span class="hljs-keyword">return</span> foldl(nums, a <span class="hljs-operator">+</span> b, <span class="hljs-number">0</span>)
+$$ <span class="hljs-keyword">LANGUAGE</span> plnim;
+
+<span class="hljs-keyword">SELECT</span> sum_numbers(<span class="hljs-keyword">ARRAY</span>[<span class="hljs-number">10</span>, <span class="hljs-number">20</span>, <span class="hljs-number">30</span>, <span class="hljs-number">40</span>, <span class="hljs-number">50</span>]);
+<span class="hljs-comment">-- Output: 150</span></code></pre>
+<hr />
+<h3 id="readme-7-set-returning-functions-returns-setof">7. Set-Returning Functions (<code>RETURNS SETOF</code>)</h3>
+<p>Return multiple rows or tables from Nim sequences:</p>
+<pre><code><span class="hljs-comment">-- Primitive Set-Returning Function</span>
+<span class="hljs-keyword">CREATE</span> <span class="hljs-keyword">FUNCTION</span> list_fruits() <span class="hljs-keyword">RETURNS</span> SETOF text <span class="hljs-keyword">AS</span> $$
+  <span class="hljs-keyword">return</span> @["Apple", "Banana", "Cherry", "Dragonfruit"]
+$$ <span class="hljs-keyword">LANGUAGE</span> plnim;
+
+<span class="hljs-keyword">SELECT</span> <span class="hljs-operator">*</span> <span class="hljs-keyword">FROM</span> list_fruits();
+<span class="hljs-comment">-- Output:</span>
+<span class="hljs-comment">--  Apple</span>
+<span class="hljs-comment">--  Banana</span>
+<span class="hljs-comment">--  Cherry</span>
+<span class="hljs-comment">--  Dragonfruit</span>
+
+<span class="hljs-comment">-- Composite Set-Returning Function</span>
+<span class="hljs-keyword">CREATE</span> <span class="hljs-keyword">FUNCTION</span> generate_grid(n <span class="hljs-type">int</span>) <span class="hljs-keyword">RETURNS</span> SETOF geo_point <span class="hljs-keyword">AS</span> $$
+  var res: seq[Geo_point] <span class="hljs-operator">=</span> @[]
+  <span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-number">1</span> .. n:
+    res.add(Geo_point(x: i.float64, y: (i <span class="hljs-operator">*</span> <span class="hljs-number">2</span>).float64))
+  <span class="hljs-keyword">return</span> res
+$$ <span class="hljs-keyword">LANGUAGE</span> plnim;
+
+<span class="hljs-keyword">SELECT</span> <span class="hljs-operator">*</span> <span class="hljs-keyword">FROM</span> generate_grid(<span class="hljs-number">3</span>);
+<span class="hljs-comment">-- Output:</span>
+<span class="hljs-comment">--  x | y</span>
+<span class="hljs-comment">-- ---+---</span>
+<span class="hljs-comment">--  1 | 2</span>
+<span class="hljs-comment">--  2 | 4</span>
+<span class="hljs-comment">--  3 | 6</span></code></pre>
+<hr />
+<h2 id="readme--type-safe-spi--fluent-query-engine">⚡ Type-Safe SPI &amp; Fluent Query Engine</h2>
+<p>PL/Nim provides native access to PostgreSQL's Server Programming Interface (SPI) combined with <strong>Pgxcrown's Fluent Query Builder DSL</strong>. Write type-safe, compile-time verified database queries directly inside your Nim functions without writing raw SQL strings:</p>
+<h3 id="readme-1-fluent-scalar-aggregations-scalar">1. Fluent Scalar Aggregations (<code>.scalar</code>)</h3>
+<pre><code><span class="hljs-keyword">CREATE</span> <span class="hljs-keyword">FUNCTION</span> get_eng_payroll() <span class="hljs-keyword">RETURNS</span> float8 <span class="hljs-keyword">AS</span> $$
+  let s <span class="hljs-operator">=</span> <span class="hljs-keyword">table</span>("staff", "s")
+  <span class="hljs-keyword">return</span> <span class="hljs-keyword">Select</span>(<span class="hljs-built_in">sum</span>(s.salary))
+    .<span class="hljs-keyword">From</span>(s)
+    .<span class="hljs-keyword">Where</span>(s.dept <span class="hljs-operator">=</span><span class="hljs-operator">=</span> "Engineering")
+    .scalar(float64)
+$$ <span class="hljs-keyword">LANGUAGE</span> plnim;</code></pre>
+<h3 id="readme-2-fluent-row-queries-with-polymorphic-orderby-rows">2. Fluent Row Queries with Polymorphic OrderBy (<code>.rows</code>)</h3>
+<pre><code><span class="hljs-keyword">CREATE</span> <span class="hljs-keyword">FUNCTION</span> get_department_summary() <span class="hljs-keyword">RETURNS</span> jsonb <span class="hljs-keyword">AS</span> $$
+  let s <span class="hljs-operator">=</span> <span class="hljs-keyword">table</span>("staff", "s")
+  let <span class="hljs-keyword">rows</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">Select</span>(s.dept <span class="hljs-keyword">as</span> "dept_name", <span class="hljs-built_in">count</span>(s.id) <span class="hljs-keyword">as</span> "headcount")
+    .<span class="hljs-keyword">From</span>(s)
+    .GroupBy(s.dept)
+    .OrderBy(s.dept) <span class="hljs-comment">-- Direction omitted or mixed (.asc / .desc)</span>
+    .<span class="hljs-keyword">rows</span>()
+  var res <span class="hljs-operator">=</span> newJObject()
+  <span class="hljs-keyword">for</span> r <span class="hljs-keyword">in</span> <span class="hljs-keyword">rows</span>:
+    res[r["dept_name"]] <span class="hljs-operator">=</span> <span class="hljs-operator">%</span><span class="hljs-operator">*</span>(r["headcount"].parseInt)
+  <span class="hljs-keyword">return</span> res
+$$ <span class="hljs-keyword">LANGUAGE</span> plnim;</code></pre>
+<h3 id="readme-3-strongly-typed-entity-mapping-with-set-returning-functions-all">3. Strongly-Typed Entity Mapping with Set-Returning Functions (<code>.all</code>)</h3>
+<pre><code><span class="hljs-keyword">CREATE</span> TYPE employee_dto <span class="hljs-keyword">AS</span> (name text, salary float8);
+
+<span class="hljs-keyword">CREATE</span> <span class="hljs-keyword">FUNCTION</span> get_top_earners(min_sal float8) <span class="hljs-keyword">RETURNS</span> SETOF employee_dto <span class="hljs-keyword">AS</span> $$
+  let s <span class="hljs-operator">=</span> <span class="hljs-keyword">table</span>("staff", "s")
+  <span class="hljs-keyword">return</span> <span class="hljs-keyword">Select</span>(s.name, s.salary)
+    .<span class="hljs-keyword">From</span>(s)
+    .<span class="hljs-keyword">Where</span>(s.salary <span class="hljs-operator">&gt;=</span> min_sal)
+    .OrderBy(s.salary.desc)
+    .<span class="hljs-keyword">all</span>(Employee_dto)
+$$ <span class="hljs-keyword">LANGUAGE</span> plnim;</code></pre>
+<h3 id="readme-4-dml-with-returning-extraction-first">4. DML with RETURNING Extraction (<code>.first</code>)</h3>
+<pre><code><span class="hljs-keyword">CREATE</span> <span class="hljs-keyword">FUNCTION</span> hire_employee(name text, dept text, salary float8) <span class="hljs-keyword">RETURNS</span> employee_dto <span class="hljs-keyword">AS</span> $$
+  let rec <span class="hljs-operator">=</span> InsertInto("staff", "name", "dept", "salary")
+    .<span class="hljs-keyword">Values</span>("'" <span class="hljs-operator">&amp;</span> name <span class="hljs-operator">&amp;</span> "'", "'" <span class="hljs-operator">&amp;</span> dept <span class="hljs-operator">&amp;</span> "'", $salary)
+    .Returning("name", "salary")
+    .<span class="hljs-keyword">first</span>(Employee_dto)
+  if rec.isSome:
+    <span class="hljs-keyword">return</span> rec.get
+  <span class="hljs-keyword">return</span> Employee_dto()
+$$ <span class="hljs-keyword">LANGUAGE</span> plnim;</code></pre>
+<hr />
+<h2 id="readme-️-panic-shield--exception-safety">🛡️ Panic Shield &amp; Exception Safety</h2>
+<p>Unlike traditional C extensions where segmentation faults or uncaught exceptions crash the entire PostgreSQL server backend, PL/Nim uses <strong>Pgxcrown's Panic Shield</strong>:</p>
+<pre><code><span class="hljs-keyword">CREATE</span> <span class="hljs-keyword">FUNCTION</span> safe_lookup(items text[], index <span class="hljs-type">int</span>) <span class="hljs-keyword">RETURNS</span> text <span class="hljs-keyword">AS</span> $$
+  # <span class="hljs-keyword">In</span> plain C, an <span class="hljs-keyword">out</span><span class="hljs-operator">-</span><span class="hljs-keyword">of</span><span class="hljs-operator">-</span>bounds index causes a SIGSEGV server crash.
+  # <span class="hljs-keyword">In</span> PL<span class="hljs-operator">/</span>Nim, IndexDefect <span class="hljs-keyword">is</span> intercepted <span class="hljs-keyword">and</span> turned <span class="hljs-keyword">into</span> a PostgreSQL ERROR.
+  <span class="hljs-keyword">return</span> items[index]
+$$ <span class="hljs-keyword">LANGUAGE</span> plnim;</code></pre>
+<p>When an exception occurs:</p>
+<ol>
+<li>Memory is cleaned up deterministically by ORC.</li>
+<li>The transaction rolls back cleanly via <code>ereport(ERROR)</code>.</li>
+<li>The PostgreSQL server process remains completely healthy.</li>
+</ol>
+<hr />
+<h2 id="readme-️-installation-from-source">🛠️ Installation from Source</h2>
+<h3 id="readme-prerequisites">Prerequisites</h3>
+<ul>
+<li><a href="https://nim-lang.org/">Nim</a> (&gt;= 2.0.0)</li>
+<li><a href="https://www.postgresql.org/">PostgreSQL</a> (13, 14, 15, 16, or 17) with development headers (<code>postgresql-server-dev-*</code> / <code>libpq-dev</code>).</li>
+<li><a href="https://github.com/luisacosta828/pgxcrown">Pgxcrown</a> (&gt;= 0.17.2)</li>
+</ul>
+<h3 id="readme-build--install">Build &amp; Install</h3>
+<pre><code><span class="hljs-comment"># 1. Install Pgxcrown core toolchain</span>
+nimble install <span class="hljs-attr">-y</span> pgxcrown
+
+<span class="hljs-comment"># 2. Clone and install PL/Nim</span>
+git <span class="hljs-built_in">clone</span> https://github.com/luisacosta828/plnim.git
+<span class="hljs-built_in">cd</span> plnim
+nimble install <span class="hljs-attr">-y</span>
+
+<span class="hljs-comment"># 3. Copy shared library to PostgreSQL pkglibdir</span>
+<span class="hljs-built_in">sudo</span> <span class="hljs-built_in">cp</span> plnim.so $(pg_config <span class="hljs-attr">--pkglibdir</span>)/
+
+<span class="hljs-comment"># 4. Enable PL/Nim in your database</span>
+psql <span class="hljs-attr">-d</span> mydatabase <span class="hljs-attr">-f</span> src/plnim/sql/extension.sql</code></pre>
+<hr />
+<h2 id="readme--automated-multi-version-test-matrix">🧪 Automated Multi-Version Test Matrix</h2>
+<p>PL/Nim includes an automated test runner validating all 16 core feature suites across PostgreSQL versions:</p>
+<pre><code><span class="hljs-comment"># Run test suite across PostgreSQL 14, 15, 16, and 17:</span>
+./docker/test_matrix.sh 14 15 16 17</code></pre>
+<hr />
+<h2 id="readme-️-roadmap--ecosystem">🗺️ Roadmap &amp; Ecosystem</h2>
+<ul>
+<li><input checked disabled="disabled" type="checkbox" /> <strong>Scalar Primitives &amp; Numeric Types</strong></li>
+<li><input checked disabled="disabled" type="checkbox" /> <strong>Native Arrays (<code>seq[T]</code>)</strong></li>
+<li><input checked disabled="disabled" type="checkbox" /> <strong>Automatic Import Hoisting</strong></li>
+<li><input checked disabled="disabled" type="checkbox" /> <strong>Composite Types (Input &amp; Output <code>CREATE TYPE</code>)</strong></li>
+<li><input checked disabled="disabled" type="checkbox" /> <strong>Native <code>JSON</code> &amp; <code>JSONB</code> via <code>JsonNode</code></strong></li>
+<li><input checked disabled="disabled" type="checkbox" /> <strong>Multi-Version Matrix (PostgreSQL 13 - 17)</strong></li>
+<li><input checked disabled="disabled" type="checkbox" /> <strong>In-Memory Handle Cache in <code>plnim_call_handler</code></strong> (Microsecond dispatch)</li>
+<li><input checked disabled="disabled" type="checkbox" /> <strong>Set-Returning Functions (<code>RETURNS SETOF</code> / <code>RETURNS TABLE</code>)</strong></li>
+<li><input checked disabled="disabled" type="checkbox" /> <strong>Embedded SPI &amp; Fluent Query Engine (<code>fetch</code>, <code>fetchScalar</code>, <code>fetchRows</code>)</strong></li>
+</ul>
+<hr />
+<h2 id="readme--license">📄 License</h2>
+<p>PL/Nim is open-source software licensed under the <a href="https://github.com/luisacosta828/plnim/blob/HEAD/LICENSE">MIT License</a>.
+Created and maintained by <a href="https://github.com/luisacosta828">Luis Acosta</a>.</p>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

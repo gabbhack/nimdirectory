@@ -1,117 +1,235 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>hashlib · Nim Package Directory</title>
+  <meta name="description" content="Hash Library for Nim">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/hashlib.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="hashlib · Nim Package Directory">
+  <meta property="og:description" content="Hash Library for Nim">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/hashlib.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/hashlib.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="hashlib · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="hashlib · Nim Package Directory">
+  <meta name="twitter:description" content="Hash Library for Nim">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/hashlib.jpg">
+  <meta name="twitter:image:alt" content="hashlib · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">hashlib</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">hashes</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">hmac</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Hash Library for Nim</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install hashlib" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:hashlib"
+           data-pagefind-sort="catalog:941" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">hashlib</h1>
+      <span class="version">1.0.1</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Hash Library for Nim</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=hashes">hashes</a>
+      
+        <a class="tag" href="/?tag=hmac">hmac</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Hashlib</h1>
-<p>Hashlib contains almost all the hash functions for Nim and provides uniform interface, hmac, and benchmark for all hashes. The C source codes are collected from <a href="https://github.com/rhash/RHash">RHash</a>, <a href="http://mhash.sourceforge.net">MHash</a>, <a href="https://github.com/aidansteele/sphlib">Sphlib</a>, <a href="https://keccak.team/keccak.html">Team Keccak</a>, <a href="https://blake2.net">BLAKE2</a>, <a href="https://github.com/BLAKE3-team/BLAKE3">BLAKE3</a>, <a href="https://github.com/mjosaarinen/tiny_sha3">tiny_sha3</a>, <a href="https://github.com/Cyan4973/xxHash">xxHash</a> etc. This module also provides the same interface for <a href="https://gnupg.org/software/libgcrypt/index.html">libgcrypt</a>, <a href="https://github.com/cheatfate/nimcrypto">nimcrypto</a>, and Nim builtin <a href="https://nim-lang.org/docs/md5.html">MD5</a>/<a href="https://nim-lang.org/docs/sha1.html">SHA1</a>.</p>
-<h2>Install</h2>
-<pre>  <code>nimble install hashlib
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use hashlib">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install hashlib">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/khchen/hashlib">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Ward</dd>
+          <dt>Owner</dt> <dd>khchen</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2021-05-07</dd>
+          <dt>Stars</dt> <dd>39</dd>
+          
+          <dt>Forks</dt> <dd>3</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/khchen/hashlib/blob/HEAD/hashlib.nimble">hashlib.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.2.0</a></li>
+            
+              <li><a href="/pkg/nimcrypto.html">nimcrypto &gt;= 0.4.11</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/SMBExec.html">SMBExec</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/khchen/hashlib/blob/HEAD/readme.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/khchen/hashlib/stargazers">39</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/khchen/hashlib/forks">3</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/khchen/hashlib/issues">2</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/khchen/hashlib/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2020-06-09. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 12</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 50 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 12. Values below.">
+        
+          <rect x="1" y="17" width="8" height="83"><title>2020: 10</title></rect>
+        
+          <rect x="11" y="25" width="8" height="75"><title>2021: 9</title></rect>
+        
+          <rect x="21" y="67" width="8" height="33"><title>2022: 4</title></rect>
+        
+          <rect x="31" y="0" width="8" height="100"><title>2023: 12</title></rect>
+        
+          <rect x="41" y="92" width="8" height="8"><title>2024: 1</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2020</span><span>2024</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2020</dt><dd>10</dd><dt>2021</dt><dd>9</dd><dt>2022</dt><dd>4</dd><dt>2023</dt><dd>12</dd><dt>2024</dt><dd>1</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-hashlib">Hashlib</h1>
+<p>Hashlib contains almost all the hash functions for Nim and provides uniform interface, hmac, and benchmark for all hashes. The C source codes are collected from <a href="https://github.com/rhash/RHash">RHash</a>, <a href="http://mhash.sourceforge.net/">MHash</a>, <a href="https://github.com/aidansteele/sphlib">Sphlib</a>, <a href="https://keccak.team/keccak.html">Team Keccak</a>, <a href="https://blake2.net/">BLAKE2</a>, <a href="https://github.com/BLAKE3-team/BLAKE3">BLAKE3</a>, <a href="https://github.com/mjosaarinen/tiny_sha3">tiny_sha3</a>, <a href="https://github.com/Cyan4973/xxHash">xxHash</a> etc. This module also provides the same interface for <a href="https://gnupg.org/software/libgcrypt/index.html">libgcrypt</a>, <a href="https://github.com/cheatfate/nimcrypto">nimcrypto</a>, and Nim builtin <a href="https://nim-lang.org/docs/md5.html">MD5</a>/<a href="https://nim-lang.org/docs/sha1.html">SHA1</a>.</p>
+<h2 id="readme-install">Install</h2>
+<pre><code>nimble install hashlib
 </code></pre>
 <p>For Linux user:</p>
-<pre>  <code>sudo apt install libgcrypt20 libgcrypt20-dev
+<pre><code>sudo apt install libgcrypt20 libgcrypt20-dev
 </code></pre>
 <p>This module already includes libgcrypt for Windows (mingw32/64 only).</p>
-<h2>Usage</h2>
-<h3>How to Import</h3>
+<h2 id="readme-usage">Usage</h2>
+<h3 id="readme-how-to-import">How to Import</h3>
 <p>Hash functions can be imported all-in-one or one-by-one.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">hashlib</span> <span class="com"># import all available hashes</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">hashlib</span><span class="op">/</span><span class="ide">rhash</span> <span class="com"># import all hashes from RHash</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">hashlib</span><span class="op">/</span><span class="ide">mhash</span> <span class="com"># import all hashes from MHash</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">hashlib</span><span class="op">/</span><span class="ide">sph</span> <span class="com"># import all hashes from Sphlib</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">hashlib</span><span class="op">/</span><span class="ide">gcrypt</span> <span class="com"># import all hashes from libgcrypt</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">hashlib</span><span class="op">/</span><span class="ide">misc</span> <span class="com"># import other hashes</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">hashlib</span><span class="op">/</span><span class="ide">lean</span> <span class="com"># import commonly used hashes</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">hashlib</span><span class="op">/</span><span class="ide">bench</span> <span class="com"># import runBench() template</span></div></div>  </code></pre>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">hashlib</span><span class="op">/</span><span class="ide">rhash</span><span class="op">/</span>[<span class="ide">aich</span>, <span class="ide">crc32</span>, <span class="ide">ed2k</span>, <span class="ide">edonr</span>, <span class="ide">gost</span>, <span class="ide">has160</span>, <span class="ide">md4</span>, <span class="ide">md5</span>, <span class="ide">ripemd160</span>, <span class="ide">sha1</span>, <span class="ide">sha256</span>, <span class="ide">sha3</span>, <span class="ide">sha512</span>, <span class="ide">snefru</span>, <span class="ide">streebog</span>, <span class="ide">tiger</span>, <span class="ide">tth</span>]</div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">hashlib</span><span class="op">/</span><span class="ide">mhash</span><span class="op">/</span>[<span class="ide">adler32</span>, <span class="ide">crc32</span>, <span class="ide">gost</span>, <span class="ide">haval</span>, <span class="ide">md2</span>, <span class="ide">md4</span>, <span class="ide">md5</span>, <span class="ide">ripemd</span>, <span class="ide">sha1</span>, <span class="ide">sha256</span>, <span class="ide">sha512</span>, <span class="ide">snefru</span>, <span class="ide">tiger</span>, <span class="ide">whirlpool</span>]</div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">hashlib</span><span class="op">/</span><span class="ide">sph</span><span class="op">/</span>[<span class="ide">blake</span>, <span class="ide">bmw</span>, <span class="ide">cubehash</span>, <span class="ide">echohash</span>, <span class="ide">fugue</span>, <span class="ide">groestl</span>, <span class="ide">hamsi</span>, <span class="ide">haval</span>, <span class="ide">jh</span>, <span class="ide">keccak</span>, <span class="ide">luffa</span>, <span class="ide">md2</span>, <span class="ide">md4</span>, <span class="ide">md5</span>, <span class="ide">panama</span>, <span class="ide">radiogatun</span>, <span class="ide">ripemd</span>, <span class="ide">sha0</span>, <span class="ide">sha1</span>, <span class="ide">sha256</span>, <span class="ide">sha512</span>, <span class="ide">shabal</span>, <span class="ide">shavite</span>, <span class="ide">simd</span>, <span class="ide">skein</span>, <span class="ide">tiger</span>, <span class="ide">whirlpool</span>]</div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">hashlib</span><span class="op">/</span><span class="ide">misc</span><span class="op">/</span>[<span class="ide">blake2</span>, <span class="ide">blake3</span>, <span class="ide">crypto</span>, <span class="ide">kangarootwelve</span>, <span class="ide">nimhash</span>, <span class="ide">sha3</span>, <span class="ide">tinysha3</span>, <span class="ide">tinyshabal</span>, <span class="ide">xxhash</span>]</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> hashlib <span class="hljs-comment"># import all available hashes</span>
+<span class="hljs-keyword">import</span> hashlib/rhash <span class="hljs-comment"># import all hashes from RHash</span>
+<span class="hljs-keyword">import</span> hashlib/mhash <span class="hljs-comment"># import all hashes from MHash</span>
+<span class="hljs-keyword">import</span> hashlib/sph <span class="hljs-comment"># import all hashes from Sphlib</span>
+<span class="hljs-keyword">import</span> hashlib/gcrypt <span class="hljs-comment"># import all hashes from libgcrypt</span>
+<span class="hljs-keyword">import</span> hashlib/misc <span class="hljs-comment"># import other hashes</span>
+<span class="hljs-keyword">import</span> hashlib/lean <span class="hljs-comment"># import commonly used hashes</span>
+<span class="hljs-keyword">import</span> hashlib/bench <span class="hljs-comment"># import runBench() template</span></code></pre>
+<pre><code><span class="hljs-keyword">import</span> hashlib/rhash/[aich, crc32, ed2k, edonr, gost, has160, md4, md5, ripemd160, sha1, sha256, sha3, sha512, snefru, streebog, tiger, tth]
+<span class="hljs-keyword">import</span> hashlib/mhash/[adler32, crc32, gost, haval, md2, md4, md5, ripemd, sha1, sha256, sha512, snefru, tiger, whirlpool]
+<span class="hljs-keyword">import</span> hashlib/sph/[blake, bmw, cubehash, echohash, fugue, groestl, hamsi, haval, jh, keccak, luffa, md2, md4, md5, panama, radiogatun, ripemd, sha0, sha1, sha256, sha512, shabal, shavite, simd, skein, tiger, whirlpool]
+<span class="hljs-keyword">import</span> hashlib/misc/[blake2, blake3, crypto, kangarootwelve, nimhash, sha3, tinysha3, tinyshabal, xxhash]</code></pre>
 <p>Use import ... as ... to avoid name conflict. For example:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">hashlib</span><span class="op">/</span><span class="ide">rhash</span><span class="op">/</span><span class="ide">md5</span> <span class="kwd">as</span> <span class="ide">rhash_md5</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">hashlib</span><span class="op">/</span><span class="ide">mhash</span><span class="op">/</span><span class="ide">md5</span> <span class="kwd">as</span> <span class="ide">mhash_md5</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">hashlib</span><span class="op">/</span><span class="ide">bench</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">runBench</span>()</div></div>  </code></pre>
-<h3>Simple API</h3>
-<pre>  <code>count[HashType](DataTypes): HashType
+<pre><code><span class="hljs-keyword">import</span> hashlib/rhash/md5 <span class="hljs-keyword">as</span> rhash_md5
+<span class="hljs-keyword">import</span> hashlib/mhash/md5 <span class="hljs-keyword">as</span> mhash_md5
+<span class="hljs-keyword">import</span> hashlib/bench
+
+runBench()</code></pre>
+<h3 id="readme-simple-api">Simple API</h3>
+<pre><code>count[HashType](DataTypes): HashType
 count[HashType](DataTypes, DigestTypes)
 
 DataTypes = string | openarray[byte] | openarray[char] | Stream | MemoryBlock
 DigestTypes = HashType | Digest | openarray[byte] | openarray[char]
 </code></pre>
-<h3>Stream API</h3>
-<pre>  <code>init[HashType](): Context[HashType]
+<h3 id="readme-stream-api">Stream API</h3>
+<pre><code>init[HashType](): Context[HashType]
 init(var Context[HashType])
 
 update(var Context[HashType], DataTypes)
@@ -122,16 +240,16 @@ final(var Context[HashType], var DigestTypes)
 DataTypes = string | openarray[byte] | openarray[char] | Stream | MemoryBlock
 DigestTypes = HashType | Digest | openarray[byte] | openarray[char]
 </code></pre>
-<h3>Simple HMAC API</h3>
-<pre>  <code>count[Hmac[HashType]](KeyTypes, DataTypes): HashType
+<h3 id="readme-simple-hmac-api">Simple HMAC API</h3>
+<pre><code>count[Hmac[HashType]](KeyTypes, DataTypes): HashType
 count[Hmac[HashType]](KeyTypes, DataTypes, var DigestTypes)
 
 KeyTypes = string | openarray[byte] | openarray[char] | MemoryBlock
 DataTypes = string | openarray[byte] | openarray[char] | Stream | MemoryBlock
 DigestTypes = HashType | Digest | openarray[byte] | openarray[char]
 </code></pre>
-<h3>Stream HMAC API</h3>
-<pre>  <code>init[Hmac[HashType]](KeyTypes): Hmac[HashType]
+<h3 id="readme-stream-hmac-api">Stream HMAC API</h3>
+<pre><code>init[Hmac[HashType]](KeyTypes): Hmac[HashType]
 init(var Hmac[HashType], KeyTypes)
 
 update(var Hmac[HashType], DataTypes)
@@ -143,367 +261,1558 @@ KeyTypes = string | openarray[byte] | openarray[char] | MemoryBlock
 DataTypes = string | openarray[byte] | openarray[char] | Stream | MemoryBlock
 DigestTypes = HashType | Digest | openarray[byte] | openarray[char]
 </code></pre>
-<h3>Example</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">hashlib</span><span class="op">/</span><span class="ide">rhash</span><span class="op">/</span><span class="ide">md5</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Now we have RHASH_MD5</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>(<span class="ide">declared</span>(<span class="ide">RHASH_MD5</span>))</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>(<span class="ide">RHASH_MD5</span> <span class="kwd">is</span> <span class="ide">HashType</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Gets information from HashType</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>(<span class="ide">RHASH_MD5</span><span class="op">.</span><span class="ide">digestSize</span> <span class="op">==</span> <span class="num">16</span>)</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>(<span class="ide">RHASH_MD5</span><span class="op">.</span><span class="ide">blockSize</span> <span class="op">==</span> <span class="num">64</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Counts the hash for empty string, returns a RHASH_MD5 object</span></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">hash</span> <span class="op">=</span> <span class="ide">count</span>[<span class="ide">RHASH_MD5</span>](<span class="str">&quot;&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>(<span class="ide">hash</span><span class="op">.</span><span class="kwd">type</span> <span class="kwd">is</span> <span class="ide">RHASH_MD5</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># hash.data should be array[16, byte]</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>(<span class="ide">hash</span><span class="op">.</span><span class="ide">data</span> <span class="op">==</span> [<span class="ide">byte</span> <span class="num">212</span>, <span class="num">29</span>, <span class="num">140</span>, <span class="num">217</span>, <span class="num">143</span>, <span class="num">0</span>, <span class="num">178</span>, <span class="num">4</span>, <span class="num">233</span>, <span class="num">128</span>, <span class="num">9</span>, <span class="num">152</span>, <span class="num">236</span>, <span class="num">248</span>, <span class="num">66</span>, <span class="num">126</span>])</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># `$` convert HashType to string</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>(<span class="op">$</span><span class="ide">hash</span> <span class="op">==</span> <span class="str">&quot;d41d8cd98f00b204e9800998ecf8427e&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Result can store in Digest object.</span></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">digest</span>: <span class="ide">Digest</span></div></div><div class="line"><div class="line-content"><span class="ide">count</span>[<span class="ide">RHASH_MD5</span>](<span class="str">&quot;&quot;</span>, <span class="ide">digest</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># digest.data should be seq[byte] in length of RHASH_MD5.digestSize</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>(<span class="ide">digest</span><span class="op">.</span><span class="ide">data</span> <span class="op">==</span> <span class="op">@</span>[<span class="ide">byte</span> <span class="num">212</span>, <span class="num">29</span>, <span class="num">140</span>, <span class="num">217</span>, <span class="num">143</span>, <span class="num">0</span>, <span class="num">178</span>, <span class="num">4</span>, <span class="num">233</span>, <span class="num">128</span>, <span class="num">9</span>, <span class="num">152</span>, <span class="num">236</span>, <span class="num">248</span>, <span class="num">66</span>, <span class="num">126</span>])</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># `$` convert Digest object to string</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>(<span class="op">$</span><span class="ide">hash</span> <span class="op">==</span> <span class="str">&quot;d41d8cd98f00b204e9800998ecf8427e&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Try another input data type: openarray[char]</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>(<span class="op">$</span><span class="ide">count</span>[<span class="ide">RHASH_MD5</span>](<span class="ide">toOpenArray</span>(<span class="str">&quot;abc&quot;</span>, <span class="num">0</span>, <span class="num">2</span>)) <span class="op">==</span> <span class="str">&quot;900150983cd24fb0d6963f7d28e17f72&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Try another ouptut data type: openarray[byte]</span></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">digestSeq</span> <span class="op">=</span> <span class="ide">newSeq</span>[<span class="ide">byte</span>](<span class="num">16</span>)</div></div><div class="line"><div class="line-content"><span class="ide">count</span>[<span class="ide">RHASH_MD5</span>](<span class="str">&quot;abc&quot;</span>, <span class="ide">digestSeq</span>)</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>(<span class="ide">digestSeq</span> <span class="op">==</span> <span class="op">@</span>[<span class="ide">byte</span> <span class="num">144</span>, <span class="num">1</span>, <span class="num">80</span>, <span class="num">152</span>, <span class="num">60</span>, <span class="num">210</span>, <span class="num">79</span>, <span class="num">176</span>, <span class="num">214</span>, <span class="num">150</span>, <span class="num">63</span>, <span class="num">125</span>, <span class="num">40</span>, <span class="num">225</span>, <span class="num">127</span>, <span class="num">114</span>])</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">strutils</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">hashlib</span><span class="op">/</span><span class="ide">misc</span><span class="op">/</span><span class="ide">sha3</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Now we have SHAKE128, it support extendable-output functions (XOFs)</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>(<span class="ide">declared</span>(<span class="ide">SHAKE128</span>))</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>(<span class="ide">SHAKE128</span><span class="op">.</span><span class="ide">xof</span> <span class="op">==</span> <span class="ide">true</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Gets 1024 bytes output, use initDigest()</span></div></div><div class="line"><div class="line-content"><span class="ide">digest</span> <span class="op">=</span> <span class="ide">initDigest</span>(<span class="num">1024</span>)</div></div><div class="line"><div class="line-content"><span class="ide">count</span>[<span class="ide">SHAKE128</span>](<span class="str">&quot;&quot;</span>, <span class="ide">digest</span>)</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>((<span class="op">$</span><span class="ide">digest</span>)<span class="op">.</span><span class="ide">startsWith</span>(<span class="str">&quot;7f9c2ba4e88f827d616045507605853e&quot;</span>))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Gets 2048 bytes output, use setLen()</span></div></div><div class="line"><div class="line-content"><span class="ide">digest</span><span class="op">.</span><span class="ide">setLen</span>(<span class="num">2048</span>)</div></div><div class="line"><div class="line-content"><span class="ide">count</span>[<span class="ide">SHAKE128</span>](<span class="str">&quot;&quot;</span>, <span class="ide">digest</span>)</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>((<span class="op">$</span><span class="ide">digest</span>)<span class="op">.</span><span class="ide">endsWith</span>(<span class="str">&quot;10e7e33816e581d85fc48a77254c23bb&quot;</span>))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Try stream API</span></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">ctx</span> <span class="op">=</span> <span class="ide">init</span>[<span class="ide">RHASH_MD5</span>]()</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">update</span>(<span class="str">&quot;&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>(<span class="op">$</span><span class="ide">ctx</span><span class="op">.</span><span class="ide">final</span>() <span class="op">==</span> <span class="str">&quot;d41d8cd98f00b204e9800998ecf8427e&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Reuses the ctx and stores result in digest object</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>(<span class="ide">ctx</span><span class="op">.</span><span class="kwd">type</span> <span class="kwd">is</span> <span class="ide">Context</span>[<span class="ide">RHASH_MD5</span>])</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">init</span>()</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">update</span>(<span class="str">&quot;&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">final</span>(<span class="ide">digest</span>)</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>(<span class="op">$</span><span class="ide">digest</span> <span class="op">==</span> <span class="str">&quot;d41d8cd98f00b204e9800998ecf8427e&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Try simple HMAC API</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>(<span class="op">$</span><span class="ide">count</span>[<span class="ide">Hmac</span>[<span class="ide">RHASH_MD5</span>]](<span class="str">&quot;key&quot;</span>, <span class="str">&quot;data&quot;</span>) <span class="op">==</span> <span class="str">&quot;9d5c73ef85594d34ec4438b7c97e51d8&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Try stream HMAC API</span></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">hmac</span> <span class="op">=</span> <span class="ide">init</span>[<span class="ide">Hmac</span>[<span class="ide">RHASH_MD5</span>]](<span class="str">&quot;key&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">hmac</span><span class="op">.</span><span class="ide">update</span>(<span class="str">&quot;data&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>(<span class="op">$</span><span class="ide">hmac</span><span class="op">.</span><span class="ide">final</span>() <span class="op">==</span> <span class="str">&quot;9d5c73ef85594d34ec4438b7c97e51d8&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Reuses the HMAC ctx and stores result in digest object</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>(<span class="ide">hmac</span><span class="op">.</span><span class="kwd">type</span> <span class="kwd">is</span> <span class="ide">Hmac</span>[<span class="ide">RHASH_MD5</span>])</div></div><div class="line"><div class="line-content"><span class="ide">hmac</span><span class="op">.</span><span class="ide">init</span>(<span class="str">&quot;key&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">hmac</span><span class="op">.</span><span class="ide">update</span>(<span class="str">&quot;data&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">hmac</span><span class="op">.</span><span class="ide">final</span>(<span class="ide">digest</span>)</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>(<span class="op">$</span><span class="ide">digest</span> <span class="op">==</span> <span class="str">&quot;9d5c73ef85594d34ec4438b7c97e51d8&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">hashlib</span><span class="op">/</span><span class="ide">bench</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Now we have runBench template</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span>(<span class="ide">declared</span>(<span class="ide">runBench</span>))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Runs benchmark for all available hashes: RHASH_MD5, KECCAKnnn, SHA3_nnn, SHAKEnnn, etc</span></div></div><div class="line"><div class="line-content"><span class="ide">runBench</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Runs benchmark for MD5 only</span></div></div><div class="line"><div class="line-content"><span class="ide">runBench</span>(<span class="str">&quot;MD5&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Runs benchmark for SHA3 and SHAKE</span></div></div><div class="line"><div class="line-content"><span class="ide">runBench</span> <span class="kwd">do</span> (<span class="ide">name</span>: <span class="ide">string</span>) <span class="op">-&gt;</span> <span class="ide">bool</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">name</span><span class="op">.</span><span class="ide">startsWith</span>(<span class="str">&quot;SHA3&quot;</span>) <span class="kwd">or</span> <span class="ide">name</span><span class="op">.</span><span class="ide">startsWith</span>(<span class="str">&quot;SHAKE&quot;</span>)</div></div>  </code></pre>
-<h2>Available Hashes</h2>
-<details>
-  <summary>Details</summary>
-<p>| Module | Submodule | Hashes |
-| ------ | ------ | ------ |
-| rhash | aich | RHASH_AICH |
-| rhash | crc32 | RHASH_CRC32, RHASH_CRC32C |
-| rhash | ed2k | RHASH_ED2K |
-| rhash | edonr | RHASH_EDONR224, RHASH_EDONR256, RHASH_EDONR384, RHASH_EDONR512 |
-| rhash | gost | RHASH_GOST94, RHASH_GOST94PRO |
-| rhash | has160 | RHASH_HAS160 |
-| rhash | md4 | RHASH_MD4 |
-| rhash | md5 | RHASH_MD5 |
-| rhash | ripemd | RHASH_RIPEMD160 |
-| rhash | sha1 | RHASH_SHA1 |
-| rhash | sha256 | RHASH_SHA224, RHASH_SHA256 |
-| rhash | sha512 | RHASH_SHA384, RHASH_SHA512 |
-| rhash | sha3 or keccak | RHASH_KECCAK224, RHASH_KECCAK256, RHASH_KECCAK384, RHASH_KECCAK512, RHASH_SHA3_224, RHASH_SHA3_256, RHASH_SHA3_384, RHASH_SHA3_512 |
-| rhash | snefru | RHASH_SNEFRU128, RHASH_SNEFRU256 |
-| rhash | streebog | RHASH_GOST2012_256, RHASH_GOST2012_512, RHASH_STREEBOG256, RHASH_STREEBOG512 |
-| rhash | tiger | RHASH_TIGER |
-| rhash | tth | RHASH_TTH |
-| mhash | adler32 | MHASH_ADLER32 |
-| mhash | crc32 | MHASH_CRC32, MHASH_CRC32B |
-| mhash | gost | MHASH_GOST |
-| mhash | haval | MHASH_HAVAL128_3, MHASH_HAVAL128_4, MHASH_HAVAL128_5, MHASH_HAVAL160_3, MHASH_HAVAL160_4, MHASH_HAVAL160_5, MHASH_HAVAL192_3, MHASH_HAVAL192_4, MHASH_HAVAL192_5, MHASH_HAVAL224_3, MHASH_HAVAL224_4, MHASH_HAVAL224_5, MHASH_HAVAL256_3, MHASH_HAVAL256_4, MHASH_HAVAL256_5 |
-| mhash | md2 | MHASH_MD2 |
-| mhash | md4 | MHASH_MD4 |
-| mhash | md5 | MHASH_MD5 |
-| mhash | ripemd | MHASH_RIPEMD128, MHASH_RIPEMD160, MHASH_RIPEMD256, MHASH_RIPEMD320 |
-| mhash | sha1 | MHASH_SHA1 |
-| mhash | sha256 | MHASH_SHA224, MHASH_SHA256 |
-| mhash | sha512 | MHASH_SHA384, MHASH_SHA512 |
-| mhash | snefru | MHASH_SNEFRU128, MHASH_SNEFRU256 |
-| mhash | tiger | MHASH_TIGER, MHASH_TIGER128, MHASH_TIGER160 |
-| mhash | whirlpool | MHASH_WHIRLPOOL |
-| sph | blake | SPH_BLAKE224, SPH_BLAKE256, SPH_BLAKE384, SPH_BLAKE512 |
-| sph | bmw | SPH_BMW224, SPH_BMW256, SPH_BMW384, SPH_BMW512 |
-| sph | cubehash | SPH_CUBEHASH224, SPH_CUBEHASH256, SPH_CUBEHASH384, SPH_CUBEHASH512 |
-| sph | echohash | SPH_ECHO224, SPH_ECHO256, SPH_ECHO384, SPH_ECHO512 |
-| sph | fugue | SPH_FUGUE224, SPH_FUGUE256, SPH_FUGUE384, SPH_FUGUE512 |
-| sph | groestl | SPH_GROESTL224, SPH_GROESTL256, SPH_GROESTL384, SPH_GROESTL512 |
-| sph | hamsi | SPH_HAMSI224, SPH_HAMSI256, SPH_HAMSI384, SPH_HAMSI512 |
-| sph | haval | SPH_HAVAL128_3, SPH_HAVAL128_4, SPH_HAVAL128_5, SPH_HAVAL160_3, SPH_HAVAL160_4, SPH_HAVAL160_5, SPH_HAVAL192_3, SPH_HAVAL192_4, SPH_HAVAL192_5, SPH_HAVAL224_3, SPH_HAVAL224_4, SPH_HAVAL224_5, SPH_HAVAL256_3, SPH_HAVAL256_4, SPH_HAVAL256_5 |
-| sph | jh | SPH_JH224, SPH_JH256, SPH_JH384, SPH_JH512 |
-| sph | luffa | SPH_LUFFA224, SPH_LUFFA256, SPH_LUFFA384, SPH_LUFFA512 |
-| sph | md2 | SPH_MD2 |
-| sph | md4 | SPH_MD4 |
-| sph | md5 | SPH_MD5 |
-| sph | panama | SPH_PANAMA |
-| sph | radiogatun | SPH_RADIOGATUN32, SPH_RADIOGATUN64 |
-| sph | ripemd | SPH_RIPEMD, SPH_RIPEMD128, SPH_RIPEMD160 |
-| sph | sha0 | SPH_SHA0 |
-| sph | sha1 | SPH_SHA1 |
-| sph | sha256 | SPH_SHA224, SPH_SHA256 |
-| sph | sha512 | SPH_SHA384, SPH_SHA512 |
-| sph | sha3 or keccak | SPH_KECCAK224, SPH_KECCAK256, SPH_KECCAK384, SPH_KECCAK512, SPH_SHA3_224, SPH_SHA3_256, SPH_SHA3_384, SPH_SHA3_512 |
-| sph | shabal | SPH_SHABAL192, SPH_SHABAL224, SPH_SHABAL256, SPH_SHABAL384, SPH_SHABAL512 |
-| sph | shavite | SPH_SHAVITE224, SPH_SHAVITE256, SPH_SHAVITE384, SPH_SHAVITE512 |
-| sph | simd | SPH_SIMD224, SPH_SIMD256, SPH_SIMD384, SPH_SIMD512 |
-| sph | skein | SPH_SKEIN224, SPH_SKEIN256, SPH_SKEIN384, SPH_SKEIN512 |
-| sph | tiger | SPH_TIGER, SPH_TIGER2 |
-| sph | whirlpool | SPH_WHIRLPOOL, SPH_WHIRLPOOL0, SPH_WHIRLPOOL1 |
-| misc | blake2 | BLAKE2S_224, BLAKE2S_256, BLAKE2B_384, BLAKE2B_512 |
-| misc | blake3 | BLAKE3, BLAKE3_128, BLAKE3_160, BLAKE3_192, BLAKE3_224, BLAKE3_256, BLAKE3_384, BLAKE3_512 |
-| misc | crypto | NIMCRYPTO_SHA1, NIMCRYPTO_SHA224, NIMCRYPTO_SHA256, NIMCRYPTO_SHA384, NIMCRYPTO_SHA512, NIMCRYPTO_SHA512_224, NIMCRYPTO_SHA512_256, NIMCRYPTO_RIPEMD128, NIMCRYPTO_RIPEMD160, NIMCRYPTO_RIPEMD256, NIMCRYPTO_RIPEMD320, NIMCRYPTO_BLAKE2S_224, NIMCRYPTO_BLAKE2S_256, NIMCRYPTO_BLAKE2B_384, NIMCRYPTO_BLAKE2B_512, NIMCRYPTO_KECCAK224, NIMCRYPTO_KECCAK256, NIMCRYPTO_KECCAK384, NIMCRYPTO_KECCAK512, NIMCRYPTO_SHA3_224, NIMCRYPTO_SHA3_256, NIMCRYPTO_SHA3_384, NIMCRYPTO_SHA3_512, NIMCRYPTO_SHAKE128, NIMCRYPTO_SHAKE256 |
-| misc | kangarootwelve | KANGAROO_TWELVE |
-| misc | nimhash | NIM_MD5, NIM_SHA1 |
-| misc | sha3 | KECCAK224, KECCAK256, KECCAK384, KECCAK512, SHA3_224, SHA3_256, SHA3_384, SHA3_512, SHAKE128, SHAKE256 |
-| misc | tinysha3 | TINY_SHA3_224, TINY_SHA3_256, TINY_SHA3_384, TINY_SHA3_512, TINY_SHAKE128, TINY_SHAKE256 |
-| misc | tinyshabal | TINY_SHABAL192, TINY_SHABAL224, TINY_SHABAL256, TINY_SHABAL384, TINY_SHABAL512 |
-| misc | xxhash | XXHASH32, XXHASH64, XXHASH3_64, XXHASH3_128 |</p>
-<p>| Module | Hashes |
-| ------ | ------ |
-| gcrypt | GCRYPT_BLAKE2S_128, GCRYPT_BLAKE2S_160, GCRYPT_BLAKE2S_224, GCRYPT_BLAKE2S_256, GCRYPT_BLAKE2B_160, GCRYPT_BLAKE2B_256, GCRYPT_BLAKE2B_384, GCRYPT_BLAKE2B_512, GCRYPT_CRC32, GCRYPT_CRC32_RFC1510, GCRYPT_CRC24_RFC2440, GCRYPT_GOST, GCRYPT_GOSTPRO, GCRYPT_MD4, GCRYPT_MD5, GCRYPT_RIPEMD160, GCRYPT_SHA1, GCRYPT_SHA512, GCRYPT_SHA224, GCRYPT_SHA256, GCRYPT_SHA384, GCRYPT_SHA3_224, GCRYPT_SHA3_256, GCRYPT_SHA3_384, GCRYPT_SHA3_512, GCRYPT_STREEBOG256, GCRYPT_STREEBOG512, GCRYPT_GOST2012_256, GCRYPT_GOST2012_512, GCRYPT_TIGER, GCRYPT_TIGER1, GCRYPT_TIGER2, GCRYPT_WHIRLPOOL, GCRYPT_SHAKE128, GCRYPT_SHAKE256 |
-| lean | RHASH_CRC32, RHASH_CRC32C, RHASH_MD5, RHASH_SHA1, RHASH_SHA224, RHASH_SHA256, KECCAK224, KECCAK256, KECCAK384, KECCAK512, SHA3_224, SHA3_256, SHA3_384, SHA3_512, SHAKE128, SHAKE256, XXHASH32, XXHASH64, XXHASH3_64, XXHASH3_128 |</p>
-</details>
-<h2>Benchmark</h2>
-<pre>  <code>Intel Core i7-8700, 16G DDR4 SDRAM
+<h3 id="readme-example">Example</h3>
+<pre><code><span class="hljs-keyword">import</span> hashlib/rhash/md5
+
+<span class="hljs-comment"># Now we have RHASH_MD5</span>
+doAssert(declared(<span class="hljs-type">RHASH_MD5</span>))
+doAssert(<span class="hljs-type">RHASH_MD5</span> <span class="hljs-keyword">is</span> <span class="hljs-type">HashType</span>)
+
+<span class="hljs-comment"># Gets information from HashType</span>
+doAssert(<span class="hljs-type">RHASH_MD5</span>.digestSize == <span class="hljs-number">16</span>)
+doAssert(<span class="hljs-type">RHASH_MD5</span>.blockSize == <span class="hljs-number">64</span>)
+
+<span class="hljs-comment"># Counts the hash for empty string, returns a RHASH_MD5 object</span>
+<span class="hljs-keyword">var</span> hash = count[<span class="hljs-type">RHASH_MD5</span>](<span class="hljs-string">""</span>)
+doAssert(hash.<span class="hljs-keyword">type</span> <span class="hljs-keyword">is</span> <span class="hljs-type">RHASH_MD5</span>)
+
+<span class="hljs-comment"># hash.data should be array[16, byte]</span>
+doAssert(hash.data == [byte <span class="hljs-number">212</span>, <span class="hljs-number">29</span>, <span class="hljs-number">140</span>, <span class="hljs-number">217</span>, <span class="hljs-number">143</span>, <span class="hljs-number">0</span>, <span class="hljs-number">178</span>, <span class="hljs-number">4</span>, <span class="hljs-number">233</span>, <span class="hljs-number">128</span>, <span class="hljs-number">9</span>, <span class="hljs-number">152</span>, <span class="hljs-number">236</span>, <span class="hljs-number">248</span>, <span class="hljs-number">66</span>, <span class="hljs-number">126</span>])
+
+<span class="hljs-comment"># `$` convert HashType to string</span>
+doAssert($hash == <span class="hljs-string">"d41d8cd98f00b204e9800998ecf8427e"</span>)
+
+<span class="hljs-comment"># Result can store in Digest object.</span>
+<span class="hljs-keyword">var</span> digest: <span class="hljs-type">Digest</span>
+count[<span class="hljs-type">RHASH_MD5</span>](<span class="hljs-string">""</span>, digest)
+
+<span class="hljs-comment"># digest.data should be seq[byte] in length of RHASH_MD5.digestSize</span>
+doAssert(digest.data == @[byte <span class="hljs-number">212</span>, <span class="hljs-number">29</span>, <span class="hljs-number">140</span>, <span class="hljs-number">217</span>, <span class="hljs-number">143</span>, <span class="hljs-number">0</span>, <span class="hljs-number">178</span>, <span class="hljs-number">4</span>, <span class="hljs-number">233</span>, <span class="hljs-number">128</span>, <span class="hljs-number">9</span>, <span class="hljs-number">152</span>, <span class="hljs-number">236</span>, <span class="hljs-number">248</span>, <span class="hljs-number">66</span>, <span class="hljs-number">126</span>])
+
+<span class="hljs-comment"># `$` convert Digest object to string</span>
+doAssert($hash == <span class="hljs-string">"d41d8cd98f00b204e9800998ecf8427e"</span>)
+
+<span class="hljs-comment"># Try another input data type: openarray[char]</span>
+doAssert($count[<span class="hljs-type">RHASH_MD5</span>](toOpenArray(<span class="hljs-string">"abc"</span>, <span class="hljs-number">0</span>, <span class="hljs-number">2</span>)) == <span class="hljs-string">"900150983cd24fb0d6963f7d28e17f72"</span>)
+
+<span class="hljs-comment"># Try another ouptut data type: openarray[byte]</span>
+<span class="hljs-keyword">var</span> digestSeq = newSeq[byte](<span class="hljs-number">16</span>)
+count[<span class="hljs-type">RHASH_MD5</span>](<span class="hljs-string">"abc"</span>, digestSeq)
+doAssert(digestSeq == @[byte <span class="hljs-number">144</span>, <span class="hljs-number">1</span>, <span class="hljs-number">80</span>, <span class="hljs-number">152</span>, <span class="hljs-number">60</span>, <span class="hljs-number">210</span>, <span class="hljs-number">79</span>, <span class="hljs-number">176</span>, <span class="hljs-number">214</span>, <span class="hljs-number">150</span>, <span class="hljs-number">63</span>, <span class="hljs-number">125</span>, <span class="hljs-number">40</span>, <span class="hljs-number">225</span>, <span class="hljs-number">127</span>, <span class="hljs-number">114</span>])
+
+<span class="hljs-keyword">import</span> strutils
+<span class="hljs-keyword">import</span> hashlib/misc/sha3
+
+<span class="hljs-comment"># Now we have SHAKE128, it support extendable-output functions (XOFs)</span>
+doAssert(declared(<span class="hljs-type">SHAKE128</span>))
+doAssert(<span class="hljs-type">SHAKE128</span>.xof == <span class="hljs-literal">true</span>)
+
+<span class="hljs-comment"># Gets 1024 bytes output, use initDigest()</span>
+digest = initDigest(<span class="hljs-number">1024</span>)
+count[<span class="hljs-type">SHAKE128</span>](<span class="hljs-string">""</span>, digest)
+doAssert(($digest).startsWith(<span class="hljs-string">"7f9c2ba4e88f827d616045507605853e"</span>))
+
+<span class="hljs-comment"># Gets 2048 bytes output, use setLen()</span>
+digest.setLen(<span class="hljs-number">2048</span>)
+count[<span class="hljs-type">SHAKE128</span>](<span class="hljs-string">""</span>, digest)
+doAssert(($digest).endsWith(<span class="hljs-string">"10e7e33816e581d85fc48a77254c23bb"</span>))
+
+<span class="hljs-comment"># Try stream API</span>
+<span class="hljs-keyword">var</span> ctx = init[<span class="hljs-type">RHASH_MD5</span>]()
+ctx.update(<span class="hljs-string">""</span>)
+doAssert($ctx.final() == <span class="hljs-string">"d41d8cd98f00b204e9800998ecf8427e"</span>)
+
+<span class="hljs-comment"># Reuses the ctx and stores result in digest object</span>
+doAssert(ctx.<span class="hljs-keyword">type</span> <span class="hljs-keyword">is</span> <span class="hljs-type">Context</span>[<span class="hljs-type">RHASH_MD5</span>])
+ctx.init()
+ctx.update(<span class="hljs-string">""</span>)
+ctx.final(digest)
+doAssert($digest == <span class="hljs-string">"d41d8cd98f00b204e9800998ecf8427e"</span>)
+
+<span class="hljs-comment"># Try simple HMAC API</span>
+doAssert($count[<span class="hljs-type">Hmac</span>[<span class="hljs-type">RHASH_MD5</span>]](<span class="hljs-string">"key"</span>, <span class="hljs-string">"data"</span>) == <span class="hljs-string">"9d5c73ef85594d34ec4438b7c97e51d8"</span>)
+
+<span class="hljs-comment"># Try stream HMAC API</span>
+<span class="hljs-keyword">var</span> hmac = init[<span class="hljs-type">Hmac</span>[<span class="hljs-type">RHASH_MD5</span>]](<span class="hljs-string">"key"</span>)
+hmac.update(<span class="hljs-string">"data"</span>)
+doAssert($hmac.final() == <span class="hljs-string">"9d5c73ef85594d34ec4438b7c97e51d8"</span>)
+
+<span class="hljs-comment"># Reuses the HMAC ctx and stores result in digest object</span>
+doAssert(hmac.<span class="hljs-keyword">type</span> <span class="hljs-keyword">is</span> <span class="hljs-type">Hmac</span>[<span class="hljs-type">RHASH_MD5</span>])
+hmac.init(<span class="hljs-string">"key"</span>)
+hmac.update(<span class="hljs-string">"data"</span>)
+hmac.final(digest)
+doAssert($digest == <span class="hljs-string">"9d5c73ef85594d34ec4438b7c97e51d8"</span>)
+
+<span class="hljs-keyword">import</span> hashlib/bench
+
+<span class="hljs-comment"># Now we have runBench template</span>
+doAssert(declared(runBench))
+
+<span class="hljs-comment"># Runs benchmark for all available hashes: RHASH_MD5, KECCAKnnn, SHA3_nnn, SHAKEnnn, etc</span>
+runBench()
+
+<span class="hljs-comment"># Runs benchmark for MD5 only</span>
+runBench(<span class="hljs-string">"MD5"</span>)
+
+<span class="hljs-comment"># Runs benchmark for SHA3 and SHAKE</span>
+runBench <span class="hljs-keyword">do</span> (name: <span class="hljs-type">string</span>) -&gt; <span class="hljs-type">bool</span>:
+  name.startsWith(<span class="hljs-string">"SHA3"</span>) <span class="hljs-keyword">or</span> name.startsWith(<span class="hljs-string">"SHAKE"</span>)
+
+</code></pre>
+<h2 id="readme-available-hashes">Available Hashes</h2>
+<details>  <summary>Details</summary><table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Submodule</th>
+<th>Hashes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>rhash</td>
+<td>aich</td>
+<td>RHASH_AICH</td>
+</tr>
+<tr>
+<td>rhash</td>
+<td>crc32</td>
+<td>RHASH_CRC32, RHASH_CRC32C</td>
+</tr>
+<tr>
+<td>rhash</td>
+<td>ed2k</td>
+<td>RHASH_ED2K</td>
+</tr>
+<tr>
+<td>rhash</td>
+<td>edonr</td>
+<td>RHASH_EDONR224, RHASH_EDONR256, RHASH_EDONR384, RHASH_EDONR512</td>
+</tr>
+<tr>
+<td>rhash</td>
+<td>gost</td>
+<td>RHASH_GOST94, RHASH_GOST94PRO</td>
+</tr>
+<tr>
+<td>rhash</td>
+<td>has160</td>
+<td>RHASH_HAS160</td>
+</tr>
+<tr>
+<td>rhash</td>
+<td>md4</td>
+<td>RHASH_MD4</td>
+</tr>
+<tr>
+<td>rhash</td>
+<td>md5</td>
+<td>RHASH_MD5</td>
+</tr>
+<tr>
+<td>rhash</td>
+<td>ripemd</td>
+<td>RHASH_RIPEMD160</td>
+</tr>
+<tr>
+<td>rhash</td>
+<td>sha1</td>
+<td>RHASH_SHA1</td>
+</tr>
+<tr>
+<td>rhash</td>
+<td>sha256</td>
+<td>RHASH_SHA224, RHASH_SHA256</td>
+</tr>
+<tr>
+<td>rhash</td>
+<td>sha512</td>
+<td>RHASH_SHA384, RHASH_SHA512</td>
+</tr>
+<tr>
+<td>rhash</td>
+<td>sha3 or keccak</td>
+<td>RHASH_KECCAK224, RHASH_KECCAK256, RHASH_KECCAK384, RHASH_KECCAK512, RHASH_SHA3_224, RHASH_SHA3_256, RHASH_SHA3_384, RHASH_SHA3_512</td>
+</tr>
+<tr>
+<td>rhash</td>
+<td>snefru</td>
+<td>RHASH_SNEFRU128, RHASH_SNEFRU256</td>
+</tr>
+<tr>
+<td>rhash</td>
+<td>streebog</td>
+<td>RHASH_GOST2012_256, RHASH_GOST2012_512, RHASH_STREEBOG256, RHASH_STREEBOG512</td>
+</tr>
+<tr>
+<td>rhash</td>
+<td>tiger</td>
+<td>RHASH_TIGER</td>
+</tr>
+<tr>
+<td>rhash</td>
+<td>tth</td>
+<td>RHASH_TTH</td>
+</tr>
+<tr>
+<td>mhash</td>
+<td>adler32</td>
+<td>MHASH_ADLER32</td>
+</tr>
+<tr>
+<td>mhash</td>
+<td>crc32</td>
+<td>MHASH_CRC32, MHASH_CRC32B</td>
+</tr>
+<tr>
+<td>mhash</td>
+<td>gost</td>
+<td>MHASH_GOST</td>
+</tr>
+<tr>
+<td>mhash</td>
+<td>haval</td>
+<td>MHASH_HAVAL128_3, MHASH_HAVAL128_4, MHASH_HAVAL128_5, MHASH_HAVAL160_3, MHASH_HAVAL160_4, MHASH_HAVAL160_5, MHASH_HAVAL192_3, MHASH_HAVAL192_4, MHASH_HAVAL192_5, MHASH_HAVAL224_3, MHASH_HAVAL224_4, MHASH_HAVAL224_5, MHASH_HAVAL256_3, MHASH_HAVAL256_4, MHASH_HAVAL256_5</td>
+</tr>
+<tr>
+<td>mhash</td>
+<td>md2</td>
+<td>MHASH_MD2</td>
+</tr>
+<tr>
+<td>mhash</td>
+<td>md4</td>
+<td>MHASH_MD4</td>
+</tr>
+<tr>
+<td>mhash</td>
+<td>md5</td>
+<td>MHASH_MD5</td>
+</tr>
+<tr>
+<td>mhash</td>
+<td>ripemd</td>
+<td>MHASH_RIPEMD128, MHASH_RIPEMD160, MHASH_RIPEMD256, MHASH_RIPEMD320</td>
+</tr>
+<tr>
+<td>mhash</td>
+<td>sha1</td>
+<td>MHASH_SHA1</td>
+</tr>
+<tr>
+<td>mhash</td>
+<td>sha256</td>
+<td>MHASH_SHA224, MHASH_SHA256</td>
+</tr>
+<tr>
+<td>mhash</td>
+<td>sha512</td>
+<td>MHASH_SHA384, MHASH_SHA512</td>
+</tr>
+<tr>
+<td>mhash</td>
+<td>snefru</td>
+<td>MHASH_SNEFRU128, MHASH_SNEFRU256</td>
+</tr>
+<tr>
+<td>mhash</td>
+<td>tiger</td>
+<td>MHASH_TIGER, MHASH_TIGER128, MHASH_TIGER160</td>
+</tr>
+<tr>
+<td>mhash</td>
+<td>whirlpool</td>
+<td>MHASH_WHIRLPOOL</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>blake</td>
+<td>SPH_BLAKE224, SPH_BLAKE256, SPH_BLAKE384, SPH_BLAKE512</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>bmw</td>
+<td>SPH_BMW224, SPH_BMW256, SPH_BMW384, SPH_BMW512</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>cubehash</td>
+<td>SPH_CUBEHASH224, SPH_CUBEHASH256, SPH_CUBEHASH384, SPH_CUBEHASH512</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>echohash</td>
+<td>SPH_ECHO224, SPH_ECHO256, SPH_ECHO384, SPH_ECHO512</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>fugue</td>
+<td>SPH_FUGUE224, SPH_FUGUE256, SPH_FUGUE384, SPH_FUGUE512</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>groestl</td>
+<td>SPH_GROESTL224, SPH_GROESTL256, SPH_GROESTL384, SPH_GROESTL512</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>hamsi</td>
+<td>SPH_HAMSI224, SPH_HAMSI256, SPH_HAMSI384, SPH_HAMSI512</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>haval</td>
+<td>SPH_HAVAL128_3, SPH_HAVAL128_4, SPH_HAVAL128_5, SPH_HAVAL160_3, SPH_HAVAL160_4, SPH_HAVAL160_5, SPH_HAVAL192_3, SPH_HAVAL192_4, SPH_HAVAL192_5, SPH_HAVAL224_3, SPH_HAVAL224_4, SPH_HAVAL224_5, SPH_HAVAL256_3, SPH_HAVAL256_4, SPH_HAVAL256_5</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>jh</td>
+<td>SPH_JH224, SPH_JH256, SPH_JH384, SPH_JH512</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>luffa</td>
+<td>SPH_LUFFA224, SPH_LUFFA256, SPH_LUFFA384, SPH_LUFFA512</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>md2</td>
+<td>SPH_MD2</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>md4</td>
+<td>SPH_MD4</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>md5</td>
+<td>SPH_MD5</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>panama</td>
+<td>SPH_PANAMA</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>radiogatun</td>
+<td>SPH_RADIOGATUN32, SPH_RADIOGATUN64</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>ripemd</td>
+<td>SPH_RIPEMD, SPH_RIPEMD128, SPH_RIPEMD160</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>sha0</td>
+<td>SPH_SHA0</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>sha1</td>
+<td>SPH_SHA1</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>sha256</td>
+<td>SPH_SHA224, SPH_SHA256</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>sha512</td>
+<td>SPH_SHA384, SPH_SHA512</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>sha3 or keccak</td>
+<td>SPH_KECCAK224, SPH_KECCAK256, SPH_KECCAK384, SPH_KECCAK512, SPH_SHA3_224, SPH_SHA3_256, SPH_SHA3_384, SPH_SHA3_512</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>shabal</td>
+<td>SPH_SHABAL192, SPH_SHABAL224, SPH_SHABAL256, SPH_SHABAL384, SPH_SHABAL512</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>shavite</td>
+<td>SPH_SHAVITE224, SPH_SHAVITE256, SPH_SHAVITE384, SPH_SHAVITE512</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>simd</td>
+<td>SPH_SIMD224, SPH_SIMD256, SPH_SIMD384, SPH_SIMD512</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>skein</td>
+<td>SPH_SKEIN224, SPH_SKEIN256, SPH_SKEIN384, SPH_SKEIN512</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>tiger</td>
+<td>SPH_TIGER, SPH_TIGER2</td>
+</tr>
+<tr>
+<td>sph</td>
+<td>whirlpool</td>
+<td>SPH_WHIRLPOOL, SPH_WHIRLPOOL0, SPH_WHIRLPOOL1</td>
+</tr>
+<tr>
+<td>misc</td>
+<td>blake2</td>
+<td>BLAKE2S_224, BLAKE2S_256, BLAKE2B_384, BLAKE2B_512</td>
+</tr>
+<tr>
+<td>misc</td>
+<td>blake3</td>
+<td>BLAKE3, BLAKE3_128, BLAKE3_160, BLAKE3_192, BLAKE3_224, BLAKE3_256, BLAKE3_384, BLAKE3_512</td>
+</tr>
+<tr>
+<td>misc</td>
+<td>crypto</td>
+<td>NIMCRYPTO_SHA1, NIMCRYPTO_SHA224, NIMCRYPTO_SHA256, NIMCRYPTO_SHA384, NIMCRYPTO_SHA512, NIMCRYPTO_SHA512_224, NIMCRYPTO_SHA512_256, NIMCRYPTO_RIPEMD128, NIMCRYPTO_RIPEMD160, NIMCRYPTO_RIPEMD256, NIMCRYPTO_RIPEMD320, NIMCRYPTO_BLAKE2S_224, NIMCRYPTO_BLAKE2S_256, NIMCRYPTO_BLAKE2B_384, NIMCRYPTO_BLAKE2B_512, NIMCRYPTO_KECCAK224, NIMCRYPTO_KECCAK256, NIMCRYPTO_KECCAK384, NIMCRYPTO_KECCAK512, NIMCRYPTO_SHA3_224, NIMCRYPTO_SHA3_256, NIMCRYPTO_SHA3_384, NIMCRYPTO_SHA3_512, NIMCRYPTO_SHAKE128, NIMCRYPTO_SHAKE256</td>
+</tr>
+<tr>
+<td>misc</td>
+<td>kangarootwelve</td>
+<td>KANGAROO_TWELVE</td>
+</tr>
+<tr>
+<td>misc</td>
+<td>nimhash</td>
+<td>NIM_MD5, NIM_SHA1</td>
+</tr>
+<tr>
+<td>misc</td>
+<td>sha3</td>
+<td>KECCAK224, KECCAK256, KECCAK384, KECCAK512, SHA3_224, SHA3_256, SHA3_384, SHA3_512, SHAKE128, SHAKE256</td>
+</tr>
+<tr>
+<td>misc</td>
+<td>tinysha3</td>
+<td>TINY_SHA3_224, TINY_SHA3_256, TINY_SHA3_384, TINY_SHA3_512, TINY_SHAKE128, TINY_SHAKE256</td>
+</tr>
+<tr>
+<td>misc</td>
+<td>tinyshabal</td>
+<td>TINY_SHABAL192, TINY_SHABAL224, TINY_SHABAL256, TINY_SHABAL384, TINY_SHABAL512</td>
+</tr>
+<tr>
+<td>misc</td>
+<td>xxhash</td>
+<td>XXHASH32, XXHASH64, XXHASH3_64, XXHASH3_128</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Hashes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>gcrypt</td>
+<td>GCRYPT_BLAKE2S_128, GCRYPT_BLAKE2S_160, GCRYPT_BLAKE2S_224, GCRYPT_BLAKE2S_256, GCRYPT_BLAKE2B_160, GCRYPT_BLAKE2B_256, GCRYPT_BLAKE2B_384, GCRYPT_BLAKE2B_512, GCRYPT_CRC32, GCRYPT_CRC32_RFC1510, GCRYPT_CRC24_RFC2440, GCRYPT_GOST, GCRYPT_GOSTPRO, GCRYPT_MD4, GCRYPT_MD5, GCRYPT_RIPEMD160, GCRYPT_SHA1, GCRYPT_SHA512, GCRYPT_SHA224, GCRYPT_SHA256, GCRYPT_SHA384, GCRYPT_SHA3_224, GCRYPT_SHA3_256, GCRYPT_SHA3_384, GCRYPT_SHA3_512, GCRYPT_STREEBOG256, GCRYPT_STREEBOG512, GCRYPT_GOST2012_256, GCRYPT_GOST2012_512, GCRYPT_TIGER, GCRYPT_TIGER1, GCRYPT_TIGER2, GCRYPT_WHIRLPOOL, GCRYPT_SHAKE128, GCRYPT_SHAKE256</td>
+</tr>
+<tr>
+<td>lean</td>
+<td>RHASH_CRC32, RHASH_CRC32C, RHASH_MD5, RHASH_SHA1, RHASH_SHA224, RHASH_SHA256, KECCAK224, KECCAK256, KECCAK384, KECCAK512, SHA3_224, SHA3_256, SHA3_384, SHA3_512, SHAKE128, SHAKE256, XXHASH32, XXHASH64, XXHASH3_64, XXHASH3_128</td>
+</tr>
+</tbody></table>
+</details><h2 id="readme-benchmark">Benchmark</h2>
+<pre><code>Intel Core i7-8700, 16G DDR4 SDRAM
 Nim Compiler Version 1.2.0 [Windows: amd64]
 gcc version 10.1.0 (Rev2, Built by MSYS2 project)
 </code></pre>
-<p>  <code>nimble all_bench</code></p>
-<details>
-  <summary>Details</summary>
-<p>| Name | Speed |
-| :----| ----: |
-| MEMORY_COPY | 12832.029 MB/s |
-| GCRYPT_BLAKE2S_128 | 622.712 MB/s |
-| GCRYPT_BLAKE2S_160 | 628.243 MB/s |
-| GCRYPT_BLAKE2S_224 | 628.358 MB/s |
-| GCRYPT_BLAKE2S_256 | 628.334 MB/s |
-| GCRYPT_BLAKE2B_160 | 1020.794 MB/s |
-| GCRYPT_BLAKE2B_256 | 1019.898 MB/s |
-| GCRYPT_BLAKE2B_384 | 1020.346 MB/s |
-| GCRYPT_BLAKE2B_512 | 1020.616 MB/s |
-| GCRYPT_CRC32 | 16846.361 MB/s |
-| GCRYPT_CRC32_RFC1510 | 17717.931 MB/s |
-| GCRYPT_CRC24_RFC2440 | 16412.276 MB/s |
-| GCRYPT_GOST | 57.804 MB/s |
-| GCRYPT_GOSTPRO | 57.153 MB/s |
-| GCRYPT_MD4 | 1379.786 MB/s |
-| GCRYPT_MD5 | 780.110 MB/s |
-| GCRYPT_RIPEMD160 | 494.910 MB/s |
-| GCRYPT_SHA1 | 1104.924 MB/s |
-| GCRYPT_SHA512 | 695.154 MB/s |
-| GCRYPT_SHA224 | 481.515 MB/s |
-| GCRYPT_SHA256 | 481.793 MB/s |
-| GCRYPT_SHA384 | 695.957 MB/s |
-| GCRYPT_SHA3_224 | 501.060 MB/s |
-| GCRYPT_SHA3_256 | 471.950 MB/s |
-| GCRYPT_SHA3_384 | 361.849 MB/s |
-| GCRYPT_SHA3_512 | 252.960 MB/s |
-| GCRYPT_STREEBOG256 | 142.061 MB/s |
-| GCRYPT_STREEBOG512 | 142.253 MB/s |
-| GCRYPT_GOST2012_256 | 142.001 MB/s |
-| GCRYPT_GOST2012_512 | 141.977 MB/s |
-| GCRYPT_TIGER | 740.735 MB/s |
-| GCRYPT_TIGER1 | 740.593 MB/s |
-| GCRYPT_TIGER2 | 741.207 MB/s |
-| GCRYPT_WHIRLPOOL | 292.381 MB/s |
-| GCRYPT_SHAKE128 | 581.304 MB/s |
-| GCRYPT_SHAKE256 | 472.293 MB/s |
-| MHASH_ADLER32 | 744.585 MB/s |
-| MHASH_CRC32 | 448.916 MB/s |
-| MHASH_CRC32B | 501.668 MB/s |
-| MHASH_GOST | 76.759 MB/s |
-| MHASH_HAVAL128_3 | 900.552 MB/s |
-| MHASH_HAVAL128_4 | 606.619 MB/s |
-| MHASH_HAVAL128_5 | 505.628 MB/s |
-| MHASH_HAVAL160_3 | 888.439 MB/s |
-| MHASH_HAVAL160_4 | 607.024 MB/s |
-| MHASH_HAVAL160_5 | 507.189 MB/s |
-| MHASH_HAVAL192_3 | 898.771 MB/s |
-| MHASH_HAVAL192_4 | 607.135 MB/s |
-| MHASH_HAVAL192_5 | 507.097 MB/s |
-| MHASH_HAVAL224_3 | 901.965 MB/s |
-| MHASH_HAVAL224_4 | 606.208 MB/s |
-| MHASH_HAVAL224_5 | 504.195 MB/s |
-| MHASH_HAVAL256_3 | 901.136 MB/s |
-| MHASH_HAVAL256_4 | 607.437 MB/s |
-| MHASH_HAVAL256_5 | 507.259 MB/s |
-| MHASH_MD2 | 12.578 MB/s |
-| MHASH_MD4 | 1213.312 MB/s |
-| MHASH_MD5 | 742.038 MB/s |
-| MHASH_RIPEMD128 | 675.256 MB/s |
-| MHASH_RIPEMD160 | 409.326 MB/s |
-| MHASH_RIPEMD256 | 579.539 MB/s |
-| MHASH_RIPEMD320 | 379.713 MB/s |
-| MHASH_SHA1 | 693.308 MB/s |
-| MHASH_SHA224 | 212.474 MB/s |
-| MHASH_SHA256 | 213.506 MB/s |
-| MHASH_SHA384 | 338.561 MB/s |
-| MHASH_SHA512 | 338.696 MB/s |
-| MHASH_SNEFRU128 | 47.306 MB/s |
-| MHASH_SNEFRU256 | 31.432 MB/s |
-| MHASH_TIGER | 726.406 MB/s |
-| MHASH_TIGER128 | 728.247 MB/s |
-| MHASH_TIGER160 | 728.513 MB/s |
-| MHASH_WHIRLPOOL | 179.830 MB/s |
-| RHASH_SHA1 | 207.189 MB/s |
-| RHASH_AICH | 206.913 MB/s |
-| RHASH_CRC32 | 2171.034 MB/s |
-| RHASH_CRC32C | 10251.153 MB/s |
-| RHASH_MD4 | 1321.196 MB/s |
-| RHASH_ED2K | 1321.737 MB/s |
-| RHASH_EDONR224 | 995.827 MB/s |
-| RHASH_EDONR256 | 996.393 MB/s |
-| RHASH_EDONR384 | 2076.196 MB/s |
-| RHASH_EDONR512 | 2077.447 MB/s |
-| RHASH_GOST94 | 76.811 MB/s |
-| RHASH_GOST94PRO | 76.974 MB/s |
-| RHASH_HAS160 | 995.907 MB/s |
-| RHASH_MD5 | 775.116 MB/s |
-| RHASH_RIPEMD160 | 329.032 MB/s |
-| RHASH_SHA224 | 272.976 MB/s |
-| RHASH_SHA256 | 273.380 MB/s |
-| RHASH_KECCAK224 | 335.654 MB/s |
-| RHASH_KECCAK256 | 317.188 MB/s |
-| RHASH_KECCAK384 | 242.849 MB/s |
-| RHASH_KECCAK512 | 168.696 MB/s |
-| RHASH_SHA3_224 | 335.662 MB/s |
-| RHASH_SHA3_256 | 317.003 MB/s |
-| RHASH_SHA3_384 | 242.940 MB/s |
-| RHASH_SHA3_512 | 168.896 MB/s |
-| RHASH_SHA384 | 471.274 MB/s |
-| RHASH_SHA512 | 471.251 MB/s |
-| RHASH_SNEFRU128 | 55.563 MB/s |
-| RHASH_SNEFRU256 | 36.936 MB/s |
-| RHASH_GOST2012_256 | 141.778 MB/s |
-| RHASH_GOST2012_512 | 141.898 MB/s |
-| RHASH_STREEBOG256 | 141.774 MB/s |
-| RHASH_STREEBOG512 | 141.613 MB/s |
-| RHASH_TIGER | 770.185 MB/s |
-| RHASH_TTH | 645.682 MB/s |
-| SPH_BLAKE224 | 395.869 MB/s |
-| SPH_BLAKE256 | 394.580 MB/s |
-| SPH_BLAKE384 | 663.768 MB/s |
-| SPH_BLAKE512 | 666.236 MB/s |
-| SPH_BMW224 | 526.252 MB/s |
-| SPH_BMW256 | 522.171 MB/s |
-| SPH_BMW384 | 1136.260 MB/s |
-| SPH_BMW512 | 1138.667 MB/s |
-| SPH_CUBEHASH224 | 170.440 MB/s |
-| SPH_CUBEHASH256 | 170.267 MB/s |
-| SPH_CUBEHASH384 | 170.451 MB/s |
-| SPH_CUBEHASH512 | 170.312 MB/s |
-| SPH_ECHO224 | 170.155 MB/s |
-| SPH_ECHO256 | 170.220 MB/s |
-| SPH_ECHO384 | 86.824 MB/s |
-| SPH_ECHO512 | 87.691 MB/s |
-| SPH_FUGUE224 | 171.141 MB/s |
-| SPH_FUGUE256 | 170.973 MB/s |
-| SPH_FUGUE384 | 113.776 MB/s |
-| SPH_FUGUE512 | 86.328 MB/s |
-| SPH_GROESTL224 | 166.418 MB/s |
-| SPH_GROESTL256 | 165.883 MB/s |
-| SPH_GROESTL384 | 108.884 MB/s |
-| SPH_GROESTL512 | 108.750 MB/s |
-| SPH_HAMSI224 | 89.133 MB/s |
-| SPH_HAMSI256 | 89.579 MB/s |
-| SPH_HAMSI384 | 29.249 MB/s |
-| SPH_HAMSI512 | 29.390 MB/s |
-| SPH_HAVAL128_3 | 877.055 MB/s |
-| SPH_HAVAL128_4 | 587.741 MB/s |
-| SPH_HAVAL128_5 | 498.497 MB/s |
-| SPH_HAVAL160_3 | 887.406 MB/s |
-| SPH_HAVAL160_4 | 591.072 MB/s |
-| SPH_HAVAL160_5 | 499.323 MB/s |
-| SPH_HAVAL192_3 | 893.527 MB/s |
-| SPH_HAVAL192_4 | 592.814 MB/s |
-| SPH_HAVAL192_5 | 501.283 MB/s |
-| SPH_HAVAL224_3 | 893.655 MB/s |
-| SPH_HAVAL224_4 | 593.197 MB/s |
-| SPH_HAVAL224_5 | 501.276 MB/s |
-| SPH_HAVAL256_3 | 893.687 MB/s |
-| SPH_HAVAL256_4 | 593.268 MB/s |
-| SPH_HAVAL256_5 | 501.143 MB/s |
-| SPH_JH224 | 92.835 MB/s |
-| SPH_JH256 | 93.233 MB/s |
-| SPH_JH384 | 93.239 MB/s |
-| SPH_JH512 | 92.855 MB/s |
-| SPH_KECCAK224 | 341.654 MB/s |
-| SPH_KECCAK256 | 322.773 MB/s |
-| SPH_KECCAK384 | 247.248 MB/s |
-| SPH_KECCAK512 | 173.630 MB/s |
-| SPH_SHA3_224 | 340.566 MB/s |
-| SPH_SHA3_256 | 321.794 MB/s |
-| SPH_SHA3_384 | 246.112 MB/s |
-| SPH_SHA3_512 | 173.703 MB/s |
-| SPH_LUFFA224 | 222.853 MB/s |
-| SPH_LUFFA256 | 223.132 MB/s |
-| SPH_LUFFA384 | 167.544 MB/s |
-| SPH_LUFFA512 | 124.650 MB/s |
-| SPH_MD2 | 8.493 MB/s |
-| SPH_MD4 | 1321.737 MB/s |
-| SPH_MD5 | 771.772 MB/s |
-| SPH_PANAMA | 1858.874 MB/s |
-| SPH_RADIOGATUN32 | 689.394 MB/s |
-| SPH_RADIOGATUN64 | 1367.035 MB/s |
-| SPH_RIPEMD | 651.954 MB/s |
-| SPH_RIPEMD128 | 497.574 MB/s |
-| SPH_RIPEMD160 | 326.583 MB/s |
-| SPH_SHA0 | 761.076 MB/s |
-| SPH_SHA1 | 687.782 MB/s |
-| SPH_SHA224 | 262.055 MB/s |
-| SPH_SHA256 | 261.094 MB/s |
-| SPH_SHA384 | 500.553 MB/s |
-| SPH_SHA512 | 500.616 MB/s |
-| SPH_SHABAL192 | 718.716 MB/s |
-| SPH_SHABAL224 | 720.440 MB/s |
-| SPH_SHABAL256 | 716.055 MB/s |
-| SPH_SHABAL384 | 716.779 MB/s |
-| SPH_SHABAL512 | 720.918 MB/s |
-| SPH_SHAVITE224 | 286.701 MB/s |
-| SPH_SHAVITE256 | 287.189 MB/s |
-| SPH_SHAVITE384 | 178.625 MB/s |
-| SPH_SHAVITE512 | 179.425 MB/s |
-| SPH_SIMD224 | 154.389 MB/s |
-| SPH_SIMD256 | 154.313 MB/s |
-| SPH_SIMD384 | 135.536 MB/s |
-| SPH_SIMD512 | 135.496 MB/s |
-| SPH_SKEIN224 | 731.481 MB/s |
-| SPH_SKEIN256 | 731.791 MB/s |
-| SPH_SKEIN384 | 731.984 MB/s |
-| SPH_SKEIN512 | 732.011 MB/s |
-| SPH_TIGER | 723.458 MB/s |
-| SPH_TIGER2 | 719.730 MB/s |
-| SPH_WHIRLPOOL | 191.595 MB/s |
-| SPH_WHIRLPOOL0 | 190.070 MB/s |
-| SPH_WHIRLPOOL1 | 191.610 MB/s |
-| BLAKE2S_224 | 784.142 MB/s |
-| BLAKE2S_256 | 783.496 MB/s |
-| BLAKE2B_384 | 1030.577 MB/s |
-| BLAKE2B_512 | 1045.555 MB/s |
-| BLAKE3 | 3161.655 MB/s |
-| BLAKE3_128 | 3205.950 MB/s |
-| BLAKE3_160 | 3221.442 MB/s |
-| BLAKE3_192 | 3257.223 MB/s |
-| BLAKE3_224 | 3230.287 MB/s |
-| BLAKE3_256 | 3249.074 MB/s |
-| BLAKE3_384 | 3234.153 MB/s |
-| BLAKE3_512 | 3243.173 MB/s |
-| NIMCRYPTO_SHA1 | 642.170 MB/s |
-| NIMCRYPTO_SHA224 | 268.603 MB/s |
-| NIMCRYPTO_SHA256 | 268.705 MB/s |
-| NIMCRYPTO_SHA384 | 417.258 MB/s |
-| NIMCRYPTO_SHA512 | 419.078 MB/s |
-| NIMCRYPTO_SHA512_224 | 418.683 MB/s |
-| NIMCRYPTO_SHA512_256 | 417.519 MB/s |
-| NIMCRYPTO_RIPEMD128 | 483.505 MB/s |
-| NIMCRYPTO_RIPEMD160 | 318.973 MB/s |
-| NIMCRYPTO_RIPEMD256 | 561.877 MB/s |
-| NIMCRYPTO_RIPEMD320 | 372.492 MB/s |
-| NIMCRYPTO_BLAKE2S_224 | 208.432 MB/s |
-| NIMCRYPTO_BLAKE2S_256 | 208.728 MB/s |
-| NIMCRYPTO_BLAKE2B_384 | 291.281 MB/s |
-| NIMCRYPTO_BLAKE2B_512 | 292.888 MB/s |
-| NIMCRYPTO_KECCAK224 | 154.401 MB/s |
-| NIMCRYPTO_KECCAK256 | 146.087 MB/s |
-| NIMCRYPTO_KECCAK384 | 115.611 MB/s |
-| NIMCRYPTO_KECCAK512 | 81.163 MB/s |
-| NIMCRYPTO_SHA3_224 | 149.955 MB/s |
-| NIMCRYPTO_SHA3_256 | 146.956 MB/s |
-| NIMCRYPTO_SHA3_384 | 113.737 MB/s |
-| NIMCRYPTO_SHA3_512 | 82.342 MB/s |
-| NIMCRYPTO_SHAKE128 | 175.793 MB/s |
-| NIMCRYPTO_SHAKE256 | 146.929 MB/s |
-| KANGAROO_TWELVE | 786.040 MB/s |
-| NIM_MD5 | 578.182 MB/s |
-| NIM_SHA1 | 547.798 MB/s |
-| KECCAK224 | 358.977 MB/s |
-| KECCAK256 | 339.643 MB/s |
-| KECCAK384 | 260.442 MB/s |
-| KECCAK512 | 180.880 MB/s |
-| SHA3_224 | 359.340 MB/s |
-| SHA3_256 | 339.156 MB/s |
-| SHA3_384 | 260.399 MB/s |
-| SHA3_512 | 181.007 MB/s |
-| SHAKE128 | 419.043 MB/s |
-| SHAKE256 | 338.786 MB/s |
-| TINY_SHA3_224 | 155.440 MB/s |
-| TINY_SHA3_256 | 147.113 MB/s |
-| TINY_SHA3_384 | 106.315 MB/s |
-| TINY_SHA3_512 | 82.133 MB/s |
-| TINY_SHAKE128 | 179.626 MB/s |
-| TINY_SHAKE256 | 148.236 MB/s |
-| TINY_SHABAL192 | 493.854 MB/s |
-| TINY_SHABAL224 | 495.005 MB/s |
-| TINY_SHABAL256 | 494.428 MB/s |
-| TINY_SHABAL384 | 495.282 MB/s |
-| TINY_SHABAL512 | 495.133 MB/s |
-| XXHASH32 | 7688.759 MB/s |
-| XXHASH64 | 13670.540 MB/s |
-| XXHASH3_64 | 20712.510 MB/s |
-| XXHASH3_128 | 21376.657 MB/s |</p>
-</details>
-<h2>License</h2>
-<h3>Library and Source Codes</h3>
+<p><code>nimble all_bench</code></p>
+<details>  <summary>Details</summary><table>
+<thead>
+<tr>
+<th align="left">Name</th>
+<th align="right">Speed</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">MEMORY_COPY</td>
+<td align="right">12832.029 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_BLAKE2S_128</td>
+<td align="right">622.712 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_BLAKE2S_160</td>
+<td align="right">628.243 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_BLAKE2S_224</td>
+<td align="right">628.358 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_BLAKE2S_256</td>
+<td align="right">628.334 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_BLAKE2B_160</td>
+<td align="right">1020.794 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_BLAKE2B_256</td>
+<td align="right">1019.898 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_BLAKE2B_384</td>
+<td align="right">1020.346 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_BLAKE2B_512</td>
+<td align="right">1020.616 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_CRC32</td>
+<td align="right">16846.361 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_CRC32_RFC1510</td>
+<td align="right">17717.931 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_CRC24_RFC2440</td>
+<td align="right">16412.276 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_GOST</td>
+<td align="right">57.804 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_GOSTPRO</td>
+<td align="right">57.153 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_MD4</td>
+<td align="right">1379.786 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_MD5</td>
+<td align="right">780.110 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_RIPEMD160</td>
+<td align="right">494.910 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_SHA1</td>
+<td align="right">1104.924 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_SHA512</td>
+<td align="right">695.154 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_SHA224</td>
+<td align="right">481.515 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_SHA256</td>
+<td align="right">481.793 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_SHA384</td>
+<td align="right">695.957 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_SHA3_224</td>
+<td align="right">501.060 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_SHA3_256</td>
+<td align="right">471.950 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_SHA3_384</td>
+<td align="right">361.849 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_SHA3_512</td>
+<td align="right">252.960 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_STREEBOG256</td>
+<td align="right">142.061 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_STREEBOG512</td>
+<td align="right">142.253 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_GOST2012_256</td>
+<td align="right">142.001 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_GOST2012_512</td>
+<td align="right">141.977 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_TIGER</td>
+<td align="right">740.735 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_TIGER1</td>
+<td align="right">740.593 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_TIGER2</td>
+<td align="right">741.207 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_WHIRLPOOL</td>
+<td align="right">292.381 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_SHAKE128</td>
+<td align="right">581.304 MB/s</td>
+</tr>
+<tr>
+<td align="left">GCRYPT_SHAKE256</td>
+<td align="right">472.293 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_ADLER32</td>
+<td align="right">744.585 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_CRC32</td>
+<td align="right">448.916 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_CRC32B</td>
+<td align="right">501.668 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_GOST</td>
+<td align="right">76.759 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_HAVAL128_3</td>
+<td align="right">900.552 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_HAVAL128_4</td>
+<td align="right">606.619 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_HAVAL128_5</td>
+<td align="right">505.628 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_HAVAL160_3</td>
+<td align="right">888.439 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_HAVAL160_4</td>
+<td align="right">607.024 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_HAVAL160_5</td>
+<td align="right">507.189 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_HAVAL192_3</td>
+<td align="right">898.771 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_HAVAL192_4</td>
+<td align="right">607.135 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_HAVAL192_5</td>
+<td align="right">507.097 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_HAVAL224_3</td>
+<td align="right">901.965 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_HAVAL224_4</td>
+<td align="right">606.208 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_HAVAL224_5</td>
+<td align="right">504.195 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_HAVAL256_3</td>
+<td align="right">901.136 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_HAVAL256_4</td>
+<td align="right">607.437 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_HAVAL256_5</td>
+<td align="right">507.259 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_MD2</td>
+<td align="right">12.578 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_MD4</td>
+<td align="right">1213.312 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_MD5</td>
+<td align="right">742.038 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_RIPEMD128</td>
+<td align="right">675.256 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_RIPEMD160</td>
+<td align="right">409.326 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_RIPEMD256</td>
+<td align="right">579.539 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_RIPEMD320</td>
+<td align="right">379.713 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_SHA1</td>
+<td align="right">693.308 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_SHA224</td>
+<td align="right">212.474 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_SHA256</td>
+<td align="right">213.506 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_SHA384</td>
+<td align="right">338.561 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_SHA512</td>
+<td align="right">338.696 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_SNEFRU128</td>
+<td align="right">47.306 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_SNEFRU256</td>
+<td align="right">31.432 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_TIGER</td>
+<td align="right">726.406 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_TIGER128</td>
+<td align="right">728.247 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_TIGER160</td>
+<td align="right">728.513 MB/s</td>
+</tr>
+<tr>
+<td align="left">MHASH_WHIRLPOOL</td>
+<td align="right">179.830 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_SHA1</td>
+<td align="right">207.189 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_AICH</td>
+<td align="right">206.913 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_CRC32</td>
+<td align="right">2171.034 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_CRC32C</td>
+<td align="right">10251.153 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_MD4</td>
+<td align="right">1321.196 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_ED2K</td>
+<td align="right">1321.737 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_EDONR224</td>
+<td align="right">995.827 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_EDONR256</td>
+<td align="right">996.393 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_EDONR384</td>
+<td align="right">2076.196 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_EDONR512</td>
+<td align="right">2077.447 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_GOST94</td>
+<td align="right">76.811 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_GOST94PRO</td>
+<td align="right">76.974 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_HAS160</td>
+<td align="right">995.907 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_MD5</td>
+<td align="right">775.116 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_RIPEMD160</td>
+<td align="right">329.032 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_SHA224</td>
+<td align="right">272.976 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_SHA256</td>
+<td align="right">273.380 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_KECCAK224</td>
+<td align="right">335.654 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_KECCAK256</td>
+<td align="right">317.188 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_KECCAK384</td>
+<td align="right">242.849 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_KECCAK512</td>
+<td align="right">168.696 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_SHA3_224</td>
+<td align="right">335.662 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_SHA3_256</td>
+<td align="right">317.003 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_SHA3_384</td>
+<td align="right">242.940 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_SHA3_512</td>
+<td align="right">168.896 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_SHA384</td>
+<td align="right">471.274 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_SHA512</td>
+<td align="right">471.251 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_SNEFRU128</td>
+<td align="right">55.563 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_SNEFRU256</td>
+<td align="right">36.936 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_GOST2012_256</td>
+<td align="right">141.778 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_GOST2012_512</td>
+<td align="right">141.898 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_STREEBOG256</td>
+<td align="right">141.774 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_STREEBOG512</td>
+<td align="right">141.613 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_TIGER</td>
+<td align="right">770.185 MB/s</td>
+</tr>
+<tr>
+<td align="left">RHASH_TTH</td>
+<td align="right">645.682 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_BLAKE224</td>
+<td align="right">395.869 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_BLAKE256</td>
+<td align="right">394.580 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_BLAKE384</td>
+<td align="right">663.768 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_BLAKE512</td>
+<td align="right">666.236 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_BMW224</td>
+<td align="right">526.252 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_BMW256</td>
+<td align="right">522.171 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_BMW384</td>
+<td align="right">1136.260 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_BMW512</td>
+<td align="right">1138.667 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_CUBEHASH224</td>
+<td align="right">170.440 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_CUBEHASH256</td>
+<td align="right">170.267 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_CUBEHASH384</td>
+<td align="right">170.451 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_CUBEHASH512</td>
+<td align="right">170.312 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_ECHO224</td>
+<td align="right">170.155 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_ECHO256</td>
+<td align="right">170.220 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_ECHO384</td>
+<td align="right">86.824 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_ECHO512</td>
+<td align="right">87.691 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_FUGUE224</td>
+<td align="right">171.141 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_FUGUE256</td>
+<td align="right">170.973 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_FUGUE384</td>
+<td align="right">113.776 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_FUGUE512</td>
+<td align="right">86.328 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_GROESTL224</td>
+<td align="right">166.418 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_GROESTL256</td>
+<td align="right">165.883 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_GROESTL384</td>
+<td align="right">108.884 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_GROESTL512</td>
+<td align="right">108.750 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_HAMSI224</td>
+<td align="right">89.133 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_HAMSI256</td>
+<td align="right">89.579 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_HAMSI384</td>
+<td align="right">29.249 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_HAMSI512</td>
+<td align="right">29.390 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_HAVAL128_3</td>
+<td align="right">877.055 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_HAVAL128_4</td>
+<td align="right">587.741 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_HAVAL128_5</td>
+<td align="right">498.497 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_HAVAL160_3</td>
+<td align="right">887.406 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_HAVAL160_4</td>
+<td align="right">591.072 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_HAVAL160_5</td>
+<td align="right">499.323 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_HAVAL192_3</td>
+<td align="right">893.527 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_HAVAL192_4</td>
+<td align="right">592.814 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_HAVAL192_5</td>
+<td align="right">501.283 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_HAVAL224_3</td>
+<td align="right">893.655 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_HAVAL224_4</td>
+<td align="right">593.197 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_HAVAL224_5</td>
+<td align="right">501.276 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_HAVAL256_3</td>
+<td align="right">893.687 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_HAVAL256_4</td>
+<td align="right">593.268 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_HAVAL256_5</td>
+<td align="right">501.143 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_JH224</td>
+<td align="right">92.835 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_JH256</td>
+<td align="right">93.233 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_JH384</td>
+<td align="right">93.239 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_JH512</td>
+<td align="right">92.855 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_KECCAK224</td>
+<td align="right">341.654 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_KECCAK256</td>
+<td align="right">322.773 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_KECCAK384</td>
+<td align="right">247.248 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_KECCAK512</td>
+<td align="right">173.630 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SHA3_224</td>
+<td align="right">340.566 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SHA3_256</td>
+<td align="right">321.794 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SHA3_384</td>
+<td align="right">246.112 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SHA3_512</td>
+<td align="right">173.703 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_LUFFA224</td>
+<td align="right">222.853 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_LUFFA256</td>
+<td align="right">223.132 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_LUFFA384</td>
+<td align="right">167.544 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_LUFFA512</td>
+<td align="right">124.650 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_MD2</td>
+<td align="right">8.493 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_MD4</td>
+<td align="right">1321.737 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_MD5</td>
+<td align="right">771.772 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_PANAMA</td>
+<td align="right">1858.874 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_RADIOGATUN32</td>
+<td align="right">689.394 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_RADIOGATUN64</td>
+<td align="right">1367.035 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_RIPEMD</td>
+<td align="right">651.954 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_RIPEMD128</td>
+<td align="right">497.574 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_RIPEMD160</td>
+<td align="right">326.583 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SHA0</td>
+<td align="right">761.076 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SHA1</td>
+<td align="right">687.782 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SHA224</td>
+<td align="right">262.055 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SHA256</td>
+<td align="right">261.094 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SHA384</td>
+<td align="right">500.553 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SHA512</td>
+<td align="right">500.616 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SHABAL192</td>
+<td align="right">718.716 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SHABAL224</td>
+<td align="right">720.440 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SHABAL256</td>
+<td align="right">716.055 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SHABAL384</td>
+<td align="right">716.779 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SHABAL512</td>
+<td align="right">720.918 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SHAVITE224</td>
+<td align="right">286.701 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SHAVITE256</td>
+<td align="right">287.189 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SHAVITE384</td>
+<td align="right">178.625 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SHAVITE512</td>
+<td align="right">179.425 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SIMD224</td>
+<td align="right">154.389 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SIMD256</td>
+<td align="right">154.313 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SIMD384</td>
+<td align="right">135.536 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SIMD512</td>
+<td align="right">135.496 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SKEIN224</td>
+<td align="right">731.481 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SKEIN256</td>
+<td align="right">731.791 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SKEIN384</td>
+<td align="right">731.984 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_SKEIN512</td>
+<td align="right">732.011 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_TIGER</td>
+<td align="right">723.458 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_TIGER2</td>
+<td align="right">719.730 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_WHIRLPOOL</td>
+<td align="right">191.595 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_WHIRLPOOL0</td>
+<td align="right">190.070 MB/s</td>
+</tr>
+<tr>
+<td align="left">SPH_WHIRLPOOL1</td>
+<td align="right">191.610 MB/s</td>
+</tr>
+<tr>
+<td align="left">BLAKE2S_224</td>
+<td align="right">784.142 MB/s</td>
+</tr>
+<tr>
+<td align="left">BLAKE2S_256</td>
+<td align="right">783.496 MB/s</td>
+</tr>
+<tr>
+<td align="left">BLAKE2B_384</td>
+<td align="right">1030.577 MB/s</td>
+</tr>
+<tr>
+<td align="left">BLAKE2B_512</td>
+<td align="right">1045.555 MB/s</td>
+</tr>
+<tr>
+<td align="left">BLAKE3</td>
+<td align="right">3161.655 MB/s</td>
+</tr>
+<tr>
+<td align="left">BLAKE3_128</td>
+<td align="right">3205.950 MB/s</td>
+</tr>
+<tr>
+<td align="left">BLAKE3_160</td>
+<td align="right">3221.442 MB/s</td>
+</tr>
+<tr>
+<td align="left">BLAKE3_192</td>
+<td align="right">3257.223 MB/s</td>
+</tr>
+<tr>
+<td align="left">BLAKE3_224</td>
+<td align="right">3230.287 MB/s</td>
+</tr>
+<tr>
+<td align="left">BLAKE3_256</td>
+<td align="right">3249.074 MB/s</td>
+</tr>
+<tr>
+<td align="left">BLAKE3_384</td>
+<td align="right">3234.153 MB/s</td>
+</tr>
+<tr>
+<td align="left">BLAKE3_512</td>
+<td align="right">3243.173 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_SHA1</td>
+<td align="right">642.170 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_SHA224</td>
+<td align="right">268.603 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_SHA256</td>
+<td align="right">268.705 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_SHA384</td>
+<td align="right">417.258 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_SHA512</td>
+<td align="right">419.078 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_SHA512_224</td>
+<td align="right">418.683 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_SHA512_256</td>
+<td align="right">417.519 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_RIPEMD128</td>
+<td align="right">483.505 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_RIPEMD160</td>
+<td align="right">318.973 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_RIPEMD256</td>
+<td align="right">561.877 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_RIPEMD320</td>
+<td align="right">372.492 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_BLAKE2S_224</td>
+<td align="right">208.432 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_BLAKE2S_256</td>
+<td align="right">208.728 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_BLAKE2B_384</td>
+<td align="right">291.281 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_BLAKE2B_512</td>
+<td align="right">292.888 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_KECCAK224</td>
+<td align="right">154.401 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_KECCAK256</td>
+<td align="right">146.087 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_KECCAK384</td>
+<td align="right">115.611 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_KECCAK512</td>
+<td align="right">81.163 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_SHA3_224</td>
+<td align="right">149.955 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_SHA3_256</td>
+<td align="right">146.956 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_SHA3_384</td>
+<td align="right">113.737 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_SHA3_512</td>
+<td align="right">82.342 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_SHAKE128</td>
+<td align="right">175.793 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIMCRYPTO_SHAKE256</td>
+<td align="right">146.929 MB/s</td>
+</tr>
+<tr>
+<td align="left">KANGAROO_TWELVE</td>
+<td align="right">786.040 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIM_MD5</td>
+<td align="right">578.182 MB/s</td>
+</tr>
+<tr>
+<td align="left">NIM_SHA1</td>
+<td align="right">547.798 MB/s</td>
+</tr>
+<tr>
+<td align="left">KECCAK224</td>
+<td align="right">358.977 MB/s</td>
+</tr>
+<tr>
+<td align="left">KECCAK256</td>
+<td align="right">339.643 MB/s</td>
+</tr>
+<tr>
+<td align="left">KECCAK384</td>
+<td align="right">260.442 MB/s</td>
+</tr>
+<tr>
+<td align="left">KECCAK512</td>
+<td align="right">180.880 MB/s</td>
+</tr>
+<tr>
+<td align="left">SHA3_224</td>
+<td align="right">359.340 MB/s</td>
+</tr>
+<tr>
+<td align="left">SHA3_256</td>
+<td align="right">339.156 MB/s</td>
+</tr>
+<tr>
+<td align="left">SHA3_384</td>
+<td align="right">260.399 MB/s</td>
+</tr>
+<tr>
+<td align="left">SHA3_512</td>
+<td align="right">181.007 MB/s</td>
+</tr>
+<tr>
+<td align="left">SHAKE128</td>
+<td align="right">419.043 MB/s</td>
+</tr>
+<tr>
+<td align="left">SHAKE256</td>
+<td align="right">338.786 MB/s</td>
+</tr>
+<tr>
+<td align="left">TINY_SHA3_224</td>
+<td align="right">155.440 MB/s</td>
+</tr>
+<tr>
+<td align="left">TINY_SHA3_256</td>
+<td align="right">147.113 MB/s</td>
+</tr>
+<tr>
+<td align="left">TINY_SHA3_384</td>
+<td align="right">106.315 MB/s</td>
+</tr>
+<tr>
+<td align="left">TINY_SHA3_512</td>
+<td align="right">82.133 MB/s</td>
+</tr>
+<tr>
+<td align="left">TINY_SHAKE128</td>
+<td align="right">179.626 MB/s</td>
+</tr>
+<tr>
+<td align="left">TINY_SHAKE256</td>
+<td align="right">148.236 MB/s</td>
+</tr>
+<tr>
+<td align="left">TINY_SHABAL192</td>
+<td align="right">493.854 MB/s</td>
+</tr>
+<tr>
+<td align="left">TINY_SHABAL224</td>
+<td align="right">495.005 MB/s</td>
+</tr>
+<tr>
+<td align="left">TINY_SHABAL256</td>
+<td align="right">494.428 MB/s</td>
+</tr>
+<tr>
+<td align="left">TINY_SHABAL384</td>
+<td align="right">495.282 MB/s</td>
+</tr>
+<tr>
+<td align="left">TINY_SHABAL512</td>
+<td align="right">495.133 MB/s</td>
+</tr>
+<tr>
+<td align="left">XXHASH32</td>
+<td align="right">7688.759 MB/s</td>
+</tr>
+<tr>
+<td align="left">XXHASH64</td>
+<td align="right">13670.540 MB/s</td>
+</tr>
+<tr>
+<td align="left">XXHASH3_64</td>
+<td align="right">20712.510 MB/s</td>
+</tr>
+<tr>
+<td align="left">XXHASH3_128</td>
+<td align="right">21376.657 MB/s</td>
+</tr>
+</tbody></table>
+</details><h2 id="readme-license">License</h2>
+<h3 id="readme-library-and-source-codes">Library and Source Codes</h3>
 <table>
 <thead>
 <tr>
@@ -511,10 +1820,9 @@ gcc version 10.1.0 (Rev2, Built by MSYS2 project)
 <th>License</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>RHash</td>
-<td>  <a href="https://github.com/rhash/RHash/blob/master/COPYING">BSD Zero Clause License</a></td>
+<td><a href="https://github.com/rhash/RHash/blob/master/COPYING">BSD Zero Clause License</a></td>
 </tr>
 <tr>
 <td>MHash</td>
@@ -522,11 +1830,11 @@ gcc version 10.1.0 (Rev2, Built by MSYS2 project)
 </tr>
 <tr>
 <td>Sphlib</td>
-<td>  <a href="https://github.com/aidansteele/sphlib/blob/master/LICENSE.txt">MIT-like, BSD-like</a></td>
+<td><a href="https://github.com/aidansteele/sphlib/blob/master/LICENSE.txt">MIT-like, BSD-like</a></td>
 </tr>
 <tr>
 <td>XKCP</td>
-<td>  <a href="https://github.com/XKCP/XKCP#under-which-license-is-the-xkcp-distributed">Team Keccak XKCP License</a></td>
+<td><a href="https://github.com/XKCP/XKCP#under-which-license-is-the-xkcp-distributed">Team Keccak XKCP License</a></td>
 </tr>
 <tr>
 <td>BLAKE2</td>
@@ -534,98 +1842,38 @@ gcc version 10.1.0 (Rev2, Built by MSYS2 project)
 </tr>
 <tr>
 <td>BLAKE3</td>
-<td>  <a href="https://github.com/BLAKE3-team/BLAKE3/blob/master/LICENSE">CC0 1.0</a></td>
+<td><a href="https://github.com/BLAKE3-team/BLAKE3/blob/master/LICENSE">CC0 1.0</a></td>
 </tr>
 <tr>
 <td>tiny_sha3</td>
-<td>  <a href="https://github.com/mjosaarinen/tiny_sha3/blob/master/LICENSE">MIT License</a></td>
+<td><a href="https://github.com/mjosaarinen/tiny_sha3/blob/master/LICENSE">MIT License</a></td>
 </tr>
 <tr>
 <td>xxHash</td>
-<td>  <a href="https://github.com/Cyan4973/xxHash/blob/dev/LICENSE">BSD 2-Clause</a></td>
+<td><a href="https://github.com/Cyan4973/xxHash/blob/dev/LICENSE">BSD 2-Clause</a></td>
 </tr>
 <tr>
 <td>libgcrypt</td>
 <td>LGPLv2.1+</td>
-</tr></tbody></table>
-<h3>Hashlib</h3>
+</tr>
+</tbody></table>
+<h3 id="readme-hashlib-1">Hashlib</h3>
 <p>Read license.txt for more details.
 Copyright (c) 2020 Kai-Hung Chen, Ward. All rights reserved.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/khchen/hashlib">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

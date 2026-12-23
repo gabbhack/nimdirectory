@@ -1,216 +1,682 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>nap · Nim Package Directory</title>
+  <meta name="description" content="Argument parser">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/nap.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="nap · Nim Package Directory">
+  <meta property="og:description" content="Argument parser">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/nap.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nap.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="nap · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="nap · Nim Package Directory">
+  <meta name="twitter:description" content="Argument parser">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nap.jpg">
+  <meta name="twitter:image:alt" content="nap · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">nap</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">arguments</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">parser</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">opts</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Argument parser</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install nap" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nap"
+           data-pagefind-sort="catalog:1475" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">nap</h1>
+      <span class="version">6.0.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Argument parser</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=arguments">arguments</a>
+      
+        <a class="tag" href="/?tag=parser">parser</a>
+      
+        <a class="tag" href="/?tag=opts">opts</a>
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h2>Example Usage</h2>
-<p>Register arguments:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">add_arg</span>(<span class="ide">name</span><span class="op">=</span><span class="str">&quot;foo&quot;</span>, <span class="ide">kind</span><span class="op">=</span><span class="str">&quot;flag&quot;</span>, <span class="ide">help</span><span class="op">=</span><span class="str">&quot;Foo it&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">add_arg</span>(<span class="ide">name</span><span class="op">=</span><span class="str">&quot;path&quot;</span>, <span class="ide">kind</span><span class="op">=</span><span class="str">&quot;argument&quot;</span>, <span class="ide">required</span><span class="op">=</span><span class="ide">true</span>, <span class="ide">help</span><span class="op">=</span><span class="str">&quot;Pathfinder Dir&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Adding a `-b` alt to the `--bar` value flag</span></div></div><div class="line"><div class="line-content"><span class="com"># This will work with `--bar=x` and `-b=x`</span></div></div><div class="line"><div class="line-content"><span class="ide">add_arg</span>(<span class="ide">name</span><span class="op">=</span><span class="str">&quot;bar&quot;</span>, <span class="ide">kind</span><span class="op">=</span><span class="str">&quot;value&quot;</span>, <span class="ide">required</span><span class="op">=</span><span class="ide">false</span>, <span class="ide">help</span><span class="op">=</span><span class="str">&quot;Heaps Alloy&quot;</span>, <span class="ide">alt</span><span class="op">=</span><span class="str">&quot;b&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">c</span> <span class="op">=</span> <span class="ide">add_arg</span>(<span class="ide">name</span><span class="op">=</span><span class="str">&quot;catnip&quot;</span> <span class="ide">kind</span><span class="op">=</span><span class="str">&quot;value&quot;</span> <span class="ide">value</span><span class="op">=</span><span class="str">&quot;cosmic&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Make a value flag that accepts multiple values</span></div></div><div class="line"><div class="line-content"><span class="com"># For instance myprogram --name=Joe --name=Bill</span></div></div><div class="line"><div class="line-content"><span class="com"># Default values can be sent as a list</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">name</span> <span class="op">=</span> <span class="ide">add_arg</span>(<span class="ide">name</span><span class="op">=</span><span class="str">&quot;name&quot;</span>, <span class="ide">kind</span><span class="op">=</span><span class="str">&quot;value&quot;</span>, <span class="ide">multiple</span><span class="op">=</span><span class="ide">true</span>, <span class="ide">values</span><span class="op">=</span>[<span class="str">&quot;jaja&quot;</span>, <span class="str">&quot;jojo&quot;</span>], <span class="ide">alt</span><span class="op">=</span><span class="str">&quot;n&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Examples are shown at the top of --help. </span></div></div><div class="line"><div class="line-content"><span class="com"># Content is a string that can have multiple lines</span></div></div><div class="line"><div class="line-content"><span class="com"># If a line starts with # it is treated as a comment</span></div></div><div class="line"><div class="line-content"><span class="ide">add_example</span>(<span class="ide">title</span><span class="op">=</span><span class="str">&quot;Cook the food&quot;</span>, <span class="ide">content</span><span class="op">=</span><span class="str">&quot;cook -mbv pizza</span>\n<span class="str">#This makes the pizza</span>\n<span class="str">#Very cool&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Information at the top</span></div></div><div class="line"><div class="line-content"><span class="ide">add_header</span>(<span class="str">&quot;MyProgram&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">add_header</span>(<span class="str">&quot;Version 1.2.3&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Notes at the bottom</span></div></div><div class="line"><div class="line-content"><span class="ide">add_note</span>(<span class="str">&quot;Licensed under the FreeBeer public license&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">add_note</span>(<span class="str">&quot;Made with industrial boots&quot;</span>)</div></div>  </code></pre>
-<p>When ready start the argument parser.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">parse_args</span>()</div></div>  </code></pre>
-<p>Now it&apos;s ready to use:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">foo</span> <span class="op">=</span> <span class="ide">get_arg</span>(<span class="str">&quot;foo&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">foo</span><span class="op">.</span><span class="ide">used</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">bar</span> <span class="op">=</span> <span class="ide">get_arg</span>(<span class="str">&quot;bar&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">if</span> <span class="ide">bar</span><span class="op">.</span><span class="ide">used</span>:</div></div><div class="line"><div class="line-content">   <span class="ide">echo</span> <span class="ide">bar</span><span class="op">.</span><span class="ide">value</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Parsing</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Parse the arg into the proper type</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">some_int_value</span><span class="op">.</span><span class="ide">get_int</span>()</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">some_float_value</span><span class="op">.</span><span class="ide">get_float</span>()</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">some_bool_value</span><span class="op">.</span><span class="ide">get_bool</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Rest of the arguments</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">tail</span> <span class="op">=</span> <span class="ide">get_argtail</span>()</div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">argument</span> <span class="kwd">in</span> <span class="ide">tail</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="ide">argument</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># This will either print &quot;cosmic&quot; </span></div></div><div class="line"><div class="line-content"><span class="com"># or a user submitted value</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">c</span><span class="op">.</span><span class="ide">value</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Iterate through the multiple --name values</span></div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">n</span> <span class="kwd">in</span> <span class="ide">name</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">n</span></div></div>  </code></pre>
-<h2>Properties</h2>
-<p><code>name (string):</code> The name of the argument. If the name is &quot;bar&quot; then it will be used as &quot;--bar&quot;, if the name is &quot;b&quot; then it will be used as &quot;-b&quot;. This means there&apos;s no need to specify if it&apos;s a short or long flag, as this is deduced automatically. In the case of arguments the name will be used in order. For instance if you register two arguments: &quot;path&quot; and &quot;file&quot;, the first two arguments provided will fill those.</p>
-<p><code>kind (string):</code> Available kinds are &quot;flag&quot;, &quot;value&quot;, and &quot;argument&quot;. Flags are &quot;-a&quot; and &quot;--abc&quot;. Values are &quot;-a=x&quot; and &quot;--abc=x&quot;. Arguments are any unflagged input &quot;myprogram /some/path&quot;</p>
-<p><code>required (bool):</code> Whether the value is required. This only affects &quot;value&quot; and &quot;argument&quot; since there&apos;s no point in making a flag that doesn&apos;t take value required.</p>
-<p><code>help (string):</code> The message shown for the argument when using --help</p>
-<p><code>value (string):</code> A default value that is set initially on the object. Defaults to an empty string.</p>
-<p><code>alt (string):</code> This is used to make alts in flag and values. For instance -a and --acorn.</p>
-<p><code>multiple (bool):</code> Whether a value flag should add provided values to the values list instead of the value property.</p>
-<p><code>values (seq[string]):</code> When multiple is true add values to this list. When adding an arg it is received as an openarray[string] so it&apos;s easy to send values like [&quot;aa&quot;, &quot;bb&quot;].</p>
-<h3>Automatic Properties</h3>
-<p>These are properties that are handled internally, but will still be available to the user.</p>
-<p><code>used (bool):</code> If the argument was used at all. For instance if &quot;-b&quot; was provided, used will be true.</p>
-<p><code>value (string):</code> The value it has when parsed. For instance in &quot;--foo=200&quot; foo.value = &quot;200&quot;. The value will always be a string.</p>
-<p><code>ikind (string):</code> This is used internally to differentiate between different kinds of flag and value kinds.</p>
-<p><code>aikind (string):</code> This is used internally to differentiate between different kinds of flag and value kinds in alts.</p>
-<p><code>count (int):</code> How many times a flag was repeated. For instance, count of &apos;c&apos; in <code>-ccc</code> would be 3.</p>
-<h2>Methods</h2>
-<p><code>add_arg:</code> Register an argument to be considered.</p>
-<p><code>parse_args:</code> Do the processing. Optional parameters list can be sent, else it uses the default one.</p>
-<p><code>get_arg:</code> Get an argument object.</p>
-<p><code>get_args:</code> Get all argument objects.</p>
-<p><code>get_argtail:</code> Get the rest of the arguments.</p>
-<p><code>add_header:</code> Include a line that will appear at the top.</p>
-<p><code>add_note:</code> Include a line that will appear in the notes at the bottom.</p>
-<p><code>add_example:</code> Add an example to show in the help. Receives title and content. Content can have multiple lines.
-If a line starts with # it is treated as a comment.</p>
-<p><code>print_help:</code> Prints the help.</p>
-<p><code>print_version:</code> Prints the version.</p>
-<h1>Parsing</h1>
-<p>These will try to parse a provided value to a specific type.</p>
-<p>If no value was manually provided it uses the &quot;value&quot; property that was used when creating the argument.</p>
-<p>  <code>obj.get_int(): int</code></p>
-<p>  <code>obj.get_float(): float</code></p>
-<p>  <code>obj.get_bool(): bool</code></p>
-<h2>Help</h2>
-<p>Using --help will show a summary of all available arguments, headers, examples, and notes.</p>
-<h2>Version</h2>
-<p>Using --version will show all the headers.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
-
-                
-                    <p> <a href="https://github.com/madprops/nap">Project website</a> </p>
-                
-
-                
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use nap">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
             </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install nap">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/madprops/nap">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
         </div>
-    </div>
-</div>
-</div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>madprops</dd>
+          <dt>Owner</dt> <dd>madprops</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-12-07</dd>
+          <dt>Stars</dt> <dd>4</dd>
+          
+          <dt>Forks</dt> <dd>0</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/Merkoba/NAP/releases/tag/v5.2.0">v5.2.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/madprops/nap/blob/HEAD/nap.nimble">nap.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (2)</summary>
+          <ul><li><a href="/pkg/lq.html">lq</a></li><li><a href="/pkg/goldie.html">goldie</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>32</span></a>
+        
+        <a href="https://github.com/madprops/nap/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/madprops/nap/stargazers">4</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/madprops/nap/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/madprops/nap/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/madprops/nap/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2019-11-15. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+  <p>No historical observations available yet.</p>
+</section>
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v5.2.0">v5.2.0</a><time datetime="2024-05-10">2024-05-10</time></td>
+          <td>2024-05-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v5.1.0">v5.1.0</a><time datetime="2024-05-10">2024-05-10</time></td>
+          <td>2024-05-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v5.0.0">v5.0.0</a><time datetime="2024-05-07">2024-05-07</time></td>
+          <td>2024-05-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v4.9.0">v4.9.0</a><time datetime="2024-05-07">2024-05-07</time></td>
+          <td>2024-05-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v4.8.0">v4.8.0</a><time datetime="2024-05-06">2024-05-06</time></td>
+          <td>2024-05-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v4.7.0">v4.7.0</a><time datetime="2024-05-06">2024-05-06</time></td>
+          <td>2024-05-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v4.6.0">v4.6.0</a><time datetime="2024-05-06">2024-05-06</time></td>
+          <td>2024-05-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v4.4.0">v4.4.0</a><time datetime="2024-05-06">2024-05-06</time></td>
+          <td>2024-05-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v4.2.0">v4.2.0</a><time datetime="2024-05-06">2024-05-06</time></td>
+          <td>2024-05-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v4.0.0">v4.0.0</a><time datetime="2024-05-06">2024-05-06</time></td>
+          <td>2024-05-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v3.0.0">v3.0.0</a><time datetime="2021-08-11">2021-08-11</time></td>
+          <td>2021-08-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v2.0.0">v2.0.0</a><time datetime="2021-08-10">2021-08-10</time></td>
+          <td>2021-08-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.5.1">1.5.1</a><time datetime="2019-12-13">2019-12-13</time></td>
+          <td>2019-12-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.4.2">1.4.2</a><time datetime="2019-12-03">2019-12-03</time></td>
+          <td>2019-12-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.4.1">1.4.1</a><time datetime="2019-12-03">2019-12-03</time></td>
+          <td>2019-12-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.4.0">1.4.0</a><time datetime="2019-12-03">2019-12-03</time></td>
+          <td>2019-12-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.3.1">1.3.1</a><time datetime="2019-11-30">2019-11-30</time></td>
+          <td>2019-11-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.3.0">1.3.0</a><time datetime="2019-11-29">2019-11-29</time></td>
+          <td>2019-11-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.2.3">1.2.3</a><time datetime="2019-11-27">2019-11-27</time></td>
+          <td>2019-11-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.2.2">1.2.2</a><time datetime="2019-11-27">2019-11-27</time></td>
+          <td>2019-11-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v1.2.1">v1.2.1</a><time datetime="2019-11-27">2019-11-27</time></td>
+          <td>2019-11-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.2.0">1.2.0</a><time datetime="2019-11-27">2019-11-27</time></td>
+          <td>2019-11-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.1.0">1.1.0</a><time datetime="2019-11-26">2019-11-26</time></td>
+          <td>2019-11-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.0.1">1.0.1</a><time datetime="2019-11-22">2019-11-22</time></td>
+          <td>2019-11-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.0.0">1.0.0</a><time datetime="2019-11-22">2019-11-22</time></td>
+          <td>2019-11-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/0.9.1">0.9.1</a><time datetime="2019-11-21">2019-11-21</time></td>
+          <td>2019-11-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/0.9.0">0.9.0</a><time datetime="2019-11-21">2019-11-21</time></td>
+          <td>2019-11-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/0.8.0">0.8.0</a><time datetime="2019-11-21">2019-11-21</time></td>
+          <td>2019-11-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/0.7.1">0.7.1</a><time datetime="2019-11-16">2019-11-16</time></td>
+          <td>2019-11-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/0.7.0">0.7.0</a><time datetime="2019-11-16">2019-11-16</time></td>
+          <td>2019-11-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/0.6.0">0.6.0</a><time datetime="2019-11-15">2019-11-15</time></td>
+          <td>2019-11-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Merkoba/NAP/releases/tag/0.5.1">0.5.1</a><time datetime="2019-11-15">2019-11-15</time></td>
+          <td>2019-11-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/madprops/nap/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-nap">nap</h1>
+<p>A small, friendly command-line argument parser for <a href="https://nim-lang.org/">Nim</a>.</p>
+<p>Register your flags, values and positional arguments, call <code>parse_args()</code>, and
+nap handles the rest: prefix matching, short/long aliases, repeated flags,
+multi-value options, typo suggestions and a colorful <code>--help</code>.</p>
+<pre><code>$ cook --verb -n=Joe --name=Bill pizza oven
+$ cook --outpt=menu.txt pizza
+'--outpt' is not a valid value flag. Maybe you meant --output value flag ?</code></pre>
+<h2 id="readme-features">Features</h2>
+<ul>
+<li><strong>Flags</strong> (<code>-v</code>, <code>--verbose</code>), <strong>values</strong> (<code>-o=file</code>, <code>--output=file</code>) and <strong>positional arguments</strong></li>
+<li>Short ↔ long <strong>aliases</strong> (<code>-v</code> / <code>--verbose</code>)</li>
+<li><strong>Unambiguous prefixes</strong> of long names work (<code>--verb</code> → <code>--verbose</code>)</li>
+<li><strong>Combined short flags</strong> and repeat counts (<code>-vvv</code> → <code>count == 3</code>)</li>
+<li><strong>Multi-value</strong> options with defaults (<code>--name=a --name=b</code>)</li>
+<li><code>--</code> ends option parsing, a lone <code>-</code> is treated as a positional (stdin convention)</li>
+<li>Generated <code>--help</code> with headers, examples and notes; <code>--version</code> prints the headers</li>
+<li>Errors go to <strong>stderr</strong> with <strong>exit code 1</strong></li>
+</ul>
+<h2 id="readme-installation">Installation</h2>
+<pre><code>nimble install nap</code></pre>
+<p>Requires Nim <strong>2.0</strong> or newer. nap has no other dependencies: it uses only the
+standard library, with no regex engine or C libraries.</p>
+<h2 id="readme-quick-start">Quick start</h2>
+<pre><code><span class="hljs-keyword">import</span> nap
+
+add_header(<span class="hljs-string">"Cook"</span>)
+add_header(<span class="hljs-string">"Version 1.0.0"</span>)
+
+<span class="hljs-keyword">let</span> verbose = add_arg(name=<span class="hljs-string">"verbose"</span>, kind=<span class="hljs-string">"flag"</span>, alt=<span class="hljs-string">"v"</span>, help=<span class="hljs-string">"Talk more"</span>)
+<span class="hljs-keyword">let</span> output  = add_arg(name=<span class="hljs-string">"o"</span>, kind=<span class="hljs-string">"value"</span>, alt=<span class="hljs-string">"output"</span>, help=<span class="hljs-string">"Where to write"</span>)
+<span class="hljs-keyword">let</span> names   = add_arg(name=<span class="hljs-string">"name"</span>, kind=<span class="hljs-string">"value"</span>, alt=<span class="hljs-string">"n"</span>, multiple=<span class="hljs-literal">true</span>,
+                      values=[<span class="hljs-string">"guest"</span>], help=<span class="hljs-string">"Who is eating"</span>)
+<span class="hljs-keyword">let</span> dish    = add_arg(name=<span class="hljs-string">"dish"</span>, kind=<span class="hljs-string">"argument"</span>, required=<span class="hljs-literal">true</span>, help=<span class="hljs-string">"What to cook"</span>)
+<span class="hljs-keyword">let</span> place   = add_arg(name=<span class="hljs-string">"place"</span>, kind=<span class="hljs-string">"argument"</span>, value=<span class="hljs-string">"kitchen"</span>)
+
+add_example(title=<span class="hljs-string">"Make a pizza"</span>, content=<span class="hljs-string">"cook -v pizza oven\n#Cooks a pizza in the oven"</span>)
+add_note(<span class="hljs-string">"Licensed under the FreeBeer public license"</span>)
+
+parse_args()
+
+<span class="hljs-keyword">if</span> verbose.used:
+  echo <span class="hljs-string">"verbosity: "</span>, verbose.count
+
+echo <span class="hljs-string">"cooking "</span>, dish.value, <span class="hljs-string">" in the "</span>, place.value
+<span class="hljs-keyword">for</span> n <span class="hljs-keyword">in</span> names.values:
+  echo <span class="hljs-string">"serving "</span>, n
+
+<span class="hljs-keyword">if</span> output.used:
+  echo <span class="hljs-string">"writing to "</span>, output.value
+
+<span class="hljs-comment"># Positionals beyond the registered arguments</span>
+echo get_argtail()</code></pre>
+<pre><code>$ cook -vv --output=menu.txt -n=Joe -n=Bill pizza oven extra stuff
+verbosity: 2
+cooking pizza in the oven
+serving Joe
+serving Bill
+writing to menu.txt
+@["extra", "stuff"]</code></pre>
+<h2 id="readme-argument-kinds">Argument kinds</h2>
+<table>
+<thead>
+<tr>
+<th>Kind</th>
+<th>Syntax on the command line</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>"flag"</code></td>
+<td><code>-v</code>, <code>--verbose</code>, <code>-vvv</code></td>
+<td>No value. Can repeat; see <code>count</code>.</td>
+</tr>
+<tr>
+<td><code>"value"</code></td>
+<td><code>-o=x</code>, <code>--output=x</code>, <code>--output:x</code></td>
+<td>Must be given a value with <code>=</code> or <code>:</code>.</td>
+</tr>
+<tr>
+<td><code>"argument"</code></td>
+<td><code>pizza</code></td>
+<td>Filled in registration order.</td>
+</tr>
+</tbody></table>
+<p>A name of one character is a short option (<code>-x</code>); longer names are long
+options (<code>--xray</code>). An <code>alt</code> gives the other form: a long name takes a
+one-character alt and vice versa.</p>
+<h2 id="readme-add_arg-parameters"><code>add_arg</code> parameters</h2>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>name</code></td>
+<td><code>string</code></td>
+<td>Name without dashes. Its length decides short vs long.</td>
+</tr>
+<tr>
+<td><code>kind</code></td>
+<td><code>string</code></td>
+<td><code>"flag"</code>, <code>"value"</code> or <code>"argument"</code>.</td>
+</tr>
+<tr>
+<td><code>required</code></td>
+<td><code>bool</code></td>
+<td>For values and arguments: fail if missing.</td>
+</tr>
+<tr>
+<td><code>help</code></td>
+<td><code>string</code></td>
+<td>Text shown in <code>--help</code>.</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td><code>string</code></td>
+<td>Default value.</td>
+</tr>
+<tr>
+<td><code>alt</code></td>
+<td><code>string</code></td>
+<td>Alternate short/long name for flags and values.</td>
+</tr>
+<tr>
+<td><code>multiple</code></td>
+<td><code>bool</code></td>
+<td>Values only: collect every occurrence into <code>values</code>.</td>
+</tr>
+<tr>
+<td><code>values</code></td>
+<td><code>openArray[string]</code></td>
+<td>Defaults for a <code>multiple</code> value. Replaced (not appended to) once the user passes any.</td>
+</tr>
+</tbody></table>
+<p><code>add_arg</code> returns the <code>NapArg</code> object (and is <code>{.discardable.}</code>), so you can
+keep a handle or look it up later with <code>get_arg</code>.</p>
+<h3 id="readme-fields-filled-in-by-parsing">Fields filled in by parsing</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>used</code></td>
+<td><code>true</code> if the option/argument appeared on the command line.</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td>The parsed value (always a string), or the default.</td>
+</tr>
+<tr>
+<td><code>values</code></td>
+<td>All values of a <code>multiple</code> option.</td>
+</tr>
+<tr>
+<td><code>count</code></td>
+<td>How many times it appeared (<code>-vvv</code> → 3).</td>
+</tr>
+</tbody></table>
+<h3 id="readme-typed-getters">Typed getters</h3>
+<pre><code><span class="hljs-keyword">let</span> n = get_arg(<span class="hljs-string">"jobs"</span>).get_int()     <span class="hljs-comment"># raises ValueError on bad input</span>
+<span class="hljs-keyword">let</span> r = get_arg(<span class="hljs-string">"ratio"</span>).get_float()
+<span class="hljs-keyword">let</span> b = get_arg(<span class="hljs-string">"color"</span>).get_bool()   <span class="hljs-comment"># accepts true/false, yes/no, on/off, 1/0</span></code></pre>
+<h2 id="readme-api">API</h2>
+<table>
+<thead>
+<tr>
+<th>Proc</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>add_arg(...)</code></td>
+<td>Register a flag, value or argument.</td>
+</tr>
+<tr>
+<td><code>parse_args(params)</code></td>
+<td>Parse <code>params</code> (defaults to <code>commandLineParams()</code>).</td>
+</tr>
+<tr>
+<td><code>get_arg(name)</code></td>
+<td>Get an argument by name or alt.</td>
+</tr>
+<tr>
+<td><code>get_args()</code></td>
+<td>All registered arguments.</td>
+</tr>
+<tr>
+<td><code>get_argtail()</code></td>
+<td>Positional arguments left over after filling the registered ones.</td>
+</tr>
+<tr>
+<td><code>add_header(text)</code></td>
+<td>Line shown at the top of <code>--help</code> and by <code>--version</code>.</td>
+</tr>
+<tr>
+<td><code>add_note(text)</code></td>
+<td>Line shown at the bottom of <code>--help</code>.</td>
+</tr>
+<tr>
+<td><code>add_example(title, content)</code></td>
+<td>Example for <code>--help</code>. Lines starting with <code>#</code> render as comments.</td>
+</tr>
+<tr>
+<td><code>print_help()</code></td>
+<td>Print the help screen.</td>
+</tr>
+<tr>
+<td><code>print_header()</code></td>
+<td>Print the headers.</td>
+</tr>
+</tbody></table>
+<h2 id="readme-parsing-rules">Parsing rules</h2>
+<ul>
+<li><code>--help</code> and <code>--version</code> are handled before anything else and exit with code 0.</li>
+<li>A long option may be shortened to any <strong>unambiguous prefix</strong>. If a prefix
+matches several options it is rejected (a required option wins over an
+optional one).</li>
+<li>Everything after <code>--</code> is positional, including things like <code>--help</code>.</li>
+<li>Positionals fill <code>argument</code>s in the order they were registered; any extras
+are available through <code>get_argtail()</code>.</li>
+<li>On error (unknown option, missing value, missing required argument, flag given
+a value, a single-valued option repeated) nap prints a message to stderr and
+exits with code <strong>1</strong>. Unknown options get a "Maybe you meant…" suggestion.</li>
+</ul>
+<h2 id="readme-upgrading-to-600">Upgrading to 6.0.0</h2>
+<p>6.0.0 fixes several long-standing parsing bugs, some of which change behavior:</p>
+<ul>
+<li><strong>Exit codes:</strong> parse errors now exit with <strong>1</strong> (was 0) and print to stderr.</li>
+<li><strong>Positionals:</strong> they now fill registered arguments one by one, as documented,
+instead of being joined into a single string. Extras go to <code>get_argtail()</code> as
+separate items, and the tail no longer repeats the first argument.</li>
+<li><strong>Missing <code>=value</code> with a default:</strong> values have always been given as
+<code>--name=value</code> (or <code>--name:value</code>). Writing <code>--name</code> alone, or
+<code>--name value</code>, was already an error, except when the option had a default:
+then the default was silently kept and <code>value</code> became a positional. That
+case is now an error too.</li>
+<li><strong>Short-only options:</strong> <code>-x</code> options registered without an <code>alt</code> now work
+(before, they made the program exit silently).</li>
+<li><strong>Short value with long alt:</strong> <code>add_arg(name="o", kind="value", alt="output")</code>
+is now accepted.</li>
+<li><strong>Lone <code>-</code>:</strong> a lone <code>-</code> is a positional and no longer stops option parsing.</li>
+<li><strong><code>--help</code> after <code>--</code>:</strong> it is treated as a positional.</li>
+<li><strong><code>print_help()</code>:</strong> it no longer exits when no arguments are registered.</li>
+<li><strong>Requirements:</strong> Nim ≥ 2.0. The dependency on <code>std/nre</code> (and the PCRE1
+C library) is gone, so nap now uses only the standard library.</li>
+</ul>
+<h2 id="readme-development">Development</h2>
+<pre><code>nimble <span class="hljs-built_in">test</span>          <span class="hljs-comment"># unit + end-to-end tests</span>
+./test.sh <span class="hljs-attr">--help</span>     <span class="hljs-comment"># run the integration demo program</span></code></pre>
+<h2 id="readme-license">License</h2>
+<p>MIT, see <a href="https://github.com/madprops/nap/blob/HEAD/LICENSE">LICENSE</a>.</p>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

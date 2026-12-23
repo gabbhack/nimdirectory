@@ -1,111 +1,342 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>broly · Nim Package Directory</title>
+  <meta name="description" content="High Performance Stub Server">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/broly.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="broly · Nim Package Directory">
+  <meta property="og:description" content="High Performance Stub Server">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/broly.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/broly.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="broly · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="broly · Nim Package Directory">
+  <meta name="twitter:description" content="High Performance Stub Server">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/broly.jpg">
+  <meta name="twitter:image:alt" content="broly · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">broly</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">mock</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">stub</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">test</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">server</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">High Performance Stub Server</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install broly" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:broly"
+           data-pagefind-sort="catalog:295" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">broly</h1>
+      <span class="version">1.0.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>High Performance Stub Server</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=mock">mock</a>
+      
+        <a class="tag" href="/?tag=stub">stub</a>
+      
+        <a class="tag" href="/?tag=test">test</a>
+      
+        <a class="tag" href="/?tag=server">server</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Broly</h1>
-<p><a href="https://github.com/solaoi/broly/blob/main/LICENSE">  <img src="https://img.shields.io/github/license/solaoi/broly" style="max-width: 100%;" alt="license" /></a>
-<a href="https://github.com/solaoi/broly/releases">  <img src="https://img.shields.io/github/v/release/solaoi/broly" style="max-width: 100%;" alt="GitHub release (latest by date)" /></a>
-<a href="https://github.com/sponsors/solaoi">  <img src="https://img.shields.io/github/sponsors/solaoi?color=db61a2" style="max-width: 100%;" alt="GitHub Sponsors" /></a></p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use broly">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install broly">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/solaoi/broly">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>solaoi</dd>
+          <dt>Owner</dt> <dd>solaoi</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2023-07-17</dd>
+          <dt>Stars</dt> <dd>14</dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">114</a></dd>
+          <dt>Forks</dt> <dd>0</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/solaoi/broly/releases/tag/v1.0.0">v1.0.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/solaoi/broly/blob/HEAD/broly.nimble">broly.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.6.10</a></li>
+            
+              <li><a href="/pkg/httpbeast.html">httpbeast &gt;= 0.4.1</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>15</span></a>
+        
+        <a href="https://github.com/solaoi/broly/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/solaoi/broly/stargazers">14</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/solaoi/broly/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/solaoi/broly/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/solaoi/broly/pulls">1</a></dd></div>
+  </dl>
+  <p>Repository created 2022-07-16. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+    <p><a href="#releases">114 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 8</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 30 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 8. Values below.">
+        
+          <rect x="1" y="37" width="8" height="63"><title>2022: 5</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2023: 8</title></rect>
+        
+          <rect x="21" y="87" width="8" height="13"><title>2024: 1</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2022</span><span>2024</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2022</dt><dd>5</dd><dt>2023</dt><dd>8</dd><dt>2024</dt><dd>1</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <div class="download-summary">
+        <div>
+          <h2>Release file downloads</h2>
+          <strong>114</strong>
+          <span>All versions · all time</span>
+        </div>
+        
+          <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="28.07017543859649 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="15.789473684210526 100" stroke-dashoffset="-28.07017543859649" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="56.14035087719298 100" stroke-dashoffset="-43.85964912280702" transform="rotate(-90 51 51)"/>
+            
+          </svg>
+          <dl class="split-key">
+            <div><dt>v1.0.0</dt><dd>28.1%</dd></div><div><dt>v0.2.1</dt><dd>15.8%</dd></div><div><dt>Other versions</dt><dd>56.1%</dd></div>
+          </dl>
+        
+      </div>
+      <p>GitHub release files only. Excludes automatic source archives and doesn’t measure installs.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th><th>Share</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/solaoi/broly/releases/tag/v1.0.0">v1.0.0</a><time datetime="2023-03-08">2023-03-08</time></td>
+          <td>2023-03-08</td>
+          <td>32</td>
+          <td>28.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/solaoi/broly/releases/tag/v0.2.3">v0.2.3</a><time datetime="2022-12-13">2022-12-13</time></td>
+          <td>2022-12-13</td>
+          <td>14</td>
+          <td>12.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/solaoi/broly/releases/tag/v0.2.2">v0.2.2</a><time datetime="2022-12-13">2022-12-13</time></td>
+          <td>2022-12-13</td>
+          <td>11</td>
+          <td>9.6%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/solaoi/broly/releases/tag/v0.2.1">v0.2.1</a><time datetime="2022-07-21">2022-07-21</time></td>
+          <td>2022-07-21</td>
+          <td>18</td>
+          <td>15.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/solaoi/broly/releases/tag/v0.2.0">v0.2.0</a><time datetime="2022-07-21">2022-07-21</time></td>
+          <td>2022-07-21</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/solaoi/broly/releases/tag/v0.1.9">v0.1.9</a><time datetime="2022-07-21">2022-07-21</time></td>
+          <td>2022-07-21</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/solaoi/broly/releases/tag/v0.1.8">v0.1.8</a><time datetime="2022-07-21">2022-07-21</time></td>
+          <td>2022-07-21</td>
+          <td>12</td>
+          <td>10.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/solaoi/broly/releases/tag/v0.1.7">v0.1.7</a><time datetime="2022-07-21">2022-07-21</time></td>
+          <td>2022-07-21</td>
+          <td>13</td>
+          <td>11.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/solaoi/broly/releases/tag/v0.1.6">v0.1.6</a><time datetime="2022-07-21">2022-07-21</time></td>
+          <td>2022-07-21</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/solaoi/broly/releases/tag/v0.1.5">v0.1.5</a><time datetime="2022-07-21">2022-07-21</time></td>
+          <td>2022-07-21</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/solaoi/broly/releases/tag/v0.1.4">v0.1.4</a><time datetime="2022-07-21">2022-07-21</time></td>
+          <td>2022-07-21</td>
+          <td>14</td>
+          <td>12.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/solaoi/broly/releases/tag/v0.1.3">v0.1.3</a><time datetime="2022-07-20">2022-07-20</time></td>
+          <td>2022-07-20</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/solaoi/broly/releases/tag/v0.1.2">v0.1.2</a><time datetime="2022-07-20">2022-07-20</time></td>
+          <td>2022-07-20</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/solaoi/broly/releases/tag/v0.1.1">v0.1.1</a><time datetime="2022-07-20">2022-07-20</time></td>
+          <td>2022-07-20</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/solaoi/broly/releases/tag/v0.1.0">v0.1.0</a><time datetime="2022-07-20">2022-07-20</time></td>
+          <td>2022-07-20</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/solaoi/broly/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-broly">Broly</h1>
+<p><a href="https://github.com/solaoi/broly/blob/main/LICENSE"><img src="https://img.shields.io/github/license/solaoi/broly" alt="license" loading="lazy" /></a>
+<a href="https://github.com/solaoi/broly/releases"><img src="https://img.shields.io/github/v/release/solaoi/broly" alt="GitHub release (latest by date)" loading="lazy" /></a>
+<a href="https://github.com/sponsors/solaoi"><img src="https://img.shields.io/github/sponsors/solaoi?color=db61a2" alt="GitHub Sponsors" loading="lazy" /></a></p>
 <p>This is a high performance stub server.</p>
 <div align="center">
   <a href="https://github.com/solaoi/broly">
-    <img src="https://user-images.githubusercontent.com/46414076/180388418-fa1beef3-251e-4803-8342-ab22867c63c2.png" style="max-width: 100%;" alt="broly" />
+    <img alt="broly" src="https://user-images.githubusercontent.com/46414076/180388418-fa1beef3-251e-4803-8342-ab22867c63c2.png" loading="lazy" />
   </a>
-</div>
-<h2>Usage</h2>
-<pre>  <code class="language-sh">broly target.json -p 9999
-</code></pre>
-<p>stub settings (JSON Format) is below.<br />
-see a sample <a href="https://raw.githubusercontent.com/solaoi/broly/main/target.json">here</a>.</p>
+</div><h2 id="readme-usage">Usage</h2>
+<pre><code>broly target.json <span class="hljs-attr">-p</span> 9999</code></pre>
+<p>stub settings (JSON Format) is below.<br />see a sample <a href="https://raw.githubusercontent.com/solaoi/broly/main/target.json">here</a>.</p>
 <table>
 <thead>
 <tr>
@@ -116,8 +347,7 @@ see a sample <a href="https://raw.githubusercontent.com/solaoi/broly/main/target
 <th>Sample</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>- (parent)</td>
 <td>JSONArray or JSONObject</td>
 <td>True</td>
@@ -129,35 +359,35 @@ see a sample <a href="https://raw.githubusercontent.com/solaoi/broly/main/target
 <td>string</td>
 <td>True</td>
 <td>-</td>
-<td>&quot;/hello&quot;</td>
+<td>"/hello"</td>
 </tr>
 <tr>
 <td>method</td>
 <td>string</td>
 <td>True</td>
 <td>-</td>
-<td>&quot;GET&quot;</td>
+<td>"GET"</td>
 </tr>
 <tr>
 <td>contentType</td>
 <td>string</td>
 <td>False</td>
 <td>application/json</td>
-<td>&quot;application/json&quot;</td>
+<td>"application/json"</td>
 </tr>
 <tr>
 <td>statusCode</td>
 <td>string</td>
 <td>True</td>
 <td>-</td>
-<td>&quot;200&quot;</td>
+<td>"200"</td>
 </tr>
 <tr>
 <td>response</td>
 <td>string</td>
 <td>True</td>
 <td>-</td>
-<td>&quot;{&quot;name&quot;: &quot;hello&quot;}&quot;</td>
+<td>"{"name": "hello"}"</td>
 </tr>
 <tr>
 <td>sleep</td>
@@ -165,7 +395,8 @@ see a sample <a href="https://raw.githubusercontent.com/solaoi/broly/main/target
 <td>False</td>
 <td>0</td>
 <td>1000 (milliseconds)</td>
-</tr></tbody></table>
+</tr>
+</tbody></table>
 <p>Option is below.</p>
 <table>
 <thead>
@@ -174,80 +405,73 @@ see a sample <a href="https://raw.githubusercontent.com/solaoi/broly/main/target
 <th>Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>-p,--port</td>
 <td>specify the port you want to serve</td>
-</tr></tbody></table>
-<h2>Install</h2>
-<h3>1. Mac</h3>
-<pre>  <code># Install
+</tr>
+</tbody></table>
+<h2 id="readme-install">Install</h2>
+<h3 id="readme-1-mac">1. Mac</h3>
+<pre><code># Install
 brew install solaoi/tap/broly
 # Update
 brew upgrade broly
 </code></pre>
-<h3>2. BinaryRelease</h3>
-<pre>  <code class="language-sh"># Install with wget or curl
-## set the latest version on releases.
+<h3 id="readme-2-binaryrelease">2. BinaryRelease</h3>
+<pre><code><span class="hljs-comment"># Install with wget or curl</span>
+<span class="hljs-comment">## set the latest version on releases.</span>
 VERSION=v1.0.0
-## set the OS you use. (linux or macos)
+<span class="hljs-comment">## set the OS you use. (linux or macos)</span>
 OS=linux
-## case you use wget
-wget https://github.com/solaoi/broly/releases/download/$VERSION/broly_${OS}.tar.gz
-## case you use curl
-curl -LO https://github.com/solaoi/broly/releases/download/$VERSION/broly_${OS}.tar.gz
-## extract
-tar xvf ./broly_${OS}.tar.gz
-## move it to a location in your $PATH, such as /usr/local/bin.
-mv ./broly /usr/local/bin/
-</code></pre>
-<h3>3. Docker</h3>
-<h4>RunOnly</h4>
-<pre>  <code class="language-sh"># Specify the port you want to provide
+<span class="hljs-comment">## case you use wget</span>
+wget https://github.com/solaoi/broly/releases/download/<span class="hljs-variable">$VERSION</span>/broly_<span class="hljs-variable">${OS}</span>.tar.gz
+<span class="hljs-comment">## case you use curl</span>
+curl <span class="hljs-attr">-LO</span> https://github.com/solaoi/broly/releases/download/<span class="hljs-variable">$VERSION</span>/broly_<span class="hljs-variable">${OS}</span>.tar.gz
+<span class="hljs-comment">## extract</span>
+tar xvf ./broly_<span class="hljs-variable">${OS}</span>.tar.gz
+<span class="hljs-comment">## move it to a location in your $PATH, such as /usr/local/bin.</span>
+<span class="hljs-built_in">mv</span> ./broly /usr/local/bin/</code></pre>
+<h3 id="readme-3-docker">3. Docker</h3>
+<h4 id="readme-runonly">RunOnly</h4>
+<pre><code><span class="hljs-comment"># Specify the port you want to provide</span>
 HOST_PORT=80
-# Specify the filename you want to serve
+<span class="hljs-comment"># Specify the filename you want to serve</span>
 STUB_JSON=filename.json
 
-# Run Container
-docker run --init \
--p $HOST_PORT:8080 \
---mount type=bind,src=`pwd`/$STUB_JSON,dst=/target.json \
-ghcr.io/solaoi/broly:latest
-</code></pre>
-<h4>Local Build &amp; Run</h4>
-<pre>  <code class="language-sh"># Download this repo
-git clone https://github.com/solaoi/broly.git
-cd broly
+<span class="hljs-comment"># Run Container</span>
+docker run <span class="hljs-attr">--init</span> \
+<span class="hljs-attr">-p</span> <span class="hljs-variable">$HOST_PORT</span>:8080 \
+<span class="hljs-attr">--mount</span> <span class="hljs-built_in">type</span>=<span class="hljs-built_in">bind</span>,src=`<span class="hljs-built_in">pwd</span>`/<span class="hljs-variable">$STUB_JSON</span>,dst=/target.json \
+ghcr.io/solaoi/broly:latest</code></pre>
+<h4 id="readme-local-build--run">Local Build &amp; Run</h4>
+<pre><code><span class="hljs-comment"># Download this repo</span>
+git <span class="hljs-built_in">clone</span> https://github.com/solaoi/broly.git
+<span class="hljs-built_in">cd</span> broly
 
-# Specify the port you want to provide
+<span class="hljs-comment"># Specify the port you want to provide</span>
 HOST_PORT=80
 
-# Edit stubs for serving
+<span class="hljs-comment"># Edit stubs for serving</span>
 vi target.json
 
-# Build DockerImage
-docker build -t broly .
+<span class="hljs-comment"># Build DockerImage</span>
+docker build <span class="hljs-attr">-t</span> broly .
 
-# Run Container
-docker run --init \
--p $HOST_PORT:8080 \
--t broly
-</code></pre>
-<h3>4. Nimble</h3>
-<pre>  <code class="language-sh"># Install &amp; Update
-nimble install broly
-</code></pre>
-<h2>Benchmark</h2>
+<span class="hljs-comment"># Run Container</span>
+docker run <span class="hljs-attr">--init</span> \
+<span class="hljs-attr">-p</span> <span class="hljs-variable">$HOST_PORT</span>:8080 \
+<span class="hljs-attr">-t</span> broly</code></pre>
+<h3 id="readme-4-nimble">4. Nimble</h3>
+<pre><code><span class="hljs-comment"># Install &amp; Update</span>
+nimble install broly</code></pre>
+<h2 id="readme-benchmark">Benchmark</h2>
 <ul>
 <li>Tool: <a href="https://github.com/tsenart/vegeta">Vegeta</a></li>
-<li>Command:</li>
-</ul>
-<p>  <code>echo &apos;GET http://localhost:9999/hello&apos; | vegeta attack -duration=60s | vegeta report</code></p>
-<ul>
+<li>Command:<br /><code>echo 'GET http://localhost:9999/hello' | vegeta attack -duration=60s | vegeta report</code></li>
 <li>Environment: on DockerContainer</li>
 </ul>
-<h3>Broly</h3>
-<pre>  <code>Requests      [total, rate, throughput]         3000, 50.02, 50.01
+<h3 id="readme-broly-1">Broly</h3>
+<pre><code>Requests      [total, rate, throughput]         3000, 50.02, 50.01
 Duration      [total, attack, wait]             59.985s, 59.982s, 3.197ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  958.602µs, 2.906ms, 2.989ms, 3.334ms, 3.439ms, 3.682ms, 8.954ms
 Bytes In      [total, mean]                     51000, 17.00
@@ -256,9 +480,9 @@ Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:3000  
 Error Set:
 </code></pre>
-<h3>  <a href="https://wiremock.org/">WireMock</a></h3>
+<h3 id="readme-wiremock"><a href="https://wiremock.org/">WireMock</a></h3>
 <p>demo is <a href="https://github.com/solaoi/broly-wiremock-demo">here</a>.</p>
-<pre>  <code>Requests      [total, rate, throughput]         3000, 50.02, 50.02
+<pre><code>Requests      [total, rate, throughput]         3000, 50.02, 50.02
 Duration      [total, attack, wait]             59.98s, 59.976s, 3.466ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.036ms, 6.185ms, 3.421ms, 4.056ms, 4.36ms, 34.511ms, 567.831ms
 Bytes In      [total, mean]                     48000, 16.00
@@ -267,86 +491,25 @@ Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:3000  
 Error Set:
 </code></pre>
-<h2>Affinity</h2>
-<p>Broly&apos;s JSON Format is compatible with <a href="https://github.com/solaoi/co-metub">co-metub</a>.</p>
+<h2 id="readme-affinity">Affinity</h2>
+<p>Broly's JSON Format is compatible with <a href="https://github.com/solaoi/co-metub">co-metub</a>.</p>
 <p><a href="https://github.com/solaoi/co-metub">co-metub</a> is a GUI tool to manage stubs and export stubs in JSON Format.</p>
 <p>If you manage stubs with GUI, you should use <a href="https://github.com/solaoi/co-metub">co-metub</a>.</p>
 <p>But if you switch some stubs or attack strongly a stub server, you should use Broly.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/solaoi/broly">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

@@ -1,0 +1,792 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>ffi · Nim Package Directory</title>
+  <meta name="description" content="FFI framework with custom header generation">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/ffi.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="ffi · Nim Package Directory">
+  <meta property="og:description" content="FFI framework with custom header generation">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/ffi.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/ffi.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ffi · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ffi · Nim Package Directory">
+  <meta name="twitter:description" content="FFI framework with custom header generation">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/ffi.jpg">
+  <meta name="twitter:image:alt" content="ffi · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  
+  <script src="/js/app.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:ffi"
+           data-pagefind-sort="catalog:719" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">ffi</h1>
+      <span class="version">0.4.0</span>
+      
+      
+    </div>
+    <p>FFI framework with custom header generation</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=ffi">ffi</a>
+      
+        <a class="tag" href="/?tag=bindings">bindings</a>
+      
+        <a class="tag" href="/?tag=codegen">codegen</a>
+      
+        <a class="tag" href="/?tag=c">c</a>
+      
+        <a class="tag" href="/?tag=cpp">cpp</a>
+      
+        <a class="tag" href="/?tag=rust">rust</a>
+      
+        <a class="tag" href="/?tag=cbor">cbor</a>
+      
+        <a class="tag" href="/?tag=interop">interop</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
+            
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use ffi">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install ffi">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/logos-messaging/nim-ffi">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Institute of Free Technology</dd>
+          <dt>Owner</dt> <dd>logos-messaging</dd>
+          <dt>License</dt> <dd>MIT or Apache License 2.0</dd>
+          <dt>Last commit</dt> <dd>2026-12-21</dd>
+          <dt>Stars</dt> <dd>1</dd>
+          
+          <dt>Forks</dt> <dd>4</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/logos-messaging/nim-ffi/blob/HEAD/ffi.nimble">ffi.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (4)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.2.6</a></li>
+            
+              <li><a href="/pkg/chronos.html">chronos</a></li>
+            
+              <li><a href="/pkg/chronicles.html">chronicles</a></li>
+            
+              <li><a href="/pkg/cbor_serialization.html">cbor_serialization == 0.3.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/waku.html">waku</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/logos-messaging/nim-ffi/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/logos-messaging/nim-ffi/stargazers">1</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/logos-messaging/nim-ffi/forks">4</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/logos-messaging/nim-ffi/issues">22</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/logos-messaging/nim-ffi/pulls">7</a></dd></div>
+  </dl>
+  <p>Repository created 2025-09-17. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 1</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 10 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 1. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2025: 1</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2025</dt><dd>1</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-nim-ffi">nim-ffi</h1>
+<p>Expose a Nim library to C, C++ and Rust by annotating ordinary Nim procs.</p>
+<p>You write async Nim; <code>nim-ffi</code> provides the whole FFI runtime — a dedicated
+worker thread, a request channel, CBOR (de)serialization, an event queue and a
+context/handle registry — and generates the foreign-language bindings for you.
+No hand-written <code>.h</code> files, no manual request enums, no shared-memory plumbing.</p>
+<h2 id="readme-install">Install</h2>
+<p>Add nim-ffi to your library's <code>.nimble</code>, then <code>import ffi</code>:</p>
+<pre><code>requires <span class="hljs-string">"https://github.com/logos-messaging/nim-ffi &gt;= 0.4.0"</span></code></pre>
+<h2 id="readme-mental-model">Mental model</h2>
+<ul>
+<li>You <strong>declare a library</strong> once with <code>declareLibrary(name, LibType)</code>.</li>
+<li>You <strong>annotate procs and types</strong> with pragmas (<code>{.ffi.}</code>, <code>{.ffiCtor.}</code>,
+<code>{.ffiDtor.}</code>, <code>{.ffiStatic.}</code>, <code>{.ffiEvent.}</code>).</li>
+<li>You <strong>call <code>genBindings()</code> last</strong>, which emits the foreign bindings.</li>
+</ul>
+<p>Every request/response crosses the boundary as a single CBOR blob; the ctx
+handle returned by the constructor is the only pointer that crosses. Each <code>{.ffi.}</code> proc runs on the library's own chronos
+event loop, so bodies can <code>await</code> freely.</p>
+<h2 id="readme-minimal-example">Minimal example</h2>
+<pre><code><span class="hljs-keyword">import</span> ffi, chronos
+
+<span class="hljs-comment"># 1. The library's main state. The FFI context owns one instance.</span>
+<span class="hljs-keyword">type</span> <span class="hljs-type">Counter</span> = <span class="hljs-keyword">object</span>
+  value: <span class="hljs-type">int</span>
+
+declareLibrary(<span class="hljs-string">"counter"</span>, <span class="hljs-type">Counter</span>)
+
+<span class="hljs-comment"># 2. Request/response shapes. Any {.ffi.} object or enum type becomes a</span>
+<span class="hljs-comment">#    first-class struct/class in the generated bindings and rides the CBOR wire.</span>
+<span class="hljs-keyword">type</span> <span class="hljs-type">BumpRequest</span> <span class="hljs-meta">{.ffi.}</span> = <span class="hljs-keyword">object</span>
+  by: <span class="hljs-type">int</span>
+
+<span class="hljs-keyword">type</span> <span class="hljs-type">BumpResponse</span> <span class="hljs-meta">{.ffi.}</span> = <span class="hljs-keyword">object</span>
+  newValue: <span class="hljs-type">int</span>
+
+<span class="hljs-comment"># 3. Constructor: returns Future[Result[LibType, string]].</span>
+<span class="hljs-keyword">proc</span> counterNew*(): <span class="hljs-type">Future</span>[<span class="hljs-type">Result</span>[<span class="hljs-type">Counter</span>, <span class="hljs-type">string</span>]] <span class="hljs-meta">{.ffiCtor.}</span> =
+  <span class="hljs-keyword">return</span> ok(<span class="hljs-type">Counter</span>(value: <span class="hljs-number">0</span>))
+
+<span class="hljs-comment"># 4. A method: first param is the library value, then any typed params.</span>
+<span class="hljs-comment">#    Return type is always Future[Result[T, string]].</span>
+<span class="hljs-keyword">proc</span> counterBump*(
+    c: <span class="hljs-type">Counter</span>, req: <span class="hljs-type">BumpRequest</span>
+): <span class="hljs-type">Future</span>[<span class="hljs-type">Result</span>[<span class="hljs-type">BumpResponse</span>, <span class="hljs-type">string</span>]] <span class="hljs-meta">{.ffi.}</span> =
+  await sleepAsync(<span class="hljs-number">1</span>.milliseconds)
+  <span class="hljs-keyword">return</span> ok(<span class="hljs-type">BumpResponse</span>(newValue: c.value + req.by))
+
+<span class="hljs-comment"># 5. Destructor: exactly one param (the library value).</span>
+<span class="hljs-keyword">proc</span> counterDestroy*(c: <span class="hljs-type">Counter</span>) <span class="hljs-meta">{.ffiDtor.}</span> =
+  <span class="hljs-keyword">discard</span>
+
+<span class="hljs-comment"># 6. genBindings() must be the LAST FFI call in the file (see below).</span>
+genBindings()</code></pre>
+<p>The generated C export names are the snake_case form of the proc names, e.g.
+<code>counterBump</code> → <code>counter_bump</code>.</p>
+<h2 id="readme-pragma-reference">Pragma reference</h2>
+<table>
+<thead>
+<tr>
+<th>Pragma</th>
+<th>Applies to</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>declareLibrary(name, LibType)</code></td>
+<td>call</td>
+<td>Registers the library and its state type. Must run before any annotation.</td>
+</tr>
+<tr>
+<td><code>{.ffi.}</code> on a <code>type</code></td>
+<td><code>object</code>, <code>enum</code></td>
+<td>Registers the type for binding generation; it serializes as CBOR.</td>
+</tr>
+<tr>
+<td><code>{.ffi.}</code> on a <code>proc</code></td>
+<td>proc</td>
+<td>Exposes a method. First param is the library value, then typed params; returns <code>Future[Result[T, string]]</code>.</td>
+</tr>
+<tr>
+<td><code>{.ffiStatic.}</code></td>
+<td>proc</td>
+<td>Exposes a context-independent proc: no library param, and its wrapper takes no ctx — see below.</td>
+</tr>
+<tr>
+<td><code>{.ffiCtor.}</code></td>
+<td>proc</td>
+<td>The constructor. Returns <code>Future[Result[LibType, string]]</code>; creates the FFI context.</td>
+</tr>
+<tr>
+<td><code>{.ffiDtor.}</code></td>
+<td>proc</td>
+<td>The destructor. Exactly one param <code>(x: LibType)</code>; tears the context down. Must cancel and await everything it spawned — see <a href="#readme-the-teardown-contract">the teardown contract</a>.</td>
+</tr>
+<tr>
+<td><code>{.ffiEvent[: "wire_name"].}</code></td>
+<td>proc (empty body)</td>
+<td>A library-initiated callback. Call the proc from any <code>{.ffi.}</code> handler to fire it. The wire name is optional — see below.</td>
+</tr>
+<tr>
+<td><code>{.ffiReverse[("wire_name", timeout = ms)].}</code></td>
+<td>proc (no body)</td>
+<td><strong>Experimental.</strong> An interface that the library calls and the host implements at runtime. See below.</td>
+</tr>
+<tr>
+<td><code>{.ffiReverseEvent[: "wire_name"].}</code></td>
+<td>proc (with body)</td>
+<td><strong>Experimental.</strong> A host-emitted event. The body is the handler and runs on the FFI processing thread. See below.</td>
+</tr>
+<tr>
+<td><code>{.ffiHandle.}</code></td>
+<td><code>ref object</code></td>
+<td>Marks a type as an opaque handle: it stays server-side and crosses the wire as a <code>uint64</code> id.</td>
+</tr>
+<tr>
+<td><code>{.ffiConst.}</code></td>
+<td><code>const</code></td>
+<td>Re-emits the value as a native constant in every generated binding — see below.</td>
+</tr>
+<tr>
+<td><code>genBindings()</code></td>
+<td>call</td>
+<td>Emits the bindings. Must be the <strong>last</strong> FFI call in the compilation root.</td>
+</tr>
+</tbody></table>
+<h3 id="readme-enums">Enums</h3>
+<p><code>{.ffi.}</code> on an <code>enum</code> gives each language its own native enum:</p>
+<pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Level</span> <span class="hljs-meta">{.ffi.}</span> = <span class="hljs-keyword">enum</span>
+  lLow = <span class="hljs-string">"low"</span>
+  lHigh = <span class="hljs-string">"high"</span></code></pre>
+<pre><code><span class="hljs-keyword">typedef</span> <span class="hljs-class"><span class="hljs-keyword">enum</span> {</span> LEVEL_L_LOW = <span class="hljs-number">0</span>, LEVEL_L_HIGH = <span class="hljs-number">1</span> } Level;  <span class="hljs-comment">/* C   */</span>
+<span class="hljs-class"><span class="hljs-keyword">enum</span> <span class="hljs-keyword">class</span> <span class="hljs-title">Level</span> {</span> lLow = <span class="hljs-number">0</span>, lHigh = <span class="hljs-number">1</span> };                  <span class="hljs-comment">// C++</span>
+pub <span class="hljs-class"><span class="hljs-keyword">enum</span> <span class="hljs-title">Level</span> {</span> #[serde(rename = <span class="hljs-string">"low"</span>)] LLow, ... }      <span class="hljs-comment">// Rust</span></code></pre>
+<p>An enum crosses the wire as <strong>text</strong>, not as its ordinal — whatever <code>$value</code>
+yields, so the associated string if the enum declares one (<code>"low"</code> above) and
+the symbol name otherwise (<code>lLow</code>). That is what <code>cbor_serialization</code> writes on
+the Nim side, and the generated codecs map name ↔ value on the far side, so
+reordering or renumbering values doesn't break an already-deployed peer.
+Explicit ordinals are carried into the foreign enum so the two sides agree if
+you ever cast.</p>
+<h3 id="readme-constants">Constants</h3>
+<p><code>{.ffiConst.}</code> copies a Nim <code>const</code> into the generated bindings, so callers
+don't hand-maintain a second copy of a limit, a default or a protocol string:</p>
+<pre><code><span class="hljs-keyword">const</span>
+  <span class="hljs-type">MaxPeers</span>* <span class="hljs-meta">{.ffiConst.}</span> = <span class="hljs-number">42</span>
+  <span class="hljs-type">DefaultTimeoutMs</span>* <span class="hljs-meta">{.ffiConst.}</span>: <span class="hljs-type">uint32</span> = <span class="hljs-number">3</span> * <span class="hljs-number">1000</span>
+  <span class="hljs-type">Greeting</span>* <span class="hljs-meta">{.ffiConst.}</span> = <span class="hljs-string">"hello"</span></code></pre>
+<pre><code><span class="hljs-type">static</span> <span class="hljs-type">const</span> <span class="hljs-type">int64_t</span> MAX_PEERS = <span class="hljs-number">42LL</span>;            <span class="hljs-comment">/* C   */</span>
+<span class="hljs-type">static</span> <span class="hljs-type">const</span> <span class="hljs-type">uint32_t</span> DEFAULT_TIMEOUT_MS = <span class="hljs-number">3000</span>;
+<span class="hljs-type">static</span> <span class="hljs-type">const</span> <span class="hljs-type">char</span>* <span class="hljs-type">const</span> GREETING = <span class="hljs-string">"hello"</span>;</code></pre>
+<pre><code><span class="hljs-keyword">constexpr</span> <span class="hljs-type">int64_t</span> MAX_PEERS = <span class="hljs-number">42LL</span>;               <span class="hljs-comment">// C++</span></code></pre>
+<pre><code><span class="hljs-keyword">pub</span> <span class="hljs-keyword">const</span> MAX_PEERS: <span class="hljs-type">i64</span> = <span class="hljs-number">42</span>;                    <span class="hljs-comment">// Rust</span></code></pre>
+<p>Integer, float, <code>bool</code> and <code>string</code> consts are supported; anything else is a
+compile error. The value is whatever the const evaluates to, so computed
+expressions arrive folded. Names are re-cased to <code>UPPER_SNAKE</code>, preserving
+acronyms (<code>httpTTL</code> → <code>HTTP_TTL</code>). A constant is a compile-time value in each
+language, not a symbol exported by the shared library — it never crosses the
+wire.</p>
+<h3 id="readme-doc-comments">Doc comments</h3>
+<p>A <code>##</code> doc comment on an annotated proc is carried through to every generated
+binding, so the exported API is documented once, at the source:</p>
+<pre><code><span class="hljs-keyword">proc</span> myTimerEcho*(
+    timer: <span class="hljs-type">MyTimer</span>, req: <span class="hljs-type">EchoRequest</span>
+): <span class="hljs-type">Future</span>[<span class="hljs-type">Result</span>[<span class="hljs-type">EchoResponse</span>, <span class="hljs-type">string</span>]] <span class="hljs-meta">{.ffi.}</span> =
+  <span class="hljs-comment">## Sleeps `delayMs` then echoes the message back.</span>
+  ...</code></pre>
+<p>becomes <code>/** Sleeps `delayMs` then echoes the message back. */</code> above both the
+exported symbol and the <code>&lt;lib&gt;_ctx_echo</code> wrapper in the C header, <code>/// ...</code> on
+the C++ class method and the Rust <code>pub fn</code>, and a <code>;</code> comment in the CDDL
+schema. Multi-line doc comments are preserved as-is.</p>
+<p>Only <code>##</code> doc comments are propagated, and only on procs — a plain <code>#</code> comment
+above the proc, and any comment on a <code>{.ffi.}</code> type or its fields, is dropped by
+Nim's parser before the macro can see it.</p>
+<h3 id="readme-the-return-type-contract">The return-type contract</h3>
+<p>Every <code>{.ffi.}</code> / <code>{.ffiCtor.}</code> proc must have an explicit
+<code>Future[Result[T, string]]</code> return type — even for synchronous logic (just
+<code>return ok(...)</code> without awaiting). The <code>Result</code>'s error string is delivered to
+the foreign caller as the failure message.</p>
+<h3 id="readme-context-independent-procs">Context-independent procs</h3>
+<p>A <code>{.ffi.}</code> proc is a method: it takes the library value, and its wrapper takes a
+<code>ctx</code>, so the host must construct the library to call it. A stateless utility
+shouldn't have to pay for that. Annotate it <code>{.ffiStatic.}</code> instead — drop the
+library param, and the ctx disappears from the generated wrapper:</p>
+<pre><code><span class="hljs-keyword">proc</span> counterParse*(text: <span class="hljs-type">string</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">Result</span>[<span class="hljs-type">BumpRequest</span>, <span class="hljs-type">string</span>]] <span class="hljs-meta">{.ffiStatic.}</span> =
+  <span class="hljs-keyword">return</span> ok(<span class="hljs-type">BumpRequest</span>(by: text.parseInt()))</code></pre>
+<pre><code><span class="hljs-comment">/* {.ffi.} method              */</span> counter_ctx_bump(ctx, &amp;req, on_reply, ud);
+<span class="hljs-comment">/* {.ffiStatic.} — no ctx      */</span> counter_static_parse(text, on_reply, ud);</code></pre>
+<p>The wrapper is <code>&lt;lib&gt;_static_&lt;proc&gt;</code>, not <code>&lt;lib&gt;_&lt;proc&gt;</code>, for the same reason a
+method's is <code>&lt;lib&gt;_ctx_&lt;proc&gt;</code>: <code>&lt;lib&gt;_&lt;proc&gt;</code> is the raw symbol the dylib
+exports. In C++ and Rust a static is an associated function on the ctx type
+(<code>EchoCtx::lib_version()</code>), taking the <code>timeout</code> a method reads from its ctx.</p>
+<p>The handler still needs an FFI thread, so it runs on the library's <strong>static
+context</strong>: created on the first <code>{.ffiStatic.}</code> call, then alive for the rest of
+the process — no ctx owns it, so nothing tears its thread pair down, and it holds
+one of the pool's slots. It has no <code>myLib</code>, which is why a static proc cannot
+take the library value.</p>
+<p>There is no foreign teardown for it. From Nim, <code>destroyStaticFFIContext(pool)</code>
+stops the thread pair and frees the slot; it is only sound once nothing will call
+a <code>{.ffiStatic.}</code> proc again, so it is meant for process shutdown and tests.</p>
+<p>The macro rejects an <code>{.ffiHandle.}</code> parameter or return: a handle is registered
+in the context that created it, which a static proc cannot reach.</p>
+<h3 id="readme-the-teardown-contract">The teardown contract</h3>
+<p>A <code>{.ffiDtor.}</code> must cancel <strong>and await</strong> everything it spawned. The pool recycles
+a context by handing its slot — including the live FFI and event thread pair and
+their chronos dispatcher — to the next owner, and the only proof that the previous
+owner is gone from that thread is its teardown having run to the end. The runtime
+cannot make up for a teardown that gave up: chronos exposes no way to enumerate,
+let alone cancel, the futures of a thread outside a debug build, and a cancel is
+cooperative in any case.</p>
+<p>A teardown that overruns <code>-d:ffiTeardownTimeoutMs</code> (10 s) is cancelled at the
+timeout; one that raises stops there. Either way the runtime treats the context as
+unsafe to reuse and <strong>quarantines</strong> it:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Teardown completed</th>
+<th>Teardown cut short or raised</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>&lt;lib&gt;_ctx_destroy</code></td>
+<td><code>RET_OK</code></td>
+<td><code>RET_ERR</code></td>
+</tr>
+<tr>
+<td>The library object</td>
+<td>freed</td>
+<td>kept alive — orphaned work may still hold pointers into it</td>
+</tr>
+<tr>
+<td>The pool slot</td>
+<td>back in the pool</td>
+<td>claimed for the life of the process</td>
+</tr>
+<tr>
+<td>In-flight callbacks</td>
+<td>done before the destroy returned</td>
+<td>can still fire, so keep their <code>userData</code> alive</td>
+</tr>
+</tbody></table>
+<p>Quarantine costs one of the 32 slots permanently, so a library that habitually
+overruns its teardown will exhaust the pool. <code>FFIContextPool.quarantinedSlots()</code>
+reports the count from Nim, every quarantine is logged at <code>error</code>, and so is the
+pool-exhausted error once any slot has been quarantined.</p>
+<p>A callback must not destroy its own context: a result callback runs on the FFI
+thread and a listener on the event thread, and the recycle waits for both.
+<code>&lt;lib&gt;_ctx_destroy</code> from such a callback returns <code>RET_ERR</code> at once and leaves the
+context live, so destroy it later from a host thread. A callback may destroy a
+different context.</p>
+<h3 id="readme-process-exit">Process exit</h3>
+<p><code>&lt;lib&gt;_ctx_destroy</code> recycles: the slot's FFI and event thread pair stays up for
+the next owner. Once no context is live the pool joins that pair, so a host that
+destroys what it created leaves no thread of the library running. A finalize
+under a live thread crashes the process, which is what this avoids.</p>
+<p>Two cases keep a pair alive anyway: a host that exits still owning a context, and
+a <code>{.ffiStatic.}</code> call, whose shared context holds its slot for the life of the
+process. <code>&lt;lib&gt;_shutdown()</code> stops both, from <code>atexit</code> or the last line of <code>main</code>.
+It returns 0 when every context stopped, 1 when one was left running. A context
+you had not destroyed still runs its <code>{.ffiDtor.}</code> on the way out, so do not
+repeat that cleanup yourself. Its slot is quarantined all the same, because
+nothing freed the library object: later calls on that handle fail, and the slot
+is gone from the pool's 32.</p>
+<h3 id="readme-the-result-callback-contract">The result callback contract</h3>
+<p>Each request carries a result callback. It receives one of these status codes
+(<code>ret</code> / <code>err_code</code>):</p>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>Value</th>
+<th>Terminal?</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>RET_OK</code></td>
+<td>0</td>
+<td>yes</td>
+<td>Success; the payload carries the encoded result.</td>
+</tr>
+<tr>
+<td><code>RET_ERR</code></td>
+<td>1</td>
+<td>yes</td>
+<td>Failure; the payload carries the UTF-8 error string.</td>
+</tr>
+<tr>
+<td><code>RET_MISSING_CALLBACK</code></td>
+<td>2</td>
+<td>—</td>
+<td>No callback was passed; the request path reports this itself.</td>
+</tr>
+<tr>
+<td><code>RET_STALE_WARN</code></td>
+<td>3</td>
+<td><strong>no</strong></td>
+<td>Progress ping — the handler is still running.</td>
+</tr>
+</tbody></table>
+<p><strong>nim-ffi never times a handler out.</strong> A slow request runs to its natural
+<code>RET_OK</code> / <code>RET_ERR</code>; it is never cancelled (a hard-cancel mid-call into the
+underlying library can leave it half-applied). Instead, while a handler is still
+in flight the callback receives a <strong>non-terminal</strong> <code>RET_STALE_WARN</code> every 5s
+(Android's ANR interval; override at build time with
+<code>-d:ffiStaleWarnIntervalMs=&lt;ms&gt;</code>), with the payload carrying the elapsed
+milliseconds as a decimal string. The dev decides what to do with a slow request
+— keep waiting, surface a spinner, tear the context down — nim-ffi does not
+decide for them.</p>
+<p><code>RET_STALE_WARN</code> may fire any number of times and is <strong>always</strong> followed by
+exactly one terminal <code>RET_OK</code> / <code>RET_ERR</code>. A caller that only wants the final
+answer must ignore it (do not treat a non-zero code as an error without checking
+for <code>RET_STALE_WARN</code> first). The generated higher-level typed wrappers currently
+ignore it; the progress signal is delivered at the raw result-callback boundary.</p>
+<h3 id="readme-events">Events</h3>
+<p>An event is a proc with an empty body annotated <code>{.ffiEvent.}</code>. You fire it by
+calling it with a typed payload from inside any <code>{.ffi.}</code> handler; the foreign
+side receives it through a registered callback.</p>
+<pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">PeerConnected</span> <span class="hljs-meta">{.ffi.}</span> = <span class="hljs-keyword">object</span>
+  id: <span class="hljs-type">string</span>
+
+<span class="hljs-keyword">proc</span> onPeerConnected*(peer: <span class="hljs-type">PeerConnected</span>) <span class="hljs-meta">{.ffiEvent.}</span>  <span class="hljs-comment"># wire name: "on_peer_connected"</span>
+
+<span class="hljs-keyword">proc</span> counterBump*(c: <span class="hljs-type">Counter</span>, req: <span class="hljs-type">BumpRequest</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">Result</span>[<span class="hljs-type">BumpResponse</span>, <span class="hljs-type">string</span>]] <span class="hljs-meta">{.ffi.}</span> =
+  onPeerConnected(<span class="hljs-type">PeerConnected</span>(id: <span class="hljs-string">"p-1"</span>))
+  <span class="hljs-keyword">return</span> ok(<span class="hljs-type">BumpResponse</span>(newValue: c.value + req.by))</code></pre>
+<p>The wire name is <strong>optional</strong>: when omitted it is derived from the proc name
+(<code>onPeerConnected</code> → <code>on_peer_connected</code>), matching how <code>{.ffi.}</code> derives its C
+export symbol. Pass a string literal (<code>{.ffiEvent: "custom_name".}</code>) only when
+you need a name that differs from the proc.</p>
+<h3 id="readme-reverse-ffi-experimental">Reverse FFI (experimental)</h3>
+<p>Reverse FFI lets the library declare an interface that the host implements at
+runtime. Both pragmas use CBOR.</p>
+<pre><code><span class="hljs-comment"># Host-implemented interface: no body, returns Future[Result[T, string]].</span>
+<span class="hljs-comment"># A comment-only body keeps the doc: Nim drops a `##` after a declaration without `=`.</span>
+<span class="hljs-keyword">proc</span> fetchHostClock(
+  precision: <span class="hljs-type">string</span>
+): <span class="hljs-type">Future</span>[<span class="hljs-type">Result</span>[<span class="hljs-type">HostClock</span>, <span class="hljs-type">string</span>]] <span class="hljs-meta">{.ffiReverse.}</span> =
+  <span class="hljs-comment">## Asks the host for its wall clock.</span>
+
+<span class="hljs-comment"># Host-emitted event: the body runs on the FFI processing thread.</span>
+<span class="hljs-keyword">proc</span> onHostTick(tickNo: <span class="hljs-type">int</span>) <span class="hljs-meta">{.ffiReverseEvent.}</span> =
+  lastHostTick = tickNo</code></pre>
+<p>An <code>{.ffi.}</code> handler awaits <code>fetchHostClock(...)</code> like any async proc. The host
+implementation runs on a per-context reverse worker thread, never on the FFI
+thread, so it may block without stalling it. The host answers through
+<code>&lt;lib&gt;_reverse_reply</code>, now or later and from any thread. Workers start on the
+first <code>set_impl</code>; <code>-d:ffiReverseWorkers</code> sets the count (default 1), so by
+default one blocked implementation holds every other reverse call of its context
+until it returns or their deadlines fire.</p>
+<pre><code><span class="hljs-keyword">typedef</span> <span class="hljs-title">void</span> <span class="hljs-params">(*FFIReverseImpl)</span><span class="hljs-params">(<span class="hljs-type">void</span>* ctx, <span class="hljs-type">uint64_t</span> call_id, <span class="hljs-type">const</span> <span class="hljs-type">uint8_t</span>* args,
+                               <span class="hljs-type">size_t</span> args_len, <span class="hljs-type">void</span>* user_data)</span>;
+<span class="hljs-keyword">typedef</span> <span class="hljs-title">void</span> <span class="hljs-params">(*FFIReverseRelease)</span><span class="hljs-params">(<span class="hljs-type">void</span>* user_data)</span>;
+<span class="hljs-type">int</span> &lt;lib&gt;_set_&lt;wire&gt;_impl(<span class="hljs-type">void</span>* ctx, FFIReverseImpl impl, <span class="hljs-type">void</span>* user_data,
+                          FFIReverseRelease release);   <span class="hljs-comment">/* impl == NULL unregisters */</span>
+<span class="hljs-type">int</span> &lt;lib&gt;_reverse_reply(<span class="hljs-type">void</span>* ctx, <span class="hljs-type">uint64_t</span> call_id, <span class="hljs-type">int</span> ret_code,
+                        <span class="hljs-type">const</span> <span class="hljs-type">uint8_t</span>* reply_cbor, <span class="hljs-type">size_t</span> reply_len);
+<span class="hljs-type">int</span> &lt;lib&gt;_emit_&lt;wire&gt;(<span class="hljs-type">void</span>* ctx, <span class="hljs-type">const</span> <span class="hljs-type">uint8_t</span>* payload_cbor, <span class="hljs-type">size_t</span> payload_len);</code></pre>
+<p><code>set_impl</code> never waits. With a <code>release</code> the library owns <code>user_data</code> and frees
+it after the replaced implementation's last running invocation, so replacing an
+implementation is safe from any thread, even from inside itself. With a <code>NULL</code>
+release the host keeps <code>user_data</code> valid until the context is destroyed. If
+<code>set_impl</code> fails, the caller keeps <code>user_data</code>. Status codes are the shared
+<code>NIMFFI_RET_*</code>.</p>
+<p>The C header adds typed helpers: <code>&lt;lib&gt;_ctx_set_&lt;wire&gt;_impl</code>,
+<code>&lt;lib&gt;_decode_&lt;wire&gt;_args</code>, <code>&lt;lib&gt;_reverse_reply_&lt;wire&gt;</code>,
+<code>&lt;lib&gt;_reverse_reply_err</code> and <code>&lt;lib&gt;_ctx_emit_&lt;wire&gt;</code>. The reply helpers take
+the <code>ctx</code> token the implementation is handed, so a reply deferred past the
+context's destroy fails with <code>NIMFFI_RET_INVALID_CTX</code> instead of reading a
+freed <code>&lt;Ctx&gt;</code> wrapper. The <code>&lt;lib&gt;_ctx_reverse_reply_*</code> variants take the
+wrapper and are safe only while it is alive. The helpers that encode, the
+typed reply and <code>&lt;lib&gt;_ctx_emit_&lt;wire&gt;</code>, take a trailing <code>char** err</code>: when the
+value does not encode they return <code>NIMFFI_RET_ERR</code> and, unless <code>err</code> is <code>NULL</code>,
+set <code>*err</code> to the reason, which the caller frees. A reply that does not encode
+still answers the call, with that reason as the error.
+The C++ and Rust bindings pass a <code>release</code>, so the library owns their
+closures, and turn a C++ exception or a Rust panic in the implementation into a
+failed call.</p>
+<p>The implementation gets a copyable call token with <code>reply</code> and <code>fail</code>. C++
+receives the arguments by <code>const&amp;</code>, borrowed until the implementation returns,
+so a deferred reply captures a copy; Rust closures own theirs and move them.</p>
+<p><code>reply</code>, <code>fail</code>, <code>set&lt;X&gt;Impl</code> / <code>set_&lt;x&gt;_impl</code>, <code>clear…</code> and <code>emit…</code> return
+<code>Result&lt;void&gt;</code> in C++ and <code>Result&lt;(), String&gt;</code> in Rust. The error reads
+<code>"&lt;op&gt; &lt;wire&gt;: &lt;reason&gt;"</code>, where the reason is the encoder's message or the
+<code>NIMFFI_RET_*</code> name of the refusal, for example
+<code>"reply fetch_host_clock: NIMFFI_RET_INVALID_CTX"</code> for a reply after destroy.
+A reply that does not encode still answers the call, with the reason as the
+error. The C++ token's <code>failRaw</code> stays a <code>noexcept</code> <code>bool</code>, for a catch block.</p>
+<pre><code>ctx-&gt;<span class="hljs-built_in">setFetchHostClockImpl</span>([](MyTimerCtx::FetchHostClockCall call, <span class="hljs-type">const</span> std::string&amp; precision) {
+    <span class="hljs-comment">// `precision` is borrowed until this returns: capture a copy, never a reference.</span>
+    std::<span class="hljs-built_in">thread</span>([call, precision] { call.<span class="hljs-built_in">reply</span>(HostClock{<span class="hljs-built_in">now_ms</span>(precision), <span class="hljs-string">"CET"</span>}); }).<span class="hljs-built_in">detach</span>();
+});
+<span class="hljs-keyword">auto</span> r = ctx-&gt;<span class="hljs-built_in">host_clock</span>();          <span class="hljs-comment">// Nim awaits the C++ impl</span>
+ctx-&gt;<span class="hljs-built_in">emitOnHostTick</span>(<span class="hljs-number">7</span>);              <span class="hljs-comment">// reverse event, fire-and-forget</span></code></pre>
+<pre><code>ctx.<span class="hljs-title">set_fetch_host_clock_impl</span>(|call, precision: <span class="hljs-type">String</span>| {
+    <span class="hljs-comment">// `precision` is owned: move it into the thread.</span>
+    std::thread::<span class="hljs-title">spawn</span>(<span class="hljs-keyword">move</span> || { call.<span class="hljs-title">reply</span>(&amp;HostClock { unix_ms: <span class="hljs-title">now_ms</span>(&amp;precision), zone: <span class="hljs-string">"CET"</span>.<span class="hljs-title">into</span>() }); });
+});
+<span class="hljs-keyword">let</span> <span class="hljs-variable">r</span> = ctx.<span class="hljs-title">host_clock</span>()?;           <span class="hljs-comment">// Nim awaits the Rust impl</span>
+ctx.<span class="hljs-title">emit_on_host_tick</span>(<span class="hljs-number">7</span>);            <span class="hljs-comment">// reverse event, fire-and-forget</span></code></pre>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Behavior</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>No implementation registered</td>
+<td>The call fails at once.</td>
+</tr>
+<tr>
+<td>No reply before the deadline</td>
+<td>The call fails after <code>ReverseCallTimeoutMs</code> (10 s) or the <code>timeout = ms</code> of the proc, and <code>reverse_call_timeout</code> fires with <code>reason: "timeout"</code>.</td>
+</tr>
+<tr>
+<td>Deadline or <code>cancelSoon()</code> while the call is queued</td>
+<td>The worker skips the call, and the implementation never runs.</td>
+</tr>
+<tr>
+<td>Deadline or cancel while the implementation runs</td>
+<td>The call fails at once, and the late reply is dropped by call id.</td>
+</tr>
+<tr>
+<td>Two replies for one call id</td>
+<td>The first one completes the call; the second is dropped.</td>
+</tr>
+<tr>
+<td><code>args</code> after the implementation returns</td>
+<td>No longer valid: a deferred reply copies what it needs.</td>
+</tr>
+<tr>
+<td>More than <code>-d:ffiReverseQueueDepth</code> (1024) calls wait for a worker</td>
+<td>The next one fails at once, and <code>reverse_call_timeout</code> fires with <code>reason: "queue_full"</code>.</td>
+</tr>
+<tr>
+<td>A reply over <code>-d:ffiMaxRequestPayloadBytes</code> (when set), or <code>NULL</code> with a length</td>
+<td><code>NIMFFI_RET_TOO_LARGE</code> or <code>NIMFFI_RET_INVALID_ARGUMENT</code>; nothing is queued.</td>
+</tr>
+<tr>
+<td>Recycle or shutdown has begun</td>
+<td>A new reverse call fails at once instead of parking.</td>
+</tr>
+<tr>
+<td>The C++ implementation throws, or the Rust one panics</td>
+<td>The call fails with the message; the process keeps running.</td>
+</tr>
+<tr>
+<td>A worker inside one implementation past <code>ReverseCallTimeoutMs</code></td>
+<td><code>reverse_worker_blocked</code> fires with the proc and the time spent in it, then <code>reverse_worker_recovered</code> when it returns.</td>
+</tr>
+<tr>
+<td>Recycle while an implementation runs</td>
+<td>Waits <code>RecycleTimeout</code>, then quarantines the slot with <code>RecycleFailure.ReverseImplBlocked</code>.</td>
+</tr>
+<tr>
+<td>Destroy, park or <code>&lt;lib&gt;_shutdown</code> with a stuck worker</td>
+<td>The stuck worker leaks with the slot, and so does its <code>user_data</code>: <code>release</code> never runs under it.</td>
+</tr>
+<tr>
+<td>A host implementation destroys its own context</td>
+<td><code>&lt;lib&gt;_destroy</code> fails at once with <code>RET_ERR</code>, and the context stays usable: destroy it from another thread.</td>
+</tr>
+<tr>
+<td>A host implementation calls <code>&lt;lib&gt;_shutdown</code></td>
+<td>The call returns; the worker that runs it leaks and is not joined.</td>
+</tr>
+<tr>
+<td><code>{.ffiReverseEvent.}</code> emit</td>
+<td>The return code reports the enqueue only.</td>
+</tr>
+</tbody></table>
+<p>A reverse call takes no <code>{.ffiHandle.}</code> parameter, and only code on the FFI
+processing thread can await it: an <code>{.ffi.}</code> handler, or any async work running
+on that thread's event loop.</p>
+<p>To check an interface before its first call, ask which wires the host has not
+implemented yet. An unknown wire name is a compile error.</p>
+<p>The check is meaningful only in a request the host sends after it has
+registered its implementations: <code>&lt;lib&gt;_set_&lt;wire&gt;_impl</code> takes the token the
+<code>{.ffiCtor.}</code> returns, so the host can register only once the ctor has
+returned, and nothing orders that against the ctor body on the FFI thread. A
+check inside the ctor races the registration and usually sees every wire
+missing. Put it in a later request instead; liblogosdelivery runs it when the
+host calls <code>start_node</code>.</p>
+<p>Both return a <code>Result</code>: off the FFI processing thread there is no context to
+ask, and that is an error rather than "not implemented".</p>
+<pre><code><span class="hljs-keyword">let</span> missing = ?ffiReverseMissing([<span class="hljs-string">"fetch_host_clock"</span>, <span class="hljs-string">"host_note"</span>])
+<span class="hljs-keyword">if</span> missing.len &gt; <span class="hljs-number">0</span>:
+  <span class="hljs-keyword">return</span> err(<span class="hljs-string">"host has not implemented "</span> &amp; missing.join(<span class="hljs-string">", "</span>))
+doAssert ffiReverseImplemented(<span class="hljs-string">"fetch_host_clock"</span>).get()</code></pre>
+<h3 id="readme-the-poll-mode--dffipollmode">The poll mode (<code>-d:ffiPollMode</code>)</h3>
+<p><strong>Experimental.</strong> The poll ABI and its hosts can still change between minor
+releases.</p>
+<p>Built with <code>-d:ffiPollMode</code>, the same source exports the poll ABI instead: no
+callbacks, every export answers with a message read from <code>&lt;lib&gt;_poll()</code>, and
+the generated <code>&lt;lib&gt;.h</code> declares that shape (the message, the exports, the
+codecs) for a host that brings its own loop.</p>
+<ul>
+<li>Events emitted with <code>dispatchFFIEvent(name): &lt;string&gt;</code> arrive as the bytes
+given, <code>dispatchFFIEventCbor</code> ones as CBOR. A host matches on the message's
+<code>name_id</code>.</li>
+<li><code>{.ffiReverse.}</code> is the library asking the host a question and awaiting the
+answer; it exists only under the poll mode. The host has
+<code>-d:ffiReverseCallTimeoutMs</code> (10 s unless set) to answer.</li>
+<li>A synchronous export (no parameters, a plain return type) stays a plain C
+function in both modes.</li>
+</ul>
+<h2 id="readme-placement-of-genbindings">Placement of <code>genBindings()</code></h2>
+<p><code>genBindings()</code> reads the compile-time registries that the pragmas populate as
+the compiler expands them, so <strong>it must come after every annotation</strong>. Since
+Nim resolves <code>import</code>s before running the importing module's body, a multi-file
+library keeps its annotations in imported sub-modules and calls <code>genBindings()</code>
+once at the bottom of the top-level root file.</p>
+<p>An annotation that expands <em>after</em> <code>genBindings()</code> is now a <strong>compile error</strong>
+(previously it was silently dropped from the bindings). Under <code>--ic:on</code>, a
+binding build (<code>-d:ffiGenBindings</code>) that calls <code>genBindings()</code> outside the root
+module is also a compile error.</p>
+<p>Under <code>--ic:on</code>, a warm cache skips sem, so a rebuild with no source change does
+not run <code>genBindings()</code>. After you delete or edit the bindings dir, or change
+<code>-d:targetLang</code> or <code>-d:ffiOutputDir</code>, delete the nimcache dir before the rebuild.</p>
+<h3 id="readme-request-payload-size-host-responsibility">Request payload size (host responsibility)</h3>
+<p>nim-ffi does not cap request payloads by default: the caller's buffer already
+lives in the host's memory. A host that forwards untrusted bytes must bound
+them, either before the FFI boundary or build-wide with
+<code>-d:ffiMaxRequestPayloadBytes=&lt;n&gt;</code> (<code>0</code> = unlimited). Like the <code>abi = c</code>
+trusted-caller assumption, this is the host's call.</p>
+<h2 id="readme-building--the-two-compile-model">Building — the two-compile model</h2>
+<p>A nim-ffi library ships from <strong>two separate compiles of the same source</strong>,
+because binding emission is gated behind <code>-d:ffiGenBindings</code>: without that
+define <code>genBindings()</code> is a no-op, so the normal build just produces the shared
+library and nothing else.</p>
+<p><strong>1. Build the shared library</strong> (the artifact your host loads):</p>
+<pre><code>nim c <span class="hljs-attr">--app</span>:lib <span class="hljs-attr">--noMain</span> <span class="hljs-attr">--nimMainPrefix</span>:libmylib mylib.nim</code></pre>
+<p><strong>2. Emit the foreign bindings</strong> — add the binding defines and <code>--compileOnly</code>,
+which stops after codegen: the binding files are written during macro expansion,
+so there's no library to link (no <code>--app:lib</code>/<code>-o:/dev/null</code> needed). The
+generated files (for <code>targetLang=c</code>: the <code>&lt;name&gt;.h</code> header your host includes,
+plus a <code>CMakeLists.txt</code>) land in <code>-d:ffiOutputDir</code>:</p>
+<pre><code>nim c <span class="hljs-attr">-d</span>:ffiGenBindings <span class="hljs-attr">-d</span>:targetLang=rust,cpp,c <span class="hljs-attr">--compileOnly</span> mylib.nim</code></pre>
+<ul>
+<li><code>-d:targetLang</code> — which generator(s) run; pass a comma-separated list to emit
+several from one compile:<ul>
+<li><strong>Language bindings:</strong> <code>rust</code> (default), <code>cpp</code>, <code>c</code>. All three speak CBOR.</li>
+<li><strong><code>cddl</code></strong> — a CDDL schema of the CBOR wire, not a language binding at all.</li>
+</ul>
+</li>
+<li><code>-d:ffiOutputDir</code> — override where the generated files land. Defaults to
+<code>&lt;lang&gt;_bindings/</code> next to the compiled source.</li>
+<li><code>-d:ffiSrcPath</code> — override the Nim source path embedded in the generated build
+files. Defaults to the compiled source made relative to the output dir.</li>
+</ul>
+<h3 id="readme-the---nimmainprefixlibname-rule">The <code>--nimMainPrefix:lib&lt;name&gt;</code> rule</h3>
+<p><code>--app:lib</code> builds a shared library; <code>--noMain</code> hands program entry to the
+foreign host rather than Nim's own <code>main</code>. To initialize the Nim runtime,
+<code>declareLibrary("&lt;name&gt;", …)</code> emits an <code>initializeLibrary()</code> export that calls
+<code>lib&lt;name&gt;NimMain()</code> — the symbol Nim's <code>NimMain</code> is renamed to by
+<code>--nimMainPrefix</code>. So the prefix <strong>must be exactly <code>lib</code> + the <code>declareLibrary</code>
+name</strong>, on <em>both</em> compiles above, or the library fails to link. For
+<code>declareLibrary("my_timer", …)</code> that is <code>--nimMainPrefix:libmy_timer</code>.</p>
+<p><strong>Library-naming collisions.</strong> When several nim-ffi libraries are loaded into
+one process (as the C++ end-to-end test does with <code>timer</code> + <code>echo</code>), each must
+use a <strong>distinct</strong> library name — and therefore a distinct <code>--nimMainPrefix</code> —
+so their exported <code>NimMain</code>, <code>initializeLibrary</code> and per-symbol names don't
+clash. The example libraries deliberately differ: <code>libmy_timer</code> vs <code>libecho</code>.</p>
+<h2 id="readme-examples">Examples</h2>
+<ul>
+<li><p><code>examples/timer</code> — a self-contained Nimble project covering the ctor, sync
+and async methods, multi-param methods, events, and C / C++ / Rust / CDDL
+bindings with runnable clients. Start here:</p>
+<pre><code><span class="hljs-built_in">cd</span> examples/timer &amp;&amp; nimble install <span class="hljs-attr">-y</span> ../.. &amp;&amp; nimble build</code></pre>
+</li>
+<li><p><code>examples/echo</code> — a second minimal library, loaded alongside <code>timer</code> in the
+C++ end-to-end test to prove two libraries coexist in one process.</p>
+</li>
+</ul>
+
+        
+      </article>
+    </section>
+  </div>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>
