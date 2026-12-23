@@ -4,12 +4,15 @@
   <section class="package-heading" data-pagefind-meta="pid:{{ pkg.id }}"
            data-pagefind-sort="catalog:{{ position }}" data-pagefind-filter="catalogId:{{ catalogId }}">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">{{ pkg.name }}</h1>
+      <h1>{{ pkg.name }}</h1>
       {% if pkg.version.len > 0 %}<span class="version">dev {{ pkg.version }}</span>{% endif %}
       {% if pkg.nimony %}<a class="badge" href="/?nimony=1">Nimony · Nim 3</a>{% endif %}
       {% if pkg.archived %}<span class="badge">Archived</span>{% endif %}
     </div>
     <p>{{ pkg.description }}</p>
+    <div class="package-actions">
+      <button type="button" data-compare="{{ pkg.id }}">Compare</button>
+    </div>
     <div class="tags">
       {% for tag in pkg.tags %}
         <a class="tag" href="/?tag={{ encodeUrl(tag) }}">{{ tag }}</a>
@@ -123,6 +126,7 @@
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         {% if panel["count"].getInt > 0 %}<a href="{{ panel["examples"].getStr }}">Examples <span>{{ panel["count"].getInt }}</span></a>{% endif %}
         {% if panel["docs"].getStr.len > 0 %}<a href="{{ panel["docs"].getStr }}">Documentation</a>{% endif %}
         {% if pkg.activity.created.len > 0 %}
@@ -132,6 +136,7 @@
         {% if pkg.readmeUrl.len > 0 %}<a href="{{ pkg.readmeUrl }}" class="source-link" aria-label="View README source">Source ↗</a>{% endif %}
       </nav>
       {% if pkg.activity.created.len > 0 %}{{ activityPanel(pkg) | safe }}{% endif %}
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages">{{ panel["related"].getStr | safe }}</section>
       <article id="readme" class="readme" data-pagefind-body>
         {% if pkg.readme.len > 0 %}
           {{ pkg.readme | safe }}

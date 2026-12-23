@@ -1,0 +1,47 @@
+import assert from 'node:assert/strict';
+
+export async function testCompare(page) {
+  const $ = selector => page.locator(selector);
+  await page.goto('/');
+  await $('[data-compare="canvas"]').click();
+  assert.equal(await $('[data-compare="canvas"]').getAttribute('aria-pressed'), 'true');
+  await $('[data-compare="colors"]').click();
+  assert.equal(await $('#compare-tray a').getAttribute('href'), '/compare.html?packages=canvas,colors');
+  assert(!await page.evaluate(() => performance.getEntriesByType('resource').some(r => /\/js\/compare.*\.json$/.test(r.name))));
+  await $('#compare-tray a').click();
+  await $('#compare-content').waitFor();
+  assert.equal(await $('#compare-table thead a').count(), 2);
+  assert.match(await $('#compare-tree').innerText(), /colour >= 0\.2\.0/);
+  assert.match(await $('#compare-code pre').first().textContent(), /<test> &/);
+  assert.equal(await $('#compare-code test').count(), 0);
+  await $('#compare-nim').fill('1.6.8');
+  await $('#compare-nim').blur();
+  assert.equal(await page.evaluate(() => localStorage.getItem('nimVersion')), '1.6.8');
+  assert.match(await $('#compare-table').innerText(), /Requires newer Nim/);
+  await $('#compare-period').selectOption('all');
+  await $('#compare-metric').selectOption('releases');
+  await $('#compare-chart summary').click();
+  await $('#compare-chart tbody tr').first().waitFor();
+  assert.equal(await $('#compare-chart tbody tr').count(), 3);
+  await $('#compare-direction').selectOption('usedBy');
+  await $('#compare-tree li a[href="/pkg/canvas.html"]').waitFor();
+  await page.reload();
+  await $('#compare-content').waitFor();
+  assert.equal(await $('#compare-direction').inputValue(), 'usedBy');
+  assert.equal(await $('#compare-metric').inputValue(), 'releases');
+  assert.equal(await $('#compare-period').inputValue(), 'all');
+  await $('[data-remove="colors"]').click();
+  await $('#compare-name').fill('colour');
+  await $('#compare-name').press('Enter');
+  await $('[data-remove="colors"]').waitFor();
+  await page.setViewportSize({ width: 320, height: 800 });
+  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+  await page.goto('/pkg/canvas.html#dependencies');
+  await $('.compare-footprint').waitFor();
+  assert.equal(await $('[data-compare="canvas"]').getAttribute('aria-pressed'), 'true');
+  await $('[data-compare="canvas"]').click();
+  assert.equal(await $('#compare-tray a').getAttribute('href'), '/compare.html?packages=colors');
+  await $('#compare-tray button').click();
+  assert(await $('#compare-tray').isHidden());
+  await page.setViewportSize({ width: 1280, height: 800 });
+}
