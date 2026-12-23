@@ -1,6 +1,7 @@
 import { playUrl } from '/js/play.js';
 import { searchExamples, similarExamples } from './discover-examples.js';
 import { importsIn, resolveImport, installCommands } from './discover-imports.js';
+import { nimCode } from './nim-code.js';
 
 const $ = selector => document.querySelector(selector);
 const status = $('#status');
@@ -19,12 +20,13 @@ function link(text, url) {
 }
 
 function copyButton(code) {
+  const text = code.textContent;
   const copy = node('button', 'Copy');
   copy.setAttribute('aria-live', 'polite');
   copy.type = 'button';
   copy.addEventListener('click', async () => {
     try {
-      await navigator.clipboard.writeText(code.textContent);
+      await navigator.clipboard.writeText(text);
       copy.textContent = 'Copied!';
     } catch {
       getSelection().selectAllChildren(code);
@@ -42,7 +44,7 @@ export function exampleCard(row, pkg) {
   title.append(link(pkg?.name || row.package, '/examples/?package=' + encodeURIComponent(row.package)));
   if (pkg?.tags.length) title.append(node('span', pkg.tags[0]));
   const pre = node('pre');
-  const code = node('code', row.code);
+  const code = nimCode(row.code);
   pre.append(code);
   const actions = node('div', '', 'discover-actions');
   actions.append(copyButton(code), link('View package', base), link('README', base + '#readme'));
@@ -64,7 +66,7 @@ export function symbolCard(symbol) {
   if (symbol.id === 'std') path.append('Standard library');
   else path.append(link(symbol.id, '/pkg/' + encodeURIComponent(symbol.id) + '.html'));
   path.append(link(symbol.module, symbol.url.split('#')[0]));
-  article.append(title, node('code', symbol.signature), path);
+  article.append(title, nimCode(symbol.signature), path);
   return article;
 }
 

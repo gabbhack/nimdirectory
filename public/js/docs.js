@@ -1,4 +1,5 @@
 import { searchSymbols } from './docs-search.js';
+import { nimCode } from './nim-code.js';
 
 const query = document.querySelector('#docs-query');
 const results = document.querySelector('#docs-results');
@@ -13,9 +14,7 @@ function show() {
     const link = document.createElement('a');
     link.href = item.url;
     link.textContent = item.id + ' / ' + item.module + ' · ' + item.name;
-    const signature = document.createElement('code');
-    signature.textContent = item.signature;
-    row.append(link, signature);
+    row.append(link, nimCode(item.signature));
     results.append(row);
   }
   limit += slice.length;
