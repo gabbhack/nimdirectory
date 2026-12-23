@@ -93,7 +93,7 @@ function overview(pkg, revisions, current, previous, path) {
     ${current.requires.length ? '<section><h2>Declared requirements</h2><p>' + current.requires.map(esc).join(' · ') + '</p></section>' : ''}
     ${matrix.length ? '<section><h2>Builds</h2>' + table(['Compiler', 'Platform', 'JSON docs', 'Compile', 'Tests'], matrix) +
       '<p class="docs-note">Clean containers with the standard library only. Dependencies or native files may be missing. ' +
-      (builds[0].test ? 'Test entry point · ' + esc(builds[0].test) : 'No conventional test entry point detected.') + '</p></section>' : ''}
+      (builds[0].test ? 'Test entry point · ' + esc(builds[0].test) : 'No test entry point selected. Large test suites may be omitted.') + '</p></section>' : ''}
     ${previous ? diffView(previous, current) : symbols.length && current !== revisions[0] ? diffView(current, revisions[0]) : ''}
     </div></div></div>`, options);
 }

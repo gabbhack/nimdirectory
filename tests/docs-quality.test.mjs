@@ -1,11 +1,26 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { projects, updateDocumentation } from '../scripts/docs-worker.mjs';
+import { projects, sourceBlobs, updateDocumentation } from '../scripts/docs-worker.mjs';
 
 const pkg = { id: 'demo', repo: 'owner/demo' };
 const head = { version: 'devel', commit: 'a'.repeat(40) };
 const modules = [{ entries: [{ name: 'hello', signature: 'proc hello()' }] }];
 const failed = { status: 'failed', modules: [], diagnostic: 'No exports' };
+
+test('source collection accepts regular Nim blobs regardless of executable mode', () => {
+  const file = { mode: '100755', size: 12, path: 'src/nigui.nim', sha: head.commit };
+  assert.deepEqual(sourceBlobs([file, { ...file, mode: '120000' }, { ...file, mode: '160000' },
+    { ...file, path: 'build.sh' }, { ...file, size: 512 * 1024 + 1 }]), [file]);
+});
+
+test('large optional test suites never displace sources or relax the size and file limits', () => {
+  const lib = { mode: '100644', size: 512 * 1024, path: 'src/lib.nim', sha: head.commit };
+  const tests = { ...lib, path: 'tests/test.nim' };
+  assert.deepEqual(sourceBlobs([lib, tests]), [lib, tests]);
+  assert.deepEqual(sourceBlobs([lib, ...Array(16).fill(tests)]), [lib]);
+  assert.throws(() => sourceBlobs(Array(17).fill(lib)), /Source limit/);
+  assert.throws(() => sourceBlobs(Array(501).fill({ ...lib, size: 1 })), /Source limit/);
+});
 
 test('the worker checks up to 50 popular projects and reserves five slots for Nimony', () => {
   const pool = Array.from({ length: 60 }, (_, i) => ({
