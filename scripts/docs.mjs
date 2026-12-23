@@ -171,20 +171,25 @@ export async function buildDocs({ packages, byId }) {
   }
   const symbols = projects.flatMap(p => p.symbols);
   write('/js/symbols.json', symbols);
-  const hosted = projects.filter(p => p.id !== 'std');
+  const hosted = projects.filter(p => p.id !== 'std' && p.symbols.length).sort((a, b) => a.name.localeCompare(b.name));
+  const failed = projects.filter(p => p.docStatus === 'failed');
   const full = hosted.filter(p => p.docStatus === 'full').length;
   const external = packages.filter(p => p.docStatus === 'external');
+  const suggestions = ['parseJson', 'type:JsonNode', 'module:strutils', 'string -> JsonNode'];
+  if (symbols.some(s => s.id === 'jsony' && s.name === 'fromJson')) suggestions.splice(1, 0, 'jsony::fromJson');
   const description = 'Explore the Nim standard library and package documentation. Find symbols, compare APIs and check compiler builds.';
   page('/docs/index.html', 'Documentation', description, `<div class="docs docs-index"><h1>Documentation</h1>
     <p>${esc(description)}</p>${search}
-    <div class="docs-suggestions">Try ${['parseJson', 'type:JsonNode', 'module:strutils', 'string -> JsonNode'].map(term => link('/docs/?q=' + encodeURIComponent(term), term)).join(' · ')}</div>
+    <div class="docs-suggestions">Try ${suggestions.map(term => link('/docs/?q=' + encodeURIComponent(term), term)).join(' · ')}</div>
     <p id="docs-status" role="status"></p><ol id="docs-results"></ol><button id="docs-more" hidden>Show more symbols</button>
-    <section><h2>API reference <small>${symbols.length.toLocaleString('en')} symbols</small></h2>
-    ${hosted.length ? '<p>Compiler documentation available for ' + full + ' of ' + hosted.length + ' indexed packages. Other APIs use a static source index when possible.</p>' : ''}
-    ${table(['Library', 'Method', 'Symbols', 'Coverage', 'Versions'], projects.map(p => [
+    <section id="packages"><h2>API reference <small>${symbols.length.toLocaleString('en')} symbols</small></h2>
+    ${hosted.length ? '<p>Standard library and ' + hosted.length + ' packages · ' + full + ' documented by the compiler · ' + (hosted.length - full) + ' indexed from source</p>' : ''}
+    ${table(['Library', 'Method', 'Symbols', 'Coverage', 'Versions'], [projects[0], ...hosted].map(p => [
       link(p.docUrl, p.name), status[p.docStatus], p.symbols.length, percent(p.coverage),
       p.docVersions.map(v => link(v.url, v.version)).join(' · ')]))}
     </section>
+    ${failed.length ? '<section><h2>Build diagnostics</h2><p>No API declarations were available for ' +
+      failed.map(p => link(p.docUrl, p.name)).join(', ') + '.</p></section>' : ''}
     ${external.length ? '<section><h2>External documentation <small>' + external.length + '</small></h2><ul class="docs-external">' +
       external.map(p => '<li>' + link(p.docUrl, p.name + ' ↗') + '</li>').join('') + '</ul></section>' : ''}
     </div>`, options);

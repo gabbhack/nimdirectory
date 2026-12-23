@@ -399,6 +399,7 @@ try {
   assert.match(await $('#docs-results').textContent(), /parseJson/);
   await $('#docs-results a').first().click();
   await $('.docs-entry:target').waitFor();
+  assert.equal(await $('#nav [aria-current=page]').getAttribute('href'), '/docs/');
   await fits();
   await page.goto('/docs/std/latest/');
   await $('.docs-list a').first().waitFor();

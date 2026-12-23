@@ -1,8 +1,7 @@
 name: Package documentation
 
 on:
-  schedule:
-    - cron: '11 21 * * *'
+  workflow_call:
   workflow_dispatch:
 
 permissions:
@@ -30,26 +29,21 @@ jobs:
           path: .cache/sources.json
           key: sources-v1-${{ github.run_id }}
           restore-keys: sources-v1-
-          fail-on-cache-miss: true
       - name: Reuse completed revisions and save the next verified snapshot
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: .cache/docs.json
           key: docs-v1-${{ github.run_id }}
           restore-keys: docs-v1-
-      - name: Recover published versions when the cache expires
+      - name: Recover published versions and bootstrap missing metadata
         env:
           GH_TOKEN: ${{ github.token }}
+          NIMDIR_GITHUB: '1'
         run: |
-          if [ ! -s .cache/docs.json ]; then
-            pages=$(gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/heads/gh-pages" --jq '.[] | select(.ref=="refs/heads/gh-pages") | .object.sha')
-            if [ -n "$pages" ]; then
-              blob=$(gh api "repos/$GITHUB_REPOSITORY/git/trees/$pages" --jq '.tree[] | select(.path=="docs-snapshot.json.gz") | .sha')
-              if [ -n "$blob" ]; then
-                gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GITHUB_REPOSITORY/git/blobs/$blob" > .cache/docs.json.gz
-                gzip -d .cache/docs.json.gz
-              fi
-            fi
+          mkdir -p .cache
+          if [ ! -s .cache/docs.json ]; then bash scripts/restore-snapshots.sh --docs-only; fi
+          if [ ! -s .cache/sources.json ]; then
+            node --input-type=module -e "import { collect } from './scripts/sources.mjs'; await collect()"
           fi
       - name: Collect public blobs and process modules in isolated containers
         env:
