@@ -287,6 +287,8 @@ try {
   await (await import('./discover-browser.mjs')).testDiscovery(page);
   await fits();
 
+  await (await import('./compare-browser.mjs')).testCompare(page);
+
   // JSON and Pagefind can come from independent caches after a deployment.
   const fixture = await (await page.request.get('/js/packages.json')).json();
   const reordered = [...fixture];
