@@ -34,7 +34,7 @@ function prefetch(group, previous) {
   const paths = new Set();
   for (const pkg of group) {
     if (previous.get(pkg.url)?.source?.gitlab) continue;
-    for (const name of ['README.md', 'readme.md', 'README.rst', `${pkg.name}.nimble`, `${pkg.name.toLowerCase()}.nimble`]) {
+    for (const name of ['README.md', 'readme.md', 'README.rst', '.nimble', `${pkg.name}.nimble`, `${pkg.name.toLowerCase()}.nimble`]) {
       paths.add(pkg.source.path + name);
     }
   }

@@ -58,6 +58,10 @@ when defined(windows):
   assert.equal(sourceFiles(entries, 'lib').manifest.name, 'lib.nimble');
   assert.equal(sourceFiles(entries, 'other').manifest, null);
   assert.equal(sourceFiles(entries, 'lib').readme.name, 'ReadMe.MD');
+  const unnamed = { type: 'blob', name: '.nimble' };
+  assert.equal(sourceFiles([unnamed], 'lv2').manifest, unnamed);
+  assert.equal(sourceFiles([unnamed, ...entries], 'lib').manifest.name, 'lib.nimble');
+  assert.equal(sourceFiles([unnamed, ...entries], 'other').manifest, null);
   assert.equal(prepare({ name: 'lib', doc: 'https://docs.example.org/' }).docs, 'https://docs.example.org/');
 });
 
