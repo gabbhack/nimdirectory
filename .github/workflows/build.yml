@@ -83,6 +83,9 @@ jobs:
               export NIMDIR_HISTORY=.cache/stats.json
             fi
           fi
+          gh repo clone nim-lang/packages .cache/registry -- --single-branch --no-checkout
+          node scripts/insights-registry.mjs .cache/registry
+          export NIMDIR_REGISTRY_HISTORY=.cache/registry-history.json
           nimble make
           node scripts/verify.mjs
           if [ -s .cache/docs.json ]; then gzip -c .cache/docs.json > public/docs-snapshot.json.gz; fi
