@@ -1,6 +1,7 @@
 // A real raster image for link unfurlers. Draw only local artwork and text;
 // no remote README badges, HTML, external fonts or browser runtime required.
 import { createCanvas, GlobalFonts, loadImage } from '@napi-rs/canvas';
+import { dirname } from 'node:path';
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 
 const packages = JSON.parse(readFileSync('public/js/packages.json'));
@@ -72,3 +73,8 @@ function draw(pkg, file) {
 
 draw({ name: 'Nim packages', description: 'Search libraries, tools and documentation for Nim and Nimony.' }, 'directory');
 for (const pkg of packages) draw(pkg, `pkg/${pkg.id}`);
+for (const [image, info] of JSON.parse(readFileSync('.cache/previews.json'))) {
+  if (!/^\/previews\/(?:[\w~-]+\/)*[\w~-]+\.jpg$/.test(image)) throw Error('Invalid preview path ' + image);
+  mkdirSync(dirname('public' + image), { recursive: true });
+  draw(info, image.slice('/previews/'.length, -4));
+}

@@ -1,4 +1,6 @@
 import { readFileSync, writeFileSync } from 'node:fs';
+import { buildDocs } from './docs.mjs';
+import { previews, write } from './site.mjs';
 import { updatePackageHistory } from './history.mjs';
 
 const packages = JSON.parse(readFileSync('.cache/packages.json'));
@@ -9,3 +11,12 @@ const origin = 'https://' + readFileSync('public/CNAME', 'utf8').trim();
 const context = { packages, byId, stats, day, origin };
 updatePackageHistory(context);
 writeFileSync('public/stats.json', JSON.stringify(stats));
+
+await buildDocs(context);
+const revisions = packages.filter(p => !p.unlisted && p.id.length <= 128 && p.url.startsWith('https://github.com/'))
+  .map(p => [p.id, p.commit || p.stable || '']);
+write('/js/revisions.js', 'export const revisions = ' + JSON.stringify(Object.fromEntries(revisions)) + ';\n');
+writeFileSync('.cache/previews.json', JSON.stringify([...previews]));
+writeFileSync('.cache/panels.json', JSON.stringify(Object.fromEntries(packages.map(p => [p.id, {
+  docs: p.docStatus === 'external' ? '' : p.docUrl || '',
+}]))));

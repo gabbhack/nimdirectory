@@ -51,6 +51,13 @@ jobs:
           path: .cache/sources.json
           key: sources-v1-${{ github.run_id }}
           restore-keys: sources-v1-
+      - name: Restore documentation from the isolated build
+        if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .cache/docs.json
+          key: docs-v1-${{ github.run_id }}
+          restore-keys: docs-v1-
       - name: Build current registry and full-text index
         if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
         env:
@@ -62,6 +69,13 @@ jobs:
           # artifact, temporary test build and cache are never the baseline.
           pages=$(gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/heads/gh-pages" --jq '.[] | select(.ref=="refs/heads/gh-pages") | .object.sha')
           if [ -n "$pages" ]; then
+            if [ ! -s .cache/docs.json ]; then
+              docs=$(gh api "repos/$GITHUB_REPOSITORY/git/trees/$pages" --jq '.tree[] | select(.path=="docs-snapshot.json.gz") | .sha')
+              if [ -n "$docs" ]; then
+                gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GITHUB_REPOSITORY/git/blobs/$docs" > .cache/docs.json.gz
+                gzip -df .cache/docs.json.gz
+              fi
+            fi
             file=$(gh api "repos/$GITHUB_REPOSITORY/git/trees/$pages" --jq '[.tree[].path | select(.=="stats.json.gz" or .=="stats.json")] | max // empty')
             if [ -n "$file" ]; then
               gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GITHUB_REPOSITORY/contents/$file?ref=$pages" > ".cache/$file"
@@ -71,6 +85,7 @@ jobs:
           fi
           nimble make
           node scripts/verify.mjs
+          if [ -s .cache/docs.json ]; then gzip -c .cache/docs.json > public/docs-snapshot.json.gz; fi
           gzip -f public/stats.json
           tar -czf directory.tar.gz -C public .
       - name: Save site for preview or deployment

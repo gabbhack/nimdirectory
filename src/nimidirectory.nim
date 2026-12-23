@@ -32,12 +32,19 @@ proc aboutPage(): string =
   let description = "How Nim Directory indexes packages, finds Nimony projects and collects repository statistics."
   compileTemplateFile(getScriptDir() / "templates/about.nimja", escapeWith = htmlEscape)
 
+proc layoutPage(): string =
+  let title = "@@title@@"
+  let description = "@@description@@"
+  let image = origin & "@@image@@"
+  let canonical = origin & "@@path@@"
+  compileTemplateFile(getScriptDir() / "templates/layout.nimja", escapeWith = htmlEscape)
+
 proc activityPanel(pkg: Package): string =
   let stats = pkg.activity
   let slices = releaseSplit(stats)
   compileTemplateFile(getScriptDir() / "templates/activity.nimja", escapeWith = htmlEscape)
 
-proc packagePage(pkg: Package, position: int, catalogId: string): string =
+proc packagePage(pkg: Package, position: int, catalogId: string, panel: JsonNode): string =
   let title = pkg.name & (if pkg.unlisted: " by " & pkg.owner & " · Nimony" else: "") & " · Nim Package Directory"
   let canonical = origin & "/pkg/" & pkg.id & ".html"
   let image = origin & "/previews/pkg/" & pkg.id & ".jpg"
@@ -61,10 +68,12 @@ proc main() =
   if execCmd("node scripts/catalog.mjs") != 0: quit("Could not build the initial catalogue")
   let catalogId = parseFile("public/js/initial.json")["catalogId"].getStr
   writeFile(".cache/packages.json", $(%packages))
-  if execCmd("node scripts/build.mjs") != 0: quit("Failed to build package history")
+  writeFile(".cache/layout.html", layoutPage())
+  if execCmd("node scripts/build.mjs") != 0: quit("Failed to generate the site")
+  let panels = parseFile(".cache/panels.json")
   let data = analyze(packages, today)
   for position, pkg in packages:
-    writeFile(packageDir / pkg.id & ".html", packagePage(pkg, position, catalogId))
+    writeFile(packageDir / pkg.id & ".html", packagePage(pkg, position, catalogId, panels[pkg.id]))
 
   writeFile("public/index.html", homePage(packages.len, data))
   writeFile("public/analytics.html", ecosystemPage(packages.len, data))

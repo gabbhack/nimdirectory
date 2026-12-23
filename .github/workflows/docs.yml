@@ -1,0 +1,57 @@
+name: Package documentation
+
+on:
+  schedule:
+    - cron: '11 21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: documentation
+
+jobs:
+  docs:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Get public metadata from a successful directory build
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .cache/sources.json
+          key: sources-v1-${{ github.run_id }}
+          restore-keys: sources-v1-
+          fail-on-cache-miss: true
+      - name: Reuse completed revisions and save the next verified snapshot
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .cache/docs.json
+          key: docs-v1-${{ github.run_id }}
+          restore-keys: docs-v1-
+      - name: Recover published versions when the cache expires
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -s .cache/docs.json ]; then
+            pages=$(gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/heads/gh-pages" --jq '.[] | select(.ref=="refs/heads/gh-pages") | .object.sha')
+            if [ -n "$pages" ]; then
+              blob=$(gh api "repos/$GITHUB_REPOSITORY/git/trees/$pages" --jq '.tree[] | select(.path=="docs-snapshot.json.gz") | .sha')
+              if [ -n "$blob" ]; then
+                gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GITHUB_REPOSITORY/git/blobs/$blob" > .cache/docs.json.gz
+                gzip -d .cache/docs.json.gz
+              fi
+            fi
+          fi
+      - name: Collect public blobs and process modules in isolated containers
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/docs-worker.mjs
