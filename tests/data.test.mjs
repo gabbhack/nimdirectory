@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { prepare, manifestFields } from '../scripts/prepare.mjs';
-import { addNimony, enrichBatch, enrichRaw, loadRegistry, repository, sourceFiles, webUrl } from '../scripts/sources.mjs';
+import { addNimony, enrichBatch, enrichRaw, loadRegistry, repository, sourceCache, sourceFiles, webUrl } from '../scripts/sources.mjs';
 import { renderReadme } from '../scripts/readme.mjs';
 import { updateHistory } from '../scripts/statistics.mjs';
 
@@ -96,7 +96,7 @@ test('a topic search outage restores discovery only, not cached GitHub observati
   assert(project.unlisted && project.nimony);
   assert.equal(project.source.repo, 'example/tool');
   assert.equal(project.description, 'Nimony tools');
-  const cache = new Map(previous.map(p => [p.url, p]));
+  const cache = sourceCache(previous);
   await enrichBatch(packages, cache, async () => ({ p0: null, p1: null }));
   for (const field of ['github', 'stars', 'forks', 'updated', 'release', 'manifest', 'readme', 'pnakTag']) {
     assert.equal(project[field], undefined, field);
@@ -149,7 +149,7 @@ test('keep the last good README on temporary source failure, never cache HTML er
     ? new Response('version = "1.1"')
     : new Response('<html>Not a README</html>', { headers: { 'Content-Type': 'text/html' } }));
   const previous = { readme: { text: '# Good README' }, manifest: { text: 'version = "1.0"' } };
-  await enrichRaw([pkg], new Map([[url, previous]]));
+  await enrichRaw([pkg], sourceCache([{ ...pkg, ...previous }]));
   assert.equal(pkg.readme.text, '# Good README');
   assert.equal(pkg.manifest.text, 'version = "1.1"');
 });

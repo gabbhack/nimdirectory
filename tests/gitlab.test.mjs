@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { enrichRaw, repository } from '../scripts/sources.mjs';
+import { enrichRaw, repository, sourceCache } from '../scripts/sources.mjs';
 
 const project = (name, subdir = '') => {
   const url = `https://gitlab.com/group/${name}.git`;
@@ -53,7 +53,7 @@ test('one GitLab request for 44 projects, matching by project path, filename and
     assert.equal(p.manifest?.text, [1, 2].includes(i) ? undefined : p.name);
   }
   const warm = packages.map(p => project(p.name));
-  await enrichRaw(warm, new Map(packages.map(p => [p.url, p])), noWait);
+  await enrichRaw(warm, sourceCache(packages), noWait);
   assert.equal(calls.length, 2);
   assert.doesNotMatch(query(calls[1].opts), /rawTextBlob/);
   assert.deepEqual(warm, packages);
@@ -73,7 +73,7 @@ test('GitLab follows tree cursors, reuses matching IDs and fetches only changed 
     calls.push(query(opts));
     return responses.shift();
   });
-  await enrichRaw([pkg], new Map([[pkg.url, old]]), noWait);
+  await enrichRaw([pkg], sourceCache([old]), noWait);
   assert.equal(calls.length, 3);
   assert.match(calls[0], /tree\(path:"bindings\/nim"\)/);
   assert.match(calls[1], /after:"page2"/);
@@ -132,7 +132,7 @@ test('GitLab retries the same batch after a cooldown before starting the next on
 test('persistent 429s stop the GitLab queue, preserve fresh files and fall back only to cached sources', async t => {
   const first = project('one'), next = project('two', 'lib'), removed = project('gone');
   const old = { stars: 17, github: { id: 1 }, manifest: { text: 'old' }, readme: { text: '# Old' } };
-  const previous = new Map([[first.url, old], [next.url, old], [removed.url, old]]);
+  const previous = sourceCache([first, next, removed].map(p => ({ ...p, ...old })));
   const calls = [], delays = [];
   t.mock.method(console, 'warn', () => {});
   t.mock.method(globalThis, 'fetch', async (_, opts) => {
@@ -182,4 +182,80 @@ test('GitLab splits an oversized query without losing projects or falling back t
   assert.deepEqual(calls, Array(3).fill('https://gitlab.com/api/graphql'));
   assert.equal(one.readme.text, '# one');
   assert.equal(two.readme.text, '# two');
+});
+
+test('GitLab pagination failure preserves fresh files and deletions regardless of project order', async t => {
+  t.mock.method(console, 'warn', () => {});
+  const calls = [];
+  t.mock.method(globalThis, 'fetch', async (_, opts) => {
+    calls.push(query(opts));
+    if (query(opts).includes('after:"page2"')) return limited({ 'Retry-After': '3600' });
+    const partial = node(project('paged'), []);
+    partial.repository.tree.blobs.pageInfo = { hasNextPage: true, endCursor: 'page2' };
+    return reply(partial, node(project('fresh'), [blob('README.md', 'a', '# New')]), node(project('deleted'), []));
+  });
+  for (const order of [['paged', 'fresh', 'deleted'], ['fresh', 'deleted', 'paged']]) {
+    const packages = order.map(name => project(name));
+    const old = ['paged', 'deleted'].map(name => ({ ...project(name), readme: { text: `# Old ${name}` } }));
+    const previous = sourceCache(old);
+    await enrichRaw(packages, previous, noWait);
+    assert.deepEqual(Object.fromEntries(packages.map(p => [p.name, p.readme?.text])), {
+      paged: '# Old paged', fresh: '# New', deleted: undefined,
+    });
+  }
+  assert.equal(calls.length, 4);
+});
+
+test('GitLab fallback separates packages by repository, directory and name', async t => {
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(globalThis, 'fetch', async () => limited({ 'Retry-After': '3600' }));
+  const member = (name, dir, repo = 'mono') => ({ ...project(repo, dir), name });
+  const old = [member('first', 'lib/a'), member('second', 'lib/b'), member('third', 'lib/b')].map(p => ({
+    ...p, readme: { text: `# ${p.name}` }, manifest: { name: `${p.name}.nimble`, text: `version = "${p.name}"` },
+  }));
+  const previous = sourceCache(old);
+  const packages = [member('first', 'lib/a'), member('second', 'lib/b'), member('third', 'lib/b'),
+    member('first', 'lib/b'), member('moved', 'lib/a'), member('first', 'lib/a', 'another')];
+  await enrichRaw(packages, previous, noWait);
+  assert.deepEqual(packages.slice(0, 3), old);
+  for (const pkg of packages.slice(3)) {
+    assert.equal(pkg.readme, undefined);
+    assert.equal(pkg.manifest, undefined);
+  }
+});
+
+test('GitLab splits a batch when AbortSignal.timeout raises a native TimeoutError', async t => {
+  const one = project('one'), two = project('two');
+  const calls = [];
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(globalThis, 'fetch', async (_, opts) => {
+    calls.push(query(opts));
+    if (calls.length === 1) {
+      const signal = AbortSignal.timeout(0);
+      await new Promise(resolve => setTimeout(resolve, 1));
+      signal.throwIfAborted();
+    }
+    const pkg = query(opts).includes('group/one') ? one : two;
+    return reply(node(pkg, [blob('README.md', 'a', `# ${pkg.name}`)]));
+  });
+  await enrichRaw([one, two], new Map(), noWait);
+  assert.equal(calls.length, 3);
+  assert.equal(one.readme.text, '# one');
+  assert.equal(two.readme.text, '# two');
+});
+
+test('GitLab keeps successful split results when a later part is rate-limited', async t => {
+  const packages = ['fresh', 'gone', 'deferred', 'later'].map(name => project(name));
+  const previous = sourceCache(packages.slice(1).map(p => ({ ...p, readme: { text: `# Old ${p.name}` } })));
+  let requests = 0;
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(globalThis, 'fetch', async (_, opts) => {
+    requests++;
+    if (requests === 1) throw new DOMException('timeout', 'TimeoutError');
+    if (query(opts).includes('group/fresh')) return reply(node(packages[0], [blob('README.md', 'a', '# New')]));
+    return limited({ 'Retry-After': '3600' });
+  });
+  await enrichRaw(packages, previous, noWait);
+  assert.equal(requests, 3);
+  assert.deepEqual(packages.map(p => p.readme?.text), ['# New', undefined, '# Old deferred', '# Old later']);
 });
