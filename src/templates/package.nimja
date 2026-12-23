@@ -1,4 +1,5 @@
 {% extends templates/base.nimja %}
+{% block styles %}<link rel="stylesheet" href="/css/insights.css">{% endblock %}
 {% block content %}
   <a class="back" id="back" href="/">← All packages</a>
   <section class="package-heading" data-pagefind-meta="pid:{{ pkg.id }}"
@@ -14,8 +15,8 @@
       <button type="button" data-compare="{{ pkg.id }}">Compare</button>
     </div>
     <div class="tags">
-      {% for tag in pkg.tags %}
-        <a class="tag" href="/?tag={{ encodeUrl(tag) }}">{{ tag }}</a>
+      {% for i, tag in pkg.tags %}
+        <a class="tag" href="{{ panel["categories"][i].getStr }}">{{ tag }}</a>
       {% endfor %}
     </div>
   </section>
@@ -90,7 +91,7 @@
         <summary>Package details</summary>
         <dl>
           {% if pkg.author.len > 0 %}<dt>Author</dt> <dd>{{ pkg.author }}</dd>{% endif %}
-          {% if pkg.owner.len > 0 %}<dt>Owner</dt> <dd>{{ pkg.owner }}</dd>{% endif %}
+          {% if panel["owner"].getStr.len > 0 %}<dt>Owner</dt> <dd><a href="{{ panel["owner"].getStr }}">{{ pkg.owner }}</a></dd>{% endif %}
           {% if pkg.license.len > 0 %}<dt>License</dt> <dd>{{ pkg.license }}</dd>{% endif %}
           {% if pkg.updated.len > 0 %}<dt>Last commit</dt> <dd>{{ pkg.updated }}</dd>{% endif %}
           {% if pkg.stars >= 0 %}<dt>Stars</dt> <dd>{{ number(pkg.stars) }}</dd>{% endif %}
@@ -129,13 +130,15 @@
         <a href="#dependencies">Dependencies</a>
         {% if panel["count"].getInt > 0 %}<a href="{{ panel["examples"].getStr }}">Examples <span>{{ panel["count"].getInt }}</span></a>{% endif %}
         {% if panel["docs"].getStr.len > 0 %}<a href="{{ panel["docs"].getStr }}">Documentation</a>{% endif %}
+        <a href="#activity">Activity</a>
         {% if pkg.activity.created.len > 0 %}
-          <a href="#activity">Activity</a>
           {% if pkg.activity.count > 0 %}<a href="#releases">Releases <span>{{ pkg.activity.count }}</span></a>{% endif %}
         {% endif %}
         {% if pkg.readmeUrl.len > 0 %}<a href="{{ pkg.readmeUrl }}" class="source-link" aria-label="View README source">Source ↗</a>{% endif %}
       </nav>
-      {% if pkg.activity.created.len > 0 %}{{ activityPanel(pkg) | safe }}{% endif %}
+      {% if pkg.activity.created.len > 0 %}{{ activityPanel(pkg, panel) | safe }}{% else %}
+        <section id="activity" class="repo-panel" aria-label="Package activity">{{ panel["insights"].getStr | safe }}</section>
+      {% endif %}
       <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages">{{ panel["related"].getStr | safe }}</section>
       <article id="readme" class="readme" data-pagefind-body>
         {% if pkg.readme.len > 0 %}

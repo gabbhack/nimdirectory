@@ -25,6 +25,7 @@
       </details>
     </figure>
   {% endfor %}
+  {{ panel["insights"].getStr | safe }}
   {% if stats.charts.len == 0 %}<p>No historical observations available yet.</p>{% endif %}
 </section>
 {% if stats.count > 0 %}

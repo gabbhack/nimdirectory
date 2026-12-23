@@ -207,7 +207,8 @@ try {
   assert.equal(await $('.install-choice, #atlas-cmd').count(), 0);
   assert.equal(await $('#requirement').textContent(), 'requires "https://github.com/other/canvas#v1.8.0"');
   assert.equal(await $('meta[property="og:image"]').getAttribute('content'), 'https://nimble.eu.org/previews/pkg/nimony~other~canvas.jpg');
-  assert.equal(await $('#activity').count(), 0);
+  assert.equal(await $('#activity .repo-metrics').count(), 0);
+  assert.equal(await $('#activity h2').filter({ hasText: 'Adoption' }).count(), 1);
   await $('[data-copy="requirement"]').tap();
   await page.getByText('Copied!', { exact: true }).waitFor();
   assert.equal(await page.evaluate(() => navigator.clipboard.readText()), await $('#requirement').textContent());
@@ -288,6 +289,17 @@ try {
   await fits();
 
   await (await import('./compare-browser.mjs')).testCompare(page);
+
+  await page.goto('/analytics.html');
+  await $('.ix-months .ix-chart').first().locator('a').first().click();
+  assert(await $('#month-0').isVisible());
+  await $('.ix-range a[href="/analytics/7d.html"]').click();
+  await page.waitForURL('**/analytics/7d.html');
+  for (const path of ['/weekly/', '/years/', '/author/example.html', '/categories/web.html', '/compilers.html']) {
+    await page.goto(path);
+    await $('h1').first().waitFor();
+    await fits();
+  }
 
   // JSON and Pagefind can come from independent caches after a deployment.
   const fixture = await (await page.request.get('/js/packages.json')).json();

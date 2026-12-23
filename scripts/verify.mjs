@@ -13,7 +13,7 @@ function checkPreview(html, page, image) {
 checkPreview(readFileSync('public/index.html', 'utf8'), '/', '/previews/directory.jpg');
 checkPreview(readFileSync('public/about.html', 'utf8'), '/about.html', '/previews/directory.jpg');
 const analytics = readFileSync('public/analytics.html', 'utf8');
-checkPreview(analytics, '/analytics.html', '/previews/directory.jpg');
+checkPreview(analytics, '/analytics.html', '/previews/analytics.jpg');
 const packages = JSON.parse(readFileSync('public/js/packages.json'));
 const initial = JSON.parse(readFileSync('public/js/initial.json'));
 const popular = packages.toSorted((a, b) => (b.stars ?? -1) - (a.stars ?? -1));
