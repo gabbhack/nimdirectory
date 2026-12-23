@@ -10,7 +10,12 @@ export async function testDiscovery(page) {
     assert.match(label, /API \([1-9][\d,]*\)/);
     assert.equal(label, count ??= label);
   }
+  let resume;
+  const delayed = new Promise(resolve => { resume = resolve; });
+  await page.route('**/js/imports.json', async route => { await delayed; await route.continue(); }, { times: 1 });
   await page.goto('/imports/');
+  assert(await page.locator('#import-form button[type=submit]').isDisabled());
+  resume();
   await page.locator('#import-code').fill('##[\n import canvas\n]##\nimport "colour" {.all.}, std/doesnotexist');
   await page.locator('#import-form button[type=submit]').click();
   const result = page.locator('#import-results table');
