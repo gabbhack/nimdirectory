@@ -3,7 +3,7 @@ import { esc, packageLink } from './site.mjs';
 import { consumers } from './history.mjs';
 import { active, compilers, delta, dependencyChanges, growth, impact, indexRegistry, inside,
   normal, releaseEvents, releaseStats, repositories, revivalDates, revivedDuring, shift, sum, unique } from './insights-data.mjs';
-import { board, chart, compilePage, detail, groupPages, insightsPage, metrics, number, packageActivity,
+import { board, chart, compilePage, detail, groupPages, metrics, number, packageActivity,
   percentage, registrationLink, reports, section, table } from './insights-pages.mjs';
 export { slug, ownerKey } from './insights-data.mjs';
 
@@ -176,6 +176,7 @@ export function buildInsights(context) {
   ctx.categories = new Set(categories.map(c => c.name));
   const analytics = { day, coverage: stats.coverage, periods: [], registry: registry.summary, months, compilers: compilers(packages, day) };
   compilePage(ctx, analytics.compilers);
+  const dashboards = {};
   for (const [period, length] of Object.entries(periods)) {
     const start = length ? shift(day, 1 - length) : '0001-01-01';
     const total = totals(ctx, start, day);
@@ -186,9 +187,8 @@ export function buildInsights(context) {
       delete previous.active;
       delete previous.owners;
     }
-    const html = dashboard(ctx, period, start, total, previous);
-    if (period === '90d') writeFileSync('.cache/insights.html', html);
-    else insightsPage(path(period), 'The Nim ecosystem', 'Registry growth, repository activity, releases and adoption.', html, '/previews/analytics.jpg');
+    dashboards[path(period)] = dashboard(ctx, period, start, total, previous);
   }
+  writeFileSync('.cache/dashboards.json', JSON.stringify(dashboards));
   return { analytics, categories, authors, weekly: reports(ctx, false), years: reports(ctx, true) };
 }

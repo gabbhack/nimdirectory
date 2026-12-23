@@ -33,7 +33,9 @@ addEventListener('DOMContentLoaded', () => {
   document.addEventListener('click', event => {
     if (!menu.contains(event.target)) showMenu(false);
   });
-  const current = location.pathname.startsWith('/docs/') ? '/docs/' : location.pathname;
+  let current = location.pathname;
+  if (current.startsWith('/docs/')) current = '/docs/';
+  if (current.startsWith('/analytics/')) current = '/analytics.html';
   for (const link of nav.querySelectorAll('a')) {
     if (link.getAttribute('href') === current) link.setAttribute('aria-current', 'page');
   }

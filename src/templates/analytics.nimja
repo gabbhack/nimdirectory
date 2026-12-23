@@ -7,11 +7,11 @@
 {% block content %}
 <article class="ecosystem">
   <header>
-    <a class="back" href="/">← All packages</a>
     <h1>The Nim ecosystem</h1>
     <p>{{ number(count) }} packages, including <a href="/?nimony=1">{{ number(data.nimony) }} Nimony projects</a>. Repository statistics cover {{ number(data.repositories) }} distinct GitHub repositories.</p>
   </header>
-  {{ readFile(".cache/insights.html") | safe }}
+  {{ dashboard | safe }}
+  {% if path == "/analytics.html" %}
   <section id="activity">
     <h2>Repository activity</h2>
     <div class="plots">
@@ -68,5 +68,6 @@
     <p>Rising projects are non-archived repositories aged 7–180 days. We rank positive net star gains between snapshots seven days apart. Until available, we show current stars divided by age in weeks. Quiet essentials have fewer than 50 stars and are ranked by direct dependents.</p>
     <p>New releases count downloads of files attached to releases published in the last 90 days. The 7- and 30-day download rankings use only uninterrupted daily observations and appear once available. No extrapolation is used. <a href="/about.html#statistics">Sources and limitations →</a></p>
   </section>
+  {% endif %}
 </article>
 {% endblock %}

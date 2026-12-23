@@ -107,7 +107,13 @@ test('the offline build separates declared requirements from builds and renders 
   assert.match(readFileSync('public/categories/web.html', 'utf8'), /&lt;img&gt;/);
   assert.match(readFileSync('public/years/2026.html', 'utf8'), /&lt;script&gt;/);
   assert.match(readFileSync('public/compilers.html', 'utf8'), /<td>0%<\/td><td>—<\/td>/);
-  assert.match(readFileSync('.cache/insights.html', 'utf8'), /href="\/analytics\/7d.html"/);
+  const dashboards = JSON.parse(readFileSync('.cache/dashboards.json', 'utf8'));
+  for (const path of ['/analytics.html', '/analytics/7d.html', '/analytics/30d.html', '/analytics/1y.html', '/analytics/all.html']) {
+    assert(dashboards[path].includes(`href="${path}" aria-current="page"`));
+    const base = path === '/analytics.html' ? '' : '/analytics.html';
+    assert(dashboards[path].includes(`href="${base}#network"`));
+    assert(dashboards[path].includes(`href="${base}#method"`));
+  }
   delete process.env.NIMDIR_REGISTRY_HISTORY;
   const offline = buildInsights(context);
   assert.equal(offline.analytics.periods[0].added, null);
@@ -137,10 +143,11 @@ test('reports preserve registration identity, category membership and historical
   assert.doesNotMatch(category, /other\.html/);
   assert.match(html('years/2025'), /New packages<\/h3><p>lib<\/p>/);
   assert.match(html('years/2026'), /New packages<\/h3><p><a href="\/pkg\/lib\.html">lib<\/a>/);
-  assert.match(html('analytics/all'), /<td>lib<\/td><td>2025-08-03/);
+  const dashboards = JSON.parse(readFileSync('.cache/dashboards.json', 'utf8'));
+  assert.match(dashboards['/analytics/all.html'], /<td>lib<\/td><td>2025-08-03/);
   assert.match(html('weekly/2025-10-12'), /Revived · after 90 quiet days.*2025-10-10/);
   assert.match(html('weekly/2026-02-08'), /Revived · after 90 quiet days.*2026-02-03/);
-  const revived = html('analytics/1y').match(/Revived after a 90-day break.*?<\/ol>/)[0];
+  const revived = dashboards['/analytics/1y.html'].match(/Revived after a 90-day break.*?<\/ol>/)[0];
   assert.match(revived, /2026-02-03/);
   assert.doesNotMatch(revived, /2025-10-10/);
 });
