@@ -11,13 +11,13 @@ test('daily observations compare asset IDs, replacing same-day builds and ignori
   const first = observe(pkg({ a: 10, b: 42 }), '2025-01-01');
   const second = observe(pkg({ a: 13 }), '2025-01-02', first);
   const third = observe(pkg({ a: 16, c: 2 }, 9), '2025-01-02', second);
-  assert.deepEqual(third.points, [['2025-01-01', 10, null], ['2025-01-02', 9, 8]]);
+  assert.deepEqual(third.points, [['2025-01-01', 10, null, null], ['2025-01-02', 9, 8, null]]);
   assert.equal(observe(pkg({ a: 16, c: 2 }), '2025-01-03', third).points.at(-1)[2], 0);
   assert.equal(observe(pkg({ a: 20 }), '2025-01-04', third).points.at(-1)[2], null);
-  assert.equal(observe(pkg({ a: 24 }), '2025-06-01', third).points.length, 1);
+  assert.equal(observe(pkg({ a: 24 }), '2025-06-01', third).points.length, 3);
 });
 
-test('keep unobserved repositories for 90 days without filling gaps or inflating coverage', () => {
+test('keep unobserved repositories, compacting old measurements without filling gaps or inflating coverage', () => {
   const repo = pkg({ a: 10 });
   repo.github.id = 42;
   const first = updateHistory([repo, repo], '2026-01-01');
@@ -26,10 +26,13 @@ test('keep unobserved repositories for 90 days without filling gaps or inflating
   assert.equal(missing.observed, 0);
   assert.deepEqual(missing.history, first.history);
   const back = updateHistory([repo], '2026-01-03', missing.history);
-  assert.deepEqual(back.history[42].points, [['2026-01-01', 10, null], ['2026-01-03', 10, null]]);
-  const partial = updateHistory([], '2026-04-01', back.history);
-  assert.deepEqual(partial.history[42].points, [['2026-01-03', 10, null]]);
-  assert.deepEqual(updateHistory([], '2026-04-03', partial.history).history, {});
+  assert.deepEqual(back.history[42].points, [['2026-01-01', 10, null, null], ['2026-01-03', 10, null, null]]);
+  const daily = updateHistory([], '2028-01-01', back.history);
+  assert.deepEqual(daily.history[42].points, back.history[42].points);
+  const old = updateHistory([], '2028-02-01', daily.history);
+  assert.deepEqual(old.history[42].points, []);
+  assert.deepEqual(old.history[42].monthly, [['2026-01-03', 10, null, null]]);
+  assert.deepEqual(updateHistory([], '2028-02-02', old.history).history, old.history);
 });
 
 test('a missed same-day refresh keeps the last snapshot and its original baseline', () => {
@@ -43,7 +46,7 @@ test('a missed same-day refresh keeps the last snapshot and its original baselin
   assert.deepEqual(missed.history, morning.history);
   repo.github.releases[0].files = { a: 15 };
   const evening = updateHistory([repo], '2026-01-02', missed.history);
-  assert.deepEqual(evening.history[42].points, [['2026-01-01', 10, null], ['2026-01-02', 10, 5]]);
+  assert.deepEqual(evening.history[42].points, [['2026-01-01', 10, null, null], ['2026-01-02', 10, 5, null]]);
 });
 
 test('only count uploaded assets; hide unknown totals and do not invent star observations', () => {
@@ -148,4 +151,26 @@ test('seven-day star changes compare exact dates, not the last seven rows or the
   assert.equal(change([['2026-01-31', 9, null], ['2026-02-07', 13, null]]), 4);
   assert.equal(change([['2026-01-31', 9, null], ['2026-02-07', 8, null]]), -1);
   assert.equal(change([['2026-01-31', 9, null], ['2026-02-08', 13, null]]), undefined);
+});
+
+test('a partial same-day release scan preserves the measured increment and the next baseline', () => {
+  const first = observe(pkg({ a: 10 }), '2025-01-01');
+  const morning = observe(pkg({ a: 15 }), '2025-01-02', first);
+  const partial = observe(pkg(null, 12), '2025-01-02', morning);
+  assert.deepEqual(partial.points.at(-1), ['2025-01-02', 12, 5, null]);
+  assert.equal(activity(pkg(null).github, partial).downloads, -1);
+  assert.equal(observe(pkg({ a: 19 }), '2025-01-03', partial).points.at(-1)[2], 4);
+});
+
+test('pick stable and preview releases by publication time independently of the GitHub Latest designation', () => {
+  const release = (tag, time, prerelease = false) => ({ tag, prerelease, date: '2026-12-21',
+    publishedAt: '2026-12-21T' + time + ':00Z', url: 'https://github.com/x/a/releases/tag/' + tag, files: {} });
+  const releases = [release('v0.15.0', '00:01'), release('v0.20.0-beta', '14:00', true), release('v0.19.0', '12:00')];
+  const repo = { count: 3, releases };
+  const item = prepare({ name: 'lib', release: { tagName: releases[0].tag, url: releases[0].url },
+    activity: activity(repo, observe({ github: repo, stars: 9 }, '2026-12-22')) });
+  assert.equal(item.release, 'v0.15.0');
+  assert.equal(item.stable, 'v0.19.0');
+  assert.equal(item.stableUrl, releases[2].url);
+  assert.equal(item.prerelease, 'v0.20.0-beta');
 });

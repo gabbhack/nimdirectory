@@ -5,7 +5,7 @@
            data-pagefind-sort="catalog:{{ position }}" data-pagefind-filter="catalogId:{{ catalogId }}">
     <div class="title-line">
       <h1 data-pagefind-weight="5">{{ pkg.name }}</h1>
-      {% if pkg.version.len > 0 %}<span class="version">{{ pkg.version }}</span>{% endif %}
+      {% if pkg.version.len > 0 %}<span class="version">dev {{ pkg.version }}</span>{% endif %}
       {% if pkg.nimony %}<a class="badge" href="/?nimony=1">Nimony · Nim 3</a>{% endif %}
       {% if pkg.archived %}<span class="badge">Archived</span>{% endif %}
     </div>
@@ -93,7 +93,12 @@
           {% if pkg.stars >= 0 %}<dt>Stars</dt> <dd>{{ number(pkg.stars) }}</dd>{% endif %}
           {% if pkg.activity.created.len > 0 and pkg.activity.downloads >= 0 %}<dt>Asset downloads</dt> <dd><a href="#releases">{{ number(pkg.activity.downloads) }}</a></dd>{% endif %}
           {% if pkg.forks >= 0 %}<dt>Forks</dt> <dd>{{ number(pkg.forks) }}</dd>{% endif %}
-          {% if pkg.releaseUrl.len > 0 %}<dt>Latest release</dt> <dd><a href="{{ pkg.releaseUrl }}">{{ pkg.release }}</a></dd>{% endif %}
+          {% if pkg.nimRequirement.len > 0 %}<dt>Requires Nim</dt> <dd>{{ pkg.nimRequirement }}</dd>{% endif %}
+          {% if pkg.version.len > 0 %}<dt>Development</dt> <dd>{{ pkg.version }}</dd>{% endif %}
+          {% if pkg.stableUrl.len > 0 %}<dt>Stable release</dt> <dd><a href="{{ pkg.stableUrl }}">{{ pkg.stable }}</a></dd>{% endif %}
+          {% if pkg.prereleaseUrl.len > 0 %}<dt>Pre-release</dt> <dd><a href="{{ pkg.prereleaseUrl }}">{{ pkg.prerelease }}</a></dd>{% endif %}
+          {% if pkg.latestTag.len > 0 %}<dt>Latest Git tag</dt> <dd>{{ pkg.latestTag }}</dd>{% endif %}
+          {% if pkg.pnakTag.len > 0 %}<dt>pnak tag</dt> <dd>{{ pkg.pnakTag }}</dd>{% endif %}
           {% if pkg.manifest.len > 0 %}<dt>Manifest</dt> <dd><a href="{{ pkg.manifest }}">{{ pkg.manifestName }}</a></dd>{% endif %}
           {% if pkg.aliases.len > 0 %}<dt>Aliases</dt> <dd>{{ pkg.aliases.join(", ") }}</dd>{% endif %}
         </dl>
