@@ -43,8 +43,8 @@ function prefetch(group, previous) {
 
 function readFile(pkg, key, file, blobs) {
   const path = pkg.source.path + file.name;
-  const match = blobs?.nodes?.find(b => b.path === path && b.oid === file.oid);
-  if (!match) return false;
+  const match = blobs?.nodes?.find(b => b?.path === path && b.oid === file.oid);
+  if (!match || (blobs.partial && match.rawTextBlob == null)) return false;
   if (match.rawTextBlob && Buffer.byteLength(match.rawTextBlob) <= maxBytes) {
     pkg[key] = { ...file, text: match.rawTextBlob };
   }
@@ -106,14 +106,41 @@ async function collectBatch(batch, previous, lookup) {
       paths: [...new Set(group.flatMap(p => missing.get(p).map(({ file }) => p.source.path + file.name)))],
     }));
     for (const [pkg, files] of missing) {
-      if (!extra.has(pkg)) {
-        cachedFiles(pkg, previous.get(pkg), files.map(f => f.key));
-        continue;
+      const blobs = extra.get(pkg)?.blobs;
+      for (const { key, file } of files) {
+        if (readFile(pkg, key, file, blobs)) continue;
+        if (!extra.has(pkg) || blobs?.partial) cachedFiles(pkg, previous.get(pkg), [key]);
       }
-      for (const { key, file } of files) readFile(pkg, key, file, extra.get(pkg)?.blobs);
     }
   }
   return reused;
+}
+
+// GraphQL indices refer to returned nodes, not the order of fullPaths in the
+// query. If a node itself is null, only *unmatched* projects are ambiguous.
+function indexGroup(nodes, errors) {
+  if (!Array.isArray(nodes)) return null;
+  const failed = new Set();
+  let unidentified = false;
+  for (const { path } of errors) {
+    const [, field, index] = path;
+    if (field !== 'nodes' || !Number.isInteger(index) || index < 0 || index >= nodes.length) return null;
+    const item = nodes[index];
+    if (!item?.fullPath) {
+      unidentified = true;
+    } else if (path[3] === 'repository' && path[4] === 'blobs' && item.repository) {
+      // A file read failure does not invalidate the tree or other verified
+      // blobs. Retry missing content by path, never a confirmed deletion.
+      item.repository.blobs = { ...item.repository.blobs, partial: true };
+    } else {
+      failed.add(item);
+    }
+  }
+  const byPath = new Map();
+  for (const item of nodes) {
+    if (item?.fullPath) byPath.set(item.fullPath.toLowerCase(), item);
+  }
+  return { byPath, failed, unidentified };
 }
 
 // GitLab's hourly limit applies to the whole queue. Never retry before the
@@ -132,9 +159,10 @@ export async function enrichGitlab(packages, previous, wait) {
       requests++;
       try {
         const body = await get(endpoint, 16 * 1024 * 1024, { method: 'POST', headers, body: JSON.stringify({ query }) });
-        const { data, errors } = JSON.parse(body);
-        if (!data || errors?.length) throw new Error(errors?.[0]?.message || 'No data from GitLab GraphQL');
-        return data;
+        const { data, errors = [] } = JSON.parse(body);
+        if (!data) throw new Error(errors[0]?.message || 'No data from GitLab GraphQL');
+        if (errors.length) console.warn(`GitLab: partial GraphQL response (${errors.length} errors)`);
+        return { data, errors };
       } catch (error) {
         if (error.status === 401 && auth) {
           token = undefined;
@@ -150,6 +178,14 @@ export async function enrichGitlab(packages, previous, wait) {
     }
   }
 
+  async function split(batch, options, auth) {
+    if (batch.length < 2) return new Map();
+    const half = Math.floor(batch.length / 2);
+    const first = await lookup(batch.slice(0, half), options, auth);
+    const second = await lookup(batch.slice(half), options, auth);
+    return new Map([...first, ...second]);
+  }
+
   // Map entries are authoritative, including null for a missing or private
   // repository. An absent key means its request failed and permits fallback.
   async function lookup(batch, options, auth = !!token) {
@@ -160,28 +196,48 @@ export async function enrichGitlab(packages, previous, wait) {
     const query = `query { ${fields.join('\n')} }`;
     try {
       if (query.length > 10_000) throw new Error('GitLab query too long');
-      const data = await request(query, auth);
+      const { data, errors } = await request(query, auth);
+      const aliases = groups.map((_, i) => `p${i}`);
+      if (errors.some(e => !Array.isArray(e.path) || !aliases.includes(e.path[0]))) {
+        return split(batch, options, auth);
+      }
+
       const projects = new Map();
+      const retry = [], anonymous = [];
       for (const [i, group] of groups.entries()) {
-        const byPath = new Map();
-        for (const item of data[`p${i}`].nodes) {
-          if (item?.visibility !== 'public') continue;
-          // A public project can restrict its repository to members. Do not
-          // publish content obtained with membership privileges.
-          if (auth && item.maxAccessLevel?.integerValue !== 0) return lookup(batch, options, false);
-          byPath.set(item.fullPath.toLowerCase(), item.repository);
+        const alias = aliases[i];
+        const result = indexGroup(data[alias]?.nodes, errors.filter(e => e.path[0] === alias));
+        if (!result) {
+          retry.push(...group);
+          continue;
         }
-        for (const pkg of group) projects.set(pkg, byPath.get(pkg.source.gitlab.toLowerCase()) ?? null);
+        for (const pkg of group) {
+          const item = result.byPath.get(pkg.source.gitlab.toLowerCase());
+          if (result.failed.has(item) && (!item.visibility || item.visibility === 'public')) continue;
+          if (!item && result.unidentified) {
+            retry.push(pkg);
+          } else if (item?.visibility !== 'public') {
+            projects.set(pkg, null);
+          } else if (auth && item.maxAccessLevel?.integerValue !== 0) {
+            // A public project can restrict its repository to members.
+            anonymous.push(pkg);
+          } else {
+            projects.set(pkg, item.repository);
+          }
+        }
+      }
+      if (retry.length && batch.length > 1) {
+        const recovered = retry.length === 1 ? await lookup(retry, options, auth) : await split(retry, options, auth);
+        for (const [pkg, repo] of recovered) projects.set(pkg, repo);
+      }
+      if (anonymous.length) {
+        const verified = await lookup(anonymous, options, false);
+        for (const [pkg, repo] of verified) projects.set(pkg, repo);
       }
       return projects;
     } catch (error) {
       const splittable = error.name === 'TimeoutError' || /complexity|query too long|too large|timed? out/i.test(error.message);
-      if (batch.length > 1 && splittable) {
-        const half = Math.floor(batch.length / 2);
-        const first = await lookup(batch.slice(0, half), options, auth);
-        const second = await lookup(batch.slice(half), options, auth);
-        return new Map([...first, ...second]);
-      }
+      if (batch.length > 1 && splittable) return split(batch, options, auth);
       if (error.status === 429) rateLimited = true;
       console.warn(`GitLab: ${error.message}; using cached files where available`);
       return new Map();
