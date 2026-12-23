@@ -46,8 +46,16 @@ Open <http://localhost:8000/>. Serve `public/` at the site root over HTTP, not `
 | Command | Data |
 | --- | --- |
 | `NIMDIR_GITHUB=1 nimble make` | Full catalogue and stats via authenticated [GitHub CLI](https://cli.github.com/) (`gh auth login` or `GH_TOKEN`). Reuses cached source blobs by ID. |
-| `nimble make` | Token-free fallback using raw files; fewer stats and README previews, subject to rate limits. |
+| `nimble make` | Token-free fallback using GitLab GraphQL and raw files on other hosts; fewer stats and README previews, subject to rate limits. |
 | `NIMDIR_SOURCE=.cache/sources.json nimble make` | Rebuild offline from the last successful download. |
+
+## Source requests and rate limits
+
+GitLab.com needs **no token**. The builder batches public projects in GraphQL, prefetches common files on a cold build and checks cached files by Git blob ID on subsequent builds. Changed or unusual filenames, subdirectories and large trees can require extra queries. A `429` pauses only GitLab; the builder honours `Retry-After`, with at most two retries and two minutes of total waiting before falling back to available cached files.
+
+For shared runners that hit [GitLab.com rate limits](https://docs.gitlab.com/user/gitlab_com/rate_limits/#rate-limits-by-plan), optionally set `GITLAB_TOKEN` in the environment or as a **GitHub Actions repository secret**. Use an expiring [personal access token](https://docs.gitlab.com/user/profile/personal_access_tokens/) with only `read_api`, preferably from an account without private project access. The workflow only passes it to the full build on `master`, never to pull requests. Do not commit the token.
+
+GitHub GraphQL fetches metadata and file IDs for 30 packages at a time. Small sets of changed files ride along with the next batch; larger sets and additional release pages are queried separately to stay within GitHub's query limits.
 
 ## Checks and deployment
 

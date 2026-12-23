@@ -55,6 +55,7 @@ jobs:
         if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLAB_TOKEN: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/master' && secrets.GITLAB_TOKEN || '' }}
           NIMDIR_GITHUB: '1'
         run: |
           # Read history only from the last successful deployment. The PR
