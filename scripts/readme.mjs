@@ -11,12 +11,16 @@ export function renderReadme(file, source) {
   const slugger = new GithubSlugger();
   const headings = new Set();
   const unnumbered = new Map();
+  const simplified = new Map();
+  const key = slug => slug.replace(/[-\ufe0f]/g, '');
   const markdown = new Marked({ renderer: {
     heading({ tokens, depth }) {
       const title = this.parser.parseInline(tokens);
       const plain = /[<&]/.test(title) ? DomUtils.textContent(parseDocument(title)) : title;
       const slug = slugger.slug(plain);
       headings.add(slug);
+      const shortKey = key(slug);
+      if (shortKey) simplified.set(shortKey, simplified.has(shortKey) ? null : slug);
       // Some tables of contents omit the section numbers (1.2. Setup).
       if (/^\d+(?:\.\d+)*\.\s/.test(plain)) {
         const short = slug.replace(/^\d+-/, '');
@@ -34,11 +38,20 @@ export function renderReadme(file, source) {
     ? `<pre>${file.text.replaceAll('&', '&amp;').replaceAll('<', '&lt;')}</pre>`
     : markdown.parse(file.text);
 
+  let explicit;
   function localAnchor(value) {
-    const id = value.slice(1);
+    let id;
+    try { id = decodeURIComponent(value.slice(1)); } catch { return ''; }
+    if (!id) return '#readme';
     const lower = id.toLowerCase();
-    const heading = headings.has(lower) ? lower : unnumbered.get(lower);
-    return '#readme-' + (heading || id);
+    if (headings.has(lower)) return '#readme-' + encodeURIComponent(lower);
+    // Raw HTML can define a target after the table of contents.
+    explicit ??= new Set(DomUtils.findAll(el => el.attribs.id || (el.name === 'a' && el.attribs.name),
+      parseDocument(html).children).map(el => el.name === 'a' && el.attribs.name || el.attribs.id));
+    if (explicit.has(id)) return '#readme-' + encodeURIComponent(id);
+    const heading = unnumbered.get(lower) || simplified.get(key(lower));
+    if (heading) return '#readme-' + encodeURIComponent(heading);
+    return lower === 'top' ? '#readme' : '';
   }
 
   function resolve(value, base) {

@@ -129,8 +129,17 @@ test('repeated topic outages keep registered projects by repository, not by name
 
 test('resolve case and section numbering in older README links without guessing ambiguous anchors', () => {
   const html = render('[A](#Usage) [B](#setup) [C](#More) [D](#Raw)\n\n## Usage\n## 1.2. Setup\n## 1.3. More\n## 2.4. More\n<a name="Raw"></a>');
-  for (const id of ['usage', '12-setup', 'More', 'Raw']) assert.ok(html.includes(`href="#readme-${id}"`));
+  for (const id of ['usage', '12-setup', 'Raw']) assert.ok(html.includes(`href="#readme-${id}"`));
+  assert.doesNotMatch(html, /href="#readme-.*?More"/);
   assert.ok(html.includes('id="readme-Raw"'));
+});
+
+test('keep README text when a section is gone and resolve unique decorated headings', () => {
+  const html = render('[API](#quickStart) [Top](#top) [Lost](#missing) [Broken](#%zz)\n\n## 🚀 Quick start');
+  assert.match(html, /href="#readme--quick-start"/);
+  assert.match(html, /href="#readme"/);
+  assert.match(html, />Lost<\/a>/);
+  assert.doesNotMatch(html, /href="(?:#readme-missing|#readme-%|")/);
 });
 
 test('resolve SourceHut file and image links without mistaking other hosts for SourceHut', () => {
