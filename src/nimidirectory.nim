@@ -1,4 +1,4 @@
-import std/[algorithm, json, os, osproc, strutils, times, uri]
+import std/[algorithm, json, os, osproc, strutils, times]
 import nimja
 import nimidirectory/[packages, analytics]
 
@@ -13,7 +13,7 @@ proc boardList(board: Board, limit: int): string =
 proc ecosystemPage(count: int, data: Analytics): string =
   let title = "Nim ecosystem · Nim Package Directory"
   let canonical = origin & "/analytics.html"
-  let image = directoryImage
+  let image = origin & "/previews/analytics.jpg"
   let description = "The Nim ecosystem in numbers: package rankings, new projects, release activity, downloads and the dependencies behind Nim libraries."
   compileTemplateFile(getScriptDir() / "templates/analytics.nimja", escapeWith = htmlEscape)
 
@@ -39,7 +39,7 @@ proc layoutPage(): string =
   let canonical = origin & "@@path@@"
   compileTemplateFile(getScriptDir() / "templates/layout.nimja", escapeWith = htmlEscape)
 
-proc activityPanel(pkg: Package): string =
+proc activityPanel(pkg: Package, panel: JsonNode): string =
   let stats = pkg.activity
   let slices = releaseSplit(stats)
   compileTemplateFile(getScriptDir() / "templates/activity.nimja", escapeWith = htmlEscape)
