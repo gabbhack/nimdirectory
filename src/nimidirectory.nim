@@ -60,6 +60,8 @@ proc main() =
   writeFile("public/js/packages.json", $index)
   if execCmd("node scripts/catalog.mjs") != 0: quit("Could not build the initial catalogue")
   let catalogId = parseFile("public/js/initial.json")["catalogId"].getStr
+  writeFile(".cache/packages.json", $(%packages))
+  if execCmd("node scripts/build.mjs") != 0: quit("Failed to build package history")
   let data = analyze(packages, today)
   for position, pkg in packages:
     writeFile(packageDir / pkg.id & ".html", packagePage(pkg, position, catalogId))
