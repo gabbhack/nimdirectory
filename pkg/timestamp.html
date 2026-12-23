@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,22 +59,29 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:timestamp"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:timestamp"
            data-pagefind-sort="catalog:2727" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">timestamp</h1>
-      <span class="version">0.4.2</span>
+      <h1 itemprop="name">timestamp</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/jackhftang/timestamp.nim">
+      <span class="version">dev 0.4.2</span>
       
       
     </div>
-    <p>An alternative time library</p>
+    <p itemprop="description">An alternative time library</p>
+    <div class="package-actions">
+      <button type="button" data-follow="timestamp" hidden>☆ Follow</button>
+      <button type="button" data-compare="timestamp">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=time">time</a>
+        <a class="tag" href="/categories/time.html">time</a>
       
-        <a class="tag" href="/?tag=timestamp">timestamp</a>
+        <a class="tag" href="/categories/timestamp.html">timestamp</a>
       
     </div>
   </section>
@@ -109,15 +125,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Jack Tang</dd>
-          <dt>Owner</dt> <dd>jackhftang</dd>
+          <dt>Owner</dt> <dd><a href="/author/jackhftang.html">jackhftang</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2021-04-01</dd>
           <dt>Stars</dt> <dd>13</dd>
           
           <dt>Forks</dt> <dd>0</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/jackhftang/timestamp.nim/releases/tag/0.4.2">0.4.2</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.0.0</dd>
+          <dt>Development</dt> <dd>0.4.2</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/jackhftang/timestamp.nim/releases/tag/0.4.2">0.4.2</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>0.4.2</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/jackhftang/timestamp.nim/blob/HEAD/timestamp.nimble">timestamp.nimble</a></dd>
           
         </dl>
@@ -125,7 +146,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.0.0</a></li>
             
@@ -138,12 +159,31 @@
           <ul><li><a href="/pkg/nostr.html">nostr</a></li><li><a href="/pkg/zoominvitr.html">zoominvitr</a></li><li><a href="/pkg/taskqueue.html">taskqueue</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/timestamp.xml">RSS</a> · <a href="/feed/pkg/timestamp.atom.xml">Atom</a> · <a href="/api/v1/packages/timestamp.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/timestamp/version.svg" alt="Nim Directory · 0.4.2">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/timestamp/version.svg)](https://nimble.eu.org/pkg/timestamp.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/timestamp/used.svg" alt="used by · 3">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/timestamp/used.svg)](https://nimble.eu.org/pkg/timestamp.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/timestamp/nim.svg" alt="Nim · &gt;= 1.0.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/timestamp/nim.svg)](https://nimble.eu.org/pkg/timestamp.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/timestamp/docs.svg" alt="docs · external">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/timestamp/docs.svg)](https://nimble.eu.org/pkg/timestamp.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/timestamp/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/timestamp/coverage.svg)](https://nimble.eu.org/pkg/timestamp.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/timestamp/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/timestamp/dependencies.svg)](https://nimble.eu.org/pkg/timestamp.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/timestamp/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/timestamp/builds.svg)](https://nimble.eu.org/pkg/timestamp.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=timestamp">Examples <span>6</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>10</span></a>
         
         <a href="https://github.com/jackhftang/timestamp.nim/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -183,6 +223,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2020-05-07.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>2,092</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>3</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>6</dd></div></dl><p>Documentation status · external.</p></section></div>
   
 </section>
 
@@ -195,70 +236,70 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/jackhftang/timestamp.nim/releases/tag/0.4.2">0.4.2</a><time datetime="2021-04-01">2021-04-01</time></td>
+          <td><a href="/versions/timestamp/0.4.2.html">0.4.2</a> <a href="https://github.com/jackhftang/timestamp.nim/releases/tag/0.4.2" aria-label="Release notes for 0.4.2">↗</a><time datetime="2021-04-01">2021-04-01</time></td>
           <td>2021-04-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/jackhftang/timestamp.nim/releases/tag/0.4.1">0.4.1</a><time datetime="2020-11-02">2020-11-02</time></td>
+          <td><a href="/versions/timestamp/0.4.1.html">0.4.1</a> <a href="https://github.com/jackhftang/timestamp.nim/releases/tag/0.4.1" aria-label="Release notes for 0.4.1">↗</a><time datetime="2020-11-02">2020-11-02</time></td>
           <td>2020-11-02</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/jackhftang/timestamp.nim/releases/tag/0.4.0">0.4.0</a><time datetime="2020-10-31">2020-10-31</time></td>
+          <td><a href="/versions/timestamp/0.4.0.html">0.4.0</a> <a href="https://github.com/jackhftang/timestamp.nim/releases/tag/0.4.0" aria-label="Release notes for 0.4.0">↗</a><time datetime="2020-10-31">2020-10-31</time></td>
           <td>2020-10-31</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/jackhftang/timestamp.nim/releases/tag/0.3.0">0.3.0</a><time datetime="2020-06-10">2020-06-10</time></td>
+          <td><a href="/versions/timestamp/0.3.0.html">0.3.0</a> <a href="https://github.com/jackhftang/timestamp.nim/releases/tag/0.3.0" aria-label="Release notes for 0.3.0">↗</a><time datetime="2020-06-10">2020-06-10</time></td>
           <td>2020-06-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/jackhftang/timestamp.nim/releases/tag/0.2.3">0.2.3</a><time datetime="2020-05-22">2020-05-22</time></td>
+          <td><a href="/versions/timestamp/0.2.3.html">0.2.3</a> <a href="https://github.com/jackhftang/timestamp.nim/releases/tag/0.2.3" aria-label="Release notes for 0.2.3">↗</a><time datetime="2020-05-22">2020-05-22</time></td>
           <td>2020-05-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/jackhftang/timestamp.nim/releases/tag/0.2.2">0.2.2</a><time datetime="2020-05-22">2020-05-22</time></td>
+          <td><a href="/versions/timestamp/0.2.2.html">0.2.2</a> <a href="https://github.com/jackhftang/timestamp.nim/releases/tag/0.2.2" aria-label="Release notes for 0.2.2">↗</a><time datetime="2020-05-22">2020-05-22</time></td>
           <td>2020-05-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/jackhftang/timestamp.nim/releases/tag/0.2.1">0.2.1</a><time datetime="2020-05-22">2020-05-22</time></td>
+          <td><a href="/versions/timestamp/0.2.1.html">0.2.1</a> <a href="https://github.com/jackhftang/timestamp.nim/releases/tag/0.2.1" aria-label="Release notes for 0.2.1">↗</a><time datetime="2020-05-22">2020-05-22</time></td>
           <td>2020-05-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/jackhftang/timestamp.nim/releases/tag/0.2.0">0.2.0</a><time datetime="2020-05-17">2020-05-17</time></td>
+          <td><a href="/versions/timestamp/0.2.0.html">0.2.0</a> <a href="https://github.com/jackhftang/timestamp.nim/releases/tag/0.2.0" aria-label="Release notes for 0.2.0">↗</a><time datetime="2020-05-17">2020-05-17</time></td>
           <td>2020-05-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/jackhftang/timestamp.nim/releases/tag/0.1.5">0.1.5</a><time datetime="2020-05-13">2020-05-13</time></td>
+          <td><a href="/versions/timestamp/0.1.5.html">0.1.5</a> <a href="https://github.com/jackhftang/timestamp.nim/releases/tag/0.1.5" aria-label="Release notes for 0.1.5">↗</a><time datetime="2020-05-13">2020-05-13</time></td>
           <td>2020-05-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/jackhftang/timestamp.nim/releases/tag/0.1.4">0.1.4</a><time datetime="2020-05-07">2020-05-07</time></td>
+          <td><a href="/versions/timestamp/0.1.4.html">0.1.4</a> <a href="https://github.com/jackhftang/timestamp.nim/releases/tag/0.1.4" aria-label="Release notes for 0.1.4">↗</a><time datetime="2020-05-07">2020-05-07</time></td>
           <td>2020-05-07</td>
           <td>—</td>
           
@@ -270,6 +311,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>3</dd></dl>
+    
+    
+    <a href="/compare.html?packages=timestamp#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to timestamp</h3><ul><li><a href="/pkg/chrono.html">chrono</a> <small>#timestamp</small></li><li><a href="/pkg/metronome.html">metronome</a> <small>#time</small></li><li><a href="/pkg/otp.html">otp</a> <small>#time</small></li></ul><a href="/compare.html?packages=timestamp,chrono,metronome,otp">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/timezones.html">timezones</a> <small>2 shared consumers</small></li><li><a href="/pkg/yaml.html">yaml</a> <small>2 shared consumers</small></li><li><a href="/pkg/puppy.html">puppy</a> <small>2 shared consumers</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/eternity.html">eternity</a> <small>#time</small></li><li><a href="/pkg/systimes.html">systimes</a> <small>#time</small></li><li><a href="/pkg/ago.html">ago</a> <small>#time</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/timecop.html">timecop</a> <small>#time</small></li><li><a href="/pkg/timespec_get.html">timespec_get</a> <small>#time</small></li><li><a href="/pkg/ms.html">ms</a> <small>#time</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/taskqueue.html">taskqueue</a></li><li><a href="/pkg/lrucache.html">lrucache</a></li><li><a href="/pkg/xgboost.nim.html">xgboost.nim</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-timestampnim">Timestamp.nim</h1>
@@ -414,7 +460,16 @@ assert (t - t0).inNanoSecond <span class="hljs-keyword">is</span> <span class="h
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

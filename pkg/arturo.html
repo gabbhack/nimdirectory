@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,34 +59,41 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:arturo"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:arturo"
            data-pagefind-sort="catalog:128" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">arturo</h1>
+      <h1 itemprop="name">arturo</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/arturo-lang/arturo">
       
       
       
     </div>
-    <p>Simple, modern and portable interpreted programming language for efficient scripting</p>
+    <p itemprop="description">Simple, modern and portable interpreted programming language for efficient scripting</p>
+    <div class="package-actions">
+      <button type="button" data-follow="arturo" hidden>☆ Follow</button>
+      <button type="button" data-compare="arturo">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=nim">nim</a>
+        <a class="tag" href="/categories/nim.html">nim</a>
       
-        <a class="tag" href="/?tag=vm">vm</a>
+        <a class="tag" href="/categories/vm.html">vm</a>
       
-        <a class="tag" href="/?tag=programming">programming</a>
+        <a class="tag" href="/categories/programming.html">programming</a>
       
-        <a class="tag" href="/?tag=rebol">rebol</a>
+        <a class="tag" href="/categories/rebol.html">rebol</a>
       
-        <a class="tag" href="/?tag=ruby">ruby</a>
+        <a class="tag" href="/categories/ruby.html">ruby</a>
       
-        <a class="tag" href="/?tag=haskell">haskell</a>
+        <a class="tag" href="/categories/haskell.html">haskell</a>
       
-        <a class="tag" href="/?tag=functional">functional</a>
+        <a class="tag" href="/categories/functional.html">functional</a>
       
-        <a class="tag" href="/?tag=homoiconic">homoiconic</a>
+        <a class="tag" href="/categories/homoiconic.html">homoiconic</a>
       
     </div>
   </section>
@@ -121,27 +137,51 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           
-          <dt>Owner</dt> <dd>arturo-lang</dd>
+          <dt>Owner</dt> <dd><a href="/author/arturo-lang.html">arturo-lang</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-12-19</dd>
           <dt>Stars</dt> <dd>902</dd>
-          <dt>Asset downloads</dt> <dd><a href="#releases">20,815</a></dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">20,825</a></dd>
           <dt>Forks</dt> <dd>41</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.11.1">v0.11.1</a></dd>
+          
+          
+          <dt>Stable release</dt> <dd><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.11.1">v0.11.1</a></dd>
+          <dt>Pre-release</dt> <dd><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.82-pre2">v0.9.82-pre2</a></dd>
+          <dt>Latest Git tag</dt> <dd>v0.11.1</dd>
+          
           
           
         </dl>
       </details>
       
       
+      <p>Updates · <a href="/feed/pkg/arturo.xml">RSS</a> · <a href="/feed/pkg/arturo.atom.xml">Atom</a> · <a href="/api/v1/packages/arturo.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/arturo/version.svg" alt="Nim Directory · v0.11.1">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/arturo/version.svg)](https://nimble.eu.org/pkg/arturo.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/arturo/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/arturo/used.svg)](https://nimble.eu.org/pkg/arturo.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/arturo/nim.svg" alt="Nim · unknown">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/arturo/nim.svg)](https://nimble.eu.org/pkg/arturo.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/arturo/docs.svg" alt="docs · external">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/arturo/docs.svg)](https://nimble.eu.org/pkg/arturo.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/arturo/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/arturo/coverage.svg)](https://nimble.eu.org/pkg/arturo.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/arturo/dependencies.svg" alt="dependencies · unknown">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/arturo/dependencies.svg)](https://nimble.eu.org/pkg/arturo.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/arturo/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/arturo/builds.svg)](https://nimble.eu.org/pkg/arturo.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>28</span></a>
         
         <a href="https://github.com/arturo-lang/arturo/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -155,7 +195,7 @@
   </dl>
   <p>Repository created 2019-09-22. <a href="/about.html#statistics">How stats are collected</a></p>
   
-    <p><a href="#releases">20,815 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+    <p><a href="#releases">20,825 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
   
   
     <figure class="chart">
@@ -185,6 +225,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2020-10-05.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>3</dd></div><div><dt>Median days apart</dt><dd>169</dd></div><div><dt>Days since last</dt><dd>4</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · external.</p></section></div>
   
 </section>
 
@@ -193,17 +234,17 @@
       <div class="download-summary">
         <div>
           <h2>Release file downloads</h2>
-          <strong>20,815</strong>
+          <strong>20,825</strong>
           <span>All versions · all time</span>
         </div>
         
           <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="40.00960845544079 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="40.0 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="34.6865241412443 100" stroke-dashoffset="-40.00960845544079" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="34.66986794717887 100" stroke-dashoffset="-40.0" transform="rotate(-90 51 51)"/>
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="25.303867403314918 100" stroke-dashoffset="-74.69613259668509" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="25.330132052821128 100" stroke-dashoffset="-74.66986794717887" transform="rotate(-90 51 51)"/>
             
           </svg>
           <dl class="split-key">
@@ -218,196 +259,196 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.11.1">v0.11.1</a><time datetime="2026-12-19">2026-12-19</time></td>
+          <td><a href="/versions/arturo/v0.11.1.html">v0.11.1</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.11.1" aria-label="Release notes for v0.11.1">↗</a><time datetime="2026-12-19">2026-12-19</time></td>
           <td>2026-12-19</td>
-          <td>477</td>
+          <td>485</td>
           <td>2.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.11.0">v0.11.0</a><time datetime="2026-12-12">2026-12-12</time></td>
+          <td><a href="/versions/arturo/v0.11.0.html">v0.11.0</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.11.0" aria-label="Release notes for v0.11.0">↗</a><time datetime="2026-12-12">2026-12-12</time></td>
           <td>2026-12-12</td>
           <td>943</td>
           <td>4.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.10.0">v0.10.0</a><time datetime="2026-01-15">2026-01-15</time></td>
+          <td><a href="/versions/arturo/v0.10.0.html">v0.10.0</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.10.0" aria-label="Release notes for v0.10.0">↗</a><time datetime="2026-01-15">2026-01-15</time></td>
           <td>2026-01-15</td>
-          <td>8,328</td>
+          <td>8,330</td>
           <td>40.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.83">v0.9.83</a><time datetime="2023-02-10">2023-02-10</time></td>
+          <td><a href="/versions/arturo/v0.9.83.html">v0.9.83</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.83" aria-label="Release notes for v0.9.83">↗</a><time datetime="2023-02-10">2023-02-10</time></td>
           <td>2023-02-10</td>
           <td>7,220</td>
           <td>34.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.82">v0.9.82</a><time datetime="2023-02-09">2023-02-09</time></td>
+          <td><a href="/versions/arturo/v0.9.82.html">v0.9.82</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.82" aria-label="Release notes for v0.9.82">↗</a><time datetime="2023-02-09">2023-02-09</time></td>
           <td>2023-02-09</td>
           <td>222</td>
           <td>1.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.82-pre2">v0.9.82-pre2</a> <small>Pre-release</small><time datetime="2023-02-08">2023-02-08</time></td>
+          <td><a href="/versions/arturo/v0.9.82-pre2.html">v0.9.82-pre2</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.82-pre2" aria-label="Release notes for v0.9.82-pre2">↗</a> <small>Pre-release</small><time datetime="2023-02-08">2023-02-08</time></td>
           <td>2023-02-08</td>
           <td>158</td>
           <td>0.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.80">v0.9.80</a><time datetime="2022-03-18">2022-03-18</time></td>
+          <td><a href="/versions/arturo/v0.9.80.html">v0.9.80</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.80" aria-label="Release notes for v0.9.80">↗</a><time datetime="2022-03-18">2022-03-18</time></td>
           <td>2022-03-18</td>
           <td>1,240</td>
           <td>6.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.78">v0.9.78</a><time datetime="2021-11-25">2021-11-25</time></td>
+          <td><a href="/versions/arturo/v0.9.78.html">v0.9.78</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.78" aria-label="Release notes for v0.9.78">↗</a><time datetime="2021-11-25">2021-11-25</time></td>
           <td>2021-11-25</td>
           <td>332</td>
           <td>1.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.77">v0.9.77</a><time datetime="2021-06-05">2021-06-05</time></td>
+          <td><a href="/versions/arturo/v0.9.77.html">v0.9.77</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.77" aria-label="Release notes for v0.9.77">↗</a><time datetime="2021-06-05">2021-06-05</time></td>
           <td>2021-06-05</td>
           <td>664</td>
           <td>3.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.76">v0.9.76</a><time datetime="2021-05-13">2021-05-13</time></td>
+          <td><a href="/versions/arturo/v0.9.76.html">v0.9.76</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.76" aria-label="Release notes for v0.9.76">↗</a><time datetime="2021-05-13">2021-05-13</time></td>
           <td>2021-05-13</td>
           <td>246</td>
           <td>1.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.75">v0.9.75</a><time datetime="2021-04-15">2021-04-15</time></td>
+          <td><a href="/versions/arturo/v0.9.75.html">v0.9.75</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.75" aria-label="Release notes for v0.9.75">↗</a><time datetime="2021-04-15">2021-04-15</time></td>
           <td>2021-04-15</td>
           <td>356</td>
           <td>1.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.7.4">v0.9.7.4</a><time datetime="2021-03-20">2021-03-20</time></td>
+          <td><a href="/versions/arturo/v0.9.7.4.html">v0.9.7.4</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.7.4" aria-label="Release notes for v0.9.7.4">↗</a><time datetime="2021-03-20">2021-03-20</time></td>
           <td>2021-03-20</td>
           <td>184</td>
           <td>0.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.7.2">v0.9.7.2</a><time datetime="2021-03-04">2021-03-04</time></td>
+          <td><a href="/versions/arturo/v0.9.7.2.html">v0.9.7.2</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.7.2" aria-label="Release notes for v0.9.7.2">↗</a><time datetime="2021-03-04">2021-03-04</time></td>
           <td>2021-03-04</td>
           <td>178</td>
           <td>0.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.7">v0.9.7</a><time datetime="2021-02-12">2021-02-12</time></td>
+          <td><a href="/versions/arturo/v0.9.7.html">v0.9.7</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.7" aria-label="Release notes for v0.9.7">↗</a><time datetime="2021-02-12">2021-02-12</time></td>
           <td>2021-02-12</td>
           <td>111</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.6.5">v0.9.6.5</a><time datetime="2021-02-04">2021-02-04</time></td>
+          <td><a href="/versions/arturo/v0.9.6.5.html">v0.9.6.5</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.6.5" aria-label="Release notes for v0.9.6.5">↗</a><time datetime="2021-02-04">2021-02-04</time></td>
           <td>2021-02-04</td>
           <td>45</td>
           <td>0.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.6.1">v0.9.6.1</a><time datetime="2021-02-01">2021-02-01</time></td>
+          <td><a href="/versions/arturo/v0.9.6.1.html">v0.9.6.1</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.6.1" aria-label="Release notes for v0.9.6.1">↗</a><time datetime="2021-02-01">2021-02-01</time></td>
           <td>2021-02-01</td>
           <td>39</td>
           <td>0.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.6">v0.9.6</a><time datetime="2021-01-20">2021-01-20</time></td>
+          <td><a href="/versions/arturo/v0.9.6.html">v0.9.6</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.6" aria-label="Release notes for v0.9.6">↗</a><time datetime="2021-01-20">2021-01-20</time></td>
           <td>2021-01-20</td>
           <td>44</td>
           <td>0.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.5">v0.9.5</a><time datetime="2020-11-02">2020-11-02</time></td>
+          <td><a href="/versions/arturo/v0.9.5.html">v0.9.5</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.5" aria-label="Release notes for v0.9.5">↗</a><time datetime="2020-11-02">2020-11-02</time></td>
           <td>2020-11-02</td>
           <td>28</td>
           <td>0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/0.9.4">0.9.4</a><time datetime="2020-09-28">2020-09-28</time></td>
+          <td><a href="/versions/arturo/0.9.4.html">0.9.4</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/0.9.4" aria-label="Release notes for 0.9.4">↗</a><time datetime="2020-09-28">2020-09-28</time></td>
           <td>2020-09-28</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.4.0">v0.4.0</a><time datetime="2019-11-11">2019-11-11</time></td>
+          <td><a href="/versions/arturo/v0.4.0.html">v0.4.0</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.4.0" aria-label="Release notes for v0.4.0">↗</a><time datetime="2019-11-11">2019-11-11</time></td>
           <td>2019-11-11</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.9">v0.3.9</a><time datetime="2019-10-19">2019-10-19</time></td>
+          <td><a href="/versions/arturo/v0.3.9.html">v0.3.9</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.9" aria-label="Release notes for v0.3.9">↗</a><time datetime="2019-10-19">2019-10-19</time></td>
           <td>2019-10-19</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.8">v0.3.8</a><time datetime="2019-10-16">2019-10-16</time></td>
+          <td><a href="/versions/arturo/v0.3.8.html">v0.3.8</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.8" aria-label="Release notes for v0.3.8">↗</a><time datetime="2019-10-16">2019-10-16</time></td>
           <td>2019-10-16</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.7">v0.3.7</a><time datetime="2019-10-11">2019-10-11</time></td>
+          <td><a href="/versions/arturo/v0.3.7.html">v0.3.7</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.7" aria-label="Release notes for v0.3.7">↗</a><time datetime="2019-10-11">2019-10-11</time></td>
           <td>2019-10-11</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.6">v0.3.6</a><time datetime="2019-10-09">2019-10-09</time></td>
+          <td><a href="/versions/arturo/v0.3.6.html">v0.3.6</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.6" aria-label="Release notes for v0.3.6">↗</a><time datetime="2019-10-09">2019-10-09</time></td>
           <td>2019-10-09</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.5">v0.3.5</a><time datetime="2019-10-07">2019-10-07</time></td>
+          <td><a href="/versions/arturo/v0.3.5.html">v0.3.5</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.5" aria-label="Release notes for v0.3.5">↗</a><time datetime="2019-10-07">2019-10-07</time></td>
           <td>2019-10-07</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.4">v0.3.4</a><time datetime="2019-10-05">2019-10-05</time></td>
+          <td><a href="/versions/arturo/v0.3.4.html">v0.3.4</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.4" aria-label="Release notes for v0.3.4">↗</a><time datetime="2019-10-05">2019-10-05</time></td>
           <td>2019-10-05</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.3">v0.3.3</a><time datetime="2019-10-01">2019-10-01</time></td>
+          <td><a href="/versions/arturo/v0.3.3.html">v0.3.3</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.3" aria-label="Release notes for v0.3.3">↗</a><time datetime="2019-10-01">2019-10-01</time></td>
           <td>2019-10-01</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.1">v0.3.1</a><time datetime="2019-09-27">2019-09-27</time></td>
+          <td><a href="/versions/arturo/v0.3.1.html">v0.3.1</a> <a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.1" aria-label="Release notes for v0.3.1">↗</a><time datetime="2019-09-27">2019-09-27</time></td>
           <td>2019-09-27</td>
           <td>—</td>
           <td>—</td>
@@ -419,6 +460,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    <p>Partial graph · missing manifest data</p>
+    
+    <a href="/compare.html?packages=arturo#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to arturo</h3><ul><li><a href="/pkg/metacall.html">metacall</a> <small>#ruby</small></li><li><a href="/pkg/vancode.html">vancode</a> <small>#vm</small></li><li><a href="/pkg/chronos.html">chronos</a> <small>programming</small></li></ul><a href="/compare.html?packages=arturo,metacall,vancode,chronos">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/ruby.html">ruby</a> <small>#ruby</small></li><li><a href="/pkg/NPython.html">NPython</a> <small>#vm</small></li><li><a href="/pkg/results.html">results</a> <small>#functional</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/treesitter_haskell.html">treesitter_haskell</a> <small>#haskell</small></li><li><a href="/pkg/treesitter_ruby.html">treesitter_ruby</a> <small>#ruby</small></li><li><a href="/pkg/libvirt.html">libvirt</a> <small>#vm</small></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <div align="center"><img width="150" src="https://raw.githubusercontent.com/arturo-lang/arturo/HEAD/docs/images/logo.png#gh-light-mode-only" loading="lazy" />
@@ -602,7 +648,16 @@ SOFTWARE.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

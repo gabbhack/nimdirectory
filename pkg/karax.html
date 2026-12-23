@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,26 +59,33 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:karax"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:karax"
            data-pagefind-sort="catalog:1145" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">karax</h1>
-      <span class="version">1.6.0</span>
+      <h1 itemprop="name">karax</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/karaxnim/karax">
+      <span class="version">dev 1.6.0</span>
       
       
     </div>
-    <p>Karax is a framework for developing single page applications in Nim.</p>
+    <p itemprop="description">Karax is a framework for developing single page applications in Nim.</p>
+    <div class="package-actions">
+      <button type="button" data-follow="karax" hidden>☆ Follow</button>
+      <button type="button" data-compare="karax">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=browser">browser</a>
+        <a class="tag" href="/categories/browser.html">browser</a>
       
-        <a class="tag" href="/?tag=DOM">DOM</a>
+        <a class="tag" href="/categories/dom.html">dom</a>
       
-        <a class="tag" href="/?tag=virtual-DOM">virtual-DOM</a>
+        <a class="tag" href="/categories/virtual-dom.html">virtual-dom</a>
       
-        <a class="tag" href="/?tag=UI">UI</a>
+        <a class="tag" href="/categories/ui.html">ui</a>
       
     </div>
   </section>
@@ -113,15 +129,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Andreas Rumpf</dd>
-          <dt>Owner</dt> <dd>karaxnim</dd>
+          <dt>Owner</dt> <dd><a href="/author/karaxnim.html">karaxnim</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-12-03</dd>
           <dt>Stars</dt> <dd>1,166</dd>
           
           <dt>Forks</dt> <dd>94</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/karaxnim/karax/releases/tag/1.6.0">1.6.0</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 0.18.0</dd>
+          <dt>Development</dt> <dd>1.6.0</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/karaxnim/karax/releases/tag/1.6.0">1.6.0</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>1.6.0</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/karaxnim/karax/blob/HEAD/karax.nimble">karax.nimble</a></dd>
           
         </dl>
@@ -129,7 +150,7 @@
       
         <details class="related">
           <summary>Requirements (3)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 0.18.0</a></li>
             
@@ -142,16 +163,35 @@
       
       
         <details class="related" id="used-by">
-          <summary>Used by (13)</summary>
-          <ul><li><a href="/pkg/nexus.html">nexus</a></li><li><a href="/pkg/skybook.html">skybook</a></li><li><a href="/pkg/hotdoc.html">hotdoc</a></li><li><a href="/pkg/kxrouter.html">kxrouter</a></li><li><a href="/pkg/kview.html">kview</a></li><li><a href="/pkg/html2karax.html">html2karax</a></li><li><a href="/pkg/htmlToVdom.html">htmlToVdom</a></li><li><a href="/pkg/parsepage.html">parsepage</a></li><li><a href="/pkg/kroutes.html">kroutes</a></li><li><a href="/pkg/kraut.html">kraut</a></li><li><a href="/pkg/karkas.html">karkas</a></li><li><a href="/pkg/caprese.html">caprese</a></li><li><a href="/pkg/pon2.html">pon2</a></li></ul>
+          <summary>Used by (14)</summary>
+          <ul><li><a href="/pkg/nexus.html">nexus</a></li><li><a href="/pkg/skybook.html">skybook</a></li><li><a href="/pkg/hotdoc.html">hotdoc</a></li><li><a href="/pkg/kxrouter.html">kxrouter</a></li><li><a href="/pkg/kview.html">kview</a></li><li><a href="/pkg/fision.html">fision</a></li><li><a href="/pkg/html2karax.html">html2karax</a></li><li><a href="/pkg/htmlToVdom.html">htmlToVdom</a></li><li><a href="/pkg/parsepage.html">parsepage</a></li><li><a href="/pkg/kroutes.html">kroutes</a></li><li><a href="/pkg/kraut.html">kraut</a></li><li><a href="/pkg/karkas.html">karkas</a></li><li><a href="/pkg/caprese.html">caprese</a></li><li><a href="/pkg/pon2.html">pon2</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/karax.xml">RSS</a> · <a href="/feed/pkg/karax.atom.xml">Atom</a> · <a href="/api/v1/packages/karax.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/karax/version.svg" alt="Nim Directory · 1.6.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/karax/version.svg)](https://nimble.eu.org/pkg/karax.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/karax/used.svg" alt="used by · 14">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/karax/used.svg)](https://nimble.eu.org/pkg/karax.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/karax/nim.svg" alt="Nim · &gt;= 0.18.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/karax/nim.svg)](https://nimble.eu.org/pkg/karax.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/karax/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/karax/docs.svg)](https://nimble.eu.org/pkg/karax.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/karax/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/karax/coverage.svg)](https://nimble.eu.org/pkg/karax.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/karax/dependencies.svg" alt="dependencies · 2">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/karax/dependencies.svg)](https://nimble.eu.org/pkg/karax.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/karax/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/karax/builds.svg)](https://nimble.eu.org/pkg/karax.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=karax">Examples <span>18</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>8</span></a>
         
         <a href="https://github.com/karaxnim/karax/blob/HEAD/readme.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -189,6 +229,11 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2017-11-07.</p><section class="ix-section"><h2>Development</h2><p>Year through 2026-12-23 · commits on the default branch and identified GitHub contributors. New contributors are compared to the prior year.</p><dl class="ix-metrics"><div><dt>Commits · 30d</dt><dd>1</dd></div><div><dt>90d</dt><dd>1</dd></div><div><dt>365d</dt><dd>3</dd></div><div><dt>Active days</dt><dd>3</dd></div><div><dt>Contributors</dt><dd>3</dd></div><div><dt>New</dt><dd>3</dd></div></dl><svg class="ix-calendar" viewBox="0 0 530 70" role="img" aria-label="Commit activity by day, 2025-12-24 to 2026-12-23"><rect x="90" y="20" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-02-27 · 1</title></rect><rect x="280" y="40" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-07-12 · 1</title></rect><rect x="490" y="10" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-12-03 · 1</title></rect></svg>
+    <details><summary>Commit counts by active day</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Commits">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Commits</th></tr></thead>
+    <tbody><tr><td>2026-02-27</td><td>1</td></tr><tr><td>2026-07-12</td><td>1</td></tr><tr><td>2026-12-03</td><td>1</td></tr></tbody></table>
+  </div></div></details></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-23 · median hours for replies, closes and merges. </p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>3</dd></div><div><dt>Issues closed</dt><dd>3</dd></div><div><dt>First reply · h</dt><dd>32.2</dd></div><div><dt>Issue close · h</dt><dd>29</dd></div><div><dt>PR merge · h</dt><dd>0.9</dd></div><div><dt>PR reply rate</dt><dd>0%</dd></div><div><dt>Oldest open · days</dt><dd>3,252</dd></div></dl></section><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>1</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>20</dd></div><div><dt>Commits since release</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>5</dd></div><div><dt>Other owners</dt><dd>5</dd></div><div><dt>All levels · packages</dt><dd>14</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>18</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -201,56 +246,56 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/karaxnim/karax/releases/tag/1.6.0">1.6.0</a><time datetime="2026-12-03">2026-12-03</time></td>
+          <td><a href="/versions/karax/1.6.0.html">1.6.0</a> <a href="https://github.com/karaxnim/karax/releases/tag/1.6.0" aria-label="Release notes for 1.6.0">↗</a><time datetime="2026-12-03">2026-12-03</time></td>
           <td>2026-12-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/karaxnim/karax/releases/tag/1.5.0">1.5.0</a><time datetime="2025-04-10">2025-04-10</time></td>
+          <td><a href="/versions/karax/1.5.0.html">1.5.0</a> <a href="https://github.com/karaxnim/karax/releases/tag/1.5.0" aria-label="Release notes for 1.5.0">↗</a><time datetime="2025-04-10">2025-04-10</time></td>
           <td>2025-04-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/karaxnim/karax/releases/tag/1.4.0">1.4.0</a><time datetime="2025-04-10">2025-04-10</time></td>
+          <td><a href="/versions/karax/1.4.0.html">1.4.0</a> <a href="https://github.com/karaxnim/karax/releases/tag/1.4.0" aria-label="Release notes for 1.4.0">↗</a><time datetime="2025-04-10">2025-04-10</time></td>
           <td>2025-04-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/karaxnim/karax/releases/tag/1.3.3">1.3.3</a><time datetime="2023-11-09">2023-11-09</time></td>
+          <td><a href="/versions/karax/1.3.3.html">1.3.3</a> <a href="https://github.com/karaxnim/karax/releases/tag/1.3.3" aria-label="Release notes for 1.3.3">↗</a><time datetime="2023-11-09">2023-11-09</time></td>
           <td>2023-11-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/karaxnim/karax/releases/tag/1.3.2">1.3.2</a><time datetime="2023-10-21">2023-10-21</time></td>
+          <td><a href="/versions/karax/1.3.2.html">1.3.2</a> <a href="https://github.com/karaxnim/karax/releases/tag/1.3.2" aria-label="Release notes for 1.3.2">↗</a><time datetime="2023-10-21">2023-10-21</time></td>
           <td>2023-10-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/karaxnim/karax/releases/tag/1.3.1">1.3.1</a><time datetime="2023-10-20">2023-10-20</time></td>
+          <td><a href="/versions/karax/1.3.1.html">1.3.1</a> <a href="https://github.com/karaxnim/karax/releases/tag/1.3.1" aria-label="Release notes for 1.3.1">↗</a><time datetime="2023-10-20">2023-10-20</time></td>
           <td>2023-10-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/karaxnim/karax/releases/tag/1.3.0">1.3.0</a><time datetime="2023-03-23">2023-03-23</time></td>
+          <td><a href="/versions/karax/1.3.0.html">1.3.0</a> <a href="https://github.com/karaxnim/karax/releases/tag/1.3.0" aria-label="Release notes for 1.3.0">↗</a><time datetime="2023-03-23">2023-03-23</time></td>
           <td>2023-03-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/karaxnim/karax/releases/tag/1.2.3">1.2.3</a><time datetime="2023-03-02">2023-03-02</time></td>
+          <td><a href="/versions/karax/1.2.3.html">1.2.3</a> <a href="https://github.com/karaxnim/karax/releases/tag/1.2.3" aria-label="Release notes for 1.2.3">↗</a><time datetime="2023-03-02">2023-03-02</time></td>
           <td>2023-03-02</td>
           <td>—</td>
           
@@ -262,6 +307,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>2</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>2</dd><dt>Maximum depth</dt><dd>1</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>14</dd></dl>
+    
+    
+    <a href="/compare.html?packages=karax#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to karax</h3><ul><li><a href="/pkg/nimony~aoughwl~html.html">html</a> <small>aoughwl · Nimony</small> <small>#dom</small></li><li><a href="/pkg/owlkettle.html">owlkettle</a> <small>#ui</small></li><li><a href="/pkg/chopchop.html">chopchop</a> <small>#browser</small></li></ul><a href="/compare.html?packages=karax,nimony~aoughwl~html,owlkettle,chopchop">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/regex.html">regex</a> <small>3 shared consumers</small></li><li><a href="/pkg/cligen.html">cligen</a> <small>3 shared consumers</small></li><li><a href="/pkg/yaml.html">yaml</a> <small>3 shared consumers</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/sigui.html">sigui</a> <small>#ui</small></li><li><a href="/pkg/tiara.html">tiara</a> <small>#ui</small></li><li><a href="/pkg/fidget.html">fidget</a> <small>#ui</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/nimx.html">nimx</a> <small>#ui</small></li><li><a href="/pkg/webview.html">webview</a> <small>#ui</small></li><li><a href="/pkg/wNim.html">wNim</a> <small>#ui</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/scgi.html">scgi</a></li><li><a href="/pkg/zmq.html">zmq</a></li><li><a href="/pkg/opengl.html">opengl</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <p><img src="https://user-images.githubusercontent.com/22755228/117183486-482b2a00-ade0-11eb-88e6-d8eeb28951ca.png" alt="karax" loading="lazy" /></p>
@@ -647,7 +697,16 @@ handlers to avoid compiler complaints.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,54 +59,61 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:metacall"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:metacall"
            data-pagefind-sort="catalog:1376" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">metacall</h1>
-      <span class="version">0.1.0</span>
+      <h1 itemprop="name">metacall</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/metacall/core">
+      <span class="version">dev 0.1.0</span>
       
       
     </div>
-    <p>A library for interoperability between Nim and multiple programming languages</p>
+    <p itemprop="description">A library for interoperability between Nim and multiple programming languages</p>
+    <div class="package-actions">
+      <button type="button" data-follow="metacall" hidden>☆ Follow</button>
+      <button type="button" data-compare="metacall">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=ffi">ffi</a>
+        <a class="tag" href="/categories/ffi.html">ffi</a>
       
-        <a class="tag" href="/?tag=interop">interop</a>
+        <a class="tag" href="/categories/interop.html">interop</a>
       
-        <a class="tag" href="/?tag=interoperability">interoperability</a>
+        <a class="tag" href="/categories/interoperability.html">interoperability</a>
       
-        <a class="tag" href="/?tag=bindings">bindings</a>
+        <a class="tag" href="/categories/bindings.html">bindings</a>
       
-        <a class="tag" href="/?tag=wrapper">wrapper</a>
+        <a class="tag" href="/categories/wrapper.html">wrapper</a>
       
-        <a class="tag" href="/?tag=python">python</a>
+        <a class="tag" href="/categories/python.html">python</a>
       
-        <a class="tag" href="/?tag=nodejs">nodejs</a>
+        <a class="tag" href="/categories/nodejs.html">nodejs</a>
       
-        <a class="tag" href="/?tag=ruby">ruby</a>
+        <a class="tag" href="/categories/ruby.html">ruby</a>
       
-        <a class="tag" href="/?tag=csharp">csharp</a>
+        <a class="tag" href="/categories/csharp.html">csharp</a>
       
-        <a class="tag" href="/?tag=rust">rust</a>
+        <a class="tag" href="/categories/rust.html">rust</a>
       
-        <a class="tag" href="/?tag=c">c</a>
+        <a class="tag" href="/categories/c.html">c</a>
       
-        <a class="tag" href="/?tag=java">java</a>
+        <a class="tag" href="/categories/java.html">java</a>
       
-        <a class="tag" href="/?tag=javascript">javascript</a>
+        <a class="tag" href="/categories/javascript.html">javascript</a>
       
-        <a class="tag" href="/?tag=typescript">typescript</a>
+        <a class="tag" href="/categories/typescript.html">typescript</a>
       
-        <a class="tag" href="/?tag=cobol">cobol</a>
+        <a class="tag" href="/categories/cobol.html">cobol</a>
       
-        <a class="tag" href="/?tag=rpc">rpc</a>
+        <a class="tag" href="/categories/rpc.html">rpc</a>
       
-        <a class="tag" href="/?tag=wasm">wasm</a>
+        <a class="tag" href="/categories/wasm.html">wasm</a>
       
-        <a class="tag" href="/?tag=meta-object-protocol">meta-object-protocol</a>
+        <a class="tag" href="/categories/meta-object-protocol.html">meta-object-protocol</a>
       
     </div>
   </section>
@@ -141,15 +157,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Vicente Eduardo Ferrer Garcia</dd>
-          <dt>Owner</dt> <dd>metacall</dd>
+          <dt>Owner</dt> <dd><a href="/author/metacall.html">metacall</a></dd>
           <dt>License</dt> <dd>Apache-2.0</dd>
           <dt>Last commit</dt> <dd>2026-12-21</dd>
           <dt>Stars</dt> <dd>1,843</dd>
           <dt>Asset downloads</dt> <dd><a href="#releases">15,459</a></dd>
           <dt>Forks</dt> <dd>304</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/metacall/core/releases/tag/v0.9.24">v0.9.24</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.6.0</dd>
+          <dt>Development</dt> <dd>0.1.0</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/metacall/core/releases/tag/v0.9.24">v0.9.24</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v0.9.24</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/metacall/core/blob/HEAD/source/ports/nim_port/metacall.nimble">metacall.nimble</a></dd>
           
         </dl>
@@ -157,7 +178,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.6.0</a></li>
             
@@ -165,12 +186,31 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/metacall.xml">RSS</a> · <a href="/feed/pkg/metacall.atom.xml">Atom</a> · <a href="/api/v1/packages/metacall.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/metacall/version.svg" alt="Nim Directory · v0.9.24">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/metacall/version.svg)](https://nimble.eu.org/pkg/metacall.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/metacall/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/metacall/used.svg)](https://nimble.eu.org/pkg/metacall.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/metacall/nim.svg" alt="Nim · &gt;= 1.6.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/metacall/nim.svg)](https://nimble.eu.org/pkg/metacall.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/metacall/docs.svg" alt="docs · external">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/metacall/docs.svg)](https://nimble.eu.org/pkg/metacall.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/metacall/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/metacall/coverage.svg)](https://nimble.eu.org/pkg/metacall.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/metacall/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/metacall/dependencies.svg)](https://nimble.eu.org/pkg/metacall.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/metacall/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/metacall/builds.svg)](https://nimble.eu.org/pkg/metacall.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=metacall">Examples <span>1</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>160</span></a>
         
         <a href="https://github.com/metacall/core/blob/HEAD/source/ports/nim_port/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -216,6 +256,11 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2023-03-01.</p><section class="ix-section"><h2>Development</h2><p>Year through 2026-12-23 · commits on the default branch and identified GitHub contributors. New contributors are compared to the prior year.</p><dl class="ix-metrics"><div><dt>Commits · 30d</dt><dd>45</dd></div><div><dt>90d</dt><dd>148</dd></div><div><dt>365d</dt><dd>510</dd></div><div><dt>Active days</dt><dd>155</dd></div><div><dt>Contributors</dt><dd>43</dd></div><div><dt>New</dt><dd>39</dd></div></dl><svg class="ix-calendar" viewBox="0 0 530 70" role="img" aria-label="Commit activity by day, 2025-12-24 to 2026-12-23"><rect x="0" y="20" width="9" height="9" rx="1.5" opacity="1"><title>2025-12-26 · 10</title></rect><rect x="0" y="30" width="9" height="9" rx="1.5" opacity="1"><title>2025-12-27 · 4</title></rect><rect x="0" y="50" width="9" height="9" rx="1.5" opacity="1"><title>2025-12-29 · 4</title></rect><rect x="20" y="30" width="9" height="9" rx="1.5" opacity="1"><title>2026-01-10 · 5</title></rect><rect x="30" y="50" width="9" height="9" rx="1.5" opacity="0.85"><title>2026-01-19 · 3</title></rect><rect x="30" y="60" width="9" height="9" rx="1.5" opacity="1"><title>2026-01-20 · 4</title></rect><rect x="50" y="30" width="9" height="9" rx="1.5" opacity="1"><title>2026-01-31 · 4</title></rect><rect x="60" y="60" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-02-10 · 1</title></rect><rect x="70" y="20" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-02-13 · 1</title></rect><rect x="80" y="10" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-02-19 · 1</title></rect><rect x="80" y="30" width="9" height="9" rx="1.5" opacity="1"><title>2026-02-21 · 4</title></rect><rect x="90" y="50" width="9" height="9" rx="1.5" opacity="1"><title>2026-03-02 · 5</title></rect><rect x="100" y="0" width="9" height="9" rx="1.5" opacity="1"><title>2026-03-04 · 6</title></rect><rect x="100" y="10" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-03-05 · 2</title></rect><rect x="100" y="60" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-03-10 · 1</title></rect><rect x="110" y="10" width="9" height="9" rx="1.5" opacity="1"><title>2026-03-12 · 4</title></rect><rect x="110" y="20" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-03-13 · 1</title></rect><rect x="110" y="30" width="9" height="9" rx="1.5" opacity="0.85"><title>2026-03-14 · 3</title></rect><rect x="110" y="50" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-03-16 · 1</title></rect><rect x="110" y="60" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-03-17 · 1</title></rect><rect x="120" y="20" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-03-20 · 2</title></rect><rect x="120" y="30" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-03-21 · 1</title></rect><rect x="120" y="50" width="9" height="9" rx="1.5" opacity="1"><title>2026-03-23 · 4</title></rect><rect x="120" y="60" width="9" height="9" rx="1.5" opacity="1"><title>2026-03-24 · 8</title></rect><rect x="130" y="0" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-03-25 · 2</title></rect><rect x="130" y="10" width="9" height="9" rx="1.5" opacity="1"><title>2026-03-26 · 5</title></rect><rect x="130" y="30" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-03-28 · 1</title></rect><rect x="130" y="50" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-03-30 · 2</title></rect><rect x="140" y="50" width="9" height="9" rx="1.5" opacity="1"><title>2026-04-06 · 7</title></rect><rect x="140" y="60" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-04-07 · 1</title></rect><rect x="150" y="30" width="9" height="9" rx="1.5" opacity="1"><title>2026-04-11 · 10</title></rect><rect x="150" y="40" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-04-12 · 2</title></rect><rect x="150" y="50" width="9" height="9" rx="1.5" opacity="0.85"><title>2026-04-13 · 3</title></rect><rect x="150" y="60" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-04-14 · 1</title></rect><rect x="160" y="0" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-04-15 · 1</title></rect><rect x="160" y="20" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-04-17 · 2</title></rect><rect x="160" y="30" width="9" height="9" rx="1.5" opacity="1"><title>2026-04-18 · 5</title></rect><rect x="170" y="30" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-04-25 · 1</title></rect><rect x="180" y="10" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-04-30 · 1</title></rect><rect x="180" y="40" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-05-03 · 1</title></rect><rect x="180" y="50" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-05-04 · 1</title></rect><rect x="180" y="60" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-05-05 · 2</title></rect><rect x="190" y="0" width="9" height="9" rx="1.5" opacity="1"><title>2026-05-06 · 8</title></rect><rect x="190" y="10" width="9" height="9" rx="1.5" opacity="1"><title>2026-05-07 · 8</title></rect><rect x="190" y="20" width="9" height="9" rx="1.5" opacity="0.85"><title>2026-05-08 · 3</title></rect><rect x="190" y="30" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-05-09 · 1</title></rect><rect x="190" y="50" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-05-11 · 1</title></rect><rect x="190" y="60" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-05-12 · 1</title></rect><rect x="200" y="0" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-05-13 · 1</title></rect><rect x="210" y="0" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-05-20 · 1</title></rect><rect x="210" y="10" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-05-21 · 2</title></rect><rect x="210" y="20" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-05-22 · 2</title></rect><rect x="210" y="30" width="9" height="9" rx="1.5" opacity="1"><title>2026-05-23 · 5</title></rect><rect x="220" y="0" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-05-27 · 1</title></rect><rect x="220" y="10" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-05-28 · 1</title></rect><rect x="220" y="30" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-05-30 · 1</title></rect><rect x="220" y="40" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-05-31 · 1</title></rect><rect x="220" y="50" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-06-01 · 2</title></rect><rect x="230" y="50" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-06-08 · 1</title></rect><rect x="230" y="60" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-06-09 · 1</title></rect><rect x="240" y="0" width="9" height="9" rx="1.5" opacity="0.85"><title>2026-06-10 · 3</title></rect><rect x="240" y="10" width="9" height="9" rx="1.5" opacity="1"><title>2026-06-11 · 15</title></rect><rect x="240" y="20" width="9" height="9" rx="1.5" opacity="1"><title>2026-06-12 · 6</title></rect><rect x="240" y="50" width="9" height="9" rx="1.5" opacity="0.85"><title>2026-06-15 · 3</title></rect><rect x="240" y="60" width="9" height="9" rx="1.5" opacity="1"><title>2026-06-16 · 5</title></rect><rect x="250" y="0" width="9" height="9" rx="1.5" opacity="1"><title>2026-06-17 · 10</title></rect><rect x="250" y="10" width="9" height="9" rx="1.5" opacity="1"><title>2026-06-18 · 4</title></rect><rect x="250" y="60" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-06-23 · 1</title></rect><rect x="260" y="0" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-06-24 · 2</title></rect><rect x="260" y="10" width="9" height="9" rx="1.5" opacity="0.85"><title>2026-06-25 · 3</title></rect><rect x="260" y="20" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-06-26 · 1</title></rect><rect x="260" y="40" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-06-28 · 1</title></rect><rect x="260" y="50" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-06-29 · 1</title></rect><rect x="260" y="60" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-06-30 · 2</title></rect><rect x="270" y="10" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-07-02 · 1</title></rect><rect x="270" y="20" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-07-03 · 1</title></rect><rect x="270" y="30" width="9" height="9" rx="1.5" opacity="1"><title>2026-07-04 · 4</title></rect><rect x="270" y="60" width="9" height="9" rx="1.5" opacity="1"><title>2026-07-07 · 4</title></rect><rect x="280" y="0" width="9" height="9" rx="1.5" opacity="1"><title>2026-07-08 · 8</title></rect><rect x="280" y="10" width="9" height="9" rx="1.5" opacity="1"><title>2026-07-09 · 4</title></rect><rect x="280" y="20" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-07-10 · 2</title></rect><rect x="280" y="30" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-07-11 · 2</title></rect><rect x="280" y="60" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-07-14 · 1</title></rect><rect x="290" y="20" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-07-17 · 2</title></rect><rect x="290" y="30" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-07-18 · 1</title></rect><rect x="290" y="40" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-07-19 · 2</title></rect><rect x="290" y="50" width="9" height="9" rx="1.5" opacity="1"><title>2026-07-20 · 6</title></rect><rect x="290" y="60" width="9" height="9" rx="1.5" opacity="1"><title>2026-07-21 · 5</title></rect><rect x="300" y="0" width="9" height="9" rx="1.5" opacity="1"><title>2026-07-22 · 13</title></rect><rect x="300" y="10" width="9" height="9" rx="1.5" opacity="1"><title>2026-07-23 · 4</title></rect><rect x="310" y="0" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-07-29 · 2</title></rect><rect x="310" y="60" width="9" height="9" rx="1.5" opacity="0.85"><title>2026-08-04 · 3</title></rect><rect x="320" y="0" width="9" height="9" rx="1.5" opacity="1"><title>2026-08-05 · 7</title></rect><rect x="340" y="0" width="9" height="9" rx="1.5" opacity="1"><title>2026-08-19 · 5</title></rect><rect x="340" y="10" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-08-20 · 1</title></rect><rect x="360" y="0" width="9" height="9" rx="1.5" opacity="1"><title>2026-09-02 · 8</title></rect><rect x="360" y="20" width="9" height="9" rx="1.5" opacity="0.85"><title>2026-09-04 · 3</title></rect><rect x="360" y="40" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-09-06 · 1</title></rect><rect x="360" y="60" width="9" height="9" rx="1.5" opacity="1"><title>2026-09-08 · 5</title></rect><rect x="370" y="0" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-09-09 · 1</title></rect><rect x="370" y="20" width="9" height="9" rx="1.5" opacity="1"><title>2026-09-11 · 7</title></rect><rect x="370" y="30" width="9" height="9" rx="1.5" opacity="1"><title>2026-09-12 · 12</title></rect><rect x="370" y="40" width="9" height="9" rx="1.5" opacity="1"><title>2026-09-13 · 8</title></rect><rect x="380" y="10" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-09-17 · 1</title></rect><rect x="380" y="30" width="9" height="9" rx="1.5" opacity="1"><title>2026-09-19 · 4</title></rect><rect x="380" y="40" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-09-20 · 1</title></rect><rect x="380" y="50" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-09-21 · 2</title></rect><rect x="380" y="60" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-09-22 · 1</title></rect><rect x="390" y="0" width="9" height="9" rx="1.5" opacity="0.85"><title>2026-09-23 · 3</title></rect><rect x="390" y="10" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-09-24 · 1</title></rect><rect x="390" y="20" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-09-25 · 2</title></rect><rect x="390" y="30" width="9" height="9" rx="1.5" opacity="1"><title>2026-09-26 · 5</title></rect><rect x="390" y="60" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-09-29 · 2</title></rect><rect x="400" y="0" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-09-30 · 1</title></rect><rect x="410" y="30" width="9" height="9" rx="1.5" opacity="1"><title>2026-10-10 · 4</title></rect><rect x="410" y="60" width="9" height="9" rx="1.5" opacity="1"><title>2026-10-13 · 10</title></rect><rect x="420" y="0" width="9" height="9" rx="1.5" opacity="1"><title>2026-10-14 · 6</title></rect><rect x="420" y="10" width="9" height="9" rx="1.5" opacity="1"><title>2026-10-15 · 5</title></rect><rect x="420" y="20" width="9" height="9" rx="1.5" opacity="1"><title>2026-10-16 · 4</title></rect><rect x="420" y="30" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-10-17 · 2</title></rect><rect x="420" y="60" width="9" height="9" rx="1.5" opacity="1"><title>2026-10-20 · 4</title></rect><rect x="430" y="0" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-10-21 · 1</title></rect><rect x="430" y="10" width="9" height="9" rx="1.5" opacity="1"><title>2026-10-22 · 16</title></rect><rect x="430" y="20" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-10-23 · 1</title></rect><rect x="430" y="30" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-10-24 · 1</title></rect><rect x="440" y="0" width="9" height="9" rx="1.5" opacity="1"><title>2026-10-28 · 8</title></rect><rect x="440" y="10" width="9" height="9" rx="1.5" opacity="0.85"><title>2026-10-29 · 3</title></rect><rect x="440" y="20" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-10-30 · 1</title></rect><rect x="440" y="40" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-11-01 · 1</title></rect><rect x="440" y="50" width="9" height="9" rx="1.5" opacity="0.85"><title>2026-11-02 · 3</title></rect><rect x="440" y="60" width="9" height="9" rx="1.5" opacity="1"><title>2026-11-03 · 7</title></rect><rect x="450" y="0" width="9" height="9" rx="1.5" opacity="1"><title>2026-11-04 · 4</title></rect><rect x="450" y="10" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-11-05 · 2</title></rect><rect x="450" y="20" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-11-06 · 1</title></rect><rect x="450" y="50" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-11-09 · 2</title></rect><rect x="460" y="0" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-11-11 · 1</title></rect><rect x="460" y="10" width="9" height="9" rx="1.5" opacity="0.85"><title>2026-11-12 · 3</title></rect><rect x="460" y="20" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-11-13 · 2</title></rect><rect x="460" y="40" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-11-15 · 1</title></rect><rect x="480" y="10" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-11-26 · 1</title></rect><rect x="480" y="50" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-11-30 · 2</title></rect><rect x="480" y="60" width="9" height="9" rx="1.5" opacity="1"><title>2026-12-01 · 5</title></rect><rect x="490" y="0" width="9" height="9" rx="1.5" opacity="1"><title>2026-12-02 · 6</title></rect><rect x="490" y="10" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-12-03 · 2</title></rect><rect x="490" y="20" width="9" height="9" rx="1.5" opacity="1"><title>2026-12-04 · 12</title></rect><rect x="490" y="30" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-12-05 · 2</title></rect><rect x="490" y="60" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-12-08 · 2</title></rect><rect x="500" y="20" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-12-11 · 1</title></rect><rect x="500" y="30" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-12-12 · 1</title></rect><rect x="500" y="40" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-12-13 · 1</title></rect><rect x="500" y="50" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-12-14 · 1</title></rect><rect x="500" y="60" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-12-15 · 2</title></rect><rect x="510" y="10" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-12-17 · 2</title></rect><rect x="510" y="20" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-12-18 · 2</title></rect><rect x="510" y="50" width="9" height="9" rx="1.5" opacity="0.85"><title>2026-12-21 · 3</title></rect></svg>
+    <details><summary>Commit counts by active day</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Commits">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Commits</th></tr></thead>
+    <tbody><tr><td>2025-12-26</td><td>10</td></tr><tr><td>2025-12-27</td><td>4</td></tr><tr><td>2025-12-29</td><td>4</td></tr><tr><td>2026-01-10</td><td>5</td></tr><tr><td>2026-01-19</td><td>3</td></tr><tr><td>2026-01-20</td><td>4</td></tr><tr><td>2026-01-31</td><td>4</td></tr><tr><td>2026-02-10</td><td>1</td></tr><tr><td>2026-02-13</td><td>1</td></tr><tr><td>2026-02-19</td><td>1</td></tr><tr><td>2026-02-21</td><td>4</td></tr><tr><td>2026-03-02</td><td>5</td></tr><tr><td>2026-03-04</td><td>6</td></tr><tr><td>2026-03-05</td><td>2</td></tr><tr><td>2026-03-10</td><td>1</td></tr><tr><td>2026-03-12</td><td>4</td></tr><tr><td>2026-03-13</td><td>1</td></tr><tr><td>2026-03-14</td><td>3</td></tr><tr><td>2026-03-16</td><td>1</td></tr><tr><td>2026-03-17</td><td>1</td></tr><tr><td>2026-03-20</td><td>2</td></tr><tr><td>2026-03-21</td><td>1</td></tr><tr><td>2026-03-23</td><td>4</td></tr><tr><td>2026-03-24</td><td>8</td></tr><tr><td>2026-03-25</td><td>2</td></tr><tr><td>2026-03-26</td><td>5</td></tr><tr><td>2026-03-28</td><td>1</td></tr><tr><td>2026-03-30</td><td>2</td></tr><tr><td>2026-04-06</td><td>7</td></tr><tr><td>2026-04-07</td><td>1</td></tr><tr><td>2026-04-11</td><td>10</td></tr><tr><td>2026-04-12</td><td>2</td></tr><tr><td>2026-04-13</td><td>3</td></tr><tr><td>2026-04-14</td><td>1</td></tr><tr><td>2026-04-15</td><td>1</td></tr><tr><td>2026-04-17</td><td>2</td></tr><tr><td>2026-04-18</td><td>5</td></tr><tr><td>2026-04-25</td><td>1</td></tr><tr><td>2026-04-30</td><td>1</td></tr><tr><td>2026-05-03</td><td>1</td></tr><tr><td>2026-05-04</td><td>1</td></tr><tr><td>2026-05-05</td><td>2</td></tr><tr><td>2026-05-06</td><td>8</td></tr><tr><td>2026-05-07</td><td>8</td></tr><tr><td>2026-05-08</td><td>3</td></tr><tr><td>2026-05-09</td><td>1</td></tr><tr><td>2026-05-11</td><td>1</td></tr><tr><td>2026-05-12</td><td>1</td></tr><tr><td>2026-05-13</td><td>1</td></tr><tr><td>2026-05-20</td><td>1</td></tr><tr><td>2026-05-21</td><td>2</td></tr><tr><td>2026-05-22</td><td>2</td></tr><tr><td>2026-05-23</td><td>5</td></tr><tr><td>2026-05-27</td><td>1</td></tr><tr><td>2026-05-28</td><td>1</td></tr><tr><td>2026-05-30</td><td>1</td></tr><tr><td>2026-05-31</td><td>1</td></tr><tr><td>2026-06-01</td><td>2</td></tr><tr><td>2026-06-08</td><td>1</td></tr><tr><td>2026-06-09</td><td>1</td></tr><tr><td>2026-06-10</td><td>3</td></tr><tr><td>2026-06-11</td><td>15</td></tr><tr><td>2026-06-12</td><td>6</td></tr><tr><td>2026-06-15</td><td>3</td></tr><tr><td>2026-06-16</td><td>5</td></tr><tr><td>2026-06-17</td><td>10</td></tr><tr><td>2026-06-18</td><td>4</td></tr><tr><td>2026-06-23</td><td>1</td></tr><tr><td>2026-06-24</td><td>2</td></tr><tr><td>2026-06-25</td><td>3</td></tr><tr><td>2026-06-26</td><td>1</td></tr><tr><td>2026-06-28</td><td>1</td></tr><tr><td>2026-06-29</td><td>1</td></tr><tr><td>2026-06-30</td><td>2</td></tr><tr><td>2026-07-02</td><td>1</td></tr><tr><td>2026-07-03</td><td>1</td></tr><tr><td>2026-07-04</td><td>4</td></tr><tr><td>2026-07-07</td><td>4</td></tr><tr><td>2026-07-08</td><td>8</td></tr><tr><td>2026-07-09</td><td>4</td></tr><tr><td>2026-07-10</td><td>2</td></tr><tr><td>2026-07-11</td><td>2</td></tr><tr><td>2026-07-14</td><td>1</td></tr><tr><td>2026-07-17</td><td>2</td></tr><tr><td>2026-07-18</td><td>1</td></tr><tr><td>2026-07-19</td><td>2</td></tr><tr><td>2026-07-20</td><td>6</td></tr><tr><td>2026-07-21</td><td>5</td></tr><tr><td>2026-07-22</td><td>13</td></tr><tr><td>2026-07-23</td><td>4</td></tr><tr><td>2026-07-29</td><td>2</td></tr><tr><td>2026-08-04</td><td>3</td></tr><tr><td>2026-08-05</td><td>7</td></tr><tr><td>2026-08-19</td><td>5</td></tr><tr><td>2026-08-20</td><td>1</td></tr><tr><td>2026-09-02</td><td>8</td></tr><tr><td>2026-09-04</td><td>3</td></tr><tr><td>2026-09-06</td><td>1</td></tr><tr><td>2026-09-08</td><td>5</td></tr><tr><td>2026-09-09</td><td>1</td></tr><tr><td>2026-09-11</td><td>7</td></tr><tr><td>2026-09-12</td><td>12</td></tr><tr><td>2026-09-13</td><td>8</td></tr><tr><td>2026-09-17</td><td>1</td></tr><tr><td>2026-09-19</td><td>4</td></tr><tr><td>2026-09-20</td><td>1</td></tr><tr><td>2026-09-21</td><td>2</td></tr><tr><td>2026-09-22</td><td>1</td></tr><tr><td>2026-09-23</td><td>3</td></tr><tr><td>2026-09-24</td><td>1</td></tr><tr><td>2026-09-25</td><td>2</td></tr><tr><td>2026-09-26</td><td>5</td></tr><tr><td>2026-09-29</td><td>2</td></tr><tr><td>2026-09-30</td><td>1</td></tr><tr><td>2026-10-10</td><td>4</td></tr><tr><td>2026-10-13</td><td>10</td></tr><tr><td>2026-10-14</td><td>6</td></tr><tr><td>2026-10-15</td><td>5</td></tr><tr><td>2026-10-16</td><td>4</td></tr><tr><td>2026-10-17</td><td>2</td></tr><tr><td>2026-10-20</td><td>4</td></tr><tr><td>2026-10-21</td><td>1</td></tr><tr><td>2026-10-22</td><td>16</td></tr><tr><td>2026-10-23</td><td>1</td></tr><tr><td>2026-10-24</td><td>1</td></tr><tr><td>2026-10-28</td><td>8</td></tr><tr><td>2026-10-29</td><td>3</td></tr><tr><td>2026-10-30</td><td>1</td></tr><tr><td>2026-11-01</td><td>1</td></tr><tr><td>2026-11-02</td><td>3</td></tr><tr><td>2026-11-03</td><td>7</td></tr><tr><td>2026-11-04</td><td>4</td></tr><tr><td>2026-11-05</td><td>2</td></tr><tr><td>2026-11-06</td><td>1</td></tr><tr><td>2026-11-09</td><td>2</td></tr><tr><td>2026-11-11</td><td>1</td></tr><tr><td>2026-11-12</td><td>3</td></tr><tr><td>2026-11-13</td><td>2</td></tr><tr><td>2026-11-15</td><td>1</td></tr><tr><td>2026-11-26</td><td>1</td></tr><tr><td>2026-11-30</td><td>2</td></tr><tr><td>2026-12-01</td><td>5</td></tr><tr><td>2026-12-02</td><td>6</td></tr><tr><td>2026-12-03</td><td>2</td></tr><tr><td>2026-12-04</td><td>12</td></tr><tr><td>2026-12-05</td><td>2</td></tr><tr><td>2026-12-08</td><td>2</td></tr><tr><td>2026-12-11</td><td>1</td></tr><tr><td>2026-12-12</td><td>1</td></tr><tr><td>2026-12-13</td><td>1</td></tr><tr><td>2026-12-14</td><td>1</td></tr><tr><td>2026-12-15</td><td>2</td></tr><tr><td>2026-12-17</td><td>2</td></tr><tr><td>2026-12-18</td><td>2</td></tr><tr><td>2026-12-21</td><td>3</td></tr></tbody></table>
+  </div></div></details></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-23 · median hours for replies, closes and merges. Sampled from the latest 20 records per list.</p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>20</dd></div><div><dt>Issues closed</dt><dd>20</dd></div><div><dt>First reply · h</dt><dd>26.1</dd></div><div><dt>Issue close · h</dt><dd>136.4</dd></div><div><dt>PR merge · h</dt><dd>65.2</dd></div><div><dt>PR reply rate</dt><dd>45%</dd></div><div><dt>Oldest open · days</dt><dd>2,727</dd></div></dl></section><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>4</dd></div><div><dt>Median days apart</dt><dd>75</dd></div><div><dt>Days since last</dt><dd>94</dd></div><div><dt>Commits since release</dt><dd>155</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>1</dd></div></dl><p>Documentation status · external.</p></section></div>
   
 </section>
 
@@ -249,1120 +294,1120 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.24">v0.9.24</a><time datetime="2026-09-20">2026-09-20</time></td>
+          <td><a href="/versions/metacall/v0.9.24.html">v0.9.24</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.24" aria-label="Release notes for v0.9.24">↗</a><time datetime="2026-09-20">2026-09-20</time></td>
           <td>2026-09-20</td>
           <td>321</td>
           <td>2.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.23">v0.9.23</a><time datetime="2026-07-23">2026-07-23</time></td>
+          <td><a href="/versions/metacall/v0.9.23.html">v0.9.23</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.23" aria-label="Release notes for v0.9.23">↗</a><time datetime="2026-07-23">2026-07-23</time></td>
           <td>2026-07-23</td>
           <td>136</td>
           <td>0.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.22">v0.9.22</a><time datetime="2026-03-14">2026-03-14</time></td>
+          <td><a href="/versions/metacall/v0.9.22.html">v0.9.22</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.22" aria-label="Release notes for v0.9.22">↗</a><time datetime="2026-03-14">2026-03-14</time></td>
           <td>2026-03-14</td>
           <td>112</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.21">v0.9.21</a><time datetime="2025-12-29">2025-12-29</time></td>
+          <td><a href="/versions/metacall/v0.9.21.html">v0.9.21</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.21" aria-label="Release notes for v0.9.21">↗</a><time datetime="2025-12-29">2025-12-29</time></td>
           <td>2025-12-29</td>
           <td>98</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.20">v0.9.20</a><time datetime="2025-12-13">2025-12-13</time></td>
+          <td><a href="/versions/metacall/v0.9.20.html">v0.9.20</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.20" aria-label="Release notes for v0.9.20">↗</a><time datetime="2025-12-13">2025-12-13</time></td>
           <td>2025-12-13</td>
           <td>115</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.19">v0.9.19</a><time datetime="2025-12-13">2025-12-13</time></td>
+          <td><a href="/versions/metacall/v0.9.19.html">v0.9.19</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.19" aria-label="Release notes for v0.9.19">↗</a><time datetime="2025-12-13">2025-12-13</time></td>
           <td>2025-12-13</td>
           <td>120</td>
           <td>0.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.17">v0.9.17</a><time datetime="2025-12-11">2025-12-11</time></td>
+          <td><a href="/versions/metacall/v0.9.17.html">v0.9.17</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.17" aria-label="Release notes for v0.9.17">↗</a><time datetime="2025-12-11">2025-12-11</time></td>
           <td>2025-12-11</td>
           <td>84</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.16">v0.9.16</a><time datetime="2025-11-26">2025-11-26</time></td>
+          <td><a href="/versions/metacall/v0.9.16.html">v0.9.16</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.16" aria-label="Release notes for v0.9.16">↗</a><time datetime="2025-11-26">2025-11-26</time></td>
           <td>2025-11-26</td>
           <td>84</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.15">v0.9.15</a><time datetime="2025-10-30">2025-10-30</time></td>
+          <td><a href="/versions/metacall/v0.9.15.html">v0.9.15</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.15" aria-label="Release notes for v0.9.15">↗</a><time datetime="2025-10-30">2025-10-30</time></td>
           <td>2025-10-30</td>
           <td>96</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.14">v0.9.14</a><time datetime="2025-09-04">2025-09-04</time></td>
+          <td><a href="/versions/metacall/v0.9.14.html">v0.9.14</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.14" aria-label="Release notes for v0.9.14">↗</a><time datetime="2025-09-04">2025-09-04</time></td>
           <td>2025-09-04</td>
           <td>148</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.13">v0.9.13</a><time datetime="2025-07-09">2025-07-09</time></td>
+          <td><a href="/versions/metacall/v0.9.13.html">v0.9.13</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.13" aria-label="Release notes for v0.9.13">↗</a><time datetime="2025-07-09">2025-07-09</time></td>
           <td>2025-07-09</td>
           <td>112</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.12">v0.9.12</a><time datetime="2025-07-02">2025-07-02</time></td>
+          <td><a href="/versions/metacall/v0.9.12.html">v0.9.12</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.12" aria-label="Release notes for v0.9.12">↗</a><time datetime="2025-07-02">2025-07-02</time></td>
           <td>2025-07-02</td>
           <td>93</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.11">v0.9.11</a><time datetime="2025-07-02">2025-07-02</time></td>
+          <td><a href="/versions/metacall/v0.9.11.html">v0.9.11</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.11" aria-label="Release notes for v0.9.11">↗</a><time datetime="2025-07-02">2025-07-02</time></td>
           <td>2025-07-02</td>
           <td>81</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.10">v0.9.10</a><time datetime="2025-07-01">2025-07-01</time></td>
+          <td><a href="/versions/metacall/v0.9.10.html">v0.9.10</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.10" aria-label="Release notes for v0.9.10">↗</a><time datetime="2025-07-01">2025-07-01</time></td>
           <td>2025-07-01</td>
           <td>102</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.9">v0.9.9</a><time datetime="2025-06-17">2025-06-17</time></td>
+          <td><a href="/versions/metacall/v0.9.9.html">v0.9.9</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.9" aria-label="Release notes for v0.9.9">↗</a><time datetime="2025-06-17">2025-06-17</time></td>
           <td>2025-06-17</td>
           <td>97</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.8">v0.9.8</a><time datetime="2025-06-12">2025-06-12</time></td>
+          <td><a href="/versions/metacall/v0.9.8.html">v0.9.8</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.8" aria-label="Release notes for v0.9.8">↗</a><time datetime="2025-06-12">2025-06-12</time></td>
           <td>2025-06-12</td>
           <td>100</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.7">v0.9.7</a><time datetime="2025-06-11">2025-06-11</time></td>
+          <td><a href="/versions/metacall/v0.9.7.html">v0.9.7</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.7" aria-label="Release notes for v0.9.7">↗</a><time datetime="2025-06-11">2025-06-11</time></td>
           <td>2025-06-11</td>
           <td>83</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.6">v0.9.6</a><time datetime="2025-06-11">2025-06-11</time></td>
+          <td><a href="/versions/metacall/v0.9.6.html">v0.9.6</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.6" aria-label="Release notes for v0.9.6">↗</a><time datetime="2025-06-11">2025-06-11</time></td>
           <td>2025-06-11</td>
           <td>74</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.5">v0.9.5</a><time datetime="2025-06-02">2025-06-02</time></td>
+          <td><a href="/versions/metacall/v0.9.5.html">v0.9.5</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.5" aria-label="Release notes for v0.9.5">↗</a><time datetime="2025-06-02">2025-06-02</time></td>
           <td>2025-06-02</td>
           <td>83</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.4">v0.9.4</a><time datetime="2025-06-02">2025-06-02</time></td>
+          <td><a href="/versions/metacall/v0.9.4.html">v0.9.4</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.4" aria-label="Release notes for v0.9.4">↗</a><time datetime="2025-06-02">2025-06-02</time></td>
           <td>2025-06-02</td>
           <td>80</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.3">v0.9.3</a><time datetime="2025-06-02">2025-06-02</time></td>
+          <td><a href="/versions/metacall/v0.9.3.html">v0.9.3</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.3" aria-label="Release notes for v0.9.3">↗</a><time datetime="2025-06-02">2025-06-02</time></td>
           <td>2025-06-02</td>
           <td>79</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.2">v0.9.2</a><time datetime="2025-06-01">2025-06-01</time></td>
+          <td><a href="/versions/metacall/v0.9.2.html">v0.9.2</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.2" aria-label="Release notes for v0.9.2">↗</a><time datetime="2025-06-01">2025-06-01</time></td>
           <td>2025-06-01</td>
           <td>64</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.1">v0.9.1</a><time datetime="2025-06-01">2025-06-01</time></td>
+          <td><a href="/versions/metacall/v0.9.1.html">v0.9.1</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.1" aria-label="Release notes for v0.9.1">↗</a><time datetime="2025-06-01">2025-06-01</time></td>
           <td>2025-06-01</td>
           <td>49</td>
           <td>0.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.9.0">v0.9.0</a><time datetime="2025-06-01">2025-06-01</time></td>
+          <td><a href="/versions/metacall/v0.9.0.html">v0.9.0</a> <a href="https://github.com/metacall/core/releases/tag/v0.9.0" aria-label="Release notes for v0.9.0">↗</a><time datetime="2025-06-01">2025-06-01</time></td>
           <td>2025-06-01</td>
           <td>48</td>
           <td>0.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.8.8">v0.8.8</a><time datetime="2025-03-03">2025-03-03</time></td>
+          <td><a href="/versions/metacall/v0.8.8.html">v0.8.8</a> <a href="https://github.com/metacall/core/releases/tag/v0.8.8" aria-label="Release notes for v0.8.8">↗</a><time datetime="2025-03-03">2025-03-03</time></td>
           <td>2025-03-03</td>
           <td>78</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.8.7">v0.8.7</a><time datetime="2024-12-18">2024-12-18</time></td>
+          <td><a href="/versions/metacall/v0.8.7.html">v0.8.7</a> <a href="https://github.com/metacall/core/releases/tag/v0.8.7" aria-label="Release notes for v0.8.7">↗</a><time datetime="2024-12-18">2024-12-18</time></td>
           <td>2024-12-18</td>
           <td>104</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.8.6">v0.8.6</a><time datetime="2024-12-18">2024-12-18</time></td>
+          <td><a href="/versions/metacall/v0.8.6.html">v0.8.6</a> <a href="https://github.com/metacall/core/releases/tag/v0.8.6" aria-label="Release notes for v0.8.6">↗</a><time datetime="2024-12-18">2024-12-18</time></td>
           <td>2024-12-18</td>
           <td>80</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.8.3">v0.8.3</a><time datetime="2024-08-23">2024-08-23</time></td>
+          <td><a href="/versions/metacall/v0.8.3.html">v0.8.3</a> <a href="https://github.com/metacall/core/releases/tag/v0.8.3" aria-label="Release notes for v0.8.3">↗</a><time datetime="2024-08-23">2024-08-23</time></td>
           <td>2024-08-23</td>
           <td>91</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.8.1">v0.8.1</a><time datetime="2024-08-14">2024-08-14</time></td>
+          <td><a href="/versions/metacall/v0.8.1.html">v0.8.1</a> <a href="https://github.com/metacall/core/releases/tag/v0.8.1" aria-label="Release notes for v0.8.1">↗</a><time datetime="2024-08-14">2024-08-14</time></td>
           <td>2024-08-14</td>
           <td>63</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.8.0">v0.8.0</a><time datetime="2024-06-27">2024-06-27</time></td>
+          <td><a href="/versions/metacall/v0.8.0.html">v0.8.0</a> <a href="https://github.com/metacall/core/releases/tag/v0.8.0" aria-label="Release notes for v0.8.0">↗</a><time datetime="2024-06-27">2024-06-27</time></td>
           <td>2024-06-27</td>
           <td>78</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.7.11">v0.7.11</a><time datetime="2024-02-22">2024-02-22</time></td>
+          <td><a href="/versions/metacall/v0.7.11.html">v0.7.11</a> <a href="https://github.com/metacall/core/releases/tag/v0.7.11" aria-label="Release notes for v0.7.11">↗</a><time datetime="2024-02-22">2024-02-22</time></td>
           <td>2024-02-22</td>
           <td>80</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.7.10">v0.7.10</a><time datetime="2024-02-22">2024-02-22</time></td>
+          <td><a href="/versions/metacall/v0.7.10.html">v0.7.10</a> <a href="https://github.com/metacall/core/releases/tag/v0.7.10" aria-label="Release notes for v0.7.10">↗</a><time datetime="2024-02-22">2024-02-22</time></td>
           <td>2024-02-22</td>
           <td>55</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.7.9">v0.7.9</a><time datetime="2024-02-21">2024-02-21</time></td>
+          <td><a href="/versions/metacall/v0.7.9.html">v0.7.9</a> <a href="https://github.com/metacall/core/releases/tag/v0.7.9" aria-label="Release notes for v0.7.9">↗</a><time datetime="2024-02-21">2024-02-21</time></td>
           <td>2024-02-21</td>
           <td>56</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.7.8">v0.7.8</a><time datetime="2024-02-20">2024-02-20</time></td>
+          <td><a href="/versions/metacall/v0.7.8.html">v0.7.8</a> <a href="https://github.com/metacall/core/releases/tag/v0.7.8" aria-label="Release notes for v0.7.8">↗</a><time datetime="2024-02-20">2024-02-20</time></td>
           <td>2024-02-20</td>
           <td>61</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.7.5">v0.7.5</a><time datetime="2023-09-14">2023-09-14</time></td>
+          <td><a href="/versions/metacall/v0.7.5.html">v0.7.5</a> <a href="https://github.com/metacall/core/releases/tag/v0.7.5" aria-label="Release notes for v0.7.5">↗</a><time datetime="2023-09-14">2023-09-14</time></td>
           <td>2023-09-14</td>
           <td>129</td>
           <td>0.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.7.4">v0.7.4</a><time datetime="2023-06-05">2023-06-05</time></td>
+          <td><a href="/versions/metacall/v0.7.4.html">v0.7.4</a> <a href="https://github.com/metacall/core/releases/tag/v0.7.4" aria-label="Release notes for v0.7.4">↗</a><time datetime="2023-06-05">2023-06-05</time></td>
           <td>2023-06-05</td>
           <td>128</td>
           <td>0.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.7.3">v0.7.3</a><time datetime="2023-02-07">2023-02-07</time></td>
+          <td><a href="/versions/metacall/v0.7.3.html">v0.7.3</a> <a href="https://github.com/metacall/core/releases/tag/v0.7.3" aria-label="Release notes for v0.7.3">↗</a><time datetime="2023-02-07">2023-02-07</time></td>
           <td>2023-02-07</td>
           <td>142</td>
           <td>0.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.7.2">v0.7.2</a><time datetime="2023-02-07">2023-02-07</time></td>
+          <td><a href="/versions/metacall/v0.7.2.html">v0.7.2</a> <a href="https://github.com/metacall/core/releases/tag/v0.7.2" aria-label="Release notes for v0.7.2">↗</a><time datetime="2023-02-07">2023-02-07</time></td>
           <td>2023-02-07</td>
           <td>107</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.7.1">v0.7.1</a><time datetime="2023-02-03">2023-02-03</time></td>
+          <td><a href="/versions/metacall/v0.7.1.html">v0.7.1</a> <a href="https://github.com/metacall/core/releases/tag/v0.7.1" aria-label="Release notes for v0.7.1">↗</a><time datetime="2023-02-03">2023-02-03</time></td>
           <td>2023-02-03</td>
           <td>106</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.6.3">v0.6.3</a><time datetime="2023-01-19">2023-01-19</time></td>
+          <td><a href="/versions/metacall/v0.6.3.html">v0.6.3</a> <a href="https://github.com/metacall/core/releases/tag/v0.6.3" aria-label="Release notes for v0.6.3">↗</a><time datetime="2023-01-19">2023-01-19</time></td>
           <td>2023-01-19</td>
           <td>115</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.6.2">v0.6.2</a><time datetime="2022-12-27">2022-12-27</time></td>
+          <td><a href="/versions/metacall/v0.6.2.html">v0.6.2</a> <a href="https://github.com/metacall/core/releases/tag/v0.6.2" aria-label="Release notes for v0.6.2">↗</a><time datetime="2022-12-27">2022-12-27</time></td>
           <td>2022-12-27</td>
           <td>125</td>
           <td>0.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.5.26">v0.5.26</a><time datetime="2022-12-27">2022-12-27</time></td>
+          <td><a href="/versions/metacall/v0.5.26.html">v0.5.26</a> <a href="https://github.com/metacall/core/releases/tag/v0.5.26" aria-label="Release notes for v0.5.26">↗</a><time datetime="2022-12-27">2022-12-27</time></td>
           <td>2022-12-27</td>
           <td>122</td>
           <td>0.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.6.0">v0.6.0</a><time datetime="2022-11-22">2022-11-22</time></td>
+          <td><a href="/versions/metacall/v0.6.0.html">v0.6.0</a> <a href="https://github.com/metacall/core/releases/tag/v0.6.0" aria-label="Release notes for v0.6.0">↗</a><time datetime="2022-11-22">2022-11-22</time></td>
           <td>2022-11-22</td>
           <td>65</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.5.37">v0.5.37</a><time datetime="2022-09-14">2022-09-14</time></td>
+          <td><a href="/versions/metacall/v0.5.37.html">v0.5.37</a> <a href="https://github.com/metacall/core/releases/tag/v0.5.37" aria-label="Release notes for v0.5.37">↗</a><time datetime="2022-09-14">2022-09-14</time></td>
           <td>2022-09-14</td>
           <td>154</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.5.33">v0.5.33</a><time datetime="2022-09-13">2022-09-13</time></td>
+          <td><a href="/versions/metacall/v0.5.33.html">v0.5.33</a> <a href="https://github.com/metacall/core/releases/tag/v0.5.33" aria-label="Release notes for v0.5.33">↗</a><time datetime="2022-09-13">2022-09-13</time></td>
           <td>2022-09-13</td>
           <td>166</td>
           <td>1.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.5.32">v0.5.32</a><time datetime="2022-09-06">2022-09-06</time></td>
+          <td><a href="/versions/metacall/v0.5.32.html">v0.5.32</a> <a href="https://github.com/metacall/core/releases/tag/v0.5.32" aria-label="Release notes for v0.5.32">↗</a><time datetime="2022-09-06">2022-09-06</time></td>
           <td>2022-09-06</td>
           <td>157</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.5.31">v0.5.31</a><time datetime="2022-09-06">2022-09-06</time></td>
+          <td><a href="/versions/metacall/v0.5.31.html">v0.5.31</a> <a href="https://github.com/metacall/core/releases/tag/v0.5.31" aria-label="Release notes for v0.5.31">↗</a><time datetime="2022-09-06">2022-09-06</time></td>
           <td>2022-09-06</td>
           <td>149</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.5.30">v0.5.30</a><time datetime="2022-09-01">2022-09-01</time></td>
+          <td><a href="/versions/metacall/v0.5.30.html">v0.5.30</a> <a href="https://github.com/metacall/core/releases/tag/v0.5.30" aria-label="Release notes for v0.5.30">↗</a><time datetime="2022-09-01">2022-09-01</time></td>
           <td>2022-09-01</td>
           <td>157</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.5.29">v0.5.29</a><time datetime="2022-08-31">2022-08-31</time></td>
+          <td><a href="/versions/metacall/v0.5.29.html">v0.5.29</a> <a href="https://github.com/metacall/core/releases/tag/v0.5.29" aria-label="Release notes for v0.5.29">↗</a><time datetime="2022-08-31">2022-08-31</time></td>
           <td>2022-08-31</td>
           <td>182</td>
           <td>1.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.5.28">v0.5.28</a><time datetime="2022-08-30">2022-08-30</time></td>
+          <td><a href="/versions/metacall/v0.5.28.html">v0.5.28</a> <a href="https://github.com/metacall/core/releases/tag/v0.5.28" aria-label="Release notes for v0.5.28">↗</a><time datetime="2022-08-30">2022-08-30</time></td>
           <td>2022-08-30</td>
           <td>149</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.5.27">v0.5.27</a><time datetime="2022-08-12">2022-08-12</time></td>
+          <td><a href="/versions/metacall/v0.5.27.html">v0.5.27</a> <a href="https://github.com/metacall/core/releases/tag/v0.5.27" aria-label="Release notes for v0.5.27">↗</a><time datetime="2022-08-12">2022-08-12</time></td>
           <td>2022-08-12</td>
           <td>215</td>
           <td>1.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.5.25">v0.5.25</a><time datetime="2022-08-09">2022-08-09</time></td>
+          <td><a href="/versions/metacall/v0.5.25.html">v0.5.25</a> <a href="https://github.com/metacall/core/releases/tag/v0.5.25" aria-label="Release notes for v0.5.25">↗</a><time datetime="2022-08-09">2022-08-09</time></td>
           <td>2022-08-09</td>
           <td>164</td>
           <td>1.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.5.24">v0.5.24</a><time datetime="2022-07-18">2022-07-18</time></td>
+          <td><a href="/versions/metacall/v0.5.24.html">v0.5.24</a> <a href="https://github.com/metacall/core/releases/tag/v0.5.24" aria-label="Release notes for v0.5.24">↗</a><time datetime="2022-07-18">2022-07-18</time></td>
           <td>2022-07-18</td>
           <td>154</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.5.23">v0.5.23</a><time datetime="2022-07-18">2022-07-18</time></td>
+          <td><a href="/versions/metacall/v0.5.23.html">v0.5.23</a> <a href="https://github.com/metacall/core/releases/tag/v0.5.23" aria-label="Release notes for v0.5.23">↗</a><time datetime="2022-07-18">2022-07-18</time></td>
           <td>2022-07-18</td>
           <td>163</td>
           <td>1.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.5.22">v0.5.22</a><time datetime="2022-07-18">2022-07-18</time></td>
+          <td><a href="/versions/metacall/v0.5.22.html">v0.5.22</a> <a href="https://github.com/metacall/core/releases/tag/v0.5.22" aria-label="Release notes for v0.5.22">↗</a><time datetime="2022-07-18">2022-07-18</time></td>
           <td>2022-07-18</td>
           <td>158</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.5.21">v0.5.21</a><time datetime="2022-07-06">2022-07-06</time></td>
+          <td><a href="/versions/metacall/v0.5.21.html">v0.5.21</a> <a href="https://github.com/metacall/core/releases/tag/v0.5.21" aria-label="Release notes for v0.5.21">↗</a><time datetime="2022-07-06">2022-07-06</time></td>
           <td>2022-07-06</td>
           <td>152</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.5.7">v0.5.7</a><time datetime="2021-10-25">2021-10-25</time></td>
+          <td><a href="/versions/metacall/v0.5.7.html">v0.5.7</a> <a href="https://github.com/metacall/core/releases/tag/v0.5.7" aria-label="Release notes for v0.5.7">↗</a><time datetime="2021-10-25">2021-10-25</time></td>
           <td>2021-10-25</td>
           <td>166</td>
           <td>1.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.5.6">v0.5.6</a><time datetime="2021-10-07">2021-10-07</time></td>
+          <td><a href="/versions/metacall/v0.5.6.html">v0.5.6</a> <a href="https://github.com/metacall/core/releases/tag/v0.5.6" aria-label="Release notes for v0.5.6">↗</a><time datetime="2021-10-07">2021-10-07</time></td>
           <td>2021-10-07</td>
           <td>98</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.4.8">v0.4.8</a><time datetime="2021-05-28">2021-05-28</time></td>
+          <td><a href="/versions/metacall/v0.4.8.html">v0.4.8</a> <a href="https://github.com/metacall/core/releases/tag/v0.4.8" aria-label="Release notes for v0.4.8">↗</a><time datetime="2021-05-28">2021-05-28</time></td>
           <td>2021-05-28</td>
           <td>166</td>
           <td>1.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.4.7">v0.4.7</a><time datetime="2021-05-27">2021-05-27</time></td>
+          <td><a href="/versions/metacall/v0.4.7.html">v0.4.7</a> <a href="https://github.com/metacall/core/releases/tag/v0.4.7" aria-label="Release notes for v0.4.7">↗</a><time datetime="2021-05-27">2021-05-27</time></td>
           <td>2021-05-27</td>
           <td>148</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.4.6">v0.4.6</a><time datetime="2021-05-19">2021-05-19</time></td>
+          <td><a href="/versions/metacall/v0.4.6.html">v0.4.6</a> <a href="https://github.com/metacall/core/releases/tag/v0.4.6" aria-label="Release notes for v0.4.6">↗</a><time datetime="2021-05-19">2021-05-19</time></td>
           <td>2021-05-19</td>
           <td>93</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.4.5">v0.4.5</a><time datetime="2021-05-11">2021-05-11</time></td>
+          <td><a href="/versions/metacall/v0.4.5.html">v0.4.5</a> <a href="https://github.com/metacall/core/releases/tag/v0.4.5" aria-label="Release notes for v0.4.5">↗</a><time datetime="2021-05-11">2021-05-11</time></td>
           <td>2021-05-11</td>
           <td>100</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.4.4">v0.4.4</a><time datetime="2021-05-10">2021-05-10</time></td>
+          <td><a href="/versions/metacall/v0.4.4.html">v0.4.4</a> <a href="https://github.com/metacall/core/releases/tag/v0.4.4" aria-label="Release notes for v0.4.4">↗</a><time datetime="2021-05-10">2021-05-10</time></td>
           <td>2021-05-10</td>
           <td>142</td>
           <td>0.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.4.3">v0.4.3</a><time datetime="2021-04-27">2021-04-27</time></td>
+          <td><a href="/versions/metacall/v0.4.3.html">v0.4.3</a> <a href="https://github.com/metacall/core/releases/tag/v0.4.3" aria-label="Release notes for v0.4.3">↗</a><time datetime="2021-04-27">2021-04-27</time></td>
           <td>2021-04-27</td>
           <td>145</td>
           <td>0.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.4.2">v0.4.2</a><time datetime="2021-04-19">2021-04-19</time></td>
+          <td><a href="/versions/metacall/v0.4.2.html">v0.4.2</a> <a href="https://github.com/metacall/core/releases/tag/v0.4.2" aria-label="Release notes for v0.4.2">↗</a><time datetime="2021-04-19">2021-04-19</time></td>
           <td>2021-04-19</td>
           <td>141</td>
           <td>0.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.4.1">v0.4.1</a><time datetime="2021-04-15">2021-04-15</time></td>
+          <td><a href="/versions/metacall/v0.4.1.html">v0.4.1</a> <a href="https://github.com/metacall/core/releases/tag/v0.4.1" aria-label="Release notes for v0.4.1">↗</a><time datetime="2021-04-15">2021-04-15</time></td>
           <td>2021-04-15</td>
           <td>94</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.4.0">v0.4.0</a><time datetime="2021-04-14">2021-04-14</time></td>
+          <td><a href="/versions/metacall/v0.4.0.html">v0.4.0</a> <a href="https://github.com/metacall/core/releases/tag/v0.4.0" aria-label="Release notes for v0.4.0">↗</a><time datetime="2021-04-14">2021-04-14</time></td>
           <td>2021-04-14</td>
           <td>149</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.3.17">v0.3.17</a><time datetime="2021-03-20">2021-03-20</time></td>
+          <td><a href="/versions/metacall/v0.3.17.html">v0.3.17</a> <a href="https://github.com/metacall/core/releases/tag/v0.3.17" aria-label="Release notes for v0.3.17">↗</a><time datetime="2021-03-20">2021-03-20</time></td>
           <td>2021-03-20</td>
           <td>127</td>
           <td>0.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.3.16">v0.3.16</a><time datetime="2021-02-28">2021-02-28</time></td>
+          <td><a href="/versions/metacall/v0.3.16.html">v0.3.16</a> <a href="https://github.com/metacall/core/releases/tag/v0.3.16" aria-label="Release notes for v0.3.16">↗</a><time datetime="2021-02-28">2021-02-28</time></td>
           <td>2021-02-28</td>
           <td>127</td>
           <td>0.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.3.15">v0.3.15</a><time datetime="2021-02-23">2021-02-23</time></td>
+          <td><a href="/versions/metacall/v0.3.15.html">v0.3.15</a> <a href="https://github.com/metacall/core/releases/tag/v0.3.15" aria-label="Release notes for v0.3.15">↗</a><time datetime="2021-02-23">2021-02-23</time></td>
           <td>2021-02-23</td>
           <td>104</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.3.14">v0.3.14</a><time datetime="2021-02-18">2021-02-18</time></td>
+          <td><a href="/versions/metacall/v0.3.14.html">v0.3.14</a> <a href="https://github.com/metacall/core/releases/tag/v0.3.14" aria-label="Release notes for v0.3.14">↗</a><time datetime="2021-02-18">2021-02-18</time></td>
           <td>2021-02-18</td>
           <td>93</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.3.13">v0.3.13</a><time datetime="2021-02-12">2021-02-12</time></td>
+          <td><a href="/versions/metacall/v0.3.13.html">v0.3.13</a> <a href="https://github.com/metacall/core/releases/tag/v0.3.13" aria-label="Release notes for v0.3.13">↗</a><time datetime="2021-02-12">2021-02-12</time></td>
           <td>2021-02-12</td>
           <td>120</td>
           <td>0.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.3.12">v0.3.12</a><time datetime="2021-02-12">2021-02-12</time></td>
+          <td><a href="/versions/metacall/v0.3.12.html">v0.3.12</a> <a href="https://github.com/metacall/core/releases/tag/v0.3.12" aria-label="Release notes for v0.3.12">↗</a><time datetime="2021-02-12">2021-02-12</time></td>
           <td>2021-02-12</td>
           <td>129</td>
           <td>0.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.3.11">v0.3.11</a><time datetime="2021-02-12">2021-02-12</time></td>
+          <td><a href="/versions/metacall/v0.3.11.html">v0.3.11</a> <a href="https://github.com/metacall/core/releases/tag/v0.3.11" aria-label="Release notes for v0.3.11">↗</a><time datetime="2021-02-12">2021-02-12</time></td>
           <td>2021-02-12</td>
           <td>69</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.3.10">v0.3.10</a><time datetime="2021-01-21">2021-01-21</time></td>
+          <td><a href="/versions/metacall/v0.3.10.html">v0.3.10</a> <a href="https://github.com/metacall/core/releases/tag/v0.3.10" aria-label="Release notes for v0.3.10">↗</a><time datetime="2021-01-21">2021-01-21</time></td>
           <td>2021-01-21</td>
           <td>79</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.3.9">v0.3.9</a><time datetime="2021-01-20">2021-01-20</time></td>
+          <td><a href="/versions/metacall/v0.3.9.html">v0.3.9</a> <a href="https://github.com/metacall/core/releases/tag/v0.3.9" aria-label="Release notes for v0.3.9">↗</a><time datetime="2021-01-20">2021-01-20</time></td>
           <td>2021-01-20</td>
           <td>92</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.3.6">v0.3.6</a><time datetime="2021-01-09">2021-01-09</time></td>
+          <td><a href="/versions/metacall/v0.3.6.html">v0.3.6</a> <a href="https://github.com/metacall/core/releases/tag/v0.3.6" aria-label="Release notes for v0.3.6">↗</a><time datetime="2021-01-09">2021-01-09</time></td>
           <td>2021-01-09</td>
           <td>56</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.3.5">v0.3.5</a><time datetime="2020-12-15">2020-12-15</time></td>
+          <td><a href="/versions/metacall/v0.3.5.html">v0.3.5</a> <a href="https://github.com/metacall/core/releases/tag/v0.3.5" aria-label="Release notes for v0.3.5">↗</a><time datetime="2020-12-15">2020-12-15</time></td>
           <td>2020-12-15</td>
           <td>59</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.3.4">v0.3.4</a><time datetime="2020-12-15">2020-12-15</time></td>
+          <td><a href="/versions/metacall/v0.3.4.html">v0.3.4</a> <a href="https://github.com/metacall/core/releases/tag/v0.3.4" aria-label="Release notes for v0.3.4">↗</a><time datetime="2020-12-15">2020-12-15</time></td>
           <td>2020-12-15</td>
           <td>57</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.3.3">v0.3.3</a><time datetime="2020-12-15">2020-12-15</time></td>
+          <td><a href="/versions/metacall/v0.3.3.html">v0.3.3</a> <a href="https://github.com/metacall/core/releases/tag/v0.3.3" aria-label="Release notes for v0.3.3">↗</a><time datetime="2020-12-15">2020-12-15</time></td>
           <td>2020-12-15</td>
           <td>67</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.3.2">v0.3.2</a><time datetime="2020-11-05">2020-11-05</time></td>
+          <td><a href="/versions/metacall/v0.3.2.html">v0.3.2</a> <a href="https://github.com/metacall/core/releases/tag/v0.3.2" aria-label="Release notes for v0.3.2">↗</a><time datetime="2020-11-05">2020-11-05</time></td>
           <td>2020-11-05</td>
           <td>79</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.3.1">v0.3.1</a><time datetime="2020-11-04">2020-11-04</time></td>
+          <td><a href="/versions/metacall/v0.3.1.html">v0.3.1</a> <a href="https://github.com/metacall/core/releases/tag/v0.3.1" aria-label="Release notes for v0.3.1">↗</a><time datetime="2020-11-04">2020-11-04</time></td>
           <td>2020-11-04</td>
           <td>72</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.3.0">v0.3.0</a><time datetime="2020-11-04">2020-11-04</time></td>
+          <td><a href="/versions/metacall/v0.3.0.html">v0.3.0</a> <a href="https://github.com/metacall/core/releases/tag/v0.3.0" aria-label="Release notes for v0.3.0">↗</a><time datetime="2020-11-04">2020-11-04</time></td>
           <td>2020-11-04</td>
           <td>70</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.24">v0.2.24</a><time datetime="2020-09-17">2020-09-17</time></td>
+          <td><a href="/versions/metacall/v0.2.24.html">v0.2.24</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.24" aria-label="Release notes for v0.2.24">↗</a><time datetime="2020-09-17">2020-09-17</time></td>
           <td>2020-09-17</td>
           <td>83</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.23">v0.2.23</a><time datetime="2020-09-02">2020-09-02</time></td>
+          <td><a href="/versions/metacall/v0.2.23.html">v0.2.23</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.23" aria-label="Release notes for v0.2.23">↗</a><time datetime="2020-09-02">2020-09-02</time></td>
           <td>2020-09-02</td>
           <td>81</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.22">v0.2.22</a><time datetime="2020-08-20">2020-08-20</time></td>
+          <td><a href="/versions/metacall/v0.2.22.html">v0.2.22</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.22" aria-label="Release notes for v0.2.22">↗</a><time datetime="2020-08-20">2020-08-20</time></td>
           <td>2020-08-20</td>
           <td>74</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.21">v0.2.21</a><time datetime="2020-08-20">2020-08-20</time></td>
+          <td><a href="/versions/metacall/v0.2.21.html">v0.2.21</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.21" aria-label="Release notes for v0.2.21">↗</a><time datetime="2020-08-20">2020-08-20</time></td>
           <td>2020-08-20</td>
           <td>76</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.20">v0.2.20</a><time datetime="2020-08-19">2020-08-19</time></td>
+          <td><a href="/versions/metacall/v0.2.20.html">v0.2.20</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.20" aria-label="Release notes for v0.2.20">↗</a><time datetime="2020-08-19">2020-08-19</time></td>
           <td>2020-08-19</td>
           <td>75</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.19">v0.2.19</a><time datetime="2020-08-19">2020-08-19</time></td>
+          <td><a href="/versions/metacall/v0.2.19.html">v0.2.19</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.19" aria-label="Release notes for v0.2.19">↗</a><time datetime="2020-08-19">2020-08-19</time></td>
           <td>2020-08-19</td>
           <td>79</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.18">v0.2.18</a><time datetime="2020-08-19">2020-08-19</time></td>
+          <td><a href="/versions/metacall/v0.2.18.html">v0.2.18</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.18" aria-label="Release notes for v0.2.18">↗</a><time datetime="2020-08-19">2020-08-19</time></td>
           <td>2020-08-19</td>
           <td>77</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.16">v0.2.16</a><time datetime="2020-08-19">2020-08-19</time></td>
+          <td><a href="/versions/metacall/v0.2.16.html">v0.2.16</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.16" aria-label="Release notes for v0.2.16">↗</a><time datetime="2020-08-19">2020-08-19</time></td>
           <td>2020-08-19</td>
           <td>74</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.15">v0.2.15</a><time datetime="2020-08-19">2020-08-19</time></td>
+          <td><a href="/versions/metacall/v0.2.15.html">v0.2.15</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.15" aria-label="Release notes for v0.2.15">↗</a><time datetime="2020-08-19">2020-08-19</time></td>
           <td>2020-08-19</td>
           <td>76</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.14">v0.2.14</a><time datetime="2020-08-18">2020-08-18</time></td>
+          <td><a href="/versions/metacall/v0.2.14.html">v0.2.14</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.14" aria-label="Release notes for v0.2.14">↗</a><time datetime="2020-08-18">2020-08-18</time></td>
           <td>2020-08-18</td>
           <td>77</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.13">v0.2.13</a><time datetime="2020-08-17">2020-08-17</time></td>
+          <td><a href="/versions/metacall/v0.2.13.html">v0.2.13</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.13" aria-label="Release notes for v0.2.13">↗</a><time datetime="2020-08-17">2020-08-17</time></td>
           <td>2020-08-17</td>
           <td>76</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.12">v0.2.12</a><time datetime="2020-08-17">2020-08-17</time></td>
+          <td><a href="/versions/metacall/v0.2.12.html">v0.2.12</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.12" aria-label="Release notes for v0.2.12">↗</a><time datetime="2020-08-17">2020-08-17</time></td>
           <td>2020-08-17</td>
           <td>79</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.11">v0.2.11</a><time datetime="2020-08-12">2020-08-12</time></td>
+          <td><a href="/versions/metacall/v0.2.11.html">v0.2.11</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.11" aria-label="Release notes for v0.2.11">↗</a><time datetime="2020-08-12">2020-08-12</time></td>
           <td>2020-08-12</td>
           <td>80</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.10">v0.2.10</a><time datetime="2020-08-12">2020-08-12</time></td>
+          <td><a href="/versions/metacall/v0.2.10.html">v0.2.10</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.10" aria-label="Release notes for v0.2.10">↗</a><time datetime="2020-08-12">2020-08-12</time></td>
           <td>2020-08-12</td>
           <td>80</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.9">v0.2.9</a><time datetime="2020-08-12">2020-08-12</time></td>
+          <td><a href="/versions/metacall/v0.2.9.html">v0.2.9</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.9" aria-label="Release notes for v0.2.9">↗</a><time datetime="2020-08-12">2020-08-12</time></td>
           <td>2020-08-12</td>
           <td>82</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.8">v0.2.8</a><time datetime="2020-08-12">2020-08-12</time></td>
+          <td><a href="/versions/metacall/v0.2.8.html">v0.2.8</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.8" aria-label="Release notes for v0.2.8">↗</a><time datetime="2020-08-12">2020-08-12</time></td>
           <td>2020-08-12</td>
           <td>81</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.7">v0.2.7</a><time datetime="2020-08-12">2020-08-12</time></td>
+          <td><a href="/versions/metacall/v0.2.7.html">v0.2.7</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.7" aria-label="Release notes for v0.2.7">↗</a><time datetime="2020-08-12">2020-08-12</time></td>
           <td>2020-08-12</td>
           <td>79</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.6">v0.2.6</a><time datetime="2020-08-12">2020-08-12</time></td>
+          <td><a href="/versions/metacall/v0.2.6.html">v0.2.6</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.6" aria-label="Release notes for v0.2.6">↗</a><time datetime="2020-08-12">2020-08-12</time></td>
           <td>2020-08-12</td>
           <td>84</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.5">v0.2.5</a><time datetime="2020-08-12">2020-08-12</time></td>
+          <td><a href="/versions/metacall/v0.2.5.html">v0.2.5</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.5" aria-label="Release notes for v0.2.5">↗</a><time datetime="2020-08-12">2020-08-12</time></td>
           <td>2020-08-12</td>
           <td>79</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.4">v0.2.4</a><time datetime="2020-08-11">2020-08-11</time></td>
+          <td><a href="/versions/metacall/v0.2.4.html">v0.2.4</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.4" aria-label="Release notes for v0.2.4">↗</a><time datetime="2020-08-11">2020-08-11</time></td>
           <td>2020-08-11</td>
           <td>80</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.3">v0.2.3</a><time datetime="2020-07-03">2020-07-03</time></td>
+          <td><a href="/versions/metacall/v0.2.3.html">v0.2.3</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.3" aria-label="Release notes for v0.2.3">↗</a><time datetime="2020-07-03">2020-07-03</time></td>
           <td>2020-07-03</td>
           <td>73</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.2">v0.2.2</a><time datetime="2020-05-18">2020-05-18</time></td>
+          <td><a href="/versions/metacall/v0.2.2.html">v0.2.2</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.2" aria-label="Release notes for v0.2.2">↗</a><time datetime="2020-05-18">2020-05-18</time></td>
           <td>2020-05-18</td>
           <td>80</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.1">v0.2.1</a><time datetime="2020-05-18">2020-05-18</time></td>
+          <td><a href="/versions/metacall/v0.2.1.html">v0.2.1</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.1" aria-label="Release notes for v0.2.1">↗</a><time datetime="2020-05-18">2020-05-18</time></td>
           <td>2020-05-18</td>
           <td>73</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.2.0">v0.2.0</a><time datetime="2020-05-14">2020-05-14</time></td>
+          <td><a href="/versions/metacall/v0.2.0.html">v0.2.0</a> <a href="https://github.com/metacall/core/releases/tag/v0.2.0" aria-label="Release notes for v0.2.0">↗</a><time datetime="2020-05-14">2020-05-14</time></td>
           <td>2020-05-14</td>
           <td>77</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.63">v0.1.63</a><time datetime="2020-04-27">2020-04-27</time></td>
+          <td><a href="/versions/metacall/v0.1.63.html">v0.1.63</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.63" aria-label="Release notes for v0.1.63">↗</a><time datetime="2020-04-27">2020-04-27</time></td>
           <td>2020-04-27</td>
           <td>70</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.62">v0.1.62</a><time datetime="2020-04-22">2020-04-22</time></td>
+          <td><a href="/versions/metacall/v0.1.62.html">v0.1.62</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.62" aria-label="Release notes for v0.1.62">↗</a><time datetime="2020-04-22">2020-04-22</time></td>
           <td>2020-04-22</td>
           <td>65</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.61">v0.1.61</a><time datetime="2020-04-20">2020-04-20</time></td>
+          <td><a href="/versions/metacall/v0.1.61.html">v0.1.61</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.61" aria-label="Release notes for v0.1.61">↗</a><time datetime="2020-04-20">2020-04-20</time></td>
           <td>2020-04-20</td>
           <td>71</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.60">v0.1.60</a><time datetime="2020-04-18">2020-04-18</time></td>
+          <td><a href="/versions/metacall/v0.1.60.html">v0.1.60</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.60" aria-label="Release notes for v0.1.60">↗</a><time datetime="2020-04-18">2020-04-18</time></td>
           <td>2020-04-18</td>
           <td>71</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.59">v0.1.59</a><time datetime="2020-04-17">2020-04-17</time></td>
+          <td><a href="/versions/metacall/v0.1.59.html">v0.1.59</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.59" aria-label="Release notes for v0.1.59">↗</a><time datetime="2020-04-17">2020-04-17</time></td>
           <td>2020-04-17</td>
           <td>71</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.58">v0.1.58</a><time datetime="2020-04-17">2020-04-17</time></td>
+          <td><a href="/versions/metacall/v0.1.58.html">v0.1.58</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.58" aria-label="Release notes for v0.1.58">↗</a><time datetime="2020-04-17">2020-04-17</time></td>
           <td>2020-04-17</td>
           <td>71</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.57">v0.1.57</a><time datetime="2020-04-17">2020-04-17</time></td>
+          <td><a href="/versions/metacall/v0.1.57.html">v0.1.57</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.57" aria-label="Release notes for v0.1.57">↗</a><time datetime="2020-04-17">2020-04-17</time></td>
           <td>2020-04-17</td>
           <td>72</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.56">v0.1.56</a><time datetime="2020-04-16">2020-04-16</time></td>
+          <td><a href="/versions/metacall/v0.1.56.html">v0.1.56</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.56" aria-label="Release notes for v0.1.56">↗</a><time datetime="2020-04-16">2020-04-16</time></td>
           <td>2020-04-16</td>
           <td>72</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.55">v0.1.55</a><time datetime="2020-04-16">2020-04-16</time></td>
+          <td><a href="/versions/metacall/v0.1.55.html">v0.1.55</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.55" aria-label="Release notes for v0.1.55">↗</a><time datetime="2020-04-16">2020-04-16</time></td>
           <td>2020-04-16</td>
           <td>70</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.54">v0.1.54</a><time datetime="2020-04-16">2020-04-16</time></td>
+          <td><a href="/versions/metacall/v0.1.54.html">v0.1.54</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.54" aria-label="Release notes for v0.1.54">↗</a><time datetime="2020-04-16">2020-04-16</time></td>
           <td>2020-04-16</td>
           <td>73</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.53">v0.1.53</a><time datetime="2020-04-16">2020-04-16</time></td>
+          <td><a href="/versions/metacall/v0.1.53.html">v0.1.53</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.53" aria-label="Release notes for v0.1.53">↗</a><time datetime="2020-04-16">2020-04-16</time></td>
           <td>2020-04-16</td>
           <td>74</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.52">v0.1.52</a><time datetime="2020-04-15">2020-04-15</time></td>
+          <td><a href="/versions/metacall/v0.1.52.html">v0.1.52</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.52" aria-label="Release notes for v0.1.52">↗</a><time datetime="2020-04-15">2020-04-15</time></td>
           <td>2020-04-15</td>
           <td>74</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.51">v0.1.51</a><time datetime="2020-04-09">2020-04-09</time></td>
+          <td><a href="/versions/metacall/v0.1.51.html">v0.1.51</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.51" aria-label="Release notes for v0.1.51">↗</a><time datetime="2020-04-09">2020-04-09</time></td>
           <td>2020-04-09</td>
           <td>70</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.50">v0.1.50</a><time datetime="2020-04-09">2020-04-09</time></td>
+          <td><a href="/versions/metacall/v0.1.50.html">v0.1.50</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.50" aria-label="Release notes for v0.1.50">↗</a><time datetime="2020-04-09">2020-04-09</time></td>
           <td>2020-04-09</td>
           <td>70</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.49">v0.1.49</a><time datetime="2020-04-09">2020-04-09</time></td>
+          <td><a href="/versions/metacall/v0.1.49.html">v0.1.49</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.49" aria-label="Release notes for v0.1.49">↗</a><time datetime="2020-04-09">2020-04-09</time></td>
           <td>2020-04-09</td>
           <td>69</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.48">v0.1.48</a><time datetime="2020-04-09">2020-04-09</time></td>
+          <td><a href="/versions/metacall/v0.1.48.html">v0.1.48</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.48" aria-label="Release notes for v0.1.48">↗</a><time datetime="2020-04-09">2020-04-09</time></td>
           <td>2020-04-09</td>
           <td>71</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.47">v0.1.47</a><time datetime="2020-04-09">2020-04-09</time></td>
+          <td><a href="/versions/metacall/v0.1.47.html">v0.1.47</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.47" aria-label="Release notes for v0.1.47">↗</a><time datetime="2020-04-09">2020-04-09</time></td>
           <td>2020-04-09</td>
           <td>70</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.46">v0.1.46</a><time datetime="2020-04-09">2020-04-09</time></td>
+          <td><a href="/versions/metacall/v0.1.46.html">v0.1.46</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.46" aria-label="Release notes for v0.1.46">↗</a><time datetime="2020-04-09">2020-04-09</time></td>
           <td>2020-04-09</td>
           <td>72</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.45">v0.1.45</a><time datetime="2020-04-04">2020-04-04</time></td>
+          <td><a href="/versions/metacall/v0.1.45.html">v0.1.45</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.45" aria-label="Release notes for v0.1.45">↗</a><time datetime="2020-04-04">2020-04-04</time></td>
           <td>2020-04-04</td>
           <td>74</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.44">v0.1.44</a><time datetime="2020-03-28">2020-03-28</time></td>
+          <td><a href="/versions/metacall/v0.1.44.html">v0.1.44</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.44" aria-label="Release notes for v0.1.44">↗</a><time datetime="2020-03-28">2020-03-28</time></td>
           <td>2020-03-28</td>
           <td>72</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.43">v0.1.43</a><time datetime="2020-03-27">2020-03-27</time></td>
+          <td><a href="/versions/metacall/v0.1.43.html">v0.1.43</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.43" aria-label="Release notes for v0.1.43">↗</a><time datetime="2020-03-27">2020-03-27</time></td>
           <td>2020-03-27</td>
           <td>69</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.42">v0.1.42</a><time datetime="2020-03-21">2020-03-21</time></td>
+          <td><a href="/versions/metacall/v0.1.42.html">v0.1.42</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.42" aria-label="Release notes for v0.1.42">↗</a><time datetime="2020-03-21">2020-03-21</time></td>
           <td>2020-03-21</td>
           <td>71</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.41">v0.1.41</a><time datetime="2020-03-21">2020-03-21</time></td>
+          <td><a href="/versions/metacall/v0.1.41.html">v0.1.41</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.41" aria-label="Release notes for v0.1.41">↗</a><time datetime="2020-03-21">2020-03-21</time></td>
           <td>2020-03-21</td>
           <td>70</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.40">v0.1.40</a><time datetime="2020-03-21">2020-03-21</time></td>
+          <td><a href="/versions/metacall/v0.1.40.html">v0.1.40</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.40" aria-label="Release notes for v0.1.40">↗</a><time datetime="2020-03-21">2020-03-21</time></td>
           <td>2020-03-21</td>
           <td>70</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.39">v0.1.39</a><time datetime="2020-03-16">2020-03-16</time></td>
+          <td><a href="/versions/metacall/v0.1.39.html">v0.1.39</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.39" aria-label="Release notes for v0.1.39">↗</a><time datetime="2020-03-16">2020-03-16</time></td>
           <td>2020-03-16</td>
           <td>72</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.38">v0.1.38</a><time datetime="2020-02-07">2020-02-07</time></td>
+          <td><a href="/versions/metacall/v0.1.38.html">v0.1.38</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.38" aria-label="Release notes for v0.1.38">↗</a><time datetime="2020-02-07">2020-02-07</time></td>
           <td>2020-02-07</td>
           <td>76</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.37">v0.1.37</a><time datetime="2020-02-07">2020-02-07</time></td>
+          <td><a href="/versions/metacall/v0.1.37.html">v0.1.37</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.37" aria-label="Release notes for v0.1.37">↗</a><time datetime="2020-02-07">2020-02-07</time></td>
           <td>2020-02-07</td>
           <td>77</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.36">v0.1.36</a><time datetime="2020-01-29">2020-01-29</time></td>
+          <td><a href="/versions/metacall/v0.1.36.html">v0.1.36</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.36" aria-label="Release notes for v0.1.36">↗</a><time datetime="2020-01-29">2020-01-29</time></td>
           <td>2020-01-29</td>
           <td>81</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.35">v0.1.35</a><time datetime="2020-01-29">2020-01-29</time></td>
+          <td><a href="/versions/metacall/v0.1.35.html">v0.1.35</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.35" aria-label="Release notes for v0.1.35">↗</a><time datetime="2020-01-29">2020-01-29</time></td>
           <td>2020-01-29</td>
           <td>82</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.34">v0.1.34</a><time datetime="2020-01-23">2020-01-23</time></td>
+          <td><a href="/versions/metacall/v0.1.34.html">v0.1.34</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.34" aria-label="Release notes for v0.1.34">↗</a><time datetime="2020-01-23">2020-01-23</time></td>
           <td>2020-01-23</td>
           <td>80</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.33">v0.1.33</a><time datetime="2020-01-23">2020-01-23</time></td>
+          <td><a href="/versions/metacall/v0.1.33.html">v0.1.33</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.33" aria-label="Release notes for v0.1.33">↗</a><time datetime="2020-01-23">2020-01-23</time></td>
           <td>2020-01-23</td>
           <td>81</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.32">v0.1.32</a><time datetime="2020-01-22">2020-01-22</time></td>
+          <td><a href="/versions/metacall/v0.1.32.html">v0.1.32</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.32" aria-label="Release notes for v0.1.32">↗</a><time datetime="2020-01-22">2020-01-22</time></td>
           <td>2020-01-22</td>
           <td>88</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.31">v0.1.31</a><time datetime="2020-01-21">2020-01-21</time></td>
+          <td><a href="/versions/metacall/v0.1.31.html">v0.1.31</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.31" aria-label="Release notes for v0.1.31">↗</a><time datetime="2020-01-21">2020-01-21</time></td>
           <td>2020-01-21</td>
           <td>73</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.30">v0.1.30</a><time datetime="2020-01-21">2020-01-21</time></td>
+          <td><a href="/versions/metacall/v0.1.30.html">v0.1.30</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.30" aria-label="Release notes for v0.1.30">↗</a><time datetime="2020-01-21">2020-01-21</time></td>
           <td>2020-01-21</td>
           <td>79</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.29">v0.1.29</a><time datetime="2020-01-21">2020-01-21</time></td>
+          <td><a href="/versions/metacall/v0.1.29.html">v0.1.29</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.29" aria-label="Release notes for v0.1.29">↗</a><time datetime="2020-01-21">2020-01-21</time></td>
           <td>2020-01-21</td>
           <td>80</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.28">v0.1.28</a><time datetime="2020-01-21">2020-01-21</time></td>
+          <td><a href="/versions/metacall/v0.1.28.html">v0.1.28</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.28" aria-label="Release notes for v0.1.28">↗</a><time datetime="2020-01-21">2020-01-21</time></td>
           <td>2020-01-21</td>
           <td>83</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.27">v0.1.27</a><time datetime="2020-01-20">2020-01-20</time></td>
+          <td><a href="/versions/metacall/v0.1.27.html">v0.1.27</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.27" aria-label="Release notes for v0.1.27">↗</a><time datetime="2020-01-20">2020-01-20</time></td>
           <td>2020-01-20</td>
           <td>86</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.26">v0.1.26</a><time datetime="2020-01-20">2020-01-20</time></td>
+          <td><a href="/versions/metacall/v0.1.26.html">v0.1.26</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.26" aria-label="Release notes for v0.1.26">↗</a><time datetime="2020-01-20">2020-01-20</time></td>
           <td>2020-01-20</td>
           <td>84</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.25">v0.1.25</a><time datetime="2020-01-20">2020-01-20</time></td>
+          <td><a href="/versions/metacall/v0.1.25.html">v0.1.25</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.25" aria-label="Release notes for v0.1.25">↗</a><time datetime="2020-01-20">2020-01-20</time></td>
           <td>2020-01-20</td>
           <td>80</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.24">v0.1.24</a><time datetime="2020-01-17">2020-01-17</time></td>
+          <td><a href="/versions/metacall/v0.1.24.html">v0.1.24</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.24" aria-label="Release notes for v0.1.24">↗</a><time datetime="2020-01-17">2020-01-17</time></td>
           <td>2020-01-17</td>
           <td>84</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.23">v0.1.23</a><time datetime="2020-01-02">2020-01-02</time></td>
+          <td><a href="/versions/metacall/v0.1.23.html">v0.1.23</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.23" aria-label="Release notes for v0.1.23">↗</a><time datetime="2020-01-02">2020-01-02</time></td>
           <td>2020-01-02</td>
           <td>101</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.22">v0.1.22</a><time datetime="2019-12-14">2019-12-14</time></td>
+          <td><a href="/versions/metacall/v0.1.22.html">v0.1.22</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.22" aria-label="Release notes for v0.1.22">↗</a><time datetime="2019-12-14">2019-12-14</time></td>
           <td>2019-12-14</td>
           <td>111</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.21">v0.1.21</a><time datetime="2019-12-03">2019-12-03</time></td>
+          <td><a href="/versions/metacall/v0.1.21.html">v0.1.21</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.21" aria-label="Release notes for v0.1.21">↗</a><time datetime="2019-12-03">2019-12-03</time></td>
           <td>2019-12-03</td>
           <td>95</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.20">v0.1.20</a><time datetime="2019-12-02">2019-12-02</time></td>
+          <td><a href="/versions/metacall/v0.1.20.html">v0.1.20</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.20" aria-label="Release notes for v0.1.20">↗</a><time datetime="2019-12-02">2019-12-02</time></td>
           <td>2019-12-02</td>
           <td>90</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.19">v0.1.19</a><time datetime="2019-12-02">2019-12-02</time></td>
+          <td><a href="/versions/metacall/v0.1.19.html">v0.1.19</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.19" aria-label="Release notes for v0.1.19">↗</a><time datetime="2019-12-02">2019-12-02</time></td>
           <td>2019-12-02</td>
           <td>80</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.18">v0.1.18</a><time datetime="2019-11-28">2019-11-28</time></td>
+          <td><a href="/versions/metacall/v0.1.18.html">v0.1.18</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.18" aria-label="Release notes for v0.1.18">↗</a><time datetime="2019-11-28">2019-11-28</time></td>
           <td>2019-11-28</td>
           <td>92</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.17">v0.1.17</a><time datetime="2019-11-27">2019-11-27</time></td>
+          <td><a href="/versions/metacall/v0.1.17.html">v0.1.17</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.17" aria-label="Release notes for v0.1.17">↗</a><time datetime="2019-11-27">2019-11-27</time></td>
           <td>2019-11-27</td>
           <td>99</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.15">v0.1.15</a><time datetime="2019-11-27">2019-11-27</time></td>
+          <td><a href="/versions/metacall/v0.1.15.html">v0.1.15</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.15" aria-label="Release notes for v0.1.15">↗</a><time datetime="2019-11-27">2019-11-27</time></td>
           <td>2019-11-27</td>
           <td>90</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.13">v0.1.13</a><time datetime="2019-11-14">2019-11-14</time></td>
+          <td><a href="/versions/metacall/v0.1.13.html">v0.1.13</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.13" aria-label="Release notes for v0.1.13">↗</a><time datetime="2019-11-14">2019-11-14</time></td>
           <td>2019-11-14</td>
           <td>96</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.12">v0.1.12</a><time datetime="2019-11-12">2019-11-12</time></td>
+          <td><a href="/versions/metacall/v0.1.12.html">v0.1.12</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.12" aria-label="Release notes for v0.1.12">↗</a><time datetime="2019-11-12">2019-11-12</time></td>
           <td>2019-11-12</td>
           <td>95</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.9">v0.1.9</a><time datetime="2019-01-25">2019-01-25</time></td>
+          <td><a href="/versions/metacall/v0.1.9.html">v0.1.9</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.9" aria-label="Release notes for v0.1.9">↗</a><time datetime="2019-01-25">2019-01-25</time></td>
           <td>2019-01-25</td>
           <td>216</td>
           <td>1.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.8">v0.1.8</a><time datetime="2019-01-21">2019-01-21</time></td>
+          <td><a href="/versions/metacall/v0.1.8.html">v0.1.8</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.8" aria-label="Release notes for v0.1.8">↗</a><time datetime="2019-01-21">2019-01-21</time></td>
           <td>2019-01-21</td>
           <td>96</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/metacall/core/releases/tag/v0.1.0">v0.1.0</a><time datetime="2019-01-18">2019-01-18</time></td>
+          <td><a href="/versions/metacall/v0.1.0.html">v0.1.0</a> <a href="https://github.com/metacall/core/releases/tag/v0.1.0" aria-label="Release notes for v0.1.0">↗</a><time datetime="2019-01-18">2019-01-18</time></td>
           <td>2019-01-18</td>
           <td>129</td>
           <td>0.8%</td>
@@ -1374,6 +1419,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=metacall#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to metacall</h3><ul><li><a href="/pkg/ffi.html">ffi</a> <small>#ffi</small></li><li><a href="/pkg/genny.html">genny</a> <small>#python</small></li><li><a href="/pkg/arturo.html">arturo</a> <small>#ruby</small></li></ul><a href="/compare.html?packages=metacall,ffi,genny,arturo">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/nifkit.html">nifkit</a> <small>#interop</small></li><li><a href="/pkg/autoconf_sugars.html">autoconf_sugars</a> <small>#ffi</small></li><li><a href="/pkg/nimpatch.html">nimpatch</a> <small>#ffi</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/nodejs.html">nodejs</a> <small>#javascript</small></li><li><a href="/pkg/libGTK4.html">libGTK4</a> <small>#ffi</small></li><li><a href="/pkg/ruby.html">ruby</a> <small>#ruby</small></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-metacall-nim-port">MetaCall Nim Port</h1>
@@ -1391,7 +1441,16 @@
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

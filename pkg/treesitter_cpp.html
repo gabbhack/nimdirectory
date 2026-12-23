@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,28 +59,35 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:treesitter_cpp"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:treesitter_cpp"
            data-pagefind-sort="catalog:2772" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">treesitter_cpp</h1>
-      <span class="version">0.1.1</span>
+      <h1 itemprop="name">treesitter_cpp</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/genotrance/nimtreesitter">
+      <span class="version">dev 0.1.1</span>
       
       
     </div>
-    <p>Nim wrapper for C++ language support within tree-sitter</p>
+    <p itemprop="description">Nim wrapper for C++ language support within tree-sitter</p>
+    <div class="package-actions">
+      <button type="button" data-follow="treesitter_cpp" hidden>☆ Follow</button>
+      <button type="button" data-compare="treesitter_cpp">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=tree-sitter">tree-sitter</a>
+        <a class="tag" href="/categories/tree-sitter.html">tree-sitter</a>
       
-        <a class="tag" href="/?tag=cpp">cpp</a>
+        <a class="tag" href="/categories/cpp.html">cpp</a>
       
-        <a class="tag" href="/?tag=parser">parser</a>
+        <a class="tag" href="/categories/parser.html">parser</a>
       
-        <a class="tag" href="/?tag=language">language</a>
+        <a class="tag" href="/categories/language.html">language</a>
       
-        <a class="tag" href="/?tag=code">code</a>
+        <a class="tag" href="/categories/code.html">code</a>
       
     </div>
   </section>
@@ -115,14 +131,19 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>genotrance</dd>
-          <dt>Owner</dt> <dd>genotrance</dd>
+          <dt>Owner</dt> <dd><a href="/author/genotrance.html">genotrance</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2019-07-18</dd>
           <dt>Stars</dt> <dd>29</dd>
           
           <dt>Forks</dt> <dd>4</dd>
+          
+          <dt>Development</dt> <dd>0.1.1</dd>
+          
+          
+          <dt>Latest Git tag</dt> <dd>v0.1.1</dd>
           
           <dt>Manifest</dt> <dd><a href="https://github.com/genotrance/nimtreesitter/blob/HEAD/treesitter_cpp/treesitter_cpp.nimble">treesitter_cpp.nimble</a></dd>
           
@@ -130,12 +151,31 @@
       </details>
       
       
+      <p>Updates · <a href="/feed/pkg/treesitter_cpp.xml">RSS</a> · <a href="/feed/pkg/treesitter_cpp.atom.xml">Atom</a> · <a href="/api/v1/packages/treesitter_cpp.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/treesitter_cpp/version.svg" alt="Nim Directory · dev 0.1.1">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/treesitter_cpp/version.svg)](https://nimble.eu.org/pkg/treesitter_cpp.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/treesitter_cpp/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/treesitter_cpp/used.svg)](https://nimble.eu.org/pkg/treesitter_cpp.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/treesitter_cpp/nim.svg" alt="Nim · unknown">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/treesitter_cpp/nim.svg)](https://nimble.eu.org/pkg/treesitter_cpp.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/treesitter_cpp/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/treesitter_cpp/docs.svg)](https://nimble.eu.org/pkg/treesitter_cpp.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/treesitter_cpp/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/treesitter_cpp/coverage.svg)](https://nimble.eu.org/pkg/treesitter_cpp.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/treesitter_cpp/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/treesitter_cpp/dependencies.svg)](https://nimble.eu.org/pkg/treesitter_cpp.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/treesitter_cpp/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/treesitter_cpp/builds.svg)](https://nimble.eu.org/pkg/treesitter_cpp.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           
         
         
@@ -179,11 +219,17 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2018-12-14.</p><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
 
-      <article id="readme" class="readme">
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=treesitter_cpp#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to treesitter_cpp</h3><ul><li><a href="/pkg/treesitter_agda.html">treesitter_agda</a> <small>#tree-sitter</small></li><li><a href="/pkg/treesitter_bash.html">treesitter_bash</a> <small>#tree-sitter</small></li><li><a href="/pkg/treesitter_c.html">treesitter_c</a> <small>#tree-sitter</small></li></ul><a href="/compare.html?packages=treesitter_cpp,treesitter_agda,treesitter_bash,treesitter_c">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/treesitter_c_sharp.html">treesitter_c_sharp</a> <small>#tree-sitter</small></li><li><a href="/pkg/treesitter_css.html">treesitter_css</a> <small>#tree-sitter</small></li><li><a href="/pkg/treesitter_go.html">treesitter_go</a> <small>#tree-sitter</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/treesitter_haskell.html">treesitter_haskell</a> <small>#tree-sitter</small></li><li><a href="/pkg/treesitter_html.html">treesitter_html</a> <small>#tree-sitter</small></li><li><a href="/pkg/treesitter_java.html">treesitter_java</a> <small>#tree-sitter</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/treesitter_agda.html">treesitter_agda</a></li><li><a href="/pkg/treesitter_bash.html">treesitter_bash</a></li><li><a href="/pkg/treesitter_c.html">treesitter_c</a></li></ul></section></div></section>
+      <article id="readme" class="readme" data-pagefind-body>
         
           <p>No README preview available. <a href="https://github.com/genotrance/nimtreesitter">Browse the repository</a>.</p>
         
@@ -194,7 +240,16 @@
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,30 +59,37 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:telebot"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:telebot"
            data-pagefind-sort="catalog:2671" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">telebot</h1>
-      <span class="version">2025.02.22</span>
+      <h1 itemprop="name">telebot</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/ba0f3/telebot.nim">
+      <span class="version">dev 2025.02.22</span>
       
       
     </div>
-    <p>Async Telegram Bot API Client</p>
+    <p itemprop="description">Async Telegram Bot API Client</p>
+    <div class="package-actions">
+      <button type="button" data-follow="telebot" hidden>☆ Follow</button>
+      <button type="button" data-compare="telebot">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=telebot">telebot</a>
+        <a class="tag" href="/categories/telebot.html">telebot</a>
       
-        <a class="tag" href="/?tag=telegram">telegram</a>
+        <a class="tag" href="/categories/telegram.html">telegram</a>
       
-        <a class="tag" href="/?tag=bot">bot</a>
+        <a class="tag" href="/categories/bot.html">bot</a>
       
-        <a class="tag" href="/?tag=api">api</a>
+        <a class="tag" href="/categories/api.html">api</a>
       
-        <a class="tag" href="/?tag=client">client</a>
+        <a class="tag" href="/categories/client.html">client</a>
       
-        <a class="tag" href="/?tag=async">async</a>
+        <a class="tag" href="/categories/async.html">async</a>
       
     </div>
   </section>
@@ -117,15 +133,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Huy Doan</dd>
-          <dt>Owner</dt> <dd>ba0f3</dd>
+          <dt>Owner</dt> <dd><a href="/author/ba0f3.html">ba0f3</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-08-20</dd>
           <dt>Stars</dt> <dd>192</dd>
           
           <dt>Forks</dt> <dd>26</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2025.02.22">2025.02.22</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.6.2</dd>
+          <dt>Development</dt> <dd>2025.02.22</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2025.02.22">2025.02.22</a></dd>
+          <dt>Pre-release</dt> <dd><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2022.04.17">2022.04.17</a></dd>
+          <dt>Latest Git tag</dt> <dd>2025.02.22</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/ba0f3/telebot.nim/blob/HEAD/telebot.nimble">telebot.nimble</a></dd>
           
         </dl>
@@ -133,7 +154,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.6.2</a></li>
             
@@ -142,16 +163,35 @@
       
       
         <details class="related" id="used-by">
-          <summary>Used by (1)</summary>
-          <ul><li><a href="/pkg/nim_telegram_bot.html">nim_telegram_bot</a></li></ul>
+          <summary>Used by (2)</summary>
+          <ul><li><a href="/pkg/nim_telegram_bot.html">nim_telegram_bot</a></li><li><a href="/pkg/fision.html">fision</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/telebot.xml">RSS</a> · <a href="/feed/pkg/telebot.atom.xml">Atom</a> · <a href="/api/v1/packages/telebot.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/telebot/version.svg" alt="Nim Directory · 2025.02.22">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/telebot/version.svg)](https://nimble.eu.org/pkg/telebot.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/telebot/used.svg" alt="used by · 2">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/telebot/used.svg)](https://nimble.eu.org/pkg/telebot.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/telebot/nim.svg" alt="Nim · &gt;= 1.6.2">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/telebot/nim.svg)](https://nimble.eu.org/pkg/telebot.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/telebot/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/telebot/docs.svg)](https://nimble.eu.org/pkg/telebot.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/telebot/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/telebot/coverage.svg)](https://nimble.eu.org/pkg/telebot.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/telebot/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/telebot/dependencies.svg)](https://nimble.eu.org/pkg/telebot.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/telebot/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/telebot/builds.svg)](https://nimble.eu.org/pkg/telebot.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=telebot">Examples <span>7</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>88</span></a>
         
         <a href="https://github.com/ba0f3/telebot.nim/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -197,6 +237,11 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2015-07-02.</p><section class="ix-section"><h2>Development</h2><p>Year through 2026-12-23 · commits on the default branch and identified GitHub contributors. New contributors are compared to the prior year.</p><dl class="ix-metrics"><div><dt>Commits · 30d</dt><dd>0</dd></div><div><dt>90d</dt><dd>0</dd></div><div><dt>365d</dt><dd>5</dd></div><div><dt>Active days</dt><dd>3</dd></div><div><dt>Contributors</dt><dd>3</dd></div><div><dt>New</dt><dd>2</dd></div></dl><svg class="ix-calendar" viewBox="0 0 530 70" role="img" aria-label="Commit activity by day, 2025-12-24 to 2026-12-23"><rect x="80" y="40" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-02-22 · 2</title></rect><rect x="340" y="0" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-08-19 · 2</title></rect><rect x="340" y="10" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-08-20 · 1</title></rect></svg>
+    <details><summary>Commit counts by active day</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Commits">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Commits</th></tr></thead>
+    <tbody><tr><td>2026-02-22</td><td>2</td></tr><tr><td>2026-08-19</td><td>2</td></tr><tr><td>2026-08-20</td><td>1</td></tr></tbody></table>
+  </div></div></details></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-23 · median hours for replies, closes and merges. </p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>1</dd></div><div><dt>Issues closed</dt><dd>1</dd></div><div><dt>First reply · h</dt><dd>63.6</dd></div><div><dt>Issue close · h</dt><dd>55.8</dd></div><div><dt>PR merge · h</dt><dd>9.2</dd></div><div><dt>PR reply rate</dt><dd>50%</dd></div><div><dt>Oldest open · days</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>669</dd></div><div><dt>Commits since release</dt><dd>6</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>2</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>7</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -209,616 +254,616 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2025.02.22">2025.02.22</a><time datetime="2025-02-22">2025-02-22</time></td>
+          <td><a href="/versions/telebot/2025.02.22.html">2025.02.22</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2025.02.22" aria-label="Release notes for 2025.02.22">↗</a><time datetime="2025-02-22">2025-02-22</time></td>
           <td>2025-02-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2024.12.17">2024.12.17</a><time datetime="2024-12-23">2024-12-23</time></td>
+          <td><a href="/versions/telebot/2024.12.17.html">2024.12.17</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2024.12.17" aria-label="Release notes for 2024.12.17">↗</a><time datetime="2024-12-23">2024-12-23</time></td>
           <td>2024-12-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2024.09.10">2024.09.10</a><time datetime="2024-09-10">2024-09-10</time></td>
+          <td><a href="/versions/telebot/2024.09.10.html">2024.09.10</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2024.09.10" aria-label="Release notes for 2024.09.10">↗</a><time datetime="2024-09-10">2024-09-10</time></td>
           <td>2024-09-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2024.09.09">2024.09.09</a><time datetime="2024-09-10">2024-09-10</time></td>
+          <td><a href="/versions/telebot/2024.09.09.html">2024.09.09</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2024.09.09" aria-label="Release notes for 2024.09.09">↗</a><time datetime="2024-09-10">2024-09-10</time></td>
           <td>2024-09-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2024.05.05">2024.05.05</a><time datetime="2024-05-05">2024-05-05</time></td>
+          <td><a href="/versions/telebot/2024.05.05.html">2024.05.05</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2024.05.05" aria-label="Release notes for 2024.05.05">↗</a><time datetime="2024-05-05">2024-05-05</time></td>
           <td>2024-05-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2024.02.20">2024.02.20</a><time datetime="2024-02-19">2024-02-19</time></td>
+          <td><a href="/versions/telebot/2024.02.20.html">2024.02.20</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2024.02.20" aria-label="Release notes for 2024.02.20">↗</a><time datetime="2024-02-19">2024-02-19</time></td>
           <td>2024-02-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2024.01.11">2024.01.11</a><time datetime="2024-01-11">2024-01-11</time></td>
+          <td><a href="/versions/telebot/2024.01.11.html">2024.01.11</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2024.01.11" aria-label="Release notes for 2024.01.11">↗</a><time datetime="2024-01-11">2024-01-11</time></td>
           <td>2024-01-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2024.01.10">2024.01.10</a><time datetime="2024-01-10">2024-01-10</time></td>
+          <td><a href="/versions/telebot/2024.01.10.html">2024.01.10</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2024.01.10" aria-label="Release notes for 2024.01.10">↗</a><time datetime="2024-01-10">2024-01-10</time></td>
           <td>2024-01-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2023.12.30">2023.12.30</a><time datetime="2023-12-30">2023-12-30</time></td>
+          <td><a href="/versions/telebot/2023.12.30.html">2023.12.30</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2023.12.30" aria-label="Release notes for 2023.12.30">↗</a><time datetime="2023-12-30">2023-12-30</time></td>
           <td>2023-12-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2023.09.25">2023.09.25</a><time datetime="2023-09-25">2023-09-25</time></td>
+          <td><a href="/versions/telebot/2023.09.25.html">2023.09.25</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2023.09.25" aria-label="Release notes for 2023.09.25">↗</a><time datetime="2023-09-25">2023-09-25</time></td>
           <td>2023-09-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2023.08.22">2023.08.22</a><time datetime="2023-08-22">2023-08-22</time></td>
+          <td><a href="/versions/telebot/2023.08.22.html">2023.08.22</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2023.08.22" aria-label="Release notes for 2023.08.22">↗</a><time datetime="2023-08-22">2023-08-22</time></td>
           <td>2023-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2023.08.20">2023.08.20</a><time datetime="2023-08-20">2023-08-20</time></td>
+          <td><a href="/versions/telebot/2023.08.20.html">2023.08.20</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2023.08.20" aria-label="Release notes for 2023.08.20">↗</a><time datetime="2023-08-20">2023-08-20</time></td>
           <td>2023-08-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2023.08.07">2023.08.07</a><time datetime="2023-08-07">2023-08-07</time></td>
+          <td><a href="/versions/telebot/2023.08.07.html">2023.08.07</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2023.08.07" aria-label="Release notes for 2023.08.07">↗</a><time datetime="2023-08-07">2023-08-07</time></td>
           <td>2023-08-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2023.05.31">2023.05.31</a><time datetime="2023-05-31">2023-05-31</time></td>
+          <td><a href="/versions/telebot/2023.05.31.html">2023.05.31</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2023.05.31" aria-label="Release notes for 2023.05.31">↗</a><time datetime="2023-05-31">2023-05-31</time></td>
           <td>2023-05-31</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2023.04.22">2023.04.22</a><time datetime="2023-04-22">2023-04-22</time></td>
+          <td><a href="/versions/telebot/2023.04.22.html">2023.04.22</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2023.04.22" aria-label="Release notes for 2023.04.22">↗</a><time datetime="2023-04-22">2023-04-22</time></td>
           <td>2023-04-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2023.04.13">2023.04.13</a><time datetime="2023-04-13">2023-04-13</time></td>
+          <td><a href="/versions/telebot/2023.04.13.html">2023.04.13</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2023.04.13" aria-label="Release notes for 2023.04.13">↗</a><time datetime="2023-04-13">2023-04-13</time></td>
           <td>2023-04-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2023.04.02">2023.04.02</a><time datetime="2023-04-02">2023-04-02</time></td>
+          <td><a href="/versions/telebot/2023.04.02.html">2023.04.02</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2023.04.02" aria-label="Release notes for 2023.04.02">↗</a><time datetime="2023-04-02">2023-04-02</time></td>
           <td>2023-04-02</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2023.03.23">2023.03.23</a><time datetime="2023-03-23">2023-03-23</time></td>
+          <td><a href="/versions/telebot/2023.03.23.html">2023.03.23</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2023.03.23" aria-label="Release notes for 2023.03.23">↗</a><time datetime="2023-03-23">2023-03-23</time></td>
           <td>2023-03-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2023.02.04">2023.02.04</a><time datetime="2023-02-04">2023-02-04</time></td>
+          <td><a href="/versions/telebot/2023.02.04.html">2023.02.04</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2023.02.04" aria-label="Release notes for 2023.02.04">↗</a><time datetime="2023-02-04">2023-02-04</time></td>
           <td>2023-02-04</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2022.12.22">2022.12.22</a><time datetime="2022-12-22">2022-12-22</time></td>
+          <td><a href="/versions/telebot/2022.12.22.html">2022.12.22</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2022.12.22" aria-label="Release notes for 2022.12.22">↗</a><time datetime="2022-12-22">2022-12-22</time></td>
           <td>2022-12-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2022.11.07">2022.11.07</a><time datetime="2022-11-07">2022-11-07</time></td>
+          <td><a href="/versions/telebot/2022.11.07.html">2022.11.07</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2022.11.07" aria-label="Release notes for 2022.11.07">↗</a><time datetime="2022-11-07">2022-11-07</time></td>
           <td>2022-11-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2022.10.18">2022.10.18</a><time datetime="2022-10-18">2022-10-18</time></td>
+          <td><a href="/versions/telebot/2022.10.18.html">2022.10.18</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2022.10.18" aria-label="Release notes for 2022.10.18">↗</a><time datetime="2022-10-18">2022-10-18</time></td>
           <td>2022-10-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2022.08.14">2022.08.14</a><time datetime="2022-08-14">2022-08-14</time></td>
+          <td><a href="/versions/telebot/2022.08.14.html">2022.08.14</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2022.08.14" aria-label="Release notes for 2022.08.14">↗</a><time datetime="2022-08-14">2022-08-14</time></td>
           <td>2022-08-14</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2022.04.17">2022.04.17</a> <small>Pre-release</small><time datetime="2022-04-17">2022-04-17</time></td>
+          <td><a href="/versions/telebot/2022.04.17.html">2022.04.17</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2022.04.17" aria-label="Release notes for 2022.04.17">↗</a> <small>Pre-release</small><time datetime="2022-04-17">2022-04-17</time></td>
           <td>2022-04-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2022.04.16">2022.04.16</a> <small>Pre-release</small><time datetime="2022-04-16">2022-04-16</time></td>
+          <td><a href="/versions/telebot/2022.04.16.html">2022.04.16</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2022.04.16" aria-label="Release notes for 2022.04.16">↗</a> <small>Pre-release</small><time datetime="2022-04-16">2022-04-16</time></td>
           <td>2022-04-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2022.02.02">2022.02.02</a><time datetime="2022-02-02">2022-02-02</time></td>
+          <td><a href="/versions/telebot/2022.02.02.html">2022.02.02</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2022.02.02" aria-label="Release notes for 2022.02.02">↗</a><time datetime="2022-02-02">2022-02-02</time></td>
           <td>2022-02-02</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2022.01.07">2022.01.07</a><time datetime="2022-01-07">2022-01-07</time></td>
+          <td><a href="/versions/telebot/2022.01.07.html">2022.01.07</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2022.01.07" aria-label="Release notes for 2022.01.07">↗</a><time datetime="2022-01-07">2022-01-07</time></td>
           <td>2022-01-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2022.01.02">2022.01.02</a><time datetime="2022-01-02">2022-01-02</time></td>
+          <td><a href="/versions/telebot/2022.01.02.html">2022.01.02</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2022.01.02" aria-label="Release notes for 2022.01.02">↗</a><time datetime="2022-01-02">2022-01-02</time></td>
           <td>2022-01-02</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/2022.01.01">2022.01.01</a> <small>Pre-release</small><time datetime="2022-01-01">2022-01-01</time></td>
+          <td><a href="/versions/telebot/2022.01.01.html">2022.01.01</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/2022.01.01" aria-label="Release notes for 2022.01.01">↗</a> <small>Pre-release</small><time datetime="2022-01-01">2022-01-01</time></td>
           <td>2022-01-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.12">1.0.12</a><time datetime="2021-12-07">2021-12-07</time></td>
+          <td><a href="/versions/telebot/1.0.12.html">1.0.12</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.12" aria-label="Release notes for 1.0.12">↗</a><time datetime="2021-12-07">2021-12-07</time></td>
           <td>2021-12-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.11">1.0.11</a><time datetime="2021-11-05">2021-11-05</time></td>
+          <td><a href="/versions/telebot/1.0.11.html">1.0.11</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.11" aria-label="Release notes for 1.0.11">↗</a><time datetime="2021-11-05">2021-11-05</time></td>
           <td>2021-11-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.10">1.0.10</a><time datetime="2021-10-10">2021-10-10</time></td>
+          <td><a href="/versions/telebot/1.0.10.html">1.0.10</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.10" aria-label="Release notes for 1.0.10">↗</a><time datetime="2021-10-10">2021-10-10</time></td>
           <td>2021-10-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.9">1.0.9</a><time datetime="2021-07-05">2021-07-05</time></td>
+          <td><a href="/versions/telebot/1.0.9.html">1.0.9</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.9" aria-label="Release notes for 1.0.9">↗</a><time datetime="2021-07-05">2021-07-05</time></td>
           <td>2021-07-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.8">1.0.8</a><time datetime="2021-05-13">2021-05-13</time></td>
+          <td><a href="/versions/telebot/1.0.8.html">1.0.8</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.8" aria-label="Release notes for 1.0.8">↗</a><time datetime="2021-05-13">2021-05-13</time></td>
           <td>2021-05-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.7">1.0.7</a><time datetime="2021-04-27">2021-04-27</time></td>
+          <td><a href="/versions/telebot/1.0.7.html">1.0.7</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.7" aria-label="Release notes for 1.0.7">↗</a><time datetime="2021-04-27">2021-04-27</time></td>
           <td>2021-04-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.6">1.0.6</a><time datetime="2021-04-23">2021-04-23</time></td>
+          <td><a href="/versions/telebot/1.0.6.html">1.0.6</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.6" aria-label="Release notes for 1.0.6">↗</a><time datetime="2021-04-23">2021-04-23</time></td>
           <td>2021-04-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.5">1.0.5</a><time datetime="2021-03-09">2021-03-09</time></td>
+          <td><a href="/versions/telebot/1.0.5.html">1.0.5</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.5" aria-label="Release notes for 1.0.5">↗</a><time datetime="2021-03-09">2021-03-09</time></td>
           <td>2021-03-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.4">1.0.4</a><time datetime="2020-11-06">2020-11-06</time></td>
+          <td><a href="/versions/telebot/1.0.4.html">1.0.4</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.4" aria-label="Release notes for 1.0.4">↗</a><time datetime="2020-11-06">2020-11-06</time></td>
           <td>2020-11-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.3">1.0.3</a><time datetime="2020-11-04">2020-11-04</time></td>
+          <td><a href="/versions/telebot/1.0.3.html">1.0.3</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.3" aria-label="Release notes for 1.0.3">↗</a><time datetime="2020-11-04">2020-11-04</time></td>
           <td>2020-11-04</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.2">1.0.2</a><time datetime="2020-06-05">2020-06-05</time></td>
+          <td><a href="/versions/telebot/1.0.2.html">1.0.2</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.2" aria-label="Release notes for 1.0.2">↗</a><time datetime="2020-06-05">2020-06-05</time></td>
           <td>2020-06-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.1">1.0.1</a><time datetime="2020-04-25">2020-04-25</time></td>
+          <td><a href="/versions/telebot/1.0.1.html">1.0.1</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.1" aria-label="Release notes for 1.0.1">↗</a><time datetime="2020-04-25">2020-04-25</time></td>
           <td>2020-04-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.0">1.0.0</a><time datetime="2020-03-30">2020-03-30</time></td>
+          <td><a href="/versions/telebot/1.0.0.html">1.0.0</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/1.0.0" aria-label="Release notes for 1.0.0">↗</a><time datetime="2020-03-30">2020-03-30</time></td>
           <td>2020-03-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.7.2">0.7.2</a><time datetime="2020-03-30">2020-03-30</time></td>
+          <td><a href="/versions/telebot/0.7.2.html">0.7.2</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.7.2" aria-label="Release notes for 0.7.2">↗</a><time datetime="2020-03-30">2020-03-30</time></td>
           <td>2020-03-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.7.1">0.7.1</a><time datetime="2020-02-09">2020-02-09</time></td>
+          <td><a href="/versions/telebot/0.7.1.html">0.7.1</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.7.1" aria-label="Release notes for 0.7.1">↗</a><time datetime="2020-02-09">2020-02-09</time></td>
           <td>2020-02-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.7.0">0.7.0</a><time datetime="2019-12-31">2019-12-31</time></td>
+          <td><a href="/versions/telebot/0.7.0.html">0.7.0</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.7.0" aria-label="Release notes for 0.7.0">↗</a><time datetime="2019-12-31">2019-12-31</time></td>
           <td>2019-12-31</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.6.9">0.6.9</a> <small>Pre-release</small><time datetime="2019-08-13">2019-08-13</time></td>
+          <td><a href="/versions/telebot/0.6.9.html">0.6.9</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.6.9" aria-label="Release notes for 0.6.9">↗</a> <small>Pre-release</small><time datetime="2019-08-13">2019-08-13</time></td>
           <td>2019-08-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.6.8">0.6.8</a><time datetime="2019-08-06">2019-08-06</time></td>
+          <td><a href="/versions/telebot/0.6.8.html">0.6.8</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.6.8" aria-label="Release notes for 0.6.8">↗</a><time datetime="2019-08-06">2019-08-06</time></td>
           <td>2019-08-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.6.7">0.6.7</a><time datetime="2019-07-30">2019-07-30</time></td>
+          <td><a href="/versions/telebot/0.6.7.html">0.6.7</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.6.7" aria-label="Release notes for 0.6.7">↗</a><time datetime="2019-07-30">2019-07-30</time></td>
           <td>2019-07-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.6.6">0.6.6</a><time datetime="2019-07-24">2019-07-24</time></td>
+          <td><a href="/versions/telebot/0.6.6.html">0.6.6</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.6.6" aria-label="Release notes for 0.6.6">↗</a><time datetime="2019-07-24">2019-07-24</time></td>
           <td>2019-07-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.6.5">0.6.5</a><time datetime="2019-07-07">2019-07-07</time></td>
+          <td><a href="/versions/telebot/0.6.5.html">0.6.5</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.6.5" aria-label="Release notes for 0.6.5">↗</a><time datetime="2019-07-07">2019-07-07</time></td>
           <td>2019-07-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.6.4">0.6.4</a><time datetime="2019-06-12">2019-06-12</time></td>
+          <td><a href="/versions/telebot/0.6.4.html">0.6.4</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.6.4" aria-label="Release notes for 0.6.4">↗</a><time datetime="2019-06-12">2019-06-12</time></td>
           <td>2019-06-12</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.6.3">0.6.3</a><time datetime="2019-06-11">2019-06-11</time></td>
+          <td><a href="/versions/telebot/0.6.3.html">0.6.3</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.6.3" aria-label="Release notes for 0.6.3">↗</a><time datetime="2019-06-11">2019-06-11</time></td>
           <td>2019-06-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.6.2">0.6.2</a><time datetime="2019-06-11">2019-06-11</time></td>
+          <td><a href="/versions/telebot/0.6.2.html">0.6.2</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.6.2" aria-label="Release notes for 0.6.2">↗</a><time datetime="2019-06-11">2019-06-11</time></td>
           <td>2019-06-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.6.1">0.6.1</a><time datetime="2019-06-09">2019-06-09</time></td>
+          <td><a href="/versions/telebot/0.6.1.html">0.6.1</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.6.1" aria-label="Release notes for 0.6.1">↗</a><time datetime="2019-06-09">2019-06-09</time></td>
           <td>2019-06-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.6.0">0.6.0</a><time datetime="2019-06-03">2019-06-03</time></td>
+          <td><a href="/versions/telebot/0.6.0.html">0.6.0</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.6.0" aria-label="Release notes for 0.6.0">↗</a><time datetime="2019-06-03">2019-06-03</time></td>
           <td>2019-06-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.9">0.5.9</a><time datetime="2019-05-15">2019-05-15</time></td>
+          <td><a href="/versions/telebot/0.5.9.html">0.5.9</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.9" aria-label="Release notes for 0.5.9">↗</a><time datetime="2019-05-15">2019-05-15</time></td>
           <td>2019-05-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.8">0.5.8</a> <small>Pre-release</small><time datetime="2019-05-13">2019-05-13</time></td>
+          <td><a href="/versions/telebot/0.5.8.html">0.5.8</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.8" aria-label="Release notes for 0.5.8">↗</a> <small>Pre-release</small><time datetime="2019-05-13">2019-05-13</time></td>
           <td>2019-05-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.7.4">0.5.7.4</a><time datetime="2019-05-09">2019-05-09</time></td>
+          <td><a href="/versions/telebot/0.5.7.4.html">0.5.7.4</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.7.4" aria-label="Release notes for 0.5.7.4">↗</a><time datetime="2019-05-09">2019-05-09</time></td>
           <td>2019-05-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.7.3">0.5.7.3</a><time datetime="2019-05-09">2019-05-09</time></td>
+          <td><a href="/versions/telebot/0.5.7.3.html">0.5.7.3</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.7.3" aria-label="Release notes for 0.5.7.3">↗</a><time datetime="2019-05-09">2019-05-09</time></td>
           <td>2019-05-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.7.2">0.5.7.2</a><time datetime="2019-05-08">2019-05-08</time></td>
+          <td><a href="/versions/telebot/0.5.7.2.html">0.5.7.2</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.7.2" aria-label="Release notes for 0.5.7.2">↗</a><time datetime="2019-05-08">2019-05-08</time></td>
           <td>2019-05-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.7.1">0.5.7.1</a><time datetime="2019-05-07">2019-05-07</time></td>
+          <td><a href="/versions/telebot/0.5.7.1.html">0.5.7.1</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.7.1" aria-label="Release notes for 0.5.7.1">↗</a><time datetime="2019-05-07">2019-05-07</time></td>
           <td>2019-05-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.6.4">0.5.6.4</a><time datetime="2019-05-07">2019-05-07</time></td>
+          <td><a href="/versions/telebot/0.5.6.4.html">0.5.6.4</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.6.4" aria-label="Release notes for 0.5.6.4">↗</a><time datetime="2019-05-07">2019-05-07</time></td>
           <td>2019-05-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.6.3">0.5.6.3</a><time datetime="2019-05-02">2019-05-02</time></td>
+          <td><a href="/versions/telebot/0.5.6.3.html">0.5.6.3</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.6.3" aria-label="Release notes for 0.5.6.3">↗</a><time datetime="2019-05-02">2019-05-02</time></td>
           <td>2019-05-02</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.6.2">0.5.6.2</a><time datetime="2019-04-21">2019-04-21</time></td>
+          <td><a href="/versions/telebot/0.5.6.2.html">0.5.6.2</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.6.2" aria-label="Release notes for 0.5.6.2">↗</a><time datetime="2019-04-21">2019-04-21</time></td>
           <td>2019-04-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.6.1">0.5.6.1</a><time datetime="2019-04-20">2019-04-20</time></td>
+          <td><a href="/versions/telebot/0.5.6.1.html">0.5.6.1</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.6.1" aria-label="Release notes for 0.5.6.1">↗</a><time datetime="2019-04-20">2019-04-20</time></td>
           <td>2019-04-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.6">0.5.6</a><time datetime="2019-04-19">2019-04-19</time></td>
+          <td><a href="/versions/telebot/0.5.6.html">0.5.6</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.6" aria-label="Release notes for 0.5.6">↗</a><time datetime="2019-04-19">2019-04-19</time></td>
           <td>2019-04-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.5">0.5.5</a><time datetime="2019-04-18">2019-04-18</time></td>
+          <td><a href="/versions/telebot/0.5.5.html">0.5.5</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.5" aria-label="Release notes for 0.5.5">↗</a><time datetime="2019-04-18">2019-04-18</time></td>
           <td>2019-04-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.3">0.5.3</a><time datetime="2019-02-27">2019-02-27</time></td>
+          <td><a href="/versions/telebot/0.5.3.html">0.5.3</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.3" aria-label="Release notes for 0.5.3">↗</a><time datetime="2019-02-27">2019-02-27</time></td>
           <td>2019-02-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.2">0.5.2</a><time datetime="2019-02-18">2019-02-18</time></td>
+          <td><a href="/versions/telebot/0.5.2.html">0.5.2</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.2" aria-label="Release notes for 0.5.2">↗</a><time datetime="2019-02-18">2019-02-18</time></td>
           <td>2019-02-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.1">0.5.1</a><time datetime="2018-09-20">2018-09-20</time></td>
+          <td><a href="/versions/telebot/0.5.1.html">0.5.1</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.1" aria-label="Release notes for 0.5.1">↗</a><time datetime="2018-09-20">2018-09-20</time></td>
           <td>2018-09-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.0">0.5.0</a><time datetime="2018-09-17">2018-09-17</time></td>
+          <td><a href="/versions/telebot/0.5.0.html">0.5.0</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.5.0" aria-label="Release notes for 0.5.0">↗</a><time datetime="2018-09-17">2018-09-17</time></td>
           <td>2018-09-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.4.2">0.4.2</a><time datetime="2018-08-21">2018-08-21</time></td>
+          <td><a href="/versions/telebot/0.4.2.html">0.4.2</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.4.2" aria-label="Release notes for 0.4.2">↗</a><time datetime="2018-08-21">2018-08-21</time></td>
           <td>2018-08-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.4.1">0.4.1</a><time datetime="2018-08-04">2018-08-04</time></td>
+          <td><a href="/versions/telebot/0.4.1.html">0.4.1</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.4.1" aria-label="Release notes for 0.4.1">↗</a><time datetime="2018-08-04">2018-08-04</time></td>
           <td>2018-08-04</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.4.0">0.4.0</a> <small>Pre-release</small><time datetime="2018-08-04">2018-08-04</time></td>
+          <td><a href="/versions/telebot/0.4.0.html">0.4.0</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.4.0" aria-label="Release notes for 0.4.0">↗</a> <small>Pre-release</small><time datetime="2018-08-04">2018-08-04</time></td>
           <td>2018-08-04</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.3.7">0.3.7</a> <small>Pre-release</small><time datetime="2018-08-01">2018-08-01</time></td>
+          <td><a href="/versions/telebot/0.3.7.html">0.3.7</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.3.7" aria-label="Release notes for 0.3.7">↗</a> <small>Pre-release</small><time datetime="2018-08-01">2018-08-01</time></td>
           <td>2018-08-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.3.6">0.3.6</a> <small>Pre-release</small><time datetime="2018-07-29">2018-07-29</time></td>
+          <td><a href="/versions/telebot/0.3.6.html">0.3.6</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.3.6" aria-label="Release notes for 0.3.6">↗</a> <small>Pre-release</small><time datetime="2018-07-29">2018-07-29</time></td>
           <td>2018-07-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.3.5">0.3.5</a> <small>Pre-release</small><time datetime="2018-07-28">2018-07-28</time></td>
+          <td><a href="/versions/telebot/0.3.5.html">0.3.5</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.3.5" aria-label="Release notes for 0.3.5">↗</a> <small>Pre-release</small><time datetime="2018-07-28">2018-07-28</time></td>
           <td>2018-07-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.3.4">0.3.4</a><time datetime="2018-07-28">2018-07-28</time></td>
+          <td><a href="/versions/telebot/0.3.4.html">0.3.4</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.3.4" aria-label="Release notes for 0.3.4">↗</a><time datetime="2018-07-28">2018-07-28</time></td>
           <td>2018-07-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.3.3">0.3.3</a><time datetime="2018-05-29">2018-05-29</time></td>
+          <td><a href="/versions/telebot/0.3.3.html">0.3.3</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.3.3" aria-label="Release notes for 0.3.3">↗</a><time datetime="2018-05-29">2018-05-29</time></td>
           <td>2018-05-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.3.1">0.3.1</a><time datetime="2017-10-21">2017-10-21</time></td>
+          <td><a href="/versions/telebot/0.3.1.html">0.3.1</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.3.1" aria-label="Release notes for 0.3.1">↗</a><time datetime="2017-10-21">2017-10-21</time></td>
           <td>2017-10-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.3.0">0.3.0</a><time datetime="2017-06-26">2017-06-26</time></td>
+          <td><a href="/versions/telebot/0.3.0.html">0.3.0</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.3.0" aria-label="Release notes for 0.3.0">↗</a><time datetime="2017-06-26">2017-06-26</time></td>
           <td>2017-06-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.1.7">0.1.7</a><time datetime="2017-03-10">2017-03-10</time></td>
+          <td><a href="/versions/telebot/0.1.7.html">0.1.7</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.1.7" aria-label="Release notes for 0.1.7">↗</a><time datetime="2017-03-10">2017-03-10</time></td>
           <td>2017-03-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.1.6">0.1.6</a><time datetime="2017-03-09">2017-03-09</time></td>
+          <td><a href="/versions/telebot/0.1.6.html">0.1.6</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.1.6" aria-label="Release notes for 0.1.6">↗</a><time datetime="2017-03-09">2017-03-09</time></td>
           <td>2017-03-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.1.5">0.1.5</a><time datetime="2017-02-21">2017-02-21</time></td>
+          <td><a href="/versions/telebot/0.1.5.html">0.1.5</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.1.5" aria-label="Release notes for 0.1.5">↗</a><time datetime="2017-02-21">2017-02-21</time></td>
           <td>2017-02-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.1.4">0.1.4</a><time datetime="2016-01-28">2016-01-28</time></td>
+          <td><a href="/versions/telebot/0.1.4.html">0.1.4</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.1.4" aria-label="Release notes for 0.1.4">↗</a><time datetime="2016-01-28">2016-01-28</time></td>
           <td>2016-01-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.1.3">0.1.3</a><time datetime="2015-10-02">2015-10-02</time></td>
+          <td><a href="/versions/telebot/0.1.3.html">0.1.3</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.1.3" aria-label="Release notes for 0.1.3">↗</a><time datetime="2015-10-02">2015-10-02</time></td>
           <td>2015-10-02</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.1.2">0.1.2</a><time datetime="2015-07-27">2015-07-27</time></td>
+          <td><a href="/versions/telebot/0.1.2.html">0.1.2</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.1.2" aria-label="Release notes for 0.1.2">↗</a><time datetime="2015-07-27">2015-07-27</time></td>
           <td>2015-07-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.1.1">0.1.1</a><time datetime="2015-07-27">2015-07-27</time></td>
+          <td><a href="/versions/telebot/0.1.1.html">0.1.1</a> <a href="https://github.com/ba0f3/telebot.nim/releases/tag/0.1.1" aria-label="Release notes for 0.1.1">↗</a><time datetime="2015-07-27">2015-07-27</time></td>
           <td>2015-07-27</td>
           <td>—</td>
           
@@ -830,6 +875,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>2</dd></dl>
+    
+    
+    <a href="/compare.html?packages=telebot#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to telebot</h3><ul><li><a href="/pkg/dimscord.html">dimscord</a> <small>#api</small></li><li><a href="/pkg/telenim.html">telenim</a> <small>#telegram</small></li><li><a href="/pkg/mailclient.html">mailclient</a> <small>#client</small></li></ul><a href="/compare.html?packages=telebot,dimscord,telenim,mailclient">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/nimpy.html">nimpy</a> <small>2 shared consumers</small></li><li><a href="/pkg/winim.html">winim</a> <small>1 shared consumer</small></li><li><a href="/pkg/chronos.html">chronos</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/joubako.html">joubako</a> <small>#client</small></li><li><a href="/pkg/amysql.html">amysql</a> <small>#client</small></li><li><a href="/pkg/bale.html">bale</a> <small>#bot</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/nim_telegram_bot.html">nim_telegram_bot</a> <small>#telebot</small></li><li><a href="/pkg/nimgram.html">nimgram</a> <small>#telegram</small></li><li><a href="/pkg/async_postgres.html">async_postgres</a> <small>#async</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/Kinto.html">Kinto</a></li><li><a href="/pkg/libssh2.html">libssh2</a></li><li><a href="/pkg/rethinkdb.html">rethinkdb</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-telebotnim">Telebot.nim</h1>
@@ -1047,7 +1097,16 @@ For backward compatibility, import <code>telebot/compat</code>.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

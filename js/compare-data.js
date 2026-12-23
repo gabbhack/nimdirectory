@@ -1,0 +1,107 @@
+// Keep the build-time footprint and the interactive explorer on the same edges.
+export function dependencyGraph(packages) {
+  const graph = new Map(packages.map(p => [p.id, {
+    id: p.id, label: p.unlisted ? p.owner + '/' + p.name : p.name,
+    aliases: p.aliases, archived: p.archived, missing: p.missingRepo,
+    manifest: p.hasManifest ?? Boolean(p.manifestName || p.manifest || p.dependencies.length),
+    requires: [], usedBy: [],
+  }]));
+  for (const p of packages) {
+    const node = graph.get(p.id);
+    for (const { id, text } of p.dependencies) {
+      if (id?.toLowerCase() === 'nim' || /^nim(?:$|[\s<>=#@~^])/i.test(text)) continue;
+      const target = graph.get(id);
+      node.requires.push([target ? id : '', text]);
+      if (target) target.usedBy.push([p.id, text]);
+    }
+  }
+  return graph;
+}
+
+export function footprint(graph, root, direction = 'requires') {
+  const direct = new Set(graph.get(root)[direction].map(([id]) => id).filter(Boolean));
+  direct.delete(root);
+  const depths = new Map(), stack = new Set(), cycles = [], unresolved = new Set();
+  const archived = [], missing = new Set(), unknown = [];
+  function visit(id) {
+    if (depths.has(id)) return depths.get(id);
+    if (stack.has(id)) {
+      const path = [...stack];
+      cycles.push([...path.slice(path.indexOf(id)), id]);
+      return 0;
+    }
+    const node = graph.get(id);
+    if (node.archived && id !== root) archived.push(id);
+    if (node.missing) missing.add(node.missing);
+    if (!node.manifest) unknown.push(id);
+    stack.add(id);
+    let depth = 0;
+    for (const [next, text] of node[direction]) {
+      if (next) depth = Math.max(depth, 1 + visit(next));
+      else unresolved.add(text);
+    }
+    stack.delete(id);
+    depths.set(id, depth);
+    return depth;
+  }
+  const depth = visit(root);
+  depths.delete(root);
+  return {
+    all: new Set(depths.keys()), direct: direct.size, transitive: depths.size - direct.size,
+    depth: cycles.length ? null : depth, archived, missing, unresolved, unknown, cycles,
+  };
+}
+
+export const metrics = {
+  stars: ['Stars', 'Observed repository totals.'],
+  growth: ['Star growth', 'Net change since each first observation in this period. At least two observations are needed.'],
+  dependents: ['Dependents', 'Direct consumers recorded in weekly package snapshots.'],
+  active: ['Active dependents', 'Distinct active consumer repositories in the preceding 365 days.'],
+  releases: ['Releases', 'Published releases per UTC month with recorded events, including pre-releases.'],
+  contributors: ['Contributors', 'Distinct identified contributors in the preceding 365 days, where full history is available.'],
+  commits: ['Commits', 'Default branch commits in the preceding 365 days.'],
+  issues: ['Open issues', 'Weekly repository snapshots, excluding pull requests.'],
+  downloads: ['Asset downloads', 'Increases between consecutive daily GitHub release asset observations. These are not package installs.'],
+};
+
+export function trend(pkg, metric, period, day, monthlyDownloads = false) {
+  const start = period === 'all' ? '' : String(Number(day.slice(0, 4)) - parseInt(period)) + day.slice(4);
+  const range = ([date, value]) => date >= start && date <= day && Number.isFinite(value) && value >= 0;
+  let points;
+  if (metric === 'dependents' || metric === 'active') {
+    points = pkg.weekly.map(([date, all, active, , method]) => [date, metric === 'active' ? active : all, method]);
+  } else if (metric === 'issues') {
+    points = pkg.issues;
+  } else if (metric === 'releases') {
+    const months = new Map();
+    for (const date of pkg.releases) {
+      if (date < start || date > day) continue;
+      const month = date.slice(0, 7);
+      months.set(month, (months.get(month) || 0) + 1);
+    }
+    return [...months].sort(([a], [b]) => a.localeCompare(b));
+  } else if (metric === 'contributors' || metric === 'commits') {
+    points = pkg.development.map(([date, commits, contributors]) => [date, metric === 'commits' ? commits : contributors]);
+  } else if (metric === 'downloads' && monthlyDownloads) {
+    // Older counters are monthly. Combine them only with complete daily months.
+    const months = pkg.monthly.map(([date, , n]) => [date.slice(0, 7), n]);
+    const days = new Map();
+    for (const [date, , n] of pkg.points) {
+      if (n == null) continue;
+      const month = date.slice(0, 7);
+      if (!days.has(month)) days.set(month, []);
+      days.get(month).push(n);
+    }
+    for (const [month, values] of days) {
+      const length = new Date(Date.UTC(+month.slice(0, 4), +month.slice(5), 0)).getUTCDate();
+      if (values.length === length) months.push([month, values.reduce((a, b) => a + b, 0)]);
+    }
+    return months.filter(range);
+  } else {
+    points = metric === 'downloads' ? pkg.points.map(([date, , n]) => [date, n])
+      : [...pkg.monthly, ...pkg.points].map(([date, stars]) => [date, stars]);
+  }
+  const samples = points.filter(range);
+  if (metric !== 'growth') return samples;
+  return samples.length < 2 ? [] : samples.map(([date, stars]) => [date, stars - samples[0][1]]);
+}

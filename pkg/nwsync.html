@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,34 +59,41 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nwsync"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:nwsync"
            data-pagefind-sort="catalog:1971" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">nwsync</h1>
-      <span class="version">0.4.3</span>
+      <h1 itemprop="name">nwsync</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/Beamdog/nwsync">
+      <span class="version">dev 0.4.3</span>
       
       <span class="badge">Archived</span>
     </div>
-    <p>NWSync Repository Management utilities</p>
+    <p itemprop="description">NWSync Repository Management utilities</p>
+    <div class="package-actions">
+      <button type="button" data-follow="nwsync" hidden>☆ Follow</button>
+      <button type="button" data-compare="nwsync">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=nwn">nwn</a>
+        <a class="tag" href="/categories/nwn.html">nwn</a>
       
-        <a class="tag" href="/?tag=neverwinternights">neverwinternights</a>
+        <a class="tag" href="/categories/neverwinternights.html">neverwinternights</a>
       
-        <a class="tag" href="/?tag=neverwinter">neverwinter</a>
+        <a class="tag" href="/categories/neverwinter.html">neverwinter</a>
       
-        <a class="tag" href="/?tag=game">game</a>
+        <a class="tag" href="/categories/game.html">game</a>
       
-        <a class="tag" href="/?tag=bioware">bioware</a>
+        <a class="tag" href="/categories/bioware.html">bioware</a>
       
-        <a class="tag" href="/?tag=beamdog">beamdog</a>
+        <a class="tag" href="/categories/beamdog.html">beamdog</a>
       
-        <a class="tag" href="/?tag=persistentworld">persistentworld</a>
+        <a class="tag" href="/categories/persistentworld.html">persistentworld</a>
       
-        <a class="tag" href="/?tag=autodownloader">autodownloader</a>
+        <a class="tag" href="/categories/autodownloader.html">autodownloader</a>
       
     </div>
   </section>
@@ -121,15 +137,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Bernhard Stöckner &lt;niv@beamdog.com&gt;</dd>
-          <dt>Owner</dt> <dd>Beamdog</dd>
+          <dt>Owner</dt> <dd><a href="/author/beamdog.html">Beamdog</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2024-04-01</dd>
           <dt>Stars</dt> <dd>30</dd>
           <dt>Asset downloads</dt> <dd><a href="#releases">5,111</a></dd>
           <dt>Forks</dt> <dd>7</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/Beamdog/nwsync/releases/tag/0.4.3">0.4.3</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.6.0</dd>
+          <dt>Development</dt> <dd>0.4.3</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/Beamdog/nwsync/releases/tag/0.4.3">0.4.3</a></dd>
+          <dt>Pre-release</dt> <dd><a href="https://github.com/Beamdog/nwsync/releases/tag/0.4.0">0.4.0</a></dd>
+          <dt>Latest Git tag</dt> <dd>0.4.3</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/Beamdog/nwsync/blob/HEAD/nwsync.nimble">nwsync.nimble</a></dd>
           
         </dl>
@@ -137,7 +158,7 @@
       
         <details class="related">
           <summary>Requirements (3)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.6.0</a></li>
             
@@ -149,12 +170,31 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/nwsync.xml">RSS</a> · <a href="/feed/pkg/nwsync.atom.xml">Atom</a> · <a href="/api/v1/packages/nwsync.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/nwsync/version.svg" alt="Nim Directory · 0.4.3">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/nwsync/version.svg)](https://nimble.eu.org/pkg/nwsync.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nwsync/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/nwsync/used.svg)](https://nimble.eu.org/pkg/nwsync.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nwsync/nim.svg" alt="Nim · &gt;= 1.6.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/nwsync/nim.svg)](https://nimble.eu.org/pkg/nwsync.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nwsync/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/nwsync/docs.svg)](https://nimble.eu.org/pkg/nwsync.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nwsync/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/nwsync/coverage.svg)](https://nimble.eu.org/pkg/nwsync.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nwsync/dependencies.svg" alt="dependencies · 2">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/nwsync/dependencies.svg)](https://nimble.eu.org/pkg/nwsync.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nwsync/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/nwsync/builds.svg)](https://nimble.eu.org/pkg/nwsync.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>16</span></a>
         
         <a href="https://github.com/Beamdog/nwsync/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -196,6 +236,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2021-06-22.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>1,834</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -229,112 +270,112 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/Beamdog/nwsync/releases/tag/0.4.3">0.4.3</a><time datetime="2021-12-15">2021-12-15</time></td>
+          <td><a href="/versions/nwsync/0.4.3.html">0.4.3</a> <a href="https://github.com/Beamdog/nwsync/releases/tag/0.4.3" aria-label="Release notes for 0.4.3">↗</a><time datetime="2021-12-15">2021-12-15</time></td>
           <td>2021-12-15</td>
           <td>2,279</td>
           <td>44.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Beamdog/nwsync/releases/tag/0.4.2">0.4.2</a><time datetime="2021-07-02">2021-07-02</time></td>
+          <td><a href="/versions/nwsync/0.4.2.html">0.4.2</a> <a href="https://github.com/Beamdog/nwsync/releases/tag/0.4.2" aria-label="Release notes for 0.4.2">↗</a><time datetime="2021-07-02">2021-07-02</time></td>
           <td>2021-07-02</td>
           <td>357</td>
           <td>7.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Beamdog/nwsync/releases/tag/0.4.1">0.4.1</a><time datetime="2021-06-20">2021-06-20</time></td>
+          <td><a href="/versions/nwsync/0.4.1.html">0.4.1</a> <a href="https://github.com/Beamdog/nwsync/releases/tag/0.4.1" aria-label="Release notes for 0.4.1">↗</a><time datetime="2021-06-20">2021-06-20</time></td>
           <td>2021-06-20</td>
           <td>97</td>
           <td>1.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Beamdog/nwsync/releases/tag/0.4.0">0.4.0</a> <small>Pre-release</small><time datetime="2021-06-11">2021-06-11</time></td>
+          <td><a href="/versions/nwsync/0.4.0.html">0.4.0</a> <a href="https://github.com/Beamdog/nwsync/releases/tag/0.4.0" aria-label="Release notes for 0.4.0">↗</a> <small>Pre-release</small><time datetime="2021-06-11">2021-06-11</time></td>
           <td>2021-06-11</td>
           <td>64</td>
           <td>1.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Beamdog/nwsync/releases/tag/0.3.2">0.3.2</a><time datetime="2021-01-23">2021-01-23</time></td>
+          <td><a href="/versions/nwsync/0.3.2.html">0.3.2</a> <a href="https://github.com/Beamdog/nwsync/releases/tag/0.3.2" aria-label="Release notes for 0.3.2">↗</a><time datetime="2021-01-23">2021-01-23</time></td>
           <td>2021-01-23</td>
           <td>298</td>
           <td>5.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Beamdog/nwsync/releases/tag/0.3.1">0.3.1</a><time datetime="2021-01-21">2021-01-21</time></td>
+          <td><a href="/versions/nwsync/0.3.1.html">0.3.1</a> <a href="https://github.com/Beamdog/nwsync/releases/tag/0.3.1" aria-label="Release notes for 0.3.1">↗</a><time datetime="2021-01-21">2021-01-21</time></td>
           <td>2021-01-21</td>
           <td>154</td>
           <td>3.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Beamdog/nwsync/releases/tag/0.3.0">0.3.0</a> <small>Pre-release</small><time datetime="2020-10-24">2020-10-24</time></td>
+          <td><a href="/versions/nwsync/0.3.0.html">0.3.0</a> <a href="https://github.com/Beamdog/nwsync/releases/tag/0.3.0" aria-label="Release notes for 0.3.0">↗</a> <small>Pre-release</small><time datetime="2020-10-24">2020-10-24</time></td>
           <td>2020-10-24</td>
           <td>401</td>
           <td>7.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Beamdog/nwsync/releases/tag/0.2.6">0.2.6</a><time datetime="2020-05-08">2020-05-08</time></td>
+          <td><a href="/versions/nwsync/0.2.6.html">0.2.6</a> <a href="https://github.com/Beamdog/nwsync/releases/tag/0.2.6" aria-label="Release notes for 0.2.6">↗</a><time datetime="2020-05-08">2020-05-08</time></td>
           <td>2020-05-08</td>
           <td>371</td>
           <td>7.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Beamdog/nwsync/releases/tag/0.2.5">0.2.5</a><time datetime="2019-08-26">2019-08-26</time></td>
+          <td><a href="/versions/nwsync/0.2.5.html">0.2.5</a> <a href="https://github.com/Beamdog/nwsync/releases/tag/0.2.5" aria-label="Release notes for 0.2.5">↗</a><time datetime="2019-08-26">2019-08-26</time></td>
           <td>2019-08-26</td>
           <td>501</td>
           <td>9.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Beamdog/nwsync/releases/tag/0.2.4">0.2.4</a><time datetime="2018-11-26">2018-11-26</time></td>
+          <td><a href="/versions/nwsync/0.2.4.html">0.2.4</a> <a href="https://github.com/Beamdog/nwsync/releases/tag/0.2.4" aria-label="Release notes for 0.2.4">↗</a><time datetime="2018-11-26">2018-11-26</time></td>
           <td>2018-11-26</td>
           <td>280</td>
           <td>5.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Beamdog/nwsync/releases/tag/0.2.3">0.2.3</a><time datetime="2018-11-25">2018-11-25</time></td>
+          <td><a href="/versions/nwsync/0.2.3.html">0.2.3</a> <a href="https://github.com/Beamdog/nwsync/releases/tag/0.2.3" aria-label="Release notes for 0.2.3">↗</a><time datetime="2018-11-25">2018-11-25</time></td>
           <td>2018-11-25</td>
           <td>61</td>
           <td>1.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Beamdog/nwsync/releases/tag/0.2.1">0.2.1</a><time datetime="2018-11-15">2018-11-15</time></td>
+          <td><a href="/versions/nwsync/0.2.1.html">0.2.1</a> <a href="https://github.com/Beamdog/nwsync/releases/tag/0.2.1" aria-label="Release notes for 0.2.1">↗</a><time datetime="2018-11-15">2018-11-15</time></td>
           <td>2018-11-15</td>
           <td>91</td>
           <td>1.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Beamdog/nwsync/releases/tag/0.1.3">0.1.3</a> <small>Pre-release</small><time datetime="2018-10-24">2018-10-24</time></td>
+          <td><a href="/versions/nwsync/0.1.3.html">0.1.3</a> <a href="https://github.com/Beamdog/nwsync/releases/tag/0.1.3" aria-label="Release notes for 0.1.3">↗</a> <small>Pre-release</small><time datetime="2018-10-24">2018-10-24</time></td>
           <td>2018-10-24</td>
           <td>53</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Beamdog/nwsync/releases/tag/0.1.2">0.1.2</a> <small>Pre-release</small><time datetime="2018-10-19">2018-10-19</time></td>
+          <td><a href="/versions/nwsync/0.1.2.html">0.1.2</a> <a href="https://github.com/Beamdog/nwsync/releases/tag/0.1.2" aria-label="Release notes for 0.1.2">↗</a> <small>Pre-release</small><time datetime="2018-10-19">2018-10-19</time></td>
           <td>2018-10-19</td>
           <td>37</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Beamdog/nwsync/releases/tag/0.1.1">0.1.1</a> <small>Pre-release</small><time datetime="2018-10-18">2018-10-18</time></td>
+          <td><a href="/versions/nwsync/0.1.1.html">0.1.1</a> <a href="https://github.com/Beamdog/nwsync/releases/tag/0.1.1" aria-label="Release notes for 0.1.1">↗</a> <small>Pre-release</small><time datetime="2018-10-18">2018-10-18</time></td>
           <td>2018-10-18</td>
           <td>32</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Beamdog/nwsync/releases/tag/0.1.0">0.1.0</a> <small>Pre-release</small><time datetime="2018-10-13">2018-10-13</time></td>
+          <td><a href="/versions/nwsync/0.1.0.html">0.1.0</a> <a href="https://github.com/Beamdog/nwsync/releases/tag/0.1.0" aria-label="Release notes for 0.1.0">↗</a> <small>Pre-release</small><time datetime="2018-10-13">2018-10-13</time></td>
           <td>2018-10-13</td>
           <td>35</td>
           <td>0.7%</td>
@@ -346,6 +387,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>2</dd><dt>Transitive dependencies</dt><dd>6</dd><dt>Unique dependencies</dt><dd>8</dd><dt>Maximum depth</dt><dd>4</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=nwsync#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to nwsync</h3><ul><li><a href="/pkg/nasher.html">nasher</a> <small>#nwn</small></li><li><a href="/pkg/nwnt.html">nwnt</a> <small>#nwn</small></li><li><a href="/pkg/layonara_nwn.html">layonara_nwn</a> <small>#nwn</small></li></ul><a href="/compare.html?packages=nwsync,nasher,nwnt,layonara_nwn">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/gdext.html">gdext</a> <small>#game</small></li><li><a href="/pkg/sokol.html">sokol</a> <small>#game</small></li><li><a href="/pkg/glfw.html">glfw</a> <small>#game</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/neverwinter.html">neverwinter</a> <small>uses docopt</small></li><li><a href="/pkg/stew.html">stew</a> <small>repository</small></li><li><a href="/pkg/oauth2.html">oauth2</a> <small>management</small></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-we-moved">We moved!</h1>
@@ -361,7 +407,16 @@
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,32 +59,39 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:testutils"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:testutils"
            data-pagefind-sort="catalog:2697" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">testutils</h1>
-      <span class="version">0.9.0</span>
+      <h1 itemprop="name">testutils</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/status-im/nim-testutils">
+      <span class="version">dev 0.9.0</span>
       
       
     </div>
-    <p>A comprehensive toolkit for all your testing needs</p>
+    <p itemprop="description">A comprehensive toolkit for all your testing needs</p>
+    <div class="package-actions">
+      <button type="button" data-follow="testutils" hidden>☆ Follow</button>
+      <button type="button" data-compare="testutils">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=library">library</a>
+        <a class="tag" href="/categories/library.html">library</a>
       
-        <a class="tag" href="/?tag=tests">tests</a>
+        <a class="tag" href="/categories/tests.html">tests</a>
       
-        <a class="tag" href="/?tag=unit-testing">unit-testing</a>
+        <a class="tag" href="/categories/unit-testing.html">unit-testing</a>
       
-        <a class="tag" href="/?tag=integration-testing">integration-testing</a>
+        <a class="tag" href="/categories/integration-testing.html">integration-testing</a>
       
-        <a class="tag" href="/?tag=compilation-tests">compilation-tests</a>
+        <a class="tag" href="/categories/compilation-tests.html">compilation-tests</a>
       
-        <a class="tag" href="/?tag=fuzzing">fuzzing</a>
+        <a class="tag" href="/categories/fuzzing.html">fuzzing</a>
       
-        <a class="tag" href="/?tag=doctest">doctest</a>
+        <a class="tag" href="/categories/doctest.html">doctest</a>
       
     </div>
   </section>
@@ -119,41 +135,71 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Status Research &amp; Development GmbH</dd>
-          <dt>Owner</dt> <dd>status-im</dd>
-          <dt>License</dt> <dd>Apache License 2.0</dd>
+          <dt>Owner</dt> <dd><a href="/author/status-im.html">status-im</a></dd>
+          <dt>License</dt> <dd>Apache-2.0</dd>
           <dt>Last commit</dt> <dd>2026-10-06</dd>
           <dt>Stars</dt> <dd>17</dd>
           
           <dt>Forks</dt> <dd>9</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/status-im/nim-testutils/releases/tag/v0.9.0">v0.9.0</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.2.2</dd>
+          <dt>Development</dt> <dd>0.9.0</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/status-im/nim-testutils/releases/tag/v0.9.0">v0.9.0</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v0.9.0</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/status-im/nim-testutils/blob/HEAD/testutils.nimble">testutils.nimble</a></dd>
           
         </dl>
       </details>
       
         <details class="related">
-          <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <summary>Requirements (4)</summary>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.2.2</a></li>
+            
+              <li><a href="/pkg/results.html">results &gt;= 0.5.0</a></li>
+            
+              <li><a href="/pkg/stew.html">stew &gt;= 0.6.0</a></li>
+            
+              <li><a href="/pkg/unittest2.html">unittest2 &gt;= 0.3.0</a></li>
             
           </ul>
         </details>
       
       
         <details class="related" id="used-by">
-          <summary>Used by (2)</summary>
-          <ul><li><a href="/pkg/chronicles.html">chronicles</a></li><li><a href="/pkg/brokers.html">brokers</a></li></ul>
+          <summary>Used by (8)</summary>
+          <ul><li><a href="/pkg/waku.html">waku</a></li><li><a href="/pkg/dnsdisc.html">dnsdisc</a></li><li><a href="/pkg/ssz_serialization.html">ssz_serialization</a></li><li><a href="/pkg/eth.html">eth</a></li><li><a href="/pkg/beacon_chain.html">beacon_chain</a></li><li><a href="/pkg/chronicles.html">chronicles</a></li><li><a href="/pkg/snappy.html">snappy</a></li><li><a href="/pkg/brokers.html">brokers</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/testutils.xml">RSS</a> · <a href="/feed/pkg/testutils.atom.xml">Atom</a> · <a href="/api/v1/packages/testutils.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/testutils/version.svg" alt="Nim Directory · v0.9.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/testutils/version.svg)](https://nimble.eu.org/pkg/testutils.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/testutils/used.svg" alt="used by · 8">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/testutils/used.svg)](https://nimble.eu.org/pkg/testutils.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/testutils/nim.svg" alt="Nim · &gt;= 2.2.2">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/testutils/nim.svg)](https://nimble.eu.org/pkg/testutils.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/testutils/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/testutils/docs.svg)](https://nimble.eu.org/pkg/testutils.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/testutils/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/testutils/coverage.svg)](https://nimble.eu.org/pkg/testutils.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/testutils/dependencies.svg" alt="dependencies · 3">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/testutils/dependencies.svg)](https://nimble.eu.org/pkg/testutils.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/testutils/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/testutils/builds.svg)](https://nimble.eu.org/pkg/testutils.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>14</span></a>
         
         <a href="https://github.com/status-im/nim-testutils/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -191,6 +237,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2020-02-24.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>6</dd></div><div><dt>Median days apart</dt><dd>39</dd></div><div><dt>Days since last</dt><dd>79</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>8</dd></div><div><dt>Other owners</dt><dd>2</dd></div><div><dt>All levels · packages</dt><dd>30</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -203,98 +250,98 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-testutils/releases/tag/v0.9.0">v0.9.0</a><time datetime="2026-10-05">2026-10-05</time></td>
+          <td><a href="/versions/testutils/v0.9.0.html">v0.9.0</a> <a href="https://github.com/status-im/nim-testutils/releases/tag/v0.9.0" aria-label="Release notes for v0.9.0">↗</a><time datetime="2026-10-05">2026-10-05</time></td>
           <td>2026-10-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-testutils/releases/tag/v0.8.5">v0.8.5</a><time datetime="2026-10-04">2026-10-04</time></td>
+          <td><a href="/versions/testutils/v0.8.5.html">v0.8.5</a> <a href="https://github.com/status-im/nim-testutils/releases/tag/v0.8.5" aria-label="Release notes for v0.8.5">↗</a><time datetime="2026-10-04">2026-10-04</time></td>
           <td>2026-10-04</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-testutils/releases/tag/v0.8.4">v0.8.4</a><time datetime="2026-10-03">2026-10-03</time></td>
+          <td><a href="/versions/testutils/v0.8.4.html">v0.8.4</a> <a href="https://github.com/status-im/nim-testutils/releases/tag/v0.8.4" aria-label="Release notes for v0.8.4">↗</a><time datetime="2026-10-03">2026-10-03</time></td>
           <td>2026-10-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-testutils/releases/tag/v0.8.3">v0.8.3</a><time datetime="2026-08-25">2026-08-25</time></td>
+          <td><a href="/versions/testutils/v0.8.3.html">v0.8.3</a> <a href="https://github.com/status-im/nim-testutils/releases/tag/v0.8.3" aria-label="Release notes for v0.8.3">↗</a><time datetime="2026-08-25">2026-08-25</time></td>
           <td>2026-08-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-testutils/releases/tag/v0.8.2">v0.8.2</a><time datetime="2026-07-07">2026-07-07</time></td>
+          <td><a href="/versions/testutils/v0.8.2.html">v0.8.2</a> <a href="https://github.com/status-im/nim-testutils/releases/tag/v0.8.2" aria-label="Release notes for v0.8.2">↗</a><time datetime="2026-07-07">2026-07-07</time></td>
           <td>2026-07-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-testutils/releases/tag/v0.8.1">v0.8.1</a><time datetime="2026-03-30">2026-03-30</time></td>
+          <td><a href="/versions/testutils/v0.8.1.html">v0.8.1</a> <a href="https://github.com/status-im/nim-testutils/releases/tag/v0.8.1" aria-label="Release notes for v0.8.1">↗</a><time datetime="2026-03-30">2026-03-30</time></td>
           <td>2026-03-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-testutils/releases/tag/v0.7.0">v0.7.0</a><time datetime="2025-05-29">2025-05-29</time></td>
+          <td><a href="/versions/testutils/v0.7.0.html">v0.7.0</a> <a href="https://github.com/status-im/nim-testutils/releases/tag/v0.7.0" aria-label="Release notes for v0.7.0">↗</a><time datetime="2025-05-29">2025-05-29</time></td>
           <td>2025-05-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-testutils/releases/tag/v0.6.0">v0.6.0</a><time datetime="2025-02-17">2025-02-17</time></td>
+          <td><a href="/versions/testutils/v0.6.0.html">v0.6.0</a> <a href="https://github.com/status-im/nim-testutils/releases/tag/v0.6.0" aria-label="Release notes for v0.6.0">↗</a><time datetime="2025-02-17">2025-02-17</time></td>
           <td>2025-02-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-testutils/releases/tag/v0.5.2">v0.5.2</a><time datetime="2024-01-19">2024-01-19</time></td>
+          <td><a href="/versions/testutils/v0.5.2.html">v0.5.2</a> <a href="https://github.com/status-im/nim-testutils/releases/tag/v0.5.2" aria-label="Release notes for v0.5.2">↗</a><time datetime="2024-01-19">2024-01-19</time></td>
           <td>2024-01-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-testutils/releases/tag/0.3.0">0.3.0</a><time datetime="2020-06-18">2020-06-18</time></td>
+          <td><a href="/versions/testutils/0.3.0.html">0.3.0</a> <a href="https://github.com/status-im/nim-testutils/releases/tag/0.3.0" aria-label="Release notes for 0.3.0">↗</a><time datetime="2020-06-18">2020-06-18</time></td>
           <td>2020-06-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-testutils/releases/tag/0.2.0">0.2.0</a><time datetime="2020-02-23">2020-02-23</time></td>
+          <td><a href="/versions/testutils/0.2.0.html">0.2.0</a> <a href="https://github.com/status-im/nim-testutils/releases/tag/0.2.0" aria-label="Release notes for 0.2.0">↗</a><time datetime="2020-02-23">2020-02-23</time></td>
           <td>2020-02-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-testutils/releases/tag/0.1.1">0.1.1</a><time datetime="2020-02-22">2020-02-22</time></td>
+          <td><a href="/versions/testutils/0.1.1.html">0.1.1</a> <a href="https://github.com/status-im/nim-testutils/releases/tag/0.1.1" aria-label="Release notes for 0.1.1">↗</a><time datetime="2020-02-22">2020-02-22</time></td>
           <td>2020-02-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-testutils/releases/tag/0.1.0">0.1.0</a><time datetime="2020-02-22">2020-02-22</time></td>
+          <td><a href="/versions/testutils/0.1.0.html">0.1.0</a> <a href="https://github.com/status-im/nim-testutils/releases/tag/0.1.0" aria-label="Release notes for 0.1.0">↗</a><time datetime="2020-02-22">2020-02-22</time></td>
           <td>2020-02-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-testutils/releases/tag/0.0.2">0.0.2</a><time datetime="2020-02-21">2020-02-21</time></td>
+          <td><a href="/versions/testutils/0.0.2.html">0.0.2</a> <a href="https://github.com/status-im/nim-testutils/releases/tag/0.0.2" aria-label="Release notes for 0.0.2">↗</a><time datetime="2020-02-21">2020-02-21</time></td>
           <td>2020-02-21</td>
           <td>—</td>
           
@@ -306,6 +353,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>3</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>3</dd><dt>Maximum depth</dt><dd>2</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>30</dd></dl>
+    
+    
+    <a href="/compare.html?packages=testutils#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to testutils</h3><ul><li><a href="/pkg/ptest.html">ptest</a> <small>#tests</small></li><li><a href="/pkg/drchaos.html">drchaos</a> <small>#unit-testing</small></li><li><a href="/pkg/nimfuzz.html">nimfuzz</a> <small>#unit-testing</small></li></ul><a href="/compare.html?packages=testutils,ptest,drchaos,nimfuzz">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/stew.html">stew</a> <small>7 shared consumers</small></li><li><a href="/pkg/unittest2.html">unittest2</a> <small>6 shared consumers</small></li><li><a href="/pkg/results.html">results</a> <small>6 shared consumers</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/findtests.html">findtests</a> <small>#tests</small></li><li><a href="/pkg/einheit.html">einheit</a> <small>#tests</small></li><li><a href="/pkg/cucumber.html">cucumber</a> <small>#unit-testing</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/metrics.html">metrics</a> <small>uses results</small></li><li><a href="/pkg/nim.html">nim</a> <small>all</small></li><li><a href="/pkg/chronos.html">chronos</a> <small>uses results</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/unittest2.html">unittest2</a></li><li><a href="/pkg/metrics.html">metrics</a></li><li><a href="/pkg/chronos.html">chronos</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-testutils">Testutils</h1>
@@ -330,7 +382,16 @@
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

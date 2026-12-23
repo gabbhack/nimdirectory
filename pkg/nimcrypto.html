@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,40 +59,47 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nimcrypto"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:nimcrypto"
            data-pagefind-sort="catalog:1655" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">nimcrypto</h1>
-      <span class="version">0.7.3</span>
+      <h1 itemprop="name">nimcrypto</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/cheatfate/nimcrypto">
+      <span class="version">dev 0.7.3</span>
       
       
     </div>
-    <p>Nim cryptographic library</p>
+    <p itemprop="description">Nim cryptographic library</p>
+    <div class="package-actions">
+      <button type="button" data-follow="nimcrypto" hidden>☆ Follow</button>
+      <button type="button" data-compare="nimcrypto">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=crypto">crypto</a>
+        <a class="tag" href="/categories/crypto.html">crypto</a>
       
-        <a class="tag" href="/?tag=hashes">hashes</a>
+        <a class="tag" href="/categories/hashes.html">hashes</a>
       
-        <a class="tag" href="/?tag=ciphers">ciphers</a>
+        <a class="tag" href="/categories/ciphers.html">ciphers</a>
       
-        <a class="tag" href="/?tag=keccak">keccak</a>
+        <a class="tag" href="/categories/keccak.html">keccak</a>
       
-        <a class="tag" href="/?tag=sha3">sha3</a>
+        <a class="tag" href="/categories/sha3.html">sha3</a>
       
-        <a class="tag" href="/?tag=blowfish">blowfish</a>
+        <a class="tag" href="/categories/blowfish.html">blowfish</a>
       
-        <a class="tag" href="/?tag=twofish">twofish</a>
+        <a class="tag" href="/categories/twofish.html">twofish</a>
       
-        <a class="tag" href="/?tag=rijndael">rijndael</a>
+        <a class="tag" href="/categories/rijndael.html">rijndael</a>
       
-        <a class="tag" href="/?tag=csprng">csprng</a>
+        <a class="tag" href="/categories/csprng.html">csprng</a>
       
-        <a class="tag" href="/?tag=hmac">hmac</a>
+        <a class="tag" href="/categories/hmac.html">hmac</a>
       
-        <a class="tag" href="/?tag=ripemd">ripemd</a>
+        <a class="tag" href="/categories/ripemd.html">ripemd</a>
       
     </div>
   </section>
@@ -127,14 +143,19 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Eugene Kabanov</dd>
-          <dt>Owner</dt> <dd>cheatfate</dd>
+          <dt>Owner</dt> <dd><a href="/author/cheatfate.html">cheatfate</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-07-06</dd>
           <dt>Stars</dt> <dd>217</dd>
           
           <dt>Forks</dt> <dd>32</dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.6</dd>
+          <dt>Development</dt> <dd>0.7.3</dd>
+          
+          
+          <dt>Latest Git tag</dt> <dd>v0.7.3</dd>
           
           <dt>Manifest</dt> <dd><a href="https://github.com/cheatfate/nimcrypto/blob/HEAD/nimcrypto.nimble">nimcrypto.nimble</a></dd>
           
@@ -143,7 +164,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.6</a></li>
             
@@ -152,16 +173,35 @@
       
       
         <details class="related" id="used-by">
-          <summary>Used by (32)</summary>
-          <ul><li><a href="/pkg/jobscheduler.html">jobscheduler</a></li><li><a href="/pkg/hashbrowns.html">hashbrowns</a></li><li><a href="/pkg/libkeepass.html">libkeepass</a></li><li><a href="/pkg/hmac.html">hmac</a></li><li><a href="/pkg/libp2pdht.html">libp2pdht</a></li><li><a href="/pkg/nitro.html">nitro</a></li><li><a href="/pkg/ethash.html">ethash</a></li><li><a href="/pkg/xiaomi.html">xiaomi</a></li><li><a href="/pkg/masterpassword.html">masterpassword</a></li><li><a href="/pkg/passgen.html">passgen</a></li><li><a href="/pkg/prologue.html">prologue</a></li><li><a href="/pkg/gerbil.html">gerbil</a></li><li><a href="/pkg/hashlib.html">hashlib</a></li><li><a href="/pkg/amysql.html">amysql</a></li><li><a href="/pkg/ducominer.html">ducominer</a></li><li><a href="/pkg/gemini.html">gemini</a></li><li><a href="/pkg/nimgram.html">nimgram</a></li><li><a href="/pkg/nimcrypt.html">nimcrypt</a></li><li><a href="/pkg/contractabi.html">contractabi</a></li><li><a href="/pkg/happyx.html">happyx</a></li><li><a href="/pkg/nimAesCrypt.html">nimAesCrypt</a></li><li><a href="/pkg/amicus.html">amicus</a></li><li><a href="/pkg/quic.html">quic</a></li><li><a href="/pkg/keycard-sdk.html">keycard-sdk</a></li><li><a href="/pkg/jazzy.html">jazzy</a></li><li><a href="/pkg/wewbo.html">wewbo</a></li><li><a href="/pkg/async_postgres.html">async_postgres</a></li><li><a href="/pkg/nim2d.html">nim2d</a></li><li><a href="/pkg/fastcomments.html">fastcomments</a></li><li><a href="/pkg/vortex.html">vortex</a></li><li><a href="/pkg/async_kafka.html">async_kafka</a></li><li><a href="/pkg/smsgora.html">smsgora</a></li></ul>
+          <summary>Used by (47)</summary>
+          <ul><li><a href="/pkg/jobscheduler.html">jobscheduler</a></li><li><a href="/pkg/hashbrowns.html">hashbrowns</a></li><li><a href="/pkg/libkeepass.html">libkeepass</a></li><li><a href="/pkg/hmac.html">hmac</a></li><li><a href="/pkg/waku.html">waku</a></li><li><a href="/pkg/dnsdisc.html">dnsdisc</a></li><li><a href="/pkg/json_rpc.html">json_rpc</a></li><li><a href="/pkg/ssz_serialization.html">ssz_serialization</a></li><li><a href="/pkg/bncurve.html">bncurve</a></li><li><a href="/pkg/eth.html">eth</a></li><li><a href="/pkg/blscurve.html">blscurve</a></li><li><a href="/pkg/libp2p.html">libp2p</a></li><li><a href="/pkg/libp2pdht.html">libp2pdht</a></li><li><a href="/pkg/nitro.html">nitro</a></li><li><a href="/pkg/ethash.html">ethash</a></li><li><a href="/pkg/secp256k1.html">secp256k1</a></li><li><a href="/pkg/beacon_chain.html">beacon_chain</a></li><li><a href="/pkg/xiaomi.html">xiaomi</a></li><li><a href="/pkg/masterpassword.html">masterpassword</a></li><li><a href="/pkg/web3.html">web3</a></li><li><a href="/pkg/passgen.html">passgen</a></li><li><a href="/pkg/prologue.html">prologue</a></li><li><a href="/pkg/gerbil.html">gerbil</a></li><li><a href="/pkg/hashlib.html">hashlib</a></li><li><a href="/pkg/fision.html">fision</a></li><li><a href="/pkg/amysql.html">amysql</a></li><li><a href="/pkg/ducominer.html">ducominer</a></li><li><a href="/pkg/gemini.html">gemini</a></li><li><a href="/pkg/nimgram.html">nimgram</a></li><li><a href="/pkg/websock.html">websock</a></li><li><a href="/pkg/nimcrypt.html">nimcrypt</a></li><li><a href="/pkg/contractabi.html">contractabi</a></li><li><a href="/pkg/happyx.html">happyx</a></li><li><a href="/pkg/nimAesCrypt.html">nimAesCrypt</a></li><li><a href="/pkg/amicus.html">amicus</a></li><li><a href="/pkg/quic.html">quic</a></li><li><a href="/pkg/noiseprotocol.html">noiseprotocol</a></li><li><a href="/pkg/keycard-sdk.html">keycard-sdk</a></li><li><a href="/pkg/asyncchannels.html">asyncchannels</a></li><li><a href="/pkg/jazzy.html">jazzy</a></li><li><a href="/pkg/wewbo.html">wewbo</a></li><li><a href="/pkg/async_postgres.html">async_postgres</a></li><li><a href="/pkg/nim2d.html">nim2d</a></li><li><a href="/pkg/fastcomments.html">fastcomments</a></li><li><a href="/pkg/vortex.html">vortex</a></li><li><a href="/pkg/async_kafka.html">async_kafka</a></li><li><a href="/pkg/smsgora.html">smsgora</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/nimcrypto.xml">RSS</a> · <a href="/feed/pkg/nimcrypto.atom.xml">Atom</a> · <a href="/api/v1/packages/nimcrypto.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/nimcrypto/version.svg" alt="Nim Directory · dev 0.7.3">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/nimcrypto/version.svg)](https://nimble.eu.org/pkg/nimcrypto.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimcrypto/used.svg" alt="used by · 47">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/nimcrypto/used.svg)](https://nimble.eu.org/pkg/nimcrypto.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimcrypto/nim.svg" alt="Nim · &gt;= 1.6">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/nimcrypto/nim.svg)](https://nimble.eu.org/pkg/nimcrypto.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimcrypto/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/nimcrypto/docs.svg)](https://nimble.eu.org/pkg/nimcrypto.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimcrypto/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/nimcrypto/coverage.svg)](https://nimble.eu.org/pkg/nimcrypto.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimcrypto/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/nimcrypto/dependencies.svg)](https://nimble.eu.org/pkg/nimcrypto.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimcrypto/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/nimcrypto/builds.svg)](https://nimble.eu.org/pkg/nimcrypto.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=nimcrypto">Examples <span>1</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           
         
         <a href="https://github.com/cheatfate/nimcrypto/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -205,10 +245,20 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2018-03-23.</p><section class="ix-section"><h2>Development</h2><p>Year through 2026-12-23 · commits on the default branch and identified GitHub contributors. New contributors are compared to the prior year.</p><dl class="ix-metrics"><div><dt>Commits · 30d</dt><dd>0</dd></div><div><dt>90d</dt><dd>0</dd></div><div><dt>365d</dt><dd>5</dd></div><div><dt>Active days</dt><dd>4</dd></div><div><dt>Contributors</dt><dd>2</dd></div><div><dt>New</dt><dd>1</dd></div></dl><svg class="ix-calendar" viewBox="0 0 530 70" role="img" aria-label="Commit activity by day, 2025-12-24 to 2026-12-23"><rect x="0" y="30" width="9" height="9" rx="1.5" opacity="0.7"><title>2025-12-27 · 2</title></rect><rect x="0" y="60" width="9" height="9" rx="1.5" opacity="0.55"><title>2025-12-30 · 1</title></rect><rect x="10" y="50" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-01-05 · 1</title></rect><rect x="270" y="50" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-07-06 · 1</title></rect></svg>
+    <details><summary>Commit counts by active day</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Commits">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Commits</th></tr></thead>
+    <tbody><tr><td>2025-12-27</td><td>2</td></tr><tr><td>2025-12-30</td><td>1</td></tr><tr><td>2026-01-05</td><td>1</td></tr><tr><td>2026-07-06</td><td>1</td></tr></tbody></table>
+  </div></div></details></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-23 · median hours for replies, closes and merges. </p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>3</dd></div><div><dt>Issues closed</dt><dd>2</dd></div><div><dt>First reply · h</dt><dd>23</dd></div><div><dt>Issue close · h</dt><dd>342.9</dd></div><div><dt>PR merge · h</dt><dd>20.8</dd></div><div><dt>PR reply rate</dt><dd>0%</dd></div><div><dt>Oldest open · days</dt><dd>3,038</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>26</dd></div><div><dt>Other owners</dt><dd>15</dd></div><div><dt>All levels · packages</dt><dd>72</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>1</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>72</dd></dl>
+    
+    
+    <a href="/compare.html?packages=nimcrypto#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to nimcrypto</h3><ul><li><a href="/pkg/bearssl.html">bearssl</a> <small>#crypto</small></li><li><a href="/pkg/constantine.html">constantine</a> <small>#crypto</small></li><li><a href="/pkg/sha3.html">sha3</a> <small>#crypto</small></li></ul><a href="/compare.html?packages=nimcrypto,bearssl,constantine,sha3">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/stew.html">stew</a> <small>19 shared consumers</small></li><li><a href="/pkg/chronos.html">chronos</a> <small>13 shared consumers</small></li><li><a href="/pkg/results.html">results</a> <small>12 shared consumers</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/sph.html">sph</a> <small>#crypto</small></li><li><a href="/pkg/adix.html">adix</a> <small>#hashes</small></li><li><a href="/pkg/pelagic.html">pelagic</a> <small>#crypto</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/blake2.html">blake2</a> <small>#crypto</small></li><li><a href="/pkg/blake3.html">blake3</a> <small>cryptographic</small></li><li><a href="/pkg/mathcrypto.html">mathcrypto</a> <small>cryptographic</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/asynctools.html">asynctools</a></li><li><a href="/pkg/asyncpg.html">asyncpg</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-nimcrypto">nimcrypto</h1>
@@ -233,7 +283,16 @@ echo keccak_256.digest(<span class="hljs-string">"Alice makes a hash"</span>)
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

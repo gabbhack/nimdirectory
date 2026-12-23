@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,26 +59,33 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:gdext"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:gdext"
            data-pagefind-sort="catalog:821" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">gdext</h1>
-      <span class="version">0.17.1</span>
+      <h1 itemprop="name">gdext</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/godot-nim/gdext-nim">
+      <span class="version">dev 0.17.1</span>
       
       
     </div>
-    <p>Nim for Godot GDExtension. A pure library and a CLI tool.</p>
+    <p itemprop="description">Nim for Godot GDExtension. A pure library and a CLI tool.</p>
+    <div class="package-actions">
+      <button type="button" data-follow="gdext" hidden>☆ Follow</button>
+      <button type="button" data-compare="gdext">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=godot">godot</a>
+        <a class="tag" href="/categories/godot.html">godot</a>
       
-        <a class="tag" href="/?tag=godot4">godot4</a>
+        <a class="tag" href="/categories/godot4.html">godot4</a>
       
-        <a class="tag" href="/?tag=gdextension">gdextension</a>
+        <a class="tag" href="/categories/gdextension.html">gdextension</a>
       
-        <a class="tag" href="/?tag=game">game</a>
+        <a class="tag" href="/categories/game.html">game</a>
       
     </div>
   </section>
@@ -113,15 +129,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>godot-nim, la.panon.</dd>
-          <dt>Owner</dt> <dd>godot-nim</dd>
+          <dt>Owner</dt> <dd><a href="/author/godot-nim.html">godot-nim</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-10-25</dd>
           <dt>Stars</dt> <dd>227</dd>
           
           <dt>Forks</dt> <dd>16</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.17.1">v0.17.1</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.2.0</dd>
+          <dt>Development</dt> <dd>0.17.1</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.17.1">v0.17.1</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v0.17.1</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/godot-nim/gdext-nim/blob/HEAD/gdext.nimble">gdext.nimble</a></dd>
           
         </dl>
@@ -129,7 +150,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.2.0</a></li>
             
@@ -137,12 +158,31 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/gdext.xml">RSS</a> · <a href="/feed/pkg/gdext.atom.xml">Atom</a> · <a href="/api/v1/packages/gdext.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/gdext/version.svg" alt="Nim Directory · v0.17.1">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/gdext/version.svg)](https://nimble.eu.org/pkg/gdext.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/gdext/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/gdext/used.svg)](https://nimble.eu.org/pkg/gdext.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/gdext/nim.svg" alt="Nim · &gt;= 2.2.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/gdext/nim.svg)](https://nimble.eu.org/pkg/gdext.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/gdext/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/gdext/docs.svg)](https://nimble.eu.org/pkg/gdext.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/gdext/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/gdext/coverage.svg)](https://nimble.eu.org/pkg/gdext.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/gdext/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/gdext/dependencies.svg)](https://nimble.eu.org/pkg/gdext.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/gdext/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/gdext/builds.svg)](https://nimble.eu.org/pkg/gdext.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=gdext">Examples <span>1</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>27</span></a>
         
         <a href="https://github.com/godot-nim/gdext-nim/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -174,6 +214,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2025-01-08.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>3</dd></div><div><dt>Median days apart</dt><dd>16.5</dd></div><div><dt>Days since last</dt><dd>294</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>1</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -186,189 +227,189 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.17.1">v0.17.1</a><time datetime="2026-03-04">2026-03-04</time></td>
+          <td><a href="/versions/gdext/v0.17.1.html">v0.17.1</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.17.1" aria-label="Release notes for v0.17.1">↗</a><time datetime="2026-03-04">2026-03-04</time></td>
           <td>2026-03-04</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.17.0">v0.17.0</a><time datetime="2026-01-30">2026-01-30</time></td>
+          <td><a href="/versions/gdext/v0.17.0.html">v0.17.0</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.17.0" aria-label="Release notes for v0.17.0">↗</a><time datetime="2026-01-30">2026-01-30</time></td>
           <td>2026-01-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.16.1">v0.16.1</a><time datetime="2026-01-30">2026-01-30</time></td>
+          <td><a href="/versions/gdext/v0.16.1.html">v0.16.1</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.16.1" aria-label="Release notes for v0.16.1">↗</a><time datetime="2026-01-30">2026-01-30</time></td>
           <td>2026-01-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.16.0">v0.16.0</a><time datetime="2025-11-25">2025-11-25</time></td>
+          <td><a href="/versions/gdext/v0.16.0.html">v0.16.0</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.16.0" aria-label="Release notes for v0.16.0">↗</a><time datetime="2025-11-25">2025-11-25</time></td>
           <td>2025-11-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.15.2">v0.15.2</a><time datetime="2025-11-18">2025-11-18</time></td>
+          <td><a href="/versions/gdext/v0.15.2.html">v0.15.2</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.15.2" aria-label="Release notes for v0.15.2">↗</a><time datetime="2025-11-18">2025-11-18</time></td>
           <td>2025-11-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.15.1">v0.15.1</a><time datetime="2025-10-16">2025-10-16</time></td>
+          <td><a href="/versions/gdext/v0.15.1.html">v0.15.1</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.15.1" aria-label="Release notes for v0.15.1">↗</a><time datetime="2025-10-16">2025-10-16</time></td>
           <td>2025-10-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.15.0">v0.15.0</a><time datetime="2025-09-19">2025-09-19</time></td>
+          <td><a href="/versions/gdext/v0.15.0.html">v0.15.0</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.15.0" aria-label="Release notes for v0.15.0">↗</a><time datetime="2025-09-19">2025-09-19</time></td>
           <td>2025-09-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.14.1">v0.14.1</a><time datetime="2025-09-13">2025-09-13</time></td>
+          <td><a href="/versions/gdext/v0.14.1.html">v0.14.1</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.14.1" aria-label="Release notes for v0.14.1">↗</a><time datetime="2025-09-13">2025-09-13</time></td>
           <td>2025-09-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.14.0">v0.14.0</a><time datetime="2025-09-13">2025-09-13</time></td>
+          <td><a href="/versions/gdext/v0.14.0.html">v0.14.0</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.14.0" aria-label="Release notes for v0.14.0">↗</a><time datetime="2025-09-13">2025-09-13</time></td>
           <td>2025-09-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.13.1">v0.13.1</a><time datetime="2025-08-20">2025-08-20</time></td>
+          <td><a href="/versions/gdext/v0.13.1.html">v0.13.1</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.13.1" aria-label="Release notes for v0.13.1">↗</a><time datetime="2025-08-20">2025-08-20</time></td>
           <td>2025-08-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.13.0">v0.13.0</a><time datetime="2025-08-02">2025-08-02</time></td>
+          <td><a href="/versions/gdext/v0.13.0.html">v0.13.0</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.13.0" aria-label="Release notes for v0.13.0">↗</a><time datetime="2025-08-02">2025-08-02</time></td>
           <td>2025-08-02</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.12.1">v0.12.1</a><time datetime="2025-06-07">2025-06-07</time></td>
+          <td><a href="/versions/gdext/v0.12.1.html">v0.12.1</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.12.1" aria-label="Release notes for v0.12.1">↗</a><time datetime="2025-06-07">2025-06-07</time></td>
           <td>2025-06-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.12.0">v0.12.0</a><time datetime="2025-05-24">2025-05-24</time></td>
+          <td><a href="/versions/gdext/v0.12.0.html">v0.12.0</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.12.0" aria-label="Release notes for v0.12.0">↗</a><time datetime="2025-05-24">2025-05-24</time></td>
           <td>2025-05-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.11.0">v0.11.0</a><time datetime="2025-04-27">2025-04-27</time></td>
+          <td><a href="/versions/gdext/v0.11.0.html">v0.11.0</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.11.0" aria-label="Release notes for v0.11.0">↗</a><time datetime="2025-04-27">2025-04-27</time></td>
           <td>2025-04-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.10.1">v0.10.1</a><time datetime="2025-04-05">2025-04-05</time></td>
+          <td><a href="/versions/gdext/v0.10.1.html">v0.10.1</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.10.1" aria-label="Release notes for v0.10.1">↗</a><time datetime="2025-04-05">2025-04-05</time></td>
           <td>2025-04-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.10.0">v0.10.0</a><time datetime="2025-04-04">2025-04-04</time></td>
+          <td><a href="/versions/gdext/v0.10.0.html">v0.10.0</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.10.0" aria-label="Release notes for v0.10.0">↗</a><time datetime="2025-04-04">2025-04-04</time></td>
           <td>2025-04-04</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.9.1">v0.9.1</a><time datetime="2025-04-01">2025-04-01</time></td>
+          <td><a href="/versions/gdext/v0.9.1.html">v0.9.1</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.9.1" aria-label="Release notes for v0.9.1">↗</a><time datetime="2025-04-01">2025-04-01</time></td>
           <td>2025-04-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.9.0">v0.9.0</a><time datetime="2025-03-29">2025-03-29</time></td>
+          <td><a href="/versions/gdext/v0.9.0.html">v0.9.0</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.9.0" aria-label="Release notes for v0.9.0">↗</a><time datetime="2025-03-29">2025-03-29</time></td>
           <td>2025-03-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.8.0">v0.8.0</a><time datetime="2025-03-23">2025-03-23</time></td>
+          <td><a href="/versions/gdext/v0.8.0.html">v0.8.0</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.8.0" aria-label="Release notes for v0.8.0">↗</a><time datetime="2025-03-23">2025-03-23</time></td>
           <td>2025-03-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.7.0">v0.7.0</a><time datetime="2025-03-06">2025-03-06</time></td>
+          <td><a href="/versions/gdext/v0.7.0.html">v0.7.0</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.7.0" aria-label="Release notes for v0.7.0">↗</a><time datetime="2025-03-06">2025-03-06</time></td>
           <td>2025-03-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.6.0">v0.6.0</a><time datetime="2025-03-06">2025-03-06</time></td>
+          <td><a href="/versions/gdext/v0.6.0.html">v0.6.0</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.6.0" aria-label="Release notes for v0.6.0">↗</a><time datetime="2025-03-06">2025-03-06</time></td>
           <td>2025-03-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.5.0">v0.5.0</a><time datetime="2025-02-28">2025-02-28</time></td>
+          <td><a href="/versions/gdext/v0.5.0.html">v0.5.0</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.5.0" aria-label="Release notes for v0.5.0">↗</a><time datetime="2025-02-28">2025-02-28</time></td>
           <td>2025-02-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.4.1">v0.4.1</a><time datetime="2025-01-06">2025-01-06</time></td>
+          <td><a href="/versions/gdext/v0.4.1.html">v0.4.1</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.4.1" aria-label="Release notes for v0.4.1">↗</a><time datetime="2025-01-06">2025-01-06</time></td>
           <td>2025-01-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.4.0">v0.4.0</a><time datetime="2024-12-28">2024-12-28</time></td>
+          <td><a href="/versions/gdext/v0.4.0.html">v0.4.0</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.4.0" aria-label="Release notes for v0.4.0">↗</a><time datetime="2024-12-28">2024-12-28</time></td>
           <td>2024-12-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.3.2">v0.3.2</a><time datetime="2024-12-22">2024-12-22</time></td>
+          <td><a href="/versions/gdext/v0.3.2.html">v0.3.2</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.3.2" aria-label="Release notes for v0.3.2">↗</a><time datetime="2024-12-22">2024-12-22</time></td>
           <td>2024-12-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.3.1">v0.3.1</a><time datetime="2024-12-22">2024-12-22</time></td>
+          <td><a href="/versions/gdext/v0.3.1.html">v0.3.1</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.3.1" aria-label="Release notes for v0.3.1">↗</a><time datetime="2024-12-22">2024-12-22</time></td>
           <td>2024-12-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.3.0">v0.3.0</a><time datetime="2024-12-04">2024-12-04</time></td>
+          <td><a href="/versions/gdext/v0.3.0.html">v0.3.0</a> <a href="https://github.com/godot-nim/gdext-nim/releases/tag/v0.3.0" aria-label="Release notes for v0.3.0">↗</a><time datetime="2024-12-04">2024-12-04</time></td>
           <td>2024-12-04</td>
           <td>—</td>
           
@@ -380,6 +421,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=gdext#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to gdext</h3><ul><li><a href="/pkg/godot.html">godot</a> <small>#game</small></li><li><a href="/pkg/nasher.html">nasher</a> <small>#game</small></li><li><a href="/pkg/neverwinter.html">neverwinter</a> <small>#game</small></li></ul><a href="/compare.html?packages=gdext,godot,nasher,neverwinter">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/glfw.html">glfw</a> <small>#game</small></li><li><a href="/pkg/alasgar.html">alasgar</a> <small>#game</small></li><li><a href="/pkg/kirpi.html">kirpi</a> <small>#game</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/ttop.html">ttop</a> <small>tool</small></li><li><a href="/pkg/steamworks.html">steamworks</a> <small>#game</small></li><li><a href="/pkg/climinesweeper.html">climinesweeper</a> <small>#game</small></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           
@@ -554,7 +600,16 @@ Don't forget to give the project a star! Thanks again!</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

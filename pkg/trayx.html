@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,22 +59,29 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:trayx"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:trayx"
            data-pagefind-sort="catalog:2766" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">trayx</h1>
-      <span class="version">1.0.1</span>
+      <h1 itemprop="name">trayx</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/matteobaratto/T-RayX">
+      <span class="version">dev 1.0.1</span>
       
       
     </div>
-    <p>Ray tracing</p>
+    <p itemprop="description">Ray tracing</p>
+    <div class="package-actions">
+      <button type="button" data-follow="trayx" hidden>☆ Follow</button>
+      <button type="button" data-compare="trayx">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=raytracing">raytracing</a>
+        <a class="tag" href="/categories/raytracing.html">raytracing</a>
       
-        <a class="tag" href="/?tag=package">package</a>
+        <a class="tag" href="/categories/package.html">package</a>
       
     </div>
   </section>
@@ -102,30 +118,35 @@
         
         <span role="status" id="copy-result"></span>
         <div class="project-links">
-          <a href="https://github.com/teob97/T-RayX">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          <a href="https://github.com/matteobaratto/T-RayX">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
           
-          
+          <a href="https://github.com/teob97/T-RayX">Website <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
         </div>
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Baratto M. ; Gatti E.</dd>
-          <dt>Owner</dt> <dd>teob97</dd>
+          <dt>Owner</dt> <dd><a href="/author/matteobaratto.html">matteobaratto</a></dd>
           <dt>License</dt> <dd>GPL3</dd>
           <dt>Last commit</dt> <dd>2022-07-28</dd>
           <dt>Stars</dt> <dd>18</dd>
           
           <dt>Forks</dt> <dd>2</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/matteobaratto/T-RayX/releases/tag/v1.0.1">v1.0.1</a></dd>
-          <dt>Manifest</dt> <dd><a href="https://github.com/teob97/T-RayX/blob/HEAD/trayx.nimble">trayx.nimble</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.6.4</dd>
+          <dt>Development</dt> <dd>1.0.1</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/matteobaratto/T-RayX/releases/tag/v1.0.1">v1.0.1</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v1.0.1</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/matteobaratto/T-RayX/blob/HEAD/trayx.nimble">trayx.nimble</a></dd>
           
         </dl>
       </details>
       
         <details class="related">
           <summary>Requirements (3)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.6.4</a></li>
             
@@ -137,26 +158,46 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/trayx.xml">RSS</a> · <a href="/feed/pkg/trayx.atom.xml">Atom</a> · <a href="/api/v1/packages/trayx.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/trayx/version.svg" alt="Nim Directory · v1.0.1">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/trayx/version.svg)](https://nimble.eu.org/pkg/trayx.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/trayx/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/trayx/used.svg)](https://nimble.eu.org/pkg/trayx.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/trayx/nim.svg" alt="Nim · &gt;= 1.6.4">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/trayx/nim.svg)](https://nimble.eu.org/pkg/trayx.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/trayx/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/trayx/docs.svg)](https://nimble.eu.org/pkg/trayx.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/trayx/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/trayx/coverage.svg)](https://nimble.eu.org/pkg/trayx.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/trayx/dependencies.svg" alt="dependencies · 2">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/trayx/dependencies.svg)](https://nimble.eu.org/pkg/trayx.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/trayx/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/trayx/builds.svg)](https://nimble.eu.org/pkg/trayx.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>4</span></a>
         
-        <a href="https://github.com/teob97/T-RayX/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+        <a href="https://github.com/matteobaratto/T-RayX/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
       </nav>
       <section id="activity" class="repo-panel" aria-label="Repository activity">
   <dl class="repo-metrics">
-    <div><dt>Stars</dt><dd><a href="https://github.com/teob97/T-RayX/stargazers">18</a></dd></div>
-    <div><dt>Forks</dt><dd><a href="https://github.com/teob97/T-RayX/forks">2</a></dd></div>
-    <div><dt>Open issues</dt><dd><a href="https://github.com/teob97/T-RayX/issues">0</a></dd></div>
-    <div><dt>Open PRs</dt><dd><a href="https://github.com/teob97/T-RayX/pulls">0</a></dd></div>
+    <div><dt>Stars</dt><dd><a href="https://github.com/matteobaratto/T-RayX/stargazers">18</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/matteobaratto/T-RayX/forks">2</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/matteobaratto/T-RayX/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/matteobaratto/T-RayX/pulls">0</a></dd></div>
   </dl>
   <p>Repository created 2022-03-09. <a href="/about.html#statistics">How stats are collected</a></p>
   
   
+  <div class="ix"><p>Registered in Nimble on 2022-07-28.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>1,609</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   <p>No historical observations available yet.</p>
 </section>
 
@@ -169,28 +210,28 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/matteobaratto/T-RayX/releases/tag/v1.0.1">v1.0.1</a><time datetime="2022-07-28">2022-07-28</time></td>
+          <td><a href="/versions/trayx/v1.0.1.html">v1.0.1</a> <a href="https://github.com/matteobaratto/T-RayX/releases/tag/v1.0.1" aria-label="Release notes for v1.0.1">↗</a><time datetime="2022-07-28">2022-07-28</time></td>
           <td>2022-07-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/matteobaratto/T-RayX/releases/tag/v1.0.0">v1.0.0</a><time datetime="2022-07-14">2022-07-14</time></td>
+          <td><a href="/versions/trayx/v1.0.0.html">v1.0.0</a> <a href="https://github.com/matteobaratto/T-RayX/releases/tag/v1.0.0" aria-label="Release notes for v1.0.0">↗</a><time datetime="2022-07-14">2022-07-14</time></td>
           <td>2022-07-14</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/matteobaratto/T-RayX/releases/tag/v0.2.0">v0.2.0</a><time datetime="2022-05-25">2022-05-25</time></td>
+          <td><a href="/versions/trayx/v0.2.0.html">v0.2.0</a> <a href="https://github.com/matteobaratto/T-RayX/releases/tag/v0.2.0" aria-label="Release notes for v0.2.0">↗</a><time datetime="2022-05-25">2022-05-25</time></td>
           <td>2022-05-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/matteobaratto/T-RayX/releases/tag/v0.1.0">v0.1.0</a><time datetime="2022-03-30">2022-03-30</time></td>
+          <td><a href="/versions/trayx/v0.1.0.html">v0.1.0</a> <a href="https://github.com/matteobaratto/T-RayX/releases/tag/v0.1.0" aria-label="Release notes for v0.1.0">↗</a><time datetime="2022-03-30">2022-03-30</time></td>
           <td>2022-03-30</td>
           <td>—</td>
           
@@ -198,15 +239,20 @@
       
       </tbody>
     </table>
-    <p>— No asset count available. <a href="https://github.com/teob97/T-RayX/releases">All releases on GitHub ↗</a></p>
+    <p>— No asset count available. <a href="https://github.com/matteobaratto/T-RayX/releases">All releases on GitHub ↗</a></p>
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>2</dd><dt>Transitive dependencies</dt><dd>3</dd><dt>Unique dependencies</dt><dd>5</dd><dt>Maximum depth</dt><dd>3</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=trayx#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Similar libraries</h3><ul><li><a href="/pkg/neverwinter.html">neverwinter</a> <small>format</small></li><li><a href="/pkg/nimibook.html">nimibook</a> <small>book</small></li><li><a href="/pkg/windy.html">windy</a> <small>input</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/xrayAttenuation.html">xrayAttenuation</a> <small>ray</small></li><li><a href="/pkg/cligen.html">cligen</a> <small>render</small></li><li><a href="/pkg/nimtrace.html">nimtrace</a> <small>tracing</small></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1>
   <br />
-  <a href="https://github.com/teob97/T-RayX/"><img src="https://raw.githubusercontent.com/teob97/T-RayX/HEAD/logo/T-RayX.png" alt="T-RayX" width="300" loading="lazy" /></a>
+  <a href="https://github.com/teob97/T-RayX/"><img src="https://raw.githubusercontent.com/matteobaratto/T-RayX/HEAD/logo/T-RayX.png" alt="T-RayX" width="300" loading="lazy" /></a>
   <br />
   T-RayX
   <br />
@@ -225,7 +271,7 @@
 <p>T-RayX: a Nim library aimed to generate a photorealistic image.</p>
 <p>The project has been developed during the course <a href="https://www.unimi.it/en/education/degree-programme-courses/2022/numerical-tecniques-photorealistic-image-generation"><em>Numerical techniques for photorealistic image generation</em></a> held by Prof. <a href="https://github.com/ziotom78">Maurizio Tomasi</a> at Università degli Studi di Milano (A.Y. 2021/2022)</p>
 <p>The main functionality of this library is to generate photorealistic images from input files that describe a scene. (See more details <a href="#readme-small_orange_diamond-render">here</a>).
-With T-RayX you are also able to convert PFM files to PNG using the <a href="#readme-pfm2png">pfm2png</a> command.</p>
+With T-RayX you are also able to convert PFM files to PNG using the <a>pfm2png</a> command.</p>
 <h2 id="readme-desktop_computer--system-requirements">:desktop_computer:  System Requirements</h2>
 <p>T-RayX works on Linux, MacOSX and Windows (not so sure) machine. </p>
 <p>For a proper use of the library you need:</p>
@@ -263,7 +309,7 @@ With T-RayX you are also able to convert PFM files to PNG using the <a href="#re
 <pre><code>./trayx demo</code></pre>
 <p>This will produce the following 960x540 image:</p>
 <p>
-  <img src="https://raw.githubusercontent.com/teob97/T-RayX/HEAD/examples/demo.png" width="600" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/matteobaratto/T-RayX/HEAD/examples/demo.png" width="600" loading="lazy" />
 </p><h2 id="readme-page_facing_up-input-file-format">:page_facing_up: Input file format</h2>
 <p>To describe the scene that has to be rendered it is necessary to create a .txt file and use a specific syntax. Below are all the keywords that can be used within the input file:</p>
 <table>
@@ -360,25 +406,25 @@ material NAME(specular(PIGMENT), uniform(&lt;0,0,0&gt;)) # Specural brdf
 <p>It is also possible to define float variables:</p>
 <pre><code>float NAME(value:float)
 </code></pre>
-<p>You can find many examples in the <a href="https://github.com/teob97/T-RayX/blob/HEAD/examples">examples</a> folder!</p>
+<p>You can find many examples in the <a href="https://github.com/matteobaratto/T-RayX/blob/HEAD/examples">examples</a> folder!</p>
 <h2 id="readme-book-documentation">:book: Documentation</h2>
 <p>A complete documentation with all the procedures and the data structures is aviable at this <a href="https://teob97.github.io/T-RayX/">link</a></p>
 <h2 id="readme-police_car-license">:police_car: License</h2>
-<p>The code is released under a GPL-3.0 license. See the file <a href="https://github.com/teob97/T-RayX/blob/HEAD/LICENSE">LICENSE</a></p>
+<p>The code is released under a GPL-3.0 license. See the file <a href="https://github.com/matteobaratto/T-RayX/blob/HEAD/LICENSE">LICENSE</a></p>
 <h2 id="readme-sunglasses-examples">:sunglasses: Examples</h2>
 <h3 id="readme-example-1-pfm2png">Example 1 (pfm2png)</h3>
 <p>Run:</p>
 <pre><code>$ ./trayx pfm2png examples/pfm2png/lawn.pbm 0.6 1.45 examples/pfm2png/lawn_a0.6-gamma1.45.png</code></pre>
 <p>in order to create the following image:</p>
 <p>
-  <img src="https://raw.githubusercontent.com/teob97/T-RayX/HEAD/examples/pfm2png/lawn_a0.6-gamma1.45.png" width="300" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/matteobaratto/T-RayX/HEAD/examples/pfm2png/lawn_a0.6-gamma1.45.png" width="300" loading="lazy" />
 </p><p>It is possible to tune the parameters alpha and gamma.</p>
 <table>
 <thead>
 <tr>
-<th align="center"><img src="https://raw.githubusercontent.com/teob97/T-RayX/HEAD/examples/pfm2png/lawn_a0.3-gamma1.45.png" alt="" loading="lazy" /></th>
-<th align="center"><img src="https://raw.githubusercontent.com/teob97/T-RayX/HEAD/examples/pfm2png/lawn_a0.6-gamma1.45.png" alt="" loading="lazy" /></th>
-<th align="center"><img src="https://raw.githubusercontent.com/teob97/T-RayX/HEAD/examples/pfm2png/lawn_a0.9-gamma1.45.png" alt="" loading="lazy" /></th>
+<th align="center"><img src="https://raw.githubusercontent.com/matteobaratto/T-RayX/HEAD/examples/pfm2png/lawn_a0.3-gamma1.45.png" alt="" loading="lazy" /></th>
+<th align="center"><img src="https://raw.githubusercontent.com/matteobaratto/T-RayX/HEAD/examples/pfm2png/lawn_a0.6-gamma1.45.png" alt="" loading="lazy" /></th>
+<th align="center"><img src="https://raw.githubusercontent.com/matteobaratto/T-RayX/HEAD/examples/pfm2png/lawn_a0.9-gamma1.45.png" alt="" loading="lazy" /></th>
 </tr>
 </thead>
 <tbody><tr>
@@ -388,20 +434,20 @@ material NAME(specular(PIGMENT), uniform(&lt;0,0,0&gt;)) # Specural brdf
 </tr>
 </tbody></table>
 <h3 id="readme-example-2-render">Example 2 (render)</h3>
-<p>Use the following command to produce the scene described <a href="https://github.com/teob97/T-RayX/blob/HEAD/examples/render/example1.txt">here</a>:</p>
+<p>Use the following command to produce the scene described <a href="https://github.com/matteobaratto/T-RayX/blob/HEAD/examples/render/example1.txt">here</a>:</p>
 <pre><code>./trayx render examples/render/example1.txt 400 400 <span class="hljs-attr">--output</span>=examples/render/example1.png <span class="hljs-attr">--luminosity</span>=0.4 <span class="hljs-attr">--gamma</span>=2 <span class="hljs-attr">--samplePerPixel</span>=9
 
 </code></pre>
-<p>Use the following command to produce the scene described <a href="https://github.com/teob97/T-RayX/blob/HEAD/examples/render/example2.txt">here</a>:</p>
+<p>Use the following command to produce the scene described <a href="https://github.com/matteobaratto/T-RayX/blob/HEAD/examples/render/example2.txt">here</a>:</p>
 <pre><code>./trayx render examples/render/example2.txt 400 400 <span class="hljs-attr">--output</span>=examples/render/example2.png <span class="hljs-attr">--luminosity</span>=0.2 <span class="hljs-attr">--gamma</span>=2 <span class="hljs-attr">--maxDepth</span>=3 <span class="hljs-attr">--samplePerPixel</span>=9</code></pre>
-<p>Use the following command to produce the scene described <a href="https://github.com/teob97/T-RayX/blob/HEAD/examples/render/example3.txt">here</a>:</p>
+<p>Use the following command to produce the scene described <a href="https://github.com/matteobaratto/T-RayX/blob/HEAD/examples/render/example3.txt">here</a>:</p>
 <pre><code>./trayx render examples/render/example3.txt 400 400 <span class="hljs-attr">--output</span>=examples/render/example3.png <span class="hljs-attr">--samplePerPixel</span>=9</code></pre>
 <table>
 <thead>
 <tr>
-<th align="center"><img src="https://raw.githubusercontent.com/teob97/T-RayX/HEAD/examples/render/example1.png" alt="" loading="lazy" /></th>
-<th align="center"><img src="https://raw.githubusercontent.com/teob97/T-RayX/HEAD/examples/render/example2.png" alt="" loading="lazy" /></th>
-<th align="center"><img src="https://raw.githubusercontent.com/teob97/T-RayX/HEAD/examples/render/example3.png" alt="" loading="lazy" /></th>
+<th align="center"><img src="https://raw.githubusercontent.com/matteobaratto/T-RayX/HEAD/examples/render/example1.png" alt="" loading="lazy" /></th>
+<th align="center"><img src="https://raw.githubusercontent.com/matteobaratto/T-RayX/HEAD/examples/render/example2.png" alt="" loading="lazy" /></th>
+<th align="center"><img src="https://raw.githubusercontent.com/matteobaratto/T-RayX/HEAD/examples/render/example3.png" alt="" loading="lazy" /></th>
 </tr>
 </thead>
 <tbody><tr>
@@ -412,7 +458,7 @@ material NAME(specular(PIGMENT), uniform(&lt;0,0,0&gt;)) # Specural brdf
 </tbody></table>
 <p>You can also try to generate more artistic images. For the following image, we took inspiration from an artistic work by <a href="http://www.jeffkoons.com/artwork/celebration/balloon-dog-0">Jeff Koons</a>.</p>
 <p>
-  <img src="https://raw.githubusercontent.com/teob97/T-RayX/HEAD/examples/render/example4.png" width="600" loading="lazy" />
+  <img src="https://raw.githubusercontent.com/matteobaratto/T-RayX/HEAD/examples/render/example4.png" width="600" loading="lazy" />
 </p>
         
       </article>
@@ -422,7 +468,16 @@ material NAME(specular(PIGMENT), uniform(&lt;0,0,0&gt;)) # Specural brdf
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

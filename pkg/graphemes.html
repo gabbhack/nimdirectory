@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,24 +59,31 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:graphemes"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:graphemes"
            data-pagefind-sort="catalog:902" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">graphemes</h1>
-      <span class="version">0.12.0</span>
+      <h1 itemprop="name">graphemes</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/nitely/nim-graphemes">
+      <span class="version">dev 0.12.0</span>
       
       
     </div>
-    <p>Grapheme aware string handling (Unicode tr29)</p>
+    <p itemprop="description">Grapheme aware string handling (Unicode tr29)</p>
+    <div class="package-actions">
+      <button type="button" data-follow="graphemes" hidden>☆ Follow</button>
+      <button type="button" data-compare="graphemes">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=graphemes">graphemes</a>
+        <a class="tag" href="/categories/graphemes.html">graphemes</a>
       
-        <a class="tag" href="/?tag=grapheme-cluster">grapheme-cluster</a>
+        <a class="tag" href="/categories/grapheme-cluster.html">grapheme-cluster</a>
       
-        <a class="tag" href="/?tag=unicode">unicode</a>
+        <a class="tag" href="/categories/unicode.html">unicode</a>
       
     </div>
   </section>
@@ -111,15 +127,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Esteban Castro Borsani (@nitely)</dd>
-          <dt>Owner</dt> <dd>nitely</dd>
+          <dt>Owner</dt> <dd><a href="/author/nitely.html">nitely</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2024-09-19</dd>
           <dt>Stars</dt> <dd>11</dd>
           
           <dt>Forks</dt> <dd>2</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.12.0">v0.12.0</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.0.0</dd>
+          <dt>Development</dt> <dd>0.12.0</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.12.0">v0.12.0</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v0.12.0</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/nitely/nim-graphemes/blob/HEAD/graphemes.nimble">graphemes.nimble</a></dd>
           
         </dl>
@@ -127,7 +148,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.0.0</a></li>
             
@@ -140,12 +161,31 @@
           <ul><li><a href="/pkg/ngum.html">ngum</a></li><li><a href="/pkg/unicodeplus.html">unicodeplus</a></li><li><a href="/pkg/strunicode.html">strunicode</a></li><li><a href="/pkg/nimkdl.html">nimkdl</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/graphemes.xml">RSS</a> · <a href="/feed/pkg/graphemes.atom.xml">Atom</a> · <a href="/api/v1/packages/graphemes.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/graphemes/version.svg" alt="Nim Directory · v0.12.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/graphemes/version.svg)](https://nimble.eu.org/pkg/graphemes.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/graphemes/used.svg" alt="used by · 4">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/graphemes/used.svg)](https://nimble.eu.org/pkg/graphemes.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/graphemes/nim.svg" alt="Nim · &gt;= 1.0.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/graphemes/nim.svg)](https://nimble.eu.org/pkg/graphemes.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/graphemes/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/graphemes/docs.svg)](https://nimble.eu.org/pkg/graphemes.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/graphemes/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/graphemes/coverage.svg)](https://nimble.eu.org/pkg/graphemes.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/graphemes/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/graphemes/dependencies.svg)](https://nimble.eu.org/pkg/graphemes.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/graphemes/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/graphemes/builds.svg)](https://nimble.eu.org/pkg/graphemes.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=graphemes">Examples <span>1</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>17</span></a>
         
         <a href="https://github.com/nitely/nim-graphemes/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -183,6 +223,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2017-09-05.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>825</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>3</dd></div><div><dt>Other owners</dt><dd>2</dd></div><div><dt>All levels · packages</dt><dd>9</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>1</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -195,119 +236,119 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.12.0">v0.12.0</a><time datetime="2024-09-19">2024-09-19</time></td>
+          <td><a href="/versions/graphemes/v0.12.0.html">v0.12.0</a> <a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.12.0" aria-label="Release notes for v0.12.0">↗</a><time datetime="2024-09-19">2024-09-19</time></td>
           <td>2024-09-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.11.0">v0.11.0</a><time datetime="2023-04-06">2023-04-06</time></td>
+          <td><a href="/versions/graphemes/v0.11.0.html">v0.11.0</a> <a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.11.0" aria-label="Release notes for v0.11.0">↗</a><time datetime="2023-04-06">2023-04-06</time></td>
           <td>2023-04-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.10.0">v0.10.0</a><time datetime="2021-10-24">2021-10-24</time></td>
+          <td><a href="/versions/graphemes/v0.10.0.html">v0.10.0</a> <a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.10.0" aria-label="Release notes for v0.10.0">↗</a><time datetime="2021-10-24">2021-10-24</time></td>
           <td>2021-10-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.8.0">v0.8.0</a><time datetime="2020-03-12">2020-03-12</time></td>
+          <td><a href="/versions/graphemes/v0.8.0.html">v0.8.0</a> <a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.8.0" aria-label="Release notes for v0.8.0">↗</a><time datetime="2020-03-12">2020-03-12</time></td>
           <td>2020-03-12</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.7.0">v0.7.0</a><time datetime="2020-02-21">2020-02-21</time></td>
+          <td><a href="/versions/graphemes/v0.7.0.html">v0.7.0</a> <a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.7.0" aria-label="Release notes for v0.7.0">↗</a><time datetime="2020-02-21">2020-02-21</time></td>
           <td>2020-02-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.6.0">v0.6.0</a><time datetime="2020-02-17">2020-02-17</time></td>
+          <td><a href="/versions/graphemes/v0.6.0.html">v0.6.0</a> <a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.6.0" aria-label="Release notes for v0.6.0">↗</a><time datetime="2020-02-17">2020-02-17</time></td>
           <td>2020-02-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.5.0">v0.5.0</a><time datetime="2019-09-08">2019-09-08</time></td>
+          <td><a href="/versions/graphemes/v0.5.0.html">v0.5.0</a> <a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.5.0" aria-label="Release notes for v0.5.0">↗</a><time datetime="2019-09-08">2019-09-08</time></td>
           <td>2019-09-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.4.1">v0.4.1</a><time datetime="2018-10-08">2018-10-08</time></td>
+          <td><a href="/versions/graphemes/v0.4.1.html">v0.4.1</a> <a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.4.1" aria-label="Release notes for v0.4.1">↗</a><time datetime="2018-10-08">2018-10-08</time></td>
           <td>2018-10-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.4.0">v0.4.0</a><time datetime="2018-06-07">2018-06-07</time></td>
+          <td><a href="/versions/graphemes/v0.4.0.html">v0.4.0</a> <a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.4.0" aria-label="Release notes for v0.4.0">↗</a><time datetime="2018-06-07">2018-06-07</time></td>
           <td>2018-06-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.3.0">v0.3.0</a><time datetime="2018-05-01">2018-05-01</time></td>
+          <td><a href="/versions/graphemes/v0.3.0.html">v0.3.0</a> <a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.3.0" aria-label="Release notes for v0.3.0">↗</a><time datetime="2018-05-01">2018-05-01</time></td>
           <td>2018-05-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.2.0">v0.2.0</a><time datetime="2018-03-22">2018-03-22</time></td>
+          <td><a href="/versions/graphemes/v0.2.0.html">v0.2.0</a> <a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.2.0" aria-label="Release notes for v0.2.0">↗</a><time datetime="2018-03-22">2018-03-22</time></td>
           <td>2018-03-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.1.5">v0.1.5</a><time datetime="2018-03-18">2018-03-18</time></td>
+          <td><a href="/versions/graphemes/v0.1.5.html">v0.1.5</a> <a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.1.5" aria-label="Release notes for v0.1.5">↗</a><time datetime="2018-03-18">2018-03-18</time></td>
           <td>2018-03-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.1.4">v0.1.4</a><time datetime="2017-11-07">2017-11-07</time></td>
+          <td><a href="/versions/graphemes/v0.1.4.html">v0.1.4</a> <a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.1.4" aria-label="Release notes for v0.1.4">↗</a><time datetime="2017-11-07">2017-11-07</time></td>
           <td>2017-11-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.1.3">v0.1.3</a><time datetime="2017-09-10">2017-09-10</time></td>
+          <td><a href="/versions/graphemes/v0.1.3.html">v0.1.3</a> <a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.1.3" aria-label="Release notes for v0.1.3">↗</a><time datetime="2017-09-10">2017-09-10</time></td>
           <td>2017-09-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.1.2">v0.1.2</a><time datetime="2017-09-07">2017-09-07</time></td>
+          <td><a href="/versions/graphemes/v0.1.2.html">v0.1.2</a> <a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.1.2" aria-label="Release notes for v0.1.2">↗</a><time datetime="2017-09-07">2017-09-07</time></td>
           <td>2017-09-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.1.1">v0.1.1</a><time datetime="2017-09-05">2017-09-05</time></td>
+          <td><a href="/versions/graphemes/v0.1.1.html">v0.1.1</a> <a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.1.1" aria-label="Release notes for v0.1.1">↗</a><time datetime="2017-09-05">2017-09-05</time></td>
           <td>2017-09-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.1.0">v0.1.0</a><time datetime="2017-09-05">2017-09-05</time></td>
+          <td><a href="/versions/graphemes/v0.1.0.html">v0.1.0</a> <a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.1.0" aria-label="Release notes for v0.1.0">↗</a><time datetime="2017-09-05">2017-09-05</time></td>
           <td>2017-09-05</td>
           <td>—</td>
           
@@ -319,6 +360,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>9</dd></dl>
+    
+    
+    <a href="/compare.html?packages=graphemes#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to graphemes</h3><ul><li><a href="/pkg/segmentation.html">segmentation</a> <small>#unicode</small></li><li><a href="/pkg/unicodedb.html">unicodedb</a> <small>#unicode</small></li><li><a href="/pkg/terminal_style.html">terminal_style</a> <small>#unicode</small></li></ul><a href="/compare.html?packages=graphemes,segmentation,unicodedb,terminal_style">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/unicodedb.html">unicodedb</a> <small>3 shared consumers</small></li><li><a href="/pkg/segmentation.html">segmentation</a> <small>1 shared consumer</small></li><li><a href="/pkg/normalize.html">normalize</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/terminal_widgets.html">terminal_widgets</a> <small>#unicode</small></li><li><a href="/pkg/unislug.html">unislug</a> <small>#unicode</small></li><li><a href="/pkg/unicody.html">unicody</a> <small>#unicode</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/unicodeplus.html">unicodeplus</a> <small>#unicode</small></li><li><a href="/pkg/figures.html">figures</a> <small>#unicode</small></li><li><a href="/pkg/ustring.html">ustring</a> <small>#unicode</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/segmentation.html">segmentation</a></li><li><a href="/pkg/unicodedb.html">unicodedb</a></li><li><a href="/pkg/normalize.html">normalize</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-nim-graphemes">nim-graphemes</h1>
@@ -403,7 +449,16 @@ assert graphemeLenAt(<span class="hljs-string">"ю́"</span>, <span class="hljs-
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

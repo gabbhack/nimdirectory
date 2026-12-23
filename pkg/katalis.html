@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,26 +59,33 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:katalis"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:katalis"
            data-pagefind-sort="catalog:1149" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">katalis</h1>
-      <span class="version">0.6.28</span>
+      <h1 itemprop="name">katalis</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/zendbit/katalis">
+      <span class="version">dev 0.6.28</span>
       
       
     </div>
-    <p>Katalis is nim lang micro web framework</p>
+    <p itemprop="description">Katalis is nim lang micro web framework</p>
+    <div class="package-actions">
+      <button type="button" data-follow="katalis" hidden>☆ Follow</button>
+      <button type="button" data-compare="katalis">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=web">web</a>
+        <a class="tag" href="/categories/web.html">web</a>
       
-        <a class="tag" href="/?tag=framework">framework</a>
+        <a class="tag" href="/categories/framework.html">framework</a>
       
-        <a class="tag" href="/?tag=http">http</a>
+        <a class="tag" href="/categories/http.html">http</a>
       
-        <a class="tag" href="/?tag=util">util</a>
+        <a class="tag" href="/categories/util.html">util</a>
       
     </div>
   </section>
@@ -113,15 +129,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Amru Rosyada</dd>
-          <dt>Owner</dt> <dd>zendbit</dd>
+          <dt>Owner</dt> <dd><a href="/author/zendbit.html">zendbit</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2025-08-30</dd>
           <dt>Stars</dt> <dd>18</dd>
           
           <dt>Forks</dt> <dd>0</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.28">v0.6.28</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.0.0</dd>
+          <dt>Development</dt> <dd>0.6.28</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.28">v0.6.28</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v0.6.28</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/zendbit/katalis/blob/HEAD/katalis.nimble">katalis.nimble</a></dd>
           
         </dl>
@@ -129,7 +150,7 @@
       
         <details class="related">
           <summary>Requirements (8)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
             
@@ -151,12 +172,31 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/katalis.xml">RSS</a> · <a href="/feed/pkg/katalis.atom.xml">Atom</a> · <a href="/api/v1/packages/katalis.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/katalis/version.svg" alt="Nim Directory · v0.6.28">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/katalis/version.svg)](https://nimble.eu.org/pkg/katalis.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/katalis/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/katalis/used.svg)](https://nimble.eu.org/pkg/katalis.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/katalis/nim.svg" alt="Nim · &gt;= 2.0.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/katalis/nim.svg)](https://nimble.eu.org/pkg/katalis.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/katalis/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/katalis/docs.svg)](https://nimble.eu.org/pkg/katalis.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/katalis/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/katalis/coverage.svg)](https://nimble.eu.org/pkg/katalis.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/katalis/dependencies.svg" alt="dependencies · 7">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/katalis/dependencies.svg)](https://nimble.eu.org/pkg/katalis.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/katalis/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/katalis/builds.svg)](https://nimble.eu.org/pkg/katalis.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=katalis">Examples <span>32</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>53</span></a>
         
         <a href="https://github.com/zendbit/katalis/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -188,6 +228,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2024-11-13.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>480</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>32</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -200,371 +241,371 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.28">v0.6.28</a><time datetime="2025-08-30">2025-08-30</time></td>
+          <td><a href="/versions/katalis/v0.6.28.html">v0.6.28</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.28" aria-label="Release notes for v0.6.28">↗</a><time datetime="2025-08-30">2025-08-30</time></td>
           <td>2025-08-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.27">v0.6.27</a><time datetime="2025-07-04">2025-07-04</time></td>
+          <td><a href="/versions/katalis/v0.6.27.html">v0.6.27</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.27" aria-label="Release notes for v0.6.27">↗</a><time datetime="2025-07-04">2025-07-04</time></td>
           <td>2025-07-04</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.26">v0.6.26</a><time datetime="2025-07-03">2025-07-03</time></td>
+          <td><a href="/versions/katalis/v0.6.26.html">v0.6.26</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.26" aria-label="Release notes for v0.6.26">↗</a><time datetime="2025-07-03">2025-07-03</time></td>
           <td>2025-07-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.25">v0.6.25</a><time datetime="2025-06-22">2025-06-22</time></td>
+          <td><a href="/versions/katalis/v0.6.25.html">v0.6.25</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.25" aria-label="Release notes for v0.6.25">↗</a><time datetime="2025-06-22">2025-06-22</time></td>
           <td>2025-06-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.24">v0.6.24</a><time datetime="2025-06-22">2025-06-22</time></td>
+          <td><a href="/versions/katalis/v0.6.24.html">v0.6.24</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.24" aria-label="Release notes for v0.6.24">↗</a><time datetime="2025-06-22">2025-06-22</time></td>
           <td>2025-06-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.23">v0.6.23</a><time datetime="2025-06-01">2025-06-01</time></td>
+          <td><a href="/versions/katalis/v0.6.23.html">v0.6.23</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.23" aria-label="Release notes for v0.6.23">↗</a><time datetime="2025-06-01">2025-06-01</time></td>
           <td>2025-06-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.22">v0.6.22</a><time datetime="2025-05-29">2025-05-29</time></td>
+          <td><a href="/versions/katalis/v0.6.22.html">v0.6.22</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.22" aria-label="Release notes for v0.6.22">↗</a><time datetime="2025-05-29">2025-05-29</time></td>
           <td>2025-05-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.21">v0.6.21</a><time datetime="2025-05-29">2025-05-29</time></td>
+          <td><a href="/versions/katalis/v0.6.21.html">v0.6.21</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.21" aria-label="Release notes for v0.6.21">↗</a><time datetime="2025-05-29">2025-05-29</time></td>
           <td>2025-05-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.20">v0.6.20</a><time datetime="2025-05-25">2025-05-25</time></td>
+          <td><a href="/versions/katalis/v0.6.20.html">v0.6.20</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.20" aria-label="Release notes for v0.6.20">↗</a><time datetime="2025-05-25">2025-05-25</time></td>
           <td>2025-05-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.19">v0.6.19</a><time datetime="2025-05-23">2025-05-23</time></td>
+          <td><a href="/versions/katalis/v0.6.19.html">v0.6.19</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.19" aria-label="Release notes for v0.6.19">↗</a><time datetime="2025-05-23">2025-05-23</time></td>
           <td>2025-05-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.18">v0.6.18</a><time datetime="2025-05-23">2025-05-23</time></td>
+          <td><a href="/versions/katalis/v0.6.18.html">v0.6.18</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.18" aria-label="Release notes for v0.6.18">↗</a><time datetime="2025-05-23">2025-05-23</time></td>
           <td>2025-05-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.17">v0.6.17</a><time datetime="2025-05-22">2025-05-22</time></td>
+          <td><a href="/versions/katalis/v0.6.17.html">v0.6.17</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.17" aria-label="Release notes for v0.6.17">↗</a><time datetime="2025-05-22">2025-05-22</time></td>
           <td>2025-05-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.16">v0.6.16</a><time datetime="2025-05-15">2025-05-15</time></td>
+          <td><a href="/versions/katalis/v0.6.16.html">v0.6.16</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.16" aria-label="Release notes for v0.6.16">↗</a><time datetime="2025-05-15">2025-05-15</time></td>
           <td>2025-05-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.15">v0.6.15</a><time datetime="2025-05-11">2025-05-11</time></td>
+          <td><a href="/versions/katalis/v0.6.15.html">v0.6.15</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.15" aria-label="Release notes for v0.6.15">↗</a><time datetime="2025-05-11">2025-05-11</time></td>
           <td>2025-05-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.14">v0.6.14</a><time datetime="2025-05-11">2025-05-11</time></td>
+          <td><a href="/versions/katalis/v0.6.14.html">v0.6.14</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.14" aria-label="Release notes for v0.6.14">↗</a><time datetime="2025-05-11">2025-05-11</time></td>
           <td>2025-05-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.13">v0.6.13</a><time datetime="2025-05-10">2025-05-10</time></td>
+          <td><a href="/versions/katalis/v0.6.13.html">v0.6.13</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.13" aria-label="Release notes for v0.6.13">↗</a><time datetime="2025-05-10">2025-05-10</time></td>
           <td>2025-05-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.12">v0.6.12</a><time datetime="2025-05-10">2025-05-10</time></td>
+          <td><a href="/versions/katalis/v0.6.12.html">v0.6.12</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.12" aria-label="Release notes for v0.6.12">↗</a><time datetime="2025-05-10">2025-05-10</time></td>
           <td>2025-05-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.11">v0.6.11</a><time datetime="2025-05-10">2025-05-10</time></td>
+          <td><a href="/versions/katalis/v0.6.11.html">v0.6.11</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.11" aria-label="Release notes for v0.6.11">↗</a><time datetime="2025-05-10">2025-05-10</time></td>
           <td>2025-05-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.10">v0.6.10</a><time datetime="2025-05-09">2025-05-09</time></td>
+          <td><a href="/versions/katalis/v0.6.10.html">v0.6.10</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.10" aria-label="Release notes for v0.6.10">↗</a><time datetime="2025-05-09">2025-05-09</time></td>
           <td>2025-05-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.9">v0.6.9</a><time datetime="2025-05-07">2025-05-07</time></td>
+          <td><a href="/versions/katalis/v0.6.9.html">v0.6.9</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.9" aria-label="Release notes for v0.6.9">↗</a><time datetime="2025-05-07">2025-05-07</time></td>
           <td>2025-05-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.8">v0.6.8</a><time datetime="2025-05-06">2025-05-06</time></td>
+          <td><a href="/versions/katalis/v0.6.8.html">v0.6.8</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.8" aria-label="Release notes for v0.6.8">↗</a><time datetime="2025-05-06">2025-05-06</time></td>
           <td>2025-05-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.7">v0.6.7</a><time datetime="2025-05-06">2025-05-06</time></td>
+          <td><a href="/versions/katalis/v0.6.7.html">v0.6.7</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.7" aria-label="Release notes for v0.6.7">↗</a><time datetime="2025-05-06">2025-05-06</time></td>
           <td>2025-05-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.6">v0.6.6</a><time datetime="2025-05-04">2025-05-04</time></td>
+          <td><a href="/versions/katalis/v0.6.6.html">v0.6.6</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.6" aria-label="Release notes for v0.6.6">↗</a><time datetime="2025-05-04">2025-05-04</time></td>
           <td>2025-05-04</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.5">v0.6.5</a><time datetime="2025-04-29">2025-04-29</time></td>
+          <td><a href="/versions/katalis/v0.6.5.html">v0.6.5</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.5" aria-label="Release notes for v0.6.5">↗</a><time datetime="2025-04-29">2025-04-29</time></td>
           <td>2025-04-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.4">v0.6.4</a><time datetime="2025-04-28">2025-04-28</time></td>
+          <td><a href="/versions/katalis/v0.6.4.html">v0.6.4</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.4" aria-label="Release notes for v0.6.4">↗</a><time datetime="2025-04-28">2025-04-28</time></td>
           <td>2025-04-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.3">v0.6.3</a><time datetime="2025-04-23">2025-04-23</time></td>
+          <td><a href="/versions/katalis/v0.6.3.html">v0.6.3</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.3" aria-label="Release notes for v0.6.3">↗</a><time datetime="2025-04-23">2025-04-23</time></td>
           <td>2025-04-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.2">v0.6.2</a><time datetime="2025-04-22">2025-04-22</time></td>
+          <td><a href="/versions/katalis/v0.6.2.html">v0.6.2</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.2" aria-label="Release notes for v0.6.2">↗</a><time datetime="2025-04-22">2025-04-22</time></td>
           <td>2025-04-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.1">v0.6.1</a><time datetime="2025-04-22">2025-04-22</time></td>
+          <td><a href="/versions/katalis/v0.6.1.html">v0.6.1</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.1" aria-label="Release notes for v0.6.1">↗</a><time datetime="2025-04-22">2025-04-22</time></td>
           <td>2025-04-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.6.0">v0.6.0</a><time datetime="2025-04-22">2025-04-22</time></td>
+          <td><a href="/versions/katalis/v0.6.0.html">v0.6.0</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.6.0" aria-label="Release notes for v0.6.0">↗</a><time datetime="2025-04-22">2025-04-22</time></td>
           <td>2025-04-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.5.91">v0.5.91</a><time datetime="2025-04-22">2025-04-22</time></td>
+          <td><a href="/versions/katalis/v0.5.91.html">v0.5.91</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.5.91" aria-label="Release notes for v0.5.91">↗</a><time datetime="2025-04-22">2025-04-22</time></td>
           <td>2025-04-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.5.12">v0.5.12</a><time datetime="2025-04-20">2025-04-20</time></td>
+          <td><a href="/versions/katalis/v0.5.12.html">v0.5.12</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.5.12" aria-label="Release notes for v0.5.12">↗</a><time datetime="2025-04-20">2025-04-20</time></td>
           <td>2025-04-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.5.11">v0.5.11</a><time datetime="2025-04-19">2025-04-19</time></td>
+          <td><a href="/versions/katalis/v0.5.11.html">v0.5.11</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.5.11" aria-label="Release notes for v0.5.11">↗</a><time datetime="2025-04-19">2025-04-19</time></td>
           <td>2025-04-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.5.10">v0.5.10</a><time datetime="2025-04-18">2025-04-18</time></td>
+          <td><a href="/versions/katalis/v0.5.10.html">v0.5.10</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.5.10" aria-label="Release notes for v0.5.10">↗</a><time datetime="2025-04-18">2025-04-18</time></td>
           <td>2025-04-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.5.9">v0.5.9</a><time datetime="2025-04-14">2025-04-14</time></td>
+          <td><a href="/versions/katalis/v0.5.9.html">v0.5.9</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.5.9" aria-label="Release notes for v0.5.9">↗</a><time datetime="2025-04-14">2025-04-14</time></td>
           <td>2025-04-14</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.5.8">v0.5.8</a><time datetime="2025-04-13">2025-04-13</time></td>
+          <td><a href="/versions/katalis/v0.5.8.html">v0.5.8</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.5.8" aria-label="Release notes for v0.5.8">↗</a><time datetime="2025-04-13">2025-04-13</time></td>
           <td>2025-04-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.5.7">v0.5.7</a><time datetime="2025-03-27">2025-03-27</time></td>
+          <td><a href="/versions/katalis/v0.5.7.html">v0.5.7</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.5.7" aria-label="Release notes for v0.5.7">↗</a><time datetime="2025-03-27">2025-03-27</time></td>
           <td>2025-03-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.5.6">v0.5.6</a><time datetime="2025-03-22">2025-03-22</time></td>
+          <td><a href="/versions/katalis/v0.5.6.html">v0.5.6</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.5.6" aria-label="Release notes for v0.5.6">↗</a><time datetime="2025-03-22">2025-03-22</time></td>
           <td>2025-03-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.5.5">v0.5.5</a><time datetime="2025-03-22">2025-03-22</time></td>
+          <td><a href="/versions/katalis/v0.5.5.html">v0.5.5</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.5.5" aria-label="Release notes for v0.5.5">↗</a><time datetime="2025-03-22">2025-03-22</time></td>
           <td>2025-03-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.5.4">v0.5.4</a><time datetime="2025-03-22">2025-03-22</time></td>
+          <td><a href="/versions/katalis/v0.5.4.html">v0.5.4</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.5.4" aria-label="Release notes for v0.5.4">↗</a><time datetime="2025-03-22">2025-03-22</time></td>
           <td>2025-03-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.5.3">v0.5.3</a><time datetime="2025-03-22">2025-03-22</time></td>
+          <td><a href="/versions/katalis/v0.5.3.html">v0.5.3</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.5.3" aria-label="Release notes for v0.5.3">↗</a><time datetime="2025-03-22">2025-03-22</time></td>
           <td>2025-03-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.5.2">v0.5.2</a><time datetime="2025-03-21">2025-03-21</time></td>
+          <td><a href="/versions/katalis/v0.5.2.html">v0.5.2</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.5.2" aria-label="Release notes for v0.5.2">↗</a><time datetime="2025-03-21">2025-03-21</time></td>
           <td>2025-03-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.5.1">v0.5.1</a><time datetime="2025-02-09">2025-02-09</time></td>
+          <td><a href="/versions/katalis/v0.5.1.html">v0.5.1</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.5.1" aria-label="Release notes for v0.5.1">↗</a><time datetime="2025-02-09">2025-02-09</time></td>
           <td>2025-02-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.5.0">v0.5.0</a><time datetime="2025-02-08">2025-02-08</time></td>
+          <td><a href="/versions/katalis/v0.5.0.html">v0.5.0</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.5.0" aria-label="Release notes for v0.5.0">↗</a><time datetime="2025-02-08">2025-02-08</time></td>
           <td>2025-02-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.4.2">v0.4.2</a><time datetime="2025-01-18">2025-01-18</time></td>
+          <td><a href="/versions/katalis/v0.4.2.html">v0.4.2</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.4.2" aria-label="Release notes for v0.4.2">↗</a><time datetime="2025-01-18">2025-01-18</time></td>
           <td>2025-01-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.4.1">v0.4.1</a><time datetime="2025-01-11">2025-01-11</time></td>
+          <td><a href="/versions/katalis/v0.4.1.html">v0.4.1</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.4.1" aria-label="Release notes for v0.4.1">↗</a><time datetime="2025-01-11">2025-01-11</time></td>
           <td>2025-01-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.4.0">v0.4.0</a><time datetime="2025-01-01">2025-01-01</time></td>
+          <td><a href="/versions/katalis/v0.4.0.html">v0.4.0</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.4.0" aria-label="Release notes for v0.4.0">↗</a><time datetime="2025-01-01">2025-01-01</time></td>
           <td>2025-01-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.3.0">v0.3.0</a><time datetime="2024-11-19">2024-11-19</time></td>
+          <td><a href="/versions/katalis/v0.3.0.html">v0.3.0</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.3.0" aria-label="Release notes for v0.3.0">↗</a><time datetime="2024-11-19">2024-11-19</time></td>
           <td>2024-11-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.2.4">v0.2.4</a><time datetime="2024-11-18">2024-11-18</time></td>
+          <td><a href="/versions/katalis/v0.2.4.html">v0.2.4</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.2.4" aria-label="Release notes for v0.2.4">↗</a><time datetime="2024-11-18">2024-11-18</time></td>
           <td>2024-11-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.2.3">v0.2.3</a><time datetime="2024-11-18">2024-11-18</time></td>
+          <td><a href="/versions/katalis/v0.2.3.html">v0.2.3</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.2.3" aria-label="Release notes for v0.2.3">↗</a><time datetime="2024-11-18">2024-11-18</time></td>
           <td>2024-11-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.2.2">v0.2.2</a><time datetime="2024-11-17">2024-11-17</time></td>
+          <td><a href="/versions/katalis/v0.2.2.html">v0.2.2</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.2.2" aria-label="Release notes for v0.2.2">↗</a><time datetime="2024-11-17">2024-11-17</time></td>
           <td>2024-11-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.2.1">v0.2.1</a><time datetime="2024-11-15">2024-11-15</time></td>
+          <td><a href="/versions/katalis/v0.2.1.html">v0.2.1</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.2.1" aria-label="Release notes for v0.2.1">↗</a><time datetime="2024-11-15">2024-11-15</time></td>
           <td>2024-11-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.2.0">v0.2.0</a><time datetime="2024-11-12">2024-11-12</time></td>
+          <td><a href="/versions/katalis/v0.2.0.html">v0.2.0</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.2.0" aria-label="Release notes for v0.2.0">↗</a><time datetime="2024-11-12">2024-11-12</time></td>
           <td>2024-11-12</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/katalis/releases/tag/v0.1.0">v0.1.0</a><time datetime="2024-11-12">2024-11-12</time></td>
+          <td><a href="/versions/katalis/v0.1.0.html">v0.1.0</a> <a href="https://github.com/zendbit/katalis/releases/tag/v0.1.0" aria-label="Release notes for v0.1.0">↗</a><time datetime="2024-11-12">2024-11-12</time></td>
           <td>2024-11-12</td>
           <td>—</td>
           
@@ -576,6 +617,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>7</dd><dt>Transitive dependencies</dt><dd>6</dd><dt>Unique dependencies</dt><dd>13</dd><dt>Maximum depth</dt><dd>4</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=katalis#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to katalis</h3><ul><li><a href="/pkg/jester.html">jester</a> <small>#web</small></li><li><a href="/pkg/zfcore.html">zfcore</a> <small>#web</small></li><li><a href="/pkg/scorper.html">scorper</a> <small>#web</small></li></ul><a href="/compare.html?packages=katalis,jester,zfcore,scorper">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/jazzy.html">jazzy</a> <small>#web</small></li><li><a href="/pkg/supranim.html">supranim</a> <small>#web</small></li><li><a href="/pkg/prologue.html">prologue</a> <small>#web</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/caprese.html">caprese</a> <small>uses checksums</small></li><li><a href="/pkg/mike.html">mike</a> <small>uses zippy</small></li><li><a href="/pkg/nexus.html">nexus</a> <small>#web</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/zfcore.html">zfcore</a></li><li><a href="/pkg/zfblast.html">zfblast</a></li><li><a href="/pkg/zfplugs.html">zfplugs</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-gold-sponsor">Gold Sponsor</h1>
@@ -2060,7 +2106,16 @@ waitFor putLog(<span class="hljs-string">"your message log"</span>)
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

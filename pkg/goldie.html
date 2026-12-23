@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,28 +59,35 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:goldie"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:goldie"
            data-pagefind-sort="catalog:887" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">goldie</h1>
-      <span class="version">3.0.1</span>
+      <h1 itemprop="name">goldie</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/Merkoba/Goldie">
+      <span class="version">dev 3.0.1</span>
       
       
     </div>
-    <p>Fast, multi-threaded recursive text and regex file searcher</p>
+    <p itemprop="description">Fast, multi-threaded recursive text and regex file searcher</p>
+    <div class="package-actions">
+      <button type="button" data-follow="goldie" hidden>☆ Follow</button>
+      <button type="button" data-compare="goldie">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=search">search</a>
+        <a class="tag" href="/categories/search.html">search</a>
       
-        <a class="tag" href="/?tag=grep">grep</a>
+        <a class="tag" href="/categories/grep.html">grep</a>
       
-        <a class="tag" href="/?tag=cli">cli</a>
+        <a class="tag" href="/categories/cli.html">cli</a>
       
-        <a class="tag" href="/?tag=regex">regex</a>
+        <a class="tag" href="/categories/regex.html">regex</a>
       
-        <a class="tag" href="/?tag=files">files</a>
+        <a class="tag" href="/categories/files.html">files</a>
       
     </div>
   </section>
@@ -108,30 +124,35 @@
         
         <span role="status" id="copy-result"></span>
         <div class="project-links">
-          <a href="https://github.com/madprops/goldie">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          <a href="https://github.com/Merkoba/Goldie">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
           
-          
+          <a href="https://github.com/madprops/goldie">Website <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
         </div>
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Auric Vente</dd>
-          <dt>Owner</dt> <dd>madprops</dd>
+          <dt>Owner</dt> <dd><a href="/author/merkoba.html">Merkoba</a></dd>
           <dt>License</dt> <dd>GPL-3.0-only</dd>
           <dt>Last commit</dt> <dd>2026-12-07</dd>
           <dt>Stars</dt> <dd>3</dd>
           
           <dt>Forks</dt> <dd>0</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/Merkoba/Goldie/releases/tag/0.8.0">0.8.0</a></dd>
-          <dt>Manifest</dt> <dd><a href="https://github.com/madprops/goldie/blob/HEAD/goldie.nimble">goldie.nimble</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.0.0</dd>
+          <dt>Development</dt> <dd>3.0.1</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/Merkoba/Goldie/releases/tag/0.8.0">0.8.0</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>161</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/Merkoba/Goldie/blob/HEAD/goldie.nimble">goldie.nimble</a></dd>
           
         </dl>
       </details>
       
         <details class="related">
           <summary>Requirements (2)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
             
@@ -141,26 +162,46 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/goldie.xml">RSS</a> · <a href="/feed/pkg/goldie.atom.xml">Atom</a> · <a href="/api/v1/packages/goldie.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/goldie/version.svg" alt="Nim Directory · 0.8.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/goldie/version.svg)](https://nimble.eu.org/pkg/goldie.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/goldie/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/goldie/used.svg)](https://nimble.eu.org/pkg/goldie.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/goldie/nim.svg" alt="Nim · &gt;= 2.0.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/goldie/nim.svg)](https://nimble.eu.org/pkg/goldie.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/goldie/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/goldie/docs.svg)](https://nimble.eu.org/pkg/goldie.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/goldie/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/goldie/coverage.svg)](https://nimble.eu.org/pkg/goldie.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/goldie/dependencies.svg" alt="dependencies · 1">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/goldie/dependencies.svg)](https://nimble.eu.org/pkg/goldie.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/goldie/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/goldie/builds.svg)](https://nimble.eu.org/pkg/goldie.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>10</span></a>
         
-        <a href="https://github.com/madprops/goldie/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+        <a href="https://github.com/Merkoba/Goldie/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
       </nav>
       <section id="activity" class="repo-panel" aria-label="Repository activity">
   <dl class="repo-metrics">
-    <div><dt>Stars</dt><dd><a href="https://github.com/madprops/goldie/stargazers">3</a></dd></div>
-    <div><dt>Forks</dt><dd><a href="https://github.com/madprops/goldie/forks">0</a></dd></div>
-    <div><dt>Open issues</dt><dd><a href="https://github.com/madprops/goldie/issues">0</a></dd></div>
-    <div><dt>Open PRs</dt><dd><a href="https://github.com/madprops/goldie/pulls">0</a></dd></div>
+    <div><dt>Stars</dt><dd><a href="https://github.com/Merkoba/Goldie/stargazers">3</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/Merkoba/Goldie/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/Merkoba/Goldie/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/Merkoba/Goldie/pulls">0</a></dd></div>
   </dl>
   <p>Repository created 2022-07-01. <a href="/about.html#statistics">How stats are collected</a></p>
   
   
+  <div class="ix"><p>Registered in Nimble on 2026-12-08.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>813</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   <p>No historical observations available yet.</p>
 </section>
 
@@ -173,70 +214,70 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/Goldie/releases/tag/0.8.0">0.8.0</a><time datetime="2024-10-01">2024-10-01</time></td>
+          <td><a href="/versions/goldie/0.8.0.html">0.8.0</a> <a href="https://github.com/Merkoba/Goldie/releases/tag/0.8.0" aria-label="Release notes for 0.8.0">↗</a><time datetime="2024-10-01">2024-10-01</time></td>
           <td>2024-10-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/Goldie/releases/tag/0.7.0">0.7.0</a><time datetime="2024-08-29">2024-08-29</time></td>
+          <td><a href="/versions/goldie/0.7.0.html">0.7.0</a> <a href="https://github.com/Merkoba/Goldie/releases/tag/0.7.0" aria-label="Release notes for 0.7.0">↗</a><time datetime="2024-08-29">2024-08-29</time></td>
           <td>2024-08-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/Goldie/releases/tag/0.6.9">0.6.9</a><time datetime="2024-08-24">2024-08-24</time></td>
+          <td><a href="/versions/goldie/0.6.9.html">0.6.9</a> <a href="https://github.com/Merkoba/Goldie/releases/tag/0.6.9" aria-label="Release notes for 0.6.9">↗</a><time datetime="2024-08-24">2024-08-24</time></td>
           <td>2024-08-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/Goldie/releases/tag/0.6.6">0.6.6</a><time datetime="2024-08-24">2024-08-24</time></td>
+          <td><a href="/versions/goldie/0.6.6.html">0.6.6</a> <a href="https://github.com/Merkoba/Goldie/releases/tag/0.6.6" aria-label="Release notes for 0.6.6">↗</a><time datetime="2024-08-24">2024-08-24</time></td>
           <td>2024-08-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/Goldie/releases/tag/0.5.0">0.5.0</a><time datetime="2024-08-23">2024-08-23</time></td>
+          <td><a href="/versions/goldie/0.5.0.html">0.5.0</a> <a href="https://github.com/Merkoba/Goldie/releases/tag/0.5.0" aria-label="Release notes for 0.5.0">↗</a><time datetime="2024-08-23">2024-08-23</time></td>
           <td>2024-08-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/Goldie/releases/tag/golden_001_t4">golden_001_t4</a><time datetime="2023-04-25">2023-04-25</time></td>
+          <td><a href="/versions/goldie/golden_001_t4.html">golden_001_t4</a> <a href="https://github.com/Merkoba/Goldie/releases/tag/golden_001_t4" aria-label="Release notes for golden_001_t4">↗</a><time datetime="2023-04-25">2023-04-25</time></td>
           <td>2023-04-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/Goldie/releases/tag/golden_001_t3">golden_001_t3</a><time datetime="2023-04-25">2023-04-25</time></td>
+          <td><a href="/versions/goldie/golden_001_t3.html">golden_001_t3</a> <a href="https://github.com/Merkoba/Goldie/releases/tag/golden_001_t3" aria-label="Release notes for golden_001_t3">↗</a><time datetime="2023-04-25">2023-04-25</time></td>
           <td>2023-04-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/Goldie/releases/tag/golden_001_t2">golden_001_t2</a><time datetime="2023-04-25">2023-04-25</time></td>
+          <td><a href="/versions/goldie/golden_001_t2.html">golden_001_t2</a> <a href="https://github.com/Merkoba/Goldie/releases/tag/golden_001_t2" aria-label="Release notes for golden_001_t2">↗</a><time datetime="2023-04-25">2023-04-25</time></td>
           <td>2023-04-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/Goldie/releases/tag/golden_001_t">golden_001_t</a><time datetime="2023-04-25">2023-04-25</time></td>
+          <td><a href="/versions/goldie/golden_001_t.html">golden_001_t</a> <a href="https://github.com/Merkoba/Goldie/releases/tag/golden_001_t" aria-label="Release notes for golden_001_t">↗</a><time datetime="2023-04-25">2023-04-25</time></td>
           <td>2023-04-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/Goldie/releases/tag/golden_001">golden_001</a><time datetime="2023-04-13">2023-04-13</time></td>
+          <td><a href="/versions/goldie/golden_001.html">golden_001</a> <a href="https://github.com/Merkoba/Goldie/releases/tag/golden_001" aria-label="Release notes for golden_001">↗</a><time datetime="2023-04-13">2023-04-13</time></td>
           <td>2023-04-13</td>
           <td>—</td>
           
@@ -244,14 +285,19 @@
       
       </tbody>
     </table>
-    <p>— No asset count available. <a href="https://github.com/madprops/goldie/releases">All releases on GitHub ↗</a></p>
+    <p>— No asset count available. <a href="https://github.com/Merkoba/Goldie/releases">All releases on GitHub ↗</a></p>
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>1</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>1</dd><dt>Maximum depth</dt><dd>1</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=goldie#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to goldie</h3><ul><li><a href="/pkg/regex.html">regex</a> <small>#regex</small></li><li><a href="/pkg/shirabe.html">shirabe</a> <small>#search</small></li><li><a href="/pkg/tinyre.html">tinyre</a> <small>#regex</small></li></ul><a href="/compare.html?packages=goldie,regex,shirabe,tinyre">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/flysystem.html">flysystem</a> <small>#files</small></li><li><a href="/pkg/nregex.html">nregex</a> <small>#regex</small></li><li><a href="/pkg/openparser.html">openparser</a> <small>#regex</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/lc.html">lc</a> <small>#cli</small></li><li><a href="/pkg/nife.html">nife</a> <small>#files</small></li><li><a href="/pkg/dmon.html">dmon</a> <small>#files</small></li></ul></section><section><h3>Other projects by this owner</h3><ul><li><a href="/pkg/lq.html">lq</a></li><li><a href="/pkg/nap.html">nap</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-goldie">Goldie</h1>
-<p><img src="https://raw.githubusercontent.com/madprops/goldie/HEAD/goldie.jpg" alt="Goldie" loading="lazy" /></p>
+<p><img src="https://raw.githubusercontent.com/Merkoba/Goldie/HEAD/goldie.jpg" alt="Goldie" loading="lazy" /></p>
 <p><strong>A fast, multi-threaded recursive text and regex file searcher written in Nim.</strong></p>
 <p>Goldie recursively searches directories (or individual files) for literal strings and PCRE regular expressions, automatically skips binary files and noisy build or dependency directories, and outputs clean, colorized terminal results with match highlighting and optional context lines.</p>
 <p><img src="https://i.imgur.com/p0Guav9.jpeg" alt="Goldie terminal output" loading="lazy" /></p>
@@ -536,7 +582,7 @@ nim compile <span class="hljs-attr">-d</span>:release <span class="hljs-attr">--
 <p>Contributions are welcome.</p>
 <hr />
 <h2 id="readme-license">License</h2>
-<p>Goldie is free and open-source software licensed under the <strong>GNU General Public License v3.0</strong> (<a href="https://github.com/madprops/goldie/blob/HEAD/LICENSE">LICENSE</a>).</p>
+<p>Goldie is free and open-source software licensed under the <strong>GNU General Public License v3.0</strong> (<a href="https://github.com/Merkoba/Goldie/blob/HEAD/LICENSE">LICENSE</a>).</p>
 
         
       </article>
@@ -546,7 +592,16 @@ nim compile <span class="hljs-attr">-d</span>:release <span class="hljs-attr">--
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

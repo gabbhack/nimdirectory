@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,42 +59,49 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nimux"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:nimux"
            data-pagefind-sort="catalog:1869" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">nimux</h1>
-      <span class="version">1.0.9</span>
+      <h1 itemprop="name">nimux</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/blue0x1/Nimux">
+      <span class="version">dev 1.0.9</span>
       
       
     </div>
-    <p>Pure-Nim network enumeration and remote execution toolkit for authorized security assessments.</p>
+    <p itemprop="description">Pure-Nim network enumeration and remote execution toolkit for authorized security assessments.</p>
+    <div class="package-actions">
+      <button type="button" data-follow="nimux" hidden>☆ Follow</button>
+      <button type="button" data-compare="nimux">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=network">network</a>
+        <a class="tag" href="/categories/network.html">network</a>
       
-        <a class="tag" href="/?tag=enumeration">enumeration</a>
+        <a class="tag" href="/categories/enumeration.html">enumeration</a>
       
-        <a class="tag" href="/?tag=remote-execution">remote-execution</a>
+        <a class="tag" href="/categories/remote-execution.html">remote-execution</a>
       
-        <a class="tag" href="/?tag=active-directory">active-directory</a>
+        <a class="tag" href="/categories/active-directory.html">active-directory</a>
       
-        <a class="tag" href="/?tag=kerberos">kerberos</a>
+        <a class="tag" href="/categories/kerberos.html">kerberos</a>
       
-        <a class="tag" href="/?tag=smb">smb</a>
+        <a class="tag" href="/categories/smb.html">smb</a>
       
-        <a class="tag" href="/?tag=winrm">winrm</a>
+        <a class="tag" href="/categories/winrm.html">winrm</a>
       
-        <a class="tag" href="/?tag=mssql">mssql</a>
+        <a class="tag" href="/categories/mssql.html">mssql</a>
       
-        <a class="tag" href="/?tag=security">security</a>
+        <a class="tag" href="/categories/security.html">security</a>
       
-        <a class="tag" href="/?tag=pentesting">pentesting</a>
+        <a class="tag" href="/categories/pentesting.html">pentesting</a>
       
-        <a class="tag" href="/?tag=red-team">red-team</a>
+        <a class="tag" href="/categories/red-team.html">red-team</a>
       
-        <a class="tag" href="/?tag=cli">cli</a>
+        <a class="tag" href="/categories/cli.html">cli</a>
       
     </div>
   </section>
@@ -122,30 +138,35 @@
         
         <span role="status" id="copy-result"></span>
         <div class="project-links">
-          <a href="https://github.com/blue0x1/nimux">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          <a href="https://github.com/blue0x1/Nimux">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
           <a href="https://docs.nimux.wiki/">Documentation <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
           <a href="https://nimux.wiki/">Website <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
         </div>
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Chokri Hammedi (blue0x1)</dd>
-          <dt>Owner</dt> <dd>blue0x1</dd>
+          <dt>Owner</dt> <dd><a href="/author/blue0x1.html">blue0x1</a></dd>
           <dt>License</dt> <dd>AGPL-3.0-only</dd>
           <dt>Last commit</dt> <dd>2026-11-30</dd>
           <dt>Stars</dt> <dd>12</dd>
           <dt>Asset downloads</dt> <dd><a href="#releases">108</a></dd>
           <dt>Forks</dt> <dd>0</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/blue0x1/Nimux/releases/tag/v1.0.9">v1.0.9</a></dd>
-          <dt>Manifest</dt> <dd><a href="https://github.com/blue0x1/nimux/blob/HEAD/nimux.nimble">nimux.nimble</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.6.10</dd>
+          <dt>Development</dt> <dd>1.0.9</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/blue0x1/Nimux/releases/tag/v1.0.9">v1.0.9</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v1.0.9</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/blue0x1/Nimux/blob/HEAD/nimux.nimble">nimux.nimble</a></dd>
           
         </dl>
       </details>
       
         <details class="related">
           <summary>Requirements (2)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.6.10</a></li>
             
@@ -155,28 +176,48 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/nimux.xml">RSS</a> · <a href="/feed/pkg/nimux.atom.xml">Atom</a> · <a href="/api/v1/packages/nimux.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/nimux/version.svg" alt="Nim Directory · v1.0.9">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/nimux/version.svg)](https://nimble.eu.org/pkg/nimux.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimux/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/nimux/used.svg)](https://nimble.eu.org/pkg/nimux.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimux/nim.svg" alt="Nim · &gt;= 1.6.10">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/nimux/nim.svg)](https://nimble.eu.org/pkg/nimux.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimux/docs.svg" alt="docs · external">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/nimux/docs.svg)](https://nimble.eu.org/pkg/nimux.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimux/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/nimux/coverage.svg)](https://nimble.eu.org/pkg/nimux.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimux/dependencies.svg" alt="dependencies · 1">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/nimux/dependencies.svg)](https://nimble.eu.org/pkg/nimux.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimux/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/nimux/builds.svg)](https://nimble.eu.org/pkg/nimux.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>10</span></a>
         
-        <a href="https://github.com/blue0x1/nimux/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+        <a href="https://github.com/blue0x1/Nimux/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
       </nav>
       <section id="activity" class="repo-panel" aria-label="Repository activity">
   <dl class="repo-metrics">
-    <div><dt>Stars</dt><dd><a href="https://github.com/blue0x1/nimux/stargazers">12</a></dd></div>
-    <div><dt>Forks</dt><dd><a href="https://github.com/blue0x1/nimux/forks">0</a></dd></div>
-    <div><dt>Open issues</dt><dd><a href="https://github.com/blue0x1/nimux/issues">0</a></dd></div>
-    <div><dt>Open PRs</dt><dd><a href="https://github.com/blue0x1/nimux/pulls">0</a></dd></div>
+    <div><dt>Stars</dt><dd><a href="https://github.com/blue0x1/Nimux/stargazers">12</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/blue0x1/Nimux/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/blue0x1/Nimux/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/blue0x1/Nimux/pulls">0</a></dd></div>
   </dl>
   <p>Repository created 2026-07-15. <a href="/about.html#statistics">How stats are collected</a></p>
   
     <p><a href="#releases">108 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
   
   
+  <div class="ix"><p>Registered in Nimble on 2026-07-15.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>10</dd></div><div><dt>Median days apart</dt><dd>10</dd></div><div><dt>Days since last</dt><dd>23</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · external.</p></section></div>
   <p>No historical observations available yet.</p>
 </section>
 
@@ -210,70 +251,70 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/blue0x1/Nimux/releases/tag/v1.0.9">v1.0.9</a><time datetime="2026-11-30">2026-11-30</time></td>
+          <td><a href="/versions/nimux/v1.0.9.html">v1.0.9</a> <a href="https://github.com/blue0x1/Nimux/releases/tag/v1.0.9" aria-label="Release notes for v1.0.9">↗</a><time datetime="2026-11-30">2026-11-30</time></td>
           <td>2026-11-30</td>
           <td>9</td>
           <td>8.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/blue0x1/Nimux/releases/tag/v1.0.8">v1.0.8</a><time datetime="2026-11-30">2026-11-30</time></td>
+          <td><a href="/versions/nimux/v1.0.8.html">v1.0.8</a> <a href="https://github.com/blue0x1/Nimux/releases/tag/v1.0.8" aria-label="Release notes for v1.0.8">↗</a><time datetime="2026-11-30">2026-11-30</time></td>
           <td>2026-11-30</td>
           <td>5</td>
           <td>4.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/blue0x1/Nimux/releases/tag/v1.0.7">v1.0.7</a><time datetime="2026-10-21">2026-10-21</time></td>
+          <td><a href="/versions/nimux/v1.0.7.html">v1.0.7</a> <a href="https://github.com/blue0x1/Nimux/releases/tag/v1.0.7" aria-label="Release notes for v1.0.7">↗</a><time datetime="2026-10-21">2026-10-21</time></td>
           <td>2026-10-21</td>
           <td>14</td>
           <td>13.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/blue0x1/Nimux/releases/tag/v1.0.6">v1.0.6</a><time datetime="2026-08-21">2026-08-21</time></td>
+          <td><a href="/versions/nimux/v1.0.6.html">v1.0.6</a> <a href="https://github.com/blue0x1/Nimux/releases/tag/v1.0.6" aria-label="Release notes for v1.0.6">↗</a><time datetime="2026-08-21">2026-08-21</time></td>
           <td>2026-08-21</td>
           <td>44</td>
           <td>40.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/blue0x1/Nimux/releases/tag/v1.0.5">v1.0.5</a><time datetime="2026-08-10">2026-08-10</time></td>
+          <td><a href="/versions/nimux/v1.0.5.html">v1.0.5</a> <a href="https://github.com/blue0x1/Nimux/releases/tag/v1.0.5" aria-label="Release notes for v1.0.5">↗</a><time datetime="2026-08-10">2026-08-10</time></td>
           <td>2026-08-10</td>
           <td>9</td>
           <td>8.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/blue0x1/Nimux/releases/tag/v1.0.4">v1.0.4</a><time datetime="2026-08-08">2026-08-08</time></td>
+          <td><a href="/versions/nimux/v1.0.4.html">v1.0.4</a> <a href="https://github.com/blue0x1/Nimux/releases/tag/v1.0.4" aria-label="Release notes for v1.0.4">↗</a><time datetime="2026-08-08">2026-08-08</time></td>
           <td>2026-08-08</td>
           <td>5</td>
           <td>4.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/blue0x1/Nimux/releases/tag/v1.0.3">v1.0.3</a><time datetime="2026-07-29">2026-07-29</time></td>
+          <td><a href="/versions/nimux/v1.0.3.html">v1.0.3</a> <a href="https://github.com/blue0x1/Nimux/releases/tag/v1.0.3" aria-label="Release notes for v1.0.3">↗</a><time datetime="2026-07-29">2026-07-29</time></td>
           <td>2026-07-29</td>
           <td>4</td>
           <td>3.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/blue0x1/Nimux/releases/tag/v1.0.2">v1.0.2</a><time datetime="2026-07-18">2026-07-18</time></td>
+          <td><a href="/versions/nimux/v1.0.2.html">v1.0.2</a> <a href="https://github.com/blue0x1/Nimux/releases/tag/v1.0.2" aria-label="Release notes for v1.0.2">↗</a><time datetime="2026-07-18">2026-07-18</time></td>
           <td>2026-07-18</td>
           <td>9</td>
           <td>8.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/blue0x1/Nimux/releases/tag/v1.0.1">v1.0.1</a><time datetime="2026-07-15">2026-07-15</time></td>
+          <td><a href="/versions/nimux/v1.0.1.html">v1.0.1</a> <a href="https://github.com/blue0x1/Nimux/releases/tag/v1.0.1" aria-label="Release notes for v1.0.1">↗</a><time datetime="2026-07-15">2026-07-15</time></td>
           <td>2026-07-15</td>
           <td>6</td>
           <td>5.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/blue0x1/Nimux/releases/tag/v1.0">v1.0</a><time datetime="2026-07-15">2026-07-15</time></td>
+          <td><a href="/versions/nimux/v1.0.html">v1.0</a> <a href="https://github.com/blue0x1/Nimux/releases/tag/v1.0" aria-label="Release notes for v1.0">↗</a><time datetime="2026-07-15">2026-07-15</time></td>
           <td>2026-07-15</td>
           <td>3</td>
           <td>2.8%</td>
@@ -281,10 +322,15 @@
       
       </tbody>
     </table>
-    <p>— No asset count available. <a href="https://github.com/blue0x1/nimux/releases">All releases on GitHub ↗</a></p>
+    <p>— No asset count available. <a href="https://github.com/blue0x1/Nimux/releases">All releases on GitHub ↗</a></p>
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>1</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>1</dd><dt>Maximum depth</dt><dd>1</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=nimux#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to nimux</h3><ul><li><a href="/pkg/winrm.html">winrm</a> <small>#network</small></li><li><a href="/pkg/nimrm.html">nimrm</a> <small>#kerberos</small></li><li><a href="/pkg/xpath.html">xpath</a> <small>#security</small></li></ul><a href="/compare.html?packages=nimux,winrm,nimrm,xpath">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/proven.html">proven</a> <small>#security</small></li><li><a href="/pkg/nodem.html">nodem</a> <small>#network</small></li><li><a href="/pkg/psutil.html">psutil</a> <small>#network</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/ttop.html">ttop</a> <small>uses zippy</small></li><li><a href="/pkg/cligen.html">cligen</a> <small>#cli</small></li><li><a href="/pkg/ngum.html">ngum</a> <small>#cli</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/winrm.html">winrm</a></li><li><a href="/pkg/nimrm.html">nimrm</a></li><li><a href="/pkg/xpath.html">xpath</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <img width="2736" alt="01-nimux" src="https://github.com/user-attachments/assets/105f203b-8529-4a3c-8bf6-028bd52cc6d5" loading="lazy" /><p align="center"><i>Pure-Nim network enumeration and remote execution toolkit</i></p><p align="center">
@@ -532,7 +578,7 @@ nimux ldap <span class="hljs-attr">--server</span> <span class="hljs-attr">--srv
 <p>Chokri Hammedi</p>
 <p><a href="https://www.buymeacoffee.com/blue0x1"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" loading="lazy" /></a></p>
 <h1 id="readme-license">License</h1>
-<p>nimux is released under the GNU Affero General Public License v3.0. See <a href="https://github.com/blue0x1/nimux/blob/HEAD/LICENSE">LICENSE</a>.</p>
+<p>nimux is released under the GNU Affero General Public License v3.0. See <a href="https://github.com/blue0x1/Nimux/blob/HEAD/LICENSE">LICENSE</a>.</p>
 
         
       </article>
@@ -542,7 +588,16 @@ nimux ldap <span class="hljs-attr">--server</span> <span class="hljs-attr">--srv
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,26 +59,33 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:jsonschema"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:jsonschema"
            data-pagefind-sort="catalog:1130" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">jsonschema</h1>
-      <span class="version">0.2.1</span>
+      <h1 itemprop="name">jsonschema</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/PMunch/jsonschema">
+      <span class="version">dev 0.2.1</span>
       
       
     </div>
-    <p>JSON schema validation and creation.</p>
+    <p itemprop="description">JSON schema validation and creation.</p>
+    <div class="package-actions">
+      <button type="button" data-follow="jsonschema" hidden>☆ Follow</button>
+      <button type="button" data-compare="jsonschema">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=json">json</a>
+        <a class="tag" href="/categories/json.html">json</a>
       
-        <a class="tag" href="/?tag=schema">schema</a>
+        <a class="tag" href="/categories/schema.html">schema</a>
       
-        <a class="tag" href="/?tag=library">library</a>
+        <a class="tag" href="/categories/library.html">library</a>
       
-        <a class="tag" href="/?tag=validation">validation</a>
+        <a class="tag" href="/categories/validation.html">validation</a>
       
     </div>
   </section>
@@ -113,14 +129,19 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Peter Munch-Ellingsen</dd>
-          <dt>Owner</dt> <dd>PMunch</dd>
+          <dt>Owner</dt> <dd><a href="/author/pmunch.html">PMunch</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2019-09-12</dd>
           <dt>Stars</dt> <dd>47</dd>
           
           <dt>Forks</dt> <dd>3</dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 0.18.0</dd>
+          <dt>Development</dt> <dd>0.2.1</dd>
+          
+          
+          
           
           <dt>Manifest</dt> <dd><a href="https://github.com/PMunch/jsonschema/blob/HEAD/jsonschema.nimble">jsonschema.nimble</a></dd>
           
@@ -129,7 +150,7 @@
       
         <details class="related">
           <summary>Requirements (2)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 0.18.0</a></li>
             
@@ -144,12 +165,31 @@
           <ul><li><a href="/pkg/nimlsp.html">nimlsp</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/jsonschema.xml">RSS</a> · <a href="/feed/pkg/jsonschema.atom.xml">Atom</a> · <a href="/api/v1/packages/jsonschema.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/jsonschema/version.svg" alt="Nim Directory · dev 0.2.1">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/jsonschema/version.svg)](https://nimble.eu.org/pkg/jsonschema.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/jsonschema/used.svg" alt="used by · 1">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/jsonschema/used.svg)](https://nimble.eu.org/pkg/jsonschema.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/jsonschema/nim.svg" alt="Nim · &gt;= 0.18.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/jsonschema/nim.svg)](https://nimble.eu.org/pkg/jsonschema.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/jsonschema/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/jsonschema/docs.svg)](https://nimble.eu.org/pkg/jsonschema.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/jsonschema/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/jsonschema/coverage.svg)](https://nimble.eu.org/pkg/jsonschema.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/jsonschema/dependencies.svg" alt="dependencies · 1">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/jsonschema/dependencies.svg)](https://nimble.eu.org/pkg/jsonschema.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/jsonschema/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/jsonschema/builds.svg)](https://nimble.eu.org/pkg/jsonschema.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           
         
         <a href="https://github.com/PMunch/jsonschema/blob/HEAD/README.rst" class="source-link" aria-label="View README source">Source ↗</a>
@@ -193,10 +233,16 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2018-06-13.</p><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>1</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>2</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>1</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>1</dd><dt>Maximum depth</dt><dd>1</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>2</dd></dl>
+    
+    
+    <a href="/compare.html?packages=jsonschema#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to jsonschema</h3><ul><li><a href="/pkg/bouncer.html">bouncer</a> <small>#json</small></li><li><a href="/pkg/json_schema_import.html">json_schema_import</a> <small>#json</small></li><li><a href="/pkg/schematic.html">schematic</a> <small>#schema</small></li></ul><a href="/compare.html?packages=jsonschema,bouncer,json_schema_import,schematic">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/asynctools.html">asynctools</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/jschema.html">jschema</a> <small>#json</small></li><li><a href="/pkg/validation.html">validation</a> <small>#validation</small></li><li><a href="/pkg/jsony.html">jsony</a> <small>#json</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/json2schema.html">json2schema</a> <small>#json</small></li><li><a href="/pkg/openparser.html">openparser</a> <small>#json</small></li><li><a href="/pkg/json_serialization.html">json_serialization</a> <small>#json</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/termstyle.html">termstyle</a></li><li><a href="/pkg/macroutils.html">macroutils</a></li><li><a href="/pkg/protobuf.html">protobuf</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <pre>JSON schema validation
@@ -353,7 +399,16 @@ would generate. Note that you can also get the code generated with
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

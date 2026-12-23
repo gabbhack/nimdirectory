@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,22 +59,29 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:retroui"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:retroui"
            data-pagefind-sort="catalog:2302" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">retroui</h1>
-      <span class="version">0.99.45</span>
+      <h1 itemprop="name">retroui</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/foxoman/retroui">
+      <span class="version">dev 0.99.46</span>
       
       
     </div>
-    <p>Windows 3.1 style UI toolkit for Nim</p>
+    <p itemprop="description">Windows 3.1 style UI toolkit for Nim</p>
+    <div class="package-actions">
+      <button type="button" data-follow="retroui" hidden>☆ Follow</button>
+      <button type="button" data-compare="retroui">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=retroui">retroui</a>
+        <a class="tag" href="/categories/retroui.html">retroui</a>
       
-        <a class="tag" href="/?tag=ui">ui</a>
+        <a class="tag" href="/categories/ui.html">ui</a>
       
     </div>
   </section>
@@ -109,15 +125,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Sultan Al Isaiee (@foxoman) &lt;sultan@foxoman.net&gt;</dd>
-          <dt>Owner</dt> <dd>foxoman</dd>
+          <dt>Owner</dt> <dd><a href="/author/foxoman.html">foxoman</a></dd>
           <dt>License</dt> <dd>MIT</dd>
-          <dt>Last commit</dt> <dd>2026-12-22</dd>
+          <dt>Last commit</dt> <dd>2026-12-23</dd>
           <dt>Stars</dt> <dd>30</dd>
           
           <dt>Forks</dt> <dd>3</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.45">v0.99.45</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.4.4</dd>
+          <dt>Development</dt> <dd>0.99.46</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.46">v0.99.46</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v0.99.46</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/foxoman/retroui/blob/HEAD/retroui.nimble">retroui.nimble</a></dd>
           
         </dl>
@@ -125,7 +146,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.4.4</a></li>
             
@@ -133,13 +154,32 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/retroui.xml">RSS</a> · <a href="/feed/pkg/retroui.atom.xml">Atom</a> · <a href="/api/v1/packages/retroui.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/retroui/version.svg" alt="Nim Directory · v0.99.46">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/retroui/version.svg)](https://nimble.eu.org/pkg/retroui.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/retroui/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/retroui/used.svg)](https://nimble.eu.org/pkg/retroui.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/retroui/nim.svg" alt="Nim · &gt;= 2.4.4">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/retroui/nim.svg)](https://nimble.eu.org/pkg/retroui.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/retroui/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/retroui/docs.svg)](https://nimble.eu.org/pkg/retroui.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/retroui/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/retroui/coverage.svg)](https://nimble.eu.org/pkg/retroui.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/retroui/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/retroui/dependencies.svg)](https://nimble.eu.org/pkg/retroui.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/retroui/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/retroui/builds.svg)](https://nimble.eu.org/pkg/retroui.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=retroui">Examples <span>74</span></a>
         
-          <a href="#activity">Activity</a>
-          <a href="#releases">Releases <span>142</span></a>
+        <a href="#activity">Activity</a>
+        
+          <a href="#releases">Releases <span>143</span></a>
         
         <a href="https://github.com/foxoman/retroui/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
       </nav>
@@ -153,6 +193,7 @@
   <p>Repository created 2026-11-06. <a href="/about.html#statistics">How stats are collected</a></p>
   
   
+  <div class="ix"><p>Registered in Nimble on 2026-11-08.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>143</dd></div><div><dt>Median days apart</dt><dd>0</dd></div><div><dt>Days since last</dt><dd>0</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>74</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   <p>No historical observations available yet.</p>
 </section>
 
@@ -165,994 +206,1001 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.45">v0.99.45</a><time datetime="2026-12-22">2026-12-22</time></td>
+          <td><a href="/versions/retroui/v0.99.46.html">v0.99.46</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.46" aria-label="Release notes for v0.99.46">↗</a><time datetime="2026-12-23">2026-12-23</time></td>
+          <td>2026-12-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="/versions/retroui/v0.99.45.html">v0.99.45</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.45" aria-label="Release notes for v0.99.45">↗</a><time datetime="2026-12-22">2026-12-22</time></td>
           <td>2026-12-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.44">v0.99.44</a><time datetime="2026-12-22">2026-12-22</time></td>
+          <td><a href="/versions/retroui/v0.99.44.html">v0.99.44</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.44" aria-label="Release notes for v0.99.44">↗</a><time datetime="2026-12-22">2026-12-22</time></td>
           <td>2026-12-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.43">v0.99.43</a><time datetime="2026-12-21">2026-12-21</time></td>
+          <td><a href="/versions/retroui/v0.99.43.html">v0.99.43</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.43" aria-label="Release notes for v0.99.43">↗</a><time datetime="2026-12-21">2026-12-21</time></td>
           <td>2026-12-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.42">v0.99.42</a><time datetime="2026-12-21">2026-12-21</time></td>
+          <td><a href="/versions/retroui/v0.99.42.html">v0.99.42</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.42" aria-label="Release notes for v0.99.42">↗</a><time datetime="2026-12-21">2026-12-21</time></td>
           <td>2026-12-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.41">v0.99.41</a><time datetime="2026-12-20">2026-12-20</time></td>
+          <td><a href="/versions/retroui/v0.99.41.html">v0.99.41</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.41" aria-label="Release notes for v0.99.41">↗</a><time datetime="2026-12-20">2026-12-20</time></td>
           <td>2026-12-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.40">v0.99.40</a><time datetime="2026-12-20">2026-12-20</time></td>
+          <td><a href="/versions/retroui/v0.99.40.html">v0.99.40</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.40" aria-label="Release notes for v0.99.40">↗</a><time datetime="2026-12-20">2026-12-20</time></td>
           <td>2026-12-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.39">v0.99.39</a><time datetime="2026-12-19">2026-12-19</time></td>
+          <td><a href="/versions/retroui/v0.99.39.html">v0.99.39</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.39" aria-label="Release notes for v0.99.39">↗</a><time datetime="2026-12-19">2026-12-19</time></td>
           <td>2026-12-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.38">v0.99.38</a><time datetime="2026-12-19">2026-12-19</time></td>
+          <td><a href="/versions/retroui/v0.99.38.html">v0.99.38</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.38" aria-label="Release notes for v0.99.38">↗</a><time datetime="2026-12-19">2026-12-19</time></td>
           <td>2026-12-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.37">v0.99.37</a><time datetime="2026-12-18">2026-12-18</time></td>
+          <td><a href="/versions/retroui/v0.99.37.html">v0.99.37</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.37" aria-label="Release notes for v0.99.37">↗</a><time datetime="2026-12-18">2026-12-18</time></td>
           <td>2026-12-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.36">v0.99.36</a><time datetime="2026-12-18">2026-12-18</time></td>
+          <td><a href="/versions/retroui/v0.99.36.html">v0.99.36</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.36" aria-label="Release notes for v0.99.36">↗</a><time datetime="2026-12-18">2026-12-18</time></td>
           <td>2026-12-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.35">v0.99.35</a><time datetime="2026-12-18">2026-12-18</time></td>
+          <td><a href="/versions/retroui/v0.99.35.html">v0.99.35</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.35" aria-label="Release notes for v0.99.35">↗</a><time datetime="2026-12-18">2026-12-18</time></td>
           <td>2026-12-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.34">v0.99.34</a><time datetime="2026-12-17">2026-12-17</time></td>
+          <td><a href="/versions/retroui/v0.99.34.html">v0.99.34</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.34" aria-label="Release notes for v0.99.34">↗</a><time datetime="2026-12-17">2026-12-17</time></td>
           <td>2026-12-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.33">v0.99.33</a><time datetime="2026-12-17">2026-12-17</time></td>
+          <td><a href="/versions/retroui/v0.99.33.html">v0.99.33</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.33" aria-label="Release notes for v0.99.33">↗</a><time datetime="2026-12-17">2026-12-17</time></td>
           <td>2026-12-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.32">v0.99.32</a><time datetime="2026-12-17">2026-12-17</time></td>
+          <td><a href="/versions/retroui/v0.99.32.html">v0.99.32</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.32" aria-label="Release notes for v0.99.32">↗</a><time datetime="2026-12-17">2026-12-17</time></td>
           <td>2026-12-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.31">v0.99.31</a><time datetime="2026-12-16">2026-12-16</time></td>
+          <td><a href="/versions/retroui/v0.99.31.html">v0.99.31</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.31" aria-label="Release notes for v0.99.31">↗</a><time datetime="2026-12-16">2026-12-16</time></td>
           <td>2026-12-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.30">v0.99.30</a><time datetime="2026-12-16">2026-12-16</time></td>
+          <td><a href="/versions/retroui/v0.99.30.html">v0.99.30</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.30" aria-label="Release notes for v0.99.30">↗</a><time datetime="2026-12-16">2026-12-16</time></td>
           <td>2026-12-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.29">v0.99.29</a><time datetime="2026-12-16">2026-12-16</time></td>
+          <td><a href="/versions/retroui/v0.99.29.html">v0.99.29</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.29" aria-label="Release notes for v0.99.29">↗</a><time datetime="2026-12-16">2026-12-16</time></td>
           <td>2026-12-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.28">v0.99.28</a><time datetime="2026-12-15">2026-12-15</time></td>
+          <td><a href="/versions/retroui/v0.99.28.html">v0.99.28</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.28" aria-label="Release notes for v0.99.28">↗</a><time datetime="2026-12-15">2026-12-15</time></td>
           <td>2026-12-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.27">v0.99.27</a><time datetime="2026-12-15">2026-12-15</time></td>
+          <td><a href="/versions/retroui/v0.99.27.html">v0.99.27</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.27" aria-label="Release notes for v0.99.27">↗</a><time datetime="2026-12-15">2026-12-15</time></td>
           <td>2026-12-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.26">v0.99.26</a><time datetime="2026-12-14">2026-12-14</time></td>
+          <td><a href="/versions/retroui/v0.99.26.html">v0.99.26</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.26" aria-label="Release notes for v0.99.26">↗</a><time datetime="2026-12-14">2026-12-14</time></td>
           <td>2026-12-14</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.25">v0.99.25</a><time datetime="2026-12-13">2026-12-13</time></td>
+          <td><a href="/versions/retroui/v0.99.25.html">v0.99.25</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.25" aria-label="Release notes for v0.99.25">↗</a><time datetime="2026-12-13">2026-12-13</time></td>
           <td>2026-12-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.24">v0.99.24</a><time datetime="2026-12-13">2026-12-13</time></td>
+          <td><a href="/versions/retroui/v0.99.24.html">v0.99.24</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.24" aria-label="Release notes for v0.99.24">↗</a><time datetime="2026-12-13">2026-12-13</time></td>
           <td>2026-12-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.23">v0.99.23</a><time datetime="2026-12-13">2026-12-13</time></td>
+          <td><a href="/versions/retroui/v0.99.23.html">v0.99.23</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.23" aria-label="Release notes for v0.99.23">↗</a><time datetime="2026-12-13">2026-12-13</time></td>
           <td>2026-12-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.22">v0.99.22</a><time datetime="2026-12-12">2026-12-12</time></td>
+          <td><a href="/versions/retroui/v0.99.22.html">v0.99.22</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.22" aria-label="Release notes for v0.99.22">↗</a><time datetime="2026-12-12">2026-12-12</time></td>
           <td>2026-12-12</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.21">v0.99.21</a><time datetime="2026-12-12">2026-12-12</time></td>
+          <td><a href="/versions/retroui/v0.99.21.html">v0.99.21</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.21" aria-label="Release notes for v0.99.21">↗</a><time datetime="2026-12-12">2026-12-12</time></td>
           <td>2026-12-12</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.20">v0.99.20</a><time datetime="2026-12-12">2026-12-12</time></td>
+          <td><a href="/versions/retroui/v0.99.20.html">v0.99.20</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.20" aria-label="Release notes for v0.99.20">↗</a><time datetime="2026-12-12">2026-12-12</time></td>
           <td>2026-12-12</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.19">v0.99.19</a><time datetime="2026-12-11">2026-12-11</time></td>
+          <td><a href="/versions/retroui/v0.99.19.html">v0.99.19</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.19" aria-label="Release notes for v0.99.19">↗</a><time datetime="2026-12-11">2026-12-11</time></td>
           <td>2026-12-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.18">v0.99.18</a><time datetime="2026-12-11">2026-12-11</time></td>
+          <td><a href="/versions/retroui/v0.99.18.html">v0.99.18</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.18" aria-label="Release notes for v0.99.18">↗</a><time datetime="2026-12-11">2026-12-11</time></td>
           <td>2026-12-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.17">v0.99.17</a><time datetime="2026-12-09">2026-12-09</time></td>
+          <td><a href="/versions/retroui/v0.99.17.html">v0.99.17</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.17" aria-label="Release notes for v0.99.17">↗</a><time datetime="2026-12-09">2026-12-09</time></td>
           <td>2026-12-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.16">v0.99.16</a><time datetime="2026-12-09">2026-12-09</time></td>
+          <td><a href="/versions/retroui/v0.99.16.html">v0.99.16</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.16" aria-label="Release notes for v0.99.16">↗</a><time datetime="2026-12-09">2026-12-09</time></td>
           <td>2026-12-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.15">v0.99.15</a><time datetime="2026-12-09">2026-12-09</time></td>
+          <td><a href="/versions/retroui/v0.99.15.html">v0.99.15</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.15" aria-label="Release notes for v0.99.15">↗</a><time datetime="2026-12-09">2026-12-09</time></td>
           <td>2026-12-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.14">v0.99.14</a><time datetime="2026-12-08">2026-12-08</time></td>
+          <td><a href="/versions/retroui/v0.99.14.html">v0.99.14</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.14" aria-label="Release notes for v0.99.14">↗</a><time datetime="2026-12-08">2026-12-08</time></td>
           <td>2026-12-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.13">v0.99.13</a><time datetime="2026-12-08">2026-12-08</time></td>
+          <td><a href="/versions/retroui/v0.99.13.html">v0.99.13</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.13" aria-label="Release notes for v0.99.13">↗</a><time datetime="2026-12-08">2026-12-08</time></td>
           <td>2026-12-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.12">v0.99.12</a><time datetime="2026-12-08">2026-12-08</time></td>
+          <td><a href="/versions/retroui/v0.99.12.html">v0.99.12</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.12" aria-label="Release notes for v0.99.12">↗</a><time datetime="2026-12-08">2026-12-08</time></td>
           <td>2026-12-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.11">v0.99.11</a><time datetime="2026-12-08">2026-12-08</time></td>
+          <td><a href="/versions/retroui/v0.99.11.html">v0.99.11</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.11" aria-label="Release notes for v0.99.11">↗</a><time datetime="2026-12-08">2026-12-08</time></td>
           <td>2026-12-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.10">v0.99.10</a><time datetime="2026-12-08">2026-12-08</time></td>
+          <td><a href="/versions/retroui/v0.99.10.html">v0.99.10</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.10" aria-label="Release notes for v0.99.10">↗</a><time datetime="2026-12-08">2026-12-08</time></td>
           <td>2026-12-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.9">v0.99.9</a><time datetime="2026-12-08">2026-12-08</time></td>
+          <td><a href="/versions/retroui/v0.99.9.html">v0.99.9</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.9" aria-label="Release notes for v0.99.9">↗</a><time datetime="2026-12-08">2026-12-08</time></td>
           <td>2026-12-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.8">v0.99.8</a><time datetime="2026-12-07">2026-12-07</time></td>
+          <td><a href="/versions/retroui/v0.99.8.html">v0.99.8</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.8" aria-label="Release notes for v0.99.8">↗</a><time datetime="2026-12-07">2026-12-07</time></td>
           <td>2026-12-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.7">v0.99.7</a><time datetime="2026-12-07">2026-12-07</time></td>
+          <td><a href="/versions/retroui/v0.99.7.html">v0.99.7</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.7" aria-label="Release notes for v0.99.7">↗</a><time datetime="2026-12-07">2026-12-07</time></td>
           <td>2026-12-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.6">v0.99.6</a><time datetime="2026-12-07">2026-12-07</time></td>
+          <td><a href="/versions/retroui/v0.99.6.html">v0.99.6</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.6" aria-label="Release notes for v0.99.6">↗</a><time datetime="2026-12-07">2026-12-07</time></td>
           <td>2026-12-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.5">v0.99.5</a><time datetime="2026-12-06">2026-12-06</time></td>
+          <td><a href="/versions/retroui/v0.99.5.html">v0.99.5</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.5" aria-label="Release notes for v0.99.5">↗</a><time datetime="2026-12-06">2026-12-06</time></td>
           <td>2026-12-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.4">v0.99.4</a><time datetime="2026-12-06">2026-12-06</time></td>
+          <td><a href="/versions/retroui/v0.99.4.html">v0.99.4</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.4" aria-label="Release notes for v0.99.4">↗</a><time datetime="2026-12-06">2026-12-06</time></td>
           <td>2026-12-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.3">v0.99.3</a><time datetime="2026-12-06">2026-12-06</time></td>
+          <td><a href="/versions/retroui/v0.99.3.html">v0.99.3</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.3" aria-label="Release notes for v0.99.3">↗</a><time datetime="2026-12-06">2026-12-06</time></td>
           <td>2026-12-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.2">v0.99.2</a><time datetime="2026-12-05">2026-12-05</time></td>
+          <td><a href="/versions/retroui/v0.99.2.html">v0.99.2</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.2" aria-label="Release notes for v0.99.2">↗</a><time datetime="2026-12-05">2026-12-05</time></td>
           <td>2026-12-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.1">v0.99.1</a><time datetime="2026-12-05">2026-12-05</time></td>
+          <td><a href="/versions/retroui/v0.99.1.html">v0.99.1</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.1" aria-label="Release notes for v0.99.1">↗</a><time datetime="2026-12-05">2026-12-05</time></td>
           <td>2026-12-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.99.0">v0.99.0</a><time datetime="2026-12-05">2026-12-05</time></td>
+          <td><a href="/versions/retroui/v0.99.0.html">v0.99.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.99.0" aria-label="Release notes for v0.99.0">↗</a><time datetime="2026-12-05">2026-12-05</time></td>
           <td>2026-12-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.98.0">v0.98.0</a><time datetime="2026-12-05">2026-12-05</time></td>
+          <td><a href="/versions/retroui/v0.98.0.html">v0.98.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.98.0" aria-label="Release notes for v0.98.0">↗</a><time datetime="2026-12-05">2026-12-05</time></td>
           <td>2026-12-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.97.0">v0.97.0</a><time datetime="2026-12-04">2026-12-04</time></td>
+          <td><a href="/versions/retroui/v0.97.0.html">v0.97.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.97.0" aria-label="Release notes for v0.97.0">↗</a><time datetime="2026-12-04">2026-12-04</time></td>
           <td>2026-12-04</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.96.1">v0.96.1</a><time datetime="2026-12-03">2026-12-03</time></td>
+          <td><a href="/versions/retroui/v0.96.1.html">v0.96.1</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.96.1" aria-label="Release notes for v0.96.1">↗</a><time datetime="2026-12-03">2026-12-03</time></td>
           <td>2026-12-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.96.0">v0.96.0</a><time datetime="2026-12-03">2026-12-03</time></td>
+          <td><a href="/versions/retroui/v0.96.0.html">v0.96.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.96.0" aria-label="Release notes for v0.96.0">↗</a><time datetime="2026-12-03">2026-12-03</time></td>
           <td>2026-12-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.95.0">v0.95.0</a><time datetime="2026-12-02">2026-12-02</time></td>
+          <td><a href="/versions/retroui/v0.95.0.html">v0.95.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.95.0" aria-label="Release notes for v0.95.0">↗</a><time datetime="2026-12-02">2026-12-02</time></td>
           <td>2026-12-02</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.94.0">v0.94.0</a><time datetime="2026-12-02">2026-12-02</time></td>
+          <td><a href="/versions/retroui/v0.94.0.html">v0.94.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.94.0" aria-label="Release notes for v0.94.0">↗</a><time datetime="2026-12-02">2026-12-02</time></td>
           <td>2026-12-02</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.93.0">v0.93.0</a><time datetime="2026-12-01">2026-12-01</time></td>
+          <td><a href="/versions/retroui/v0.93.0.html">v0.93.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.93.0" aria-label="Release notes for v0.93.0">↗</a><time datetime="2026-12-01">2026-12-01</time></td>
           <td>2026-12-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.92.0">v0.92.0</a><time datetime="2026-12-01">2026-12-01</time></td>
+          <td><a href="/versions/retroui/v0.92.0.html">v0.92.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.92.0" aria-label="Release notes for v0.92.0">↗</a><time datetime="2026-12-01">2026-12-01</time></td>
           <td>2026-12-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.90.0">v0.90.0</a><time datetime="2026-11-30">2026-11-30</time></td>
+          <td><a href="/versions/retroui/v0.90.0.html">v0.90.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.90.0" aria-label="Release notes for v0.90.0">↗</a><time datetime="2026-11-30">2026-11-30</time></td>
           <td>2026-11-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.89.0">v0.89.0</a><time datetime="2026-11-30">2026-11-30</time></td>
+          <td><a href="/versions/retroui/v0.89.0.html">v0.89.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.89.0" aria-label="Release notes for v0.89.0">↗</a><time datetime="2026-11-30">2026-11-30</time></td>
           <td>2026-11-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.88.0">v0.88.0</a><time datetime="2026-11-30">2026-11-30</time></td>
+          <td><a href="/versions/retroui/v0.88.0.html">v0.88.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.88.0" aria-label="Release notes for v0.88.0">↗</a><time datetime="2026-11-30">2026-11-30</time></td>
           <td>2026-11-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.87.0">v0.87.0</a><time datetime="2026-11-29">2026-11-29</time></td>
+          <td><a href="/versions/retroui/v0.87.0.html">v0.87.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.87.0" aria-label="Release notes for v0.87.0">↗</a><time datetime="2026-11-29">2026-11-29</time></td>
           <td>2026-11-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.86.0">v0.86.0</a><time datetime="2026-11-29">2026-11-29</time></td>
+          <td><a href="/versions/retroui/v0.86.0.html">v0.86.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.86.0" aria-label="Release notes for v0.86.0">↗</a><time datetime="2026-11-29">2026-11-29</time></td>
           <td>2026-11-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.85.0">v0.85.0</a><time datetime="2026-11-29">2026-11-29</time></td>
+          <td><a href="/versions/retroui/v0.85.0.html">v0.85.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.85.0" aria-label="Release notes for v0.85.0">↗</a><time datetime="2026-11-29">2026-11-29</time></td>
           <td>2026-11-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.84.0">v0.84.0</a><time datetime="2026-11-28">2026-11-28</time></td>
+          <td><a href="/versions/retroui/v0.84.0.html">v0.84.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.84.0" aria-label="Release notes for v0.84.0">↗</a><time datetime="2026-11-28">2026-11-28</time></td>
           <td>2026-11-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.83.1">v0.83.1</a><time datetime="2026-11-28">2026-11-28</time></td>
+          <td><a href="/versions/retroui/v0.83.1.html">v0.83.1</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.83.1" aria-label="Release notes for v0.83.1">↗</a><time datetime="2026-11-28">2026-11-28</time></td>
           <td>2026-11-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.83.0">v0.83.0</a><time datetime="2026-11-28">2026-11-28</time></td>
+          <td><a href="/versions/retroui/v0.83.0.html">v0.83.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.83.0" aria-label="Release notes for v0.83.0">↗</a><time datetime="2026-11-28">2026-11-28</time></td>
           <td>2026-11-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.82.0">v0.82.0</a><time datetime="2026-11-28">2026-11-28</time></td>
+          <td><a href="/versions/retroui/v0.82.0.html">v0.82.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.82.0" aria-label="Release notes for v0.82.0">↗</a><time datetime="2026-11-28">2026-11-28</time></td>
           <td>2026-11-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.81.0">v0.81.0</a><time datetime="2026-11-27">2026-11-27</time></td>
+          <td><a href="/versions/retroui/v0.80.0.html">v0.80.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.80.0" aria-label="Release notes for v0.80.0">↗</a><time datetime="2026-11-27">2026-11-27</time></td>
           <td>2026-11-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.80.0">v0.80.0</a><time datetime="2026-11-27">2026-11-27</time></td>
+          <td><a href="/versions/retroui/v0.81.0.html">v0.81.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.81.0" aria-label="Release notes for v0.81.0">↗</a><time datetime="2026-11-27">2026-11-27</time></td>
           <td>2026-11-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.79.0">v0.79.0</a><time datetime="2026-11-27">2026-11-27</time></td>
+          <td><a href="/versions/retroui/v0.79.0.html">v0.79.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.79.0" aria-label="Release notes for v0.79.0">↗</a><time datetime="2026-11-27">2026-11-27</time></td>
           <td>2026-11-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.78.0">v0.78.0</a><time datetime="2026-11-26">2026-11-26</time></td>
+          <td><a href="/versions/retroui/v0.78.0.html">v0.78.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.78.0" aria-label="Release notes for v0.78.0">↗</a><time datetime="2026-11-26">2026-11-26</time></td>
           <td>2026-11-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.77.2">v0.77.2</a><time datetime="2026-11-26">2026-11-26</time></td>
+          <td><a href="/versions/retroui/v0.77.2.html">v0.77.2</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.77.2" aria-label="Release notes for v0.77.2">↗</a><time datetime="2026-11-26">2026-11-26</time></td>
           <td>2026-11-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.77.1">v0.77.1</a><time datetime="2026-11-26">2026-11-26</time></td>
+          <td><a href="/versions/retroui/v0.77.1.html">v0.77.1</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.77.1" aria-label="Release notes for v0.77.1">↗</a><time datetime="2026-11-26">2026-11-26</time></td>
           <td>2026-11-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.77.0">v0.77.0</a><time datetime="2026-11-25">2026-11-25</time></td>
+          <td><a href="/versions/retroui/v0.75.0.html">v0.75.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.75.0" aria-label="Release notes for v0.75.0">↗</a><time datetime="2026-11-25">2026-11-25</time></td>
           <td>2026-11-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.76.0">v0.76.0</a><time datetime="2026-11-25">2026-11-25</time></td>
+          <td><a href="/versions/retroui/v0.76.0.html">v0.76.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.76.0" aria-label="Release notes for v0.76.0">↗</a><time datetime="2026-11-25">2026-11-25</time></td>
           <td>2026-11-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.75.0">v0.75.0</a><time datetime="2026-11-25">2026-11-25</time></td>
+          <td><a href="/versions/retroui/v0.77.0.html">v0.77.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.77.0" aria-label="Release notes for v0.77.0">↗</a><time datetime="2026-11-25">2026-11-25</time></td>
           <td>2026-11-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.74.0">v0.74.0</a><time datetime="2026-11-25">2026-11-25</time></td>
+          <td><a href="/versions/retroui/v0.74.0.html">v0.74.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.74.0" aria-label="Release notes for v0.74.0">↗</a><time datetime="2026-11-25">2026-11-25</time></td>
           <td>2026-11-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.73.1">v0.73.1</a><time datetime="2026-11-24">2026-11-24</time></td>
+          <td><a href="/versions/retroui/v0.73.1.html">v0.73.1</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.73.1" aria-label="Release notes for v0.73.1">↗</a><time datetime="2026-11-24">2026-11-24</time></td>
           <td>2026-11-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.73.0">v0.73.0</a><time datetime="2026-11-24">2026-11-24</time></td>
+          <td><a href="/versions/retroui/v0.73.0.html">v0.73.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.73.0" aria-label="Release notes for v0.73.0">↗</a><time datetime="2026-11-24">2026-11-24</time></td>
           <td>2026-11-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.72.0">v0.72.0</a><time datetime="2026-11-24">2026-11-24</time></td>
+          <td><a href="/versions/retroui/v0.72.0.html">v0.72.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.72.0" aria-label="Release notes for v0.72.0">↗</a><time datetime="2026-11-24">2026-11-24</time></td>
           <td>2026-11-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.70.0">v0.70.0</a><time datetime="2026-11-23">2026-11-23</time></td>
+          <td><a href="/versions/retroui/v0.70.0.html">v0.70.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.70.0" aria-label="Release notes for v0.70.0">↗</a><time datetime="2026-11-23">2026-11-23</time></td>
           <td>2026-11-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.69.0">v0.69.0</a><time datetime="2026-11-22">2026-11-22</time></td>
+          <td><a href="/versions/retroui/v0.69.0.html">v0.69.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.69.0" aria-label="Release notes for v0.69.0">↗</a><time datetime="2026-11-22">2026-11-22</time></td>
           <td>2026-11-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.68.0">v0.68.0</a><time datetime="2026-11-22">2026-11-22</time></td>
+          <td><a href="/versions/retroui/v0.68.0.html">v0.68.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.68.0" aria-label="Release notes for v0.68.0">↗</a><time datetime="2026-11-22">2026-11-22</time></td>
           <td>2026-11-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.67.0">v0.67.0</a><time datetime="2026-11-21">2026-11-21</time></td>
+          <td><a href="/versions/retroui/v0.67.0.html">v0.67.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.67.0" aria-label="Release notes for v0.67.0">↗</a><time datetime="2026-11-21">2026-11-21</time></td>
           <td>2026-11-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.66.0">v0.66.0</a><time datetime="2026-11-20">2026-11-20</time></td>
+          <td><a href="/versions/retroui/v0.66.0.html">v0.66.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.66.0" aria-label="Release notes for v0.66.0">↗</a><time datetime="2026-11-20">2026-11-20</time></td>
           <td>2026-11-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.65.0">v0.65.0</a><time datetime="2026-11-20">2026-11-20</time></td>
+          <td><a href="/versions/retroui/v0.65.0.html">v0.65.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.65.0" aria-label="Release notes for v0.65.0">↗</a><time datetime="2026-11-20">2026-11-20</time></td>
           <td>2026-11-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.64.0">v0.64.0</a><time datetime="2026-11-20">2026-11-20</time></td>
+          <td><a href="/versions/retroui/v0.64.0.html">v0.64.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.64.0" aria-label="Release notes for v0.64.0">↗</a><time datetime="2026-11-20">2026-11-20</time></td>
           <td>2026-11-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.63.0">v0.63.0</a><time datetime="2026-11-20">2026-11-20</time></td>
+          <td><a href="/versions/retroui/v0.63.0.html">v0.63.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.63.0" aria-label="Release notes for v0.63.0">↗</a><time datetime="2026-11-20">2026-11-20</time></td>
           <td>2026-11-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.62.0">v0.62.0</a><time datetime="2026-11-19">2026-11-19</time></td>
+          <td><a href="/versions/retroui/v0.62.0.html">v0.62.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.62.0" aria-label="Release notes for v0.62.0">↗</a><time datetime="2026-11-19">2026-11-19</time></td>
           <td>2026-11-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.61.0">v0.61.0</a><time datetime="2026-11-18">2026-11-18</time></td>
+          <td><a href="/versions/retroui/v0.61.0.html">v0.61.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.61.0" aria-label="Release notes for v0.61.0">↗</a><time datetime="2026-11-18">2026-11-18</time></td>
           <td>2026-11-18</td>
           <td>36</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.60.0">v0.60.0</a><time datetime="2026-11-18">2026-11-18</time></td>
+          <td><a href="/versions/retroui/v0.60.0.html">v0.60.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.60.0" aria-label="Release notes for v0.60.0">↗</a><time datetime="2026-11-18">2026-11-18</time></td>
           <td>2026-11-18</td>
           <td>35</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.59.0">v0.59.0</a><time datetime="2026-11-17">2026-11-17</time></td>
+          <td><a href="/versions/retroui/v0.59.0.html">v0.59.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.59.0" aria-label="Release notes for v0.59.0">↗</a><time datetime="2026-11-17">2026-11-17</time></td>
           <td>2026-11-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.58.0">v0.58.0</a><time datetime="2026-11-17">2026-11-17</time></td>
+          <td><a href="/versions/retroui/v0.58.0.html">v0.58.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.58.0" aria-label="Release notes for v0.58.0">↗</a><time datetime="2026-11-17">2026-11-17</time></td>
           <td>2026-11-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.57.0">v0.57.0</a><time datetime="2026-11-16">2026-11-16</time></td>
+          <td><a href="/versions/retroui/v0.57.0.html">v0.57.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.57.0" aria-label="Release notes for v0.57.0">↗</a><time datetime="2026-11-16">2026-11-16</time></td>
           <td>2026-11-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.55.0">v0.55.0</a><time datetime="2026-11-15">2026-11-15</time></td>
+          <td><a href="/versions/retroui/v0.55.0.html">v0.55.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.55.0" aria-label="Release notes for v0.55.0">↗</a><time datetime="2026-11-15">2026-11-15</time></td>
           <td>2026-11-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.54.0">v0.54.0</a><time datetime="2026-11-15">2026-11-15</time></td>
+          <td><a href="/versions/retroui/v0.54.0.html">v0.54.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.54.0" aria-label="Release notes for v0.54.0">↗</a><time datetime="2026-11-15">2026-11-15</time></td>
           <td>2026-11-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.53.0">v0.53.0</a><time datetime="2026-11-15">2026-11-15</time></td>
+          <td><a href="/versions/retroui/v0.53.0.html">v0.53.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.53.0" aria-label="Release notes for v0.53.0">↗</a><time datetime="2026-11-15">2026-11-15</time></td>
           <td>2026-11-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.52.0">v0.52.0</a><time datetime="2026-11-15">2026-11-15</time></td>
+          <td><a href="/versions/retroui/v0.52.0.html">v0.52.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.52.0" aria-label="Release notes for v0.52.0">↗</a><time datetime="2026-11-15">2026-11-15</time></td>
           <td>2026-11-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.51.0">v0.51.0</a><time datetime="2026-11-14">2026-11-14</time></td>
+          <td><a href="/versions/retroui/v0.51.0.html">v0.51.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.51.0" aria-label="Release notes for v0.51.0">↗</a><time datetime="2026-11-14">2026-11-14</time></td>
           <td>2026-11-14</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.50.0">v0.50.0</a><time datetime="2026-11-14">2026-11-14</time></td>
+          <td><a href="/versions/retroui/v0.50.0.html">v0.50.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.50.0" aria-label="Release notes for v0.50.0">↗</a><time datetime="2026-11-14">2026-11-14</time></td>
           <td>2026-11-14</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.49.0">v0.49.0</a><time datetime="2026-11-14">2026-11-14</time></td>
+          <td><a href="/versions/retroui/v0.49.0.html">v0.49.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.49.0" aria-label="Release notes for v0.49.0">↗</a><time datetime="2026-11-14">2026-11-14</time></td>
           <td>2026-11-14</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.48.0">v0.48.0</a><time datetime="2026-11-14">2026-11-14</time></td>
+          <td><a href="/versions/retroui/v0.48.0.html">v0.48.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.48.0" aria-label="Release notes for v0.48.0">↗</a><time datetime="2026-11-14">2026-11-14</time></td>
           <td>2026-11-14</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.47.0">v0.47.0</a><time datetime="2026-11-13">2026-11-13</time></td>
+          <td><a href="/versions/retroui/v0.47.0.html">v0.47.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.47.0" aria-label="Release notes for v0.47.0">↗</a><time datetime="2026-11-13">2026-11-13</time></td>
           <td>2026-11-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.46.0">v0.46.0</a><time datetime="2026-11-13">2026-11-13</time></td>
+          <td><a href="/versions/retroui/v0.46.0.html">v0.46.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.46.0" aria-label="Release notes for v0.46.0">↗</a><time datetime="2026-11-13">2026-11-13</time></td>
           <td>2026-11-13</td>
           <td>48</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.45.0">v0.45.0</a><time datetime="2026-11-13">2026-11-13</time></td>
+          <td><a href="/versions/retroui/v0.45.0.html">v0.45.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.45.0" aria-label="Release notes for v0.45.0">↗</a><time datetime="2026-11-13">2026-11-13</time></td>
           <td>2026-11-13</td>
           <td>35</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.44.0">v0.44.0</a><time datetime="2026-11-13">2026-11-13</time></td>
+          <td><a href="/versions/retroui/v0.44.0.html">v0.44.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.44.0" aria-label="Release notes for v0.44.0">↗</a><time datetime="2026-11-13">2026-11-13</time></td>
           <td>2026-11-13</td>
           <td>35</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.43.1">v0.43.1</a><time datetime="2026-11-13">2026-11-13</time></td>
+          <td><a href="/versions/retroui/v0.43.1.html">v0.43.1</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.43.1" aria-label="Release notes for v0.43.1">↗</a><time datetime="2026-11-13">2026-11-13</time></td>
           <td>2026-11-13</td>
           <td>35</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.43.0">v0.43.0</a><time datetime="2026-11-12">2026-11-12</time></td>
+          <td><a href="/versions/retroui/v0.43.0.html">v0.43.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.43.0" aria-label="Release notes for v0.43.0">↗</a><time datetime="2026-11-12">2026-11-12</time></td>
           <td>2026-11-12</td>
           <td>35</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.42.0">v0.42.0</a><time datetime="2026-11-12">2026-11-12</time></td>
-          <td>2026-11-12</td>
-          <td>25</td>
-          
-        </tr>
-      
-        <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.41.0">v0.41.0</a><time datetime="2026-11-12">2026-11-12</time></td>
+          <td><a href="/versions/retroui/v0.42.0.html">v0.42.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.42.0" aria-label="Release notes for v0.42.0">↗</a><time datetime="2026-11-12">2026-11-12</time></td>
           <td>2026-11-12</td>
           <td>25</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.40.0">v0.40.0</a><time datetime="2026-11-12">2026-11-12</time></td>
+          <td><a href="/versions/retroui/v0.41.0.html">v0.41.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.41.0" aria-label="Release notes for v0.41.0">↗</a><time datetime="2026-11-12">2026-11-12</time></td>
+          <td>2026-11-12</td>
+          <td>25</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="/versions/retroui/v0.40.0.html">v0.40.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.40.0" aria-label="Release notes for v0.40.0">↗</a><time datetime="2026-11-12">2026-11-12</time></td>
           <td>2026-11-12</td>
           <td>29</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.39.2">v0.39.2</a><time datetime="2026-11-12">2026-11-12</time></td>
+          <td><a href="/versions/retroui/v0.39.2.html">v0.39.2</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.39.2" aria-label="Release notes for v0.39.2">↗</a><time datetime="2026-11-12">2026-11-12</time></td>
           <td>2026-11-12</td>
           <td>25</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.39.1">v0.39.1</a><time datetime="2026-11-11">2026-11-11</time></td>
+          <td><a href="/versions/retroui/v0.39.1.html">v0.39.1</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.39.1" aria-label="Release notes for v0.39.1">↗</a><time datetime="2026-11-11">2026-11-11</time></td>
           <td>2026-11-11</td>
           <td>27</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.39.0">v0.39.0</a><time datetime="2026-11-11">2026-11-11</time></td>
+          <td><a href="/versions/retroui/v0.39.0.html">v0.39.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.39.0" aria-label="Release notes for v0.39.0">↗</a><time datetime="2026-11-11">2026-11-11</time></td>
           <td>2026-11-11</td>
           <td>20</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.38.0">v0.38.0</a><time datetime="2026-11-11">2026-11-11</time></td>
+          <td><a href="/versions/retroui/v0.38.0.html">v0.38.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.38.0" aria-label="Release notes for v0.38.0">↗</a><time datetime="2026-11-11">2026-11-11</time></td>
           <td>2026-11-11</td>
           <td>25</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.37.0">v0.37.0</a><time datetime="2026-11-10">2026-11-10</time></td>
+          <td><a href="/versions/retroui/v0.37.0.html">v0.37.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.37.0" aria-label="Release notes for v0.37.0">↗</a><time datetime="2026-11-10">2026-11-10</time></td>
           <td>2026-11-10</td>
           <td>26</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.36.0">v0.36.0</a><time datetime="2026-11-10">2026-11-10</time></td>
+          <td><a href="/versions/retroui/v0.36.0.html">v0.36.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.36.0" aria-label="Release notes for v0.36.0">↗</a><time datetime="2026-11-10">2026-11-10</time></td>
           <td>2026-11-10</td>
           <td>28</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.35.0">v0.35.0</a><time datetime="2026-11-10">2026-11-10</time></td>
+          <td><a href="/versions/retroui/v0.35.0.html">v0.35.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.35.0" aria-label="Release notes for v0.35.0">↗</a><time datetime="2026-11-10">2026-11-10</time></td>
           <td>2026-11-10</td>
           <td>26</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.34.0">v0.34.0</a><time datetime="2026-11-10">2026-11-10</time></td>
+          <td><a href="/versions/retroui/v0.34.0.html">v0.34.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.34.0" aria-label="Release notes for v0.34.0">↗</a><time datetime="2026-11-10">2026-11-10</time></td>
           <td>2026-11-10</td>
           <td>25</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.33.1">v0.33.1</a><time datetime="2026-11-09">2026-11-09</time></td>
+          <td><a href="/versions/retroui/v0.33.0.html">v0.33.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.33.0" aria-label="Release notes for v0.33.0">↗</a><time datetime="2026-11-09">2026-11-09</time></td>
+          <td>2026-11-09</td>
+          <td>20</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="/versions/retroui/v0.33.1.html">v0.33.1</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.33.1" aria-label="Release notes for v0.33.1">↗</a><time datetime="2026-11-09">2026-11-09</time></td>
           <td>2026-11-09</td>
           <td>22</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.33.0">v0.33.0</a><time datetime="2026-11-09">2026-11-09</time></td>
+          <td><a href="/versions/retroui/v0.32.1.html">v0.32.1</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.32.1" aria-label="Release notes for v0.32.1">↗</a><time datetime="2026-11-09">2026-11-09</time></td>
           <td>2026-11-09</td>
           <td>20</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.32.1">v0.32.1</a><time datetime="2026-11-09">2026-11-09</time></td>
+          <td><a href="/versions/retroui/v0.32.0.html">v0.32.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.32.0" aria-label="Release notes for v0.32.0">↗</a><time datetime="2026-11-09">2026-11-09</time></td>
           <td>2026-11-09</td>
           <td>20</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.32.0">v0.32.0</a><time datetime="2026-11-09">2026-11-09</time></td>
+          <td><a href="/versions/retroui/v0.31.1.html">v0.31.1</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.31.1" aria-label="Release notes for v0.31.1">↗</a><time datetime="2026-11-09">2026-11-09</time></td>
           <td>2026-11-09</td>
           <td>20</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.31.1">v0.31.1</a><time datetime="2026-11-09">2026-11-09</time></td>
-          <td>2026-11-09</td>
-          <td>20</td>
-          
-        </tr>
-      
-        <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.31.0">v0.31.0</a><time datetime="2026-11-09">2026-11-09</time></td>
+          <td><a href="/versions/retroui/v0.31.0.html">v0.31.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.31.0" aria-label="Release notes for v0.31.0">↗</a><time datetime="2026-11-09">2026-11-09</time></td>
           <td>2026-11-09</td>
           <td>21</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.30.1">v0.30.1</a><time datetime="2026-11-09">2026-11-09</time></td>
+          <td><a href="/versions/retroui/v0.30.1.html">v0.30.1</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.30.1" aria-label="Release notes for v0.30.1">↗</a><time datetime="2026-11-09">2026-11-09</time></td>
           <td>2026-11-09</td>
           <td>20</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.30.0">v0.30.0</a><time datetime="2026-11-09">2026-11-09</time></td>
+          <td><a href="/versions/retroui/v0.30.0.html">v0.30.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.30.0" aria-label="Release notes for v0.30.0">↗</a><time datetime="2026-11-09">2026-11-09</time></td>
           <td>2026-11-09</td>
           <td>20</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.29.0">v0.29.0</a><time datetime="2026-11-09">2026-11-09</time></td>
+          <td><a href="/versions/retroui/v0.29.0.html">v0.29.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.29.0" aria-label="Release notes for v0.29.0">↗</a><time datetime="2026-11-09">2026-11-09</time></td>
           <td>2026-11-09</td>
           <td>20</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.28.0">v0.28.0</a><time datetime="2026-11-08">2026-11-08</time></td>
+          <td><a href="/versions/retroui/v0.28.0.html">v0.28.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.28.0" aria-label="Release notes for v0.28.0">↗</a><time datetime="2026-11-08">2026-11-08</time></td>
           <td>2026-11-08</td>
           <td>26</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.27.1">v0.27.1</a><time datetime="2026-11-08">2026-11-08</time></td>
+          <td><a href="/versions/retroui/v0.27.1.html">v0.27.1</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.27.1" aria-label="Release notes for v0.27.1">↗</a><time datetime="2026-11-08">2026-11-08</time></td>
           <td>2026-11-08</td>
           <td>22</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.27.0">v0.27.0</a><time datetime="2026-11-08">2026-11-08</time></td>
+          <td><a href="/versions/retroui/v0.27.0.html">v0.27.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.27.0" aria-label="Release notes for v0.27.0">↗</a><time datetime="2026-11-08">2026-11-08</time></td>
           <td>2026-11-08</td>
           <td>21</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.26.1">v0.26.1</a><time datetime="2026-11-07">2026-11-07</time></td>
+          <td><a href="/versions/retroui/v0.26.1.html">v0.26.1</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.26.1" aria-label="Release notes for v0.26.1">↗</a><time datetime="2026-11-07">2026-11-07</time></td>
           <td>2026-11-07</td>
           <td>34</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.26.0">v0.26.0</a><time datetime="2026-11-07">2026-11-07</time></td>
+          <td><a href="/versions/retroui/v0.26.0.html">v0.26.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.26.0" aria-label="Release notes for v0.26.0">↗</a><time datetime="2026-11-07">2026-11-07</time></td>
           <td>2026-11-07</td>
           <td>20</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.24.0">v0.24.0</a><time datetime="2026-11-07">2026-11-07</time></td>
+          <td><a href="/versions/retroui/v0.24.0.html">v0.24.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.24.0" aria-label="Release notes for v0.24.0">↗</a><time datetime="2026-11-07">2026-11-07</time></td>
           <td>2026-11-07</td>
           <td>23</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.23.0">v0.23.0</a><time datetime="2026-11-07">2026-11-07</time></td>
+          <td><a href="/versions/retroui/v0.23.0.html">v0.23.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.23.0" aria-label="Release notes for v0.23.0">↗</a><time datetime="2026-11-07">2026-11-07</time></td>
           <td>2026-11-07</td>
           <td>20</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.22.0">v0.22.0</a><time datetime="2026-11-07">2026-11-07</time></td>
+          <td><a href="/versions/retroui/v0.22.0.html">v0.22.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.22.0" aria-label="Release notes for v0.22.0">↗</a><time datetime="2026-11-07">2026-11-07</time></td>
           <td>2026-11-07</td>
           <td>21</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.21.2">v0.21.2</a><time datetime="2026-11-07">2026-11-07</time></td>
+          <td><a href="/versions/retroui/v0.21.2.html">v0.21.2</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.21.2" aria-label="Release notes for v0.21.2">↗</a><time datetime="2026-11-07">2026-11-07</time></td>
           <td>2026-11-07</td>
           <td>20</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.21.0">v0.21.0</a><time datetime="2026-11-06">2026-11-06</time></td>
+          <td><a href="/versions/retroui/v0.21.0.html">v0.21.0</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.21.0" aria-label="Release notes for v0.21.0">↗</a><time datetime="2026-11-06">2026-11-06</time></td>
           <td>2026-11-06</td>
           <td>20</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.20.8">v0.20.8</a><time datetime="2026-11-06">2026-11-06</time></td>
+          <td><a href="/versions/retroui/v0.20.8.html">v0.20.8</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.20.8" aria-label="Release notes for v0.20.8">↗</a><time datetime="2026-11-06">2026-11-06</time></td>
           <td>2026-11-06</td>
           <td>20</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.20.6">v0.20.6</a><time datetime="2026-11-06">2026-11-06</time></td>
+          <td><a href="/versions/retroui/v0.20.6.html">v0.20.6</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.20.6" aria-label="Release notes for v0.20.6">↗</a><time datetime="2026-11-06">2026-11-06</time></td>
           <td>2026-11-06</td>
           <td>20</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.20.5">v0.20.5</a><time datetime="2026-11-06">2026-11-06</time></td>
+          <td><a href="/versions/retroui/v0.20.5.html">v0.20.5</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.20.5" aria-label="Release notes for v0.20.5">↗</a><time datetime="2026-11-06">2026-11-06</time></td>
           <td>2026-11-06</td>
           <td>10</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.20.4">v0.20.4</a><time datetime="2026-11-06">2026-11-06</time></td>
-          <td>2026-11-06</td>
-          <td>16</td>
-          
-        </tr>
-      
-        <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.20.3">v0.20.3</a><time datetime="2026-11-06">2026-11-06</time></td>
+          <td><a href="/versions/retroui/v0.20.3.html">v0.20.3</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.20.3" aria-label="Release notes for v0.20.3">↗</a><time datetime="2026-11-06">2026-11-06</time></td>
           <td>2026-11-06</td>
           <td>14</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.20.2">v0.20.2</a><time datetime="2026-11-06">2026-11-06</time></td>
+          <td><a href="/versions/retroui/v0.20.4.html">v0.20.4</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.20.4" aria-label="Release notes for v0.20.4">↗</a><time datetime="2026-11-06">2026-11-06</time></td>
+          <td>2026-11-06</td>
+          <td>16</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="/versions/retroui/v0.20.2.html">v0.20.2</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.20.2" aria-label="Release notes for v0.20.2">↗</a><time datetime="2026-11-06">2026-11-06</time></td>
           <td>2026-11-06</td>
           <td>21</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/foxoman/retroui/releases/tag/v0.20.1">v0.20.1</a><time datetime="2026-11-06">2026-11-06</time></td>
+          <td><a href="/versions/retroui/v0.20.1.html">v0.20.1</a> <a href="https://github.com/foxoman/retroui/releases/tag/v0.20.1" aria-label="Release notes for v0.20.1">↗</a><time datetime="2026-11-06">2026-11-06</time></td>
           <td>2026-11-06</td>
           <td>20</td>
           
@@ -1164,6 +1212,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=retroui#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to retroui</h3><ul><li><a href="/pkg/merenda.html">merenda</a> <small>#ui</small></li><li><a href="/pkg/uirelays.html">uirelays</a> <small>#ui</small></li><li><a href="/pkg/nimvcl.html">nimvcl</a> <small>#ui</small></li></ul><a href="/compare.html?packages=retroui,merenda,uirelays,nimvcl">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/illwill.html">illwill</a> <small>#ui</small></li><li><a href="/pkg/fidget.html">fidget</a> <small>#ui</small></li><li><a href="/pkg/owlkettle.html">owlkettle</a> <small>#ui</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/karax.html">karax</a> <small>#ui</small></li><li><a href="/pkg/wNim.html">wNim</a> <small>#ui</small></li><li><a href="/pkg/shapeshifter-nim.html">shapeshifter-nim</a> <small>#ui</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/ned.html">ned</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-retro-nim-ui">Retro Nim UI</h1>
@@ -1174,10 +1227,10 @@ apps for <strong>Windows, macOS, Linux, Android, iOS and the web</strong> from o
 base, and packs them for the stores itself. The
 package and its module are called <code>retroui</code>: <code>nimble install retroui</code>, <code>import retroui</code>.</p>
 <p><strong>Every platform, a look for each.</strong> On a computer an app comes up in
-Windows 3.1's look (Classic); on a phone or a tablet (Android, iOS) in iOS 6's
-glossy look (Gloss), light or dark as the phone is. Neither is the only one:
-five looks -- Classic, Glass, Gloss, the flat Harmony and (0.99.44) Web -- go with any of 41
-color schemes, and the user picks them in the app's Appearance settings
+Windows 3.1's look (Classic); on a phone or a tablet (Android, iOS) in Glass,
+today's iOS at its own measures, light or dark as the phone is. Neither is the only one:
+six looks -- Classic, Glass, Gloss (iOS 6's), the flat Harmony, Web and (0.99.46) Lumen, Windows
+11's -- go with any of 43 color schemes, and the user picks them in the app's Appearance settings
 (<code>appearanceSettings</code>), the developer with <code>uiLook</code> and <code>theme</code>. The phone
 controls take the scheme's colors -- their bars, the status bar over them,
 the tab bar, the side menu -- and an app gives them colors and sizes of its own
@@ -1401,7 +1454,7 @@ retrokit new myapp <span class="hljs-attr">--kind</span>:business             <s
 </tr>
 <tr>
 <td><code>retrokit small app.nim</code></td>
-<td>the smallest build (optimized for size, stripped), and its size</td>
+<td>the smallest build (optimized for size, stripped), and its size; <code>--why</code>: what each module adds to it</td>
 </tr>
 <tr>
 <td><code>retrokit apk app.nim</code></td>
@@ -1663,6 +1716,16 @@ of its own on every kind of control each frame, so a style the app sets itself (
 grays lean to its hue, the words on it are dark or light as it is bright -- or shadcn/ui's tokens
 do (<code>useWebTokens(webTokens(wbSlate, wcBlue), webTokens(wbSlate, wcBlue, dark = true))</code>, any
 token changed). <code>RETRO_LOOK=web RETRO_ACCENT=e89b3c ./app</code> tries it on any app.</p>
+<p><strong>Lumen.</strong> (0.99.46) Windows 11's own look: a button near white with a darker line along its foot,
+a text box whose foot line turns to the accent with the keys, a switch of 40 by 20, a slider's
+white knob with the accent in it, the chosen row marked by a short bar, a drop-down's list opening
+over its box, tabs with a line under the chosen one, a dialog with its title large in it and its
+buttons in equal widths on a strip at its foot, corners of 4 and of 8 for what floats, thin scroll
+bars, controls 32 high and text of 14 -- each drawn beside WinUI's until they agreed, light and
+dark. <code>uiLook = lookLumen</code> (or the user, in <code>appearanceSettings</code>); <code>useLumenAccent(color(16, 137, 62))</code> takes the accent a person picks in Windows' settings, a shade deeper on the light scheme and a
+tint of it on the dark; an app's own style still wins, as in the Web look. A control of your own is
+drawn in it with <code>lumenButton</code>, <code>lumenField</code>, <code>lumenCard</code>, <code>lumenRow</code>. On Windows it writes in Segoe
+UI, its titles in the semibold. <code>RETRO_LOOK=lumen RETRO_ACCENT=108943 ./app</code> tries it on any app.</p>
 <p><strong>A design from a DESIGN.md.</strong> (0.99.44) The design systems of well-known products, written as
 DESIGN.md files for coding agents -- github.com/VoltAgent/awesome-design-md has Linear's,
 Stripe's, Claude's, Notion's and a hundred more -- are the Web look's in one call:
@@ -1808,7 +1871,7 @@ app <span class="hljs-string">"Ledger"</span>, <span class="hljs-number">900</sp
   label <span class="hljs-string">"Hello"</span></code></pre>
 <p>A misspelled option is a compile error that lists them all.
 $RETRO_FRAME, $RETRO_GPU, $RETRO_SCALE, $RETRO_THEME, $RETRO_LOOK (classic, glass,
-gloss, harmony), $RETRO_SIZE and
+gloss, harmony, web, lumen), $RETRO_SIZE and
 $RETRO_ZOOM win over the options when the app starts (tests, screenshots);
 $RETRO_SCALE makes the window larger with everything in it.
 $RETRO_WINDOW=1 opens the app as a window in its 3.1 frame, in the middle of
@@ -1889,13 +1952,13 @@ text box has a handle at each end to drag, and a held-then-moved
 finger drags items. Hover effects appear only for a real mouse; Glass
 and Gloss light text boxes, check boxes and radio buttons under it.</li>
 <li><strong>Looks.</strong> The 3.1 look (bevels, X check boxes, navy selections, group
-boxes, bold menus) in thirty-seven color schemes (<code>builtinThemes</code>:
+boxes, bold menus) in forty-three color schemes (<code>builtinThemes</code>:
 Classic, Gray, Dark, OLED Black, Ocean, Desert, Plum, Hot Dog, Paper,
 High Contrast, High Contrast White, Midnight, Emerald, Rose, Slate,
 Mahogany, Amber, Green Screen, ten made for a phone's screen, from
 white to dark: Notes, Snow, Mint, Sky, Blossom, Lavender, Sunset,
 Graphite, Dusk, Night Notes, a light and a dark one for each of the
-Glass, Gloss and Harmony looks, Gloss Onyx, and Cheddar, Twilight, Tangerine and Sage),
+Glass, Gloss, Harmony, Web and Lumen looks, Gloss Onyx, and Cheddar, Twilight, Tangerine and Sage),
 or your own <code>Theme</code> (<code>ui.theme = Dark</code>).
 While the system asks for high contrast the app is in High Contrast (or
 High Contrast White in a light system), the user's own colors back when
@@ -2536,6 +2599,20 @@ Glass, Gloss's side menu neutral; Jamra 0.8.17's: <code>appBar</code> (the app's
 bar, <code>barInk</code>, <code>bleed</code> exported), <code>tableItem</code> (a row whose content is its body), <code>tableHeader</code>,
 <code>swipeCommit</code> (a swipe that does it), split bars in the look's style with a grip; 0.99.44's web
 build fixed.</li>
+<li><strong>Windows 11's look, iOS's measures</strong> (0.99.46): <code>lookLumen</code> draws every control as Windows 11's
+own apps do, at their sizes and colors, light and dark, in the accent a person picks
+(<code>useLumenAccent</code>); the Glass look at iOS 26 and 27's measures -- text of 17 with a finger, rows
+of 52 on plain cards, a switch of 63 by 28, bar buttons of 44, a tab bar of 62, alerts, action
+sheets and menus as the system's --; symbols drawn as lines and titles in the semibold in both;
+<code>button(accent = true)</code> in Glass in its color again.</li>
+<li><strong>Each surface its ink, one owner for a press</strong> (0.99.46, Jamra 0.8.18's findings): the page, a
+bar, a chosen row and a control's own face each have their ink (<code>hereInk</code>, <code>withInk</code>), and 72
+controls and the guide's 315 examples are measured on what is under them in every look
+(<code>tests/test_inks.nim</code>, <code>SHOTS_INKS</code>: no control's words under 3 to 1);
+<code>feedRow</code>, a feed's row in one call -- tap, swipe, hold and scroll never answer the same press,
+the order written in docs/hig.md --; <code>split</code> with a smallest size for each side, the arrow keys and
+a finger's room; the chosen text of an <code>htmlBlock</code> given to the app, with items of its own in its
+menu; <code>warmFont</code>; long threads of blocks no longer laid out anew every frame; <code>retrokit small --why</code>, what each module adds to a program; the web build one program unless <code>--threads</code>.</li>
 <li><strong>0.99.40's CI on Android</strong> (0.99.41): <code>homePressed</code> told on Android 15 and 16 too (the app
 started, not only focused); the launcher check's notification listener named right; the
 WebView's typing check's field fills its view -- the tap had landed under it.</li>
@@ -7478,6 +7555,18 @@ a sandbox: the security holes they can show, each with its proof.</p>
 <td>0.99.44 (after GPUI Fast): the frame as drawn -- only what changed, scrolled views moved -- the same to the pixel as the frame drawn whole, after each step of a random history (clicks, keys, drags, the wheel) in a window of menus, text boxes, a slider, a switch, a stepper, tabs, a scrolled page, a list and a grid of 1,000 rows, in Classic, Glass and Web; <code>ORACLE_SEED</code>, <code>ORACLE_STEPS</code>, <code>ORACLE_DUMP=path</code></td>
 </tr>
 <tr>
+<td><code>test_inks</code></td>
+<td>0.99.46: 72 controls in the six looks' schemes, light and dark, alone, on a bar, in a card, in a pane, in a chosen row, in a feed's row, chosen and read, and on a card in a color of the app's own: each line of words found in the frame and measured on what is under it, 3 to 1 at least; <code>INKS_TOUCH=1</code> with a finger's sizes, <code>INKS_ONLY=gloss</code>, <code>INKS_CONTROL=searchBox</code>; built with <code>-d:retroInkCheck</code></td>
+</tr>
+<tr>
+<td><code>test_presses</code></td>
+<td>0.99.46: every gesture on one row with a button, words to choose, a swipe each way, a menu and a page that scrolls, by finger and by mouse, in every look: one of them answers, the one docs/hig.md names; a lifted row's dimming in one piece; a split bar's keys, least sizes and a finger's grab</td>
+</tr>
+<tr>
+<td><code>test_v09946</code></td>
+<td>0.99.46: the Lumen look -- its schemes, a button, a text box and a drop-down 32 high, a switch 40 by 20, the foot lines, the list over its box, the accent picked, the app's own style first, a dialog's strip, an alert, its styles taken back --; Glass at iOS's measures -- text of 17, a switch of 63 by 28, rows of 52, plain cards, a held row, Back's circle, the tab bar, the alert, the action sheet, the accent button's face, symbols as lines, the side menu's chosen place</td>
+</tr>
+<tr>
 <td><code>test_v09945</code></td>
 <td>0.99.45: <code>visibleCells</code> -- only the cells in view, as many a row as fit, a tap, Right and Down, End and Home scrolled into view, Enter, one a row with <code>cellW</code> 0 --; <code>memoAgain</code> for one memo and for all; the glass's pacing (<code>framesWaiting</code>, <code>GlassPace</code>: none held while frames are on time, eight with one waiting hold the next, the frames given before a hold not counted, a hold that brought none sooner teaching the least, another refresh rate learnt anew); Jamra 0.8.15's: a selectable block in a feed's row chooses with a drag and a finger held on a word, a click that chose nothing the row's tap, one band a line across the spaces, Gloss's side menu items readable off the charcoal, a desktop's finger (<code>fromFinger</code>) a finger's -- held, no hover, the mouse after it hovering again --; <code>composer</code> one line at rest, Enter sending and emptying it, Shift+Enter a line taller, growing to its lines at most, a stop button while busy; <code>sideMenuSection</code> folding; <code>workingDots</code>; Jamra 0.8.16's: a dimming blurred cheaply stays a dimming, <code>liftMenu</code> with one key for every row drawn and chosen once, <code>MobileStyle.systemNavBar</code>'s band, the Web look's status bar the window's color, a word's tool button a pill in Glass, Gloss's side menu charcoal whatever the accent; Jamra 0.8.17's: <code>appBar</code> in its bar's ink and back to the page's after, <code>bleed</code> to the window's edges, <code>tableItem</code> as tall as its body, clicked as a whole, a button in it its own, chosen in the highlight's ink, <code>swipeCommit</code> armed past its line and done let go there, back short of it, the Web look's split bar with its grip seen</td>
 </tr>
@@ -7970,7 +8059,16 @@ says so in its About box (<code>RetroCredit</code>, <code>RetroWebsite</code>, <
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

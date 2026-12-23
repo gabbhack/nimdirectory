@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,22 +59,29 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:netty"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:netty"
            data-pagefind-sort="catalog:1524" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">netty</h1>
-      <span class="version">0.2.1</span>
+      <h1 itemprop="name">netty</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/treeform/netty">
+      <span class="version">dev 0.2.1</span>
       
       
     </div>
-    <p>Netty is a reliable UDP connection for games.</p>
+    <p itemprop="description">Netty is a reliable UDP connection for games.</p>
+    <div class="package-actions">
+      <button type="button" data-follow="netty" hidden>☆ Follow</button>
+      <button type="button" data-compare="netty">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=networking">networking</a>
+        <a class="tag" href="/categories/networking.html">networking</a>
       
-        <a class="tag" href="/?tag=udp">udp</a>
+        <a class="tag" href="/categories/udp.html">udp</a>
       
     </div>
   </section>
@@ -109,15 +125,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Andre von Houck</dd>
-          <dt>Owner</dt> <dd>treeform</dd>
+          <dt>Owner</dt> <dd><a href="/author/treeform.html">treeform</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-10-02</dd>
           <dt>Stars</dt> <dd>131</dd>
           
           <dt>Forks</dt> <dd>10</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/treeform/netty/releases/tag/0.2.1">0.2.1</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 0.19.0</dd>
+          <dt>Development</dt> <dd>0.2.1</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/treeform/netty/releases/tag/0.2.1">0.2.1</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>0.2.1</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/treeform/netty/blob/HEAD/netty.nimble">netty.nimble</a></dd>
           <dt>Aliases</dt> <dd>netpipe</dd>
         </dl>
@@ -125,7 +146,7 @@
       
         <details class="related">
           <summary>Requirements (2)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 0.19.0</a></li>
             
@@ -135,12 +156,36 @@
         </details>
       
       
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/fision.html">fision</a></li></ul>
+        </details>
+      
+      <p>Updates · <a href="/feed/pkg/netty.xml">RSS</a> · <a href="/feed/pkg/netty.atom.xml">Atom</a> · <a href="/api/v1/packages/netty.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/netty/version.svg" alt="Nim Directory · 0.2.1">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/netty/version.svg)](https://nimble.eu.org/pkg/netty.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/netty/used.svg" alt="used by · 1">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/netty/used.svg)](https://nimble.eu.org/pkg/netty.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/netty/nim.svg" alt="Nim · &gt;= 0.19.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/netty/nim.svg)](https://nimble.eu.org/pkg/netty.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/netty/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/netty/docs.svg)](https://nimble.eu.org/pkg/netty.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/netty/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/netty/coverage.svg)](https://nimble.eu.org/pkg/netty.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/netty/dependencies.svg" alt="dependencies · 1">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/netty/dependencies.svg)](https://nimble.eu.org/pkg/netty.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/netty/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/netty/builds.svg)](https://nimble.eu.org/pkg/netty.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=netty">Examples <span>4</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>3</span></a>
         
         <a href="https://github.com/treeform/netty/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -180,6 +225,14 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2019-03-02.</p><details><summary>Registry history</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Rename, Tag changes">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Rename</th><th scope="col">Tag changes</th></tr></thead>
+    <tbody><tr><td>2020-05-11</td><td>netpipe → netty</td><td>—</td></tr></tbody></table>
+  </div></div></details><section class="ix-section"><h2>Development</h2><p>Year through 2026-12-23 · commits on the default branch and identified GitHub contributors. New contributors are compared to the prior year.</p><dl class="ix-metrics"><div><dt>Commits · 30d</dt><dd>0</dd></div><div><dt>90d</dt><dd>5</dd></div><div><dt>365d</dt><dd>19</dd></div><div><dt>Active days</dt><dd>5</dd></div><div><dt>Contributors</dt><dd>1</dd></div><div><dt>New</dt><dd>0</dd></div></dl><svg class="ix-calendar" viewBox="0 0 530 70" role="img" aria-label="Commit activity by day, 2025-12-24 to 2026-12-23"><rect x="80" y="60" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-02-24 · 2</title></rect><rect x="210" y="50" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-05-25 · 2</title></rect><rect x="280" y="60" width="9" height="9" rx="1.5" opacity="1"><title>2026-07-14 · 10</title></rect><rect x="400" y="10" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-10-01 · 2</title></rect><rect x="400" y="20" width="9" height="9" rx="1.5" opacity="0.85"><title>2026-10-02 · 3</title></rect></svg>
+    <details><summary>Commit counts by active day</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Commits">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Commits</th></tr></thead>
+    <tbody><tr><td>2026-02-24</td><td>2</td></tr><tr><td>2026-05-25</td><td>2</td></tr><tr><td>2026-07-14</td><td>10</td></tr><tr><td>2026-10-01</td><td>2</td></tr><tr><td>2026-10-02</td><td>3</td></tr></tbody></table>
+  </div></div></details></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-23 · median hours for replies, closes and merges. </p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>0</dd></div><div><dt>Issues closed</dt><dd>2</dd></div><div><dt>First reply · h</dt><dd>—</dd></div><div><dt>Issue close · h</dt><dd>27,685.6</dd></div><div><dt>PR merge · h</dt><dd>0.2</dd></div><div><dt>PR reply rate</dt><dd>0%</dd></div><div><dt>Oldest open · days</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>1,822</dd></div><div><dt>Commits since release</dt><dd>29</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>1</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>4</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -192,21 +245,21 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/treeform/netty/releases/tag/0.2.1">0.2.1</a><time datetime="2021-12-27">2021-12-27</time></td>
+          <td><a href="/versions/netty/0.2.1.html">0.2.1</a> <a href="https://github.com/treeform/netty/releases/tag/0.2.1" aria-label="Release notes for 0.2.1">↗</a><time datetime="2021-12-27">2021-12-27</time></td>
           <td>2021-12-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/netty/releases/tag/0.2.0">0.2.0</a><time datetime="2020-05-10">2020-05-10</time></td>
+          <td><a href="/versions/netty/0.2.0.html">0.2.0</a> <a href="https://github.com/treeform/netty/releases/tag/0.2.0" aria-label="Release notes for 0.2.0">↗</a><time datetime="2020-05-10">2020-05-10</time></td>
           <td>2020-05-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/netty/releases/tag/v0.1.0">v0.1.0</a><time datetime="2020-01-18">2020-01-18</time></td>
+          <td><a href="/versions/netty/v0.1.0.html">v0.1.0</a> <a href="https://github.com/treeform/netty/releases/tag/v0.1.0" aria-label="Release notes for v0.1.0">↗</a><time datetime="2020-01-18">2020-01-18</time></td>
           <td>2020-01-18</td>
           <td>—</td>
           
@@ -218,6 +271,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>1</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>1</dd><dt>Maximum depth</dt><dd>1</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>1</dd></dl>
+    
+    
+    <a href="/compare.html?packages=netty#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to netty</h3><ul><li><a href="/pkg/chronos.html">chronos</a> <small>#networking</small></li><li><a href="/pkg/enet.html">enet</a> <small>#networking</small></li><li><a href="/pkg/bitty.html">bitty</a> <small>#networking</small></li></ul><a href="/compare.html?packages=netty,chronos,enet,bitty">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/chronos.html">chronos</a> <small>1 shared consumer</small></li><li><a href="/pkg/pixie.html">pixie</a> <small>1 shared consumer</small></li><li><a href="/pkg/telebot.html">telebot</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/nimony~aoughwl~tcp.html">tcp</a> <small>aoughwl · Nimony</small> <small>#networking</small></li><li><a href="/pkg/powpow.html">powpow</a> <small>#udp</small></li><li><a href="/pkg/libp2p.html">libp2p</a> <small>#networking</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/steamworks.html">steamworks</a> <small>games</small></li><li><a href="/pkg/joubako.html">joubako</a> <small>#networking</small></li><li><a href="/pkg/ndns.html">ndns</a> <small>#udp</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/bitty.html">bitty</a></li><li><a href="/pkg/steamworks.html">steamworks</a></li><li><a href="/pkg/ws.html">ws</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <img src="https://raw.githubusercontent.com/treeform/netty/HEAD/docs/nettyBanner.png" loading="lazy" /><h1 id="readme-netty---reliable-udp-connection-for-nim">Netty - reliable UDP connection for Nim.</h1>
@@ -387,7 +445,16 @@ echo <span class="hljs-string">"note: press enter to see if people sent you thin
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

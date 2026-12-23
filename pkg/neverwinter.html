@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,34 +59,41 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:neverwinter"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:neverwinter"
            data-pagefind-sort="catalog:1526" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">neverwinter</h1>
-      <span class="version">2.4.2</span>
+      <h1 itemprop="name">neverwinter</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/niv/neverwinter.nim">
+      <span class="version">dev 2.4.2</span>
       
       
     </div>
-    <p>Neverwinter Nights 1 data accessor library</p>
+    <p itemprop="description">Neverwinter Nights 1 data accessor library</p>
+    <div class="package-actions">
+      <button type="button" data-follow="neverwinter" hidden>☆ Follow</button>
+      <button type="button" data-compare="neverwinter">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=nwn">nwn</a>
+        <a class="tag" href="/categories/nwn.html">nwn</a>
       
-        <a class="tag" href="/?tag=neverwinternights">neverwinternights</a>
+        <a class="tag" href="/categories/neverwinternights.html">neverwinternights</a>
       
-        <a class="tag" href="/?tag=neverwinter">neverwinter</a>
+        <a class="tag" href="/categories/neverwinter.html">neverwinter</a>
       
-        <a class="tag" href="/?tag=game">game</a>
+        <a class="tag" href="/categories/game.html">game</a>
       
-        <a class="tag" href="/?tag=bioware">bioware</a>
+        <a class="tag" href="/categories/bioware.html">bioware</a>
       
-        <a class="tag" href="/?tag=fileformats">fileformats</a>
+        <a class="tag" href="/categories/fileformats.html">fileformats</a>
       
-        <a class="tag" href="/?tag=reader">reader</a>
+        <a class="tag" href="/categories/reader.html">reader</a>
       
-        <a class="tag" href="/?tag=writer">writer</a>
+        <a class="tag" href="/categories/writer.html">writer</a>
       
     </div>
   </section>
@@ -121,15 +137,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Bernhard Stöckner &lt;n@e-ix.net&gt;</dd>
-          <dt>Owner</dt> <dd>niv</dd>
+          <dt>Owner</dt> <dd><a href="/author/niv.html">niv</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-12-07</dd>
           <dt>Stars</dt> <dd>156</dd>
-          <dt>Asset downloads</dt> <dd><a href="#releases">24,562</a></dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">24,565</a></dd>
           <dt>Forks</dt> <dd>33</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/niv/neverwinter.nim/releases/tag/2.4.2">2.4.2</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.0.0</dd>
+          <dt>Development</dt> <dd>2.4.2</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/niv/neverwinter.nim/releases/tag/2.4.2">2.4.2</a></dd>
+          <dt>Pre-release</dt> <dd><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.6.0">1.6.0</a></dd>
+          <dt>Latest Git tag</dt> <dd>2.4.2</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/niv/neverwinter.nim/blob/HEAD/neverwinter.nimble">neverwinter.nimble</a></dd>
           
         </dl>
@@ -137,7 +158,7 @@
       
         <details class="related">
           <summary>Requirements (5)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
             
@@ -158,12 +179,31 @@
           <ul><li><a href="/pkg/nasher.html">nasher</a></li><li><a href="/pkg/layonara_nwn.html">layonara_nwn</a></li><li><a href="/pkg/nwnt.html">nwnt</a></li><li><a href="/pkg/nwsync.html">nwsync</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/neverwinter.xml">RSS</a> · <a href="/feed/pkg/neverwinter.atom.xml">Atom</a> · <a href="/api/v1/packages/neverwinter.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/neverwinter/version.svg" alt="Nim Directory · 2.4.2">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/neverwinter/version.svg)](https://nimble.eu.org/pkg/neverwinter.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/neverwinter/used.svg" alt="used by · 4">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/neverwinter/used.svg)](https://nimble.eu.org/pkg/neverwinter.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/neverwinter/nim.svg" alt="Nim · &gt;= 2.0.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/neverwinter/nim.svg)](https://nimble.eu.org/pkg/neverwinter.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/neverwinter/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/neverwinter/docs.svg)](https://nimble.eu.org/pkg/neverwinter.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/neverwinter/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/neverwinter/coverage.svg)](https://nimble.eu.org/pkg/neverwinter.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/neverwinter/dependencies.svg" alt="dependencies · 4">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/neverwinter/dependencies.svg)](https://nimble.eu.org/pkg/neverwinter.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/neverwinter/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/neverwinter/builds.svg)](https://nimble.eu.org/pkg/neverwinter.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>51</span></a>
         
         <a href="https://github.com/niv/neverwinter.nim/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -177,7 +217,7 @@
   </dl>
   <p>Repository created 2017-02-23. <a href="/about.html#statistics">How stats are collected</a></p>
   
-    <p><a href="#releases">24,562 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+    <p><a href="#releases">24,565 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
   
   
     <figure class="chart">
@@ -211,6 +251,11 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2017-02-23.</p><section class="ix-section"><h2>Development</h2><p>Year through 2026-12-23 · commits on the default branch and identified GitHub contributors. New contributors are compared to the prior year.</p><dl class="ix-metrics"><div><dt>Commits · 30d</dt><dd>7</dd></div><div><dt>90d</dt><dd>16</dd></div><div><dt>365d</dt><dd>39</dd></div><div><dt>Active days</dt><dd>11</dd></div><div><dt>Contributors</dt><dd>4</dd></div><div><dt>New</dt><dd>3</dd></div></dl><svg class="ix-calendar" viewBox="0 0 530 70" role="img" aria-label="Commit activity by day, 2025-12-24 to 2026-12-23"><rect x="330" y="10" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-08-13 · 1</title></rect><rect x="330" y="40" width="9" height="9" rx="1.5" opacity="1"><title>2026-08-16 · 4</title></rect><rect x="340" y="0" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-08-19 · 1</title></rect><rect x="340" y="10" width="9" height="9" rx="1.5" opacity="1"><title>2026-08-20 · 5</title></rect><rect x="340" y="60" width="9" height="9" rx="1.5" opacity="1"><title>2026-08-25 · 8</title></rect><rect x="350" y="50" width="9" height="9" rx="1.5" opacity="1"><title>2026-08-31 · 4</title></rect><rect x="440" y="10" width="9" height="9" rx="1.5" opacity="1"><title>2026-10-29 · 5</title></rect><rect x="440" y="20" width="9" height="9" rx="1.5" opacity="0.85"><title>2026-10-30 · 3</title></rect><rect x="460" y="20" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-11-13 · 1</title></rect><rect x="480" y="30" width="9" height="9" rx="1.5" opacity="1"><title>2026-11-28 · 4</title></rect><rect x="490" y="50" width="9" height="9" rx="1.5" opacity="0.85"><title>2026-12-07 · 3</title></rect></svg>
+    <details><summary>Commit counts by active day</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Commits">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Commits</th></tr></thead>
+    <tbody><tr><td>2026-08-13</td><td>1</td></tr><tr><td>2026-08-16</td><td>4</td></tr><tr><td>2026-08-19</td><td>1</td></tr><tr><td>2026-08-20</td><td>5</td></tr><tr><td>2026-08-25</td><td>8</td></tr><tr><td>2026-08-31</td><td>4</td></tr><tr><td>2026-10-29</td><td>5</td></tr><tr><td>2026-10-30</td><td>3</td></tr><tr><td>2026-11-13</td><td>1</td></tr><tr><td>2026-11-28</td><td>4</td></tr><tr><td>2026-12-07</td><td>3</td></tr></tbody></table>
+  </div></div></details></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-23 · median hours for replies, closes and merges. </p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>3</dd></div><div><dt>Issues closed</dt><dd>9</dd></div><div><dt>First reply · h</dt><dd>0.1</dd></div><div><dt>Issue close · h</dt><dd>20,907.8</dd></div><div><dt>PR merge · h</dt><dd>26</dd></div><div><dt>PR reply rate</dt><dd>66.7%</dd></div><div><dt>Oldest open · days</dt><dd>2,210</dd></div></dl></section><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>7</dd></div><div><dt>Median days apart</dt><dd>7.5</dd></div><div><dt>Days since last</dt><dd>15</dd></div><div><dt>Commits since release</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>2</dd></div><div><dt>Other owners</dt><dd>2</dd></div><div><dt>All levels · packages</dt><dd>4</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -219,17 +264,17 @@
       <div class="download-summary">
         <div>
           <h2>Release file downloads</h2>
-          <strong>24,562</strong>
+          <strong>24,565</strong>
           <span>All versions · all time</span>
         </div>
         
           <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="27.14762641478707 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="27.14431101160187 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="10.007328393453301 100" stroke-dashoffset="-27.14762641478707" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="10.006106248727864 100" stroke-dashoffset="-27.14431101160187" transform="rotate(-90 51 51)"/>
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="62.84504519175963 100" stroke-dashoffset="-37.15495480824037" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="62.84958273967026 100" stroke-dashoffset="-37.15041726032974" transform="rotate(-90 51 51)"/>
             
           </svg>
           <dl class="split-key">
@@ -244,357 +289,357 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/2.4.2">2.4.2</a><time datetime="2026-12-08">2026-12-08</time></td>
+          <td><a href="/versions/neverwinter/2.4.2.html">2.4.2</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/2.4.2" aria-label="Release notes for 2.4.2">↗</a><time datetime="2026-12-08">2026-12-08</time></td>
           <td>2026-12-08</td>
-          <td>208</td>
-          <td>0.8%</td>
+          <td>210</td>
+          <td>0.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/2.4.1">2.4.1</a><time datetime="2026-11-28">2026-11-28</time></td>
+          <td><a href="/versions/neverwinter/2.4.1.html">2.4.1</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/2.4.1" aria-label="Release notes for 2.4.1">↗</a><time datetime="2026-11-28">2026-11-28</time></td>
           <td>2026-11-28</td>
-          <td>900</td>
+          <td>901</td>
           <td>3.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/2.4.0">2.4.0</a><time datetime="2026-11-28">2026-11-28</time></td>
+          <td><a href="/versions/neverwinter/2.4.0.html">2.4.0</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/2.4.0" aria-label="Release notes for 2.4.0">↗</a><time datetime="2026-11-28">2026-11-28</time></td>
           <td>2026-11-28</td>
           <td>20</td>
           <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/2.3.2">2.3.2</a><time datetime="2026-10-31">2026-10-31</time></td>
+          <td><a href="/versions/neverwinter/2.3.2.html">2.3.2</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/2.3.2" aria-label="Release notes for 2.3.2">↗</a><time datetime="2026-10-31">2026-10-31</time></td>
           <td>2026-10-31</td>
           <td>946</td>
           <td>3.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/2.3.1">2.3.1</a><time datetime="2026-08-25">2026-08-25</time></td>
+          <td><a href="/versions/neverwinter/2.3.1.html">2.3.1</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/2.3.1" aria-label="Release notes for 2.3.1">↗</a><time datetime="2026-08-25">2026-08-25</time></td>
           <td>2026-08-25</td>
           <td>2,136</td>
           <td>8.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/2.3.0">2.3.0</a><time datetime="2026-08-20">2026-08-20</time></td>
+          <td><a href="/versions/neverwinter/2.3.0.html">2.3.0</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/2.3.0" aria-label="Release notes for 2.3.0">↗</a><time datetime="2026-08-20">2026-08-20</time></td>
           <td>2026-08-20</td>
           <td>65</td>
           <td>0.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/2.2.0">2.2.0</a><time datetime="2026-08-16">2026-08-16</time></td>
+          <td><a href="/versions/neverwinter/2.2.0.html">2.2.0</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/2.2.0" aria-label="Release notes for 2.2.0">↗</a><time datetime="2026-08-16">2026-08-16</time></td>
           <td>2026-08-16</td>
           <td>73</td>
           <td>0.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/2.1.2">2.1.2</a><time datetime="2025-08-17">2025-08-17</time></td>
+          <td><a href="/versions/neverwinter/2.1.2.html">2.1.2</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/2.1.2" aria-label="Release notes for 2.1.2">↗</a><time datetime="2025-08-17">2025-08-17</time></td>
           <td>2025-08-17</td>
           <td>1,973</td>
           <td>8.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/2.1.1">2.1.1</a><time datetime="2025-05-29">2025-05-29</time></td>
+          <td><a href="/versions/neverwinter/2.1.1.html">2.1.1</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/2.1.1" aria-label="Release notes for 2.1.1">↗</a><time datetime="2025-05-29">2025-05-29</time></td>
           <td>2025-05-29</td>
           <td>263</td>
           <td>1.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/2.1.0">2.1.0</a><time datetime="2025-05-06">2025-05-06</time></td>
+          <td><a href="/versions/neverwinter/2.1.0.html">2.1.0</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/2.1.0" aria-label="Release notes for 2.1.0">↗</a><time datetime="2025-05-06">2025-05-06</time></td>
           <td>2025-05-06</td>
           <td>133</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/2.0.3">2.0.3</a><time datetime="2025-03-15">2025-03-15</time></td>
+          <td><a href="/versions/neverwinter/2.0.3.html">2.0.3</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/2.0.3" aria-label="Release notes for 2.0.3">↗</a><time datetime="2025-03-15">2025-03-15</time></td>
           <td>2025-03-15</td>
           <td>335</td>
           <td>1.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/2.0.2">2.0.2</a><time datetime="2025-01-25">2025-01-25</time></td>
+          <td><a href="/versions/neverwinter/2.0.2.html">2.0.2</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/2.0.2" aria-label="Release notes for 2.0.2">↗</a><time datetime="2025-01-25">2025-01-25</time></td>
           <td>2025-01-25</td>
           <td>459</td>
           <td>1.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/2.0.1">2.0.1</a><time datetime="2024-10-12">2024-10-12</time></td>
+          <td><a href="/versions/neverwinter/2.0.1.html">2.0.1</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/2.0.1" aria-label="Release notes for 2.0.1">↗</a><time datetime="2024-10-12">2024-10-12</time></td>
           <td>2024-10-12</td>
           <td>2,458</td>
           <td>10.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.8.0">1.8.0</a><time datetime="2024-03-26">2024-03-26</time></td>
+          <td><a href="/versions/neverwinter/1.8.0.html">1.8.0</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.8.0" aria-label="Release notes for 1.8.0">↗</a><time datetime="2024-03-26">2024-03-26</time></td>
           <td>2024-03-26</td>
           <td>555</td>
           <td>2.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.7.3">1.7.3</a><time datetime="2024-02-17">2024-02-17</time></td>
+          <td><a href="/versions/neverwinter/1.7.3.html">1.7.3</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.7.3" aria-label="Release notes for 1.7.3">↗</a><time datetime="2024-02-17">2024-02-17</time></td>
           <td>2024-02-17</td>
           <td>159</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.7.2">1.7.2</a><time datetime="2024-02-04">2024-02-04</time></td>
+          <td><a href="/versions/neverwinter/1.7.2.html">1.7.2</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.7.2" aria-label="Release notes for 1.7.2">↗</a><time datetime="2024-02-04">2024-02-04</time></td>
           <td>2024-02-04</td>
           <td>101</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.7.1">1.7.1</a><time datetime="2023-12-17">2023-12-17</time></td>
+          <td><a href="/versions/neverwinter/1.7.1.html">1.7.1</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.7.1" aria-label="Release notes for 1.7.1">↗</a><time datetime="2023-12-17">2023-12-17</time></td>
           <td>2023-12-17</td>
           <td>982</td>
           <td>4.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.7.0">1.7.0</a><time datetime="2023-11-26">2023-11-26</time></td>
+          <td><a href="/versions/neverwinter/1.7.0.html">1.7.0</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.7.0" aria-label="Release notes for 1.7.0">↗</a><time datetime="2023-11-26">2023-11-26</time></td>
           <td>2023-11-26</td>
           <td>116</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.6.4">1.6.4</a><time datetime="2023-10-14">2023-10-14</time></td>
+          <td><a href="/versions/neverwinter/1.6.4.html">1.6.4</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.6.4" aria-label="Release notes for 1.6.4">↗</a><time datetime="2023-10-14">2023-10-14</time></td>
           <td>2023-10-14</td>
           <td>147</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.6.3">1.6.3</a><time datetime="2023-08-01">2023-08-01</time></td>
+          <td><a href="/versions/neverwinter/1.6.3.html">1.6.3</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.6.3" aria-label="Release notes for 1.6.3">↗</a><time datetime="2023-08-01">2023-08-01</time></td>
           <td>2023-08-01</td>
           <td>265</td>
           <td>1.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.6.2">1.6.2</a><time datetime="2023-07-26">2023-07-26</time></td>
+          <td><a href="/versions/neverwinter/1.6.2.html">1.6.2</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.6.2" aria-label="Release notes for 1.6.2">↗</a><time datetime="2023-07-26">2023-07-26</time></td>
           <td>2023-07-26</td>
           <td>71</td>
           <td>0.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.6.1">1.6.1</a><time datetime="2023-07-19">2023-07-19</time></td>
+          <td><a href="/versions/neverwinter/1.6.1.html">1.6.1</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.6.1" aria-label="Release notes for 1.6.1">↗</a><time datetime="2023-07-19">2023-07-19</time></td>
           <td>2023-07-19</td>
           <td>92</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.6.0">1.6.0</a> <small>Pre-release</small><time datetime="2023-07-07">2023-07-07</time></td>
+          <td><a href="/versions/neverwinter/1.6.0.html">1.6.0</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.6.0" aria-label="Release notes for 1.6.0">↗</a> <small>Pre-release</small><time datetime="2023-07-07">2023-07-07</time></td>
           <td>2023-07-07</td>
           <td>75</td>
           <td>0.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.5.9">1.5.9</a><time datetime="2023-03-01">2023-03-01</time></td>
+          <td><a href="/versions/neverwinter/1.5.9.html">1.5.9</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.5.9" aria-label="Release notes for 1.5.9">↗</a><time datetime="2023-03-01">2023-03-01</time></td>
           <td>2023-03-01</td>
           <td>930</td>
           <td>3.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.5.8">1.5.8</a><time datetime="2022-11-03">2022-11-03</time></td>
+          <td><a href="/versions/neverwinter/1.5.8.html">1.5.8</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.5.8" aria-label="Release notes for 1.5.8">↗</a><time datetime="2022-11-03">2022-11-03</time></td>
           <td>2022-11-03</td>
           <td>204</td>
           <td>0.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.5.7">1.5.7</a> <small>Pre-release</small><time datetime="2022-10-22">2022-10-22</time></td>
+          <td><a href="/versions/neverwinter/1.5.7.html">1.5.7</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.5.7" aria-label="Release notes for 1.5.7">↗</a> <small>Pre-release</small><time datetime="2022-10-22">2022-10-22</time></td>
           <td>2022-10-22</td>
           <td>70</td>
           <td>0.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.5.6">1.5.6</a> <small>Pre-release</small><time datetime="2022-04-17">2022-04-17</time></td>
+          <td><a href="/versions/neverwinter/1.5.6.html">1.5.6</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.5.6" aria-label="Release notes for 1.5.6">↗</a> <small>Pre-release</small><time datetime="2022-04-17">2022-04-17</time></td>
           <td>2022-04-17</td>
           <td>214</td>
           <td>0.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.5.5">1.5.5</a><time datetime="2022-02-11">2022-02-11</time></td>
+          <td><a href="/versions/neverwinter/1.5.5.html">1.5.5</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.5.5" aria-label="Release notes for 1.5.5">↗</a><time datetime="2022-02-11">2022-02-11</time></td>
           <td>2022-02-11</td>
           <td>427</td>
           <td>1.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.5.4">1.5.4</a><time datetime="2021-12-15">2021-12-15</time></td>
+          <td><a href="/versions/neverwinter/1.5.4.html">1.5.4</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.5.4" aria-label="Release notes for 1.5.4">↗</a><time datetime="2021-12-15">2021-12-15</time></td>
           <td>2021-12-15</td>
           <td>579</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.5.3">1.5.3</a><time datetime="2021-12-05">2021-12-05</time></td>
+          <td><a href="/versions/neverwinter/1.5.3.html">1.5.3</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.5.3" aria-label="Release notes for 1.5.3">↗</a><time datetime="2021-12-05">2021-12-05</time></td>
           <td>2021-12-05</td>
           <td>87</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.4.5">1.4.5</a><time datetime="2021-09-10">2021-09-10</time></td>
+          <td><a href="/versions/neverwinter/1.4.5.html">1.4.5</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.4.5" aria-label="Release notes for 1.4.5">↗</a><time datetime="2021-09-10">2021-09-10</time></td>
           <td>2021-09-10</td>
           <td>188</td>
           <td>0.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.4.4">1.4.4</a><time datetime="2021-08-04">2021-08-04</time></td>
+          <td><a href="/versions/neverwinter/1.4.4.html">1.4.4</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.4.4" aria-label="Release notes for 1.4.4">↗</a><time datetime="2021-08-04">2021-08-04</time></td>
           <td>2021-08-04</td>
           <td>259</td>
           <td>1.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.4.3">1.4.3</a><time datetime="2021-06-22">2021-06-22</time></td>
+          <td><a href="/versions/neverwinter/1.4.3.html">1.4.3</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.4.3" aria-label="Release notes for 1.4.3">↗</a><time datetime="2021-06-22">2021-06-22</time></td>
           <td>2021-06-22</td>
           <td>136</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.4.2">1.4.2</a> <small>Pre-release</small><time datetime="2021-01-23">2021-01-23</time></td>
+          <td><a href="/versions/neverwinter/1.4.2.html">1.4.2</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.4.2" aria-label="Release notes for 1.4.2">↗</a> <small>Pre-release</small><time datetime="2021-01-23">2021-01-23</time></td>
           <td>2021-01-23</td>
           <td>6,668</td>
           <td>27.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.4.1">1.4.1</a> <small>Pre-release</small><time datetime="2020-11-26">2020-11-26</time></td>
+          <td><a href="/versions/neverwinter/1.4.1.html">1.4.1</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.4.1" aria-label="Release notes for 1.4.1">↗</a> <small>Pre-release</small><time datetime="2020-11-26">2020-11-26</time></td>
           <td>2020-11-26</td>
           <td>125</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.3.2">1.3.2</a> <small>Pre-release</small><time datetime="2020-10-26">2020-10-26</time></td>
+          <td><a href="/versions/neverwinter/1.3.2.html">1.3.2</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.3.2" aria-label="Release notes for 1.3.2">↗</a> <small>Pre-release</small><time datetime="2020-10-26">2020-10-26</time></td>
           <td>2020-10-26</td>
           <td>87</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.3.1">1.3.1</a><time datetime="2020-08-17">2020-08-17</time></td>
+          <td><a href="/versions/neverwinter/1.3.1.html">1.3.1</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.3.1" aria-label="Release notes for 1.3.1">↗</a><time datetime="2020-08-17">2020-08-17</time></td>
           <td>2020-08-17</td>
           <td>333</td>
           <td>1.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.3.0">1.3.0</a> <small>Pre-release</small><time datetime="2020-08-17">2020-08-17</time></td>
+          <td><a href="/versions/neverwinter/1.3.0.html">1.3.0</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.3.0" aria-label="Release notes for 1.3.0">↗</a> <small>Pre-release</small><time datetime="2020-08-17">2020-08-17</time></td>
           <td>2020-08-17</td>
           <td>72</td>
           <td>0.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.2.10-1.2.0">1.2.10-1.2.0</a><time datetime="2020-05-15">2020-05-15</time></td>
+          <td><a href="/versions/neverwinter/1.2.10-1.2.0.html">1.2.10-1.2.0</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.2.10-1.2.0" aria-label="Release notes for 1.2.10-1.2.0">↗</a><time datetime="2020-05-15">2020-05-15</time></td>
           <td>2020-05-15</td>
           <td>95</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.2.10">1.2.10</a><time datetime="2020-05-07">2020-05-07</time></td>
+          <td><a href="/versions/neverwinter/1.2.10.html">1.2.10</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.2.10" aria-label="Release notes for 1.2.10">↗</a><time datetime="2020-05-07">2020-05-07</time></td>
           <td>2020-05-07</td>
           <td>112</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.2.9">1.2.9</a><time datetime="2020-01-08">2020-01-08</time></td>
+          <td><a href="/versions/neverwinter/1.2.9.html">1.2.9</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.2.9" aria-label="Release notes for 1.2.9">↗</a><time datetime="2020-01-08">2020-01-08</time></td>
           <td>2020-01-08</td>
           <td>235</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.2.8">1.2.8</a><time datetime="2019-10-28">2019-10-28</time></td>
+          <td><a href="/versions/neverwinter/1.2.8.html">1.2.8</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.2.8" aria-label="Release notes for 1.2.8">↗</a><time datetime="2019-10-28">2019-10-28</time></td>
           <td>2019-10-28</td>
           <td>158</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.2.7">1.2.7</a><time datetime="2019-08-26">2019-08-26</time></td>
+          <td><a href="/versions/neverwinter/1.2.7.html">1.2.7</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.2.7" aria-label="Release notes for 1.2.7">↗</a><time datetime="2019-08-26">2019-08-26</time></td>
           <td>2019-08-26</td>
           <td>141</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.2.5">1.2.5</a><time datetime="2019-07-08">2019-07-08</time></td>
+          <td><a href="/versions/neverwinter/1.2.5.html">1.2.5</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.2.5" aria-label="Release notes for 1.2.5">↗</a><time datetime="2019-07-08">2019-07-08</time></td>
           <td>2019-07-08</td>
           <td>99</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.2.4">1.2.4</a> <small>Pre-release</small><time datetime="2019-06-10">2019-06-10</time></td>
+          <td><a href="/versions/neverwinter/1.2.4.html">1.2.4</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.2.4" aria-label="Release notes for 1.2.4">↗</a> <small>Pre-release</small><time datetime="2019-06-10">2019-06-10</time></td>
           <td>2019-06-10</td>
           <td>75</td>
           <td>0.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.2.3">1.2.3</a> <small>Pre-release</small><time datetime="2019-02-19">2019-02-19</time></td>
+          <td><a href="/versions/neverwinter/1.2.3.html">1.2.3</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.2.3" aria-label="Release notes for 1.2.3">↗</a> <small>Pre-release</small><time datetime="2019-02-19">2019-02-19</time></td>
           <td>2019-02-19</td>
           <td>141</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.2.1">1.2.1</a><time datetime="2018-11-24">2018-11-24</time></td>
+          <td><a href="/versions/neverwinter/1.2.1.html">1.2.1</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.2.1" aria-label="Release notes for 1.2.1">↗</a><time datetime="2018-11-24">2018-11-24</time></td>
           <td>2018-11-24</td>
           <td>149</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/1.2.0">1.2.0</a><time datetime="2018-11-15">2018-11-15</time></td>
+          <td><a href="/versions/neverwinter/1.2.0.html">1.2.0</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/1.2.0" aria-label="Release notes for 1.2.0">↗</a><time datetime="2018-11-15">2018-11-15</time></td>
           <td>2018-11-15</td>
           <td>91</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/v1.1.0">v1.1.0</a><time datetime="2018-09-26">2018-09-26</time></td>
+          <td><a href="/versions/neverwinter/v1.1.0.html">v1.1.0</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/v1.1.0" aria-label="Release notes for v1.1.0">↗</a><time datetime="2018-09-26">2018-09-26</time></td>
           <td>2018-09-26</td>
           <td>95</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/v1.0.1">v1.0.1</a><time datetime="2018-05-31">2018-05-31</time></td>
+          <td><a href="/versions/neverwinter/v1.0.1.html">v1.0.1</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/v1.0.1" aria-label="Release notes for v1.0.1">↗</a><time datetime="2018-05-31">2018-05-31</time></td>
           <td>2018-05-31</td>
           <td>118</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/niv/neverwinter.nim/releases/tag/v1.0.0">v1.0.0</a><time datetime="2017-11-30">2017-11-30</time></td>
+          <td><a href="/versions/neverwinter/v1.0.0.html">v1.0.0</a> <a href="https://github.com/niv/neverwinter.nim/releases/tag/v1.0.0" aria-label="Release notes for v1.0.0">↗</a><time datetime="2017-11-30">2017-11-30</time></td>
           <td>2017-11-30</td>
           <td>142</td>
           <td>0.6%</td>
@@ -606,6 +651,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>4</dd><dt>Transitive dependencies</dt><dd>3</dd><dt>Unique dependencies</dt><dd>7</dd><dt>Maximum depth</dt><dd>3</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>4</dd></dl>
+    
+    
+    <a href="/compare.html?packages=neverwinter#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to neverwinter</h3><ul><li><a href="/pkg/opendocs.html">opendocs</a> <small>#reader</small></li><li><a href="/pkg/xlsx.html">xlsx</a> <small>#reader</small></li><li><a href="/pkg/gdext.html">gdext</a> <small>#game</small></li></ul><a href="/compare.html?packages=neverwinter,opendocs,xlsx,gdext">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/docopt.html">docopt</a> <small>3 shared consumers</small></li><li><a href="/pkg/glob.html">glob</a> <small>2 shared consumers</small></li><li><a href="/pkg/nwnt.html">nwnt</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/norx.html">norx</a> <small>#game</small></li><li><a href="/pkg/sokol.html">sokol</a> <small>#game</small></li><li><a href="/pkg/waku.html">waku</a> <small>tools</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/nasher.html">nasher</a> <small>uses checksums</small></li><li><a href="/pkg/layonara_nwn.html">layonara_nwn</a> <small>uses docopt</small></li><li><a href="/pkg/boogie.html">boogie</a> <small>uses db_connector</small></li></ul></section><section><h3>Other projects by this owner</h3><ul><li><a href="/pkg/jser.html">jser</a></li><li><a href="/pkg/websocket.html">websocket</a></li><li><a href="/pkg/ed25519.html">ed25519</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-neverwinternim">neverwinter.nim</h1>
@@ -676,7 +726,16 @@ interested in.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

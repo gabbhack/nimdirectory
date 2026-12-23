@@ -1,0 +1,1 @@
+[{"id":"dnsclient-a93393ba20f51408","package":"dnsclient","code":"import dnsclient\n\nlet client = newDNSClient()\nlet resp = client.sendQuery(\"txt.example.huy.im\", TXT)\nassert resp.answers[0].kind == TXT\nlet rr = TXTRecord(resp.answers[0])\nassert rr.data == \"dnsclient.nim\"","imports":["dnsclient"],"url":"/examples/?example=dnsclient-a93393ba20f51408"}]

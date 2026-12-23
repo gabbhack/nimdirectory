@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,38 +59,45 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:lutra"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:lutra"
            data-pagefind-sort="catalog:1309" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">lutra</h1>
-      <span class="version">0.1.0</span>
+      <h1 itemprop="name">lutra</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/Lutra-Nim/Lutra">
+      <span class="version">dev 0.1.0</span>
       
       
     </div>
-    <p>A Nim-only bare-metal stack for microcontrollers</p>
+    <p itemprop="description">A Nim-only bare-metal stack for microcontrollers</p>
+    <div class="package-actions">
+      <button type="button" data-follow="lutra" hidden>☆ Follow</button>
+      <button type="button" data-compare="lutra">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=embedded">embedded</a>
+        <a class="tag" href="/categories/embedded.html">embedded</a>
       
-        <a class="tag" href="/?tag=microcontroller">microcontroller</a>
+        <a class="tag" href="/categories/microcontroller.html">microcontroller</a>
       
-        <a class="tag" href="/?tag=mcu">mcu</a>
+        <a class="tag" href="/categories/mcu.html">mcu</a>
       
-        <a class="tag" href="/?tag=hal">hal</a>
+        <a class="tag" href="/categories/hal.html">hal</a>
       
-        <a class="tag" href="/?tag=bare-metal">bare-metal</a>
+        <a class="tag" href="/categories/bare-metal.html">bare-metal</a>
       
-        <a class="tag" href="/?tag=risc-v">risc-v</a>
+        <a class="tag" href="/categories/risc-v.html">risc-v</a>
       
-        <a class="tag" href="/?tag=arm">arm</a>
+        <a class="tag" href="/categories/arm.html">arm</a>
       
-        <a class="tag" href="/?tag=esp32">esp32</a>
+        <a class="tag" href="/categories/esp32.html">esp32</a>
       
-        <a class="tag" href="/?tag=stm32">stm32</a>
+        <a class="tag" href="/categories/stm32.html">stm32</a>
       
-        <a class="tag" href="/?tag=lutra">lutra</a>
+        <a class="tag" href="/categories/lutra.html">lutra</a>
       
     </div>
   </section>
@@ -125,14 +141,19 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Garrett Kinman</dd>
-          <dt>Owner</dt> <dd>Lutra-Nim</dd>
+          <dt>Owner</dt> <dd><a href="/author/lutra-nim.html">Lutra-Nim</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-11-07</dd>
           <dt>Stars</dt> <dd>11</dd>
           
           <dt>Forks</dt> <dd>0</dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.2.6</dd>
+          <dt>Development</dt> <dd>0.1.0</dd>
+          
+          
+          <dt>Latest Git tag</dt> <dd>v0.1.0</dd>
           
           <dt>Manifest</dt> <dd><a href="https://github.com/Lutra-Nim/Lutra/blob/HEAD/lutra.nimble">lutra.nimble</a></dd>
           
@@ -141,7 +162,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.2.6</a></li>
             
@@ -154,12 +175,31 @@
           <ul><li><a href="/pkg/lutra_lsm6ds33.html">lutra_lsm6ds33</a></li><li><a href="/pkg/lutra_lis3mdl.html">lutra_lis3mdl</a></li><li><a href="/pkg/lutra_espat.html">lutra_espat</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/lutra.xml">RSS</a> · <a href="/feed/pkg/lutra.atom.xml">Atom</a> · <a href="/api/v1/packages/lutra.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/lutra/version.svg" alt="Nim Directory · dev 0.1.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/lutra/version.svg)](https://nimble.eu.org/pkg/lutra.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/lutra/used.svg" alt="used by · 3">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/lutra/used.svg)](https://nimble.eu.org/pkg/lutra.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/lutra/nim.svg" alt="Nim · &gt;= 2.2.6">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/lutra/nim.svg)](https://nimble.eu.org/pkg/lutra.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/lutra/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/lutra/docs.svg)](https://nimble.eu.org/pkg/lutra.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/lutra/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/lutra/coverage.svg)](https://nimble.eu.org/pkg/lutra.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/lutra/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/lutra/dependencies.svg)](https://nimble.eu.org/pkg/lutra.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/lutra/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/lutra/builds.svg)](https://nimble.eu.org/pkg/lutra.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=lutra">Examples <span>7</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           
         
         <a href="https://github.com/Lutra-Nim/Lutra/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -174,10 +214,16 @@
   <p>Repository created 2026-10-12. <a href="/about.html#statistics">How stats are collected</a></p>
   
   
+  <div class="ix"><p>Registered in Nimble on 2026-10-19.</p><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>3</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>3</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>7</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   <p>No historical observations available yet.</p>
 </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>3</dd></dl>
+    
+    
+    <a href="/compare.html?packages=lutra#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to lutra</h3><ul><li><a href="/pkg/steady.html">steady</a> <small>#embedded</small></li><li><a href="/pkg/nesper.html">nesper</a> <small>#embedded</small></li><li><a href="/pkg/avrman.html">avrman</a> <small>#embedded</small></li></ul><a href="/compare.html?packages=lutra,steady,nesper,avrman">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/avr_io.html">avr_io</a> <small>#embedded</small></li><li><a href="/pkg/mcu_utils.html">mcu_utils</a> <small>#embedded</small></li><li><a href="/pkg/lwhttp.html">lwhttp</a> <small>#embedded</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/lutra_espat.html">lutra_espat</a> <small>#embedded</small></li><li><a href="/pkg/lutra_lis3mdl.html">lutra_lis3mdl</a> <small>#embedded</small></li><li><a href="/pkg/lutra_lsm6ds33.html">lutra_lsm6ds33</a> <small>#embedded</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/lutra_espat.html">lutra_espat</a></li><li><a href="/pkg/steady.html">steady</a></li><li><a href="/pkg/lutra_lis3mdl.html">lutra_lis3mdl</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-lutra">Lutra</h1>
@@ -447,7 +493,16 @@ uart1.init(tx = <span class="hljs-type">IO6</span>, rx = <span class="hljs-type"
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

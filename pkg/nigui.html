@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,24 +59,31 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nigui"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:nigui"
            data-pagefind-sort="catalog:1551" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">nigui</h1>
-      <span class="version">0.2.8</span>
+      <h1 itemprop="name">nigui</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/simonkrauter/NiGui">
+      <span class="version">dev 0.2.8</span>
       
       
     </div>
-    <p>NiGui is a cross-platform, desktop GUI toolkit using native widgets.</p>
+    <p itemprop="description">NiGui is a cross-platform, desktop GUI toolkit using native widgets.</p>
+    <div class="package-actions">
+      <button type="button" data-follow="nigui" hidden>☆ Follow</button>
+      <button type="button" data-compare="nigui">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=gui">gui</a>
+        <a class="tag" href="/categories/gui.html">gui</a>
       
-        <a class="tag" href="/?tag=windows">windows</a>
+        <a class="tag" href="/categories/windows.html">windows</a>
       
-        <a class="tag" href="/?tag=gtk">gtk</a>
+        <a class="tag" href="/categories/gtk.html">gtk</a>
       
     </div>
   </section>
@@ -104,30 +120,35 @@
         
         <span role="status" id="copy-result"></span>
         <div class="project-links">
-          <a href="https://github.com/trustable-code/NiGui">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          <a href="https://github.com/simonkrauter/NiGui">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
           
-          
+          <a href="https://github.com/trustable-code/NiGui">Website <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
         </div>
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Simon Krauter</dd>
-          <dt>Owner</dt> <dd>trustable-code</dd>
+          <dt>Owner</dt> <dd><a href="/author/simonkrauter.html">simonkrauter</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-12-04</dd>
           <dt>Stars</dt> <dd>791</dd>
           
           <dt>Forks</dt> <dd>54</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/simonkrauter/NiGui/releases/tag/v0.2.8">v0.2.8</a></dd>
-          <dt>Manifest</dt> <dd><a href="https://github.com/trustable-code/NiGui/blob/HEAD/nigui.nimble">nigui.nimble</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.0.0</dd>
+          <dt>Development</dt> <dd>0.2.8</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/simonkrauter/NiGui/releases/tag/v0.2.8">v0.2.8</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v0.2.8</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/simonkrauter/NiGui/blob/HEAD/nigui.nimble">nigui.nimble</a></dd>
           
         </dl>
       </details>
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.0.0</a></li>
             
@@ -136,26 +157,45 @@
       
       
         <details class="related" id="used-by">
-          <summary>Used by (3)</summary>
-          <ul><li><a href="/pkg/hashbrowns.html">hashbrowns</a></li><li><a href="/pkg/uspokoysa.html">uspokoysa</a></li><li><a href="/pkg/xgui.html">xgui</a></li></ul>
+          <summary>Used by (4)</summary>
+          <ul><li><a href="/pkg/hashbrowns.html">hashbrowns</a></li><li><a href="/pkg/fision.html">fision</a></li><li><a href="/pkg/uspokoysa.html">uspokoysa</a></li><li><a href="/pkg/xgui.html">xgui</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/nigui.xml">RSS</a> · <a href="/feed/pkg/nigui.atom.xml">Atom</a> · <a href="/api/v1/packages/nigui.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/nigui/version.svg" alt="Nim Directory · v0.2.8">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/nigui/version.svg)](https://nimble.eu.org/pkg/nigui.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nigui/used.svg" alt="used by · 4">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/nigui/used.svg)](https://nimble.eu.org/pkg/nigui.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nigui/nim.svg" alt="Nim · &gt;= 1.0.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/nigui/nim.svg)](https://nimble.eu.org/pkg/nigui.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nigui/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/nigui/docs.svg)](https://nimble.eu.org/pkg/nigui.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nigui/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/nigui/coverage.svg)](https://nimble.eu.org/pkg/nigui.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nigui/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/nigui/dependencies.svg)](https://nimble.eu.org/pkg/nigui.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nigui/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/nigui/builds.svg)](https://nimble.eu.org/pkg/nigui.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>9</span></a>
         
-        <a href="https://github.com/trustable-code/NiGui/blob/HEAD/readme.md" class="source-link" aria-label="View README source">Source ↗</a>
+        <a href="https://github.com/simonkrauter/NiGui/blob/HEAD/readme.md" class="source-link" aria-label="View README source">Source ↗</a>
       </nav>
       <section id="activity" class="repo-panel" aria-label="Repository activity">
   <dl class="repo-metrics">
-    <div><dt>Stars</dt><dd><a href="https://github.com/trustable-code/NiGui/stargazers">791</a></dd></div>
-    <div><dt>Forks</dt><dd><a href="https://github.com/trustable-code/NiGui/forks">54</a></dd></div>
-    <div><dt>Open issues</dt><dd><a href="https://github.com/trustable-code/NiGui/issues">60</a></dd></div>
-    <div><dt>Open PRs</dt><dd><a href="https://github.com/trustable-code/NiGui/pulls">5</a></dd></div>
+    <div><dt>Stars</dt><dd><a href="https://github.com/simonkrauter/NiGui/stargazers">791</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/simonkrauter/NiGui/forks">54</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/simonkrauter/NiGui/issues">60</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/simonkrauter/NiGui/pulls">5</a></dd></div>
   </dl>
   <p>Repository created 2017-07-01. <a href="/about.html#statistics">How stats are collected</a></p>
   
@@ -181,6 +221,11 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2017-07-06.</p><section class="ix-section"><h2>Development</h2><p>Year through 2026-12-23 · commits on the default branch and identified GitHub contributors. New contributors are compared to the prior year.</p><dl class="ix-metrics"><div><dt>Commits · 30d</dt><dd>1</dd></div><div><dt>90d</dt><dd>1</dd></div><div><dt>365d</dt><dd>5</dd></div><div><dt>Active days</dt><dd>4</dd></div><div><dt>Contributors</dt><dd>3</dd></div><div><dt>New</dt><dd>2</dd></div></dl><svg class="ix-calendar" viewBox="0 0 530 70" role="img" aria-label="Commit activity by day, 2025-12-24 to 2026-12-23"><rect x="80" y="50" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-02-23 · 1</title></rect><rect x="90" y="0" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-02-25 · 1</title></rect><rect x="140" y="60" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-04-07 · 2</title></rect><rect x="490" y="20" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-12-04 · 1</title></rect></svg>
+    <details><summary>Commit counts by active day</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Commits">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Commits</th></tr></thead>
+    <tbody><tr><td>2026-02-23</td><td>1</td></tr><tr><td>2026-02-25</td><td>1</td></tr><tr><td>2026-04-07</td><td>2</td></tr><tr><td>2026-12-04</td><td>1</td></tr></tbody></table>
+  </div></div></details></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-23 · median hours for replies, closes and merges. </p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>2</dd></div><div><dt>Issues closed</dt><dd>1</dd></div><div><dt>First reply · h</dt><dd>—</dd></div><div><dt>Issue close · h</dt><dd>5,353.2</dd></div><div><dt>PR merge · h</dt><dd>36.3</dd></div><div><dt>PR reply rate</dt><dd>100%</dd></div><div><dt>Oldest open · days</dt><dd>3,446</dd></div></dl></section><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>1,029</dd></div><div><dt>Commits since release</dt><dd>30</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>4</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -193,63 +238,63 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/simonkrauter/NiGui/releases/tag/v0.2.8">v0.2.8</a><time datetime="2024-02-28">2024-02-28</time></td>
+          <td><a href="/versions/nigui/v0.2.8.html">v0.2.8</a> <a href="https://github.com/simonkrauter/NiGui/releases/tag/v0.2.8" aria-label="Release notes for v0.2.8">↗</a><time datetime="2024-02-28">2024-02-28</time></td>
           <td>2024-02-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/simonkrauter/NiGui/releases/tag/v0.2.7">v0.2.7</a><time datetime="2023-05-30">2023-05-30</time></td>
+          <td><a href="/versions/nigui/v0.2.7.html">v0.2.7</a> <a href="https://github.com/simonkrauter/NiGui/releases/tag/v0.2.7" aria-label="Release notes for v0.2.7">↗</a><time datetime="2023-05-30">2023-05-30</time></td>
           <td>2023-05-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/simonkrauter/NiGui/releases/tag/v0.2.6">v0.2.6</a><time datetime="2022-05-09">2022-05-09</time></td>
+          <td><a href="/versions/nigui/v0.2.6.html">v0.2.6</a> <a href="https://github.com/simonkrauter/NiGui/releases/tag/v0.2.6" aria-label="Release notes for v0.2.6">↗</a><time datetime="2022-05-09">2022-05-09</time></td>
           <td>2022-05-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/simonkrauter/NiGui/releases/tag/v0.2.5">v0.2.5</a><time datetime="2021-01-29">2021-01-29</time></td>
+          <td><a href="/versions/nigui/v0.2.5.html">v0.2.5</a> <a href="https://github.com/simonkrauter/NiGui/releases/tag/v0.2.5" aria-label="Release notes for v0.2.5">↗</a><time datetime="2021-01-29">2021-01-29</time></td>
           <td>2021-01-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/simonkrauter/NiGui/releases/tag/v0.2.4">v0.2.4</a><time datetime="2020-01-23">2020-01-23</time></td>
+          <td><a href="/versions/nigui/v0.2.4.html">v0.2.4</a> <a href="https://github.com/simonkrauter/NiGui/releases/tag/v0.2.4" aria-label="Release notes for v0.2.4">↗</a><time datetime="2020-01-23">2020-01-23</time></td>
           <td>2020-01-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/simonkrauter/NiGui/releases/tag/v0.2.3">v0.2.3</a><time datetime="2019-12-26">2019-12-26</time></td>
+          <td><a href="/versions/nigui/v0.2.3.html">v0.2.3</a> <a href="https://github.com/simonkrauter/NiGui/releases/tag/v0.2.3" aria-label="Release notes for v0.2.3">↗</a><time datetime="2019-12-26">2019-12-26</time></td>
           <td>2019-12-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/simonkrauter/NiGui/releases/tag/v0.2.2">v0.2.2</a><time datetime="2019-11-25">2019-11-25</time></td>
+          <td><a href="/versions/nigui/v0.2.2.html">v0.2.2</a> <a href="https://github.com/simonkrauter/NiGui/releases/tag/v0.2.2" aria-label="Release notes for v0.2.2">↗</a><time datetime="2019-11-25">2019-11-25</time></td>
           <td>2019-11-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/simonkrauter/NiGui/releases/tag/v0.2.1">v0.2.1</a><time datetime="2019-11-08">2019-11-08</time></td>
+          <td><a href="/versions/nigui/v0.2.1.html">v0.2.1</a> <a href="https://github.com/simonkrauter/NiGui/releases/tag/v0.2.1" aria-label="Release notes for v0.2.1">↗</a><time datetime="2019-11-08">2019-11-08</time></td>
           <td>2019-11-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/simonkrauter/NiGui/releases/tag/v0.2.0">v0.2.0</a><time datetime="2019-11-03">2019-11-03</time></td>
+          <td><a href="/versions/nigui/v0.2.0.html">v0.2.0</a> <a href="https://github.com/simonkrauter/NiGui/releases/tag/v0.2.0" aria-label="Release notes for v0.2.0">↗</a><time datetime="2019-11-03">2019-11-03</time></td>
           <td>2019-11-03</td>
           <td>—</td>
           
@@ -257,10 +302,15 @@
       
       </tbody>
     </table>
-    <p>— No asset count available. <a href="https://github.com/trustable-code/NiGui/releases">All releases on GitHub ↗</a></p>
+    <p>— No asset count available. <a href="https://github.com/simonkrauter/NiGui/releases">All releases on GitHub ↗</a></p>
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>4</dd></dl>
+    
+    
+    <a href="/compare.html?packages=nigui#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to nigui</h3><ul><li><a href="/pkg/wNim.html">wNim</a> <small>#gui</small></li><li><a href="/pkg/nimx.html">nimx</a> <small>#gui</small></li><li><a href="/pkg/fidget2.html">fidget2</a> <small>#gui</small></li></ul><a href="/compare.html?packages=nigui,wNim,nimx,fidget2">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/nimcrypto.html">nimcrypto</a> <small>2 shared consumers</small></li><li><a href="/pkg/regex.html">regex</a> <small>2 shared consumers</small></li><li><a href="/pkg/illwill.html">illwill</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/uirelays.html">uirelays</a> <small>#gui</small></li><li><a href="/pkg/owlkettle.html">owlkettle</a> <small>#gui</small></li><li><a href="/pkg/tinyfiledialogs.html">tinyfiledialogs</a> <small>#gui</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/jazzy_desktop.html">jazzy_desktop</a> <small>#gui</small></li><li><a href="/pkg/shapeshifter-nim.html">shapeshifter-nim</a> <small>#gui</small></li><li><a href="/pkg/wdgui.html">wdgui</a> <small>#gui</small></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-nigui">NiGui</h1>
@@ -343,7 +393,7 @@ Generated binaries (exe files) include NiGui and do not need external libraries.
 </ul>
 <p>Contact: see <a href="https://github.com/trustable-code">https://github.com/trustable-code</a></p>
 <h2 id="readme-faq">FAQ</h2>
-<p><a href="https://github.com/trustable-code/NiGui/blob/HEAD/faq.md">FAQ</a></p>
+<p><a href="https://github.com/simonkrauter/NiGui/blob/HEAD/faq.md">FAQ</a></p>
 <h2 id="readme-license">License</h2>
 <p>NiGui is FLOSS (free and open-source software).<br />
 All files in this repository are licensed under the <a href="https://opensource.org/licenses/MIT">MIT License</a>. As a result you may use any compatible license (essentially any license) for your own programs developed with NiGui. You are explicitly permitted to develop commercial applications using NiGui.<br />
@@ -357,7 +407,16 @@ Copyright 2017-2020 Simon Krauter and contributors</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

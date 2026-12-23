@@ -1,0 +1,1 @@
+[{"id":"testdiff-9ea37285db2c3938","package":"testdiff","code":"import pkg/testdiff\n\ntype\n  Node = ref object\n    val: int\n    children: seq[Node]\n\nlet\n  treeA = Node(val: 3, children: @[Node(val: 5)])\n  treeB = Node(val: 3, children: @[Node(val: 7)])\n\necho $diffObjects(treeA, treeB)","imports":["pkg/testdiff"],"url":"/examples/?example=testdiff-9ea37285db2c3938"}]

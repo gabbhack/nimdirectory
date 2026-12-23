@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,28 +59,35 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:jnim"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:jnim"
            data-pagefind-sort="catalog:1106" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">jnim</h1>
-      <span class="version">0.5.3</span>
+      <h1 itemprop="name">jnim</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/yglukhov/jnim">
+      <span class="version">dev 0.5.3</span>
       
       
     </div>
-    <p>Nim - Java bridge</p>
+    <p itemprop="description">Nim - Java bridge</p>
+    <div class="package-actions">
+      <button type="button" data-follow="jnim" hidden>☆ Follow</button>
+      <button type="button" data-compare="jnim">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=library">library</a>
+        <a class="tag" href="/categories/library.html">library</a>
       
-        <a class="tag" href="/?tag=java">java</a>
+        <a class="tag" href="/categories/java.html">java</a>
       
-        <a class="tag" href="/?tag=jvm">jvm</a>
+        <a class="tag" href="/categories/jvm.html">jvm</a>
       
-        <a class="tag" href="/?tag=bridge">bridge</a>
+        <a class="tag" href="/categories/bridge.html">bridge</a>
       
-        <a class="tag" href="/?tag=bindings">bindings</a>
+        <a class="tag" href="/categories/bindings.html">bindings</a>
       
     </div>
   </section>
@@ -115,15 +131,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Anatoly Galiulin, Yuriy Glukhov</dd>
-          <dt>Owner</dt> <dd>yglukhov</dd>
+          <dt>Owner</dt> <dd><a href="/author/yglukhov.html">yglukhov</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2025-08-19</dd>
           <dt>Stars</dt> <dd>211</dd>
           
           <dt>Forks</dt> <dd>15</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/yglukhov/jnim/releases/tag/v0.5.3">v0.5.3</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 0.19</dd>
+          <dt>Development</dt> <dd>0.5.3</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/yglukhov/jnim/releases/tag/v0.5.3">v0.5.3</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v0.5.3</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/yglukhov/jnim/blob/HEAD/jnim.nimble">jnim.nimble</a></dd>
           
         </dl>
@@ -131,7 +152,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 0.19</a></li>
             
@@ -144,12 +165,31 @@
           <ul><li><a href="/pkg/nimx.html">nimx</a></li><li><a href="/pkg/sound.html">sound</a></li><li><a href="/pkg/norx.html">norx</a></li><li><a href="/pkg/happyx-native.html">happyx-native</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/jnim.xml">RSS</a> · <a href="/feed/pkg/jnim.atom.xml">Atom</a> · <a href="/api/v1/packages/jnim.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/jnim/version.svg" alt="Nim Directory · v0.5.3">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/jnim/version.svg)](https://nimble.eu.org/pkg/jnim.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/jnim/used.svg" alt="used by · 4">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/jnim/used.svg)](https://nimble.eu.org/pkg/jnim.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/jnim/nim.svg" alt="Nim · &gt;= 0.19">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/jnim/nim.svg)](https://nimble.eu.org/pkg/jnim.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/jnim/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/jnim/docs.svg)](https://nimble.eu.org/pkg/jnim.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/jnim/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/jnim/coverage.svg)](https://nimble.eu.org/pkg/jnim.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/jnim/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/jnim/dependencies.svg)](https://nimble.eu.org/pkg/jnim.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/jnim/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/jnim/builds.svg)](https://nimble.eu.org/pkg/jnim.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=jnim">Examples <span>1</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>19</span></a>
         
         <a href="https://github.com/yglukhov/jnim/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -199,6 +239,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2015-05-05.</p><section class="ix-section"><h2>Development</h2><p>Year through 2026-12-23 · commits on the default branch and identified GitHub contributors. New contributors are compared to the prior year.</p><dl class="ix-metrics"><div><dt>Commits · 30d</dt><dd>0</dd></div><div><dt>90d</dt><dd>0</dd></div><div><dt>365d</dt><dd>0</dd></div><div><dt>Active days</dt><dd>0</dd></div><div><dt>Contributors</dt><dd>0</dd></div><div><dt>New</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-23 · median hours for replies, closes and merges. </p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>0</dd></div><div><dt>Issues closed</dt><dd>0</dd></div><div><dt>First reply · h</dt><dd>—</dd></div><div><dt>Issue close · h</dt><dd>—</dd></div><div><dt>PR merge · h</dt><dd>—</dd></div><div><dt>PR reply rate</dt><dd>—</dd></div><div><dt>Oldest open · days</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>491</dd></div><div><dt>Commits since release</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>2</dd></div><div><dt>Other owners</dt><dd>1</dd></div><div><dt>All levels · packages</dt><dd>5</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>1</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -211,133 +252,133 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/yglukhov/jnim/releases/tag/v0.5.3">v0.5.3</a><time datetime="2025-08-19">2025-08-19</time></td>
+          <td><a href="/versions/jnim/v0.5.3.html">v0.5.3</a> <a href="https://github.com/yglukhov/jnim/releases/tag/v0.5.3" aria-label="Release notes for v0.5.3">↗</a><time datetime="2025-08-19">2025-08-19</time></td>
           <td>2025-08-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/yglukhov/jnim/releases/tag/v0.5.2">v0.5.2</a><time datetime="2023-04-28">2023-04-28</time></td>
+          <td><a href="/versions/jnim/v0.5.2.html">v0.5.2</a> <a href="https://github.com/yglukhov/jnim/releases/tag/v0.5.2" aria-label="Release notes for v0.5.2">↗</a><time datetime="2023-04-28">2023-04-28</time></td>
           <td>2023-04-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/yglukhov/jnim/releases/tag/v0.5.1">v0.5.1</a><time datetime="2019-09-23">2019-09-23</time></td>
+          <td><a href="/versions/jnim/v0.5.1.html">v0.5.1</a> <a href="https://github.com/yglukhov/jnim/releases/tag/v0.5.1" aria-label="Release notes for v0.5.1">↗</a><time datetime="2019-09-23">2019-09-23</time></td>
           <td>2019-09-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/yglukhov/jnim/releases/tag/v0.5">v0.5</a><time datetime="2019-08-01">2019-08-01</time></td>
+          <td><a href="/versions/jnim/v0.5.html">v0.5</a> <a href="https://github.com/yglukhov/jnim/releases/tag/v0.5" aria-label="Release notes for v0.5">↗</a><time datetime="2019-08-01">2019-08-01</time></td>
           <td>2019-08-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/yglukhov/jnim/releases/tag/v0.4.2">v0.4.2</a><time datetime="2018-11-04">2018-11-04</time></td>
+          <td><a href="/versions/jnim/v0.4.2.html">v0.4.2</a> <a href="https://github.com/yglukhov/jnim/releases/tag/v0.4.2" aria-label="Release notes for v0.4.2">↗</a><time datetime="2018-11-04">2018-11-04</time></td>
           <td>2018-11-04</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/yglukhov/jnim/releases/tag/v0.4.1">v0.4.1</a><time datetime="2018-10-01">2018-10-01</time></td>
+          <td><a href="/versions/jnim/v0.4.1.html">v0.4.1</a> <a href="https://github.com/yglukhov/jnim/releases/tag/v0.4.1" aria-label="Release notes for v0.4.1">↗</a><time datetime="2018-10-01">2018-10-01</time></td>
           <td>2018-10-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/yglukhov/jnim/releases/tag/v0.4.0">v0.4.0</a><time datetime="2017-12-17">2017-12-17</time></td>
+          <td><a href="/versions/jnim/v0.4.0.html">v0.4.0</a> <a href="https://github.com/yglukhov/jnim/releases/tag/v0.4.0" aria-label="Release notes for v0.4.0">↗</a><time datetime="2017-12-17">2017-12-17</time></td>
           <td>2017-12-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/yglukhov/jnim/releases/tag/v0.3.6">v0.3.6</a><time datetime="2017-11-14">2017-11-14</time></td>
+          <td><a href="/versions/jnim/v0.3.6.html">v0.3.6</a> <a href="https://github.com/yglukhov/jnim/releases/tag/v0.3.6" aria-label="Release notes for v0.3.6">↗</a><time datetime="2017-11-14">2017-11-14</time></td>
           <td>2017-11-14</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/yglukhov/jnim/releases/tag/v0.3.5">v0.3.5</a><time datetime="2017-11-02">2017-11-02</time></td>
+          <td><a href="/versions/jnim/v0.3.5.html">v0.3.5</a> <a href="https://github.com/yglukhov/jnim/releases/tag/v0.3.5" aria-label="Release notes for v0.3.5">↗</a><time datetime="2017-11-02">2017-11-02</time></td>
           <td>2017-11-02</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/yglukhov/jnim/releases/tag/v0.3.4">v0.3.4</a><time datetime="2017-09-22">2017-09-22</time></td>
+          <td><a href="/versions/jnim/v0.3.4.html">v0.3.4</a> <a href="https://github.com/yglukhov/jnim/releases/tag/v0.3.4" aria-label="Release notes for v0.3.4">↗</a><time datetime="2017-09-22">2017-09-22</time></td>
           <td>2017-09-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/yglukhov/jnim/releases/tag/v0.3.3">v0.3.3</a><time datetime="2017-07-28">2017-07-28</time></td>
+          <td><a href="/versions/jnim/v0.3.3.html">v0.3.3</a> <a href="https://github.com/yglukhov/jnim/releases/tag/v0.3.3" aria-label="Release notes for v0.3.3">↗</a><time datetime="2017-07-28">2017-07-28</time></td>
           <td>2017-07-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/yglukhov/jnim/releases/tag/v0.3.2">v0.3.2</a><time datetime="2017-06-30">2017-06-30</time></td>
+          <td><a href="/versions/jnim/v0.3.2.html">v0.3.2</a> <a href="https://github.com/yglukhov/jnim/releases/tag/v0.3.2" aria-label="Release notes for v0.3.2">↗</a><time datetime="2017-06-30">2017-06-30</time></td>
           <td>2017-06-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/yglukhov/jnim/releases/tag/v0.3.1">v0.3.1</a><time datetime="2017-05-17">2017-05-17</time></td>
+          <td><a href="/versions/jnim/v0.3.1.html">v0.3.1</a> <a href="https://github.com/yglukhov/jnim/releases/tag/v0.3.1" aria-label="Release notes for v0.3.1">↗</a><time datetime="2017-05-17">2017-05-17</time></td>
           <td>2017-05-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/yglukhov/jnim/releases/tag/v0.3.0">v0.3.0</a><time datetime="2017-02-07">2017-02-07</time></td>
+          <td><a href="/versions/jnim/v0.3.0.html">v0.3.0</a> <a href="https://github.com/yglukhov/jnim/releases/tag/v0.3.0" aria-label="Release notes for v0.3.0">↗</a><time datetime="2017-02-07">2017-02-07</time></td>
           <td>2017-02-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/yglukhov/jnim/releases/tag/v0.2.6">v0.2.6</a><time datetime="2017-01-26">2017-01-26</time></td>
+          <td><a href="/versions/jnim/v0.2.6.html">v0.2.6</a> <a href="https://github.com/yglukhov/jnim/releases/tag/v0.2.6" aria-label="Release notes for v0.2.6">↗</a><time datetime="2017-01-26">2017-01-26</time></td>
           <td>2017-01-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/yglukhov/jnim/releases/tag/v0.2.5">v0.2.5</a><time datetime="2016-12-21">2016-12-21</time></td>
+          <td><a href="/versions/jnim/v0.2.5.html">v0.2.5</a> <a href="https://github.com/yglukhov/jnim/releases/tag/v0.2.5" aria-label="Release notes for v0.2.5">↗</a><time datetime="2016-12-21">2016-12-21</time></td>
           <td>2016-12-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/yglukhov/jnim/releases/tag/v0.2.4">v0.2.4</a><time datetime="2016-12-06">2016-12-06</time></td>
+          <td><a href="/versions/jnim/v0.2.4.html">v0.2.4</a> <a href="https://github.com/yglukhov/jnim/releases/tag/v0.2.4" aria-label="Release notes for v0.2.4">↗</a><time datetime="2016-12-06">2016-12-06</time></td>
           <td>2016-12-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/yglukhov/jnim/releases/tag/v0.2.3">v0.2.3</a><time datetime="2016-12-06">2016-12-06</time></td>
+          <td><a href="/versions/jnim/v0.2.3.html">v0.2.3</a> <a href="https://github.com/yglukhov/jnim/releases/tag/v0.2.3" aria-label="Release notes for v0.2.3">↗</a><time datetime="2016-12-06">2016-12-06</time></td>
           <td>2016-12-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/yglukhov/jnim/releases/tag/v0.2.2">v0.2.2</a><time datetime="2016-11-10">2016-11-10</time></td>
+          <td><a href="/versions/jnim/v0.2.2.html">v0.2.2</a> <a href="https://github.com/yglukhov/jnim/releases/tag/v0.2.2" aria-label="Release notes for v0.2.2">↗</a><time datetime="2016-11-10">2016-11-10</time></td>
           <td>2016-11-10</td>
           <td>—</td>
           
@@ -349,6 +390,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>5</dd></dl>
+    
+    
+    <a href="/compare.html?packages=jnim#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to jnim</h3><ul><li><a href="/pkg/nimpy.html">nimpy</a> <small>#bridge</small></li><li><a href="/pkg/nimjl.html">nimjl</a> <small>#bridge</small></li><li><a href="/pkg/metacall.html">metacall</a> <small>#java</small></li></ul><a href="/compare.html?packages=jnim,nimpy,nimjl,metacall">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/jsbind.html">jsbind</a> <small>1 shared consumer</small></li><li><a href="/pkg/cligen.html">cligen</a> <small>1 shared consumer</small></li><li><a href="/pkg/checksums.html">checksums</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/treesitter_java.html">treesitter_java</a> <small>#java</small></li><li><a href="/pkg/rnim.html">rnim</a> <small>#bridge</small></li><li><a href="/pkg/foundry_compilers_nim.html">foundry_compilers_nim</a> <small>#bridge</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/jv.html">jv</a> <small>#java</small></li><li><a href="/pkg/nimts.html">nimts</a> <small>#bindings</small></li><li><a href="/pkg/cursorsdk.html">cursorsdk</a> <small>bridge</small></li></ul></section><section><h3>Other projects by this owner</h3><ul><li><a href="/pkg/nimpy.html">nimpy</a></li><li><a href="/pkg/jsbind.html">jsbind</a></li><li><a href="/pkg/cassandra.html">cassandra</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-jnim---jni-library-for-nim-language--">jnim - JNI library for Nim language <a href="https://github.com/yglukhov/jnim/actions?query=branch%3Amaster"><img src="https://github.com/yglukhov/jnim/workflows/CI/badge.svg?branch=master" alt="Build Status" loading="lazy" /></a> <a href="https://github.com/yglukhov/nimble-tag"><img src="https://raw.githubusercontent.com/yglukhov/nimble-tag/master/nimble.png" alt="nimble" loading="lazy" /></a></h1>
@@ -393,7 +439,16 @@ shows how to use high level API.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

@@ -1,0 +1,1641 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>std/tables · Standard library 2.4.4 · Nim Directory</title>
+  <meta name="description" content="std/tables in Standard library 2.4.4. 162 API symbols, signatures and source links.">
+  <link rel="canonical" href="https://nimble.eu.org/docs/std/2.4.4/m-1847303fe789.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="std/tables · Standard library 2.4.4 · Nim Directory">
+  <meta property="og:description" content="std/tables in Standard library 2.4.4. 162 API symbols, signatures and source links.">
+  <meta property="og:url" content="https://nimble.eu.org/docs/std/2.4.4/m-1847303fe789.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="std/tables · Standard library 2.4.4 · Nim Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="std/tables · Standard library 2.4.4 · Nim Directory">
+  <meta name="twitter:description" content="std/tables in Standard library 2.4.4. 162 API symbols, signatures and source links.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta name="twitter:image:alt" content="std/tables · Standard library 2.4.4 · Nim Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
+    <div class="docs">
+    <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/std/2.4.4/">Standard library 2.4.4</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">2.4.4</strong></nav>
+      <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>6</small></li><li><a href="#kind-proc">Procedures</a><small>121</small></li><li><a href="#kind-template">Templates</a><small>4</small></li><li><a href="#kind-iterator">Iterators</a><small>31</small></li></ul></nav>
+      <details><summary>All modules · 182</summary><ul class="docs-list"><li><a href="/docs/std/2.4.4/m-cbc4d5016c6d.html">std/algorithm</a></li><li><a href="/docs/std/2.4.4/m-bd22201222b4.html">std/appdirs</a></li><li><a href="/docs/std/2.4.4/m-37d9f588f5f5.html">std/assertions</a></li><li><a href="/docs/std/2.4.4/m-8718bd20d8f6.html">std/asyncdispatch</a></li><li><a href="/docs/std/2.4.4/m-4660da1d55ff.html">std/asyncfile</a></li><li><a href="/docs/std/2.4.4/m-ba16b549390c.html">std/asyncfutures</a></li><li><a href="/docs/std/2.4.4/m-fc0fd624b33f.html">std/asynchttpserver</a></li><li><a href="/docs/std/2.4.4/m-5a4968d51cf0.html">std/asyncjs</a></li><li><a href="/docs/std/2.4.4/m-3d9f322d9a99.html">std/asyncmacro</a></li><li><a href="/docs/std/2.4.4/m-9f70fdd37f83.html">std/asyncnet</a></li><li><a href="/docs/std/2.4.4/m-ff61b8f2c9f9.html">std/asyncstreams</a></li><li><a href="/docs/std/2.4.4/m-d09847397079.html">std/atomics</a></li><li><a href="/docs/std/2.4.4/m-cc4f63a53ac1.html">std/base64</a></li><li><a href="/docs/std/2.4.4/m-90f02eea936d.html">std/bitops</a></li><li><a href="/docs/std/2.4.4/m-db4b2d71ffc9.html">std/browsers</a></li><li><a href="/docs/std/2.4.4/m-9dd025d7c659.html">std/cgi</a></li><li><a href="/docs/std/2.4.4/m-57e426e6eb31.html">std/chains</a></li><li><a href="/docs/std/2.4.4/m-e159a2050def.html">std/cmdline</a></li><li><a href="/docs/std/2.4.4/m-123aafda1f86.html">std/colors</a></li><li><a href="/docs/std/2.4.4/m-89173eb9858a.html">std/compilesettings</a></li><li><a href="/docs/std/2.4.4/m-4beb02970977.html">std/complex</a></li><li><a href="/docs/std/2.4.4/m-82ec20ade0c2.html">std/cookies</a></li><li><a href="/docs/std/2.4.4/m-ffb4a3e3dd69.html">std/coro</a></li><li><a href="/docs/std/2.4.4/m-3951d345226b.html">std/cpuinfo</a></li><li><a href="/docs/std/2.4.4/m-3ecfcf5c502f.html">std/cpuload</a></li><li><a href="/docs/std/2.4.4/m-82fda78bcf02.html">std/critbits</a></li><li><a href="/docs/std/2.4.4/m-d202c3a2e829.html">std/cstrutils</a></li><li><a href="/docs/std/2.4.4/m-dde4814af41d.html">std/decls</a></li><li><a href="/docs/std/2.4.4/m-8791c4b564f2.html">std/deques</a></li><li><a href="/docs/std/2.4.4/m-12fec15d2d24.html">std/dirs</a></li><li><a href="/docs/std/2.4.4/m-88b6e3afdd40.html">std/distros</a></li><li><a href="/docs/std/2.4.4/m-1651b2b7686b.html">std/dom</a></li><li><a href="/docs/std/2.4.4/m-13af0944cb60.html">std/dynlib</a></li><li><a href="/docs/std/2.4.4/m-b92dc6445ef8.html">std/editdistance</a></li><li><a href="/docs/std/2.4.4/m-b4aaff688b69.html">std/effecttraits</a></li><li><a href="/docs/std/2.4.4/m-63070542ba5c.html">std/encodings</a></li><li><a href="/docs/std/2.4.4/m-5e279f5abc2d.html">std/enumerate</a></li><li><a href="/docs/std/2.4.4/m-8f55c21d8ba1.html">std/enumutils</a></li><li><a href="/docs/std/2.4.4/m-3cc9919e8d5e.html">std/envvars</a></li><li><a href="/docs/std/2.4.4/m-44d2d189e746.html">std/epoll</a></li><li><a href="/docs/std/2.4.4/m-bb4b2ecfd196.html">std/exitprocs</a></li><li><a href="/docs/std/2.4.4/m-46ce252bbee7.html">std/fenv</a></li><li><a href="/docs/std/2.4.4/m-d290cebdb048.html">std/files</a></li><li><a href="/docs/std/2.4.4/m-592d600b418e.html">std/formatfloat</a></li><li><a href="/docs/std/2.4.4/m-9174d028ef85.html">std/genasts</a></li><li><a href="/docs/std/2.4.4/m-8f98e7617bc9.html">std/hashes</a></li><li><a href="/docs/std/2.4.4/m-146f69845986.html">std/heapqueue</a></li><li><a href="/docs/std/2.4.4/m-06996fb43b87.html">std/htmlgen</a></li><li><a href="/docs/std/2.4.4/m-d2dc5dceec72.html">std/htmlparser</a></li><li><a href="/docs/std/2.4.4/m-89519b45aad1.html">std/httpclient</a></li><li><a href="/docs/std/2.4.4/m-e28ca7f118c4.html">std/httpcore</a></li><li><a href="/docs/std/2.4.4/m-47770fa762b2.html">std/importutils</a></li><li><a href="/docs/std/2.4.4/m-3c1155289a00.html">std/inotify</a></li><li><a href="/docs/std/2.4.4/m-47f6340ba460.html">std/intsets</a></li><li><a href="/docs/std/2.4.4/m-0cfaf0226bf9.html">std/ioselectors_epoll</a></li><li><a href="/docs/std/2.4.4/m-9f0fbedfc896.html">std/ioselectors_kqueue</a></li><li><a href="/docs/std/2.4.4/m-44edcf89c323.html">std/ioselectors_poll</a></li><li><a href="/docs/std/2.4.4/m-0e904f4db754.html">std/ioselectors_select</a></li><li><a href="/docs/std/2.4.4/m-948a6ea8a920.html">std/isolation</a></li><li><a href="/docs/std/2.4.4/m-88eb442efd66.html">std/jsbigints</a></li><li><a href="/docs/std/2.4.4/m-73dff50a2be5.html">std/jsconsole</a></li><li><a href="/docs/std/2.4.4/m-dd3c7b5ad07b.html">std/jscore</a></li><li><a href="/docs/std/2.4.4/m-cc2473f886c7.html">std/jsfetch</a></li><li><a href="/docs/std/2.4.4/m-67d0640796d6.html">std/jsffi</a></li><li><a href="/docs/std/2.4.4/m-63f7655905f1.html">std/jsformdata</a></li><li><a href="/docs/std/2.4.4/m-ec193fa9f137.html">std/jsheaders</a></li><li><a href="/docs/std/2.4.4/m-14742d433bdc.html">std/json</a></li><li><a href="/docs/std/2.4.4/m-df899b74400a.html">std/jsonutils</a></li><li><a href="/docs/std/2.4.4/m-a5795e4fdb7f.html">std/jsre</a></li><li><a href="/docs/std/2.4.4/m-2aeba47f7570.html">std/kqueue</a></li><li><a href="/docs/std/2.4.4/m-e648ca1399cb.html">std/lenientops</a></li><li><a href="/docs/std/2.4.4/m-6a7d8a23a318.html">std/lexbase</a></li><li><a href="/docs/std/2.4.4/m-a12f8b55ae58.html">std/linenoise</a></li><li><a href="/docs/std/2.4.4/m-d861ab2c9df0.html">std/linux</a></li><li><a href="/docs/std/2.4.4/m-fdf1533a1724.html">std/lists</a></li><li><a href="/docs/std/2.4.4/m-05bbde871328.html">std/locks</a></li><li><a href="/docs/std/2.4.4/m-0118439b9152.html">std/logging</a></li><li><a href="/docs/std/2.4.4/m-2e5db01f0154.html">std/logic</a></li><li><a href="/docs/std/2.4.4/m-6ec2b2ffd5df.html">std/macrocache</a></li><li><a href="/docs/std/2.4.4/m-152f3299e4c0.html">std/macros</a></li><li><a href="/docs/std/2.4.4/m-c95b88ad4f94.html">std/marshal</a></li><li><a href="/docs/std/2.4.4/m-79435f2e7167.html">std/math</a></li><li><a href="/docs/std/2.4.4/m-289c185fb3cd.html">std/md5</a></li><li><a href="/docs/std/2.4.4/m-5ced7555443a.html">std/memfiles</a></li><li><a href="/docs/std/2.4.4/m-82c841095d0b.html">std/mimetypes</a></li><li><a href="/docs/std/2.4.4/m-edb327837147.html">std/monotimes</a></li><li><a href="/docs/std/2.4.4/m-28a609b47cac.html">std/nativesockets</a></li><li><a href="/docs/std/2.4.4/m-123d798b3975.html">std/net</a></li><li><a href="/docs/std/2.4.4/m-d1b064da8b48.html">std/nimprof</a></li><li><a href="/docs/std/2.4.4/m-bc3243faae4e.html">std/nre</a></li><li><a href="/docs/std/2.4.4/m-7674a1af6bd1.html">std/nre2</a></li><li><a href="/docs/std/2.4.4/m-f41b2489d99a.html">std/objectdollar</a></li><li><a href="/docs/std/2.4.4/m-67e56047a199.html">std/oids</a></li><li><a href="/docs/std/2.4.4/m-4bbe89009e84.html">std/openssl</a></li><li><a href="/docs/std/2.4.4/m-2e9c0c86dd4d.html">std/options</a></li><li><a href="/docs/std/2.4.4/m-8ed10106605d.html">std/os</a></li><li><a href="/docs/std/2.4.4/m-c793a226a46e.html">std/oserrors</a></li><li><a href="/docs/std/2.4.4/m-c96b1ed9edac.html">std/osproc</a></li><li><a href="/docs/std/2.4.4/m-dc4f32766b17.html">std/outparams</a></li><li><a href="/docs/std/2.4.4/m-212e1ade23e9.html">std/packedsets</a></li><li><a href="/docs/std/2.4.4/m-656db060851a.html">std/parsecfg</a></li><li><a href="/docs/std/2.4.4/m-8d3b32a49fd2.html">std/parsecsv</a></li><li><a href="/docs/std/2.4.4/m-60065435e4f9.html">std/parsejson</a></li><li><a href="/docs/std/2.4.4/m-eb6241dba4f4.html">std/parseopt</a></li><li><a href="/docs/std/2.4.4/m-01ac84e1a50d.html">std/parsesql</a></li><li><a href="/docs/std/2.4.4/m-21ec27c4d180.html">std/parseutils</a></li><li><a href="/docs/std/2.4.4/m-cf3c60bb8666.html">std/parsexml</a></li><li><a href="/docs/std/2.4.4/m-eb1701abdcf6.html">std/pathnorm</a></li><li><a href="/docs/std/2.4.4/m-42187d8e75a1.html">std/paths</a></li><li><a href="/docs/std/2.4.4/m-260c65ab8f71.html">std/pcre</a></li><li><a href="/docs/std/2.4.4/m-834470add8bf.html">std/pegs</a></li><li><a href="/docs/std/2.4.4/m-c41c09133bbe.html">std/posix</a></li><li><a href="/docs/std/2.4.4/m-da8504f590bf.html">std/posix_freertos_consts</a></li><li><a href="/docs/std/2.4.4/m-c40f30ff467d.html">std/posix_haiku</a></li><li><a href="/docs/std/2.4.4/m-5c4e97913baf.html">std/posix_linux_amd64</a></li><li><a href="/docs/std/2.4.4/m-c1cbe4128704.html">std/posix_linux_amd64_consts</a></li><li><a href="/docs/std/2.4.4/m-3628558fe0ff.html">std/posix_macos_amd64</a></li><li><a href="/docs/std/2.4.4/m-124f717cf27d.html">std/posix_nintendoswitch</a></li><li><a href="/docs/std/2.4.4/m-ace70d6e098f.html">std/posix_nintendoswitch_consts</a></li><li><a href="/docs/std/2.4.4/m-de31a05a741f.html">std/posix_openbsd_amd64</a></li><li><a href="/docs/std/2.4.4/m-8e62b60c287d.html">std/posix_other</a></li><li><a href="/docs/std/2.4.4/m-7a3beb701491.html">std/posix_other_consts</a></li><li><a href="/docs/std/2.4.4/m-8abcd15ceed2.html">std/posix_utils</a></li><li><a href="/docs/std/2.4.4/m-5f912f84d43f.html">std/random</a></li><li><a href="/docs/std/2.4.4/m-732bbd87f64e.html">std/rationals</a></li><li><a href="/docs/std/2.4.4/m-bb692b68faee.html">std/re</a></li><li><a href="/docs/std/2.4.4/m-bdc19bcf1518.html">std/reservedmem</a></li><li><a href="/docs/std/2.4.4/m-188e4f02c777.html">std/rlocks</a></li><li><a href="/docs/std/2.4.4/m-447e1df2f3b5.html">std/ropes</a></li><li><a href="/docs/std/2.4.4/m-f43c651d9e30.html">std/rtarrays</a></li><li><a href="/docs/std/2.4.4/m-1372142d85c3.html">std/selectors</a></li><li><a href="/docs/std/2.4.4/m-5bcacc6f2c56.html">std/sequtils</a></li><li><a href="/docs/std/2.4.4/m-02028d3ed3a6.html">std/sets</a></li><li><a href="/docs/std/2.4.4/m-d16024709782.html">std/setutils</a></li><li><a href="/docs/std/2.4.4/m-9da99a9a36e2.html">std/sha1</a></li><li><a href="/docs/std/2.4.4/m-b9dec97cfea2.html">std/sharedlist</a></li><li><a href="/docs/std/2.4.4/m-8e9f8e76a722.html">std/sharedtables</a></li><li><a href="/docs/std/2.4.4/m-598ed1fd7fcf.html">std/socketstreams</a></li><li><a href="/docs/std/2.4.4/m-2e08cb9b8b05.html">std/ssl_certs</a></li><li><a href="/docs/std/2.4.4/m-10cc14b4f7ae.html">std/ssl_config</a></li><li><a href="/docs/std/2.4.4/m-d02c2fb5f8b7.html">std/stackframes</a></li><li><a href="/docs/std/2.4.4/m-d2ac8e293625.html">std/staticos</a></li><li><a href="/docs/std/2.4.4/m-d06610073370.html">std/stats</a></li><li><a href="/docs/std/2.4.4/m-5526ac76682c.html">std/strbasics</a></li><li><a href="/docs/std/2.4.4/m-f11c2c914b65.html">std/streams</a></li><li><a href="/docs/std/2.4.4/m-f9e684ac80f7.html">std/streamwrapper</a></li><li><a href="/docs/std/2.4.4/m-41e0f628f509.html">std/strformat</a></li><li><a href="/docs/std/2.4.4/m-63ee5cff6c8f.html">std/strmisc</a></li><li><a href="/docs/std/2.4.4/m-41b140463ade.html">std/strscans</a></li><li><a href="/docs/std/2.4.4/m-c48a9f785e5a.html">std/strtabs</a></li><li><a href="/docs/std/2.4.4/m-ad8c647a76e9.html">std/strutils</a></li><li><a href="/docs/std/2.4.4/m-45269214f0d8.html">std/sugar</a></li><li><a href="/docs/std/2.4.4/m-43cad6c53dab.html">std/symlinks</a></li><li><a href="/docs/std/2.4.4/m-5654978e663c.html">std/syncio</a></li><li><a href="/docs/std/2.4.4/m-0cfe551c570c.html">std/sysatomics</a></li><li><a href="/docs/std/2.4.4/m-61a8e333d8ed.html">std/sysrand</a></li><li><a href="/docs/std/2.4.4/m-c7ae564e6108.html">std/system</a></li><li><a href="/docs/std/2.4.4/m-2590cea3d1e8.html">std/tableimpl</a></li><li><a href="/docs/std/2.4.4/m-1847303fe789.html">std/tables</a></li><li><a href="/docs/std/2.4.4/m-b297f8938d5c.html">std/tasks</a></li><li><a href="/docs/std/2.4.4/m-febbb1932f1c.html">std/tempfiles</a></li><li><a href="/docs/std/2.4.4/m-eb1ea9401277.html">std/terminal</a></li><li><a href="/docs/std/2.4.4/m-75117e2b47dc.html">std/termios</a></li><li><a href="/docs/std/2.4.4/m-d1ad82f00dce.html">std/threadpool</a></li><li><a href="/docs/std/2.4.4/m-4312c4d5284d.html">std/times</a></li><li><a href="/docs/std/2.4.4/m-43b28c80ca2d.html">std/tinyc</a></li><li><a href="/docs/std/2.4.4/m-7f92d57aad43.html">std/typedthreads</a></li><li><a href="/docs/std/2.4.4/m-abd3a10386cf.html">std/typeinfo</a></li><li><a href="/docs/std/2.4.4/m-dddc0583d16f.html">std/typetraits</a></li><li><a href="/docs/std/2.4.4/m-13155beae11f.html">std/unicode</a></li><li><a href="/docs/std/2.4.4/m-ca782abcff12.html">std/unidecode</a></li><li><a href="/docs/std/2.4.4/m-5743174b7c8b.html">std/unittest</a></li><li><a href="/docs/std/2.4.4/m-1745c2e05055.html">std/uri</a></li><li><a href="/docs/std/2.4.4/m-f875cb1ad0a4.html">std/varints</a></li><li><a href="/docs/std/2.4.4/m-0c722f9010f9.html">std/vmutils</a></li><li><a href="/docs/std/2.4.4/m-c95c18cbc335.html">std/volatile</a></li><li><a href="/docs/std/2.4.4/m-2b2250c9e2b3.html">std/widestrs</a></li><li><a href="/docs/std/2.4.4/m-eac9a0950e09.html">std/with</a></li><li><a href="/docs/std/2.4.4/m-803b746c9e64.html">std/wordwrap</a></li><li><a href="/docs/std/2.4.4/m-37ff387a2324.html">std/wrapnils</a></li><li><a href="/docs/std/2.4.4/m-d25147dc1134.html">std/xmlparser</a></li><li><a href="/docs/std/2.4.4/m-0958e0402f55.html">std/xmltree</a></li></ul></details>
+    </aside>
+    <article><h1>std/tables</h1><p>Source index · <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim">View source ↗</a></p>
+    
+    <details class="docs-example"><summary>Example</summary>
+      <pre><code id="docs-code">import std/tables
+
+var
+  a = {1: &quot;one&quot;, 2: &quot;two&quot;}.toTable  # creates a Table
+  b = a
+
+assert a == b
+
+b[3] = &quot;three&quot;
+assert 3 notin a
+assert 3 in b
+assert a != b</code></pre>
+      <a hidden id="docs-play" data-package="std" data-commit="fb70e19b9ad56e973408e95ddbf90eced9c41ce9" data-compiler="2.4.4">Open in NimPlay · Nim 2.4.4 ↗</a></details>
+    <section id="kind-type"><h2>Types <small>6</small></h2>
+      <div class="docs-entry" id="s-09eb6dbded7f">
+        <div><a href="#s-09eb6dbded7f">Table</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L206">Source ↗</a></div>
+        <pre><code>type Table[A, B] = object</code></pre>
+        <p class="docs-description">Generic hash table, consisting of a key-value pair.
+
+`data` and `counter` are internal implementation details which
+can&#39;t be accessed.
+
+For creating an empty Table, use `initTable proc&lt;#initTable&gt;`_.</p>
+      </div><div class="docs-entry" id="s-6824aa884338">
+        <div><a href="#s-6824aa884338">TableRef</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L215">Source ↗</a></div>
+        <pre><code>type TableRef[A, B] = ref Table[A, B]</code></pre>
+        <p class="docs-description">Ref version of `Table&lt;#Table&gt;`_.
+
+For creating a new empty TableRef, use `newTable proc
+&lt;#newTable&gt;`_.</p>
+      </div><div class="docs-entry" id="s-143a05f727a1">
+        <div><a href="#s-143a05f727a1">OrderedTable</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1335">Source ↗</a></div>
+        <pre><code>type OrderedTable[A, B] = object</code></pre>
+        <p class="docs-description">Hash table that remembers insertion order.
+
+For creating an empty OrderedTable, use `initOrderedTable proc
+&lt;#initOrderedTable&gt;`_.</p>
+      </div><div class="docs-entry" id="s-216a43abffff">
+        <div><a href="#s-216a43abffff">OrderedTableRef</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1342">Source ↗</a></div>
+        <pre><code>type OrderedTableRef[A, B] = ref OrderedTable[A, B]</code></pre>
+        <p class="docs-description">Ref version of
+`OrderedTable&lt;#OrderedTable&gt;`_.
+
+For creating a new empty OrderedTableRef, use `newOrderedTable proc
+&lt;#newOrderedTable&gt;`_.</p>
+      </div><div class="docs-entry" id="s-86006dc2aac3">
+        <div><a href="#s-86006dc2aac3">CountTable</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2337">Source ↗</a></div>
+        <pre><code>type CountTable[A] = object</code></pre>
+        <p class="docs-description">Hash table that counts the number of each key.  Unlike `Table&lt;#Table&gt;`_,
+this uses a zero count to signal &quot;empty&quot; &amp; so does not cache hash values
+for comparison reduction or resize acceleration.
+
+For creating an empty CountTable, use `initCountTable proc
+&lt;#initCountTable&gt;`_.</p>
+      </div><div class="docs-entry" id="s-5c955f2f4fe0">
+        <div><a href="#s-5c955f2f4fe0">CountTableRef</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2347">Source ↗</a></div>
+        <pre><code>type CountTableRef[A] = ref CountTable[A]</code></pre>
+        <p class="docs-description">Ref version of
+`CountTable&lt;#CountTable&gt;`_.
+
+For creating a new empty CountTableRef, use `newCountTable proc
+&lt;#newCountTable&gt;`_.</p>
+      </div></section><section id="kind-proc"><h2>Procedures <small>121</small></h2>
+      <div class="docs-entry" id="s-12008c7f5718">
+        <div><a href="#s-12008c7f5718">initTable</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L268">Source ↗</a></div>
+        <pre><code>proc initTable[A, B](initialSize = defaultInitialSize): Table[A, B]</code></pre>
+        <p class="docs-description">Creates a new hash table that is empty.
+
+Starting from Nim v0.20, tables are initialized by default and it is
+not necessary to call this function explicitly.
+
+See also:
+* `toTable proc&lt;#toTable,openArray[]&gt;`_
+* `newTable proc&lt;#newTable&gt;`_ for creating a `TableRef`</p>
+      </div><div class="docs-entry" id="s-685784b18d38">
+        <div><a href="#s-685784b18d38">[]=</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L284">Source ↗</a></div>
+        <pre><code>proc `[]=`[A, B](t: var Table[A, B], key: sink A, val: sink B)</code></pre>
+        <p class="docs-description">Inserts a `(key, value)` pair into `t`.
+
+See also:
+* `[] proc&lt;#[],Table[A,B],A&gt;`_ for retrieving a value of a key
+* `hasKeyOrPut proc&lt;#hasKeyOrPut,Table[A,B],A,B&gt;`_
+* `mgetOrPut proc&lt;#mgetOrPut,Table[A,B],A,B&gt;`_
+* `del proc&lt;#del,Table[A,B],A&gt;`_ for removing a key from the table</p>
+      </div><div class="docs-entry" id="s-7b466a51cdde">
+        <div><a href="#s-7b466a51cdde">toTable</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L300">Source ↗</a></div>
+        <pre><code>proc toTable[A, B](pairs: openArray[(A, B)]): Table[A, B]</code></pre>
+        <p class="docs-description">Creates a new hash table that contains the given `pairs`.
+
+`pairs` is a container consisting of `(key, value)` tuples.
+
+See also:
+* `initTable proc&lt;#initTable&gt;`_
+* `newTable proc&lt;#newTable,openArray[]&gt;`_ for a `TableRef` version</p>
+      </div><div class="docs-entry" id="s-b8da05f3832b">
+        <div><a href="#s-b8da05f3832b">[]</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L316">Source ↗</a></div>
+        <pre><code>proc `[]`[A, B](t: Table[A, B], key: A): lent B</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]`.
+
+If `key` is not in `t`, the `KeyError` exception is raised.
+One can check with `hasKey proc&lt;#hasKey,Table[A,B],A&gt;`_ whether
+the key exists.
+
+See also:
+* `getOrDefault proc&lt;#getOrDefault,Table[A,B],A&gt;`_ to return
+a default value (e.g. zero for int) if the key doesn&#39;t exist
+* `getOrDefault proc&lt;#getOrDefault,Table[A,B],A,B&gt;`_ to return
+a custom value if the key doesn&#39;t exist
+* `[]= proc&lt;#[]=,Table[A,B],A,sinkB&gt;`_ for inserting a new
+(key, value) pair in the table
+* `hasKey proc&lt;#hasKey,Table[A,B],A&gt;`_ for checking if a key is in
+the table</p>
+      </div><div class="docs-entry" id="s-158d97a6eb97">
+        <div><a href="#s-158d97a6eb97">[]</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L339">Source ↗</a></div>
+        <pre><code>proc `[]`[A, B](t: var Table[A, B], key: A): var B</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]`. The value can be modified.
+
+If `key` is not in `t`, the `KeyError` exception is raised.
+
+See also:
+* `getOrDefault proc&lt;#getOrDefault,Table[A,B],A&gt;`_ to return
+a default value (e.g. zero for int) if the key doesn&#39;t exist
+* `getOrDefault proc&lt;#getOrDefault,Table[A,B],A,B&gt;`_ to return
+a custom value if the key doesn&#39;t exist
+* `[]= proc&lt;#[]=,Table[A,B],A,sinkB&gt;`_ for inserting a new
+(key, value) pair in the table
+* `hasKey proc&lt;#hasKey,Table[A,B],A&gt;`_ for checking if a key is in
+the table</p>
+      </div><div class="docs-entry" id="s-9a0af91ea78e">
+        <div><a href="#s-9a0af91ea78e">hasKey</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L355">Source ↗</a></div>
+        <pre><code>proc hasKey[A, B](t: Table[A, B], key: A): bool</code></pre>
+        <p class="docs-description">Returns true if `key` is in the table `t`.
+
+See also:
+* `contains proc&lt;#contains,Table[A,B],A&gt;`_ for use with the `in` operator
+* `[] proc&lt;#[],Table[A,B],A&gt;`_ for retrieving a value of a key
+* `getOrDefault proc&lt;#getOrDefault,Table[A,B],A&gt;`_ to return
+a default value (e.g. zero for int) if the key doesn&#39;t exist
+* `getOrDefault proc&lt;#getOrDefault,Table[A,B],A,B&gt;`_ to return
+a custom value if the key doesn&#39;t exist</p>
+      </div><div class="docs-entry" id="s-ec599145a771">
+        <div><a href="#s-ec599145a771">contains</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L373">Source ↗</a></div>
+        <pre><code>proc contains[A, B](t: Table[A, B], key: A): bool</code></pre>
+        <p class="docs-description">Alias of `hasKey proc&lt;#hasKey,Table[A,B],A&gt;`_ for use with
+the `in` operator.</p>
+      </div><div class="docs-entry" id="s-71c61314f3bb">
+        <div><a href="#s-71c61314f3bb">hasKeyOrPut</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L383">Source ↗</a></div>
+        <pre><code>proc hasKeyOrPut[A, B](t: var Table[A, B], key: A, val: B): bool</code></pre>
+        <p class="docs-description">Returns true if `key` is in the table, otherwise inserts `value`.
+
+See also:
+* `hasKey proc&lt;#hasKey,Table[A,B],A&gt;`_
+* `[] proc&lt;#[],Table[A,B],A&gt;`_ for retrieving a value of a key
+* `getOrDefault proc&lt;#getOrDefault,Table[A,B],A&gt;`_ to return
+a default value (e.g. zero for int) if the key doesn&#39;t exist
+* `getOrDefault proc&lt;#getOrDefault,Table[A,B],A,B&gt;`_ to return
+a custom value if the key doesn&#39;t exist</p>
+      </div><div class="docs-entry" id="s-5e339d32aa6a">
+        <div><a href="#s-5e339d32aa6a">getOrDefault</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L403">Source ↗</a></div>
+        <pre><code>proc getOrDefault[A, B](t: Table[A, B], key: A): B</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]` if `key` is in `t`. Otherwise, the
+default initialization value for type `B` is returned (e.g. 0 for any
+integer type).
+
+See also:
+* `[] proc&lt;#[],Table[A,B],A&gt;`_ for retrieving a value of a key
+* `hasKey proc&lt;#hasKey,Table[A,B],A&gt;`_
+* `hasKeyOrPut proc&lt;#hasKeyOrPut,Table[A,B],A,B&gt;`_
+* `mgetOrPut proc&lt;#mgetOrPut,Table[A,B],A,B&gt;`_
+* `getOrDefault proc&lt;#getOrDefault,Table[A,B],A,B&gt;`_ to return
+a custom value if the key doesn&#39;t exist</p>
+      </div><div class="docs-entry" id="s-427c79787df3">
+        <div><a href="#s-427c79787df3">getOrDefault</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L422">Source ↗</a></div>
+        <pre><code>proc getOrDefault[A, B](t: Table[A, B], key: A, def: B): B</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]` if `key` is in `t`.
+Otherwise, `def` is returned.
+
+See also:
+* `[] proc&lt;#[],Table[A,B],A&gt;`_ for retrieving a value of a key
+* `hasKey proc&lt;#hasKey,Table[A,B],A&gt;`_
+* `hasKeyOrPut proc&lt;#hasKeyOrPut,Table[A,B],A,B&gt;`_
+* `mgetOrPut proc&lt;#mgetOrPut,Table[A,B],A,B&gt;`_
+* `getOrDefault proc&lt;#getOrDefault,Table[A,B],A&gt;`_ to return
+a default value (e.g. zero for int) if the key doesn&#39;t exist</p>
+      </div><div class="docs-entry" id="s-307c973ddb9f">
+        <div><a href="#s-307c973ddb9f">mgetOrPut</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L439">Source ↗</a></div>
+        <pre><code>proc mgetOrPut[A, B](t: var Table[A, B], key: A, val: B): var B</code></pre>
+        <p class="docs-description">Retrieves value at `t[key]` or puts `val` if not present, either way
+returning a value which can be modified.
+
+
+Note that while the value returned is of type `var B`,
+it is easy to accidentally create a copy of the value at `t[key]`.
+Remember that seqs and strings are value types, and therefore
+cannot be copied into a separate variable for modification.
+See the example below.
+
+See also:
+* `[] proc&lt;#[],Table[A,B],A&gt;`_ for retrieving a value of a key
+* `hasKey proc&lt;#hasKey,Table[A,B],A&gt;`_
+* `hasKeyOrPut proc&lt;#hasKeyOrPut,Table[A,B],A,B&gt;`_
+* `getOrDefault proc&lt;#getOrDefault,Table[A,B],A&gt;`_ to return
+a default value (e.g. zero for int) if the key doesn&#39;t exist
+* `getOrDefault proc&lt;#getOrDefault,Table[A,B],A,B&gt;`_ to return
+a custom value if the key doesn&#39;t exist</p>
+      </div><div class="docs-entry" id="s-9903c5060874">
+        <div><a href="#s-9903c5060874">mgetOrPut</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L477">Source ↗</a></div>
+        <pre><code>proc mgetOrPut[A, B](t: var Table[A, B], key: A): var B</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]` or puts the
+default initialization value for type `B` (e.g. 0 for any
+integer type).</p>
+      </div><div class="docs-entry" id="s-61adb1aa17ed">
+        <div><a href="#s-61adb1aa17ed">len</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L489">Source ↗</a></div>
+        <pre><code>proc len[A, B](t: Table[A, B]): int</code></pre>
+        <p class="docs-description">Returns the number of keys in `t`.</p>
+      </div><div class="docs-entry" id="s-c1a9fba1f373">
+        <div><a href="#s-c1a9fba1f373">add</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L497">Source ↗</a></div>
+        <pre><code>proc add[A, B](t: var Table[A, B], key: sink A, val: sink B) {.deprecated:</code></pre>
+        
+      </div><div class="docs-entry" id="s-94ef3a861284">
+        <div><a href="#s-94ef3a861284">del</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L511">Source ↗</a></div>
+        <pre><code>proc del[A, B](t: var Table[A, B], key: A)</code></pre>
+        <p class="docs-description">Deletes `key` from hash table `t`. Does nothing if the key does not exist.
+
+.. warning:: If duplicate keys were added (via the now deprecated `add` proc),
+this may need to be called multiple times.
+
+See also:
+* `pop proc&lt;#pop,Table[A,B],A,B&gt;`_
+* `clear proc&lt;#clear,Table[A,B]&gt;`_ to empty the whole table</p>
+      </div><div class="docs-entry" id="s-a0b13768c292">
+        <div><a href="#s-a0b13768c292">pop</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L529">Source ↗</a></div>
+        <pre><code>proc pop[A, B](t: var Table[A, B], key: A, val: var B): bool</code></pre>
+        <p class="docs-description">Deletes the `key` from the table.
+Returns `true`, if the `key` existed, and sets `val` to the
+mapping of the key. Otherwise, returns `false`, and the `val` is
+unchanged.
+
+.. warning:: If duplicate keys were added (via the now deprecated `add` proc),
+this may need to be called multiple times.
+
+See also:
+* `del proc&lt;#del,Table[A,B],A&gt;`_
+* `clear proc&lt;#clear,Table[A,B]&gt;`_ to empty the whole table</p>
+      </div><div class="docs-entry" id="s-35ab201aea85">
+        <div><a href="#s-35ab201aea85">take</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L560">Source ↗</a></div>
+        <pre><code>proc take[A, B](t: var Table[A, B], key: A, val: var B): bool {.inline.}</code></pre>
+        <p class="docs-description">Alias for:
+* `pop proc&lt;#pop,Table[A,B],A,B&gt;`_</p>
+      </div><div class="docs-entry" id="s-d25d553eabe8">
+        <div><a href="#s-d25d553eabe8">clear</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L565">Source ↗</a></div>
+        <pre><code>proc clear[A, B](t: var Table[A, B])</code></pre>
+        <p class="docs-description">Resets the table so that it is empty.
+
+See also:
+* `del proc&lt;#del,Table[A,B],A&gt;`_
+* `pop proc&lt;#pop,Table[A,B],A,B&gt;`_</p>
+      </div><div class="docs-entry" id="s-bb86cbaa9ce3">
+        <div><a href="#s-bb86cbaa9ce3">$</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L579">Source ↗</a></div>
+        <pre><code>proc `$`[A, B](t: Table[A, B]): string</code></pre>
+        <p class="docs-description">The `$` operator for hash tables. Used internally when calling `echo`
+on a table.</p>
+      </div><div class="docs-entry" id="s-9b78e5a3ef48">
+        <div><a href="#s-9b78e5a3ef48">==</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L584">Source ↗</a></div>
+        <pre><code>proc `==`[A, B](s, t: Table[A, B]): bool</code></pre>
+        <p class="docs-description">The `==` operator for hash tables. Returns `true` if the content of both
+tables contains the same key-value pairs. Insert order does not matter.</p>
+      </div><div class="docs-entry" id="s-867a016d1cdd">
+        <div><a href="#s-867a016d1cdd">indexBy</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L595">Source ↗</a></div>
+        <pre><code>proc indexBy[A, B, C](collection: A, index: proc(x: B): C): Table[C, B]</code></pre>
+        <p class="docs-description">Index the collection with the proc provided.</p>
+      </div><div class="docs-entry" id="s-2e0dc5e26b20">
+        <div><a href="#s-2e0dc5e26b20">newTable</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L888">Source ↗</a></div>
+        <pre><code>proc newTable[A, B](initialSize = defaultInitialSize): TableRef[A, B]</code></pre>
+        <p class="docs-description">Creates a new ref hash table that is empty.
+
+See also:
+* `newTable proc&lt;#newTable,openArray[]&gt;`_ for creating a `TableRef`
+from a collection of `(key, value)` pairs
+* `initTable proc&lt;#initTable&gt;`_ for creating a `Table`</p>
+      </div><div class="docs-entry" id="s-dce1df65fdcc">
+        <div><a href="#s-dce1df65fdcc">newTable</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L904">Source ↗</a></div>
+        <pre><code>proc newTable[A, B](pairs: openArray[(A, B)]): TableRef[A, B]</code></pre>
+        <p class="docs-description">Creates a new ref hash table that contains the given `pairs`.
+
+`pairs` is a container consisting of `(key, value)` tuples.
+
+See also:
+* `newTable proc&lt;#newTable&gt;`_
+* `toTable proc&lt;#toTable,openArray[]&gt;`_ for a `Table` version</p>
+      </div><div class="docs-entry" id="s-624caeece303">
+        <div><a href="#s-624caeece303">newTableFrom</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L921">Source ↗</a></div>
+        <pre><code>proc newTableFrom[A, B, C](collection: A, index: proc(x: B): C): TableRef[C, B]</code></pre>
+        <p class="docs-description">Index the collection with the proc provided.</p>
+      </div><div class="docs-entry" id="s-9544a5d38774">
+        <div><a href="#s-9544a5d38774">[]</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L929">Source ↗</a></div>
+        <pre><code>proc `[]`[A, B](t: TableRef[A, B], key: A): var B</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]`.
+
+If `key` is not in `t`, the  `KeyError` exception is raised.
+One can check with `hasKey proc&lt;#hasKey,TableRef[A,B],A&gt;`_ whether
+the key exists.
+
+See also:
+* `getOrDefault proc&lt;#getOrDefault,TableRef[A,B],A&gt;`_ to return
+a default value (e.g. zero for int) if the key doesn&#39;t exist
+* `getOrDefault proc&lt;#getOrDefault,TableRef[A,B],A,B&gt;`_ to return
+a custom value if the key doesn&#39;t exist
+* `[]= proc&lt;#[]=,TableRef[A,B],A,sinkB&gt;`_ for inserting a new
+(key, value) pair in the table
+* `hasKey proc&lt;#hasKey,TableRef[A,B],A&gt;`_ for checking if a key is in
+the table</p>
+      </div><div class="docs-entry" id="s-938b1e5b21e8">
+        <div><a href="#s-938b1e5b21e8">[]=</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L953">Source ↗</a></div>
+        <pre><code>proc `[]=`[A, B](t: TableRef[A, B], key: sink A, val: sink B)</code></pre>
+        <p class="docs-description">Inserts a `(key, value)` pair into `t`.
+
+See also:
+* `[] proc&lt;#[],TableRef[A,B],A&gt;`_ for retrieving a value of a key
+* `hasKeyOrPut proc&lt;#hasKeyOrPut,TableRef[A,B],A,B&gt;`_
+* `mgetOrPut proc&lt;#mgetOrPut,TableRef[A,B],A,B&gt;`_
+* `del proc&lt;#del,TableRef[A,B],A&gt;`_ for removing a key from the table</p>
+      </div><div class="docs-entry" id="s-d495ff096eb6">
+        <div><a href="#s-d495ff096eb6">hasKey</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L969">Source ↗</a></div>
+        <pre><code>proc hasKey[A, B](t: TableRef[A, B], key: A): bool</code></pre>
+        <p class="docs-description">Returns true if `key` is in the table `t`.
+
+See also:
+* `contains proc&lt;#contains,TableRef[A,B],A&gt;`_ for use with the `in`
+operator
+* `[] proc&lt;#[],TableRef[A,B],A&gt;`_ for retrieving a value of a key
+* `getOrDefault proc&lt;#getOrDefault,TableRef[A,B],A&gt;`_ to return
+a default value (e.g. zero for int) if the key doesn&#39;t exist
+* `getOrDefault proc&lt;#getOrDefault,TableRef[A,B],A,B&gt;`_ to return
+a custom value if the key doesn&#39;t exist</p>
+      </div><div class="docs-entry" id="s-ac94e1956c7e">
+        <div><a href="#s-ac94e1956c7e">contains</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L987">Source ↗</a></div>
+        <pre><code>proc contains[A, B](t: TableRef[A, B], key: A): bool</code></pre>
+        <p class="docs-description">Alias of `hasKey proc&lt;#hasKey,TableRef[A,B],A&gt;`_ for use with
+the `in` operator.</p>
+      </div><div class="docs-entry" id="s-261d26d05aac">
+        <div><a href="#s-261d26d05aac">hasKeyOrPut</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L997">Source ↗</a></div>
+        <pre><code>proc hasKeyOrPut[A, B](t: TableRef[A, B], key: A, val: B): bool</code></pre>
+        <p class="docs-description">Returns true if `key` is in the table, otherwise inserts `value`.
+
+See also:
+* `hasKey proc&lt;#hasKey,TableRef[A,B],A&gt;`_
+* `[] proc&lt;#[],TableRef[A,B],A&gt;`_ for retrieving a value of a key
+* `getOrDefault proc&lt;#getOrDefault,TableRef[A,B],A&gt;`_ to return
+a default value (e.g. zero for int) if the key doesn&#39;t exist
+* `getOrDefault proc&lt;#getOrDefault,TableRef[A,B],A,B&gt;`_ to return
+a custom value if the key doesn&#39;t exist</p>
+      </div><div class="docs-entry" id="s-897ff3eca4b7">
+        <div><a href="#s-897ff3eca4b7">getOrDefault</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1017">Source ↗</a></div>
+        <pre><code>proc getOrDefault[A, B](t: TableRef[A, B], key: A): B</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]` if `key` is in `t`. Otherwise, the
+default initialization value for type `B` is returned (e.g. 0 for any
+integer type).
+
+See also:
+* `[] proc&lt;#[],TableRef[A,B],A&gt;`_ for retrieving a value of a key
+* `hasKey proc&lt;#hasKey,TableRef[A,B],A&gt;`_
+* `hasKeyOrPut proc&lt;#hasKeyOrPut,TableRef[A,B],A,B&gt;`_
+* `mgetOrPut proc&lt;#mgetOrPut,TableRef[A,B],A,B&gt;`_
+* `getOrDefault proc&lt;#getOrDefault,TableRef[A,B],A,B&gt;`_ to return
+a custom value if the key doesn&#39;t exist</p>
+      </div><div class="docs-entry" id="s-930ff0dca3da">
+        <div><a href="#s-930ff0dca3da">getOrDefault</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1036">Source ↗</a></div>
+        <pre><code>proc getOrDefault[A, B](t: TableRef[A, B], key: A, def: B): B</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]` if `key` is in `t`.
+Otherwise, `def` is returned.
+
+See also:
+* `[] proc&lt;#[],TableRef[A,B],A&gt;`_ for retrieving a value of a key
+* `hasKey proc&lt;#hasKey,TableRef[A,B],A&gt;`_
+* `hasKeyOrPut proc&lt;#hasKeyOrPut,TableRef[A,B],A,B&gt;`_
+* `mgetOrPut proc&lt;#mgetOrPut,TableRef[A,B],A,B&gt;`_
+* `getOrDefault proc&lt;#getOrDefault,TableRef[A,B],A&gt;`_ to return
+a default value (e.g. zero for int) if the key doesn&#39;t exist</p>
+      </div><div class="docs-entry" id="s-ff361c18756d">
+        <div><a href="#s-ff361c18756d">mgetOrPut</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1054">Source ↗</a></div>
+        <pre><code>proc mgetOrPut[A, B](t: TableRef[A, B], key: A, val: B): var B</code></pre>
+        <p class="docs-description">Retrieves value at `t[key]` or puts `val` if not present, either way
+returning a value which can be modified.
+
+Note that while the value returned is of type `var B`,
+it is easy to accidentally create an copy of the value at `t[key]`.
+Remember that seqs and strings are value types, and therefore
+cannot be copied into a separate variable for modification.
+See the example below.
+
+See also:
+* `[] proc&lt;#[],TableRef[A,B],A&gt;`_ for retrieving a value of a key
+* `hasKey proc&lt;#hasKey,TableRef[A,B],A&gt;`_
+* `hasKeyOrPut proc&lt;#hasKeyOrPut,TableRef[A,B],A,B&gt;`_
+* `getOrDefault proc&lt;#getOrDefault,TableRef[A,B],A&gt;`_ to return
+a default value (e.g. zero for int) if the key doesn&#39;t exist
+* `getOrDefault proc&lt;#getOrDefault,TableRef[A,B],A,B&gt;`_ to return
+a custom value if the key doesn&#39;t exist</p>
+      </div><div class="docs-entry" id="s-a061db08c1a4">
+        <div><a href="#s-a061db08c1a4">mgetOrPut</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1090">Source ↗</a></div>
+        <pre><code>proc mgetOrPut[A, B](t: TableRef[A, B], key: A): var B</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]` or puts the
+default initialization value for type `B` (e.g. 0 for any
+integer type).</p>
+      </div><div class="docs-entry" id="s-f85f1473f416">
+        <div><a href="#s-f85f1473f416">len</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1102">Source ↗</a></div>
+        <pre><code>proc len[A, B](t: TableRef[A, B]): int</code></pre>
+        <p class="docs-description">Returns the number of keys in `t`.</p>
+      </div><div class="docs-entry" id="s-35e2343de5af">
+        <div><a href="#s-35e2343de5af">add</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1110">Source ↗</a></div>
+        <pre><code>proc add[A, B](t: TableRef[A, B], key: sink A, val: sink B) {.deprecated:</code></pre>
+        
+      </div><div class="docs-entry" id="s-454c1e5ae3ff">
+        <div><a href="#s-454c1e5ae3ff">del</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1120">Source ↗</a></div>
+        <pre><code>proc del[A, B](t: TableRef[A, B], key: A)</code></pre>
+        <p class="docs-description">Deletes `key` from hash table `t`. Does nothing if the key does not exist.
+
+.. warning:: If duplicate keys were added (via the now deprecated `add` proc),
+this may need to be called multiple times.
+
+See also:
+* `pop proc&lt;#pop,TableRef[A,B],A,B&gt;`_
+* `clear proc&lt;#clear,TableRef[A,B]&gt;`_ to empty the whole table</p>
+      </div><div class="docs-entry" id="s-fbd4f0b9e798">
+        <div><a href="#s-fbd4f0b9e798">pop</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1138">Source ↗</a></div>
+        <pre><code>proc pop[A, B](t: TableRef[A, B], key: A, val: var B): bool</code></pre>
+        <p class="docs-description">Deletes the `key` from the table.
+Returns `true`, if the `key` existed, and sets `val` to the
+mapping of the key. Otherwise, returns `false`, and the `val` is
+unchanged.
+
+.. warning:: If duplicate keys were added (via the now deprecated `add` proc),
+this may need to be called multiple times.
+
+See also:
+* `del proc&lt;#del,TableRef[A,B],A&gt;`_
+* `clear proc&lt;#clear,TableRef[A,B]&gt;`_ to empty the whole table</p>
+      </div><div class="docs-entry" id="s-2569c3d3f96a">
+        <div><a href="#s-2569c3d3f96a">take</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1164">Source ↗</a></div>
+        <pre><code>proc take[A, B](t: TableRef[A, B], key: A, val: var B): bool {.inline.}</code></pre>
+        <p class="docs-description">Alias for:
+* `pop proc&lt;#pop,TableRef[A,B],A,B&gt;`_</p>
+      </div><div class="docs-entry" id="s-33d2cec5eeae">
+        <div><a href="#s-33d2cec5eeae">clear</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1169">Source ↗</a></div>
+        <pre><code>proc clear[A, B](t: TableRef[A, B])</code></pre>
+        <p class="docs-description">Resets the table so that it is empty.
+
+See also:
+* `del proc&lt;#del,Table[A,B],A&gt;`_
+* `pop proc&lt;#pop,Table[A,B],A,B&gt;`_</p>
+      </div><div class="docs-entry" id="s-73ab75635a54">
+        <div><a href="#s-73ab75635a54">$</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1183">Source ↗</a></div>
+        <pre><code>proc `$`[A, B](t: TableRef[A, B]): string</code></pre>
+        <p class="docs-description">The `$` operator for hash tables. Used internally when calling `echo`
+on a table.</p>
+      </div><div class="docs-entry" id="s-9e5920554204">
+        <div><a href="#s-9e5920554204">==</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1188">Source ↗</a></div>
+        <pre><code>proc `==`[A, B](s, t: TableRef[A, B]): bool</code></pre>
+        <p class="docs-description">The `==` operator for hash tables. Returns `true` if either both tables
+are `nil`, or neither is `nil` and the content of both tables contains the
+same key-value pairs. Insert order does not matter.</p>
+      </div><div class="docs-entry" id="s-a17af636a69d">
+        <div><a href="#s-a17af636a69d">initOrderedTable</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1397">Source ↗</a></div>
+        <pre><code>proc initOrderedTable[A, B](initialSize = defaultInitialSize): OrderedTable[A, B]</code></pre>
+        <p class="docs-description">Creates a new ordered hash table that is empty.
+
+Starting from Nim v0.20, tables are initialized by default and it is
+not necessary to call this function explicitly.
+
+See also:
+* `toOrderedTable proc&lt;#toOrderedTable,openArray[]&gt;`_
+* `newOrderedTable proc&lt;#newOrderedTable&gt;`_ for creating an
+`OrderedTableRef`</p>
+      </div><div class="docs-entry" id="s-3a75399da334">
+        <div><a href="#s-3a75399da334">[]=</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1414">Source ↗</a></div>
+        <pre><code>proc `[]=`[A, B](t: var OrderedTable[A, B], key: sink A, val: sink B)</code></pre>
+        <p class="docs-description">Inserts a `(key, value)` pair into `t`.
+
+See also:
+* `[] proc&lt;#[],OrderedTable[A,B],A&gt;`_ for retrieving a value of a key
+* `hasKeyOrPut proc&lt;#hasKeyOrPut,OrderedTable[A,B],A,B&gt;`_
+* `mgetOrPut proc&lt;#mgetOrPut,OrderedTable[A,B],A,B&gt;`_
+* `del proc&lt;#del,OrderedTable[A,B],A&gt;`_ for removing a key from the table</p>
+      </div><div class="docs-entry" id="s-8f11e12220c5">
+        <div><a href="#s-8f11e12220c5">toOrderedTable</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1430">Source ↗</a></div>
+        <pre><code>proc toOrderedTable[A, B](pairs: openArray[(A, B)]): OrderedTable[A, B]</code></pre>
+        <p class="docs-description">Creates a new ordered hash table that contains the given `pairs`.
+
+`pairs` is a container consisting of `(key, value)` tuples.
+
+See also:
+* `initOrderedTable proc&lt;#initOrderedTable&gt;`_
+* `newOrderedTable proc&lt;#newOrderedTable,openArray[]&gt;`_ for an
+`OrderedTableRef` version</p>
+      </div><div class="docs-entry" id="s-a6071fb9ac1c">
+        <div><a href="#s-a6071fb9ac1c">[]</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1447">Source ↗</a></div>
+        <pre><code>proc `[]`[A, B](t: OrderedTable[A, B], key: A): lent B</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]`.
+
+If `key` is not in `t`, the  `KeyError` exception is raised.
+One can check with `hasKey proc&lt;#hasKey,OrderedTable[A,B],A&gt;`_ whether
+the key exists.
+
+See also:
+* `getOrDefault proc&lt;#getOrDefault,OrderedTable[A,B],A&gt;`_ to return
+a default value (e.g. zero for int) if the key doesn&#39;t exist
+* `getOrDefault proc&lt;#getOrDefault,OrderedTable[A,B],A,B&gt;`_ to return
+a custom value if the key doesn&#39;t exist
+* `[]= proc&lt;#[]=,OrderedTable[A,B],A,sinkB&gt;`_ for inserting a new
+(key, value) pair in the table
+* `hasKey proc&lt;#hasKey,OrderedTable[A,B],A&gt;`_ for checking if a
+key is in the table</p>
+      </div><div class="docs-entry" id="s-6008d9ea2e24">
+        <div><a href="#s-6008d9ea2e24">[]</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1471">Source ↗</a></div>
+        <pre><code>proc `[]`[A, B](t: var OrderedTable[A, B], key: A): var B</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]`. The value can be modified.
+
+If `key` is not in `t`, the `KeyError` exception is raised.
+
+See also:
+* `getOrDefault proc&lt;#getOrDefault,OrderedTable[A,B],A&gt;`_ to return
+a default value (e.g. zero for int) if the key doesn&#39;t exist
+* `getOrDefault proc&lt;#getOrDefault,OrderedTable[A,B],A,B&gt;`_ to return
+a custom value if the key doesn&#39;t exist
+* `[]= proc&lt;#[]=,OrderedTable[A,B],A,sinkB&gt;`_ for inserting a new
+(key, value) pair in the table
+* `hasKey proc&lt;#hasKey,OrderedTable[A,B],A&gt;`_ for checking if a
+key is in the table</p>
+      </div><div class="docs-entry" id="s-1c4f493a54c8">
+        <div><a href="#s-1c4f493a54c8">hasKey</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1487">Source ↗</a></div>
+        <pre><code>proc hasKey[A, B](t: OrderedTable[A, B], key: A): bool</code></pre>
+        <p class="docs-description">Returns true if `key` is in the table `t`.
+
+See also:
+* `contains proc&lt;#contains,OrderedTable[A,B],A&gt;`_ for use with the `in`
+operator
+* `[] proc&lt;#[],OrderedTable[A,B],A&gt;`_ for retrieving a value of a key
+* `getOrDefault proc&lt;#getOrDefault,OrderedTable[A,B],A&gt;`_ to return
+a default value (e.g. zero for int) if the key doesn&#39;t exist
+* `getOrDefault proc&lt;#getOrDefault,OrderedTable[A,B],A,B&gt;`_ to return
+a custom value if the key doesn&#39;t exist</p>
+      </div><div class="docs-entry" id="s-fa84b813ed6e">
+        <div><a href="#s-fa84b813ed6e">contains</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1506">Source ↗</a></div>
+        <pre><code>proc contains[A, B](t: OrderedTable[A, B], key: A): bool</code></pre>
+        <p class="docs-description">Alias of `hasKey proc&lt;#hasKey,OrderedTable[A,B],A&gt;`_ for use with
+the `in` operator.</p>
+      </div><div class="docs-entry" id="s-681e17f50ac7">
+        <div><a href="#s-681e17f50ac7">hasKeyOrPut</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1516">Source ↗</a></div>
+        <pre><code>proc hasKeyOrPut[A, B](t: var OrderedTable[A, B], key: A, val: B): bool</code></pre>
+        <p class="docs-description">Returns true if `key` is in the table, otherwise inserts `value`.
+
+See also:
+* `hasKey proc&lt;#hasKey,OrderedTable[A,B],A&gt;`_
+* `[] proc&lt;#[],OrderedTable[A,B],A&gt;`_ for retrieving a value of a key
+* `getOrDefault proc&lt;#getOrDefault,OrderedTable[A,B],A&gt;`_ to return
+a default value (e.g. zero for int) if the key doesn&#39;t exist
+* `getOrDefault proc&lt;#getOrDefault,OrderedTable[A,B],A,B&gt;`_ to return
+a custom value if the key doesn&#39;t exist</p>
+      </div><div class="docs-entry" id="s-324b5b43c9fe">
+        <div><a href="#s-324b5b43c9fe">getOrDefault</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1536">Source ↗</a></div>
+        <pre><code>proc getOrDefault[A, B](t: OrderedTable[A, B], key: A): B</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]` if `key` is in `t`. Otherwise, the
+default initialization value for type `B` is returned (e.g. 0 for any
+integer type).
+
+See also:
+* `[] proc&lt;#[],OrderedTable[A,B],A&gt;`_ for retrieving a value of a key
+* `hasKey proc&lt;#hasKey,OrderedTable[A,B],A&gt;`_
+* `hasKeyOrPut proc&lt;#hasKeyOrPut,OrderedTable[A,B],A,B&gt;`_
+* `mgetOrPut proc&lt;#mgetOrPut,OrderedTable[A,B],A,B&gt;`_
+* `getOrDefault proc&lt;#getOrDefault,OrderedTable[A,B],A,B&gt;`_ to return
+a custom value if the key doesn&#39;t exist</p>
+      </div><div class="docs-entry" id="s-84e7b75cedd7">
+        <div><a href="#s-84e7b75cedd7">getOrDefault</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1555">Source ↗</a></div>
+        <pre><code>proc getOrDefault[A, B](t: OrderedTable[A, B], key: A, def: B): B</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]` if `key` is in `t`.
+Otherwise, `def` is returned.
+
+See also:
+* `[] proc&lt;#[],OrderedTable[A,B],A&gt;`_ for retrieving a value of a key
+* `hasKey proc&lt;#hasKey,OrderedTable[A,B],A&gt;`_
+* `hasKeyOrPut proc&lt;#hasKeyOrPut,OrderedTable[A,B],A,B&gt;`_
+* `mgetOrPut proc&lt;#mgetOrPut,OrderedTable[A,B],A,B&gt;`_
+* `getOrDefault proc&lt;#getOrDefault,OrderedTable[A,B],A&gt;`_ to return
+a default value (e.g. zero for int) if the key doesn&#39;t exist</p>
+      </div><div class="docs-entry" id="s-6a4e1c3750b6">
+        <div><a href="#s-6a4e1c3750b6">mgetOrPut</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1572">Source ↗</a></div>
+        <pre><code>proc mgetOrPut[A, B](t: var OrderedTable[A, B], key: A, val: B): var B</code></pre>
+        <p class="docs-description">Retrieves value at `t[key]` or puts `val` if not present, either way
+returning a value which can be modified.
+
+See also:
+* `[] proc&lt;#[],OrderedTable[A,B],A&gt;`_ for retrieving a value of a key
+* `hasKey proc&lt;#hasKey,OrderedTable[A,B],A&gt;`_
+* `hasKeyOrPut proc&lt;#hasKeyOrPut,OrderedTable[A,B],A,B&gt;`_
+* `getOrDefault proc&lt;#getOrDefault,OrderedTable[A,B],A&gt;`_ to return
+a default value (e.g. zero for int) if the key doesn&#39;t exist
+* `getOrDefault proc&lt;#getOrDefault,OrderedTable[A,B],A,B&gt;`_ to return
+a custom value if the key doesn&#39;t exist</p>
+      </div><div class="docs-entry" id="s-9f9d2203c468">
+        <div><a href="#s-9f9d2203c468">mgetOrPut</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1592">Source ↗</a></div>
+        <pre><code>proc mgetOrPut[A, B](t: var OrderedTable[A, B], key: A): var B</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]` or puts the
+default initialization value for type `B` (e.g. 0 for any
+integer type).</p>
+      </div><div class="docs-entry" id="s-9088ff5a9b49">
+        <div><a href="#s-9088ff5a9b49">len</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1604">Source ↗</a></div>
+        <pre><code>proc len[A, B](t: OrderedTable[A, B]): int {.inline.}</code></pre>
+        <p class="docs-description">Returns the number of keys in `t`.</p>
+      </div><div class="docs-entry" id="s-6fac4f50370e">
+        <div><a href="#s-6fac4f50370e">add</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1612">Source ↗</a></div>
+        <pre><code>proc add[A, B](t: var OrderedTable[A, B], key: sink A, val: sink B) {.deprecated:</code></pre>
+        
+      </div><div class="docs-entry" id="s-561e9cf92d69">
+        <div><a href="#s-561e9cf92d69">del</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1622">Source ↗</a></div>
+        <pre><code>proc del[A, B](t: var OrderedTable[A, B], key: A)</code></pre>
+        <p class="docs-description">Deletes `key` from hash table `t`. Does nothing if the key does not exist.
+
+O(n) complexity.
+
+See also:
+* `pop proc&lt;#pop,OrderedTable[A,B],A,B&gt;`_
+* `clear proc&lt;#clear,OrderedTable[A,B]&gt;`_ to empty the whole table</p>
+      </div><div class="docs-entry" id="s-b24cc32d07b7">
+        <div><a href="#s-b24cc32d07b7">pop</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1655">Source ↗</a></div>
+        <pre><code>proc pop[A, B](t: var OrderedTable[A, B], key: A, val: var B): bool {.since: (1, 1).}</code></pre>
+        <p class="docs-description">Deletes the `key` from the table.
+Returns `true`, if the `key` existed, and sets `val` to the
+mapping of the key. Otherwise, returns `false`, and the `val` is
+unchanged.
+
+O(n) complexity.
+
+See also:
+* `del proc&lt;#del,OrderedTable[A,B],A&gt;`_
+* `clear proc&lt;#clear,OrderedTable[A,B]&gt;`_ to empty the whole table</p>
+      </div><div class="docs-entry" id="s-2d3f01c1bd40">
+        <div><a href="#s-2d3f01c1bd40">clear</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1685">Source ↗</a></div>
+        <pre><code>proc clear[A, B](t: var OrderedTable[A, B])</code></pre>
+        <p class="docs-description">Resets the table so that it is empty.
+
+See also:
+* `del proc&lt;#del,OrderedTable[A,B],A&gt;`_
+* `pop proc&lt;#pop,OrderedTable[A,B],A,B&gt;`_</p>
+      </div><div class="docs-entry" id="s-46f8f5796f46">
+        <div><a href="#s-46f8f5796f46">sort</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1701">Source ↗</a></div>
+        <pre><code>proc sort[A, B](t: var OrderedTable[A, B], cmp: proc (x, y: (A, B)): int, order = SortOrder.Ascending) {.effectsOf: cmp.}</code></pre>
+        <p class="docs-description">Sorts `t` according to the function `cmp`.
+
+This modifies the internal list
+that kept the insertion order, so insertion order is lost after this
+call but key lookup and insertions remain possible after `sort` (in
+contrast to the `sort proc&lt;#sort,CountTable[A]&gt;`_ for count tables).</p>
+      </div><div class="docs-entry" id="s-5700d70c6d2a">
+        <div><a href="#s-5700d70c6d2a">$</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1760">Source ↗</a></div>
+        <pre><code>proc `$`[A, B](t: OrderedTable[A, B]): string</code></pre>
+        <p class="docs-description">The `$` operator for ordered hash tables. Used internally when calling
+`echo` on a table.</p>
+      </div><div class="docs-entry" id="s-9a5827c7f6d9">
+        <div><a href="#s-9a5827c7f6d9">==</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1765">Source ↗</a></div>
+        <pre><code>proc `==`[A, B](s, t: OrderedTable[A, B]): bool</code></pre>
+        <p class="docs-description">The `==` operator for ordered hash tables. Returns `true` if both the
+content and the order are equal.</p>
+      </div><div class="docs-entry" id="s-aced0f4cfe9a">
+        <div><a href="#s-aced0f4cfe9a">newOrderedTable</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1914">Source ↗</a></div>
+        <pre><code>proc newOrderedTable[A, B](initialSize = defaultInitialSize): OrderedTableRef[A, B]</code></pre>
+        <p class="docs-description">Creates a new ordered ref hash table that is empty.
+
+See also:
+* `newOrderedTable proc&lt;#newOrderedTable,openArray[]&gt;`_ for creating
+an `OrderedTableRef` from a collection of `(key, value)` pairs
+* `initOrderedTable proc&lt;#initOrderedTable&gt;`_ for creating an
+`OrderedTable`</p>
+      </div><div class="docs-entry" id="s-41d2a8c4f790">
+        <div><a href="#s-41d2a8c4f790">newOrderedTable</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1930">Source ↗</a></div>
+        <pre><code>proc newOrderedTable[A, B](pairs: openArray[(A, B)]): OrderedTableRef[A, B]</code></pre>
+        <p class="docs-description">Creates a new ordered ref hash table that contains the given `pairs`.
+
+`pairs` is a container consisting of `(key, value)` tuples.
+
+See also:
+* `newOrderedTable proc&lt;#newOrderedTable&gt;`_
+* `toOrderedTable proc&lt;#toOrderedTable,openArray[]&gt;`_ for an
+`OrderedTable` version</p>
+      </div><div class="docs-entry" id="s-62b9f31f7127">
+        <div><a href="#s-62b9f31f7127">[]</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1949">Source ↗</a></div>
+        <pre><code>proc `[]`[A, B](t: OrderedTableRef[A, B], key: A): var B</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]`.
+
+If `key` is not in `t`, the  `KeyError` exception is raised.
+One can check with `hasKey proc&lt;#hasKey,OrderedTableRef[A,B],A&gt;`_ whether
+the key exists.
+
+See also:
+* `getOrDefault proc&lt;#getOrDefault,OrderedTableRef[A,B],A&gt;`_ to return
+a default value (e.g. zero for int) if the key doesn&#39;t exist
+* `getOrDefault proc&lt;#getOrDefault,OrderedTableRef[A,B],A,B&gt;`_ to return
+a custom value if the key doesn&#39;t exist
+* `[]= proc&lt;#[]=,OrderedTableRef[A,B],A,sinkB&gt;`_ for inserting a new
+(key, value) pair in the table
+* `hasKey proc&lt;#hasKey,OrderedTableRef[A,B],A&gt;`_ for checking if
+a key is in the table</p>
+      </div><div class="docs-entry" id="s-73e2bbc176f8">
+        <div><a href="#s-73e2bbc176f8">[]=</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1972">Source ↗</a></div>
+        <pre><code>proc `[]=`[A, B](t: OrderedTableRef[A, B], key: sink A, val: sink B)</code></pre>
+        <p class="docs-description">Inserts a `(key, value)` pair into `t`.
+
+See also:
+* `[] proc&lt;#[],OrderedTableRef[A,B],A&gt;`_ for retrieving a value of a key
+* `hasKeyOrPut proc&lt;#hasKeyOrPut,OrderedTableRef[A,B],A,B&gt;`_
+* `mgetOrPut proc&lt;#mgetOrPut,OrderedTableRef[A,B],A,B&gt;`_
+* `del proc&lt;#del,OrderedTableRef[A,B],A&gt;`_ for removing a key from the table</p>
+      </div><div class="docs-entry" id="s-bb6eb0094aff">
+        <div><a href="#s-bb6eb0094aff">hasKey</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1988">Source ↗</a></div>
+        <pre><code>proc hasKey[A, B](t: OrderedTableRef[A, B], key: A): bool</code></pre>
+        <p class="docs-description">Returns true if `key` is in the table `t`.
+
+See also:
+* `contains proc&lt;#contains,OrderedTableRef[A,B],A&gt;`_ for use with the `in`
+operator
+* `[] proc&lt;#[],OrderedTableRef[A,B],A&gt;`_ for retrieving a value of a key
+* `getOrDefault proc&lt;#getOrDefault,OrderedTableRef[A,B],A&gt;`_ to return
+a default value (e.g. zero for int) if the key doesn&#39;t exist
+* `getOrDefault proc&lt;#getOrDefault,OrderedTableRef[A,B],A,B&gt;`_ to return
+a custom value if the key doesn&#39;t exist</p>
+      </div><div class="docs-entry" id="s-694906435169">
+        <div><a href="#s-694906435169">contains</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2006">Source ↗</a></div>
+        <pre><code>proc contains[A, B](t: OrderedTableRef[A, B], key: A): bool</code></pre>
+        <p class="docs-description">Alias of `hasKey proc&lt;#hasKey,OrderedTableRef[A,B],A&gt;`_ for use with
+the `in` operator.</p>
+      </div><div class="docs-entry" id="s-670db1d3ad33">
+        <div><a href="#s-670db1d3ad33">hasKeyOrPut</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2016">Source ↗</a></div>
+        <pre><code>proc hasKeyOrPut[A, B](t: OrderedTableRef[A, B], key: A, val: B): bool</code></pre>
+        <p class="docs-description">Returns true if `key` is in the table, otherwise inserts `value`.
+
+See also:
+* `hasKey proc&lt;#hasKey,OrderedTableRef[A,B],A&gt;`_
+* `[] proc&lt;#[],OrderedTableRef[A,B],A&gt;`_ for retrieving a value of a key
+* `getOrDefault proc&lt;#getOrDefault,OrderedTableRef[A,B],A&gt;`_ to return
+a default value (e.g. zero for int) if the key doesn&#39;t exist
+* `getOrDefault proc&lt;#getOrDefault,OrderedTableRef[A,B],A,B&gt;`_ to return
+a custom value if the key doesn&#39;t exist</p>
+      </div><div class="docs-entry" id="s-33a7849d31e4">
+        <div><a href="#s-33a7849d31e4">getOrDefault</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2036">Source ↗</a></div>
+        <pre><code>proc getOrDefault[A, B](t: OrderedTableRef[A, B], key: A): B</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]` if `key` is in `t`. Otherwise, the
+default initialization value for type `B` is returned (e.g. 0 for any
+integer type).
+
+See also:
+* `[] proc&lt;#[],OrderedTableRef[A,B],A&gt;`_ for retrieving a value of a key
+* `hasKey proc&lt;#hasKey,OrderedTableRef[A,B],A&gt;`_
+* `hasKeyOrPut proc&lt;#hasKeyOrPut,OrderedTableRef[A,B],A,B&gt;`_
+* `mgetOrPut proc&lt;#mgetOrPut,OrderedTableRef[A,B],A,B&gt;`_
+* `getOrDefault proc&lt;#getOrDefault,OrderedTableRef[A,B],A,B&gt;`_ to return
+a custom value if the key doesn&#39;t exist</p>
+      </div><div class="docs-entry" id="s-670f9f05dbc8">
+        <div><a href="#s-670f9f05dbc8">getOrDefault</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2055">Source ↗</a></div>
+        <pre><code>proc getOrDefault[A, B](t: OrderedTableRef[A, B], key: A, def: B): B</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]` if `key` is in `t`.
+Otherwise, `def` is returned.
+
+See also:
+* `[] proc&lt;#[],OrderedTableRef[A,B],A&gt;`_ for retrieving a value of a key
+* `hasKey proc&lt;#hasKey,OrderedTableRef[A,B],A&gt;`_
+* `hasKeyOrPut proc&lt;#hasKeyOrPut,OrderedTableRef[A,B],A,B&gt;`_
+* `mgetOrPut proc&lt;#mgetOrPut,OrderedTableRef[A,B],A,B&gt;`_
+* `getOrDefault proc&lt;#getOrDefault,OrderedTableRef[A,B],A&gt;`_ to return
+a default value (e.g. zero for int) if the key doesn&#39;t exist</p>
+      </div><div class="docs-entry" id="s-5d8325bb3c19">
+        <div><a href="#s-5d8325bb3c19">mgetOrPut</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2073">Source ↗</a></div>
+        <pre><code>proc mgetOrPut[A, B](t: OrderedTableRef[A, B], key: A, val: B): var B</code></pre>
+        <p class="docs-description">Retrieves value at `t[key]` or puts `val` if not present, either way
+returning a value which can be modified.
+
+See also:
+* `[] proc&lt;#[],OrderedTableRef[A,B],A&gt;`_ for retrieving a value of a key
+* `hasKey proc&lt;#hasKey,OrderedTableRef[A,B],A&gt;`_
+* `hasKeyOrPut proc&lt;#hasKeyOrPut,OrderedTableRef[A,B],A,B&gt;`_
+* `getOrDefault proc&lt;#getOrDefault,OrderedTableRef[A,B],A&gt;`_ to return
+a default value (e.g. zero for int) if the key doesn&#39;t exist
+* `getOrDefault proc&lt;#getOrDefault,OrderedTableRef[A,B],A,B&gt;`_ to return
+a custom value if the key doesn&#39;t exist</p>
+      </div><div class="docs-entry" id="s-7d12c879659c">
+        <div><a href="#s-7d12c879659c">mgetOrPut</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2093">Source ↗</a></div>
+        <pre><code>proc mgetOrPut[A, B](t: OrderedTableRef[A, B], key: A): var B</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]` or puts the
+default initialization value for type `B` (e.g. 0 for any
+integer type).</p>
+      </div><div class="docs-entry" id="s-41cd5c701613">
+        <div><a href="#s-41cd5c701613">len</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2105">Source ↗</a></div>
+        <pre><code>proc len[A, B](t: OrderedTableRef[A, B]): int {.inline.}</code></pre>
+        <p class="docs-description">Returns the number of keys in `t`.</p>
+      </div><div class="docs-entry" id="s-44d833feff54">
+        <div><a href="#s-44d833feff54">add</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2113">Source ↗</a></div>
+        <pre><code>proc add[A, B](t: OrderedTableRef[A, B], key: sink A, val: sink B) {.deprecated:</code></pre>
+        
+      </div><div class="docs-entry" id="s-2d597bbcf3b1">
+        <div><a href="#s-2d597bbcf3b1">del</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2123">Source ↗</a></div>
+        <pre><code>proc del[A, B](t: OrderedTableRef[A, B], key: A)</code></pre>
+        <p class="docs-description">Deletes `key` from hash table `t`. Does nothing if the key does not exist.
+
+See also:
+* `clear proc&lt;#clear,OrderedTableRef[A,B]&gt;`_ to empty the whole table</p>
+      </div><div class="docs-entry" id="s-3be3f2d09658">
+        <div><a href="#s-3be3f2d09658">pop</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2137">Source ↗</a></div>
+        <pre><code>proc pop[A, B](t: OrderedTableRef[A, B], key: A, val: var B): bool {.since: (1, 1).}</code></pre>
+        <p class="docs-description">Deletes the `key` from the table.
+Returns `true`, if the `key` existed, and sets `val` to the
+mapping of the key. Otherwise, returns `false`, and the `val` is
+unchanged.
+
+See also:
+* `del proc&lt;#del,OrderedTableRef[A,B],A&gt;`_
+* `clear proc&lt;#clear,OrderedTableRef[A,B]&gt;`_ to empty the whole table</p>
+      </div><div class="docs-entry" id="s-12771b8a65bd">
+        <div><a href="#s-12771b8a65bd">clear</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2160">Source ↗</a></div>
+        <pre><code>proc clear[A, B](t: OrderedTableRef[A, B])</code></pre>
+        <p class="docs-description">Resets the table so that it is empty.
+
+See also:
+* `del proc&lt;#del,OrderedTableRef[A,B],A&gt;`_</p>
+      </div><div class="docs-entry" id="s-7bca2391ca1f">
+        <div><a href="#s-7bca2391ca1f">sort</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2173">Source ↗</a></div>
+        <pre><code>proc sort[A, B](t: OrderedTableRef[A, B], cmp: proc (x, y: (A, B)): int, order = SortOrder.Ascending) {.effectsOf: cmp.}</code></pre>
+        <p class="docs-description">Sorts `t` according to the function `cmp`.
+
+This modifies the internal list
+that kept the insertion order, so insertion order is lost after this
+call but key lookup and insertions remain possible after `sort` (in
+contrast to the `sort proc&lt;#sort,CountTableRef[A]&gt;`_ for count tables).</p>
+      </div><div class="docs-entry" id="s-a4ecf8f00e77">
+        <div><a href="#s-a4ecf8f00e77">$</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2194">Source ↗</a></div>
+        <pre><code>proc `$`[A, B](t: OrderedTableRef[A, B]): string</code></pre>
+        <p class="docs-description">The `$` operator for hash tables. Used internally when calling `echo`
+on a table.</p>
+      </div><div class="docs-entry" id="s-301e3b5ce624">
+        <div><a href="#s-301e3b5ce624">==</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2199">Source ↗</a></div>
+        <pre><code>proc `==`[A, B](s, t: OrderedTableRef[A, B]): bool</code></pre>
+        <p class="docs-description">The `==` operator for ordered hash tables. Returns true if either both
+tables are `nil`, or neither is `nil` and the content and the order of
+both are equal.</p>
+      </div><div class="docs-entry" id="s-9434f20e033d">
+        <div><a href="#s-9434f20e033d">inc</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2383">Source ↗</a></div>
+        <pre><code>proc inc[A](t: var CountTable[A], key: A, val = 1)</code></pre>
+        
+      </div><div class="docs-entry" id="s-27709529ffa1">
+        <div><a href="#s-27709529ffa1">initCountTable</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2387">Source ↗</a></div>
+        <pre><code>proc initCountTable[A](initialSize = defaultInitialSize): CountTable[A]</code></pre>
+        <p class="docs-description">Creates a new count table that is empty.
+
+Starting from Nim v0.20, tables are initialized by default and it is
+not necessary to call this function explicitly.
+
+See also:
+* `toCountTable proc&lt;#toCountTable,openArray[A]&gt;`_
+* `newCountTable proc&lt;#newCountTable&gt;`_ for creating a
+`CountTableRef`</p>
+      </div><div class="docs-entry" id="s-5658ec9b58b8">
+        <div><a href="#s-5658ec9b58b8">toCountTable</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2400">Source ↗</a></div>
+        <pre><code>proc toCountTable[A](keys: openArray[A]): CountTable[A]</code></pre>
+        <p class="docs-description">Creates a new count table with every member of a container `keys`
+having a count of how many times it occurs in that container.</p>
+      </div><div class="docs-entry" id="s-bbdd1b730bd5">
+        <div><a href="#s-bbdd1b730bd5">[]</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2406">Source ↗</a></div>
+        <pre><code>proc `[]`[A](t: CountTable[A], key: A): int</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]` if `key` is in `t`.
+Otherwise `0` is returned.
+
+See also:
+* `getOrDefault&lt;#getOrDefault,CountTable[A],A,int&gt;`_ to return
+a custom value if the key doesn&#39;t exist
+* `[]= proc&lt;#[]%3D,CountTable[A],A,int&gt;`_ for inserting a new
+(key, value) pair in the table
+* `hasKey proc&lt;#hasKey,CountTable[A],A&gt;`_ for checking if a key
+is in the table</p>
+      </div><div class="docs-entry" id="s-25bc42dabd1d">
+        <div><a href="#s-25bc42dabd1d">[]=</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2424">Source ↗</a></div>
+        <pre><code>proc `[]=`[A](t: var CountTable[A], key: A, val: int)</code></pre>
+        <p class="docs-description">Inserts a `(key, value)` pair into `t`.
+
+See also:
+* `[] proc&lt;#[],CountTable[A],A&gt;`_ for retrieving a value of a key
+* `inc proc&lt;#inc,CountTable[A],A,int&gt;`_ for incrementing a
+value of a key</p>
+      </div><div class="docs-entry" id="s-d1f163c186e1">
+        <div><a href="#s-d1f163c186e1">inc</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2442">Source ↗</a></div>
+        <pre><code>proc inc[A](t: var CountTable[A], key: A, val = 1)</code></pre>
+        <p class="docs-description">Increments `t[key]` by `val` (default: 1).</p>
+      </div><div class="docs-entry" id="s-cb51fc79542b">
+        <div><a href="#s-cb51fc79542b">len</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2460">Source ↗</a></div>
+        <pre><code>proc len[A](t: CountTable[A]): int</code></pre>
+        <p class="docs-description">Returns the number of keys in `t`.</p>
+      </div><div class="docs-entry" id="s-f1a1b57db689">
+        <div><a href="#s-f1a1b57db689">smallest</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2464">Source ↗</a></div>
+        <pre><code>proc smallest[A](t: CountTable[A]): tuple[key: A, val: int]</code></pre>
+        <p class="docs-description">Returns the `(key, value)` pair with the smallest `val`. Efficiency: O(n)
+
+See also:
+* `largest proc&lt;#largest,CountTable[A]&gt;`_</p>
+      </div><div class="docs-entry" id="s-a2e4ad7fe40b">
+        <div><a href="#s-a2e4ad7fe40b">largest</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2476">Source ↗</a></div>
+        <pre><code>proc largest[A](t: CountTable[A]): tuple[key: A, val: int]</code></pre>
+        <p class="docs-description">Returns the `(key, value)` pair with the largest `val`. Efficiency: O(n)
+
+See also:
+* `smallest proc&lt;#smallest,CountTable[A]&gt;`_</p>
+      </div><div class="docs-entry" id="s-e5edb2c1ee05">
+        <div><a href="#s-e5edb2c1ee05">hasKey</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2487">Source ↗</a></div>
+        <pre><code>proc hasKey[A](t: CountTable[A], key: A): bool</code></pre>
+        <p class="docs-description">Returns true if `key` is in the table `t`.
+
+See also:
+* `contains proc&lt;#contains,CountTable[A],A&gt;`_ for use with the `in`
+operator
+* `[] proc&lt;#[],CountTable[A],A&gt;`_ for retrieving a value of a key
+* `getOrDefault proc&lt;#getOrDefault,CountTable[A],A,int&gt;`_ to return
+a custom value if the key doesn&#39;t exist</p>
+      </div><div class="docs-entry" id="s-f30bd34ab47c">
+        <div><a href="#s-f30bd34ab47c">contains</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2499">Source ↗</a></div>
+        <pre><code>proc contains[A](t: CountTable[A], key: A): bool</code></pre>
+        <p class="docs-description">Alias of `hasKey proc&lt;#hasKey,CountTable[A],A&gt;`_ for use with
+the `in` operator.</p>
+      </div><div class="docs-entry" id="s-3879b3cbe9e0">
+        <div><a href="#s-3879b3cbe9e0">getOrDefault</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2504">Source ↗</a></div>
+        <pre><code>proc getOrDefault[A](t: CountTable[A], key: A; def: int = 0): int</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]` if `key` is in `t`. Otherwise, the
+integer value of `def` is returned.
+
+See also:
+* `[] proc&lt;#[],CountTable[A],A&gt;`_ for retrieving a value of a key
+* `hasKey proc&lt;#hasKey,CountTable[A],A&gt;`_ for checking if a key
+is in the table</p>
+      </div><div class="docs-entry" id="s-2bfc8c9ec448">
+        <div><a href="#s-2bfc8c9ec448">del</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2514">Source ↗</a></div>
+        <pre><code>proc del[A](t: var CountTable[A], key: A) {.since: (1, 1).}</code></pre>
+        <p class="docs-description">Deletes `key` from table `t`. Does nothing if the key does not exist.
+
+See also:
+* `pop proc&lt;#pop,CountTable[A],A,int&gt;`_
+* `clear proc&lt;#clear,CountTable[A]&gt;`_ to empty the whole table</p>
+      </div><div class="docs-entry" id="s-ea459523a8c6">
+        <div><a href="#s-ea459523a8c6">pop</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2531">Source ↗</a></div>
+        <pre><code>proc pop[A](t: var CountTable[A], key: A, val: var int): bool {.since: (1, 1).}</code></pre>
+        <p class="docs-description">Deletes the `key` from the table.
+Returns `true`, if the `key` existed, and sets `val` to the
+mapping of the key. Otherwise, returns `false`, and the `val` is
+unchanged.
+
+See also:
+* `del proc&lt;#del,CountTable[A],A&gt;`_
+* `clear proc&lt;#clear,CountTable[A]&gt;`_ to empty the whole table</p>
+      </div><div class="docs-entry" id="s-a9cde362ddc9">
+        <div><a href="#s-a9cde362ddc9">clear</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2555">Source ↗</a></div>
+        <pre><code>proc clear[A](t: var CountTable[A])</code></pre>
+        <p class="docs-description">Resets the table so that it is empty.
+
+See also:
+* `del proc&lt;#del,CountTable[A],A&gt;`_
+* `pop proc&lt;#pop,CountTable[A],A,int&gt;`_</p>
+      </div><div class="docs-entry" id="s-22a8268258d5">
+        <div><a href="#s-22a8268258d5">sort</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2567">Source ↗</a></div>
+        <pre><code>proc sort[A](t: var CountTable[A], order = SortOrder.Descending)</code></pre>
+        <p class="docs-description">Sorts the count table so that, by default, the entry with the
+highest counter comes first.
+
+.. warning:: This is destructive! Once sorted, you must not modify `t` afterwards!
+
+You can use the iterators `pairs&lt;#pairs.i,CountTable[A]&gt;`_,
+`keys&lt;#keys.i,CountTable[A]&gt;`_, and `values&lt;#values.i,CountTable[A]&gt;`_
+to iterate over `t` in the sorted order.</p>
+      </div><div class="docs-entry" id="s-f392e9a0bf33">
+        <div><a href="#s-f392e9a0bf33">merge</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2588">Source ↗</a></div>
+        <pre><code>proc merge[A](s: var CountTable[A], t: CountTable[A])</code></pre>
+        <p class="docs-description">Merges the second table into the first one (must be declared as `var`).</p>
+      </div><div class="docs-entry" id="s-1e67656430d6">
+        <div><a href="#s-1e67656430d6">$</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2614">Source ↗</a></div>
+        <pre><code>proc `$`[A](t: CountTable[A]): string</code></pre>
+        <p class="docs-description">The `$` operator for count tables. Used internally when calling `echo`
+on a table.</p>
+      </div><div class="docs-entry" id="s-48a3ad7fcae3">
+        <div><a href="#s-48a3ad7fcae3">==</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2619">Source ↗</a></div>
+        <pre><code>proc `==`[A](s, t: CountTable[A]): bool</code></pre>
+        <p class="docs-description">The `==` operator for count tables. Returns `true` if both tables
+contain the same keys with the same count. Insert order does not matter.</p>
+      </div><div class="docs-entry" id="s-857695a6baeb">
+        <div><a href="#s-857695a6baeb">inc</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2739">Source ↗</a></div>
+        <pre><code>proc inc[A](t: CountTableRef[A], key: A, val = 1)</code></pre>
+        
+      </div><div class="docs-entry" id="s-c20b9b10335a">
+        <div><a href="#s-c20b9b10335a">newCountTable</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2741">Source ↗</a></div>
+        <pre><code>proc newCountTable[A](initialSize = defaultInitialSize): CountTableRef[A]</code></pre>
+        <p class="docs-description">Creates a new ref count table that is empty.
+
+See also:
+* `newCountTable proc&lt;#newCountTable,openArray[A]&gt;`_ for creating
+a `CountTableRef` from a collection
+* `initCountTable proc&lt;#initCountTable&gt;`_ for creating a
+`CountTable`</p>
+      </div><div class="docs-entry" id="s-6b29c14b5d81">
+        <div><a href="#s-6b29c14b5d81">newCountTable</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2753">Source ↗</a></div>
+        <pre><code>proc newCountTable[A](keys: openArray[A]): CountTableRef[A]</code></pre>
+        <p class="docs-description">Creates a new ref count table with every member of a container `keys`
+having a count of how many times it occurs in that container.</p>
+      </div><div class="docs-entry" id="s-d1b63e0ff1de">
+        <div><a href="#s-d1b63e0ff1de">[]</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2760">Source ↗</a></div>
+        <pre><code>proc `[]`[A](t: CountTableRef[A], key: A): int</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]` if `key` is in `t`.
+Otherwise `0` is returned.
+
+See also:
+* `getOrDefault&lt;#getOrDefault,CountTableRef[A],A,int&gt;`_ to return
+a custom value if the key doesn&#39;t exist
+* `inc proc&lt;#inc,CountTableRef[A],A,int&gt;`_ to inc even if missing
+* `[]= proc&lt;#[]%3D,CountTableRef[A],A,int&gt;`_ for inserting a new
+(key, value) pair in the table
+* `hasKey proc&lt;#hasKey,CountTableRef[A],A&gt;`_ for checking if a key
+is in the table</p>
+      </div><div class="docs-entry" id="s-fa59cb506f0e">
+        <div><a href="#s-fa59cb506f0e">[]=</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2774">Source ↗</a></div>
+        <pre><code>proc `[]=`[A](t: CountTableRef[A], key: A, val: int)</code></pre>
+        <p class="docs-description">Inserts a `(key, value)` pair into `t`.
+
+See also:
+* `[] proc&lt;#[],CountTableRef[A],A&gt;`_ for retrieving a value of a key
+* `inc proc&lt;#inc,CountTableRef[A],A,int&gt;`_ for incrementing a
+value of a key</p>
+      </div><div class="docs-entry" id="s-68f72a1ef827">
+        <div><a href="#s-68f72a1ef827">inc</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2785">Source ↗</a></div>
+        <pre><code>proc inc[A](t: CountTableRef[A], key: A, val = 1)</code></pre>
+        <p class="docs-description">Increments `t[key]` by `val` (default: 1).</p>
+      </div><div class="docs-entry" id="s-d0ec2b63d177">
+        <div><a href="#s-d0ec2b63d177">smallest</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2795">Source ↗</a></div>
+        <pre><code>proc smallest[A](t: CountTableRef[A]): tuple[key: A, val: int]</code></pre>
+        <p class="docs-description">Returns the `(key, value)` pair with the smallest `val`. Efficiency: O(n)
+
+See also:
+* `largest proc&lt;#largest,CountTableRef[A]&gt;`_</p>
+      </div><div class="docs-entry" id="s-9c520b22e5e1">
+        <div><a href="#s-9c520b22e5e1">largest</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2802">Source ↗</a></div>
+        <pre><code>proc largest[A](t: CountTableRef[A]): tuple[key: A, val: int]</code></pre>
+        <p class="docs-description">Returns the `(key, value)` pair with the largest `val`. Efficiency: O(n)
+
+See also:
+* `smallest proc&lt;#smallest,CountTable[A]&gt;`_</p>
+      </div><div class="docs-entry" id="s-f815a435abf2">
+        <div><a href="#s-f815a435abf2">hasKey</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2809">Source ↗</a></div>
+        <pre><code>proc hasKey[A](t: CountTableRef[A], key: A): bool</code></pre>
+        <p class="docs-description">Returns true if `key` is in the table `t`.
+
+See also:
+* `contains proc&lt;#contains,CountTableRef[A],A&gt;`_ for use with the `in`
+operator
+* `[] proc&lt;#[],CountTableRef[A],A&gt;`_ for retrieving a value of a key
+* `getOrDefault proc&lt;#getOrDefault,CountTableRef[A],A,int&gt;`_ to return
+a custom value if the key doesn&#39;t exist</p>
+      </div><div class="docs-entry" id="s-47a7ae6a67b6">
+        <div><a href="#s-47a7ae6a67b6">contains</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2820">Source ↗</a></div>
+        <pre><code>proc contains[A](t: CountTableRef[A], key: A): bool</code></pre>
+        <p class="docs-description">Alias of `hasKey proc&lt;#hasKey,CountTableRef[A],A&gt;`_ for use with
+the `in` operator.</p>
+      </div><div class="docs-entry" id="s-d105615565e4">
+        <div><a href="#s-d105615565e4">getOrDefault</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2825">Source ↗</a></div>
+        <pre><code>proc getOrDefault[A](t: CountTableRef[A], key: A, def: int): int</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]` if `key` is in `t`. Otherwise, the
+integer value of `def` is returned.
+
+See also:
+* `[] proc&lt;#[],CountTableRef[A],A&gt;`_ for retrieving a value of a key
+* `hasKey proc&lt;#hasKey,CountTableRef[A],A&gt;`_ for checking if a key
+is in the table</p>
+      </div><div class="docs-entry" id="s-d108254346c9">
+        <div><a href="#s-d108254346c9">len</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2835">Source ↗</a></div>
+        <pre><code>proc len[A](t: CountTableRef[A]): int</code></pre>
+        <p class="docs-description">Returns the number of keys in `t`.</p>
+      </div><div class="docs-entry" id="s-5e20be814b7c">
+        <div><a href="#s-5e20be814b7c">del</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2839">Source ↗</a></div>
+        <pre><code>proc del[A](t: CountTableRef[A], key: A) {.since: (1, 1).}</code></pre>
+        <p class="docs-description">Deletes `key` from table `t`. Does nothing if the key does not exist.
+
+See also:
+* `pop proc&lt;#pop,CountTableRef[A],A,int&gt;`_
+* `clear proc&lt;#clear,CountTableRef[A]&gt;`_ to empty the whole table</p>
+      </div><div class="docs-entry" id="s-9a8a835f492b">
+        <div><a href="#s-9a8a835f492b">pop</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2847">Source ↗</a></div>
+        <pre><code>proc pop[A](t: CountTableRef[A], key: A, val: var int): bool {.since: (1, 1).}</code></pre>
+        <p class="docs-description">Deletes the `key` from the table.
+Returns `true`, if the `key` existed, and sets `val` to the
+mapping of the key. Otherwise, returns `false`, and the `val` is
+unchanged.
+
+See also:
+* `del proc&lt;#del,CountTableRef[A],A&gt;`_
+* `clear proc&lt;#clear,CountTableRef[A]&gt;`_ to empty the whole table</p>
+      </div><div class="docs-entry" id="s-c3dc655db8f4">
+        <div><a href="#s-c3dc655db8f4">clear</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2858">Source ↗</a></div>
+        <pre><code>proc clear[A](t: CountTableRef[A])</code></pre>
+        <p class="docs-description">Resets the table so that it is empty.
+
+See also:
+* `del proc&lt;#del,CountTableRef[A],A&gt;`_
+* `pop proc&lt;#pop,CountTableRef[A],A,int&gt;`_</p>
+      </div><div class="docs-entry" id="s-aa74b7512584">
+        <div><a href="#s-aa74b7512584">sort</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2866">Source ↗</a></div>
+        <pre><code>proc sort[A](t: CountTableRef[A], order = SortOrder.Descending)</code></pre>
+        <p class="docs-description">Sorts the count table so that, by default, the entry with the
+highest counter comes first.
+
+**This is destructive! You must not modify `t` afterwards!**
+
+You can use the iterators `pairs&lt;#pairs.i,CountTableRef[A]&gt;`_,
+`keys&lt;#keys.i,CountTableRef[A]&gt;`_, and `values&lt;#values.i,CountTableRef[A]&gt;`_
+to iterate over `t` in the sorted order.</p>
+      </div><div class="docs-entry" id="s-a5614b1a36fa">
+        <div><a href="#s-a5614b1a36fa">merge</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2877">Source ↗</a></div>
+        <pre><code>proc merge[A](s, t: CountTableRef[A])</code></pre>
+        <p class="docs-description">Merges the second table into the first one.</p>
+      </div><div class="docs-entry" id="s-46dd8ed2e3fb">
+        <div><a href="#s-46dd8ed2e3fb">$</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2888">Source ↗</a></div>
+        <pre><code>proc `$`[A](t: CountTableRef[A]): string</code></pre>
+        <p class="docs-description">The `$` operator for count tables. Used internally when calling `echo`
+on a table.</p>
+      </div><div class="docs-entry" id="s-e3cdf6221cea">
+        <div><a href="#s-e3cdf6221cea">==</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2893">Source ↗</a></div>
+        <pre><code>proc `==`[A](s, t: CountTableRef[A]): bool</code></pre>
+        <p class="docs-description">The `==` operator for count tables. Returns `true` if either both tables
+are `nil`, or neither is `nil` and both contain the same keys with the same
+count. Insert order does not matter.</p>
+      </div><div class="docs-entry" id="s-79bf543782ca">
+        <div><a href="#s-79bf543782ca">hash</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L3009">Source ↗</a></div>
+        <pre><code>proc hash[K,V](s: Table[K,V]): Hash</code></pre>
+        
+      </div><div class="docs-entry" id="s-e35874a1a193">
+        <div><a href="#s-e35874a1a193">hash</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L3015">Source ↗</a></div>
+        <pre><code>proc hash[K,V](s: OrderedTable[K,V]): Hash</code></pre>
+        
+      </div><div class="docs-entry" id="s-bafaed1211c8">
+        <div><a href="#s-bafaed1211c8">hash</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L3021">Source ↗</a></div>
+        <pre><code>proc hash[V](s: CountTable[V]): Hash</code></pre>
+        
+      </div></section><section id="kind-template"><h2>Templates <small>4</small></h2>
+      <div class="docs-entry" id="s-cf6b62bc4714">
+        <div><a href="#s-cf6b62bc4714">withValue</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L604">Source ↗</a></div>
+        <pre><code>template withValue[A, B](t: var Table[A, B], key: A, value, body: untyped)</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]`.
+
+`value` can be modified in the scope of the `withValue` call.</p>
+      </div><div class="docs-entry" id="s-cfe5597531ae">
+        <div><a href="#s-cfe5597531ae">withValue</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L638">Source ↗</a></div>
+        <pre><code>template withValue[A, B](t: var Table[A, B], key: A, value, body1, body2: untyped): untyped</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]`.
+
+`value` can be modified in the scope of the `withValue` call.</p>
+      </div><div class="docs-entry" id="s-24a575b9c15d">
+        <div><a href="#s-24a575b9c15d">withValue</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L679">Source ↗</a></div>
+        <pre><code>template withValue[A, B](t: Table[A, B], key: A, value, body1, body2: untyped): untyped</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]` if it exists, assigns
+it to the variable `value` and executes `body`</p>
+      </div><div class="docs-entry" id="s-2bc33028a9ec">
+        <div><a href="#s-2bc33028a9ec">withValue</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L716">Source ↗</a></div>
+        <pre><code>template withValue[A, B](t: Table[A, B], key: A, value, body: untyped)</code></pre>
+        <p class="docs-description">Retrieves the value at `t[key]` if it exists, assigns
+it to the variable `value` and executes `body`</p>
+      </div></section><section id="kind-iterator"><h2>Iterators <small>31</small></h2>
+      <div class="docs-entry" id="s-93ec36b11681">
+        <div><a href="#s-93ec36b11681">pairs</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L742">Source ↗</a></div>
+        <pre><code>iterator pairs[A, B](t: Table[A, B]): (A, B)</code></pre>
+        <p class="docs-description">Iterates over any `(key, value)` pair in the table `t`.
+
+See also:
+* `mpairs iterator&lt;#mpairs.i,Table[A,B]&gt;`_
+* `keys iterator&lt;#keys.i,Table[A,B]&gt;`_
+* `values iterator&lt;#values.i,Table[A,B]&gt;`_
+
+**Examples:**
+
+```Nim
+let a = {
+&#39;o&#39;: [1, 5, 7, 9],
+&#39;e&#39;: [2, 4, 6, 8]
+}.toTable
+
+for k, v in a.pairs:
+echo &quot;key: &quot;, k
+echo &quot;value: &quot;, v
+
+# key: e
+# value: [2, 4, 6, 8]
+# key: o
+# value: [1, 5, 7, 9]
+```</p>
+      </div><div class="docs-entry" id="s-115e26153162">
+        <div><a href="#s-115e26153162">mpairs</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L773">Source ↗</a></div>
+        <pre><code>iterator mpairs[A, B](t: var Table[A, B]): (A, var B)</code></pre>
+        <p class="docs-description">Iterates over any `(key, value)` pair in the table `t` (must be
+declared as `var`). The values can be modified.
+
+See also:
+* `pairs iterator&lt;#pairs.i,Table[A,B]&gt;`_
+* `mvalues iterator&lt;#mvalues.i,Table[A,B]&gt;`_</p>
+      </div><div class="docs-entry" id="s-320cab37356d">
+        <div><a href="#s-320cab37356d">keys</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L795">Source ↗</a></div>
+        <pre><code>iterator keys[A, B](t: Table[A, B]): lent A</code></pre>
+        <p class="docs-description">Iterates over any key in the table `t`.
+
+See also:
+* `pairs iterator&lt;#pairs.i,Table[A,B]&gt;`_
+* `values iterator&lt;#values.i,Table[A,B]&gt;`_</p>
+      </div><div class="docs-entry" id="s-3c89fa1031ac">
+        <div><a href="#s-3c89fa1031ac">values</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L816">Source ↗</a></div>
+        <pre><code>iterator values[A, B](t: Table[A, B]): lent B</code></pre>
+        <p class="docs-description">Iterates over any value in the table `t`.
+
+See also:
+* `pairs iterator&lt;#pairs.i,Table[A,B]&gt;`_
+* `keys iterator&lt;#keys.i,Table[A,B]&gt;`_
+* `mvalues iterator&lt;#mvalues.i,Table[A,B]&gt;`_</p>
+      </div><div class="docs-entry" id="s-44f66030e066">
+        <div><a href="#s-44f66030e066">mvalues</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L837">Source ↗</a></div>
+        <pre><code>iterator mvalues[A, B](t: var Table[A, B]): var B</code></pre>
+        <p class="docs-description">Iterates over any value in the table `t` (must be
+declared as `var`). The values can be modified.
+
+See also:
+* `mpairs iterator&lt;#mpairs.i,Table[A,B]&gt;`_
+* `values iterator&lt;#values.i,Table[A,B]&gt;`_</p>
+      </div><div class="docs-entry" id="s-07c0dc498f3a">
+        <div><a href="#s-07c0dc498f3a">allValues</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L859">Source ↗</a></div>
+        <pre><code>iterator allValues[A, B](t: Table[A, B]; key: A): B {.deprecated:</code></pre>
+        
+      </div><div class="docs-entry" id="s-c46d083a8ff2">
+        <div><a href="#s-c46d083a8ff2">pairs</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1204">Source ↗</a></div>
+        <pre><code>iterator pairs[A, B](t: TableRef[A, B]): (A, B)</code></pre>
+        <p class="docs-description">Iterates over any `(key, value)` pair in the table `t`.
+
+See also:
+* `mpairs iterator&lt;#mpairs.i,TableRef[A,B]&gt;`_
+* `keys iterator&lt;#keys.i,TableRef[A,B]&gt;`_
+* `values iterator&lt;#values.i,TableRef[A,B]&gt;`_
+
+**Examples:**
+
+```Nim
+let a = {
+&#39;o&#39;: [1, 5, 7, 9],
+&#39;e&#39;: [2, 4, 6, 8]
+}.newTable
+
+for k, v in a.pairs:
+echo &quot;key: &quot;, k
+echo &quot;value: &quot;, v
+
+# key: e
+# value: [2, 4, 6, 8]
+# key: o
+# value: [1, 5, 7, 9]
+```</p>
+      </div><div class="docs-entry" id="s-308210cdc565">
+        <div><a href="#s-308210cdc565">mpairs</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1235">Source ↗</a></div>
+        <pre><code>iterator mpairs[A, B](t: TableRef[A, B]): (A, var B)</code></pre>
+        <p class="docs-description">Iterates over any `(key, value)` pair in the table `t`. The values
+can be modified.
+
+See also:
+* `pairs iterator&lt;#pairs.i,TableRef[A,B]&gt;`_
+* `mvalues iterator&lt;#mvalues.i,TableRef[A,B]&gt;`_</p>
+      </div><div class="docs-entry" id="s-ae0c99bff97b">
+        <div><a href="#s-ae0c99bff97b">keys</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1257">Source ↗</a></div>
+        <pre><code>iterator keys[A, B](t: TableRef[A, B]): lent A</code></pre>
+        <p class="docs-description">Iterates over any key in the table `t`.
+
+See also:
+* `pairs iterator&lt;#pairs.i,TableRef[A,B]&gt;`_
+* `values iterator&lt;#values.i,TableRef[A,B]&gt;`_</p>
+      </div><div class="docs-entry" id="s-9f81047d1198">
+        <div><a href="#s-9f81047d1198">values</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1278">Source ↗</a></div>
+        <pre><code>iterator values[A, B](t: TableRef[A, B]): lent B</code></pre>
+        <p class="docs-description">Iterates over any value in the table `t`.
+
+See also:
+* `pairs iterator&lt;#pairs.i,TableRef[A,B]&gt;`_
+* `keys iterator&lt;#keys.i,TableRef[A,B]&gt;`_
+* `mvalues iterator&lt;#mvalues.i,TableRef[A,B]&gt;`_</p>
+      </div><div class="docs-entry" id="s-7f40c1ca2263">
+        <div><a href="#s-7f40c1ca2263">mvalues</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1299">Source ↗</a></div>
+        <pre><code>iterator mvalues[A, B](t: TableRef[A, B]): var B</code></pre>
+        <p class="docs-description">Iterates over any value in the table `t`. The values can be modified.
+
+See also:
+* `mpairs iterator&lt;#mpairs.i,TableRef[A,B]&gt;`_
+* `values iterator&lt;#values.i,TableRef[A,B]&gt;`_</p>
+      </div><div class="docs-entry" id="s-c27732aff54a">
+        <div><a href="#s-c27732aff54a">pairs</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1792">Source ↗</a></div>
+        <pre><code>iterator pairs[A, B](t: OrderedTable[A, B]): (A, B)</code></pre>
+        <p class="docs-description">Iterates over any `(key, value)` pair in the table `t` in insertion
+order.
+
+See also:
+* `mpairs iterator&lt;#mpairs.i,OrderedTable[A,B]&gt;`_
+* `keys iterator&lt;#keys.i,OrderedTable[A,B]&gt;`_
+* `values iterator&lt;#values.i,OrderedTable[A,B]&gt;`_
+
+**Examples:**
+
+```Nim
+let a = {
+&#39;o&#39;: [1, 5, 7, 9],
+&#39;e&#39;: [2, 4, 6, 8]
+}.toOrderedTable
+
+for k, v in a.pairs:
+echo &quot;key: &quot;, k
+echo &quot;value: &quot;, v
+
+# key: o
+# value: [1, 5, 7, 9]
+# key: e
+# value: [2, 4, 6, 8]
+```</p>
+      </div><div class="docs-entry" id="s-abb52cb38f01">
+        <div><a href="#s-abb52cb38f01">mpairs</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1824">Source ↗</a></div>
+        <pre><code>iterator mpairs[A, B](t: var OrderedTable[A, B]): (A, var B)</code></pre>
+        <p class="docs-description">Iterates over any `(key, value)` pair in the table `t` (must be
+declared as `var`) in insertion order. The values can be modified.
+
+See also:
+* `pairs iterator&lt;#pairs.i,OrderedTable[A,B]&gt;`_
+* `mvalues iterator&lt;#mvalues.i,OrderedTable[A,B]&gt;`_</p>
+      </div><div class="docs-entry" id="s-d73c64691b65">
+        <div><a href="#s-d73c64691b65">keys</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1846">Source ↗</a></div>
+        <pre><code>iterator keys[A, B](t: OrderedTable[A, B]): lent A</code></pre>
+        <p class="docs-description">Iterates over any key in the table `t` in insertion order.
+
+See also:
+* `pairs iterator&lt;#pairs.i,OrderedTable[A,B]&gt;`_
+* `values iterator&lt;#values.i,OrderedTable[A,B]&gt;`_</p>
+      </div><div class="docs-entry" id="s-d938152d38dd">
+        <div><a href="#s-d938152d38dd">values</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1867">Source ↗</a></div>
+        <pre><code>iterator values[A, B](t: OrderedTable[A, B]): lent B</code></pre>
+        <p class="docs-description">Iterates over any value in the table `t` in insertion order.
+
+See also:
+* `pairs iterator&lt;#pairs.i,OrderedTable[A,B]&gt;`_
+* `keys iterator&lt;#keys.i,OrderedTable[A,B]&gt;`_
+* `mvalues iterator&lt;#mvalues.i,OrderedTable[A,B]&gt;`_</p>
+      </div><div class="docs-entry" id="s-4bd9e974df58">
+        <div><a href="#s-4bd9e974df58">mvalues</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L1887">Source ↗</a></div>
+        <pre><code>iterator mvalues[A, B](t: var OrderedTable[A, B]): var B</code></pre>
+        <p class="docs-description">Iterates over any value in the table `t` (must be
+declared as `var`) in insertion order. The values
+can be modified.
+
+See also:
+* `mpairs iterator&lt;#mpairs.i,OrderedTable[A,B]&gt;`_
+* `values iterator&lt;#values.i,OrderedTable[A,B]&gt;`_</p>
+      </div><div class="docs-entry" id="s-c7ce24772e25">
+        <div><a href="#s-c7ce24772e25">pairs</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2215">Source ↗</a></div>
+        <pre><code>iterator pairs[A, B](t: OrderedTableRef[A, B]): (A, B)</code></pre>
+        <p class="docs-description">Iterates over any `(key, value)` pair in the table `t` in insertion
+order.
+
+See also:
+* `mpairs iterator&lt;#mpairs.i,OrderedTableRef[A,B]&gt;`_
+* `keys iterator&lt;#keys.i,OrderedTableRef[A,B]&gt;`_
+* `values iterator&lt;#values.i,OrderedTableRef[A,B]&gt;`_
+
+**Examples:**
+
+```Nim
+let a = {
+&#39;o&#39;: [1, 5, 7, 9],
+&#39;e&#39;: [2, 4, 6, 8]
+}.newOrderedTable
+
+for k, v in a.pairs:
+echo &quot;key: &quot;, k
+echo &quot;value: &quot;, v
+
+# key: o
+# value: [1, 5, 7, 9]
+# key: e
+# value: [2, 4, 6, 8]
+```</p>
+      </div><div class="docs-entry" id="s-88a10a76a4a8">
+        <div><a href="#s-88a10a76a4a8">mpairs</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2247">Source ↗</a></div>
+        <pre><code>iterator mpairs[A, B](t: OrderedTableRef[A, B]): (A, var B)</code></pre>
+        <p class="docs-description">Iterates over any `(key, value)` pair in the table `t` in insertion
+order. The values can be modified.
+
+See also:
+* `pairs iterator&lt;#pairs.i,OrderedTableRef[A,B]&gt;`_
+* `mvalues iterator&lt;#mvalues.i,OrderedTableRef[A,B]&gt;`_</p>
+      </div><div class="docs-entry" id="s-41b050f5d8e6">
+        <div><a href="#s-41b050f5d8e6">keys</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2269">Source ↗</a></div>
+        <pre><code>iterator keys[A, B](t: OrderedTableRef[A, B]): lent A</code></pre>
+        <p class="docs-description">Iterates over any key in the table `t` in insertion order.
+
+See also:
+* `pairs iterator&lt;#pairs.i,OrderedTableRef[A,B]&gt;`_
+* `values iterator&lt;#values.i,OrderedTableRef[A,B]&gt;`_</p>
+      </div><div class="docs-entry" id="s-056a11f00fd1">
+        <div><a href="#s-056a11f00fd1">values</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2290">Source ↗</a></div>
+        <pre><code>iterator values[A, B](t: OrderedTableRef[A, B]): lent B</code></pre>
+        <p class="docs-description">Iterates over any value in the table `t` in insertion order.
+
+See also:
+* `pairs iterator&lt;#pairs.i,OrderedTableRef[A,B]&gt;`_
+* `keys iterator&lt;#keys.i,OrderedTableRef[A,B]&gt;`_
+* `mvalues iterator&lt;#mvalues.i,OrderedTableRef[A,B]&gt;`_</p>
+      </div><div class="docs-entry" id="s-8a8adbf36651">
+        <div><a href="#s-8a8adbf36651">mvalues</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2310">Source ↗</a></div>
+        <pre><code>iterator mvalues[A, B](t: OrderedTableRef[A, B]): var B</code></pre>
+        <p class="docs-description">Iterates over any value in the table `t` in insertion order. The values
+can be modified.
+
+See also:
+* `mpairs iterator&lt;#mpairs.i,OrderedTableRef[A,B]&gt;`_
+* `values iterator&lt;#values.i,OrderedTableRef[A,B]&gt;`_</p>
+      </div><div class="docs-entry" id="s-055437d4b6d3">
+        <div><a href="#s-055437d4b6d3">pairs</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2625">Source ↗</a></div>
+        <pre><code>iterator pairs[A](t: CountTable[A]): (A, int)</code></pre>
+        <p class="docs-description">Iterates over any `(key, value)` pair in the table `t`.
+
+See also:
+* `mpairs iterator&lt;#mpairs.i,CountTable[A]&gt;`_
+* `keys iterator&lt;#keys.i,CountTable[A]&gt;`_
+* `values iterator&lt;#values.i,CountTable[A]&gt;`_
+
+**Examples:**
+
+```Nim
+let a = toCountTable(&quot;abracadabra&quot;)
+
+for k, v in pairs(a):
+echo &quot;key: &quot;, k
+echo &quot;value: &quot;, v
+
+# key: a
+# value: 5
+# key: b
+# value: 2
+# key: c
+# value: 1
+# key: d
+# value: 1
+# key: r
+# value: 2
+```</p>
+      </div><div class="docs-entry" id="s-9b5bb04f7211">
+        <div><a href="#s-9b5bb04f7211">mpairs</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2659">Source ↗</a></div>
+        <pre><code>iterator mpairs[A](t: var CountTable[A]): (A, var int)</code></pre>
+        <p class="docs-description">Iterates over any `(key, value)` pair in the table `t` (must be
+declared as `var`). The values can be modified.
+
+See also:
+* `pairs iterator&lt;#pairs.i,CountTable[A]&gt;`_
+* `mvalues iterator&lt;#mvalues.i,CountTable[A]&gt;`_</p>
+      </div><div class="docs-entry" id="s-3c8a540814f6">
+        <div><a href="#s-3c8a540814f6">keys</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2678">Source ↗</a></div>
+        <pre><code>iterator keys[A](t: CountTable[A]): lent A</code></pre>
+        <p class="docs-description">Iterates over any key in the table `t`.
+
+See also:
+* `pairs iterator&lt;#pairs.i,CountTable[A]&gt;`_
+* `values iterator&lt;#values.i,CountTable[A]&gt;`_</p>
+      </div><div class="docs-entry" id="s-007c218a32d1">
+        <div><a href="#s-007c218a32d1">values</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2696">Source ↗</a></div>
+        <pre><code>iterator values[A](t: CountTable[A]): int</code></pre>
+        <p class="docs-description">Iterates over any value in the table `t`.
+
+See also:
+* `pairs iterator&lt;#pairs.i,CountTable[A]&gt;`_
+* `keys iterator&lt;#keys.i,CountTable[A]&gt;`_
+* `mvalues iterator&lt;#mvalues.i,CountTable[A]&gt;`_</p>
+      </div><div class="docs-entry" id="s-564de127b3c2">
+        <div><a href="#s-564de127b3c2">mvalues</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2714">Source ↗</a></div>
+        <pre><code>iterator mvalues[A](t: var CountTable[A]): var int</code></pre>
+        <p class="docs-description">Iterates over any value in the table `t` (must be
+declared as `var`). The values can be modified.
+
+See also:
+* `mpairs iterator&lt;#mpairs.i,CountTable[A]&gt;`_
+* `values iterator&lt;#values.i,CountTable[A]&gt;`_</p>
+      </div><div class="docs-entry" id="s-bf62105327ea">
+        <div><a href="#s-bf62105327ea">pairs</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2902">Source ↗</a></div>
+        <pre><code>iterator pairs[A](t: CountTableRef[A]): (A, int)</code></pre>
+        <p class="docs-description">Iterates over any `(key, value)` pair in the table `t`.
+
+See also:
+* `mpairs iterator&lt;#mpairs.i,CountTableRef[A]&gt;`_
+* `keys iterator&lt;#keys.i,CountTableRef[A]&gt;`_
+* `values iterator&lt;#values.i,CountTableRef[A]&gt;`_
+
+**Examples:**
+
+```Nim
+let a = newCountTable(&quot;abracadabra&quot;)
+
+for k, v in pairs(a):
+echo &quot;key: &quot;, k
+echo &quot;value: &quot;, v
+
+# key: a
+# value: 5
+# key: b
+# value: 2
+# key: c
+# value: 1
+# key: d
+# value: 1
+# key: r
+# value: 2
+```</p>
+      </div><div class="docs-entry" id="s-b1d706d77fe7">
+        <div><a href="#s-b1d706d77fe7">mpairs</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2936">Source ↗</a></div>
+        <pre><code>iterator mpairs[A](t: CountTableRef[A]): (A, var int)</code></pre>
+        <p class="docs-description">Iterates over any `(key, value)` pair in the table `t`. The values can
+be modified.
+
+See also:
+* `pairs iterator&lt;#pairs.i,CountTableRef[A]&gt;`_
+* `mvalues iterator&lt;#mvalues.i,CountTableRef[A]&gt;`_</p>
+      </div><div class="docs-entry" id="s-e238d8f56f82">
+        <div><a href="#s-e238d8f56f82">keys</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2955">Source ↗</a></div>
+        <pre><code>iterator keys[A](t: CountTableRef[A]): A</code></pre>
+        <p class="docs-description">Iterates over any key in the table `t`.
+
+See also:
+* `pairs iterator&lt;#pairs.i,CountTable[A]&gt;`_
+* `values iterator&lt;#values.i,CountTable[A]&gt;`_</p>
+      </div><div class="docs-entry" id="s-dd9264983f39">
+        <div><a href="#s-dd9264983f39">values</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2973">Source ↗</a></div>
+        <pre><code>iterator values[A](t: CountTableRef[A]): int</code></pre>
+        <p class="docs-description">Iterates over any value in the table `t`.
+
+See also:
+* `pairs iterator&lt;#pairs.i,CountTableRef[A]&gt;`_
+* `keys iterator&lt;#keys.i,CountTableRef[A]&gt;`_
+* `mvalues iterator&lt;#mvalues.i,CountTableRef[A]&gt;`_</p>
+      </div><div class="docs-entry" id="s-a3c8dbb1a330">
+        <div><a href="#s-a3c8dbb1a330">mvalues</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/collections/tables.nim#L2991">Source ↗</a></div>
+        <pre><code>iterator mvalues[A](t: CountTableRef[A]): var int</code></pre>
+        <p class="docs-description">Iterates over any value in the table `t`. The values can be modified.
+
+See also:
+* `mpairs iterator&lt;#mpairs.i,CountTableRef[A]&gt;`_
+* `values iterator&lt;#values.i,CountTableRef[A]&gt;`_</p>
+      </div></section>
+    </article></div></div>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

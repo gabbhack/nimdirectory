@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,22 +59,29 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:laser"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:laser"
            data-pagefind-sort="catalog:1187" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">laser</h1>
-      <span class="version">0.0.1</span>
+      <h1 itemprop="name">laser</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/mratsim/laser">
+      <span class="version">dev 0.0.1</span>
       
       
     </div>
-    <p>High Performance Computing and Image Toolbox: SIMD, JIT Assembler, OpenMP, runtime CPU feature detection, optimised machine learning primitives</p>
+    <p itemprop="description">High Performance Computing and Image Toolbox: SIMD, JIT Assembler, OpenMP, runtime CPU feature detection, optimised machine learning primitives</p>
+    <div class="package-actions">
+      <button type="button" data-follow="laser" hidden>☆ Follow</button>
+      <button type="button" data-compare="laser">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=parallel">parallel</a>
+        <a class="tag" href="/categories/parallel.html">parallel</a>
       
-        <a class="tag" href="/?tag=simd">simd</a>
+        <a class="tag" href="/categories/simd.html">simd</a>
       
     </div>
   </section>
@@ -102,30 +118,35 @@
         
         <span role="status" id="copy-result"></span>
         <div class="project-links">
-          <a href="https://github.com/numforge/laser">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          <a href="https://github.com/mratsim/laser">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
           
-          
+          <a href="https://github.com/numforge/laser">Website <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
         </div>
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Mamy André-Ratsimbazafy</dd>
-          <dt>Owner</dt> <dd>numforge</dd>
-          <dt>License</dt> <dd>Apache License 2.0</dd>
+          <dt>Owner</dt> <dd><a href="/author/mratsim.html">mratsim</a></dd>
+          <dt>License</dt> <dd>Apache-2.0</dd>
           <dt>Last commit</dt> <dd>2024-01-04</dd>
           <dt>Stars</dt> <dd>295</dd>
           
           <dt>Forks</dt> <dd>14</dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 0.19.2</dd>
+          <dt>Development</dt> <dd>0.0.1</dd>
           
-          <dt>Manifest</dt> <dd><a href="https://github.com/numforge/laser/blob/HEAD/laser.nimble">laser.nimble</a></dd>
+          
+          
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/mratsim/laser/blob/HEAD/laser.nimble">laser.nimble</a></dd>
           
         </dl>
       </details>
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 0.19.2</a></li>
             
@@ -133,22 +154,41 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/laser.xml">RSS</a> · <a href="/feed/pkg/laser.atom.xml">Atom</a> · <a href="/api/v1/packages/laser.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/laser/version.svg" alt="Nim Directory · dev 0.0.1">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/laser/version.svg)](https://nimble.eu.org/pkg/laser.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/laser/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/laser/used.svg)](https://nimble.eu.org/pkg/laser.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/laser/nim.svg" alt="Nim · &gt;= 0.19.2">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/laser/nim.svg)](https://nimble.eu.org/pkg/laser.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/laser/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/laser/docs.svg)](https://nimble.eu.org/pkg/laser.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/laser/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/laser/coverage.svg)](https://nimble.eu.org/pkg/laser.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/laser/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/laser/dependencies.svg)](https://nimble.eu.org/pkg/laser.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/laser/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/laser/builds.svg)](https://nimble.eu.org/pkg/laser.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=laser">Examples <span>14</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           
         
-        <a href="https://github.com/numforge/laser/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+        <a href="https://github.com/mratsim/laser/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
       </nav>
       <section id="activity" class="repo-panel" aria-label="Repository activity">
   <dl class="repo-metrics">
-    <div><dt>Stars</dt><dd><a href="https://github.com/numforge/laser/stargazers">295</a></dd></div>
-    <div><dt>Forks</dt><dd><a href="https://github.com/numforge/laser/forks">14</a></dd></div>
-    <div><dt>Open issues</dt><dd><a href="https://github.com/numforge/laser/issues">19</a></dd></div>
-    <div><dt>Open PRs</dt><dd><a href="https://github.com/numforge/laser/pulls">0</a></dd></div>
+    <div><dt>Stars</dt><dd><a href="https://github.com/mratsim/laser/stargazers">295</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/mratsim/laser/forks">14</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/mratsim/laser/issues">19</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/mratsim/laser/pulls">0</a></dd></div>
   </dl>
   <p>Repository created 2018-10-13. <a href="/about.html#statistics">How stats are collected</a></p>
   
@@ -172,10 +212,16 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2019-09-08.</p><section class="ix-section"><h2>Development</h2><p>Year through 2026-12-23 · commits on the default branch and identified GitHub contributors. New contributors are compared to the prior year.</p><dl class="ix-metrics"><div><dt>Commits · 30d</dt><dd>0</dd></div><div><dt>90d</dt><dd>0</dd></div><div><dt>365d</dt><dd>0</dd></div><div><dt>Active days</dt><dd>0</dd></div><div><dt>Contributors</dt><dd>0</dd></div><div><dt>New</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-23 · median hours for replies, closes and merges. </p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>0</dd></div><div><dt>Issues closed</dt><dd>0</dd></div><div><dt>First reply · h</dt><dd>—</dd></div><div><dt>Issue close · h</dt><dd>—</dd></div><div><dt>PR merge · h</dt><dd>—</dd></div><div><dt>PR reply rate</dt><dd>—</dd></div><div><dt>Oldest open · days</dt><dd>2,986</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>14</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=laser#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to laser</h3><ul><li><a href="/pkg/overdrive.html">overdrive</a> <small>#simd</small></li><li><a href="/pkg/nimsimd.html">nimsimd</a> <small>#simd</small></li><li><a href="/pkg/constantine.html">constantine</a> <small>#simd</small></li></ul><a href="/compare.html?packages=laser,overdrive,nimsimd,constantine">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/url.html">url</a> <small>#simd</small></li><li><a href="/pkg/image.html">image</a> <small>#simd</small></li><li><a href="/pkg/flowworkrunner.html">flowworkrunner</a> <small>#parallel</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/nimcso.html">nimcso</a> <small>high</small></li><li><a href="/pkg/cpuwhat.html">cpuwhat</a> <small>#simd</small></li><li><a href="/pkg/openparser.html">openparser</a> <small>#simd</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/synthesis.html">synthesis</a></li><li><a href="/pkg/weave.html">weave</a></li><li><a href="/pkg/arraymancer.html">arraymancer</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-laser---primitives-for-high-performance-computing">Laser - Primitives for high performance computing</h1>
@@ -193,7 +239,7 @@ on CPU, GPUs and accelerators.</p>
 <li><a href="#readme-loop-fusion-and-strided-iterators-for-matrix-and-tensors">Loop-fusion and strided iterators for matrix and tensors</a></li>
 <li><a href="#readme-raw-tensor-type">Raw tensor type</a></li>
 <li><a href="#readme-optimised-floating-point-parallel-reduction-for-sum-min-and-max">Optimised floating point parallel reduction for sum, min and max</a></li>
-<li><a href="#readme-optimised-logarithmic-exponential-tanh-sigmoid-softmax">Optimised logarithmic, exponential, tanh, sigmoid, softmax ...</a></li>
+<li><a href="#readme-optimised-logarithmic-exponential-tanh-sigmoid-softmax-">Optimised logarithmic, exponential, tanh, sigmoid, softmax ...</a></li>
 <li><a href="#readme-optimised-transpose-batched-transpose-and-nchw--nhwc-format-conversion">Optimised transpose, batched transpose and NCHW &lt;=&gt; NHWC format conversion</a></li>
 <li><a href="#readme-optimised-strided-matrix-multiplication-for-integers-and-floats">Optimised strided Matrix-Multiplication for integers and floats</a><ul>
 <li><a href="#readme-in-the-future">In the future</a><ul>
@@ -228,24 +274,24 @@ on CPU, GPUs and accelerators.</p>
 </ul>
 <p>Examples:</p>
 <ul>
-<li><a href="https://github.com/numforge/laser/blob/HEAD/examples/ex02_omp_parallel_for.nim">ex02_omp_parallel_for.nim</a></li>
-<li><a href="https://github.com/numforge/laser/blob/HEAD/examples/ex03_omp_parallel_chunks.nim">ex03_omp_parallel_chunks</a></li>
+<li><a href="https://github.com/mratsim/laser/blob/HEAD/examples/ex02_omp_parallel_for.nim">ex02_omp_parallel_for.nim</a></li>
+<li><a href="https://github.com/mratsim/laser/blob/HEAD/examples/ex03_omp_parallel_chunks.nim">ex03_omp_parallel_chunks</a></li>
 </ul>
 <h3 id="readme-cpuinfo-for-runtime-cpu-feature-detection-for-x86-x86-64-and-arm"><code>cpuinfo</code> for runtime CPU feature detection for x86, x86-64 and ARM</h3>
 <pre><code><span class="hljs-keyword">import</span> laser/cpuinfo</code></pre>
 <p>Laser includes a wrapper for <a href="https://github.com/pytorch/cpuinfo"><code>cpuinfo</code></a> by Facebook's PyTorch team.
 This allows to query runtime information about CPU SIMD capabilities and various L1, L2, L3, L4 CPU cache sizes
 to optimize your compute-bound algorithms.</p>
-<p>Example: <a href="https://github.com/numforge/laser/blob/HEAD/examples/ex01_cpuinfo.nim">ex01_cpuinfo.nim</a></p>
+<p>Example: <a href="https://github.com/mratsim/laser/blob/HEAD/examples/ex01_cpuinfo.nim">ex01_cpuinfo.nim</a></p>
 <h3 id="readme-jit-assembler">JIT Assembler</h3>
 <pre><code><span class="hljs-keyword">import</span> laser/photon_jit</code></pre>
 <p>Laser offers its own JIT assembler with features being added on a as needed basis.
-It is very lightweight and easy to extend. Currently it only supports x86-64 with <a href="https://github.com/numforge/laser/blob/HEAD/laser/photon_jit/x86_64/x86_64_ops.nim">the following
+It is very lightweight and easy to extend. Currently it only supports x86-64 with <a href="https://github.com/mratsim/laser/blob/HEAD/laser/photon_jit/x86_64/x86_64_ops.nim">the following
 opcodes</a>.</p>
 <p>Examples:</p>
 <ul>
-<li><a href="https://github.com/numforge/laser/blob/HEAD/examples/ex06_jit_hello_world.nim">ex06_jit_hello_world.nim</a></li>
-<li><a href="https://github.com/numforge/laser/blob/HEAD/examples/ex07_jit_brainfuck_vm.nim">ex07_jit_brainfuck_vm.nim</a></li>
+<li><a href="https://github.com/mratsim/laser/blob/HEAD/examples/ex06_jit_hello_world.nim">ex06_jit_hello_world.nim</a></li>
+<li><a href="https://github.com/mratsim/laser/blob/HEAD/examples/ex07_jit_brainfuck_vm.nim">ex07_jit_brainfuck_vm.nim</a></li>
 </ul>
 <h3 id="readme-loop-fusion-and-strided-iterators-for-matrix-and-tensors">Loop-fusion and strided iterators for matrix and tensors</h3>
 <pre><code><span class="hljs-keyword">import</span> laser/strided_iteration/foreach
@@ -284,12 +330,12 @@ any type with <code>[]</code> indexing implemented, including mutable indexing.<
 <p>Examples:</p>
 <ul>
 <li>ex04 - TODO</li>
-<li><a href="https://github.com/numforge/laser/blob/HEAD/examples/ex05_tensor_parallel_reduction.nim">ex05_tensor_parallel_reduction</a></li>
+<li><a href="https://github.com/mratsim/laser/blob/HEAD/examples/ex05_tensor_parallel_reduction.nim">ex05_tensor_parallel_reduction</a></li>
 </ul>
 <p>Benchmarks:</p>
 <ul>
-<li><a href="https://github.com/numforge/laser/blob/HEAD/benchmarks/loop_iteration/iter_bench.nim">iter_bench.nim</a></li>
-<li><a href="https://github.com/numforge/laser/blob/HEAD/benchmarks/loop_iteration/iter_bench_prod.nim">iter_bench_prod.nim</a></li>
+<li><a href="https://github.com/mratsim/laser/blob/HEAD/benchmarks/loop_iteration/iter_bench.nim">iter_bench.nim</a></li>
+<li><a href="https://github.com/mratsim/laser/blob/HEAD/benchmarks/loop_iteration/iter_bench_prod.nim">iter_bench_prod.nim</a></li>
 </ul>
 <h3 id="readme-raw-tensor-type">Raw tensor type</h3>
 <pre><code><span class="hljs-keyword">import</span> laser/tensor/[datatypes, allocator, initialization] <span class="hljs-comment"># WIP</span></code></pre>
@@ -312,7 +358,7 @@ This forces serial evaluation of reductions unless <code>-ffast-math</code> flag
 <p>The primitives work around that by keeping several accumulators in parallel to avoid waiting for a previous serial evaluation. This allows those kernels to maximise memory-bandwith of your computer.</p>
 <p>Benchmarks:</p>
 <ul>
-<li><a href="https://github.com/numforge/laser/blob/HEAD/benchmarks/fp_reduction_latency/reduction_packed_sse.nim">reduction_packed_sse</a></li>
+<li><a href="https://github.com/mratsim/laser/blob/HEAD/benchmarks/fp_reduction_latency/reduction_packed_sse.nim">reduction_packed_sse</a></li>
 </ul>
 <h3 id="readme-optimised-logarithmic-exponential-tanh-sigmoid-softmax-">Optimised logarithmic, exponential, tanh, sigmoid, softmax ...</h3>
 <p>In heavy development.</p>
@@ -320,8 +366,8 @@ This forces serial evaluation of reductions unless <code>-ffast-math</code> flag
 <p>Benchmarks shows that a 10x speed improvement is possible while keeping excellent accuracy.</p>
 <p>Benchmarks:</p>
 <ul>
-<li><a href="https://github.com/numforge/laser/blob/HEAD/benchmarks/vector_math/bench_exp.nim">bench_exp</a></li>
-<li><a href="https://github.com/numforge/laser/blob/HEAD/benchmarks/vector_math/bench_exp_avx2.nim">bench_exp_avx2</a></li>
+<li><a href="https://github.com/mratsim/laser/blob/HEAD/benchmarks/vector_math/bench_exp.nim">bench_exp</a></li>
+<li><a href="https://github.com/mratsim/laser/blob/HEAD/benchmarks/vector_math/bench_exp_avx2.nim">bench_exp_avx2</a></li>
 </ul>
 <h3 id="readme-optimised-transpose-batched-transpose-and-nchw--nhwc-format-conversion">Optimised transpose, batched transpose and NCHW &lt;=&gt; NHWC format conversion</h3>
 <pre><code><span class="hljs-keyword">import</span> laser/primitives/swapaxes</code></pre>
@@ -330,7 +376,7 @@ This forces serial evaluation of reductions unless <code>-ffast-math</code> flag
 <p>90% of ML libraries including Nvidia's CuDNN prefer to work in NCHW while often images are decoded in HWC.</p>
 <p>Benchmarks:</p>
 <ul>
-<li><a href="https://github.com/numforge/laser/blob/HEAD/benchmarks/transpose/transpose_bench.nim">transpose_bench</a></li>
+<li><a href="https://github.com/mratsim/laser/blob/HEAD/benchmarks/transpose/transpose_bench.nim">transpose_bench</a></li>
 </ul>
 <h3 id="readme-optimised-strided-matrix-multiplication-for-integers-and-floats">Optimised strided Matrix-Multiplication for integers and floats</h3>
 <pre><code><span class="hljs-keyword">import</span> laser/primitives/matrix_multiplication/gemm</code></pre>
@@ -344,7 +390,7 @@ This forces serial evaluation of reductions unless <code>-ffast-math</code> flag
 or every 2 columns: <code>myTensor[0::2, :]</code>.
 This is very useful when doing cross-validation as you don't need an extra copy before matrix-multiplication.</li>
 <li>Contrary to 99% of the BLAS out there, it supports integers: <code>int32</code> and <code>int64</code> using SSE2 or AVX2 instructions</li>
-<li>Extending support to new SIMD including ARM Neon and AVX512 is very easy, including software fallback is easy as well. For example this is how to <a href="https://github.com/numforge/laser/blob/HEAD/laser/primitives/matrix_multiplication/gemm_ukernel_avx2.nim">add AVX2 int32</a> support with fused multiply-add fallback:<pre><code><span class="hljs-keyword">template</span> int32x8_muladd_unfused_avx2(a, b, c: m256i): m256i =
+<li>Extending support to new SIMD including ARM Neon and AVX512 is very easy, including software fallback is easy as well. For example this is how to <a href="https://github.com/mratsim/laser/blob/HEAD/laser/primitives/matrix_multiplication/gemm_ukernel_avx2.nim">add AVX2 int32</a> support with fused multiply-add fallback:<pre><code><span class="hljs-keyword">template</span> int32x8_muladd_unfused_avx2(a, b, c: m256i): m256i =
 mm256_add_epi32(mm256_mullo_epi32(a, b), c)
 
 ukernel_generator(
@@ -382,12 +428,12 @@ for backward propagation when before each matrix multiplication we must apply th
 <p>In heavy development.</p>
 <p>Benchmarks:</p>
 <ul>
-<li><a href="https://github.com/numforge/laser/blob/HEAD/benchmarks/convolution/conv2d_bench.nim">conv2D_bench</a></li>
+<li><a href="https://github.com/mratsim/laser/blob/HEAD/benchmarks/convolution/conv2d_bench.nim">conv2D_bench</a></li>
 </ul>
 <h3 id="readme-state-of-the-art-random-distributions-and-weighted-random-sampling">State-of-the art random distributions and weighted random sampling</h3>
 <p>In heavy development</p>
 <p>Benchmarks of multinomial sampling for Natural Language Processing and Reinforcement Learning:
--<a href="https://github.com/numforge/laser/blob/HEAD/benchmarks/random_sampling/bench_multinomial_sampler">bench_multinomial_samplers</a></p>
+-<a href="https://github.com/mratsim/laser/blob/HEAD/benchmarks/random_sampling/bench_multinomial_sampler">bench_multinomial_samplers</a></p>
 <h2 id="readme-usage--installation">Usage &amp; Installation</h2>
 <p>The library is split in relatively independant modules that can be used without the others.</p>
 <p>For example to just use the SIMD and cpu-detection portion, just do:</p>
@@ -412,7 +458,16 @@ it will automatically profit from the dozens of tests and edge cases handled in 
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

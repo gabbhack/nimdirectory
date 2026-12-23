@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,32 +59,39 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:happyx"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:happyx"
            data-pagefind-sort="catalog:931" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">happyx</h1>
-      <span class="version">4.7.4</span>
+      <h1 itemprop="name">happyx</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/HapticX/happyx">
+      <span class="version">dev 4.7.4</span>
       
       
     </div>
-    <p>Macro-oriented full-stack web-framework written with ♥</p>
+    <p itemprop="description">Macro-oriented full-stack web-framework written with ♥</p>
+    <div class="package-actions">
+      <button type="button" data-follow="happyx" hidden>☆ Follow</button>
+      <button type="button" data-compare="happyx">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=web">web</a>
+        <a class="tag" href="/categories/web.html">web</a>
       
-        <a class="tag" href="/?tag=async">async</a>
+        <a class="tag" href="/categories/async.html">async</a>
       
-        <a class="tag" href="/?tag=framework">framework</a>
+        <a class="tag" href="/categories/framework.html">framework</a>
       
-        <a class="tag" href="/?tag=frontend">frontend</a>
+        <a class="tag" href="/categories/frontend.html">frontend</a>
       
-        <a class="tag" href="/?tag=backend">backend</a>
+        <a class="tag" href="/categories/backend.html">backend</a>
       
-        <a class="tag" href="/?tag=hapticx">hapticx</a>
+        <a class="tag" href="/categories/hapticx.html">hapticx</a>
       
-        <a class="tag" href="/?tag=happyx">happyx</a>
+        <a class="tag" href="/categories/happyx.html">happyx</a>
       
     </div>
   </section>
@@ -119,15 +135,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>HapticX</dd>
-          <dt>Owner</dt> <dd>HapticX</dd>
+          <dt>Owner</dt> <dd><a href="/author/hapticx.html">HapticX</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2025-10-02</dd>
           <dt>Stars</dt> <dd>668</dd>
           
           <dt>Forks</dt> <dd>24</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/HapticX/happyx/releases/tag/v4.7.4">v4.7.4</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.6.14</dd>
+          <dt>Development</dt> <dd>4.7.4</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/HapticX/happyx/releases/tag/v4.7.4">v4.7.4</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v4.7.4</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/HapticX/happyx/blob/HEAD/happyx.nimble">happyx.nimble</a></dd>
           
         </dl>
@@ -135,7 +156,7 @@
       
         <details class="related">
           <summary>Requirements (12)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.6.14</a></li>
             
@@ -170,12 +191,31 @@
           <ul><li><a href="/pkg/happyx-native.html">happyx-native</a></li><li><a href="/pkg/happyx-ui.html">happyx-ui</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/happyx.xml">RSS</a> · <a href="/feed/pkg/happyx.atom.xml">Atom</a> · <a href="/api/v1/packages/happyx.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/happyx/version.svg" alt="Nim Directory · v4.7.4">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/happyx/version.svg)](https://nimble.eu.org/pkg/happyx.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/happyx/used.svg" alt="used by · 2">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/happyx/used.svg)](https://nimble.eu.org/pkg/happyx.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/happyx/nim.svg" alt="Nim · &gt;= 1.6.14">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/happyx/nim.svg)](https://nimble.eu.org/pkg/happyx.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/happyx/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/happyx/docs.svg)](https://nimble.eu.org/pkg/happyx.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/happyx/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/happyx/coverage.svg)](https://nimble.eu.org/pkg/happyx.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/happyx/dependencies.svg" alt="dependencies · 11">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/happyx/dependencies.svg)](https://nimble.eu.org/pkg/happyx.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/happyx/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/happyx/builds.svg)](https://nimble.eu.org/pkg/happyx.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>72</span></a>
         
         <a href="https://github.com/HapticX/happyx/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -209,6 +249,10 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2023-03-29.</p><details><summary>Registry history</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Rename, Tag changes">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Rename</th><th scope="col">Tag changes</th></tr></thead>
+    <tbody><tr><td>2023-06-03</td><td>—</td><td>+backend, +frontend</td></tr><tr><td>2023-07-21</td><td>—</td><td>+happyx</td></tr></tbody></table>
+  </div></div></details><section class="ix-section"><h2>Development</h2><p>Year through 2026-12-23 · commits on the default branch and identified GitHub contributors. New contributors are compared to the prior year.</p><dl class="ix-metrics"><div><dt>Commits · 30d</dt><dd>0</dd></div><div><dt>90d</dt><dd>0</dd></div><div><dt>365d</dt><dd>0</dd></div><div><dt>Active days</dt><dd>0</dd></div><div><dt>Contributors</dt><dd>0</dd></div><div><dt>New</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-23 · median hours for replies, closes and merges. </p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>5</dd></div><div><dt>Issues closed</dt><dd>1</dd></div><div><dt>First reply · h</dt><dd>—</dd></div><div><dt>Issue close · h</dt><dd>3,092</dd></div><div><dt>PR merge · h</dt><dd>—</dd></div><div><dt>PR reply rate</dt><dd>—</dd></div><div><dt>Oldest open · days</dt><dd>1,361</dd></div></dl></section><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>697</dd></div><div><dt>Commits since release</dt><dd>6</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>2</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -221,504 +265,504 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v4.7.4">v4.7.4</a><time datetime="2025-01-25">2025-01-25</time></td>
+          <td><a href="/versions/happyx/v4.7.4.html">v4.7.4</a> <a href="https://github.com/HapticX/happyx/releases/tag/v4.7.4" aria-label="Release notes for v4.7.4">↗</a><time datetime="2025-01-25">2025-01-25</time></td>
           <td>2025-01-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v4.7.3">v4.7.3</a><time datetime="2024-12-19">2024-12-19</time></td>
+          <td><a href="/versions/happyx/v4.7.3.html">v4.7.3</a> <a href="https://github.com/HapticX/happyx/releases/tag/v4.7.3" aria-label="Release notes for v4.7.3">↗</a><time datetime="2024-12-19">2024-12-19</time></td>
           <td>2024-12-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v4.7.2">v4.7.2</a><time datetime="2024-12-18">2024-12-18</time></td>
+          <td><a href="/versions/happyx/v4.7.2.html">v4.7.2</a> <a href="https://github.com/HapticX/happyx/releases/tag/v4.7.2" aria-label="Release notes for v4.7.2">↗</a><time datetime="2024-12-18">2024-12-18</time></td>
           <td>2024-12-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v4.7.1">v4.7.1</a><time datetime="2024-12-18">2024-12-18</time></td>
+          <td><a href="/versions/happyx/v4.7.1.html">v4.7.1</a> <a href="https://github.com/HapticX/happyx/releases/tag/v4.7.1" aria-label="Release notes for v4.7.1">↗</a><time datetime="2024-12-18">2024-12-18</time></td>
           <td>2024-12-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v4.7.0">v4.7.0</a><time datetime="2024-12-17">2024-12-17</time></td>
+          <td><a href="/versions/happyx/v4.7.0.html">v4.7.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v4.7.0" aria-label="Release notes for v4.7.0">↗</a><time datetime="2024-12-17">2024-12-17</time></td>
           <td>2024-12-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v4.6.5">v4.6.5</a><time datetime="2024-12-10">2024-12-10</time></td>
+          <td><a href="/versions/happyx/v4.6.5.html">v4.6.5</a> <a href="https://github.com/HapticX/happyx/releases/tag/v4.6.5" aria-label="Release notes for v4.6.5">↗</a><time datetime="2024-12-10">2024-12-10</time></td>
           <td>2024-12-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v4.6.2">v4.6.2</a><time datetime="2024-10-05">2024-10-05</time></td>
+          <td><a href="/versions/happyx/v4.6.2.html">v4.6.2</a> <a href="https://github.com/HapticX/happyx/releases/tag/v4.6.2" aria-label="Release notes for v4.6.2">↗</a><time datetime="2024-10-05">2024-10-05</time></td>
           <td>2024-10-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v4.6.1">v4.6.1</a><time datetime="2024-10-05">2024-10-05</time></td>
+          <td><a href="/versions/happyx/v4.6.1.html">v4.6.1</a> <a href="https://github.com/HapticX/happyx/releases/tag/v4.6.1" aria-label="Release notes for v4.6.1">↗</a><time datetime="2024-10-05">2024-10-05</time></td>
           <td>2024-10-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v4.6.0">v4.6.0</a><time datetime="2024-10-05">2024-10-05</time></td>
+          <td><a href="/versions/happyx/v4.6.0.html">v4.6.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v4.6.0" aria-label="Release notes for v4.6.0">↗</a><time datetime="2024-10-05">2024-10-05</time></td>
           <td>2024-10-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v4.5.2">v4.5.2</a><time datetime="2024-09-21">2024-09-21</time></td>
+          <td><a href="/versions/happyx/v4.5.2.html">v4.5.2</a> <a href="https://github.com/HapticX/happyx/releases/tag/v4.5.2" aria-label="Release notes for v4.5.2">↗</a><time datetime="2024-09-21">2024-09-21</time></td>
           <td>2024-09-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v4.5.0">v4.5.0</a><time datetime="2024-08-29">2024-08-29</time></td>
+          <td><a href="/versions/happyx/v4.5.0.html">v4.5.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v4.5.0" aria-label="Release notes for v4.5.0">↗</a><time datetime="2024-08-29">2024-08-29</time></td>
           <td>2024-08-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v4.4.2">v4.4.2</a><time datetime="2024-07-30">2024-07-30</time></td>
+          <td><a href="/versions/happyx/v4.4.2.html">v4.4.2</a> <a href="https://github.com/HapticX/happyx/releases/tag/v4.4.2" aria-label="Release notes for v4.4.2">↗</a><time datetime="2024-07-30">2024-07-30</time></td>
           <td>2024-07-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v4.4.0">v4.4.0</a><time datetime="2024-07-16">2024-07-16</time></td>
+          <td><a href="/versions/happyx/v4.4.0.html">v4.4.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v4.4.0" aria-label="Release notes for v4.4.0">↗</a><time datetime="2024-07-16">2024-07-16</time></td>
           <td>2024-07-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v4.3.1">v4.3.1</a><time datetime="2024-07-15">2024-07-15</time></td>
+          <td><a href="/versions/happyx/v4.3.1.html">v4.3.1</a> <a href="https://github.com/HapticX/happyx/releases/tag/v4.3.1" aria-label="Release notes for v4.3.1">↗</a><time datetime="2024-07-15">2024-07-15</time></td>
           <td>2024-07-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v4.3.0">v4.3.0</a><time datetime="2024-07-09">2024-07-09</time></td>
+          <td><a href="/versions/happyx/v4.3.0.html">v4.3.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v4.3.0" aria-label="Release notes for v4.3.0">↗</a><time datetime="2024-07-09">2024-07-09</time></td>
           <td>2024-07-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v4.2.1">v4.2.1</a><time datetime="2024-07-08">2024-07-08</time></td>
+          <td><a href="/versions/happyx/v4.2.1.html">v4.2.1</a> <a href="https://github.com/HapticX/happyx/releases/tag/v4.2.1" aria-label="Release notes for v4.2.1">↗</a><time datetime="2024-07-08">2024-07-08</time></td>
           <td>2024-07-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v4.0.2">v4.0.2</a><time datetime="2024-07-05">2024-07-05</time></td>
+          <td><a href="/versions/happyx/v4.0.2.html">v4.0.2</a> <a href="https://github.com/HapticX/happyx/releases/tag/v4.0.2" aria-label="Release notes for v4.0.2">↗</a><time datetime="2024-07-05">2024-07-05</time></td>
           <td>2024-07-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v4.0.0">v4.0.0</a><time datetime="2024-06-21">2024-06-21</time></td>
+          <td><a href="/versions/happyx/v4.0.0.html">v4.0.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v4.0.0" aria-label="Release notes for v4.0.0">↗</a><time datetime="2024-06-21">2024-06-21</time></td>
           <td>2024-06-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v3.11.0">v3.11.0</a><time datetime="2024-05-12">2024-05-12</time></td>
+          <td><a href="/versions/happyx/v3.11.0.html">v3.11.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v3.11.0" aria-label="Release notes for v3.11.0">↗</a><time datetime="2024-05-12">2024-05-12</time></td>
           <td>2024-05-12</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v3.10.2">v3.10.2</a><time datetime="2024-05-11">2024-05-11</time></td>
+          <td><a href="/versions/happyx/v3.10.2.html">v3.10.2</a> <a href="https://github.com/HapticX/happyx/releases/tag/v3.10.2" aria-label="Release notes for v3.10.2">↗</a><time datetime="2024-05-11">2024-05-11</time></td>
           <td>2024-05-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v3.9.0">v3.9.0</a><time datetime="2024-05-05">2024-05-05</time></td>
+          <td><a href="/versions/happyx/v3.9.0.html">v3.9.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v3.9.0" aria-label="Release notes for v3.9.0">↗</a><time datetime="2024-05-05">2024-05-05</time></td>
           <td>2024-05-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v3.8.1">v3.8.1</a><time datetime="2024-01-10">2024-01-10</time></td>
+          <td><a href="/versions/happyx/v3.8.1.html">v3.8.1</a> <a href="https://github.com/HapticX/happyx/releases/tag/v3.8.1" aria-label="Release notes for v3.8.1">↗</a><time datetime="2024-01-10">2024-01-10</time></td>
           <td>2024-01-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v3.8.0">v3.8.0</a><time datetime="2024-01-10">2024-01-10</time></td>
+          <td><a href="/versions/happyx/v3.8.0.html">v3.8.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v3.8.0" aria-label="Release notes for v3.8.0">↗</a><time datetime="2024-01-10">2024-01-10</time></td>
           <td>2024-01-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v3.5.2">v3.5.2</a><time datetime="2023-11-28">2023-11-28</time></td>
+          <td><a href="/versions/happyx/v3.5.2.html">v3.5.2</a> <a href="https://github.com/HapticX/happyx/releases/tag/v3.5.2" aria-label="Release notes for v3.5.2">↗</a><time datetime="2023-11-28">2023-11-28</time></td>
           <td>2023-11-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v3.3.0">v3.3.0</a><time datetime="2023-11-14">2023-11-14</time></td>
+          <td><a href="/versions/happyx/v3.3.0.html">v3.3.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v3.3.0" aria-label="Release notes for v3.3.0">↗</a><time datetime="2023-11-14">2023-11-14</time></td>
           <td>2023-11-14</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v3.1.0">v3.1.0</a><time datetime="2023-11-01">2023-11-01</time></td>
+          <td><a href="/versions/happyx/v3.1.0.html">v3.1.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v3.1.0" aria-label="Release notes for v3.1.0">↗</a><time datetime="2023-11-01">2023-11-01</time></td>
           <td>2023-11-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v3.0.0">v3.0.0</a><time datetime="2023-10-09">2023-10-09</time></td>
+          <td><a href="/versions/happyx/v3.0.0.html">v3.0.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v3.0.0" aria-label="Release notes for v3.0.0">↗</a><time datetime="2023-10-09">2023-10-09</time></td>
           <td>2023-10-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v2.11.6">v2.11.6</a><time datetime="2023-09-25">2023-09-25</time></td>
+          <td><a href="/versions/happyx/v2.11.6.html">v2.11.6</a> <a href="https://github.com/HapticX/happyx/releases/tag/v2.11.6" aria-label="Release notes for v2.11.6">↗</a><time datetime="2023-09-25">2023-09-25</time></td>
           <td>2023-09-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v2.10.1">v2.10.1</a><time datetime="2023-09-13">2023-09-13</time></td>
+          <td><a href="/versions/happyx/v2.10.1.html">v2.10.1</a> <a href="https://github.com/HapticX/happyx/releases/tag/v2.10.1" aria-label="Release notes for v2.10.1">↗</a><time datetime="2023-09-13">2023-09-13</time></td>
           <td>2023-09-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v2.9.8">v2.9.8</a><time datetime="2023-09-09">2023-09-09</time></td>
+          <td><a href="/versions/happyx/v2.9.8.html">v2.9.8</a> <a href="https://github.com/HapticX/happyx/releases/tag/v2.9.8" aria-label="Release notes for v2.9.8">↗</a><time datetime="2023-09-09">2023-09-09</time></td>
           <td>2023-09-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v2.9.7">v2.9.7</a><time datetime="2023-09-08">2023-09-08</time></td>
+          <td><a href="/versions/happyx/v2.9.7.html">v2.9.7</a> <a href="https://github.com/HapticX/happyx/releases/tag/v2.9.7" aria-label="Release notes for v2.9.7">↗</a><time datetime="2023-09-08">2023-09-08</time></td>
           <td>2023-09-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v2.9.2">v2.9.2</a><time datetime="2023-09-03">2023-09-03</time></td>
+          <td><a href="/versions/happyx/v2.9.2.html">v2.9.2</a> <a href="https://github.com/HapticX/happyx/releases/tag/v2.9.2" aria-label="Release notes for v2.9.2">↗</a><time datetime="2023-09-03">2023-09-03</time></td>
           <td>2023-09-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v2.9.1">v2.9.1</a><time datetime="2023-09-02">2023-09-02</time></td>
+          <td><a href="/versions/happyx/v2.9.1.html">v2.9.1</a> <a href="https://github.com/HapticX/happyx/releases/tag/v2.9.1" aria-label="Release notes for v2.9.1">↗</a><time datetime="2023-09-02">2023-09-02</time></td>
           <td>2023-09-02</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v2.6.1">v2.6.1</a><time datetime="2023-08-23">2023-08-23</time></td>
+          <td><a href="/versions/happyx/v2.6.1.html">v2.6.1</a> <a href="https://github.com/HapticX/happyx/releases/tag/v2.6.1" aria-label="Release notes for v2.6.1">↗</a><time datetime="2023-08-23">2023-08-23</time></td>
           <td>2023-08-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v2.5.1">v2.5.1</a><time datetime="2023-08-22">2023-08-22</time></td>
+          <td><a href="/versions/happyx/v2.5.1.html">v2.5.1</a> <a href="https://github.com/HapticX/happyx/releases/tag/v2.5.1" aria-label="Release notes for v2.5.1">↗</a><time datetime="2023-08-22">2023-08-22</time></td>
           <td>2023-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v2.5.0">v2.5.0</a><time datetime="2023-08-22">2023-08-22</time></td>
+          <td><a href="/versions/happyx/v2.5.0.html">v2.5.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v2.5.0" aria-label="Release notes for v2.5.0">↗</a><time datetime="2023-08-22">2023-08-22</time></td>
           <td>2023-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v2.3.0">v2.3.0</a><time datetime="2023-08-19">2023-08-19</time></td>
+          <td><a href="/versions/happyx/v2.3.0.html">v2.3.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v2.3.0" aria-label="Release notes for v2.3.0">↗</a><time datetime="2023-08-19">2023-08-19</time></td>
           <td>2023-08-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v2.2.4">v2.2.4</a><time datetime="2023-08-16">2023-08-16</time></td>
+          <td><a href="/versions/happyx/v2.2.4.html">v2.2.4</a> <a href="https://github.com/HapticX/happyx/releases/tag/v2.2.4" aria-label="Release notes for v2.2.4">↗</a><time datetime="2023-08-16">2023-08-16</time></td>
           <td>2023-08-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v2.1.0">v2.1.0</a><time datetime="2023-08-11">2023-08-11</time></td>
+          <td><a href="/versions/happyx/v2.1.0.html">v2.1.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v2.1.0" aria-label="Release notes for v2.1.0">↗</a><time datetime="2023-08-11">2023-08-11</time></td>
           <td>2023-08-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v2.0.0">v2.0.0</a><time datetime="2023-08-09">2023-08-09</time></td>
+          <td><a href="/versions/happyx/v2.0.0.html">v2.0.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v2.0.0" aria-label="Release notes for v2.0.0">↗</a><time datetime="2023-08-09">2023-08-09</time></td>
           <td>2023-08-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v1.12.0">v1.12.0</a><time datetime="2023-07-30">2023-07-30</time></td>
+          <td><a href="/versions/happyx/v1.12.0.html">v1.12.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v1.12.0" aria-label="Release notes for v1.12.0">↗</a><time datetime="2023-07-30">2023-07-30</time></td>
           <td>2023-07-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v1.10.1">v1.10.1</a><time datetime="2023-07-26">2023-07-26</time></td>
+          <td><a href="/versions/happyx/v1.10.1.html">v1.10.1</a> <a href="https://github.com/HapticX/happyx/releases/tag/v1.10.1" aria-label="Release notes for v1.10.1">↗</a><time datetime="2023-07-26">2023-07-26</time></td>
           <td>2023-07-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v1.9.0">v1.9.0</a><time datetime="2023-07-15">2023-07-15</time></td>
+          <td><a href="/versions/happyx/v1.9.0.html">v1.9.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v1.9.0" aria-label="Release notes for v1.9.0">↗</a><time datetime="2023-07-15">2023-07-15</time></td>
           <td>2023-07-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v1.8.1">v1.8.1</a><time datetime="2023-07-03">2023-07-03</time></td>
+          <td><a href="/versions/happyx/v1.8.1.html">v1.8.1</a> <a href="https://github.com/HapticX/happyx/releases/tag/v1.8.1" aria-label="Release notes for v1.8.1">↗</a><time datetime="2023-07-03">2023-07-03</time></td>
           <td>2023-07-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v1.7.0">v1.7.0</a><time datetime="2023-07-01">2023-07-01</time></td>
+          <td><a href="/versions/happyx/v1.7.0.html">v1.7.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v1.7.0" aria-label="Release notes for v1.7.0">↗</a><time datetime="2023-07-01">2023-07-01</time></td>
           <td>2023-07-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v1.6.0">v1.6.0</a><time datetime="2023-06-24">2023-06-24</time></td>
+          <td><a href="/versions/happyx/v1.6.0.html">v1.6.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v1.6.0" aria-label="Release notes for v1.6.0">↗</a><time datetime="2023-06-24">2023-06-24</time></td>
           <td>2023-06-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v1.5.0">v1.5.0</a><time datetime="2023-06-23">2023-06-23</time></td>
+          <td><a href="/versions/happyx/v1.5.0.html">v1.5.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v1.5.0" aria-label="Release notes for v1.5.0">↗</a><time datetime="2023-06-23">2023-06-23</time></td>
           <td>2023-06-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v1.1.0">v1.1.0</a><time datetime="2023-06-05">2023-06-05</time></td>
+          <td><a href="/versions/happyx/v1.1.0.html">v1.1.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v1.1.0" aria-label="Release notes for v1.1.0">↗</a><time datetime="2023-06-05">2023-06-05</time></td>
           <td>2023-06-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v1.0.0">v1.0.0</a><time datetime="2023-06-01">2023-06-01</time></td>
+          <td><a href="/versions/happyx/v1.0.0.html">v1.0.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v1.0.0" aria-label="Release notes for v1.0.0">↗</a><time datetime="2023-06-01">2023-06-01</time></td>
           <td>2023-06-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.27.1">v0.27.1</a><time datetime="2023-05-25">2023-05-25</time></td>
+          <td><a href="/versions/happyx/v0.27.1.html">v0.27.1</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.27.1" aria-label="Release notes for v0.27.1">↗</a><time datetime="2023-05-25">2023-05-25</time></td>
           <td>2023-05-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.26.0">v0.26.0</a><time datetime="2023-05-24">2023-05-24</time></td>
+          <td><a href="/versions/happyx/v0.26.0.html">v0.26.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.26.0" aria-label="Release notes for v0.26.0">↗</a><time datetime="2023-05-24">2023-05-24</time></td>
           <td>2023-05-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.23.0">v0.23.0</a><time datetime="2023-05-22">2023-05-22</time></td>
+          <td><a href="/versions/happyx/v0.23.0.html">v0.23.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.23.0" aria-label="Release notes for v0.23.0">↗</a><time datetime="2023-05-22">2023-05-22</time></td>
           <td>2023-05-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.22.0">v0.22.0</a><time datetime="2023-05-20">2023-05-20</time></td>
+          <td><a href="/versions/happyx/v0.22.0.html">v0.22.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.22.0" aria-label="Release notes for v0.22.0">↗</a><time datetime="2023-05-20">2023-05-20</time></td>
           <td>2023-05-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.20.0">v0.20.0</a><time datetime="2023-05-19">2023-05-19</time></td>
+          <td><a href="/versions/happyx/v0.20.0.html">v0.20.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.20.0" aria-label="Release notes for v0.20.0">↗</a><time datetime="2023-05-19">2023-05-19</time></td>
           <td>2023-05-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.19.0">v0.19.0</a><time datetime="2023-05-18">2023-05-18</time></td>
+          <td><a href="/versions/happyx/v0.19.0.html">v0.19.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.19.0" aria-label="Release notes for v0.19.0">↗</a><time datetime="2023-05-18">2023-05-18</time></td>
           <td>2023-05-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.17.0">v0.17.0</a><time datetime="2023-05-15">2023-05-15</time></td>
+          <td><a href="/versions/happyx/v0.17.0.html">v0.17.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.17.0" aria-label="Release notes for v0.17.0">↗</a><time datetime="2023-05-15">2023-05-15</time></td>
           <td>2023-05-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.16.0">v0.16.0</a><time datetime="2023-05-14">2023-05-14</time></td>
+          <td><a href="/versions/happyx/v0.16.0.html">v0.16.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.16.0" aria-label="Release notes for v0.16.0">↗</a><time datetime="2023-05-14">2023-05-14</time></td>
           <td>2023-05-14</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.15.1">v0.15.1</a><time datetime="2023-05-13">2023-05-13</time></td>
+          <td><a href="/versions/happyx/v0.15.1.html">v0.15.1</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.15.1" aria-label="Release notes for v0.15.1">↗</a><time datetime="2023-05-13">2023-05-13</time></td>
           <td>2023-05-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.14.0">v0.14.0</a><time datetime="2023-05-12">2023-05-12</time></td>
+          <td><a href="/versions/happyx/v0.14.0.html">v0.14.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.14.0" aria-label="Release notes for v0.14.0">↗</a><time datetime="2023-05-12">2023-05-12</time></td>
           <td>2023-05-12</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.10.1">v0.10.1</a><time datetime="2023-05-08">2023-05-08</time></td>
+          <td><a href="/versions/happyx/v0.10.1.html">v0.10.1</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.10.1" aria-label="Release notes for v0.10.1">↗</a><time datetime="2023-05-08">2023-05-08</time></td>
           <td>2023-05-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.9.0">v0.9.0</a><time datetime="2023-05-06">2023-05-06</time></td>
+          <td><a href="/versions/happyx/v0.9.0.html">v0.9.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.9.0" aria-label="Release notes for v0.9.0">↗</a><time datetime="2023-05-06">2023-05-06</time></td>
           <td>2023-05-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.8.0">v0.8.0</a><time datetime="2023-05-05">2023-05-05</time></td>
+          <td><a href="/versions/happyx/v0.8.0.html">v0.8.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.8.0" aria-label="Release notes for v0.8.0">↗</a><time datetime="2023-05-05">2023-05-05</time></td>
           <td>2023-05-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.5.2">v0.5.2</a><time datetime="2023-04-19">2023-04-19</time></td>
+          <td><a href="/versions/happyx/v0.5.2.html">v0.5.2</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.5.2" aria-label="Release notes for v0.5.2">↗</a><time datetime="2023-04-19">2023-04-19</time></td>
           <td>2023-04-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.5.1">v0.5.1</a><time datetime="2023-04-18">2023-04-18</time></td>
+          <td><a href="/versions/happyx/v0.5.1.html">v0.5.1</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.5.1" aria-label="Release notes for v0.5.1">↗</a><time datetime="2023-04-18">2023-04-18</time></td>
           <td>2023-04-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.5.0">v0.5.0</a><time datetime="2023-04-15">2023-04-15</time></td>
+          <td><a href="/versions/happyx/v0.5.0.html">v0.5.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.5.0" aria-label="Release notes for v0.5.0">↗</a><time datetime="2023-04-15">2023-04-15</time></td>
           <td>2023-04-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.4.8">v0.4.8</a><time datetime="2023-04-13">2023-04-13</time></td>
+          <td><a href="/versions/happyx/v0.4.8.html">v0.4.8</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.4.8" aria-label="Release notes for v0.4.8">↗</a><time datetime="2023-04-13">2023-04-13</time></td>
           <td>2023-04-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.4.6">v0.4.6</a><time datetime="2023-04-02">2023-04-02</time></td>
+          <td><a href="/versions/happyx/v0.4.6.html">v0.4.6</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.4.6" aria-label="Release notes for v0.4.6">↗</a><time datetime="2023-04-02">2023-04-02</time></td>
           <td>2023-04-02</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.4.5">v0.4.5</a><time datetime="2023-04-01">2023-04-01</time></td>
+          <td><a href="/versions/happyx/v0.4.5.html">v0.4.5</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.4.5" aria-label="Release notes for v0.4.5">↗</a><time datetime="2023-04-01">2023-04-01</time></td>
           <td>2023-04-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.4.4">v0.4.4</a><time datetime="2023-03-30">2023-03-30</time></td>
+          <td><a href="/versions/happyx/v0.4.4.html">v0.4.4</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.4.4" aria-label="Release notes for v0.4.4">↗</a><time datetime="2023-03-30">2023-03-30</time></td>
           <td>2023-03-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.4.2">v0.4.2</a><time datetime="2023-03-30">2023-03-30</time></td>
+          <td><a href="/versions/happyx/v0.4.2.html">v0.4.2</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.4.2" aria-label="Release notes for v0.4.2">↗</a><time datetime="2023-03-30">2023-03-30</time></td>
           <td>2023-03-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.4.0">v0.4.0</a><time datetime="2023-03-29">2023-03-29</time></td>
+          <td><a href="/versions/happyx/v0.4.0.html">v0.4.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.4.0" aria-label="Release notes for v0.4.0">↗</a><time datetime="2023-03-29">2023-03-29</time></td>
           <td>2023-03-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/HapticX/happyx/releases/tag/v0.3.0">v0.3.0</a><time datetime="2023-03-29">2023-03-29</time></td>
+          <td><a href="/versions/happyx/v0.3.0.html">v0.3.0</a> <a href="https://github.com/HapticX/happyx/releases/tag/v0.3.0" aria-label="Release notes for v0.3.0">↗</a><time datetime="2023-03-29">2023-03-29</time></td>
           <td>2023-03-29</td>
           <td>—</td>
           
@@ -730,6 +774,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>11</dd><dt>Transitive dependencies</dt><dd>7</dd><dt>Unique dependencies</dt><dd>18</dd><dt>Maximum depth</dt><dd>4</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>2</dd></dl>
+    
+    
+    <a href="/compare.html?packages=happyx#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to happyx</h3><ul><li><a href="/pkg/jester.html">jester</a> <small>#web</small></li><li><a href="/pkg/prologue.html">prologue</a> <small>#web</small></li><li><a href="/pkg/jazzy.html">jazzy</a> <small>#web</small></li></ul><a href="/compare.html?packages=happyx,jester,prologue,jazzy">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/cligen.html">cligen</a> <small>1 shared consumer</small></li><li><a href="/pkg/jnim.html">jnim</a> <small>1 shared consumer</small></li><li><a href="/pkg/rcedit.html">rcedit</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/nexus.html">nexus</a> <small>#web</small></li><li><a href="/pkg/supranim.html">supranim</a> <small>#web</small></li><li><a href="/pkg/scorper.html">scorper</a> <small>#web</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/happyx-native.html">happyx-native</a> <small>uses cligen</small></li><li><a href="/pkg/happyx-ui.html">happyx-ui</a> <small>#web</small></li><li><a href="/pkg/caprese.html">caprese</a> <small>uses checksums</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/happyx-native.html">happyx-native</a></li><li><a href="/pkg/happyx-ui.html">happyx-ui</a></li><li><a href="/pkg/nmr.html">nmr</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <div align="center"><img width="128px" src="https://raw.githubusercontent.com/HapticX/happyx/master/examples/website/src/happyx/public/icon.webp" loading="lazy" /><h3 id="readme-macro-oriented-asynchronous-full-stack-web-framework-written-in-nim-with-">Macro-oriented asynchronous full-stack web-framework written in Nim with ♥</h3>
@@ -866,7 +915,16 @@
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
