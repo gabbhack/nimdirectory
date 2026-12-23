@@ -259,3 +259,127 @@ test('GitLab keeps successful split results when a later part is rate-limited', 
   assert.equal(requests, 3);
   assert.deepEqual(packages.map(p => p.readme?.text), ['# New', undefined, '# Old deferred', '# Old later']);
 });
+
+test('GitLab isolates a repository error by response path without losing fresh files or restoring deletions', async t => {
+  const failed = project('failed'), fresh = project('fresh'), deleted = project('deleted');
+  const previous = sourceCache([failed, deleted].map(p => ({ ...p, readme: { text: `# Old ${p.name}` } })));
+  let calls = 0;
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(globalThis, 'fetch', async () => {
+    calls++;
+    return Response.json({
+      data: { p0: { nodes: [
+        node(fresh, [blob('README.md', 'a', '# New')]),
+        node(failed, [], { repository: null }),
+        node(deleted, []),
+      ] } },
+      errors: [{ path: ['p0', 'nodes', 1, 'repository'], message: 'Repository lookup failed' }],
+    });
+  });
+  await enrichRaw([failed, fresh, deleted], previous, noWait);
+  assert.deepEqual([failed, fresh, deleted].map(p => p.readme?.text), ['# Old failed', '# New', undefined]);
+  assert.equal(calls, 1);
+});
+
+test('GitLab retries only the affected alias when a partial error cannot identify a project', async t => {
+  const pkgs = Array.from({ length: 17 }, (_, i) => project(`demo${i}`));
+  const calls = [];
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(globalThis, 'fetch', async (_, opts) => {
+    calls.push(query(opts));
+    if (calls.length === 1) return Response.json({
+      data: { p0: { nodes: [node(pkgs[0], [blob('README.md', 'a', '# Kept')])] }, p1: null },
+      errors: [{ path: ['p1'], message: 'Group unavailable' }],
+    });
+    const pkg = calls.at(-1).includes('group/demo15') ? pkgs[15] : pkgs[16];
+    return reply(node(pkg, [blob('README.md', 'b', `# ${pkg.name}`)]));
+  });
+  await enrichRaw(pkgs, new Map(), noWait);
+  assert.equal(calls.length, 3);
+  assert(calls.slice(1).every(q => !q.includes('group/demo0')));
+  assert.deepEqual([pkgs[0], pkgs[15], pkgs[16]].map(p => p.readme?.text), ['# Kept', '# demo15', '# demo16']);
+});
+
+test('GitLab splits a pathless partial error and stops at an unresolved singleton', async t => {
+  const one = project('one'), two = project('two');
+  const previous = sourceCache([{ ...one, readme: { text: '# Old' } }]);
+  let calls = 0;
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(globalThis, 'fetch', async (_, opts) => {
+    calls++;
+    if (query(opts).includes('group/one')) return Response.json({
+      data: { p0: { nodes: [] } }, errors: [{ message: 'Incomplete response' }],
+    });
+    return reply(node(two, [blob('README.md', 'b', '# Two')]));
+  });
+  await enrichRaw([one, two], previous, noWait);
+  assert.equal(calls, 3);
+  assert.equal(one.readme.text, '# Old');
+  assert.equal(two.readme.text, '# Two');
+});
+
+test('a null GitLab node does not invalidate identifiable siblings when retrying the missing project fails', async t => {
+  const failed = project('failed'), fresh = project('fresh'), deleted = project('deleted');
+  const previous = sourceCache([failed, deleted].map(p => ({ ...p, readme: { text: `# Old ${p.name}` } })));
+  const calls = [];
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(globalThis, 'fetch', async (_, opts) => {
+    calls.push(query(opts));
+    if (calls.length > 1) return limited({ 'Retry-After': '3600' });
+    return Response.json({
+      data: { p0: { nodes: [node(fresh, [blob('README.md', 'a', '# New')]), null, node(deleted, [])] } },
+      errors: [{ path: ['p0', 'nodes', 1, 'fullPath'], message: 'No path' }],
+    });
+  });
+  await enrichRaw([deleted, failed, fresh], previous, noWait);
+  assert.deepEqual([failed, fresh, deleted].map(p => p.readme?.text), ['# Old failed', '# New', undefined]);
+  assert.equal(calls.length, 2);
+  assert.match(calls[1], /fullPaths:\["group\/failed"\]/);
+});
+
+test('GitLab keeps an authoritative tree when only the prefetched blob field failed', async t => {
+  const pkg = project('demo');
+  const previous = sourceCache([{ name: pkg.name, url: pkg.url, readme: { text: '# Deleted' }, manifest: { text: 'old' } }]);
+  const calls = [];
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(globalThis, 'fetch', async (_, opts) => {
+    calls.push(query(opts));
+    if (calls.length > 1) return limited({ 'Retry-After': '3600' });
+    const item = node(pkg, [blob('demo.nimble', 'a')]);
+    item.repository.blobs = null;
+    return Response.json({
+      data: { p0: { nodes: [item] } },
+      errors: [{ path: ['p0', 'nodes', 0, 'repository', 'blobs'], message: 'File unavailable' }],
+    });
+  });
+  await enrichRaw([pkg], previous, noWait);
+  assert.equal(pkg.readme, undefined);
+  assert.equal(pkg.manifest.text, 'old');
+  assert.equal(calls.length, 2);
+  assert.match(calls[1], /paths:\["demo.nimble"\]/);
+});
+
+test('GitLab keeps a verified file when another blob fails in a follow-up request', async t => {
+  const pkg = project('demo');
+  const previous = sourceCache([{ ...pkg, readme: { text: '# Old' }, manifest: { text: 'old' } }]);
+  const files = [blob('demo.nimble', 'a', 'fresh'), blob('README.md', 'b', null)];
+  let calls = 0;
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(globalThis, 'fetch', async () => {
+    calls++;
+    const item = node(pkg, files);
+    if (calls === 1) {
+      delete item.repository.blobs;
+      return reply(item);
+    }
+    delete item.repository.tree;
+    return Response.json({
+      data: { p0: { nodes: [item] } },
+      errors: [{ path: ['p0', 'nodes', 0, 'repository', 'blobs', 'nodes', 1, 'rawTextBlob'], message: 'File unavailable' }],
+    });
+  });
+  await enrichRaw([pkg], previous, noWait);
+  assert.equal(calls, 2);
+  assert.equal(pkg.manifest.text, 'fresh');
+  assert.equal(pkg.readme.text, '# Old');
+});
