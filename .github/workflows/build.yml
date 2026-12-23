@@ -62,14 +62,16 @@ jobs:
           # artifact, temporary test build and cache are never the baseline.
           pages=$(gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/heads/gh-pages" --jq '.[] | select(.ref=="refs/heads/gh-pages") | .object.sha')
           if [ -n "$pages" ]; then
-            blob=$(gh api "repos/$GITHUB_REPOSITORY/git/trees/$pages" --jq '.tree[] | select(.path=="stats.json") | .sha')
-            if [ -n "$blob" ]; then
-              gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GITHUB_REPOSITORY/git/blobs/$blob" > .cache/history.json
-              export NIMDIR_HISTORY=.cache/history.json
+            file=$(gh api "repos/$GITHUB_REPOSITORY/git/trees/$pages" --jq '[.tree[].path | select(.=="stats.json.gz" or .=="stats.json")] | max // empty')
+            if [ -n "$file" ]; then
+              gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GITHUB_REPOSITORY/contents/$file?ref=$pages" > ".cache/$file"
+              if [ "$file" = stats.json.gz ]; then gzip -df .cache/stats.json.gz; fi
+              export NIMDIR_HISTORY=.cache/stats.json
             fi
           fi
           nimble make
           node scripts/verify.mjs
+          gzip -f public/stats.json
           tar -czf directory.tar.gz -C public .
       - name: Save site for preview or deployment
         if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository

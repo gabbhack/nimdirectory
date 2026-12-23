@@ -36,3 +36,21 @@ let slices = releaseSplit(Activity(downloads: 100, releases: @[
   Release(tag: "a", downloads: 5), Release(tag: "b", downloads: 60),
   Release(tag: "c", downloads: 25), Release(tag: "d", downloads: 10)]))
 doAssert slices.len == 3 and slices[0].label == "b" and slices[2].share == "15.0%"
+
+let resolved = parsePackages(parseJson("""[
+  {"name":"old","alias":"middle"},
+  {"name":"middle","alias":"new_lib"},
+  {"name":"loop","alias":"cycle"},
+  {"name":"cycle","alias":"loop"},
+  {"name":"new_lib","url":"https://github.com/team/lib","registryUrl":"https://github.com/old/lib"},
+  {"name":"one","url":"https://github.com/org/shared","subdir":"one/"},
+  {"name":"two","url":"https://github.com/org/shared","subdir":"two/"},
+  {"name":"nim"},
+  {"name":"test","requires":["old>=0.1","https://github.com/old/lib.git#head","newlib==1.0",
+    "https://github.com/org/shared.git?subdir=two","https://github.com/org/shared","loop","nim >= 1"]}
+]"""))
+doAssert resolved[0].aliases == @["old", "middle"] and resolved[0].dependents.len == 1
+for i in 0..2: doAssert resolved[4].dependencies[i].id == "new_lib"
+doAssert resolved[4].dependencies[3].id == "two"
+for i in 4..5: doAssert resolved[4].dependencies[i].id == ""
+doAssert resolved[4].dependencies[6].id == "nim" and resolved[3].dependents.len == 0

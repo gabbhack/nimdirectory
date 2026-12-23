@@ -104,7 +104,7 @@ test('a topic search outage restores discovery only, not cached GitHub observati
   const yesterday = updateHistory(previous, '2026-12-21');
   const today = updateHistory(packages, '2026-12-22', yesterday.history);
   assert.equal(today.observed, 0);
-  assert.deepEqual(today.history[42].points, [['2026-12-21', 20, null]]);
+  assert.deepEqual(today.history[42].points, [['2026-12-21', 20, null, 3]]);
 });
 
 test('repeated topic outages keep registered projects by repository, not by name or old metadata', async t => {
@@ -152,4 +152,60 @@ test('keep the last good README on temporary source failure, never cache HTML er
   await enrichRaw([pkg], sourceCache([{ ...pkg, ...previous }]));
   assert.equal(pkg.readme.text, '# Good README');
   assert.equal(pkg.manifest.text, 'version = "1.1"');
+});
+
+test('read complete multiline calls with comments and pins, skipping conditional and computed calls', () => {
+  const text = `requires "nim >= 1.6.16",  # compiler
+   "bearssl >= 0.2.14",
+
+   # pinned to a branch
+   "https://github.com/x/a#branch", "stew >= 0.5.0"
+requires(
+  "results",
+  "bearssl >= 0.2.14",
+)
+requires "computed",
+  getDependency()
+when defined(windows):
+  requires "winim"
+let example = """
+requires "example"
+"""
+#[ nested #[ comment ]#
+requires "comment"
+]#
+requires "unfinished",
+requires "final"`;
+  assert.deepEqual(manifestFields(text).requires, [
+    'nim >= 1.6.16', 'bearssl >= 0.2.14', 'https://github.com/x/a#branch', 'stew >= 0.5.0', 'results', 'final',
+  ]);
+});
+
+test('distinguish default branch, GitHub releases and tags, normalize metadata without inferring support', () => {
+  const pkg = prepare({
+    name: 'lib', url: 'https://github.com/old/lib.git', tags: [' GUI ', 'gui', 'Windows', ''],
+    license: 'Apache License 2.0',
+    github: { name: 'current/renamed', commit: 'abc', latestTag: 'nightly' },
+    manifest: { name: 'lib.nimble', text: 'version = "1.5"\nrequires "nim >= 1.6.16", "nim-glfw"\nbin = @["lib"]' },
+    release: { tagName: 'v1.3', url: 'https://github.com/current/renamed/releases/tag/v1.3' },
+    activity: { releases: [{ tag: 'v1.4-alpha', prerelease: true }] },
+  });
+  assert.equal(pkg.owner, 'current');
+  assert.equal(pkg.registryUrl, 'https://github.com/old/lib');
+  assert.equal(pkg.url, 'https://github.com/current/renamed');
+  assert.deepEqual([pkg.version, pkg.stable, pkg.prerelease, pkg.latestTag], ['1.5', 'v1.3', 'v1.4-alpha', 'nightly']);
+  assert.deepEqual(pkg.tags, ['gui', 'windows']);
+  assert.deepEqual(pkg.platforms, ['windows']);
+  assert.equal(pkg.kind, 'application');
+  assert.equal(pkg.license, 'Apache-2.0');
+  assert.equal(pkg.nimRequirement, '>= 1.6.16');
+  assert.equal(pkg.nimMin, '1.6.16');
+  assert.equal(prepare({ manifest: { text: 'requires "nim >= 2.0 & < 2.2"' } }).nimMin, undefined);
+});
+
+test('separate Nimble dependencies inside a single literal, preserving dependency feature lists', () => {
+  const item = prepare({ manifest: { text: `requires "nim >= 1.6.0, deser >= 0.3.2",
+    "gh:elcritch/sigils == 0.43.1 [binny, closures], zippy"` } });
+  assert.equal(item.nimMin, '1.6.0');
+  assert.deepEqual(item.requires, ['nim >= 1.6.0', 'deser >= 0.3.2', 'gh:elcritch/sigils == 0.43.1 [binny, closures]', 'zippy']);
 });

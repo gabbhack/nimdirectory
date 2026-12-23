@@ -16,7 +16,7 @@ export function readReleases(repo) {
     const { nodes: files, totalCount: count } = release.releaseAssets;
     releases.push({
       tag: release.tagName, url: release.url, date: release.publishedAt.slice(0, 10),
-      prerelease: release.isPrerelease,
+      prerelease: release.isPrerelease, publishedAt: release.publishedAt,
       // Do not sum truncated lists or treat absent assets as zero downloads.
       files: count === files.length ? Object.fromEntries(files.map(f => [f.id, f.downloadCount])) : null,
     });
