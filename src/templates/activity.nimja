@@ -55,9 +55,9 @@
     <table class="releases">
       <thead><tr><th>Version</th><th>Published</th><th>Downloads</th>{% if stats.downloads > 0 %}<th>Share</th>{% endif %}</tr></thead>
       <tbody>
-      {% for r in stats.releases %}
+      {% for i, r in stats.releases %}
         <tr>
-          <td><a href="{{ r.url }}">{{ r.tag }}</a>{% if r.prerelease %} <small>Pre-release</small>{% endif %}<time datetime="{{ r.date }}">{{ r.date }}</time></td>
+          <td><a href="{{ panel["versions"][i].getStr }}">{{ r.tag }}</a> <a href="{{ r.url }}" aria-label="Release notes for {{ r.tag }}">↗</a>{% if r.prerelease %} <small>Pre-release</small>{% endif %}<time datetime="{{ r.date }}">{{ r.date }}</time></td>
           <td>{{ r.date }}</td>
           <td>{% if r.downloads >= 0 %}{{ number(r.downloads) }}{% else %}—{% endif %}</td>
           {% if stats.downloads > 0 %}<td>{{ percent(r.downloads, stats.downloads) }}</td>{% endif %}

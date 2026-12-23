@@ -1,0 +1,78 @@
+import assert from 'node:assert/strict';
+
+// Run with the sample catalogue and the same base URL as tests/browser.mjs.
+export async function testFollowing(page) {
+  const $ = selector => page.locator(selector);
+  const saved = () => page.evaluate(() => JSON.parse(localStorage.getItem('nimdirectory.following')));
+  const upload = buffer => $('#follow-import').setInputFiles({ name: 'library.json', mimeType: 'application/json', buffer });
+  await page.goto('/pkg/canvas.html');
+  await $('[data-follow]').waitFor();
+  await page.goto('/');
+  assert.equal(await page.evaluate(() => performance.getEntriesByType('resource').some(entry =>
+    /\/js\/follow(?:-.*\.js|\.json)$/.test(entry.name))), false);
+  await page.goto('/pkg/canvas.html');
+  await $('[data-follow]').click();
+  await $('[data-follow][aria-pressed=true]').waitFor();
+  assert.equal((await saved()).following.canvas.stable, 'v1.2.0');
+
+  await page.goto('/following/');
+  await $('#follow-list a[href="/pkg/canvas.html"]').waitFor();
+  await $('#collection-name').fill('Web & <b>tools</b>');
+  await $('#collection-create button').click();
+  await $('#collection-package').selectOption('canvas');
+  await $('#collection-add button').first().click();
+  await $('#follow-list a').waitFor();
+  assert.equal(await $('#collection-list b').count(), 0);
+  assert.deepEqual((await saved()).collections['Web & <b>tools</b>'], ['canvas']);
+  const download = page.waitForEvent('download');
+  await $('#follow-export').click();
+  const stream = await (await download).createReadStream();
+  const backup = Buffer.concat(await Array.fromAsync(stream));
+  assert(!('recent' in JSON.parse(backup)));
+  const before = await saved();
+  await upload(Buffer.from('{"version":1,"following":{"../x":{}},"collections":{}}'));
+  await $('#follow-status').getByText(/Invalid/).waitFor();
+  assert.deepEqual(await saved(), before);
+  await $('#follow-list button').last().click();
+  await $('#collection-package').waitFor();
+  await upload(backup);
+  await $('#follow-status').getByText(/Imported/).waitFor();
+  assert.deepEqual(await saved(), before);
+  await page.setViewportSize({ width: 320, height: 800 });
+  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+  await page.setViewportSize({ width: 1280, height: 800 });
+
+  await page.evaluate(() => {
+    const data = JSON.parse(localStorage.getItem('nimdirectory.following'));
+    data.following.canvas.stable = 'v1.1.0';
+    localStorage.setItem('nimdirectory.following', JSON.stringify(data));
+  });
+  await page.goto('/');
+  await $('#follow-notice').click();
+  await $('#follow-list').getByText(/v1\.1\.0 → v1\.2\.0/).waitFor();
+  await $('#follow-mark-all').click();
+  await $('#follow-mark-all').waitFor({ state: 'hidden' });
+  assert.equal((await saved()).following.canvas.stable, 'v1.2.0');
+  assert.equal(await $('#follow-recent a').first().textContent(), 'canvas');
+  await $('#follow-clear').click();
+  await $('#follow-clear').waitFor({ state: 'hidden' });
+  assert.deepEqual((await saved()).recent, []);
+  const peer = await page.context().newPage();
+  try {
+    await Promise.all([page.goto('/pkg/colors.html'), peer.goto('/pkg/nimony~other~canvas.html')]);
+    await Promise.all([page, peer].map(async tab => {
+      await tab.locator('[data-follow]').click();
+      await tab.locator('[data-follow][aria-pressed=true]').waitFor();
+    }));
+    assert.deepEqual(Object.keys((await saved()).following).sort(), ['canvas', 'colors', 'nimony~other~canvas']);
+    await page.goto('/following/');
+    await $('#follow-list a[href="/pkg/nimony~other~canvas.html"]').waitFor();
+    const stored = await saved();
+    await page.evaluate(() => { Storage.prototype.setItem = () => { throw new DOMException('Full', 'QuotaExceededError'); }; });
+    await $('#follow-clear').click();
+    await $('#follow-status').getByText(/Could not save/).waitFor();
+    assert.deepEqual(await saved(), stored);
+  } finally { await peer.close(); }
+  await page.evaluate(() => localStorage.removeItem('nimdirectory.following'));
+  await page.goto('/');
+}

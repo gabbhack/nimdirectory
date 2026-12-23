@@ -1,4 +1,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
+import { browse } from './browse.mjs';
+import { buildFollowing } from './follow.mjs';
+import { publish } from './publish.mjs';
 import { buildInsights, ownerKey, slug } from './insights.mjs';
 import { buildCompare } from './compare.mjs';
 import { buildDiscovery } from './discover.mjs';
@@ -23,7 +26,10 @@ for (const row of JSON.parse(readFileSync('.cache/catalog.json'))) {
 }
 buildDiscovery(context);
 buildCompare(context);
-const insights = await buildInsights(context);
+const insights = buildInsights({ ...context, feeds: true });
+publish(context, insights);
+browse(context);
+buildFollowing(context);
 previews.set('/previews/analytics.jpg', { name: 'The Nim ecosystem', description: `${packages.length.toLocaleString('en')} packages · ${stats.observed.toLocaleString('en')} GitHub repositories · Trends, adoption and releases through ${day}.` });
 const revisions = packages.filter(p => !p.unlisted && p.id.length <= 128 && p.url.startsWith('https://github.com/'))
   .map(p => [p.id, p.commit || p.stable || '']);
@@ -32,6 +38,6 @@ writeFileSync('.cache/previews.json', JSON.stringify([...previews]));
 writeFileSync('.cache/panels.json', JSON.stringify(Object.fromEntries(packages.map(p => [p.id, {
   insights: p.insightsHtml, owner: ownerKey(p) ? '/author/' + slug(ownerKey(p)) + '.html' : '',
   categories: p.tags.map(tag => '/categories/' + slug(tag) + '.html'),
-  related: p.relatedHtml,
+  related: p.relatedHtml, community: p.community, versions: p.versions,
   docs: p.docStatus === 'external' ? '' : p.docUrl || '', examples: p.examplesUrl, count: p.examples.length,
 }]))));
