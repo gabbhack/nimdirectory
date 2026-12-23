@@ -18,7 +18,9 @@ Search the current index by symbol (`parseJson`), package (`pixie::newImage`), d
 
 The regular directory build scans the installed Nim standard library and renders an optional `.cache/docs.json` snapshot. It never invokes a compiler on downloaded code. Static HTML works without a JavaScript runtime. Interactive searches load the index on demand.
 
-The separate **Package documentation** workflow runs on master daily before the directory refresh. To initialise it manually, complete a **Build** on master so the source cache exists, run **Package documentation**, then run **Build** to publish. The worker retrieves public GitHub blobs only after verifying the repository's visibility and identity. It picks 24 libraries by direct requirements and stars plus three popular Nimony projects, and checks their default branches and two recent numeric tags. Previously captured versions remain in the snapshot. The worker and the directory restore `.cache/docs.json` from the last successful deployment’s `docs-snapshot.json.gz` if the Actions cache is evicted.
+On master, **Build** calls the separate **Package documentation** workflow before rendering the site. Run **Build** to refresh and publish both. Pull requests only read an existing documentation snapshot. The worker collects public metadata on a cold start and restores published versions from `docs-snapshot.json.gz` if the Actions cache expires.
+
+The worker verifies each public GitHub repository’s identity and visibility before retrieving blobs. It selects up to 45 libraries by direct requirements and stars plus five popular Nimony projects. It checks their default branches and two recent numeric tags, retaining earlier versions. A failed revision keeps the last usable reference. Packages with diagnostics alone appear separately in the directory. A full build must include package APIs and follow a symbol link to an actual declaration for every indexed package.
 
 Run these commands on a disposable Linux amd64 machine with Docker, Node 24, authenticated `gh`, installed npm dependencies and a populated source cache.
 

@@ -16,7 +16,13 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
+  documentation:
+    if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
+    uses: ./.github/workflows/docs.yml
+
   build:
+    needs: documentation
+    if: "!cancelled() && (needs.documentation.result == 'success' || needs.documentation.result == 'skipped')"
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -38,6 +44,7 @@ jobs:
           nimble setup -y
       - name: Test build and search with local data
         run: |
+          bash tests/snapshots.sh
           npm test
           nim r tests/test_rankings.nim
           NIMDIR_SOURCE=tests/packages.json nimble make
@@ -65,24 +72,8 @@ jobs:
           GITLAB_TOKEN: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/master' && secrets.GITLAB_TOKEN || '' }}
           NIMDIR_GITHUB: '1'
         run: |
-          # Read history only from the last successful deployment. The PR
-          # artifact, temporary test build and cache are never the baseline.
-          pages=$(gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/heads/gh-pages" --jq '.[] | select(.ref=="refs/heads/gh-pages") | .object.sha')
-          if [ -n "$pages" ]; then
-            if [ ! -s .cache/docs.json ]; then
-              docs=$(gh api "repos/$GITHUB_REPOSITORY/git/trees/$pages" --jq '.tree[] | select(.path=="docs-snapshot.json.gz") | .sha')
-              if [ -n "$docs" ]; then
-                gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GITHUB_REPOSITORY/git/blobs/$docs" > .cache/docs.json.gz
-                gzip -df .cache/docs.json.gz
-              fi
-            fi
-            file=$(gh api "repos/$GITHUB_REPOSITORY/git/trees/$pages" --jq '[.tree[].path | select(.=="stats.json.gz" or .=="stats.json")] | max // empty')
-            if [ -n "$file" ]; then
-              gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GITHUB_REPOSITORY/contents/$file?ref=$pages" > ".cache/$file"
-              if [ "$file" = stats.json.gz ]; then gzip -df .cache/stats.json.gz; fi
-              export NIMDIR_HISTORY=.cache/stats.json
-            fi
-          fi
+          bash scripts/restore-snapshots.sh
+          if [ -s .cache/stats.json ]; then export NIMDIR_HISTORY=.cache/stats.json; fi
           gh repo clone nim-lang/packages .cache/registry -- --single-branch --no-checkout
           node scripts/insights-registry.mjs .cache/registry
           export NIMDIR_REGISTRY_HISTORY=.cache/registry-history.json
