@@ -6,8 +6,17 @@ import { join } from 'node:path';
 export const modulePath = /^(?:[\w][\w.-]*\/)*[\w][\w.-]*\.nim$/;
 const kinds = /^(proc|func|method|iterator|template|macro|converter|type|var|let|const)$/;
 const text = (value, max = 4096) => typeof value === 'string' ? value.slice(0, max).trim() : '';
-const plain = html => DomUtils.textContent(parseDocument(text(html, 8192))).trim();
 const key = name => name.charAt(0) + name.slice(1).replaceAll('_', '').toLowerCase();
+
+// Preserve code boundaries in compiler output without retaining any HTML.
+function plain(html) {
+  function visit(node) {
+    if (node.name === 'pre') return '\n```nim\n' + DomUtils.textContent(node) + '\n```\n';
+    if (node.name === 'tt' || node.name === 'code') return '`' + DomUtils.textContent(node) + '`';
+    return node.children ? node.children.map(visit).join('') : DomUtils.textContent(node);
+  }
+  return visit(parseDocument(text(html, 8192))).trim();
+}
 
 function example(lines) {
   const block = lines.findIndex(line => /^\s*runnableExamples:\s*$/.test(line));
@@ -35,7 +44,7 @@ function declarations(lines) {
       else if (!quoted && token.endsWith('#[')) blocks++;
       else if (!quoted && blocks && token.startsWith(']#')) blocks--;
       else if (!quoted && !blocks && token.startsWith('#')) {
-        if (token === '##') description = line.slice(match.index + 2).trim();
+        if (token === '##') description = line.slice(match.index + 2).replace(/^ /, '').trimEnd();
         line = line.slice(0, match.index);
         break;
       }

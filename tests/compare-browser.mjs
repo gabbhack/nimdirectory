@@ -13,6 +13,7 @@ export async function testCompare(page) {
   assert.equal(await $('#compare-table thead a').count(), 2);
   assert.match(await $('#compare-tree').innerText(), /colour >= 0\.2\.0/);
   assert.match(await $('#compare-code pre').first().textContent(), /<test> &/);
+  assert.equal(await $('#compare-code pre .hljs-keyword').first().textContent(), 'import');
   assert.equal(await $('#compare-code test').count(), 0);
   await $('#compare-nim').fill('1.6.8');
   await $('#compare-nim').blur();
