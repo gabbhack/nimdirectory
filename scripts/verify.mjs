@@ -30,6 +30,19 @@ for (const page of [readFileSync('public/index.html', 'utf8'), analytics]) {
   }
 }
 
+const api = JSON.parse(readFileSync('public/api/v1/packages.json'));
+assert.deepEqual(api.map(p => p.id).sort(), ordered, 'API and catalogue disagree');
+assert(existsSync('public/sitemap.xml') && existsSync('public/robots.txt'), 'Missing sitemap or robots file');
+for (const p of api) {
+  const path = 'public/api/v1/packages/' + p.id;
+  assert.equal(JSON.parse(readFileSync(path + '.json')).id, p.id);
+  for (const key of ['examples', 'dependents']) {
+    assert.equal(JSON.parse(readFileSync(path + '/' + key + '.json')).length, p[key], p.id + ' ' + key);
+  }
+  for (const file of ['badge/' + p.id + '/version.svg', 'feed/pkg/' + p.id + '.xml', 'feed/pkg/' + p.id + '.atom.xml']) {
+    assert(existsSync('public/' + file), file);
+  }
+}
 const readmes = packages.filter(p => {
   const html = readFileSync(`public/pkg/${p.id}.html`, 'utf8');
   checkPreview(html, `/pkg/${p.id}.html`, `/previews/pkg/${p.id}.jpg`);
