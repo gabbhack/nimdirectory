@@ -281,7 +281,7 @@ try {
   await page.goto('/?q=intentionally&view=examples');
   await $('.example').first().waitFor();
   const play = new URL(await $('.example a[href^="https://nimplay.eu.org/"]').first().getAttribute('href'));
-  assert.equal(play.search, '');
+  assert.equal(play.search, '?links=2');
   const fragment = new URLSearchParams(play.hash.slice(1));
   assert.equal(fragment.get('p'), 'canvas@v1.2.0');
   assert.match(Buffer.from(fragment.get('b'), 'base64url').toString(), /import canvas/);

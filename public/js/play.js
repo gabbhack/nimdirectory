@@ -13,6 +13,8 @@ export function playUrl(code, packages = [], ref, compiler) {
       version.length <= 128 ? id + '@' + version : id;
   });
   const selection = dependencies.length ? '&p=' + dependencies.join(',') : '';
-  const url = 'https://nimplay.eu.org/#b=' + encoded + selection + (compiler ? '&v=' + encodeURIComponent(compiler) : '');
+  // A fragment alone can reuse a cached NimPlay page that rejects name@revision.
+  const entry = selection.includes('@') ? '?links=2' : '';
+  const url = 'https://nimplay.eu.org/' + entry + '#b=' + encoded + selection + (compiler ? '&v=' + encodeURIComponent(compiler) : '');
   return url.length <= 1900000 ? url : '';
 }
