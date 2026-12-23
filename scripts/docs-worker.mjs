@@ -183,6 +183,8 @@ export function previousLibrary() {
   return { version, commit, compiler: version, status: 'source', modules, requires: [], builds: [] };
 }
 
+// Older snapshots flattened code blocks and dropped indentation from doc comments.
+const extractionVersion = 2;
 const usable = revision => (revision.status === 'full' || revision.status === 'source') &&
   revision.modules.some(mod => mod.entries.some(entry => entry.name && entry.signature));
 
@@ -196,10 +198,10 @@ export function updateDocumentation(cache, scheduled, lookup = versions,
       if (!record) { record = { ...project, versions: [] }; cache.projects.push(record); }
       for (const rev of planned) {
         const old = record.versions.find(version => version.version === rev.version);
-        if (old?.commit === rev.commit) continue;
+        if (old?.commit === rev.commit && old.extractionVersion === extractionVersion) continue;
         attempted++;
-        const ready = record.versions.find(version => version.commit === rev.commit);
-        const result = ready ? { ...ready, version: rev.version } : build(project, rev);
+        const ready = record.versions.find(version => version.commit === rev.commit && version.extractionVersion === extractionVersion);
+        const result = ready ? { ...ready, version: rev.version } : { ...build(project, rev), extractionVersion };
         console.log(project.id, rev.version, rev.commit.slice(0, 10), result.status, result.modules.length, 'modules');
         if (usable(result)) successful++;
         else if (old && usable(old)) {
@@ -225,7 +227,7 @@ if (import.meta.main) {
   const scheduled = projects(input);
   if (!scheduled.length || cache.schema !== 1) throw Error('Invalid inputs to docs build');
   for (const compiler of Object.keys(images)) execFileSync('docker', ['pull', image(compiler)], { stdio: 'inherit', env: dockerEnv });
-  cache.std ??= previousLibrary();
+  if (cache.std?.extractionVersion !== extractionVersion) cache.std = { ...previousLibrary(), extractionVersion };
   const { successful, attempted } = updateDocumentation(cache, scheduled);
   console.log('Documentation updates', successful, '/', attempted);
   writeFileSync(file + '.tmp', JSON.stringify(cache));

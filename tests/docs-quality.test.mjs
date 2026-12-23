@@ -44,3 +44,13 @@ test('only usable revisions count and unchanged diagnostics do not block later r
   assert.deepEqual(updateDocumentation(cache, [pkg], lookup, build), { successful: 1, attempted: 2 });
   assert.deepEqual(updateDocumentation(cache, [pkg], lookup, build), { successful: 0, attempted: 0 });
 });
+
+test('refresh flattened comments once per commit, including aliases for the same revision', () => {
+  const cache = { projects: [{ ...pkg, versions: [{ ...head, status: 'source', modules }] }] };
+  const lookup = () => [head, { ...head, version: '1.0' }];
+  let builds = 0;
+  const build = () => { builds++; return { ...head, status: 'source', modules }; };
+  updateDocumentation(cache, [pkg], lookup, build);
+  updateDocumentation(cache, [pkg], lookup, build);
+  assert.equal(builds, 1);
+});
