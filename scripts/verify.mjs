@@ -42,7 +42,7 @@ const readmes = packages.filter(p => {
 }).length;
 const nimony = packages.filter(p => p.nimony).length;
 const stats = packages.filter(p => p.stars != null).length;
-const { history, observed } = JSON.parse(readFileSync('public/stats.json'));
+const { history, observed, coverage } = JSON.parse(readFileSync('public/stats.json'));
 console.log(`Verifying ${packages.length} packages, ${nimony} Nimony, ${stats} GitHub stats, ${observed} observed repositories, ${readmes} READMEs`);
 // Keep the last published site if a source failed or returned partial data.
 assert(packages.length >= 2000, 'Registry is incomplete');
@@ -51,4 +51,6 @@ assert(observed > packages.length * 0.7, 'Too few repositories observed in this 
 assert(Object.keys(history).length >= observed, 'Missing repository history');
 assert(stats >= packages.length * 0.75, 'GitHub metadata unavailable');
 assert(readmes >= packages.length * 0.65, 'Too many missing README previews');
+assert(coverage.manifests >= packages.length * 0.75, 'Too many missing manifests');
+assert(coverage.resolved >= packages.length * 0.6, 'Incomplete dependency graph');
 assert(existsSync('public/pagefind/pagefind-entry.json'), 'Missing full-text index');

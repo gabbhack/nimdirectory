@@ -97,7 +97,7 @@ async function discover() {
 
 // Batching avoids thousands of REST calls and stays within the Actions token
 // budget. gh returns a non-zero status for partial data (e.g. deleted repos).
-async function graphql(fields) {
+export async function graphql(fields) {
   const stdout = await new Promise((resolve, reject) => {
     const request = execFile('gh', ['api', 'graphql', '--input', '-'], {
       timeout: 60000, maxBuffer: 32 * 1024 * 1024,
@@ -115,7 +115,7 @@ async function graphql(fields) {
   return response.data;
 }
 
-function query(pkg, i, fields) {
+export function query(pkg, i, fields) {
   const [owner, name] = pkg.source.repo.split('/');
   return `p${i}:repository(owner:"${owner}",name:"${name}"){visibility ${fields}}`;
 }
@@ -127,7 +127,8 @@ function metadataQuery(batch) {
     databaseId nameWithOwner createdAt stargazerCount forkCount isArchived latestRelease{tagName url}
     issues(states:OPEN){totalCount} pullRequests(states:OPEN){totalCount}
     ${releasesQuery(6)}
-    defaultBranchRef{target{... on Commit{committedDate}}}
+    refs(refPrefix:"refs/tags/",first:1,orderBy:{field:TAG_COMMIT_DATE,direction:DESC}){nodes{name}}
+    defaultBranchRef{target{... on Commit{oid committedDate}}}
     tree:object(expression:"HEAD:${pkg.source.path.slice(0, -1)}"){... on Tree{entries{name oid type}}}
   `));
 }
@@ -144,9 +145,13 @@ function readMetadata(batch, previous, data) {
     pkg.release = repo.latestRelease;
     pkg.github = {
       id: repo.databaseId, name: repo.nameWithOwner, created: repo.createdAt.slice(0, 10),
+      commit: repo.defaultBranchRef?.target.oid, latestTag: repo.refs?.nodes[0]?.name,
       issues: repo.issues.totalCount, pulls: repo.pullRequests.totalCount, ...readReleases(repo),
     };
-    const files = sourceFiles(repo.tree?.entries || [], pkg.name);
+    const entries = repo.tree?.entries || [];
+    const files = sourceFiles(entries, pkg.name);
+    const markers = new Map([['atlas.config', 'Atlas'], ['nimble.lock', 'Nimble'], ['pnak.nif', 'pnak']]);
+    pkg.tooling = entries.filter(e => e.type === 'blob' && markers.has(e.name)).map(e => markers.get(e.name));
     const old = previous.get(pkg);
     const missing = [];
     for (const [key, file] of Object.entries(files)) {
