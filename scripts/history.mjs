@@ -93,7 +93,7 @@ export function updatePackageHistory({ packages, byId, stats, day }) {
     pkg.externalOwners = adoption.owners;
     saved.weekly = weekly(saved.weekly, [day, pkg.dependents.length, pkg.activeDependents, pkg.externalOwners, method]);
     if (!pkg.hasManifest) continue;
-    const links = pkg.dependencies.filter(link => !/^nim(?:$|[\s<>=#@~^])/i.test(link.text));
+    const links = pkg.dependencies.filter(link => link.id !== 'nim' && !/^nim(?:$|[\s<>=#@~^])/i.test(link.text));
     coverage.dependencies += links.length;
     const ids = [...new Set(links.map(link => link.id).filter(Boolean))].sort();
     coverage.resolved += links.filter(link => link.id).length;
