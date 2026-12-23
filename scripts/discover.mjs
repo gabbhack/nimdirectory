@@ -112,9 +112,9 @@ export function buildDiscovery({ packages, byId }) {
     <form id="import-form">
       <label for="import-code">Nim code</label>
       <textarea id="import-code" rows="6" spellcheck="false" autocomplete="off" placeholder="import chronos/apps/http/httpclient&#10;import jsony&#10;import std/strutils"></textarea>
-      <div class="discover-actions"><button type="submit">Find packages</button><button type="button" id="import-demo">Use an example</button></div>
+      <div class="discover-actions"><button type="submit" disabled>Find packages</button><button type="button" id="import-demo" disabled>Use an example</button></div>
     </form>
-    <p id="status" role="status"></p>
+    <p id="status" role="status">Loading imports…</p>
     <div id="import-results"></div>
     <section id="install-results" aria-label="Installation commands"></section>
     <noscript>Enable JavaScript to resolve imports.</noscript>`,

@@ -198,6 +198,8 @@ async function imports(form) {
     showCommands(selected);
   }
   form.addEventListener('submit', event => { event.preventDefault(); render(); });
+  for (const button of form.querySelectorAll('button')) button.disabled = false;
+  status.textContent = '';
   $('#import-demo').addEventListener('click', () => {
     code.value = code.placeholder;
     render();
