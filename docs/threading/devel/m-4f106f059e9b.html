@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>threading/channels · threading devel · Nim Directory</title>
+  <meta name="description" content="threading/channels in threading devel. 32 API symbols, signatures and source links.">
+  <link rel="canonical" href="https://nimble.eu.org/docs/threading/devel/m-4f106f059e9b.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="threading/channels · threading devel · Nim Directory">
+  <meta property="og:description" content="threading/channels in threading devel. 32 API symbols, signatures and source links.">
+  <meta property="og:url" content="https://nimble.eu.org/docs/threading/devel/m-4f106f059e9b.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="threading/channels · threading devel · Nim Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="threading/channels · threading devel · Nim Directory">
+  <meta name="twitter:description" content="threading/channels in threading devel. 32 API symbols, signatures and source links.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta name="twitter:image:alt" content="threading/channels · threading devel · Nim Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
+    <div class="docs">
+    <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/threading/devel/">threading devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong></nav>
+      <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>4</small></li><li><a href="#kind-proc">Procedures</a><small>24</small></li><li><a href="#kind-template">Templates</a><small>4</small></li></ul></nav>
+      <details><summary>All modules · 8</summary><ul class="docs-list"><li><a href="/docs/threading/devel/m-6827607d2ffd.html">threading/atomics</a></li><li><a href="/docs/threading/devel/m-051d23e4cea9.html">threading/barrier</a></li><li><a href="/docs/threading/devel/m-4f106f059e9b.html">threading/channels</a></li><li><a href="/docs/threading/devel/m-4db7df4f0388.html">threading/once</a></li><li><a href="/docs/threading/devel/m-77442d822f24.html">threading/rwlock</a></li><li><a href="/docs/threading/devel/m-28180ba31ed5.html">threading/semaphore</a></li><li><a href="/docs/threading/devel/m-ace0902c42e3.html">threading/smartptrs</a></li><li><a href="/docs/threading/devel/m-96e803f3971f.html">threading/waitgroups</a></li></ul></details>
+    </aside>
+    <article><h1>threading/channels</h1><p>Source index · <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim">View source ↗</a></p>
+    
+    
+    <section id="kind-type"><h2>Types <small>4</small></h2>
+      <div class="docs-entry" id="s-aebef79f3dab">
+        <div><a href="#s-aebef79f3dab">Sender</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L324">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Sender</span>[T] = <span class="hljs-keyword">object</span></code></pre>
+        <div class="docs-description">Sending half of a channel pair</div>
+      </div><div class="docs-entry" id="s-bad9dc9a9387">
+        <div><a href="#s-bad9dc9a9387">Receiver</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L326">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Receiver</span>[T] = <span class="hljs-keyword">object</span></code></pre>
+        <div class="docs-description">Receiving half of a channel pair</div>
+      </div><div class="docs-entry" id="s-a56ed02d992a">
+        <div><a href="#s-a56ed02d992a">ChannelPair</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L570">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ChannelPair</span>[T] = <span class="hljs-keyword">tuple</span>[sender: <span class="hljs-type">Sender</span>[T], receiver: <span class="hljs-type">Receiver</span>[T]]</code></pre>
+        
+      </div><div class="docs-entry" id="s-091c6b2b238d">
+        <div><a href="#s-091c6b2b238d">Channel</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L594">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Channel</span>[T] <span class="hljs-meta">{.deprecated.}</span> = <span class="hljs-type">ChannelPair</span>[T]</code></pre>
+        
+      </div></section><section id="kind-proc"><h2>Procedures <small>24</small></h2>
+      <div class="docs-entry" id="s-9077f6877152">
+        <div><a href="#s-9077f6877152">=wasMoved</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L374">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `=wasMoved`[T](x: <span class="hljs-keyword">var</span> <span class="hljs-type">Sender</span>[T])</code></pre>
+        
+      </div><div class="docs-entry" id="s-a3f8a9f9e2c8">
+        <div><a href="#s-a3f8a9f9e2c8">=wasMoved</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L377">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `=wasMoved`[T](x: <span class="hljs-keyword">var</span> <span class="hljs-type">Receiver</span>[T])</code></pre>
+        
+      </div><div class="docs-entry" id="s-707e4cd67bb4">
+        <div><a href="#s-707e4cd67bb4">=dup</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L380">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `=dup`[T](src: <span class="hljs-type">Sender</span>[T]): <span class="hljs-type">Sender</span>[T]</code></pre>
+        
+      </div><div class="docs-entry" id="s-af826f27fda7">
+        <div><a href="#s-af826f27fda7">=dup</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L386">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `=dup`[T](src: <span class="hljs-type">Receiver</span>[T]): <span class="hljs-type">Receiver</span>[T]</code></pre>
+        
+      </div><div class="docs-entry" id="s-825680bd9e81">
+        <div><a href="#s-825680bd9e81">=copy</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L392">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `=copy`[T](dest: <span class="hljs-keyword">var</span> <span class="hljs-type">Sender</span>[T], src: <span class="hljs-type">Sender</span>[T])</code></pre>
+        <div class="docs-description">Shares the channel by reference counting.</div>
+      </div><div class="docs-entry" id="s-3387d83ed8da">
+        <div><a href="#s-3387d83ed8da">=copy</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L400">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `=copy`[T](dest: <span class="hljs-keyword">var</span> <span class="hljs-type">Receiver</span>[T], src: <span class="hljs-type">Receiver</span>[T])</code></pre>
+        <div class="docs-description">Shares the channel by reference counting.</div>
+      </div><div class="docs-entry" id="s-9a2fd1e5ed69">
+        <div><a href="#s-9a2fd1e5ed69">trySend</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L411">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> trySend[T](s: <span class="hljs-type">Sender</span>[T], src: sink <span class="hljs-type">Isolated</span>[T]): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Tries to send the message <code>src</code> to the channel <code>s</code>.
+
+The memory of <code>src</code> will be moved if possible.
+Doesn&#39;t block waiting for space in the channel to become available.
+Instead returns after an attempt to send a message was made.
+
+.. warning:: In high-concurrency situations, consider using an exponential
+   backoff strategy to reduce contention and improve the success rate of
+   operations.
+
+Returns <code><span class="hljs-literal">false</span></code> if the message was not sent because the number of pending
+messages in the channel exceeded its capacity, or because the channel is
+closed for receiving (all receivers are gone).</div>
+      </div><div class="docs-entry" id="s-5259aca8792a">
+        <div><a href="#s-5259aca8792a">tryTake</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L438">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> tryTake[T](s: <span class="hljs-type">Sender</span>[T], src: <span class="hljs-keyword">var</span> <span class="hljs-type">Isolated</span>[T]): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Tries to send the message <code>src</code> to the channel <code>s</code>.
+
+The memory of <code>src</code> is moved directly. Be careful not to reuse <code>src</code> afterwards.
+This proc is suitable when <code>src</code> cannot be copied.
+
+Doesn&#39;t block waiting for space in the channel to become available.
+Instead returns after an attempt to send a message was made.
+
+.. warning:: In high-concurrency situations, consider using an exponential
+   backoff strategy to reduce contention and improve the success rate of
+   operations.
+
+Returns <code><span class="hljs-literal">false</span></code> if the message was not sent because the number of pending
+messages in the channel exceeded its capacity, or because the channel is
+closed for receiving (all receivers are gone).</div>
+      </div><div class="docs-entry" id="s-08b3d4ff4647">
+        <div><a href="#s-08b3d4ff4647">send</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L458">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> send[T](s: <span class="hljs-type">Sender</span>[T], src: sink <span class="hljs-type">Isolated</span>[T]): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Sends the message <code>src</code> to the channel <code>s</code>.
+This blocks the sending thread until <code>src</code> was successfully sent.
+
+The memory of <code>src</code> is moved, not copied, even if the send fails.
+
+If the channel is already full with messages this will block the thread until
+messages from the channel are removed.
+
+Returns <code><span class="hljs-literal">false</span></code> if the channel is closed for receiving (all receivers are
+gone) and the message was not sent.</div>
+      </div><div class="docs-entry" id="s-e25b5909c950">
+        <div><a href="#s-e25b5909c950">closed</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L482">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> closed[T](s: <span class="hljs-type">Sender</span>[T]): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Returns true if all receivers are gone and the channel is closed for
+receiving.
+
+Once the channel is closed in either direction, that direction cannot be
+reopened.</div>
+      </div><div class="docs-entry" id="s-b503a07895a0">
+        <div><a href="#s-b503a07895a0">tryRecv</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L494">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> tryRecv[T](r: <span class="hljs-type">Receiver</span>[T], dst: <span class="hljs-keyword">var</span> T): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Tries to receive a message from the channel <code>r</code> and fill <code>dst</code> with its value.
+
+Doesn&#39;t block waiting for messages in the channel to become available.
+Instead returns after an attempt to receive a message was made.
+
+.. warning:: In high-concurrency situations, consider using an exponential
+   backoff strategy to reduce contention and improve the success rate of
+   operations.
+
+Returns <code><span class="hljs-literal">false</span></code> and does not change <code>dst</code> if no message was received,
+including when the channel is closed and fully drained. When a message is
+received, the previous value of <code>dst</code> is destroyed before being
+overwritten.</div>
+      </div><div class="docs-entry" id="s-c7ce995973bb">
+        <div><a href="#s-c7ce995973bb">recv</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L516">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> recv[T](r: <span class="hljs-type">Receiver</span>[T], dst: <span class="hljs-keyword">var</span> T): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Receives a message from the channel <code>r</code> and fill <code>dst</code> with its value.
+
+This blocks the receiving thread until a message was successfully received
+or the channel is closed for sending.
+
+If the channel does not contain any messages this will block the thread until
+a message gets sent to the channel.
+
+Returns <code><span class="hljs-literal">true</span></code> if a message was received. If the channel is closed for
+sending (all senders are gone) and fully drained, <code>dst</code> is filled with
+<code>default(T)</code> and <code><span class="hljs-literal">false</span></code> is returned.</div>
+      </div><div class="docs-entry" id="s-f4183468a9ae">
+        <div><a href="#s-f4183468a9ae">recv</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L537">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> recv[T](r: <span class="hljs-type">Receiver</span>[T]): T <span class="hljs-meta">{.inline, noinit.}</span></code></pre>
+        <div class="docs-description">Receives a message from the channel <code>r</code>.
+A version of <code>recv</code>_ that returns the message.
+
+If the channel is closed (all senders are gone) and fully drained,
+<code>default(T)</code> is returned.</div>
+      </div><div class="docs-entry" id="s-a068a0cfc1bc">
+        <div><a href="#s-a068a0cfc1bc">recvIso</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L548">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> recvIso[T](r: <span class="hljs-type">Receiver</span>[T]): <span class="hljs-type">Isolated</span>[T] <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Receives a message from the channel <code>r</code>.
+A version of <code>recv</code>_ that returns the message and isolates it.
+
+If the channel is closed (all senders are gone) and fully drained,
+<code>default(T)</code> is returned.</div>
+      </div><div class="docs-entry" id="s-06e3091f0442">
+        <div><a href="#s-06e3091f0442">closed</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L558">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> closed[T](s: <span class="hljs-type">Receiver</span>[T]): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Returns true if all senders are gone and the channel is closed for
+sending, and all messages that were sent have been received (the queue
+is fully drained).
+
+Once the channel is closed in either direction, that direction cannot be
+reopened.</div>
+      </div><div class="docs-entry" id="s-1b12473c516a">
+        <div><a href="#s-1b12473c516a">newChan</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L572">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newChan[T](elements: <span class="hljs-type">Positive</span> = <span class="hljs-number">30</span>): <span class="hljs-type">ChannelPair</span>[T]</code></pre>
+        <div class="docs-description">Creates a new channel: a pair of a <code><span class="hljs-type">Sender</span></code> and a <code><span class="hljs-type">Receiver</span></code> connected to
+the same underlying fixed-size channel.
+
+<code>elements</code> is the capacity of the channel and thus how many messages it can hold
+before it refuses to accept any further messages.
+
+When the last <code><span class="hljs-type">Sender</span></code> is destroyed, the channel is closed for sending:
+<code><span class="hljs-type">Receiver</span></code>s drain any messages still in the queue and then start receiving
+<code>default(T)</code> values instead of sent messages. Symmetrically, when the last
+<code><span class="hljs-type">Receiver</span></code> is destroyed, the channel is closed for receiving: <code>send</code> calls
+on the remaining <code><span class="hljs-type">Sender</span></code>s return <code><span class="hljs-literal">false</span></code> and blocked senders are woken up.</div>
+      </div><div class="docs-entry" id="s-4432c5c50b8a">
+        <div><a href="#s-4432c5c50b8a">send</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L596">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> send[T](c: <span class="hljs-type">Channel</span>[T], src: sink <span class="hljs-type">Isolated</span>[T]) <span class="hljs-meta">{.deprecated, inline.}</span></code></pre>
+        <div class="docs-description">Deprecated in 0.3.0: use <code>send</code>_ on the <code>sender</code> half of the channel instead.</div>
+      </div><div class="docs-entry" id="s-ab8f3886f30b">
+        <div><a href="#s-ab8f3886f30b">trySend</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L605">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> trySend[T](c: <span class="hljs-type">Channel</span>[T], src: sink <span class="hljs-type">Isolated</span>[T]): <span class="hljs-type">bool</span> <span class="hljs-meta">{.deprecated, inline.}</span></code></pre>
+        <div class="docs-description">Deprecated in 0.3.0: use <code>trysend</code>_ on the <code>sender</code> half of the channel instead.</div>
+      </div><div class="docs-entry" id="s-bcbfdbc23088">
+        <div><a href="#s-bcbfdbc23088">tryTake</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L614">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> tryTake[T](c: <span class="hljs-type">Channel</span>[T], src: <span class="hljs-keyword">var</span> <span class="hljs-type">Isolated</span>[T]): <span class="hljs-type">bool</span> <span class="hljs-meta">{.deprecated, inline.}</span></code></pre>
+        <div class="docs-description">Deprecated in 0.3.0: use <code>trytake</code>_ on the <code>sender</code> half of the channel instead.</div>
+      </div><div class="docs-entry" id="s-479126c05c90">
+        <div><a href="#s-479126c05c90">tryRecv</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L618">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> tryRecv[T](c: <span class="hljs-type">Channel</span>[T], dst: <span class="hljs-keyword">var</span> T): <span class="hljs-type">bool</span> <span class="hljs-meta">{.deprecated, inline.}</span></code></pre>
+        <div class="docs-description">Deprecated in 0.3.0: use <code>tryrecv</code>_ on the <code>receiver</code> half of the channel instead.</div>
+      </div><div class="docs-entry" id="s-06780f3706a3">
+        <div><a href="#s-06780f3706a3">recv</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L622">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> recv[T](c: <span class="hljs-type">Channel</span>[T], dst: <span class="hljs-keyword">var</span> T) <span class="hljs-meta">{.deprecated, inline.}</span></code></pre>
+        <div class="docs-description">Deprecated in 0.3.0: use <code>recv</code>_ on the <code>receiver</code> half of the channel instead.</div>
+      </div><div class="docs-entry" id="s-8dcb2e0663bc">
+        <div><a href="#s-8dcb2e0663bc">recv</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L626">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> recv[T](c: <span class="hljs-type">Channel</span>[T]): T <span class="hljs-meta">{.deprecated, inline.}</span></code></pre>
+        <div class="docs-description">Deprecated in 0.3.0: use <code>recv</code>_ on the <code>receiver</code> half of the channel instead.</div>
+      </div><div class="docs-entry" id="s-db4e75ab8f80">
+        <div><a href="#s-db4e75ab8f80">recvIso</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L630">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> recvIso[T](c: <span class="hljs-type">Channel</span>[T]): <span class="hljs-type">Isolated</span>[T] <span class="hljs-meta">{.deprecated, inline.}</span></code></pre>
+        <div class="docs-description">Deprecated in 0.3.0: use <code>recviso</code>_ on the <code>receiver</code> half of the channel instead.</div>
+      </div><div class="docs-entry" id="s-32dfd87c8969">
+        <div><a href="#s-32dfd87c8969">peek</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L634">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> peek[T](c: <span class="hljs-type">Channel</span>[T]): <span class="hljs-type">int</span> <span class="hljs-meta">{.deprecated, inline.}</span></code></pre>
+        <div class="docs-description">Deprecated in 0.3.0: no replacement</div>
+      </div></section><section id="kind-template"><h2>Templates <small>4</small></h2>
+      <div class="docs-entry" id="s-e4816a4ab350">
+        <div><a href="#s-e4816a4ab350">trySend</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L429">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> trySend[T](s: <span class="hljs-type">Sender</span>[T], src: T): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Helper template for <code>trySend &lt;<span class="hljs-comment">#trySend,Sender[T],sinkIsolated[T]&gt;</span></code>_.
+
+.. warning:: For repeated sends of the same value, consider using the
+   <code>tryTake &lt;<span class="hljs-comment">#tryTake,Sender[T],Isolated[T]&gt;</span></code>_ proc with a pre-isolated
+   value to avoid unnecessary copying.</div>
+      </div><div class="docs-entry" id="s-096440eb0e7d">
+        <div><a href="#s-096440eb0e7d">send</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L474">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> send[T](s: <span class="hljs-type">Sender</span>[T]; src: T): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Helper template for <code>send &lt;<span class="hljs-comment">#send,Sender[T],sinkIsolated[T]&gt;</span></code>_.
+
+Returns <code><span class="hljs-literal">false</span></code> if the channel is closed for receiving (all receivers are
+gone) and the message was not sent.</div>
+      </div><div class="docs-entry" id="s-123575aeb2c0">
+        <div><a href="#s-123575aeb2c0">send</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L600">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> send[T](c: <span class="hljs-type">Channel</span>[T]; src: T) <span class="hljs-meta">{.deprecated.}</span></code></pre>
+        <div class="docs-description">Deprecated in 0.3.0: use <code>send</code>_ on the <code>sender</code> half of the channel instead.</div>
+      </div><div class="docs-entry" id="s-9db8646e4d84">
+        <div><a href="#s-9db8646e4d84">trySend</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/channels.nim#L609">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> trySend[T](c: <span class="hljs-type">Channel</span>[T], src: T): <span class="hljs-type">bool</span> <span class="hljs-meta">{.deprecated.}</span></code></pre>
+        <div class="docs-description">Deprecated in 0.3.0: use <code>trysend</code>_ on the <code>sender</code> half of the channel instead.</div>
+      </div></section>
+    </article></div></div>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

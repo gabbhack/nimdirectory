@@ -192,8 +192,8 @@
   <dl class="repo-metrics">
     <div><dt>Stars</dt><dd><a href="https://github.com/fox0430/lz4/stargazers">1</a></dd></div>
     <div><dt>Forks</dt><dd><a href="https://github.com/fox0430/lz4/forks">0</a></dd></div>
-    <div><dt>Open issues</dt><dd><a href="https://github.com/fox0430/lz4/issues">1</a></dd></div>
-    <div><dt>Open PRs</dt><dd><a href="https://github.com/fox0430/lz4/pulls">1</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/fox0430/lz4/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/fox0430/lz4/pulls">0</a></dd></div>
   </dl>
   <p>Repository created 2026-10-28. <a href="/about.html#statistics">How stats are collected</a></p>
   
@@ -274,8 +274,9 @@ assert decompressBlock(blkWithDict, dict, maxOutputSize = data.len) == data</cod
 <p>To compress many blocks or frames, reuse a <code>BlockCompressor</code>
 (<code>compressBlockInto</code>) or a <code>FrameEncoder</code> (<code>compressFrame(e, src, opts)</code>,
 <code>reset</code>), which keep their tables, and prepare a dictionary once with
-<code>initBlockDict</code> or <code>initFrameDict</code>. The API documentation (<code>nimble docs</code>)
-has examples.</p>
+<code>initBlockDict</code> or <code>initFrameDict</code>. The
+<a href="https://fox0430.github.io/lz4/">API documentation</a> (of the main branch;
+<code>nimble docs</code> builds it locally) has examples.</p>
 <p>Streaming, for data that does not fit in memory or arrives in pieces:</p>
 <pre><code><span class="hljs-keyword">import</span> pkg/lz4
 
@@ -467,6 +468,8 @@ output. liblz4 1.11's fast compressor and level 12 make slightly
 different output (level 12 on 2 of the 8 files, ooffice and sao), so
 those rows against 1.11.1 are not a pure speed comparison; at level 9
 the ratios match on every file.</p>
+<h2 id="readme-documentation">Documentation</h2>
+<p><a href="https://fox0430.github.io/lz4/lz4.html">https://fox0430.github.io/lz4/lz4.html</a></p>
 <h2 id="readme-license">License</h2>
 <p>MIT (<code>LICENSE</code>). The compressors (<code>src/lz4/private/blockimpl.nim</code>,
 <code>src/lz4/private/hc.nim</code>) are ports of lz4.c and lz4hc.c and keep their
@@ -481,7 +484,7 @@ form must reproduce that notice in its documentation or other materials.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <span>Index updated 2026-12-23 10:19 UTC</span>
       <a href="/packages/">All packages</a>
       <a href="/categories/">Categories</a>
       <a href="/author/">Owners</a>

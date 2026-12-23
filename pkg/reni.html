@@ -193,7 +193,7 @@
     <div><dt>Stars</dt><dd><a href="https://github.com/fox0430/reni/stargazers">4</a></dd></div>
     <div><dt>Forks</dt><dd><a href="https://github.com/fox0430/reni/forks">1</a></dd></div>
     <div><dt>Open issues</dt><dd><a href="https://github.com/fox0430/reni/issues">0</a></dd></div>
-    <div><dt>Open PRs</dt><dd><a href="https://github.com/fox0430/reni/pulls">1</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/fox0430/reni/pulls">0</a></dd></div>
   </dl>
   <p>Repository created 2026-04-20. <a href="/about.html#statistics">How stats are collected</a></p>
   
@@ -463,8 +463,9 @@ a TextMate tokenizer does, can keep each pattern's answer and call
 with <code>nextRunePos</code>. Under <code>rfLineMode</code>,
 for patterns searched by the caseless or distance scans, and for patterns
 whose every match begins with <code>\G</code>, the answer is <code>start</code>; with <code>\G</code> it holds
-for that start alone. A case-sensitive string after an unbounded run
-(<code>\w+nn</code>) still skips, by the string's first byte; after a bounded one
+for that start alone. A pattern searched by a string after an unbounded run
+(<code>\w+nn</code>, <code>\w+[eE]rr</code>) still skips, by a byte every match holds in one case,
+and answers <code>start</code> with no such byte (<code>(?i)\w+error</code>); after a bounded one
 (<code>\w{2,3}nn</code>) the distance scan has it. Under <code>rfLineMode</code>, step one byte
 where no well-formed character begins, since <code>nextRunePos</code> would skip the starts inside
 a malformed sequence, a line end among them; or walk the line with
@@ -597,7 +598,7 @@ does -- a submodule import is the point at which you take that on.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <span>Index updated 2026-12-23 10:19 UTC</span>
       <a href="/packages/">All packages</a>
       <a href="/categories/">Categories</a>
       <a href="/author/">Owners</a>

@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>std/sets · Standard library 2.2.4 · Nim Directory</title>
+  <meta name="description" content="std/sets in Standard library 2.2.4. 55 API symbols, signatures and source links.">
+  <link rel="canonical" href="https://nimble.eu.org/docs/std/2.2.4/m-02028d3ed3a6.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="std/sets · Standard library 2.2.4 · Nim Directory">
+  <meta property="og:description" content="std/sets in Standard library 2.2.4. 55 API symbols, signatures and source links.">
+  <meta property="og:url" content="https://nimble.eu.org/docs/std/2.2.4/m-02028d3ed3a6.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="std/sets · Standard library 2.2.4 · Nim Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="std/sets · Standard library 2.2.4 · Nim Directory">
+  <meta name="twitter:description" content="std/sets in Standard library 2.2.4. 55 API symbols, signatures and source links.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta name="twitter:image:alt" content="std/sets · Standard library 2.2.4 · Nim Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
+    <div class="docs">
+    <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/std/2.2.4/">Standard library 2.2.4</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><a href="/docs/std/2.4.4/m-02028d3ed3a6.html">2.4.4</a><strong aria-current="page">2.2.4</strong></nav>
+      <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>3</small></li><li><a href="#kind-const">Constants</a><small>1</small></li><li><a href="#kind-proc">Procedures</a><small>48</small></li><li><a href="#kind-iterator">Iterators</a><small>3</small></li></ul></nav>
+      <details><summary>All modules · 181</summary><ul class="docs-list"><li><a href="/docs/std/2.2.4/m-cbc4d5016c6d.html">std/algorithm</a></li><li><a href="/docs/std/2.2.4/m-bd22201222b4.html">std/appdirs</a></li><li><a href="/docs/std/2.2.4/m-37d9f588f5f5.html">std/assertions</a></li><li><a href="/docs/std/2.2.4/m-8718bd20d8f6.html">std/asyncdispatch</a></li><li><a href="/docs/std/2.2.4/m-4660da1d55ff.html">std/asyncfile</a></li><li><a href="/docs/std/2.2.4/m-ba16b549390c.html">std/asyncfutures</a></li><li><a href="/docs/std/2.2.4/m-fc0fd624b33f.html">std/asynchttpserver</a></li><li><a href="/docs/std/2.2.4/m-5a4968d51cf0.html">std/asyncjs</a></li><li><a href="/docs/std/2.2.4/m-3d9f322d9a99.html">std/asyncmacro</a></li><li><a href="/docs/std/2.2.4/m-9f70fdd37f83.html">std/asyncnet</a></li><li><a href="/docs/std/2.2.4/m-ff61b8f2c9f9.html">std/asyncstreams</a></li><li><a href="/docs/std/2.2.4/m-d09847397079.html">std/atomics</a></li><li><a href="/docs/std/2.2.4/m-cc4f63a53ac1.html">std/base64</a></li><li><a href="/docs/std/2.2.4/m-90f02eea936d.html">std/bitops</a></li><li><a href="/docs/std/2.2.4/m-db4b2d71ffc9.html">std/browsers</a></li><li><a href="/docs/std/2.2.4/m-9dd025d7c659.html">std/cgi</a></li><li><a href="/docs/std/2.2.4/m-57e426e6eb31.html">std/chains</a></li><li><a href="/docs/std/2.2.4/m-e159a2050def.html">std/cmdline</a></li><li><a href="/docs/std/2.2.4/m-123aafda1f86.html">std/colors</a></li><li><a href="/docs/std/2.2.4/m-89173eb9858a.html">std/compilesettings</a></li><li><a href="/docs/std/2.2.4/m-4beb02970977.html">std/complex</a></li><li><a href="/docs/std/2.2.4/m-82ec20ade0c2.html">std/cookies</a></li><li><a href="/docs/std/2.2.4/m-ffb4a3e3dd69.html">std/coro</a></li><li><a href="/docs/std/2.2.4/m-3951d345226b.html">std/cpuinfo</a></li><li><a href="/docs/std/2.2.4/m-3ecfcf5c502f.html">std/cpuload</a></li><li><a href="/docs/std/2.2.4/m-82fda78bcf02.html">std/critbits</a></li><li><a href="/docs/std/2.2.4/m-d202c3a2e829.html">std/cstrutils</a></li><li><a href="/docs/std/2.2.4/m-dde4814af41d.html">std/decls</a></li><li><a href="/docs/std/2.2.4/m-8791c4b564f2.html">std/deques</a></li><li><a href="/docs/std/2.2.4/m-12fec15d2d24.html">std/dirs</a></li><li><a href="/docs/std/2.2.4/m-88b6e3afdd40.html">std/distros</a></li><li><a href="/docs/std/2.2.4/m-1651b2b7686b.html">std/dom</a></li><li><a href="/docs/std/2.2.4/m-13af0944cb60.html">std/dynlib</a></li><li><a href="/docs/std/2.2.4/m-b92dc6445ef8.html">std/editdistance</a></li><li><a href="/docs/std/2.2.4/m-b4aaff688b69.html">std/effecttraits</a></li><li><a href="/docs/std/2.2.4/m-63070542ba5c.html">std/encodings</a></li><li><a href="/docs/std/2.2.4/m-5e279f5abc2d.html">std/enumerate</a></li><li><a href="/docs/std/2.2.4/m-8f55c21d8ba1.html">std/enumutils</a></li><li><a href="/docs/std/2.2.4/m-3cc9919e8d5e.html">std/envvars</a></li><li><a href="/docs/std/2.2.4/m-44d2d189e746.html">std/epoll</a></li><li><a href="/docs/std/2.2.4/m-bb4b2ecfd196.html">std/exitprocs</a></li><li><a href="/docs/std/2.2.4/m-46ce252bbee7.html">std/fenv</a></li><li><a href="/docs/std/2.2.4/m-d290cebdb048.html">std/files</a></li><li><a href="/docs/std/2.2.4/m-592d600b418e.html">std/formatfloat</a></li><li><a href="/docs/std/2.2.4/m-9174d028ef85.html">std/genasts</a></li><li><a href="/docs/std/2.2.4/m-8f98e7617bc9.html">std/hashes</a></li><li><a href="/docs/std/2.2.4/m-146f69845986.html">std/heapqueue</a></li><li><a href="/docs/std/2.2.4/m-06996fb43b87.html">std/htmlgen</a></li><li><a href="/docs/std/2.2.4/m-d2dc5dceec72.html">std/htmlparser</a></li><li><a href="/docs/std/2.2.4/m-89519b45aad1.html">std/httpclient</a></li><li><a href="/docs/std/2.2.4/m-e28ca7f118c4.html">std/httpcore</a></li><li><a href="/docs/std/2.2.4/m-47770fa762b2.html">std/importutils</a></li><li><a href="/docs/std/2.2.4/m-3c1155289a00.html">std/inotify</a></li><li><a href="/docs/std/2.2.4/m-47f6340ba460.html">std/intsets</a></li><li><a href="/docs/std/2.2.4/m-0cfaf0226bf9.html">std/ioselectors_epoll</a></li><li><a href="/docs/std/2.2.4/m-9f0fbedfc896.html">std/ioselectors_kqueue</a></li><li><a href="/docs/std/2.2.4/m-44edcf89c323.html">std/ioselectors_poll</a></li><li><a href="/docs/std/2.2.4/m-0e904f4db754.html">std/ioselectors_select</a></li><li><a href="/docs/std/2.2.4/m-948a6ea8a920.html">std/isolation</a></li><li><a href="/docs/std/2.2.4/m-88eb442efd66.html">std/jsbigints</a></li><li><a href="/docs/std/2.2.4/m-73dff50a2be5.html">std/jsconsole</a></li><li><a href="/docs/std/2.2.4/m-dd3c7b5ad07b.html">std/jscore</a></li><li><a href="/docs/std/2.2.4/m-cc2473f886c7.html">std/jsfetch</a></li><li><a href="/docs/std/2.2.4/m-67d0640796d6.html">std/jsffi</a></li><li><a href="/docs/std/2.2.4/m-63f7655905f1.html">std/jsformdata</a></li><li><a href="/docs/std/2.2.4/m-ec193fa9f137.html">std/jsheaders</a></li><li><a href="/docs/std/2.2.4/m-14742d433bdc.html">std/json</a></li><li><a href="/docs/std/2.2.4/m-df899b74400a.html">std/jsonutils</a></li><li><a href="/docs/std/2.2.4/m-a5795e4fdb7f.html">std/jsre</a></li><li><a href="/docs/std/2.2.4/m-2aeba47f7570.html">std/kqueue</a></li><li><a href="/docs/std/2.2.4/m-e648ca1399cb.html">std/lenientops</a></li><li><a href="/docs/std/2.2.4/m-6a7d8a23a318.html">std/lexbase</a></li><li><a href="/docs/std/2.2.4/m-a12f8b55ae58.html">std/linenoise</a></li><li><a href="/docs/std/2.2.4/m-d861ab2c9df0.html">std/linux</a></li><li><a href="/docs/std/2.2.4/m-fdf1533a1724.html">std/lists</a></li><li><a href="/docs/std/2.2.4/m-05bbde871328.html">std/locks</a></li><li><a href="/docs/std/2.2.4/m-0118439b9152.html">std/logging</a></li><li><a href="/docs/std/2.2.4/m-2e5db01f0154.html">std/logic</a></li><li><a href="/docs/std/2.2.4/m-6ec2b2ffd5df.html">std/macrocache</a></li><li><a href="/docs/std/2.2.4/m-152f3299e4c0.html">std/macros</a></li><li><a href="/docs/std/2.2.4/m-c95b88ad4f94.html">std/marshal</a></li><li><a href="/docs/std/2.2.4/m-79435f2e7167.html">std/math</a></li><li><a href="/docs/std/2.2.4/m-289c185fb3cd.html">std/md5</a></li><li><a href="/docs/std/2.2.4/m-5ced7555443a.html">std/memfiles</a></li><li><a href="/docs/std/2.2.4/m-82c841095d0b.html">std/mimetypes</a></li><li><a href="/docs/std/2.2.4/m-edb327837147.html">std/monotimes</a></li><li><a href="/docs/std/2.2.4/m-28a609b47cac.html">std/nativesockets</a></li><li><a href="/docs/std/2.2.4/m-123d798b3975.html">std/net</a></li><li><a href="/docs/std/2.2.4/m-d1b064da8b48.html">std/nimprof</a></li><li><a href="/docs/std/2.2.4/m-bc3243faae4e.html">std/nre</a></li><li><a href="/docs/std/2.2.4/m-f41b2489d99a.html">std/objectdollar</a></li><li><a href="/docs/std/2.2.4/m-67e56047a199.html">std/oids</a></li><li><a href="/docs/std/2.2.4/m-4bbe89009e84.html">std/openssl</a></li><li><a href="/docs/std/2.2.4/m-2e9c0c86dd4d.html">std/options</a></li><li><a href="/docs/std/2.2.4/m-8ed10106605d.html">std/os</a></li><li><a href="/docs/std/2.2.4/m-c793a226a46e.html">std/oserrors</a></li><li><a href="/docs/std/2.2.4/m-c96b1ed9edac.html">std/osproc</a></li><li><a href="/docs/std/2.2.4/m-dc4f32766b17.html">std/outparams</a></li><li><a href="/docs/std/2.2.4/m-212e1ade23e9.html">std/packedsets</a></li><li><a href="/docs/std/2.2.4/m-656db060851a.html">std/parsecfg</a></li><li><a href="/docs/std/2.2.4/m-8d3b32a49fd2.html">std/parsecsv</a></li><li><a href="/docs/std/2.2.4/m-60065435e4f9.html">std/parsejson</a></li><li><a href="/docs/std/2.2.4/m-eb6241dba4f4.html">std/parseopt</a></li><li><a href="/docs/std/2.2.4/m-01ac84e1a50d.html">std/parsesql</a></li><li><a href="/docs/std/2.2.4/m-21ec27c4d180.html">std/parseutils</a></li><li><a href="/docs/std/2.2.4/m-cf3c60bb8666.html">std/parsexml</a></li><li><a href="/docs/std/2.2.4/m-eb1701abdcf6.html">std/pathnorm</a></li><li><a href="/docs/std/2.2.4/m-42187d8e75a1.html">std/paths</a></li><li><a href="/docs/std/2.2.4/m-260c65ab8f71.html">std/pcre</a></li><li><a href="/docs/std/2.2.4/m-834470add8bf.html">std/pegs</a></li><li><a href="/docs/std/2.2.4/m-c41c09133bbe.html">std/posix</a></li><li><a href="/docs/std/2.2.4/m-da8504f590bf.html">std/posix_freertos_consts</a></li><li><a href="/docs/std/2.2.4/m-c40f30ff467d.html">std/posix_haiku</a></li><li><a href="/docs/std/2.2.4/m-5c4e97913baf.html">std/posix_linux_amd64</a></li><li><a href="/docs/std/2.2.4/m-c1cbe4128704.html">std/posix_linux_amd64_consts</a></li><li><a href="/docs/std/2.2.4/m-3628558fe0ff.html">std/posix_macos_amd64</a></li><li><a href="/docs/std/2.2.4/m-124f717cf27d.html">std/posix_nintendoswitch</a></li><li><a href="/docs/std/2.2.4/m-ace70d6e098f.html">std/posix_nintendoswitch_consts</a></li><li><a href="/docs/std/2.2.4/m-de31a05a741f.html">std/posix_openbsd_amd64</a></li><li><a href="/docs/std/2.2.4/m-8e62b60c287d.html">std/posix_other</a></li><li><a href="/docs/std/2.2.4/m-7a3beb701491.html">std/posix_other_consts</a></li><li><a href="/docs/std/2.2.4/m-8abcd15ceed2.html">std/posix_utils</a></li><li><a href="/docs/std/2.2.4/m-5f912f84d43f.html">std/random</a></li><li><a href="/docs/std/2.2.4/m-732bbd87f64e.html">std/rationals</a></li><li><a href="/docs/std/2.2.4/m-bb692b68faee.html">std/re</a></li><li><a href="/docs/std/2.2.4/m-bdc19bcf1518.html">std/reservedmem</a></li><li><a href="/docs/std/2.2.4/m-188e4f02c777.html">std/rlocks</a></li><li><a href="/docs/std/2.2.4/m-447e1df2f3b5.html">std/ropes</a></li><li><a href="/docs/std/2.2.4/m-f43c651d9e30.html">std/rtarrays</a></li><li><a href="/docs/std/2.2.4/m-1372142d85c3.html">std/selectors</a></li><li><a href="/docs/std/2.2.4/m-5bcacc6f2c56.html">std/sequtils</a></li><li><a href="/docs/std/2.2.4/m-02028d3ed3a6.html">std/sets</a></li><li><a href="/docs/std/2.2.4/m-d16024709782.html">std/setutils</a></li><li><a href="/docs/std/2.2.4/m-9da99a9a36e2.html">std/sha1</a></li><li><a href="/docs/std/2.2.4/m-b9dec97cfea2.html">std/sharedlist</a></li><li><a href="/docs/std/2.2.4/m-8e9f8e76a722.html">std/sharedtables</a></li><li><a href="/docs/std/2.2.4/m-598ed1fd7fcf.html">std/socketstreams</a></li><li><a href="/docs/std/2.2.4/m-2e08cb9b8b05.html">std/ssl_certs</a></li><li><a href="/docs/std/2.2.4/m-10cc14b4f7ae.html">std/ssl_config</a></li><li><a href="/docs/std/2.2.4/m-d02c2fb5f8b7.html">std/stackframes</a></li><li><a href="/docs/std/2.2.4/m-d2ac8e293625.html">std/staticos</a></li><li><a href="/docs/std/2.2.4/m-d06610073370.html">std/stats</a></li><li><a href="/docs/std/2.2.4/m-5526ac76682c.html">std/strbasics</a></li><li><a href="/docs/std/2.2.4/m-f11c2c914b65.html">std/streams</a></li><li><a href="/docs/std/2.2.4/m-f9e684ac80f7.html">std/streamwrapper</a></li><li><a href="/docs/std/2.2.4/m-41e0f628f509.html">std/strformat</a></li><li><a href="/docs/std/2.2.4/m-63ee5cff6c8f.html">std/strmisc</a></li><li><a href="/docs/std/2.2.4/m-41b140463ade.html">std/strscans</a></li><li><a href="/docs/std/2.2.4/m-c48a9f785e5a.html">std/strtabs</a></li><li><a href="/docs/std/2.2.4/m-ad8c647a76e9.html">std/strutils</a></li><li><a href="/docs/std/2.2.4/m-45269214f0d8.html">std/sugar</a></li><li><a href="/docs/std/2.2.4/m-43cad6c53dab.html">std/symlinks</a></li><li><a href="/docs/std/2.2.4/m-5654978e663c.html">std/syncio</a></li><li><a href="/docs/std/2.2.4/m-0cfe551c570c.html">std/sysatomics</a></li><li><a href="/docs/std/2.2.4/m-61a8e333d8ed.html">std/sysrand</a></li><li><a href="/docs/std/2.2.4/m-c7ae564e6108.html">std/system</a></li><li><a href="/docs/std/2.2.4/m-2590cea3d1e8.html">std/tableimpl</a></li><li><a href="/docs/std/2.2.4/m-1847303fe789.html">std/tables</a></li><li><a href="/docs/std/2.2.4/m-b297f8938d5c.html">std/tasks</a></li><li><a href="/docs/std/2.2.4/m-febbb1932f1c.html">std/tempfiles</a></li><li><a href="/docs/std/2.2.4/m-eb1ea9401277.html">std/terminal</a></li><li><a href="/docs/std/2.2.4/m-75117e2b47dc.html">std/termios</a></li><li><a href="/docs/std/2.2.4/m-d1ad82f00dce.html">std/threadpool</a></li><li><a href="/docs/std/2.2.4/m-4312c4d5284d.html">std/times</a></li><li><a href="/docs/std/2.2.4/m-43b28c80ca2d.html">std/tinyc</a></li><li><a href="/docs/std/2.2.4/m-7f92d57aad43.html">std/typedthreads</a></li><li><a href="/docs/std/2.2.4/m-abd3a10386cf.html">std/typeinfo</a></li><li><a href="/docs/std/2.2.4/m-dddc0583d16f.html">std/typetraits</a></li><li><a href="/docs/std/2.2.4/m-13155beae11f.html">std/unicode</a></li><li><a href="/docs/std/2.2.4/m-ca782abcff12.html">std/unidecode</a></li><li><a href="/docs/std/2.2.4/m-5743174b7c8b.html">std/unittest</a></li><li><a href="/docs/std/2.2.4/m-1745c2e05055.html">std/uri</a></li><li><a href="/docs/std/2.2.4/m-f875cb1ad0a4.html">std/varints</a></li><li><a href="/docs/std/2.2.4/m-0c722f9010f9.html">std/vmutils</a></li><li><a href="/docs/std/2.2.4/m-c95c18cbc335.html">std/volatile</a></li><li><a href="/docs/std/2.2.4/m-2b2250c9e2b3.html">std/widestrs</a></li><li><a href="/docs/std/2.2.4/m-eac9a0950e09.html">std/with</a></li><li><a href="/docs/std/2.2.4/m-803b746c9e64.html">std/wordwrap</a></li><li><a href="/docs/std/2.2.4/m-37ff387a2324.html">std/wrapnils</a></li><li><a href="/docs/std/2.2.4/m-d25147dc1134.html">std/xmlparser</a></li><li><a href="/docs/std/2.2.4/m-0958e0402f55.html">std/xmltree</a></li></ul></details>
+    </aside>
+    <article><h1>std/sets</h1><p>Source index · <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim">View source ↗</a></p>
+    
+    <details class="docs-example"><summary>Example</summary>
+      <pre><code id="docs-code"><span class="hljs-keyword">import</span> std/sets
+
+<span class="hljs-keyword">var</span> a: <span class="hljs-type">HashSet</span>[<span class="hljs-type">int</span>]
+init(a)</code></pre>
+      <a hidden id="docs-play" data-package="std" data-commit="f7145dd26efeeeb6eeae6fff649db244d81b212d" data-compiler="2.2.16">Open in NimPlay · Nim 2.2.16 (nearest available version) ↗</a></details>
+    <section id="kind-type"><h2>Types <small>3</small></h2>
+      <div class="docs-entry" id="s-39aad2aef118">
+        <div><a href="#s-39aad2aef118">HashSet</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L66">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HashSet</span>[A] <span class="hljs-meta">{.myShallow.}</span> = <span class="hljs-keyword">object</span></code></pre>
+        <div class="docs-description">\
+A generic hash set.
+
+Use <code>init <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#init,HashSet[A]&gt;</span></code>_ or <code>initHashSet <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#initHashSet&gt;</span></code>_
+before calling other procs on it.</div>
+      </div><div class="docs-entry" id="s-073a64c2ee0a">
+        <div><a href="#s-073a64c2ee0a">OrderedSet</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L78">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">OrderedSet</span>[A] <span class="hljs-meta">{.myShallow.}</span> = <span class="hljs-keyword">object</span></code></pre>
+        <div class="docs-description">\
+A generic hash set that remembers insertion order.
+
+Use <code>init <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#init,OrderedSet[A]&gt;</span></code>_ or `initOrderedSet proc
+&lt;#initOrderedSet&gt;`_ before calling other procs on it.</div>
+      </div><div class="docs-entry" id="s-17ef23b59a84">
+        <div><a href="#s-17ef23b59a84">SomeSet</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L85">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">SomeSet</span>[A] = <span class="hljs-type">HashSet</span>[A] | <span class="hljs-type">OrderedSet</span>[A]</code></pre>
+        <div class="docs-description">Type union representing <code><span class="hljs-type">HashSet</span></code> or <code><span class="hljs-type">OrderedSet</span></code>.</div>
+      </div></section><section id="kind-const"><h2>Constants <small>1</small></h2>
+      <div class="docs-entry" id="s-6e23b1e853f0">
+        <div><a href="#s-6e23b1e853f0">defaultInitialSize</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L89">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> defaultInitialSize = <span class="hljs-number">64</span></code></pre>
+        
+      </div></section><section id="kind-proc"><h2>Procedures <small>48</small></h2>
+      <div class="docs-entry" id="s-fbeb3319dcc7">
+        <div><a href="#s-fbeb3319dcc7">init</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L98">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> init[A](s: <span class="hljs-keyword">var</span> <span class="hljs-type">HashSet</span>[A], initialSize = defaultInitialSize)</code></pre>
+        <div class="docs-description">Initializes a hash set.
+
+Starting from Nim v0.20, sets are initialized by default and it is
+not necessary to call this function explicitly.
+
+You can call this proc on a previously initialized hash set, which will
+discard all its values. This might be more convenient than iterating over
+existing values and calling <code>excl() &lt;<span class="hljs-comment">#excl,HashSet[A],A&gt;</span></code>_ on them.
+
+See also:
+* <code>initHashSet <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#initHashSet&gt;</span></code>_
+* <code>toHashSet <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#toHashSet,openArray[A]&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-38cf853e811b">
+        <div><a href="#s-38cf853e811b">initHashSet</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L117">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> initHashSet[A](initialSize = defaultInitialSize): <span class="hljs-type">HashSet</span>[A]</code></pre>
+        <div class="docs-description">Wrapper around <code>init <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#init,HashSet[A]&gt;</span></code>_ for initialization of
+hash sets.
+
+Returns an empty hash set you can assign directly in <code><span class="hljs-keyword">var</span></code> blocks in a
+single line.
+
+Starting from Nim v0.20, sets are initialized by default and it is
+not necessary to call this function explicitly.
+
+See also:
+* <code>toHashSet <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#toHashSet,openArray[A]&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-ddebd212568e">
+        <div><a href="#s-ddebd212568e">[]</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L136">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `[]`[A](s: <span class="hljs-keyword">var</span> <span class="hljs-type">HashSet</span>[A], key: A): <span class="hljs-keyword">var</span> A</code></pre>
+        <div class="docs-description">Returns the element that is actually stored in <code>s</code> which has the same
+value as <code>key</code> or raises the <code><span class="hljs-type">KeyError</span></code> exception.
+
+This is useful when one overloaded <code>hash</code> and <code>==</code> but still needs
+reference semantics for sharing.</div>
+      </div><div class="docs-entry" id="s-84e34c96b17a">
+        <div><a href="#s-84e34c96b17a">contains</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L151">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> contains[A](s: <span class="hljs-type">HashSet</span>[A], key: A): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Returns true if <code>key</code> is in <code>s</code>.
+
+This allows the usage of <code><span class="hljs-keyword">in</span></code> operator.
+
+See also:
+* <code>incl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#incl,HashSet[A],A&gt;</span></code>_
+* <code>containsOrIncl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#containsOrIncl,HashSet[A],A&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-9e09f13d3cc9">
+        <div><a href="#s-9e09f13d3cc9">len</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L172">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> len[A](s: <span class="hljs-type">HashSet</span>[A]): <span class="hljs-type">int</span></code></pre>
+        <div class="docs-description">Returns the number of elements in <code>s</code>.
+
+Due to an implementation detail you can call this proc on variables which
+have not been initialized yet. The proc will return zero as the length
+then.</div>
+      </div><div class="docs-entry" id="s-2ae7e8a89f39">
+        <div><a href="#s-2ae7e8a89f39">card</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L186">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> card[A](s: <span class="hljs-type">HashSet</span>[A]): <span class="hljs-type">int</span></code></pre>
+        <div class="docs-description">Alias for <code>len() &lt;<span class="hljs-comment">#len,HashSet[A]&gt;</span></code>_.
+
+Card stands for the `cardinality
+&lt;https://en.wikipedia.org/wiki/Cardinality&gt;`_ of a set.</div>
+      </div><div class="docs-entry" id="s-d5bd2e0a816a">
+        <div><a href="#s-d5bd2e0a816a">incl</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L193">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> incl[A](s: <span class="hljs-keyword">var</span> <span class="hljs-type">HashSet</span>[A], key: A)</code></pre>
+        <div class="docs-description">Includes an element <code>key</code> in <code>s</code>.
+
+This doesn&#39;t do anything if <code>key</code> is already in <code>s</code>.
+
+See also:
+* <code>excl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#excl,HashSet[A],A&gt;</span></code>_ for excluding an element
+* <code>incl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#incl,HashSet[A],HashSet[A]&gt;</span></code>_ for including other set
+* <code>containsOrIncl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#containsOrIncl,HashSet[A],A&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-5599c33acf89">
+        <div><a href="#s-5599c33acf89">incl</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L210">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> incl[A](s: <span class="hljs-keyword">var</span> <span class="hljs-type">HashSet</span>[A], other: <span class="hljs-type">HashSet</span>[A])</code></pre>
+        <div class="docs-description">Includes all elements from <code>other</code> set into <code>s</code> (must be declared as <code><span class="hljs-keyword">var</span></code>).
+
+This is the in-place version of <code>s + other &lt;<span class="hljs-comment">#+,HashSet[A],HashSet[A]&gt;</span></code>_.
+
+See also:
+* <code>excl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#excl,HashSet[A],HashSet[A]&gt;</span></code>_ for excluding other set
+* <code>incl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#incl,HashSet[A],A&gt;</span></code>_ for including an element
+* <code>containsOrIncl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#containsOrIncl,HashSet[A],A&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-f1f9c35c28aa">
+        <div><a href="#s-f1f9c35c28aa">toHashSet</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L228">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> toHashSet[A](keys: openArray[A]): <span class="hljs-type">HashSet</span>[A]</code></pre>
+        <div class="docs-description">Creates a new hash set that contains the members of the given
+collection (seq, array, or string) <code>keys</code>.
+
+Duplicates are removed.
+
+See also:
+* <code>initHashSet <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#initHashSet&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-283397438cb1">
+        <div><a href="#s-283397438cb1">containsOrIncl</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L274">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> containsOrIncl[A](s: <span class="hljs-keyword">var</span> <span class="hljs-type">HashSet</span>[A], key: A): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Includes <code>key</code> in the set <code>s</code> and tells if <code>key</code> was already in <code>s</code>.
+
+The difference with regards to the <code>incl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#incl,HashSet[A],A&gt;</span></code>_ is
+that this proc returns <code><span class="hljs-literal">true</span></code> if <code>s</code> already contained <code>key</code>. The
+proc will return <code><span class="hljs-literal">false</span></code> if <code>key</code> was added as a new value to <code>s</code> during
+this call.
+
+See also:
+* <code>incl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#incl,HashSet[A],A&gt;</span></code>_ for including an element
+* <code>incl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#incl,HashSet[A],HashSet[A]&gt;</span></code>_ for including other set
+* <code>missingOrExcl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#missingOrExcl,HashSet[A],A&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-7c7dc625cf94">
+        <div><a href="#s-7c7dc625cf94">excl</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L294">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> excl[A](s: <span class="hljs-keyword">var</span> <span class="hljs-type">HashSet</span>[A], key: A)</code></pre>
+        <div class="docs-description">Excludes <code>key</code> from the set <code>s</code>.
+
+This doesn&#39;t do anything if <code>key</code> is not found in <code>s</code>.
+
+See also:
+* <code>incl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#incl,HashSet[A],A&gt;</span></code>_ for including an element
+* <code>excl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#excl,HashSet[A],HashSet[A]&gt;</span></code>_ for excluding other set
+* <code>missingOrExcl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#missingOrExcl,HashSet[A],A&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-10b96966a2e9">
+        <div><a href="#s-10b96966a2e9">excl</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L311">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> excl[A](s: <span class="hljs-keyword">var</span> <span class="hljs-type">HashSet</span>[A], other: <span class="hljs-type">HashSet</span>[A])</code></pre>
+        <div class="docs-description">Excludes all elements of <code>other</code> set from <code>s</code>.
+
+This is the in-place version of <code>s - other &lt;<span class="hljs-comment">#-,HashSet[A],HashSet[A]&gt;</span></code>_.
+
+See also:
+* <code>incl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#incl,HashSet[A],HashSet[A]&gt;</span></code>_ for including other set
+* <code>excl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#excl,HashSet[A],A&gt;</span></code>_ for excluding an element
+* <code>missingOrExcl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#missingOrExcl,HashSet[A],A&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-c9a4b977b1c1">
+        <div><a href="#s-c9a4b977b1c1">missingOrExcl</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L330">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> missingOrExcl[A](s: <span class="hljs-keyword">var</span> <span class="hljs-type">HashSet</span>[A], key: A): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Excludes <code>key</code> in the set <code>s</code> and tells if <code>key</code> was already missing from <code>s</code>.
+
+The difference with regards to the <code>excl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#excl,HashSet[A],A&gt;</span></code>_ is
+that this proc returns <code><span class="hljs-literal">true</span></code> if <code>key</code> was missing from <code>s</code>.
+The proc will return <code><span class="hljs-literal">false</span></code> if <code>key</code> was in <code>s</code> and it was removed
+during this call.
+
+See also:
+* <code>excl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#excl,HashSet[A],A&gt;</span></code>_ for excluding an element
+* <code>excl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#excl,HashSet[A],HashSet[A]&gt;</span></code>_ for excluding other set
+* <code>containsOrIncl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#containsOrIncl,HashSet[A],A&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-ec25a6fe9411">
+        <div><a href="#s-ec25a6fe9411">pop</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L350">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> pop[A](s: <span class="hljs-keyword">var</span> <span class="hljs-type">HashSet</span>[A]): A</code></pre>
+        <div class="docs-description">Removes and returns an arbitrary element from the set <code>s</code>.
+
+Raises <code><span class="hljs-type">KeyError</span></code> if the set <code>s</code> is empty.
+
+See also:
+* <code>clear <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#clear,HashSet[A]&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-4cfec039f42a">
+        <div><a href="#s-4cfec039f42a">clear</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L369">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> clear[A](s: <span class="hljs-keyword">var</span> <span class="hljs-type">HashSet</span>[A])</code></pre>
+        <div class="docs-description">Clears the HashSet back to an empty state, without shrinking
+any of the existing storage.
+
+<code>O(n)</code> operation, where <code>n</code> is the size of the hash bucket.
+
+See also:
+* <code>pop <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#pop,HashSet[A]&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-6456927f36a1">
+        <div><a href="#s-6456927f36a1">union</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L390">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> union[A](s1, s2: <span class="hljs-type">HashSet</span>[A]): <span class="hljs-type">HashSet</span>[A]</code></pre>
+        <div class="docs-description">Returns the union of the sets <code>s1</code> and <code>s2</code>.
+
+The same as <code>s1 + s2 &lt;<span class="hljs-comment">#+,HashSet[A],HashSet[A]&gt;</span></code>_.
+
+The union of two sets is represented mathematically as *A ∪ B* and is the
+set of all objects that are members of <code>s1</code>, <code>s2</code> or both.
+
+See also:
+* <code>intersection <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#intersection,HashSet[A],HashSet[A]&gt;</span></code>_
+* <code>difference <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#difference,HashSet[A],HashSet[A]&gt;</span></code>_
+* <code>symmetricDifference <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#symmetricDifference,HashSet[A],HashSet[A]&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-44993a1f3d5b">
+        <div><a href="#s-44993a1f3d5b">intersection</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L412">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> intersection[A](s1, s2: <span class="hljs-type">HashSet</span>[A]): <span class="hljs-type">HashSet</span>[A]</code></pre>
+        <div class="docs-description">Returns the intersection of the sets <code>s1</code> and <code>s2</code>.
+
+The same as <code>s1 * s2 &lt;<span class="hljs-comment">#*,HashSet[A],HashSet[A]&gt;</span></code>_.
+
+The intersection of two sets is represented mathematically as *A ∩ B* and
+is the set of all objects that are members of <code>s1</code> and <code>s2</code> at the same
+time.
+
+See also:
+* <code>union <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#union,HashSet[A],HashSet[A]&gt;</span></code>_
+* <code>difference <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#difference,HashSet[A],HashSet[A]&gt;</span></code>_
+* <code>symmetricDifference <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#symmetricDifference,HashSet[A],HashSet[A]&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-1065146a1457">
+        <div><a href="#s-1065146a1457">difference</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L443">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> difference[A](s1, s2: <span class="hljs-type">HashSet</span>[A]): <span class="hljs-type">HashSet</span>[A]</code></pre>
+        <div class="docs-description">Returns the difference of the sets <code>s1</code> and <code>s2</code>.
+
+The same as <code>s1 - s2 &lt;<span class="hljs-comment">#-,HashSet[A],HashSet[A]&gt;</span></code>_.
+
+The difference of two sets is represented mathematically as *A ∖ B* and is
+the set of all objects that are members of <code>s1</code> and not members of <code>s2</code>.
+
+See also:
+* <code>union <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#union,HashSet[A],HashSet[A]&gt;</span></code>_
+* <code>intersection <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#intersection,HashSet[A],HashSet[A]&gt;</span></code>_
+* <code>symmetricDifference <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#symmetricDifference,HashSet[A],HashSet[A]&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-1045275755d0">
+        <div><a href="#s-1045275755d0">symmetricDifference</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L467">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> symmetricDifference[A](s1, s2: <span class="hljs-type">HashSet</span>[A]): <span class="hljs-type">HashSet</span>[A]</code></pre>
+        <div class="docs-description">Returns the symmetric difference of the sets <code>s1</code> and <code>s2</code>.
+
+The same as <code>s1 -+- s2 &lt;<span class="hljs-comment">#-+-,HashSet[A],HashSet[A]&gt;</span></code>_.
+
+The symmetric difference of two sets is represented mathematically as *A △
+B* or *A ⊖ B* and is the set of all objects that are members of <code>s1</code> or
+<code>s2</code> but not both at the same time.
+
+See also:
+* <code>union <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#union,HashSet[A],HashSet[A]&gt;</span></code>_
+* <code>intersection <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#intersection,HashSet[A],HashSet[A]&gt;</span></code>_
+* <code>difference <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#difference,HashSet[A],HashSet[A]&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-c04a4415120e">
+        <div><a href="#s-c04a4415120e">+</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L491">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `+`[A](s1, s2: <span class="hljs-type">HashSet</span>[A]): <span class="hljs-type">HashSet</span>[A] <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Alias for <code>union(s1, s2) &lt;<span class="hljs-comment">#union,HashSet[A],HashSet[A]&gt;</span></code>_.</div>
+      </div><div class="docs-entry" id="s-819e9c5dca3c">
+        <div><a href="#s-819e9c5dca3c">*</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L495">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `*`[A](s1, s2: <span class="hljs-type">HashSet</span>[A]): <span class="hljs-type">HashSet</span>[A] <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Alias for <code>intersection(s1, s2) &lt;<span class="hljs-comment">#intersection,HashSet[A],HashSet[A]&gt;</span></code>_.</div>
+      </div><div class="docs-entry" id="s-ef310ae16fb0">
+        <div><a href="#s-ef310ae16fb0">-</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L499">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `-`[A](s1, s2: <span class="hljs-type">HashSet</span>[A]): <span class="hljs-type">HashSet</span>[A] <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Alias for <code>difference(s1, s2) &lt;<span class="hljs-comment">#difference,HashSet[A],HashSet[A]&gt;</span></code>_.</div>
+      </div><div class="docs-entry" id="s-e399763c1937">
+        <div><a href="#s-e399763c1937">-+-</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L503">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `-+-`[A](s1, s2: <span class="hljs-type">HashSet</span>[A]): <span class="hljs-type">HashSet</span>[A] <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Alias for `symmetricDifference(s1, s2)
+&lt;#symmetricDifference,HashSet[A],HashSet[A]&gt;`_.</div>
+      </div><div class="docs-entry" id="s-27da9afe6a6a">
+        <div><a href="#s-27da9afe6a6a">disjoint</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L508">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> disjoint[A](s1, s2: <span class="hljs-type">HashSet</span>[A]): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Returns <code><span class="hljs-literal">true</span></code> if the sets <code>s1</code> and <code>s2</code> have no items in common.</div>
+      </div><div class="docs-entry" id="s-63abf07060dd">
+        <div><a href="#s-63abf07060dd">&lt;</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L521">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `&lt;`[A](s, t: <span class="hljs-type">HashSet</span>[A]): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Returns true if <code>s</code> is a strict or proper subset of <code>t</code>.
+
+A strict or proper subset <code>s</code> has all of its members in <code>t</code> but <code>t</code> has
+more elements than <code>s</code>.</div>
+      </div><div class="docs-entry" id="s-2777a52cf8f7">
+        <div><a href="#s-2777a52cf8f7">&lt;=</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L536">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `&lt;=`[A](s, t: <span class="hljs-type">HashSet</span>[A]): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Returns true if <code>s</code> is a subset of <code>t</code>.
+
+A subset <code>s</code> has all of its members in <code>t</code> and <code>t</code> doesn&#39;t necessarily
+have more members than <code>s</code>. That is, <code>s</code> can be equal to <code>t</code>.</div>
+      </div><div class="docs-entry" id="s-bce61b9762cb">
+        <div><a href="#s-bce61b9762cb">==</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L557">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `==`[A](s, t: <span class="hljs-type">HashSet</span>[A]): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Returns true if both <code>s</code> and <code>t</code> have the same members and set size.</div>
+      </div><div class="docs-entry" id="s-b26a8578aa97">
+        <div><a href="#s-b26a8578aa97">map</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L567">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> map[A, B](data: <span class="hljs-type">HashSet</span>[A], op: <span class="hljs-keyword">proc</span> (x: A): B <span class="hljs-meta">{.closure.}</span>): <span class="hljs-type">HashSet</span>[B] <span class="hljs-meta">{.effectsOf: op.}</span></code></pre>
+        <div class="docs-description">Returns a new set after applying <code>op</code> proc on each of the elements of
+<code>data</code> set.
+
+You can use this proc to transform the elements from a set.</div>
+      </div><div class="docs-entry" id="s-01064d67bd67">
+        <div><a href="#s-01064d67bd67">hash</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L581">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> hash[A](s: <span class="hljs-type">HashSet</span>[A]): <span class="hljs-type">Hash</span></code></pre>
+        <div class="docs-description">Hashing of HashSet.</div>
+      </div><div class="docs-entry" id="s-25e5ecf6d548">
+        <div><a href="#s-25e5ecf6d548">$</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L587">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `$`[A](s: <span class="hljs-type">HashSet</span>[A]): <span class="hljs-type">string</span></code></pre>
+        <div class="docs-description">Converts the set <code>s</code> to a string, mostly for logging and printing purposes.
+
+Don&#39;t use this proc for serialization, the representation may change at
+any moment and values are not escaped.
+
+**Examples:**
+<pre><code>  echo toHashSet([<span class="hljs-number">2</span>, <span class="hljs-number">4</span>, <span class="hljs-number">5</span>])
+  <span class="hljs-comment"># --&gt; {2, 4, 5}</span>
+  echo toHashSet([<span class="hljs-string">&quot;no&quot;</span>, <span class="hljs-string">&quot;esc&#x27;aping&quot;</span>, <span class="hljs-string">&quot;is \&quot; provided&quot;</span>])
+  <span class="hljs-comment"># --&gt; {no, esc&#x27;aping, is &quot; provided}</span></code></pre></div>
+      </div><div class="docs-entry" id="s-389ff66e579a">
+        <div><a href="#s-389ff66e579a">initSet</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L603">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> initSet[A](initialSize = defaultInitialSize): <span class="hljs-type">HashSet</span>[A] <span class="hljs-meta">{.deprecated:</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-d97b255bbc5f">
+        <div><a href="#s-d97b255bbc5f">toSet</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L606">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> toSet[A](keys: openArray[A]): <span class="hljs-type">HashSet</span>[A] <span class="hljs-meta">{.deprecated:</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-da0ddeab6923">
+        <div><a href="#s-da0ddeab6923">isValid</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L609">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> isValid[A](s: <span class="hljs-type">HashSet</span>[A]): <span class="hljs-type">bool</span> <span class="hljs-meta">{.deprecated:</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-bd621b144841">
+        <div><a href="#s-bd621b144841">init</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L638">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> init[A](s: <span class="hljs-keyword">var</span> <span class="hljs-type">OrderedSet</span>[A], initialSize = defaultInitialSize)</code></pre>
+        <div class="docs-description">Initializes an ordered hash set.
+
+Starting from Nim v0.20, sets are initialized by default and it is
+not necessary to call this function explicitly.
+
+You can call this proc on a previously initialized hash set, which will
+discard all its values. This might be more convenient than iterating over
+existing values and calling <code>excl() &lt;<span class="hljs-comment">#excl,HashSet[A],A&gt;</span></code>_ on them.
+
+See also:
+* <code>initOrderedSet <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#initOrderedSet&gt;</span></code>_
+* <code>toOrderedSet <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#toOrderedSet,openArray[A]&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-7bca926cc618">
+        <div><a href="#s-7bca926cc618">initOrderedSet</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L657">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> initOrderedSet[A](initialSize = defaultInitialSize): <span class="hljs-type">OrderedSet</span>[A]</code></pre>
+        <div class="docs-description">Wrapper around <code>init <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#init,OrderedSet[A]&gt;</span></code>_ for initialization of
+ordered hash sets.
+
+Returns an empty ordered hash set you can assign directly in <code><span class="hljs-keyword">var</span></code> blocks
+in a single line.
+
+Starting from Nim v0.20, sets are initialized by default and it is
+not necessary to call this function explicitly.
+
+See also:
+* <code>toOrderedSet <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#toOrderedSet,openArray[A]&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-70a0269dec21">
+        <div><a href="#s-70a0269dec21">toOrderedSet</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L676">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> toOrderedSet[A](keys: openArray[A]): <span class="hljs-type">OrderedSet</span>[A]</code></pre>
+        <div class="docs-description">Creates a new hash set that contains the members of the given
+collection (seq, array, or string) <code>keys</code>.
+
+Duplicates are removed.
+
+See also:
+* <code>initOrderedSet <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#initOrderedSet&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-79983fec28e9">
+        <div><a href="#s-79983fec28e9">contains</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L696">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> contains[A](s: <span class="hljs-type">OrderedSet</span>[A], key: A): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Returns true if <code>key</code> is in <code>s</code>.
+
+This allows the usage of <code><span class="hljs-keyword">in</span></code> operator.
+
+See also:
+* <code>incl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#incl,OrderedSet[A],A&gt;</span></code>_
+* <code>containsOrIncl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#containsOrIncl,OrderedSet[A],A&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-51b1bcc42e04">
+        <div><a href="#s-51b1bcc42e04">incl</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L717">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> incl[A](s: <span class="hljs-keyword">var</span> <span class="hljs-type">OrderedSet</span>[A], key: A)</code></pre>
+        <div class="docs-description">Includes an element <code>key</code> in <code>s</code>.
+
+This doesn&#39;t do anything if <code>key</code> is already in <code>s</code>.
+
+See also:
+* <code>excl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#excl,OrderedSet[A],A&gt;</span></code>_ for excluding an element
+* <code>incl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#incl,HashSet[A],OrderedSet[A]&gt;</span></code>_ for including other set
+* <code>containsOrIncl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#containsOrIncl,OrderedSet[A],A&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-7a860a5ac323">
+        <div><a href="#s-7a860a5ac323">incl</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L734">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> incl[A](s: <span class="hljs-keyword">var</span> <span class="hljs-type">HashSet</span>[A], other: <span class="hljs-type">OrderedSet</span>[A])</code></pre>
+        <div class="docs-description">Includes all elements from the OrderedSet <code>other</code> into
+HashSet <code>s</code> (must be declared as <code><span class="hljs-keyword">var</span></code>).
+
+See also:
+* <code>incl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#incl,OrderedSet[A],A&gt;</span></code>_ for including an element
+* <code>containsOrIncl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#containsOrIncl,OrderedSet[A],A&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-ce7faec9ef62">
+        <div><a href="#s-ce7faec9ef62">containsOrIncl</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L750">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> containsOrIncl[A](s: <span class="hljs-keyword">var</span> <span class="hljs-type">OrderedSet</span>[A], key: A): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Includes <code>key</code> in the set <code>s</code> and tells if <code>key</code> was already in <code>s</code>.
+
+The difference with regards to the <code>incl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#incl,OrderedSet[A],A&gt;</span></code>_ is
+that this proc returns <code><span class="hljs-literal">true</span></code> if <code>s</code> already contained <code>key</code>. The
+proc will return false if <code>key</code> was added as a new value to <code>s</code> during
+this call.
+
+See also:
+* <code>incl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#incl,OrderedSet[A],A&gt;</span></code>_ for including an element
+* <code>missingOrExcl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#missingOrExcl,OrderedSet[A],A&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-85b02f24af1d">
+        <div><a href="#s-85b02f24af1d">excl</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L769">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> excl[A](s: <span class="hljs-keyword">var</span> <span class="hljs-type">OrderedSet</span>[A], key: A)</code></pre>
+        <div class="docs-description">Excludes <code>key</code> from the set <code>s</code>. Efficiency: <code>O(n)</code>.
+
+This doesn&#39;t do anything if <code>key</code> is not found in <code>s</code>.
+
+See also:
+* <code>incl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#incl,OrderedSet[A],A&gt;</span></code>_ for including an element
+* <code>missingOrExcl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#missingOrExcl,OrderedSet[A],A&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-5a321a299e53">
+        <div><a href="#s-5a321a299e53">missingOrExcl</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L785">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> missingOrExcl[A](s: <span class="hljs-keyword">var</span> <span class="hljs-type">OrderedSet</span>[A], key: A): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Excludes <code>key</code> in the set <code>s</code> and tells if <code>key</code> was already missing from <code>s</code>.
+Efficiency: O(n).
+
+The difference with regards to the <code>excl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#excl,OrderedSet[A],A&gt;</span></code>_ is
+that this proc returns <code><span class="hljs-literal">true</span></code> if <code>key</code> was missing from <code>s</code>.
+The proc will return <code><span class="hljs-literal">false</span></code> if <code>key</code> was in <code>s</code> and it was removed
+during this call.
+
+See also:
+* <code>excl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#excl,OrderedSet[A],A&gt;</span></code>_
+* <code>containsOrIncl <span class="hljs-keyword">proc</span> &lt;<span class="hljs-comment">#containsOrIncl,OrderedSet[A],A&gt;</span></code>_</div>
+      </div><div class="docs-entry" id="s-654d68fb9267">
+        <div><a href="#s-654d68fb9267">clear</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L805">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> clear[A](s: <span class="hljs-keyword">var</span> <span class="hljs-type">OrderedSet</span>[A])</code></pre>
+        <div class="docs-description">Clears the OrderedSet back to an empty state, without shrinking
+any of the existing storage.
+
+<code>O(n)</code> operation where <code>n</code> is the size of the hash bucket.</div>
+      </div><div class="docs-entry" id="s-adf97941da9f">
+        <div><a href="#s-adf97941da9f">len</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L825">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> len[A](s: <span class="hljs-type">OrderedSet</span>[A]): <span class="hljs-type">int</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Returns the number of elements in <code>s</code>.
+
+Due to an implementation detail you can call this proc on variables which
+have not been initialized yet. The proc will return zero as the length
+then.</div>
+      </div><div class="docs-entry" id="s-8f17e8845b9b">
+        <div><a href="#s-8f17e8845b9b">card</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L839">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> card[A](s: <span class="hljs-type">OrderedSet</span>[A]): <span class="hljs-type">int</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Alias for <code>len() &lt;<span class="hljs-comment">#len,OrderedSet[A]&gt;</span></code>_.
+
+Card stands for the `cardinality
+&lt;https://en.wikipedia.org/wiki/Cardinality&gt;`_ of a set.</div>
+      </div><div class="docs-entry" id="s-bd38b13718eb">
+        <div><a href="#s-bd38b13718eb">==</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L846">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `==`[A](s, t: <span class="hljs-type">OrderedSet</span>[A]): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Equality for ordered sets.</div>
+      </div><div class="docs-entry" id="s-22ad9a7f2251">
+        <div><a href="#s-22ad9a7f2251">hash</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L870">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> hash[A](s: <span class="hljs-type">OrderedSet</span>[A]): <span class="hljs-type">Hash</span></code></pre>
+        <div class="docs-description">Hashing of OrderedSet.</div>
+      </div><div class="docs-entry" id="s-f1a3ef3c8dff">
+        <div><a href="#s-f1a3ef3c8dff">$</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L876">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `$`[A](s: <span class="hljs-type">OrderedSet</span>[A]): <span class="hljs-type">string</span></code></pre>
+        <div class="docs-description">Converts the ordered hash set <code>s</code> to a string, mostly for logging and
+printing purposes.
+
+Don&#39;t use this proc for serialization, the representation may change at
+any moment and values are not escaped.
+
+**Examples:**
+<pre><code>  echo toOrderedSet([<span class="hljs-number">2</span>, <span class="hljs-number">4</span>, <span class="hljs-number">5</span>])
+  <span class="hljs-comment"># --&gt; {2, 4, 5}</span>
+  echo toOrderedSet([<span class="hljs-string">&quot;no&quot;</span>, <span class="hljs-string">&quot;esc&#x27;aping&quot;</span>, <span class="hljs-string">&quot;is \&quot; provided&quot;</span>])
+  <span class="hljs-comment"># --&gt; {no, esc&#x27;aping, is &quot; provided}</span></code></pre></div>
+      </div></section><section id="kind-iterator"><h2>Iterators <small>3</small></h2>
+      <div class="docs-entry" id="s-0cca6b83cd00">
+        <div><a href="#s-0cca6b83cd00">items</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L248">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> items[A](s: <span class="hljs-type">HashSet</span>[A]): A</code></pre>
+        <div class="docs-description">Iterates over elements of the set <code>s</code>.
+
+If you need a sequence with the elements you can use `sequtils.toSeq
+template &lt;sequtils.html#toSeq.t,untyped&gt;`_.
+
+<pre><code>  <span class="hljs-keyword">type</span>
+    pair = <span class="hljs-keyword">tuple</span>[a, b: <span class="hljs-type">int</span>]
+  <span class="hljs-keyword">var</span>
+    a, b = initHashSet[pair]()
+  a.incl((<span class="hljs-number">2</span>, <span class="hljs-number">3</span>))
+  a.incl((<span class="hljs-number">3</span>, <span class="hljs-number">2</span>))
+  a.incl((<span class="hljs-number">2</span>, <span class="hljs-number">3</span>))
+  <span class="hljs-keyword">for</span> x, y <span class="hljs-keyword">in</span> a.items:
+    b.incl((x - <span class="hljs-number">2</span>, y + <span class="hljs-number">1</span>))
+  assert a.len == <span class="hljs-number">2</span>
+  echo b
+  <span class="hljs-comment"># --&gt; {(a: 1, b: 3), (a: 0, b: 4)}</span></code></pre></div>
+      </div><div class="docs-entry" id="s-e278f4e19d88">
+        <div><a href="#s-e278f4e19d88">items</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L894">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> items[A](s: <span class="hljs-type">OrderedSet</span>[A]): A</code></pre>
+        <div class="docs-description">Iterates over keys in the ordered set <code>s</code> in insertion order.
+
+If you need a sequence with the elements you can use `sequtils.toSeq
+template &lt;sequtils.html#toSeq.t,untyped&gt;`_.
+
+<pre><code>  <span class="hljs-keyword">var</span> a = initOrderedSet[<span class="hljs-type">int</span>]()
+  <span class="hljs-keyword">for</span> value <span class="hljs-keyword">in</span> [<span class="hljs-number">9</span>, <span class="hljs-number">2</span>, <span class="hljs-number">1</span>, <span class="hljs-number">5</span>, <span class="hljs-number">1</span>, <span class="hljs-number">8</span>, <span class="hljs-number">4</span>, <span class="hljs-number">2</span>]:
+    a.incl(value)
+  <span class="hljs-keyword">for</span> value <span class="hljs-keyword">in</span> a.items:
+    echo <span class="hljs-string">&quot;Got &quot;</span>, value
+  <span class="hljs-comment"># --&gt; Got 9</span>
+  <span class="hljs-comment"># --&gt; Got 2</span>
+  <span class="hljs-comment"># --&gt; Got 1</span>
+  <span class="hljs-comment"># --&gt; Got 5</span>
+  <span class="hljs-comment"># --&gt; Got 8</span>
+  <span class="hljs-comment"># --&gt; Got 4</span></code></pre></div>
+      </div><div class="docs-entry" id="s-2f8eb4aa7b10">
+        <div><a href="#s-2f8eb4aa7b10">pairs</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/collections/sets.nim#L918">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">iterator</span> pairs[A](s: <span class="hljs-type">OrderedSet</span>[A]): <span class="hljs-keyword">tuple</span>[a: <span class="hljs-type">int</span>, b: A]</code></pre>
+        <div class="docs-description">Iterates through (position, value) tuples of OrderedSet <code>s</code>.</div>
+      </div></section>
+    </article></div></div>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

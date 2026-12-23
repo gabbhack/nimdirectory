@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>std/httpclient · Standard library 2.2.4 · Nim Directory</title>
+  <meta name="description" content="std/httpclient in Standard library 2.2.4. 47 API symbols, signatures and source links.">
+  <link rel="canonical" href="https://nimble.eu.org/docs/std/2.2.4/m-89519b45aad1.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="std/httpclient · Standard library 2.2.4 · Nim Directory">
+  <meta property="og:description" content="std/httpclient in Standard library 2.2.4. 47 API symbols, signatures and source links.">
+  <meta property="og:url" content="https://nimble.eu.org/docs/std/2.2.4/m-89519b45aad1.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="std/httpclient · Standard library 2.2.4 · Nim Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="std/httpclient · Standard library 2.2.4 · Nim Directory">
+  <meta name="twitter:description" content="std/httpclient in Standard library 2.2.4. 47 API symbols, signatures and source links.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta name="twitter:image:alt" content="std/httpclient · Standard library 2.2.4 · Nim Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
+    <div class="docs">
+    <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/std/2.2.4/">Standard library 2.2.4</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><a href="/docs/std/2.4.4/m-89519b45aad1.html">2.4.4</a><strong aria-current="page">2.2.4</strong></nav>
+      <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>11</small></li><li><a href="#kind-proc">Procedures</a><small>35</small></li><li><a href="#kind-const">Constants</a><small>1</small></li></ul></nav>
+      <details><summary>All modules · 181</summary><ul class="docs-list"><li><a href="/docs/std/2.2.4/m-cbc4d5016c6d.html">std/algorithm</a></li><li><a href="/docs/std/2.2.4/m-bd22201222b4.html">std/appdirs</a></li><li><a href="/docs/std/2.2.4/m-37d9f588f5f5.html">std/assertions</a></li><li><a href="/docs/std/2.2.4/m-8718bd20d8f6.html">std/asyncdispatch</a></li><li><a href="/docs/std/2.2.4/m-4660da1d55ff.html">std/asyncfile</a></li><li><a href="/docs/std/2.2.4/m-ba16b549390c.html">std/asyncfutures</a></li><li><a href="/docs/std/2.2.4/m-fc0fd624b33f.html">std/asynchttpserver</a></li><li><a href="/docs/std/2.2.4/m-5a4968d51cf0.html">std/asyncjs</a></li><li><a href="/docs/std/2.2.4/m-3d9f322d9a99.html">std/asyncmacro</a></li><li><a href="/docs/std/2.2.4/m-9f70fdd37f83.html">std/asyncnet</a></li><li><a href="/docs/std/2.2.4/m-ff61b8f2c9f9.html">std/asyncstreams</a></li><li><a href="/docs/std/2.2.4/m-d09847397079.html">std/atomics</a></li><li><a href="/docs/std/2.2.4/m-cc4f63a53ac1.html">std/base64</a></li><li><a href="/docs/std/2.2.4/m-90f02eea936d.html">std/bitops</a></li><li><a href="/docs/std/2.2.4/m-db4b2d71ffc9.html">std/browsers</a></li><li><a href="/docs/std/2.2.4/m-9dd025d7c659.html">std/cgi</a></li><li><a href="/docs/std/2.2.4/m-57e426e6eb31.html">std/chains</a></li><li><a href="/docs/std/2.2.4/m-e159a2050def.html">std/cmdline</a></li><li><a href="/docs/std/2.2.4/m-123aafda1f86.html">std/colors</a></li><li><a href="/docs/std/2.2.4/m-89173eb9858a.html">std/compilesettings</a></li><li><a href="/docs/std/2.2.4/m-4beb02970977.html">std/complex</a></li><li><a href="/docs/std/2.2.4/m-82ec20ade0c2.html">std/cookies</a></li><li><a href="/docs/std/2.2.4/m-ffb4a3e3dd69.html">std/coro</a></li><li><a href="/docs/std/2.2.4/m-3951d345226b.html">std/cpuinfo</a></li><li><a href="/docs/std/2.2.4/m-3ecfcf5c502f.html">std/cpuload</a></li><li><a href="/docs/std/2.2.4/m-82fda78bcf02.html">std/critbits</a></li><li><a href="/docs/std/2.2.4/m-d202c3a2e829.html">std/cstrutils</a></li><li><a href="/docs/std/2.2.4/m-dde4814af41d.html">std/decls</a></li><li><a href="/docs/std/2.2.4/m-8791c4b564f2.html">std/deques</a></li><li><a href="/docs/std/2.2.4/m-12fec15d2d24.html">std/dirs</a></li><li><a href="/docs/std/2.2.4/m-88b6e3afdd40.html">std/distros</a></li><li><a href="/docs/std/2.2.4/m-1651b2b7686b.html">std/dom</a></li><li><a href="/docs/std/2.2.4/m-13af0944cb60.html">std/dynlib</a></li><li><a href="/docs/std/2.2.4/m-b92dc6445ef8.html">std/editdistance</a></li><li><a href="/docs/std/2.2.4/m-b4aaff688b69.html">std/effecttraits</a></li><li><a href="/docs/std/2.2.4/m-63070542ba5c.html">std/encodings</a></li><li><a href="/docs/std/2.2.4/m-5e279f5abc2d.html">std/enumerate</a></li><li><a href="/docs/std/2.2.4/m-8f55c21d8ba1.html">std/enumutils</a></li><li><a href="/docs/std/2.2.4/m-3cc9919e8d5e.html">std/envvars</a></li><li><a href="/docs/std/2.2.4/m-44d2d189e746.html">std/epoll</a></li><li><a href="/docs/std/2.2.4/m-bb4b2ecfd196.html">std/exitprocs</a></li><li><a href="/docs/std/2.2.4/m-46ce252bbee7.html">std/fenv</a></li><li><a href="/docs/std/2.2.4/m-d290cebdb048.html">std/files</a></li><li><a href="/docs/std/2.2.4/m-592d600b418e.html">std/formatfloat</a></li><li><a href="/docs/std/2.2.4/m-9174d028ef85.html">std/genasts</a></li><li><a href="/docs/std/2.2.4/m-8f98e7617bc9.html">std/hashes</a></li><li><a href="/docs/std/2.2.4/m-146f69845986.html">std/heapqueue</a></li><li><a href="/docs/std/2.2.4/m-06996fb43b87.html">std/htmlgen</a></li><li><a href="/docs/std/2.2.4/m-d2dc5dceec72.html">std/htmlparser</a></li><li><a href="/docs/std/2.2.4/m-89519b45aad1.html">std/httpclient</a></li><li><a href="/docs/std/2.2.4/m-e28ca7f118c4.html">std/httpcore</a></li><li><a href="/docs/std/2.2.4/m-47770fa762b2.html">std/importutils</a></li><li><a href="/docs/std/2.2.4/m-3c1155289a00.html">std/inotify</a></li><li><a href="/docs/std/2.2.4/m-47f6340ba460.html">std/intsets</a></li><li><a href="/docs/std/2.2.4/m-0cfaf0226bf9.html">std/ioselectors_epoll</a></li><li><a href="/docs/std/2.2.4/m-9f0fbedfc896.html">std/ioselectors_kqueue</a></li><li><a href="/docs/std/2.2.4/m-44edcf89c323.html">std/ioselectors_poll</a></li><li><a href="/docs/std/2.2.4/m-0e904f4db754.html">std/ioselectors_select</a></li><li><a href="/docs/std/2.2.4/m-948a6ea8a920.html">std/isolation</a></li><li><a href="/docs/std/2.2.4/m-88eb442efd66.html">std/jsbigints</a></li><li><a href="/docs/std/2.2.4/m-73dff50a2be5.html">std/jsconsole</a></li><li><a href="/docs/std/2.2.4/m-dd3c7b5ad07b.html">std/jscore</a></li><li><a href="/docs/std/2.2.4/m-cc2473f886c7.html">std/jsfetch</a></li><li><a href="/docs/std/2.2.4/m-67d0640796d6.html">std/jsffi</a></li><li><a href="/docs/std/2.2.4/m-63f7655905f1.html">std/jsformdata</a></li><li><a href="/docs/std/2.2.4/m-ec193fa9f137.html">std/jsheaders</a></li><li><a href="/docs/std/2.2.4/m-14742d433bdc.html">std/json</a></li><li><a href="/docs/std/2.2.4/m-df899b74400a.html">std/jsonutils</a></li><li><a href="/docs/std/2.2.4/m-a5795e4fdb7f.html">std/jsre</a></li><li><a href="/docs/std/2.2.4/m-2aeba47f7570.html">std/kqueue</a></li><li><a href="/docs/std/2.2.4/m-e648ca1399cb.html">std/lenientops</a></li><li><a href="/docs/std/2.2.4/m-6a7d8a23a318.html">std/lexbase</a></li><li><a href="/docs/std/2.2.4/m-a12f8b55ae58.html">std/linenoise</a></li><li><a href="/docs/std/2.2.4/m-d861ab2c9df0.html">std/linux</a></li><li><a href="/docs/std/2.2.4/m-fdf1533a1724.html">std/lists</a></li><li><a href="/docs/std/2.2.4/m-05bbde871328.html">std/locks</a></li><li><a href="/docs/std/2.2.4/m-0118439b9152.html">std/logging</a></li><li><a href="/docs/std/2.2.4/m-2e5db01f0154.html">std/logic</a></li><li><a href="/docs/std/2.2.4/m-6ec2b2ffd5df.html">std/macrocache</a></li><li><a href="/docs/std/2.2.4/m-152f3299e4c0.html">std/macros</a></li><li><a href="/docs/std/2.2.4/m-c95b88ad4f94.html">std/marshal</a></li><li><a href="/docs/std/2.2.4/m-79435f2e7167.html">std/math</a></li><li><a href="/docs/std/2.2.4/m-289c185fb3cd.html">std/md5</a></li><li><a href="/docs/std/2.2.4/m-5ced7555443a.html">std/memfiles</a></li><li><a href="/docs/std/2.2.4/m-82c841095d0b.html">std/mimetypes</a></li><li><a href="/docs/std/2.2.4/m-edb327837147.html">std/monotimes</a></li><li><a href="/docs/std/2.2.4/m-28a609b47cac.html">std/nativesockets</a></li><li><a href="/docs/std/2.2.4/m-123d798b3975.html">std/net</a></li><li><a href="/docs/std/2.2.4/m-d1b064da8b48.html">std/nimprof</a></li><li><a href="/docs/std/2.2.4/m-bc3243faae4e.html">std/nre</a></li><li><a href="/docs/std/2.2.4/m-f41b2489d99a.html">std/objectdollar</a></li><li><a href="/docs/std/2.2.4/m-67e56047a199.html">std/oids</a></li><li><a href="/docs/std/2.2.4/m-4bbe89009e84.html">std/openssl</a></li><li><a href="/docs/std/2.2.4/m-2e9c0c86dd4d.html">std/options</a></li><li><a href="/docs/std/2.2.4/m-8ed10106605d.html">std/os</a></li><li><a href="/docs/std/2.2.4/m-c793a226a46e.html">std/oserrors</a></li><li><a href="/docs/std/2.2.4/m-c96b1ed9edac.html">std/osproc</a></li><li><a href="/docs/std/2.2.4/m-dc4f32766b17.html">std/outparams</a></li><li><a href="/docs/std/2.2.4/m-212e1ade23e9.html">std/packedsets</a></li><li><a href="/docs/std/2.2.4/m-656db060851a.html">std/parsecfg</a></li><li><a href="/docs/std/2.2.4/m-8d3b32a49fd2.html">std/parsecsv</a></li><li><a href="/docs/std/2.2.4/m-60065435e4f9.html">std/parsejson</a></li><li><a href="/docs/std/2.2.4/m-eb6241dba4f4.html">std/parseopt</a></li><li><a href="/docs/std/2.2.4/m-01ac84e1a50d.html">std/parsesql</a></li><li><a href="/docs/std/2.2.4/m-21ec27c4d180.html">std/parseutils</a></li><li><a href="/docs/std/2.2.4/m-cf3c60bb8666.html">std/parsexml</a></li><li><a href="/docs/std/2.2.4/m-eb1701abdcf6.html">std/pathnorm</a></li><li><a href="/docs/std/2.2.4/m-42187d8e75a1.html">std/paths</a></li><li><a href="/docs/std/2.2.4/m-260c65ab8f71.html">std/pcre</a></li><li><a href="/docs/std/2.2.4/m-834470add8bf.html">std/pegs</a></li><li><a href="/docs/std/2.2.4/m-c41c09133bbe.html">std/posix</a></li><li><a href="/docs/std/2.2.4/m-da8504f590bf.html">std/posix_freertos_consts</a></li><li><a href="/docs/std/2.2.4/m-c40f30ff467d.html">std/posix_haiku</a></li><li><a href="/docs/std/2.2.4/m-5c4e97913baf.html">std/posix_linux_amd64</a></li><li><a href="/docs/std/2.2.4/m-c1cbe4128704.html">std/posix_linux_amd64_consts</a></li><li><a href="/docs/std/2.2.4/m-3628558fe0ff.html">std/posix_macos_amd64</a></li><li><a href="/docs/std/2.2.4/m-124f717cf27d.html">std/posix_nintendoswitch</a></li><li><a href="/docs/std/2.2.4/m-ace70d6e098f.html">std/posix_nintendoswitch_consts</a></li><li><a href="/docs/std/2.2.4/m-de31a05a741f.html">std/posix_openbsd_amd64</a></li><li><a href="/docs/std/2.2.4/m-8e62b60c287d.html">std/posix_other</a></li><li><a href="/docs/std/2.2.4/m-7a3beb701491.html">std/posix_other_consts</a></li><li><a href="/docs/std/2.2.4/m-8abcd15ceed2.html">std/posix_utils</a></li><li><a href="/docs/std/2.2.4/m-5f912f84d43f.html">std/random</a></li><li><a href="/docs/std/2.2.4/m-732bbd87f64e.html">std/rationals</a></li><li><a href="/docs/std/2.2.4/m-bb692b68faee.html">std/re</a></li><li><a href="/docs/std/2.2.4/m-bdc19bcf1518.html">std/reservedmem</a></li><li><a href="/docs/std/2.2.4/m-188e4f02c777.html">std/rlocks</a></li><li><a href="/docs/std/2.2.4/m-447e1df2f3b5.html">std/ropes</a></li><li><a href="/docs/std/2.2.4/m-f43c651d9e30.html">std/rtarrays</a></li><li><a href="/docs/std/2.2.4/m-1372142d85c3.html">std/selectors</a></li><li><a href="/docs/std/2.2.4/m-5bcacc6f2c56.html">std/sequtils</a></li><li><a href="/docs/std/2.2.4/m-02028d3ed3a6.html">std/sets</a></li><li><a href="/docs/std/2.2.4/m-d16024709782.html">std/setutils</a></li><li><a href="/docs/std/2.2.4/m-9da99a9a36e2.html">std/sha1</a></li><li><a href="/docs/std/2.2.4/m-b9dec97cfea2.html">std/sharedlist</a></li><li><a href="/docs/std/2.2.4/m-8e9f8e76a722.html">std/sharedtables</a></li><li><a href="/docs/std/2.2.4/m-598ed1fd7fcf.html">std/socketstreams</a></li><li><a href="/docs/std/2.2.4/m-2e08cb9b8b05.html">std/ssl_certs</a></li><li><a href="/docs/std/2.2.4/m-10cc14b4f7ae.html">std/ssl_config</a></li><li><a href="/docs/std/2.2.4/m-d02c2fb5f8b7.html">std/stackframes</a></li><li><a href="/docs/std/2.2.4/m-d2ac8e293625.html">std/staticos</a></li><li><a href="/docs/std/2.2.4/m-d06610073370.html">std/stats</a></li><li><a href="/docs/std/2.2.4/m-5526ac76682c.html">std/strbasics</a></li><li><a href="/docs/std/2.2.4/m-f11c2c914b65.html">std/streams</a></li><li><a href="/docs/std/2.2.4/m-f9e684ac80f7.html">std/streamwrapper</a></li><li><a href="/docs/std/2.2.4/m-41e0f628f509.html">std/strformat</a></li><li><a href="/docs/std/2.2.4/m-63ee5cff6c8f.html">std/strmisc</a></li><li><a href="/docs/std/2.2.4/m-41b140463ade.html">std/strscans</a></li><li><a href="/docs/std/2.2.4/m-c48a9f785e5a.html">std/strtabs</a></li><li><a href="/docs/std/2.2.4/m-ad8c647a76e9.html">std/strutils</a></li><li><a href="/docs/std/2.2.4/m-45269214f0d8.html">std/sugar</a></li><li><a href="/docs/std/2.2.4/m-43cad6c53dab.html">std/symlinks</a></li><li><a href="/docs/std/2.2.4/m-5654978e663c.html">std/syncio</a></li><li><a href="/docs/std/2.2.4/m-0cfe551c570c.html">std/sysatomics</a></li><li><a href="/docs/std/2.2.4/m-61a8e333d8ed.html">std/sysrand</a></li><li><a href="/docs/std/2.2.4/m-c7ae564e6108.html">std/system</a></li><li><a href="/docs/std/2.2.4/m-2590cea3d1e8.html">std/tableimpl</a></li><li><a href="/docs/std/2.2.4/m-1847303fe789.html">std/tables</a></li><li><a href="/docs/std/2.2.4/m-b297f8938d5c.html">std/tasks</a></li><li><a href="/docs/std/2.2.4/m-febbb1932f1c.html">std/tempfiles</a></li><li><a href="/docs/std/2.2.4/m-eb1ea9401277.html">std/terminal</a></li><li><a href="/docs/std/2.2.4/m-75117e2b47dc.html">std/termios</a></li><li><a href="/docs/std/2.2.4/m-d1ad82f00dce.html">std/threadpool</a></li><li><a href="/docs/std/2.2.4/m-4312c4d5284d.html">std/times</a></li><li><a href="/docs/std/2.2.4/m-43b28c80ca2d.html">std/tinyc</a></li><li><a href="/docs/std/2.2.4/m-7f92d57aad43.html">std/typedthreads</a></li><li><a href="/docs/std/2.2.4/m-abd3a10386cf.html">std/typeinfo</a></li><li><a href="/docs/std/2.2.4/m-dddc0583d16f.html">std/typetraits</a></li><li><a href="/docs/std/2.2.4/m-13155beae11f.html">std/unicode</a></li><li><a href="/docs/std/2.2.4/m-ca782abcff12.html">std/unidecode</a></li><li><a href="/docs/std/2.2.4/m-5743174b7c8b.html">std/unittest</a></li><li><a href="/docs/std/2.2.4/m-1745c2e05055.html">std/uri</a></li><li><a href="/docs/std/2.2.4/m-f875cb1ad0a4.html">std/varints</a></li><li><a href="/docs/std/2.2.4/m-0c722f9010f9.html">std/vmutils</a></li><li><a href="/docs/std/2.2.4/m-c95c18cbc335.html">std/volatile</a></li><li><a href="/docs/std/2.2.4/m-2b2250c9e2b3.html">std/widestrs</a></li><li><a href="/docs/std/2.2.4/m-eac9a0950e09.html">std/with</a></li><li><a href="/docs/std/2.2.4/m-803b746c9e64.html">std/wordwrap</a></li><li><a href="/docs/std/2.2.4/m-37ff387a2324.html">std/wrapnils</a></li><li><a href="/docs/std/2.2.4/m-d25147dc1134.html">std/xmlparser</a></li><li><a href="/docs/std/2.2.4/m-0958e0402f55.html">std/xmltree</a></li></ul></details>
+    </aside>
+    <article><h1>std/httpclient</h1><p>Source index · <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim">View source ↗</a></p>
+    
+    <details class="docs-example"><summary>Example</summary>
+      <pre><code id="docs-code"><span class="hljs-keyword">import</span> std/httpclient
+
+<span class="hljs-keyword">import</span> std/strutils
+
+<span class="hljs-keyword">let</span> exampleHtml = newHttpClient().getContent(<span class="hljs-string">&quot;http://example.com&quot;</span>)
+assert <span class="hljs-string">&quot;Example Domain&quot;</span> <span class="hljs-keyword">in</span> exampleHtml
+assert <span class="hljs-string">&quot;Pizza&quot;</span> <span class="hljs-keyword">notin</span> exampleHtml</code></pre>
+      <a hidden id="docs-play" data-package="std" data-commit="f7145dd26efeeeb6eeae6fff649db244d81b212d" data-compiler="2.2.16">Open in NimPlay · Nim 2.2.16 (nearest available version) ↗</a></details>
+    <section id="kind-type"><h2>Types <small>11</small></h2>
+      <div class="docs-entry" id="s-1fbe61b1a418">
+        <div><a href="#s-1fbe61b1a418">Response</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L275">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Response</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
+  version*: <span class="hljs-type">string</span>
+  status*: <span class="hljs-type">string</span>
+  headers*: <span class="hljs-type">HttpHeaders</span>
+  bodyStream*: <span class="hljs-type">Stream</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-cd11296bff1c">
+        <div><a href="#s-cd11296bff1c">AsyncResponse</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L282">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">AsyncResponse</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
+  version*: <span class="hljs-type">string</span>
+  status*: <span class="hljs-type">string</span>
+  headers*: <span class="hljs-type">HttpHeaders</span>
+  bodyStream*: <span class="hljs-type">FutureStream</span>[<span class="hljs-type">string</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-bae3935cc4c7">
+        <div><a href="#s-bae3935cc4c7">Proxy</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L339">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Proxy</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
+  url*: <span class="hljs-type">Uri</span>
+  auth*: <span class="hljs-type">string</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-ad1493d05977">
+        <div><a href="#s-ad1493d05977">MultipartEntries</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L352">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">MultipartEntries</span> = openArray[<span class="hljs-keyword">tuple</span>[name, content: <span class="hljs-type">string</span>]]</code></pre>
+        
+      </div><div class="docs-entry" id="s-fe7880b23752">
+        <div><a href="#s-fe7880b23752">MultipartData</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L353">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">MultipartData</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-3a0e92532699">
+        <div><a href="#s-3a0e92532699">ProtocolError</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L356">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ProtocolError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">IOError</span></code></pre>
+        <div class="docs-description">exception that is raised when server
+does not conform to the implemented
+protocol</div>
+      </div><div class="docs-entry" id="s-25ffbe59e463">
+        <div><a href="#s-25ffbe59e463">HttpRequestError</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L360">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpRequestError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">IOError</span></code></pre>
+        <div class="docs-description">Thrown in the <code>getContent</code> proc
+and <code>postContent</code> proc,
+when the server returns an error</div>
+      </div><div class="docs-entry" id="s-adef3421d13b">
+        <div><a href="#s-adef3421d13b">ProgressChangedProc</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L588">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ProgressChangedProc</span>[<span class="hljs-type">ReturnType</span>] =</code></pre>
+        
+      </div><div class="docs-entry" id="s-4a4d91378a06">
+        <div><a href="#s-4a4d91378a06">HttpClientBase</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L592">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpClientBase</span>[<span class="hljs-type">SocketType</span>] = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
+  headers*: <span class="hljs-type">HttpHeaders</span>
+  timeout*: <span class="hljs-type">int</span>
+  onProgressChanged*: <span class="hljs-type">ProgressChangedProc</span>[<span class="hljs-type">void</span>]
+  onProgressChanged*: <span class="hljs-type">ProgressChangedProc</span>[<span class="hljs-type">Future</span>[<span class="hljs-type">void</span>]]</code></pre>
+        
+      </div><div class="docs-entry" id="s-3d399a838c71">
+        <div><a href="#s-3d399a838c71">HttpClient</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L620">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">HttpClient</span> = <span class="hljs-type">HttpClientBase</span>[<span class="hljs-type">Socket</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-055f9b3f72f3">
+        <div><a href="#s-055f9b3f72f3">AsyncHttpClient</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L663">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">AsyncHttpClient</span> = <span class="hljs-type">HttpClientBase</span>[<span class="hljs-type">AsyncSocket</span>]</code></pre>
+        
+      </div></section><section id="kind-proc"><h2>Procedures <small>35</small></h2>
+      <div class="docs-entry" id="s-c27b2ec1da68">
+        <div><a href="#s-c27b2ec1da68">code</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L289">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> code(response: <span class="hljs-type">Response</span> | <span class="hljs-type">AsyncResponse</span>): <span class="hljs-type">HttpCode</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-5d532fe2fea3">
+        <div><a href="#s-5d532fe2fea3">contentType</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L297">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> contentType(response: <span class="hljs-type">Response</span> | <span class="hljs-type">AsyncResponse</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Retrieves the specified response&#39;s content type.
+
+This is effectively the value of the &quot;Content-Type&quot; header.</div>
+      </div><div class="docs-entry" id="s-3496fb60df3f">
+        <div><a href="#s-3496fb60df3f">contentLength</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L303">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> contentLength(response: <span class="hljs-type">Response</span> | <span class="hljs-type">AsyncResponse</span>): <span class="hljs-type">int</span></code></pre>
+        <div class="docs-description">Retrieves the specified response&#39;s content length.
+
+This is effectively the value of the &quot;Content-Length&quot; header.
+
+A <code><span class="hljs-type">ValueError</span></code> exception will be raised if the value is not an integer.
+If the Content-Length header is not set in the response, ContentLength is set to the value -1.</div>
+      </div><div class="docs-entry" id="s-7d8621bcd465">
+        <div><a href="#s-7d8621bcd465">lastModified</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L313">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> lastModified(response: <span class="hljs-type">Response</span> | <span class="hljs-type">AsyncResponse</span>): <span class="hljs-type">DateTime</span></code></pre>
+        <div class="docs-description">Retrieves the specified response&#39;s last modified time.
+
+This is effectively the value of the &quot;Last-Modified&quot; header.
+
+Raises a <code><span class="hljs-type">ValueError</span></code> if the parsing fails or the value is not a correctly
+formatted time.</div>
+      </div><div class="docs-entry" id="s-205252371f65">
+        <div><a href="#s-205252371f65">body</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L323">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> body(response: <span class="hljs-type">Response</span>): <span class="hljs-type">string</span></code></pre>
+        <div class="docs-description">Retrieves the specified response&#39;s body.
+
+The response&#39;s body stream is read synchronously.</div>
+      </div><div class="docs-entry" id="s-626d99c449d3">
+        <div><a href="#s-626d99c449d3">body</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L331">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> body(response: <span class="hljs-type">AsyncResponse</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">string</span>] <span class="hljs-meta">{.async.}</span></code></pre>
+        <div class="docs-description">Reads the response&#39;s body and caches it. The read is performed only
+once.</div>
+      </div><div class="docs-entry" id="s-1923741c39dc">
+        <div><a href="#s-1923741c39dc">newProxy</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L390">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newProxy(url: <span class="hljs-type">string</span>; auth = <span class="hljs-string">&quot;&quot;</span>): <span class="hljs-type">Proxy</span></code></pre>
+        <div class="docs-description">Constructs a new <code><span class="hljs-type">TProxy</span></code> object.</div>
+      </div><div class="docs-entry" id="s-bbf39a815594">
+        <div><a href="#s-bbf39a815594">newProxy</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L394">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newProxy(url: <span class="hljs-type">Uri</span>; auth = <span class="hljs-string">&quot;&quot;</span>): <span class="hljs-type">Proxy</span></code></pre>
+        <div class="docs-description">Constructs a new <code><span class="hljs-type">TProxy</span></code> object.</div>
+      </div><div class="docs-entry" id="s-cc52ff5b2308">
+        <div><a href="#s-cc52ff5b2308">newMultipartData</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L398">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newMultipartData: <span class="hljs-type">MultipartData</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Constructs a new <code><span class="hljs-type">MultipartData</span></code> object.</div>
+      </div><div class="docs-entry" id="s-c40c6ad7a6d5">
+        <div><a href="#s-c40c6ad7a6d5">$</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L402">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `$`(data: <span class="hljs-type">MultipartData</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.since: (1, 1).}</span></code></pre>
+        <div class="docs-description">convert MultipartData to string so it&#39;s human readable when echo
+see https://github.com/nim-lang/Nim/issues/11863</div>
+      </div><div class="docs-entry" id="s-ec7ce95608a8">
+        <div><a href="#s-ec7ce95608a8">add</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L415">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> add(p: <span class="hljs-type">MultipartData</span>, name, content: <span class="hljs-type">string</span>, filename: <span class="hljs-type">string</span> = <span class="hljs-string">&quot;&quot;</span>, contentType: <span class="hljs-type">string</span> = <span class="hljs-string">&quot;&quot;</span>, useStream = <span class="hljs-literal">true</span>)</code></pre>
+        <div class="docs-description">Add a value to the multipart data.
+
+When <code>useStream</code> is <code><span class="hljs-literal">false</span></code>, the file will be read into memory.
+
+Raises a <code><span class="hljs-type">ValueError</span></code> exception if
+<code>name</code>, <code>filename</code> or <code>contentType</code> contain newline characters.</div>
+      </div><div class="docs-entry" id="s-1fb323797131">
+        <div><a href="#s-1fb323797131">add</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L443">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> add(p: <span class="hljs-type">MultipartData</span>, xs: <span class="hljs-type">MultipartEntries</span>): <span class="hljs-type">MultipartData</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-49cc41b97566">
+        <div><a href="#s-49cc41b97566">newMultipartData</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L455">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newMultipartData(xs: <span class="hljs-type">MultipartEntries</span>): <span class="hljs-type">MultipartData</span></code></pre>
+        <div class="docs-description">Create a new multipart data object and fill it with the entries <code>xs</code>
+directly.
+
+<pre><code>  <span class="hljs-keyword">var</span> data = newMultipartData({<span class="hljs-string">&quot;action&quot;</span>: <span class="hljs-string">&quot;login&quot;</span>, <span class="hljs-string">&quot;format&quot;</span>: <span class="hljs-string">&quot;json&quot;</span>})</code></pre></div>
+      </div><div class="docs-entry" id="s-88e127e552a5">
+        <div><a href="#s-88e127e552a5">addFiles</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L466">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> addFiles(p: <span class="hljs-type">MultipartData</span>, xs: openArray[<span class="hljs-keyword">tuple</span>[name, file: <span class="hljs-type">string</span>]], mimeDb = newMimetypes(), useStream = <span class="hljs-literal">true</span>):</code></pre>
+        
+      </div><div class="docs-entry" id="s-10d5fe443d8a">
+        <div><a href="#s-10d5fe443d8a">[]=</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L488">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `[]=`(p: <span class="hljs-type">MultipartData</span>, name, content: <span class="hljs-type">string</span>) <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Add a multipart entry to the multipart data <code>p</code>. The value is added
+without a filename and without a content type.
+
+<pre><code>  data[<span class="hljs-string">&quot;username&quot;</span>] = <span class="hljs-string">&quot;NimUser&quot;</span></code></pre></div>
+      </div><div class="docs-entry" id="s-35c12d8d6764">
+        <div><a href="#s-35c12d8d6764">[]=</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L497">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `[]=`(p: <span class="hljs-type">MultipartData</span>, name: <span class="hljs-type">string</span>, file: <span class="hljs-keyword">tuple</span>[name, contentType, content: <span class="hljs-type">string</span>]) <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Add a file to the multipart data <code>p</code>, specifying filename, contentType
+and content manually.
+
+<pre><code>  data[<span class="hljs-string">&quot;uploaded_file&quot;</span>] = (<span class="hljs-string">&quot;test.html&quot;</span>, <span class="hljs-string">&quot;text/html&quot;</span>,
+    <span class="hljs-string">&quot;&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;test&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;&quot;</span>)</code></pre></div>
+      </div><div class="docs-entry" id="s-ebd097d520fe">
+        <div><a href="#s-ebd097d520fe">newHttpClient</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L622">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newHttpClient(userAgent = defUserAgent, maxRedirects = <span class="hljs-number">5</span>, sslContext = getDefaultSSL(), proxy: <span class="hljs-type">Proxy</span> = <span class="hljs-keyword">nil</span>, timeout = -<span class="hljs-number">1</span>, headers = newHttpHeaders()): <span class="hljs-type">HttpClient</span></code></pre>
+        <div class="docs-description">Creates a new HttpClient instance.
+
+<code>userAgent</code> specifies the user agent that will be used when making
+requests.
+
+<code>maxRedirects</code> specifies the maximum amount of redirects to follow,
+default is 5.
+
+<code>sslContext</code> specifies the SSL context to use for HTTPS requests.
+See <code><span class="hljs-type">SSL</span>/<span class="hljs-type">TLS</span> support &lt;<span class="hljs-comment">#sslslashtls-support&gt;</span></code>_
+
+<code>proxy</code> specifies an HTTP proxy to use for this HTTP client&#39;s
+connections.
+
+<code>timeout</code> specifies the number of milliseconds to allow before a
+<code><span class="hljs-type">TimeoutError</span></code> is raised.
+
+<code>headers</code> specifies the HTTP Headers.</div>
+      </div><div class="docs-entry" id="s-ad48b0de02f7">
+        <div><a href="#s-ad48b0de02f7">newAsyncHttpClient</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L665">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newAsyncHttpClient(userAgent = defUserAgent, maxRedirects = <span class="hljs-number">5</span>, sslContext = getDefaultSSL(), proxy: <span class="hljs-type">Proxy</span> = <span class="hljs-keyword">nil</span>, headers = newHttpHeaders()): <span class="hljs-type">AsyncHttpClient</span></code></pre>
+        <div class="docs-description">Creates a new AsyncHttpClient instance.
+
+<code>userAgent</code> specifies the user agent that will be used when making
+requests.
+
+<code>maxRedirects</code> specifies the maximum amount of redirects to follow,
+default is 5.
+
+<code>sslContext</code> specifies the SSL context to use for HTTPS requests.
+
+<code>proxy</code> specifies an HTTP proxy to use for this HTTP client&#39;s
+connections.
+
+<code>headers</code> specifies the HTTP Headers.</div>
+      </div><div class="docs-entry" id="s-d9d3a142d3e8">
+        <div><a href="#s-d9d3a142d3e8">close</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L705">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> close(client: <span class="hljs-type">HttpClient</span> | <span class="hljs-type">AsyncHttpClient</span>)</code></pre>
+        <div class="docs-description">Closes any connections held by the HTTP client.</div>
+      </div><div class="docs-entry" id="s-0136b39ef2b3">
+        <div><a href="#s-0136b39ef2b3">getSocket</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L711">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> getSocket(client: <span class="hljs-type">HttpClient</span>): <span class="hljs-type">Socket</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Get network socket, useful if you want to find out more details about the connection.
+
+This example shows info about local and remote endpoints:
+
+<pre><code>  <span class="hljs-keyword">if</span> client.connected:
+    echo client.getSocket.getLocalAddr
+    echo client.getSocket.getPeerAddr</code></pre></div>
+      </div><div class="docs-entry" id="s-55cd6285e251">
+        <div><a href="#s-55cd6285e251">getSocket</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L723">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> getSocket(client: <span class="hljs-type">AsyncHttpClient</span>): <span class="hljs-type">AsyncSocket</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-7a93be92a9a7">
+        <div><a href="#s-7a93be92a9a7">request</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L1131">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> request(client: <span class="hljs-type">HttpClient</span> | <span class="hljs-type">AsyncHttpClient</span>, url: <span class="hljs-type">Uri</span> | <span class="hljs-type">string</span>, httpMethod: <span class="hljs-type">HttpMethod</span> | <span class="hljs-type">string</span> = <span class="hljs-type">HttpGet</span>, body = <span class="hljs-string">&quot;&quot;</span>, headers: <span class="hljs-type">HttpHeaders</span> = <span class="hljs-keyword">nil</span>, multipart: <span class="hljs-type">MultipartData</span> = <span class="hljs-keyword">nil</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">Response</span> | <span class="hljs-type">AsyncResponse</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-209c9689d444">
+        <div><a href="#s-209c9689d444">head</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L1243">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> head(client: <span class="hljs-type">HttpClient</span> | <span class="hljs-type">AsyncHttpClient</span>, url: <span class="hljs-type">Uri</span> | <span class="hljs-type">string</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">Response</span> | <span class="hljs-type">AsyncResponse</span>] <span class="hljs-meta">{.multisync.}</span></code></pre>
+        <div class="docs-description">Connects to the hostname specified by the URL and performs a HEAD request.
+
+This procedure uses httpClient values such as <code>client.maxRedirects</code>.</div>
+      </div><div class="docs-entry" id="s-6a6e6a1a6874">
+        <div><a href="#s-6a6e6a1a6874">get</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L1250">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> get(client: <span class="hljs-type">HttpClient</span> | <span class="hljs-type">AsyncHttpClient</span>, url: <span class="hljs-type">Uri</span> | <span class="hljs-type">string</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">Response</span> | <span class="hljs-type">AsyncResponse</span>] <span class="hljs-meta">{.multisync.}</span></code></pre>
+        <div class="docs-description">Connects to the hostname specified by the URL and performs a GET request.
+
+This procedure uses httpClient values such as <code>client.maxRedirects</code>.</div>
+      </div><div class="docs-entry" id="s-563baeb791b9">
+        <div><a href="#s-563baeb791b9">getContent</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L1257">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> getContent(client: <span class="hljs-type">HttpClient</span> | <span class="hljs-type">AsyncHttpClient</span>, url: <span class="hljs-type">Uri</span> | <span class="hljs-type">string</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">string</span>] <span class="hljs-meta">{.multisync.}</span></code></pre>
+        <div class="docs-description">Connects to the hostname specified by the URL and returns the content of a GET request.</div>
+      </div><div class="docs-entry" id="s-c91985443f7e">
+        <div><a href="#s-c91985443f7e">delete</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L1263">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> delete(client: <span class="hljs-type">HttpClient</span> | <span class="hljs-type">AsyncHttpClient</span>, url: <span class="hljs-type">Uri</span> | <span class="hljs-type">string</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">Response</span> | <span class="hljs-type">AsyncResponse</span>] <span class="hljs-meta">{.multisync.}</span></code></pre>
+        <div class="docs-description">Connects to the hostname specified by the URL and performs a DELETE request.
+This procedure uses httpClient values such as <code>client.maxRedirects</code>.</div>
+      </div><div class="docs-entry" id="s-64b95ff70bcd">
+        <div><a href="#s-64b95ff70bcd">deleteContent</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L1269">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> deleteContent(client: <span class="hljs-type">HttpClient</span> | <span class="hljs-type">AsyncHttpClient</span>, url: <span class="hljs-type">Uri</span> | <span class="hljs-type">string</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">string</span>] <span class="hljs-meta">{.multisync.}</span></code></pre>
+        <div class="docs-description">Connects to the hostname specified by the URL and returns the content of a DELETE request.</div>
+      </div><div class="docs-entry" id="s-d0b193aa4cd8">
+        <div><a href="#s-d0b193aa4cd8">post</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L1275">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> post(client: <span class="hljs-type">HttpClient</span> | <span class="hljs-type">AsyncHttpClient</span>, url: <span class="hljs-type">Uri</span> | <span class="hljs-type">string</span>, body = <span class="hljs-string">&quot;&quot;</span>, multipart: <span class="hljs-type">MultipartData</span> = <span class="hljs-keyword">nil</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">Response</span> | <span class="hljs-type">AsyncResponse</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-417e9dbe2bc4">
+        <div><a href="#s-417e9dbe2bc4">postContent</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L1282">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> postContent(client: <span class="hljs-type">HttpClient</span> | <span class="hljs-type">AsyncHttpClient</span>, url: <span class="hljs-type">Uri</span> | <span class="hljs-type">string</span>, body = <span class="hljs-string">&quot;&quot;</span>, multipart: <span class="hljs-type">MultipartData</span> = <span class="hljs-keyword">nil</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">string</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-744a22df6302">
+        <div><a href="#s-744a22df6302">put</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L1289">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> put(client: <span class="hljs-type">HttpClient</span> | <span class="hljs-type">AsyncHttpClient</span>, url: <span class="hljs-type">Uri</span> | <span class="hljs-type">string</span>, body = <span class="hljs-string">&quot;&quot;</span>, multipart: <span class="hljs-type">MultipartData</span> = <span class="hljs-keyword">nil</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">Response</span> | <span class="hljs-type">AsyncResponse</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-2f13556891b0">
+        <div><a href="#s-2f13556891b0">putContent</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L1296">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> putContent(client: <span class="hljs-type">HttpClient</span> | <span class="hljs-type">AsyncHttpClient</span>, url: <span class="hljs-type">Uri</span> | <span class="hljs-type">string</span>, body = <span class="hljs-string">&quot;&quot;</span>, multipart: <span class="hljs-type">MultipartData</span> = <span class="hljs-keyword">nil</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">string</span>] <span class="hljs-meta">{.multisync.}</span></code></pre>
+        <div class="docs-description">Connects to the hostname specified by the URL andreturns the content of a PUT request.</div>
+      </div><div class="docs-entry" id="s-36ae870e0020">
+        <div><a href="#s-36ae870e0020">patch</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L1302">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> patch(client: <span class="hljs-type">HttpClient</span> | <span class="hljs-type">AsyncHttpClient</span>, url: <span class="hljs-type">Uri</span> | <span class="hljs-type">string</span>, body = <span class="hljs-string">&quot;&quot;</span>, multipart: <span class="hljs-type">MultipartData</span> = <span class="hljs-keyword">nil</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">Response</span> | <span class="hljs-type">AsyncResponse</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-a51f0d79e105">
+        <div><a href="#s-a51f0d79e105">patchContent</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L1309">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> patchContent(client: <span class="hljs-type">HttpClient</span> | <span class="hljs-type">AsyncHttpClient</span>, url: <span class="hljs-type">Uri</span> | <span class="hljs-type">string</span>, body = <span class="hljs-string">&quot;&quot;</span>, multipart: <span class="hljs-type">MultipartData</span> = <span class="hljs-keyword">nil</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">string</span>]</code></pre>
+        
+      </div><div class="docs-entry" id="s-f7454a2b0c06">
+        <div><a href="#s-f7454a2b0c06">downloadFile</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L1316">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> downloadFile(client: <span class="hljs-type">HttpClient</span>, url: <span class="hljs-type">Uri</span> | <span class="hljs-type">string</span>, filename: <span class="hljs-type">string</span>)</code></pre>
+        <div class="docs-description">Downloads <code>url</code> and saves it to <code>filename</code>.</div>
+      </div><div class="docs-entry" id="s-fbd7153e7aaf">
+        <div><a href="#s-fbd7153e7aaf">downloadFile</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L1354">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> downloadFile(client: <span class="hljs-type">AsyncHttpClient</span>, url: <span class="hljs-type">Uri</span> | <span class="hljs-type">string</span>, filename: <span class="hljs-type">string</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>]</code></pre>
+        
+      </div></section><section id="kind-const"><h2>Constants <small>1</small></h2>
+      <div class="docs-entry" id="s-71fa15a4db1e">
+        <div><a href="#s-71fa15a4db1e">defUserAgent</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/pure/httpclient.nim#L364">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> defUserAgent = <span class="hljs-string">&quot;Nim-httpclient/&quot;</span> &amp; <span class="hljs-type">NimVersion</span></code></pre>
+        
+      </div></section>
+    </article></div></div>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

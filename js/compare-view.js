@@ -1,6 +1,7 @@
 import { maxPackages, selectedPackages, saveSelection } from './compare.js';
 import { footprint, metrics, trend } from './compare-data.js';
 import { compatibility, identifier, nimVersion } from './discover-search.js';
+import { nimCode } from './nim-code.js';
 
 const $ = id => document.getElementById('compare-' + id);
 const metric = $('metric'), period = $('period'), direction = $('direction'), status = $('status');
@@ -199,7 +200,7 @@ function examples() {
     source.textContent = 'View example →';
     function show() {
       const match = matches[choice.selectedIndex];
-      pre.textContent = match.code;
+      pre.replaceChildren(nimCode(match.code));
       source.href = '/examples/?example=' + encodeURIComponent(match.id);
     }
     choice.onchange = show;

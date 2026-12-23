@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>threading/smartptrs · threading devel · Nim Directory</title>
+  <meta name="description" content="threading/smartptrs in threading devel. 31 API symbols, signatures and source links.">
+  <link rel="canonical" href="https://nimble.eu.org/docs/threading/devel/m-ace0902c42e3.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="threading/smartptrs · threading devel · Nim Directory">
+  <meta property="og:description" content="threading/smartptrs in threading devel. 31 API symbols, signatures and source links.">
+  <meta property="og:url" content="https://nimble.eu.org/docs/threading/devel/m-ace0902c42e3.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="threading/smartptrs · threading devel · Nim Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="threading/smartptrs · threading devel · Nim Directory">
+  <meta name="twitter:description" content="threading/smartptrs in threading devel. 31 API symbols, signatures and source links.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta name="twitter:image:alt" content="threading/smartptrs · threading devel · Nim Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
+    <div class="docs">
+    <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/threading/devel/">threading devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong></nav>
+      <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>3</small></li><li><a href="#kind-proc">Procedures</a><small>23</small></li><li><a href="#kind-template">Templates</a><small>5</small></li></ul></nav>
+      <details><summary>All modules · 8</summary><ul class="docs-list"><li><a href="/docs/threading/devel/m-6827607d2ffd.html">threading/atomics</a></li><li><a href="/docs/threading/devel/m-051d23e4cea9.html">threading/barrier</a></li><li><a href="/docs/threading/devel/m-4f106f059e9b.html">threading/channels</a></li><li><a href="/docs/threading/devel/m-4db7df4f0388.html">threading/once</a></li><li><a href="/docs/threading/devel/m-77442d822f24.html">threading/rwlock</a></li><li><a href="/docs/threading/devel/m-28180ba31ed5.html">threading/semaphore</a></li><li><a href="/docs/threading/devel/m-ace0902c42e3.html">threading/smartptrs</a></li><li><a href="/docs/threading/devel/m-96e803f3971f.html">threading/waitgroups</a></li></ul></details>
+    </aside>
+    <article><h1>threading/smartptrs</h1><p>Source index · <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim">View source ↗</a></p>
+    
+    
+    <section id="kind-type"><h2>Types <small>3</small></h2>
+      <div class="docs-entry" id="s-29d76ff5156e">
+        <div><a href="#s-29d76ff5156e">UniquePtr</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L23">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">UniquePtr</span>[T] = <span class="hljs-keyword">object</span></code></pre>
+        <div class="docs-description">Non copyable pointer to a value of type <code>T</code> with exclusive ownership.</div>
+      </div><div class="docs-entry" id="s-22a289c71e72">
+        <div><a href="#s-22a289c71e72">SharedPtr</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L88">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">SharedPtr</span>[T] = <span class="hljs-keyword">object</span></code></pre>
+        <div class="docs-description">Shared ownership reference counting pointer.</div>
+      </div><div class="docs-entry" id="s-9c59b727e338">
+        <div><a href="#s-9c59b727e338">ConstPtr</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L167">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ConstPtr</span>[T] = <span class="hljs-keyword">distinct</span> <span class="hljs-type">SharedPtr</span>[T]</code></pre>
+        <div class="docs-description">Distinct version of <code><span class="hljs-type">SharedPtr</span>[T]</code>, which doesn&#39;t allow mutating the underlying value.</div>
+      </div></section><section id="kind-proc"><h2>Procedures <small>23</small></h2>
+      <div class="docs-entry" id="s-44cb25e688e9">
+        <div><a href="#s-44cb25e688e9">=dup</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L38">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `=dup`[T](src: <span class="hljs-type">UniquePtr</span>[T]): <span class="hljs-type">UniquePtr</span>[T] <span class="hljs-meta">{.error.}</span></code></pre>
+        <div class="docs-description">The dup operation is disallowed for <code><span class="hljs-type">UniquePtr</span></code>, it
+can only be moved.</div>
+      </div><div class="docs-entry" id="s-913873793cc0">
+        <div><a href="#s-913873793cc0">=copy</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L42">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `=copy`[T](dest: <span class="hljs-keyword">var</span> <span class="hljs-type">UniquePtr</span>[T], src: <span class="hljs-type">UniquePtr</span>[T]) <span class="hljs-meta">{.error.}</span></code></pre>
+        <div class="docs-description">The copy operation is disallowed for <code><span class="hljs-type">UniquePtr</span></code>, it
+can only be moved.</div>
+      </div><div class="docs-entry" id="s-9c5fff11291f">
+        <div><a href="#s-9c5fff11291f">newUniquePtr</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L46">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newUniquePtr[T](val: sink <span class="hljs-type">Isolated</span>[T]): <span class="hljs-type">UniquePtr</span>[T] <span class="hljs-meta">{.nodestroy.}</span></code></pre>
+        <div class="docs-description">Returns a unique pointer which has exclusive ownership of the value.</div>
+      </div><div class="docs-entry" id="s-0cec1eb25fe1">
+        <div><a href="#s-0cec1eb25fe1">newUniquePtr</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L58">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newUniquePtr[T](t: typedesc[T]): <span class="hljs-type">UniquePtr</span>[T]</code></pre>
+        <div class="docs-description">Returns a unique pointer. It is not initialized,
+so reading from it before writing to it is undefined behaviour!</div>
+      </div><div class="docs-entry" id="s-f8a509941aaa">
+        <div><a href="#s-f8a509941aaa">isNil</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L66">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> isNil[T](p: <span class="hljs-type">UniquePtr</span>[T]): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-7cdb59e6b30c">
+        <div><a href="#s-7cdb59e6b30c">[]</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L69">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `[]`[T](p: <span class="hljs-type">UniquePtr</span>[T]): <span class="hljs-keyword">var</span> T <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Returns a mutable view of the internal value of <code>p</code>.</div>
+      </div><div class="docs-entry" id="s-74aa3a945131">
+        <div><a href="#s-74aa3a945131">[]=</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L74">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `[]=`[T](p: <span class="hljs-type">UniquePtr</span>[T], val: sink <span class="hljs-type">Isolated</span>[T]) <span class="hljs-meta">{.inline.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-f03b463e5ec1">
+        <div><a href="#s-f03b463e5ec1">$</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L81">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `$`[T](p: <span class="hljs-type">UniquePtr</span>[T]): <span class="hljs-type">string</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-e78ce73e6bf7">
+        <div><a href="#s-e78ce73e6bf7">=wasMoved</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L107">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `=wasMoved`[T](p: <span class="hljs-keyword">var</span> <span class="hljs-type">SharedPtr</span>[T])</code></pre>
+        
+      </div><div class="docs-entry" id="s-bf4c1da91dc4">
+        <div><a href="#s-bf4c1da91dc4">=dup</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L110">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `=dup`[T](src: <span class="hljs-type">SharedPtr</span>[T]): <span class="hljs-type">SharedPtr</span>[T]</code></pre>
+        
+      </div><div class="docs-entry" id="s-d48469ceb40b">
+        <div><a href="#s-d48469ceb40b">=copy</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L115">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `=copy`[T](dest: <span class="hljs-keyword">var</span> <span class="hljs-type">SharedPtr</span>[T], src: <span class="hljs-type">SharedPtr</span>[T])</code></pre>
+        
+      </div><div class="docs-entry" id="s-6b9ce26c36a8">
+        <div><a href="#s-6b9ce26c36a8">newSharedPtr</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L121">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newSharedPtr[T](val: sink <span class="hljs-type">Isolated</span>[T]): <span class="hljs-type">SharedPtr</span>[T] <span class="hljs-meta">{.nodestroy.}</span></code></pre>
+        <div class="docs-description">Returns a shared pointer which shares
+ownership of the object by reference counting.</div>
+      </div><div class="docs-entry" id="s-f84b450b8d09">
+        <div><a href="#s-f84b450b8d09">newSharedPtr</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L131">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newSharedPtr[T](t: typedesc[T]): <span class="hljs-type">SharedPtr</span>[T]</code></pre>
+        <div class="docs-description">Returns a shared pointer. It is not initialized,
+so reading from it before writing to it is undefined behaviour!</div>
+      </div><div class="docs-entry" id="s-6232c2a2cdcf">
+        <div><a href="#s-6232c2a2cdcf">isNil</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L140">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> isNil[T](p: <span class="hljs-type">SharedPtr</span>[T]): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-4e98bb37b602">
+        <div><a href="#s-4e98bb37b602">[]</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L143">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `[]`[T](p: <span class="hljs-type">SharedPtr</span>[T]): <span class="hljs-keyword">var</span> T <span class="hljs-meta">{.inline.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-b03d3acf37f1">
+        <div><a href="#s-b03d3acf37f1">[]=</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L147">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `[]=`[T](p: <span class="hljs-type">SharedPtr</span>[T], val: sink <span class="hljs-type">Isolated</span>[T]) <span class="hljs-meta">{.inline.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-54f4d2978c9e">
+        <div><a href="#s-54f4d2978c9e">isUniqueRef</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L154">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> isUniqueRef[T](p: <span class="hljs-type">SharedPtr</span>[T]): <span class="hljs-type">bool</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-38c00172491a">
+        <div><a href="#s-38c00172491a">$</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L160">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `$`[T](p: <span class="hljs-type">SharedPtr</span>[T]): <span class="hljs-type">string</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-501114830720">
+        <div><a href="#s-501114830720">newConstPtr</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L170">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> newConstPtr[T](val: sink <span class="hljs-type">Isolated</span>[T]): <span class="hljs-type">ConstPtr</span>[T] <span class="hljs-meta">{.nodestroy, inline.}</span></code></pre>
+        <div class="docs-description">Similar to <code>newSharedPtr&lt;<span class="hljs-comment">#newSharedPtr,T&gt;</span></code>_, but the underlying value can&#39;t be mutated.</div>
+      </div><div class="docs-entry" id="s-f1594fcd421d">
+        <div><a href="#s-f1594fcd421d">isNil</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L177">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> isNil[T](p: <span class="hljs-type">ConstPtr</span>[T]): <span class="hljs-type">bool</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-836387af39b3">
+        <div><a href="#s-836387af39b3">[]</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L180">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `[]`[T](p: <span class="hljs-type">ConstPtr</span>[T]): lent T <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Returns an immutable view of the internal value of <code>p</code>.</div>
+      </div><div class="docs-entry" id="s-ba48b11f2530">
+        <div><a href="#s-ba48b11f2530">[]=</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L185">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `[]=`[T](p: <span class="hljs-type">ConstPtr</span>[T], v: T) <span class="hljs-meta">{.error: &quot;`ConstPtr` cannot be assigned.&quot;.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-b4cb9f1c65a4">
+        <div><a href="#s-b4cb9f1c65a4">$</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L187">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `$`[T](p: <span class="hljs-type">ConstPtr</span>[T]): <span class="hljs-type">string</span> <span class="hljs-meta">{.inline.}</span></code></pre>
+        
+      </div></section><section id="kind-template"><h2>Templates <small>5</small></h2>
+      <div class="docs-entry" id="s-b7c522d376b4">
+        <div><a href="#s-b7c522d376b4">newUniquePtr</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L55">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> newUniquePtr[T](val: T): <span class="hljs-type">UniquePtr</span>[T]</code></pre>
+        
+      </div><div class="docs-entry" id="s-0231b60e1d3f">
+        <div><a href="#s-0231b60e1d3f">[]=</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L78">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> `[]=`[T](p: <span class="hljs-type">UniquePtr</span>[T]; val: T)</code></pre>
+        
+      </div><div class="docs-entry" id="s-7be9609bd827">
+        <div><a href="#s-7be9609bd827">newSharedPtr</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L128">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> newSharedPtr[T](val: T): <span class="hljs-type">SharedPtr</span>[T]</code></pre>
+        
+      </div><div class="docs-entry" id="s-c01494785a03">
+        <div><a href="#s-c01494785a03">[]=</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L151">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> `[]=`[T](p: <span class="hljs-type">SharedPtr</span>[T]; val: T)</code></pre>
+        
+      </div><div class="docs-entry" id="s-a803842157b5">
+        <div><a href="#s-a803842157b5">newConstPtr</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/smartptrs.nim#L174">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> newConstPtr[T](val: T): <span class="hljs-type">ConstPtr</span>[T]</code></pre>
+        
+      </div></section>
+    </article></div></div>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>chronos/internal/asyncfutures · chronos 4.4.1 · Nim Directory</title>
+  <meta name="description" content="chronos/internal/asyncfutures in chronos 4.4.1. 82 API symbols, signatures and source links.">
+  <link rel="canonical" href="https://nimble.eu.org/docs/chronos/4.4.1/m-b77bb89da139.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="chronos/internal/asyncfutures · chronos 4.4.1 · Nim Directory">
+  <meta property="og:description" content="chronos/internal/asyncfutures in chronos 4.4.1. 82 API symbols, signatures and source links.">
+  <meta property="og:url" content="https://nimble.eu.org/docs/chronos/4.4.1/m-b77bb89da139.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="chronos/internal/asyncfutures · chronos 4.4.1 · Nim Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="chronos/internal/asyncfutures · chronos 4.4.1 · Nim Directory">
+  <meta name="twitter:description" content="chronos/internal/asyncfutures in chronos 4.4.1. 82 API symbols, signatures and source links.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta name="twitter:image:alt" content="chronos/internal/asyncfutures · chronos 4.4.1 · Nim Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
+    <div class="docs">
+    <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/chronos/4.4.1/">chronos 4.4.1</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><a href="/docs/chronos/devel/m-b77bb89da139.html">devel</a><a href="/docs/chronos/4.6.0/m-b77bb89da139.html">4.6.0</a><strong aria-current="page">4.4.1</strong></nav>
+      <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-template">Templates</a><small>26</small></li><li><a href="#kind-func">Functions</a><small>1</small></li><li><a href="#kind-type">Types</a><small>4</small></li><li><a href="#kind-proc">Procedures</a><small>49</small></li><li><a href="#kind-macro">Macros</a><small>2</small></li></ul></nav>
+      <details><summary>All modules · 41</summary><ul class="docs-list"><li><a href="/docs/chronos/4.4.1/m-02251cea10fe.html">chronos/apps/http/httpagent</a></li><li><a href="/docs/chronos/4.4.1/m-ebcf812d27b1.html">chronos/apps/http/httpbodyrw</a></li><li><a href="/docs/chronos/4.4.1/m-3a79eddc35c0.html">chronos/apps/http/httpclient</a></li><li><a href="/docs/chronos/4.4.1/m-d7aeed48a178.html">chronos/apps/http/httpcommon</a></li><li><a href="/docs/chronos/4.4.1/m-16dd5a9ce265.html">chronos/apps/http/httpdebug</a></li><li><a href="/docs/chronos/4.4.1/m-4f68acf5c84f.html">chronos/apps/http/httpserver</a></li><li><a href="/docs/chronos/4.4.1/m-5075e15513f4.html">chronos/apps/http/httptable</a></li><li><a href="/docs/chronos/4.4.1/m-fe4ec816fb8f.html">chronos/apps/http/multipart</a></li><li><a href="/docs/chronos/4.4.1/m-63ba9fe05860.html">chronos/apps/http/shttpserver</a></li><li><a href="/docs/chronos/4.4.1/m-847fbf696c95.html">chronos/asyncproc</a></li><li><a href="/docs/chronos/4.4.1/m-af94687360dc.html">chronos/asyncsync</a></li><li><a href="/docs/chronos/4.4.1/m-e15c838ee270.html">chronos/bipbuffer</a></li><li><a href="/docs/chronos/4.4.1/m-71b20999432b.html">chronos/config</a></li><li><a href="/docs/chronos/4.4.1/m-174c56f20185.html">chronos/debugutils</a></li><li><a href="/docs/chronos/4.4.1/m-a27316625ea3.html">chronos/effects</a></li><li><a href="/docs/chronos/4.4.1/m-eee8cf24fd60.html">chronos/futures</a></li><li><a href="/docs/chronos/4.4.1/m-1ea2b562d64a.html">chronos/handles</a></li><li><a href="/docs/chronos/4.4.1/m-5b9856c644d2.html">chronos/internal/asyncengine</a></li><li><a href="/docs/chronos/4.4.1/m-b77bb89da139.html">chronos/internal/asyncfutures</a></li><li><a href="/docs/chronos/4.4.1/m-1af719fabdd9.html">chronos/internal/asyncmacro</a></li><li><a href="/docs/chronos/4.4.1/m-f4912a68b356.html">chronos/internal/errors</a></li><li><a href="/docs/chronos/4.4.1/m-7efceefd67a4.html">chronos/internal/raisesfutures</a></li><li><a href="/docs/chronos/4.4.1/m-1d410bce3951.html">chronos/ioselects/ioselectors_epoll</a></li><li><a href="/docs/chronos/4.4.1/m-5d5ae811916d.html">chronos/ioselects/ioselectors_kqueue</a></li><li><a href="/docs/chronos/4.4.1/m-159a3269a133.html">chronos/ioselects/ioselectors_poll</a></li><li><a href="/docs/chronos/4.4.1/m-d60344a62964.html">chronos/osdefs</a></li><li><a href="/docs/chronos/4.4.1/m-77fa5dcf82be.html">chronos/osutils</a></li><li><a href="/docs/chronos/4.4.1/m-36bb3919a744.html">chronos/ratelimit</a></li><li><a href="/docs/chronos/4.4.1/m-876385910aa9.html">chronos/srcloc</a></li><li><a href="/docs/chronos/4.4.1/m-e3580934a92d.html">chronos/streams/asyncstream</a></li><li><a href="/docs/chronos/4.4.1/m-2214a0ac86ec.html">chronos/streams/boundstream</a></li><li><a href="/docs/chronos/4.4.1/m-2a604231f481.html">chronos/streams/chunkstream</a></li><li><a href="/docs/chronos/4.4.1/m-967b69ab991f.html">chronos/streams/tlsstream</a></li><li><a href="/docs/chronos/4.4.1/m-cece7c9229ea.html">chronos/threadsync</a></li><li><a href="/docs/chronos/4.4.1/m-5f864258c3d9.html">chronos/timer</a></li><li><a href="/docs/chronos/4.4.1/m-4c9990e6b5a8.html">chronos/transports/common</a></li><li><a href="/docs/chronos/4.4.1/m-137db3be35f9.html">chronos/transports/datagram</a></li><li><a href="/docs/chronos/4.4.1/m-2e3fd49bf3dd.html">chronos/transports/ipnet</a></li><li><a href="/docs/chronos/4.4.1/m-62ceb0c3af67.html">chronos/transports/osnet</a></li><li><a href="/docs/chronos/4.4.1/m-2c0078b188b3.html">chronos/transports/stream</a></li><li><a href="/docs/chronos/4.4.1/m-8c245f718408.html">chronos/unittest2/asynctests</a></li></ul></details>
+    </aside>
+    <article><h1>chronos/internal/asyncfutures</h1><p>Source index · <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim">View source ↗</a></p>
+    
+    
+    <section id="kind-template"><h2>Templates <small>26</small></h2>
+      <div class="docs-entry" id="s-7ed316a202b2">
+        <div><a href="#s-7ed316a202b2">LocCreateIndex</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L35">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> <span class="hljs-type">LocCreateIndex</span>: <span class="hljs-type">auto</span> <span class="hljs-meta">{.deprecated: &quot;LocationKind.Create&quot;.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-9e167e010bbe">
+        <div><a href="#s-9e167e010bbe">LocFinishIndex</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L37">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> <span class="hljs-type">LocFinishIndex</span>: <span class="hljs-type">auto</span> <span class="hljs-meta">{.deprecated: &quot;LocationKind.Finish&quot;.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-d3713ac93663">
+        <div><a href="#s-d3713ac93663">LocCompleteIndex</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L39">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> <span class="hljs-type">LocCompleteIndex</span>: untyped <span class="hljs-meta">{.deprecated: &quot;LocationKind.Finish&quot;.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-52e6afe9bb94">
+        <div><a href="#s-52e6afe9bb94">Finished</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L74">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> <span class="hljs-type">Finished</span> <span class="hljs-meta">{.deprecated: &quot;Use Completed instead&quot;.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-98e20b5ecd4e">
+        <div><a href="#s-98e20b5ecd4e">Finished</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L75">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> <span class="hljs-type">Finished</span>(T: <span class="hljs-keyword">type</span> <span class="hljs-type">FutureState</span>): <span class="hljs-type">FutureState</span> <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-2a9a8c28140e">
+        <div><a href="#s-2a9a8c28140e">newFuture</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L100">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> newFuture[T](fromProc: <span class="hljs-keyword">static</span>[<span class="hljs-type">string</span>] = <span class="hljs-string">&quot;&quot;</span>, flags: <span class="hljs-keyword">static</span>[<span class="hljs-type">FutureFlags</span>] = {}): <span class="hljs-type">auto</span></code></pre>
+        <div class="docs-description">Creates a new future.
+
+Specifying <code>fromProc</code>, which is a string specifying the name of the proc
+that this future belongs to, is a good habit as it helps with debugging.</div>
+      </div><div class="docs-entry" id="s-488eb83aae9a">
+        <div><a href="#s-488eb83aae9a">newInternalRaisesFuture</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L112">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> newInternalRaisesFuture[T, E](fromProc: <span class="hljs-keyword">static</span>[<span class="hljs-type">string</span>] = <span class="hljs-string">&quot;&quot;</span>): <span class="hljs-type">auto</span></code></pre>
+        <div class="docs-description">Creates a new future.
+
+Specifying <code>fromProc</code>, which is a string specifying the name of the proc
+that this future belongs to, is a good habit as it helps with debugging.</div>
+      </div><div class="docs-entry" id="s-8c8736ccdd51">
+        <div><a href="#s-8c8736ccdd51">newFutureSeq</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L119">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> newFutureSeq[A, B](fromProc: <span class="hljs-keyword">static</span>[<span class="hljs-type">string</span>] = <span class="hljs-string">&quot;&quot;</span>): <span class="hljs-type">FutureSeq</span>[A, B] <span class="hljs-meta">{.deprecated.}</span></code></pre>
+        <div class="docs-description">Create a new future which can hold/preserve GC sequence until future will
+not be completed.
+
+Specifying <code>fromProc</code>, which is a string specifying the name of the proc
+that this future belongs to, is a good habit as it helps with debugging.</div>
+      </div><div class="docs-entry" id="s-9d5f33369aad">
+        <div><a href="#s-9d5f33369aad">newFutureStr</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L127">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> newFutureStr[T](fromProc: <span class="hljs-keyword">static</span>[<span class="hljs-type">string</span>] = <span class="hljs-string">&quot;&quot;</span>): <span class="hljs-type">FutureStr</span>[T] <span class="hljs-meta">{.deprecated.}</span></code></pre>
+        <div class="docs-description">Create a new future which can hold/preserve GC string until future will
+not be completed.
+
+Specifying <code>fromProc</code>, which is a string specifying the name of the proc
+that this future belongs to, is a good habit as it helps with debugging.</div>
+      </div><div class="docs-entry" id="s-f93b2e26a5eb">
+        <div><a href="#s-f93b2e26a5eb">complete</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L203">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> complete[T: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>](future: <span class="hljs-type">Future</span>[T], val: chronosSink T)</code></pre>
+        <div class="docs-description">Completes <code>future</code> with value <code>val</code>.</div>
+      </div><div class="docs-entry" id="s-637ce2d2e125">
+        <div><a href="#s-637ce2d2e125">complete</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L211">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> complete(future: <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>])</code></pre>
+        <div class="docs-description">Completes a void <code>future</code>.</div>
+      </div><div class="docs-entry" id="s-cf848a9f8ccd">
+        <div><a href="#s-cf848a9f8ccd">internalFail</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L226">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> internalFail(future: <span class="hljs-type">FutureBase</span>, error: <span class="hljs-keyword">ref</span> <span class="hljs-type">CatchableError</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-33495cc82958">
+        <div><a href="#s-33495cc82958">fail</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L230">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> fail[T]( future: <span class="hljs-type">Future</span>[T], error: <span class="hljs-keyword">ref</span> <span class="hljs-type">CatchableError</span>, warn: <span class="hljs-keyword">static</span> <span class="hljs-type">bool</span> = <span class="hljs-literal">false</span>)</code></pre>
+        <div class="docs-description">Completes <code>future</code> with <code>error</code>.</div>
+      </div><div class="docs-entry" id="s-b3981bb12b0d">
+        <div><a href="#s-b3981bb12b0d">fail</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L237">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> fail[T, E]( future: <span class="hljs-type">InternalRaisesFuture</span>[T, E], error: <span class="hljs-keyword">ref</span> <span class="hljs-type">CatchableError</span>, warn: <span class="hljs-keyword">static</span> <span class="hljs-type">bool</span> = <span class="hljs-literal">true</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-5edf8b06c532">
+        <div><a href="#s-5edf8b06c532">cancelAndSchedule</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L256">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> cancelAndSchedule(future: <span class="hljs-type">FutureBase</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-610d81abadb1">
+        <div><a href="#s-610d81abadb1">tryCancel</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L294">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> tryCancel(future: <span class="hljs-type">FutureBase</span>): <span class="hljs-type">bool</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-6e003cb9cd96">
+        <div><a href="#s-6e003cb9cd96">orImpl</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L713">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> orImpl[T, Y](fut1: <span class="hljs-type">Future</span>[T], fut2: <span class="hljs-type">Future</span>[Y]): untyped</code></pre>
+        
+      </div><div class="docs-entry" id="s-e38584dea046">
+        <div><a href="#s-e38584dea046">cancelSoon</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L818">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> cancelSoon(fut: <span class="hljs-type">FutureBase</span>, cb: <span class="hljs-type">CallbackFunc</span>, udata: <span class="hljs-type">pointer</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-1b9555864ef9">
+        <div><a href="#s-1b9555864ef9">cancelSoon</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L821">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> cancelSoon(fut: <span class="hljs-type">FutureBase</span>, cb: <span class="hljs-type">CallbackFunc</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-b6746342e2bc">
+        <div><a href="#s-b6746342e2bc">cancelSoon</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L824">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> cancelSoon(fut: <span class="hljs-type">FutureBase</span>, acb: <span class="hljs-type">AsyncCallback</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-650ba65731b0">
+        <div><a href="#s-650ba65731b0">cancelSoon</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L827">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> cancelSoon(fut: <span class="hljs-type">FutureBase</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-ab4022d683c8">
+        <div><a href="#s-ab4022d683c8">cancel</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L830">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> cancel(future: <span class="hljs-type">FutureBase</span>) <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-9dc20beb8612">
+        <div><a href="#s-9dc20beb8612">cancelAndWait</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L869">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> cancelAndWait(future: <span class="hljs-type">FutureBase</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>].<span class="hljs-type">Raising</span>([])</code></pre>
+        <div class="docs-description">Perform cancellation <code>future</code> return Future which will be completed when
+<code>future</code> become finished (completed with value, failed or cancelled).
+
+NOTE: Compared to the <code>tryCancel()</code> call, this procedure call guarantees
+that <code>future</code>will be finished (completed with value, failed or cancelled)
+as quickly as possible.</div>
+      </div><div class="docs-entry" id="s-40c8b5c03cba">
+        <div><a href="#s-40c8b5c03cba">cancelAndWait</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L878">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> cancelAndWait(future: <span class="hljs-type">SomeFuture</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>].<span class="hljs-type">Raising</span>([])</code></pre>
+        <div class="docs-description">Perform cancellation <code>future</code> return Future which will be completed when
+<code>future</code> become finished (completed with value, failed or cancelled).
+
+NOTE: Compared to the <code>tryCancel()</code> call, this procedure call guarantees
+that <code>future</code>will be finished (completed with value, failed or cancelled)
+as quickly as possible.</div>
+      </div><div class="docs-entry" id="s-eb21dd35247b">
+        <div><a href="#s-eb21dd35247b">cancelAndWait</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L887">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> cancelAndWait(futs: <span class="hljs-type">varargs</span>[<span class="hljs-type">FutureBase</span>]): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>].<span class="hljs-type">Raising</span>([])</code></pre>
+        <div class="docs-description">Perform cancellation of all the <code>futs</code>. Returns Future which will be
+completed when all the <code>futs</code> become finished (completed with value,
+failed or cancelled).
+
+NOTE: Compared to the <code>tryCancel()</code> call, this procedure call guarantees
+that all the <code>futs</code>will be finished (completed with value, failed or
+cancelled) as quickly as possible.
+
+NOTE: It is safe to pass finished futures in <code>futs</code> (completed with
+value, failed or cancelled).
+
+NOTE: If <code>futs</code> is an empty array, procedure returns completed Future.</div>
+      </div><div class="docs-entry" id="s-6fc198de8ad5">
+        <div><a href="#s-6fc198de8ad5">cancelAndWait</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L902">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">template</span> cancelAndWait(futs: openArray[<span class="hljs-type">SomeFuture</span>]): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>].<span class="hljs-type">Raising</span>([])</code></pre>
+        <div class="docs-description">Perform cancellation of all the <code>futs</code>. Returns Future which will be
+completed when all the <code>futs</code> become finished (completed with value,
+failed or cancelled).
+
+NOTE: Compared to the <code>tryCancel()</code> call, this procedure call guarantees
+that all the <code>futs</code>will be finished (completed with value, failed or
+cancelled) as quickly as possible.
+
+NOTE: It is safe to pass finished futures in <code>futs</code> (completed with
+value, failed or cancelled).
+
+NOTE: If <code>futs</code> is an empty array, procedure returns completed Future.</div>
+      </div></section><section id="kind-func"><h2>Functions <small>1</small></h2>
+      <div class="docs-entry" id="s-5408dae9abfd">
+        <div><a href="#s-5408dae9abfd">[]</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L42">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">func</span> `[]`(loc: <span class="hljs-type">array</span>[<span class="hljs-type">LocationKind</span>, <span class="hljs-keyword">ptr</span> <span class="hljs-type">SrcLoc</span>], v: <span class="hljs-type">int</span>): <span class="hljs-keyword">ptr</span> <span class="hljs-type">SrcLoc</span> <span class="hljs-meta">{.</span></code></pre>
+        
+      </div></section><section id="kind-type"><h2>Types <small>4</small></h2>
+      <div class="docs-entry" id="s-6f59b9ef25c6">
+        <div><a href="#s-6f59b9ef25c6">FutureStr</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L50">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">FutureStr</span>[T] = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">Future</span>[T]
+  gcholder*: <span class="hljs-type">string</span></code></pre>
+        <div class="docs-description">Deprecated</div>
+      </div><div class="docs-entry" id="s-f222a688e97e">
+        <div><a href="#s-f222a688e97e">FutureSeq</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L54">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">FutureSeq</span>[A, B] = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">Future</span>[A]
+  gcholder*: <span class="hljs-type">seq</span>[B]</code></pre>
+        <div class="docs-description">Deprecated</div>
+      </div><div class="docs-entry" id="s-7510848f62b5">
+        <div><a href="#s-7510848f62b5">FuturePendingError</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L58">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">FuturePendingError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">FutureError</span></code></pre>
+        <div class="docs-description">Error raised when trying to <code>read</code> a Future that is still pending</div>
+      </div><div class="docs-entry" id="s-a4ef6de5e314">
+        <div><a href="#s-a4ef6de5e314">FutureCompletedError</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L60">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">FutureCompletedError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">FutureError</span></code></pre>
+        <div class="docs-description">Error raised when trying access the error of a completed Future</div>
+      </div></section><section id="kind-proc"><h2>Procedures <small>49</small></h2>
+      <div class="docs-entry" id="s-e52e9eb8ef45">
+        <div><a href="#s-e52e9eb8ef45">done</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L135">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> done(future: <span class="hljs-type">FutureBase</span>): <span class="hljs-type">bool</span> <span class="hljs-meta">{.deprecated: &quot;Use `completed` instead&quot;.}</span></code></pre>
+        <div class="docs-description">This is an alias for <code>completed(future)</code> procedure.</div>
+      </div><div class="docs-entry" id="s-e8223e1f4b56">
+        <div><a href="#s-e8223e1f4b56">addCallback</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L301">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> addCallback(future: <span class="hljs-type">FutureBase</span>, cb: <span class="hljs-type">CallbackFunc</span>, udata: <span class="hljs-type">pointer</span>)</code></pre>
+        <div class="docs-description">Adds the callbacks proc to be called when the future completes.
+
+If future has already completed then <code>cb</code> will be called immediately.</div>
+      </div><div class="docs-entry" id="s-921849109ffc">
+        <div><a href="#s-921849109ffc">addCallback</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L314">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> addCallback(future: <span class="hljs-type">FutureBase</span>, cb: <span class="hljs-type">CallbackFunc</span>)</code></pre>
+        <div class="docs-description">Adds the callbacks proc to be called when the future completes.
+
+If future has already completed then <code>cb</code> will be called immediately.</div>
+      </div><div class="docs-entry" id="s-4baebf170799">
+        <div><a href="#s-4baebf170799">removeCallback</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L320">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> removeCallback(future: <span class="hljs-type">FutureBase</span>, cb: <span class="hljs-type">CallbackFunc</span>, udata: <span class="hljs-type">pointer</span>)</code></pre>
+        <div class="docs-description">Remove future from list of callbacks - this operation may be slow if there
+are many registered callbacks!</div>
+      </div><div class="docs-entry" id="s-67d8512ee1e2">
+        <div><a href="#s-67d8512ee1e2">removeCallback</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L333">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> removeCallback(future: <span class="hljs-type">FutureBase</span>, cb: <span class="hljs-type">CallbackFunc</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-b74b863491b7">
+        <div><a href="#s-b74b863491b7">callback=</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L336">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `callback=`(future: <span class="hljs-type">FutureBase</span>, cb: <span class="hljs-type">CallbackFunc</span>, udata: <span class="hljs-type">pointer</span>) <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-7324b50f830d">
+        <div><a href="#s-7324b50f830d">callback=</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L348">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `callback=`(future: <span class="hljs-type">FutureBase</span>, cb: <span class="hljs-type">CallbackFunc</span>) <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-67e87797ba5e">
+        <div><a href="#s-67e87797ba5e">cancelCallback=</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L357">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `cancelCallback=`(future: <span class="hljs-type">FutureBase</span>, cb: <span class="hljs-type">CallbackFunc</span>)</code></pre>
+        <div class="docs-description">Sets the callback procedure to be called when the future is cancelled.
+
+This callback will be called immediately as <code>future.cancel()</code> invoked and
+must be set before future is finished.</div>
+      </div><div class="docs-entry" id="s-2a39f2b18b4d">
+        <div><a href="#s-2a39f2b18b4d">futureContinue</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L369">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> futureContinue(fut: <span class="hljs-type">FutureBase</span>) <span class="hljs-meta">{.raises: [], gcsafe.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-866200538e4d">
+        <div><a href="#s-866200538e4d">futureContinue</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L376">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> futureContinue(fut: <span class="hljs-type">FutureBase</span>) <span class="hljs-meta">{.raises: [], gcsafe.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-00cce2b95632">
+        <div><a href="#s-00cce2b95632">read</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L571">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> read[T: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>](fut: <span class="hljs-type">Future</span>[T] ): lent T <span class="hljs-meta">{.raises: [CatchableError].}</span></code></pre>
+        <div class="docs-description">Retrieves the value of <code>fut</code>.
+
+If the future failed or was cancelled, the corresponding exception will be
+raised.
+
+If the future is still pending, <code><span class="hljs-type">FuturePendingError</span></code> will be raised.</div>
+      </div><div class="docs-entry" id="s-b7822903adae">
+        <div><a href="#s-b7822903adae">read</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L583">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> read(fut: <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>]) <span class="hljs-meta">{.raises: [CatchableError].}</span></code></pre>
+        <div class="docs-description">Checks that <code>fut</code> completed.
+
+If the future failed or was cancelled, the corresponding exception will be
+raised.
+
+If the future is still pending, <code><span class="hljs-type">FuturePendingError</span></code> will be raised.</div>
+      </div><div class="docs-entry" id="s-97443f8ec4fe">
+        <div><a href="#s-97443f8ec4fe">readError</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L595">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> readError(fut: <span class="hljs-type">FutureBase</span>): <span class="hljs-keyword">ref</span> <span class="hljs-type">CatchableError</span> <span class="hljs-meta">{.raises: [FutureError].}</span></code></pre>
+        <div class="docs-description">Retrieves the exception of the failed or cancelled <code>fut</code>.
+
+If the future was completed with a value, <code><span class="hljs-type">FutureCompletedError</span></code> will be
+raised.
+
+If the future is still pending, <code><span class="hljs-type">FuturePendingError</span></code> will be raised.</div>
+      </div><div class="docs-entry" id="s-08bafec38ab9">
+        <div><a href="#s-08bafec38ab9">waitFor</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L642">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> waitFor[T: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>](fut: <span class="hljs-type">Future</span>[T]): lent T <span class="hljs-meta">{.raises: [CatchableError].}</span></code></pre>
+        <div class="docs-description">Blocks the current thread of execution until <code>fut</code> has finished, returning
+its value.
+
+If the future failed or was cancelled, the corresponding exception will be
+raised.
+
+Must not be called recursively (from inside <code>async</code> procedures).
+
+See also <code>await</code>, <code><span class="hljs-type">Future</span>.read</code></div>
+      </div><div class="docs-entry" id="s-8260e7d04cb3">
+        <div><a href="#s-8260e7d04cb3">waitFor</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L654">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> waitFor(fut: <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>]) <span class="hljs-meta">{.raises: [CatchableError].}</span></code></pre>
+        <div class="docs-description">Blocks the current thread of execution until <code>fut</code> has finished.
+
+If the future failed or was cancelled, the corresponding exception will be
+raised.
+
+Must not be called recursively (from inside <code>async</code> procedures).
+
+See also <code>await</code>, <code><span class="hljs-type">Future</span>.read</code></div>
+      </div><div class="docs-entry" id="s-7b9c0ddf3024">
+        <div><a href="#s-7b9c0ddf3024">asyncSpawn</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L665">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> asyncSpawn(future: <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>])</code></pre>
+        <div class="docs-description">Spawns a new concurrent async task.
+
+Tasks may not raise exceptions or be cancelled - a <code><span class="hljs-type">Defect</span></code> will be
+raised when this happens.
+
+This should be used instead of <code><span class="hljs-keyword">discard</span></code> and <code>asyncCheck</code> when calling
+an <code>async</code> procedure without <code>await</code>, to ensure exceptions in the
+returned future are not silently discarded.
+
+Note, that if passed <code>future</code> is already finished, it will be checked
+and processed immediately.</div>
+      </div><div class="docs-entry" id="s-fe9f64a39a84">
+        <div><a href="#s-fe9f64a39a84">asyncCheck</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L691">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> asyncCheck[T](future: <span class="hljs-type">Future</span>[T]) <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-3c61e62dd1d7">
+        <div><a href="#s-3c61e62dd1d7">or</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L761">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `<span class="hljs-keyword">or</span>`[T, Y](fut1: <span class="hljs-type">Future</span>[T], fut2: <span class="hljs-type">Future</span>[Y]): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>]</code></pre>
+        <div class="docs-description">Returns a future which will complete once either <code>fut1</code> or <code>fut2</code>
+finish.
+
+If <code>fut1</code> or <code>fut2</code> future is failed, the result future will also be
+failed with an error stored in <code>fut1</code> or <code>fut2</code> respectively.
+
+If both <code>fut1</code> and <code>fut2</code> future are completed or failed, the result
+future will depend on the state of <code>fut1</code> future. So if <code>fut1</code> future
+is failed, the result future will also be failed, if <code>fut1</code> future is
+completed, the result future will also be completed.
+
+If cancelled, <code>fut1</code> and <code>fut2</code> futures WILL NOT BE cancelled.</div>
+      </div><div class="docs-entry" id="s-037472a29eb9">
+        <div><a href="#s-037472a29eb9">noCancel</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L917">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> noCancel[F: <span class="hljs-type">SomeFuture</span>](future: F): <span class="hljs-type">auto</span></code></pre>
+        <div class="docs-description">Prevent cancellation requests from propagating to <code>future</code> while
+forwarding its value or error when it finishes.
+
+This procedure should be used when you need to perform operations which
+should not be cancelled at all cost, for example closing sockets, pipes,
+connections or servers. Usually it become useful in exception or finally
+blocks.</div>
+      </div><div class="docs-entry" id="s-3357bf298a34">
+        <div><a href="#s-3357bf298a34">allFutures</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L962">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> allFutures(futs: <span class="hljs-type">varargs</span>[<span class="hljs-type">FutureBase</span>]): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-5bfacab759d5">
+        <div><a href="#s-5bfacab759d5">allFutures</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1000">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> allFutures[T](futs: <span class="hljs-type">varargs</span>[<span class="hljs-type">Future</span>[T]]): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-d8a72cbdc480">
+        <div><a href="#s-d8a72cbdc480">allFutures</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1011">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> allFutures[T, E](futs: <span class="hljs-type">varargs</span>[<span class="hljs-type">InternalRaisesFuture</span>[T, E]]): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-c64d75d4fd91">
+        <div><a href="#s-c64d75d4fd91">allFinished</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1022">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> allFinished[F: <span class="hljs-type">SomeFuture</span>](futs: <span class="hljs-type">varargs</span>[F]): <span class="hljs-type">Future</span>[<span class="hljs-type">seq</span>[F]] <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-5ac8895c38e0">
+        <div><a href="#s-5ac8895c38e0">one</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1115">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> one(fut0: <span class="hljs-type">SomeFuture</span>, futs: <span class="hljs-type">varargs</span>[<span class="hljs-type">SomeFuture</span>]): <span class="hljs-type">Future</span>[<span class="hljs-type">SomeFuture</span>] <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-b7c2d073a28b">
+        <div><a href="#s-b7c2d073a28b">one</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1130">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> one(futs: openArray[<span class="hljs-type">SomeFuture</span>]): <span class="hljs-type">Future</span>[<span class="hljs-type">SomeFuture</span>] <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-6f5e8f53a78f">
+        <div><a href="#s-6f5e8f53a78f">race</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1151">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> race(fut0: <span class="hljs-type">FutureBase</span>, futs: <span class="hljs-type">varargs</span>[<span class="hljs-type">FutureBase</span>]): <span class="hljs-type">Future</span>[<span class="hljs-type">FutureBase</span>] <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-b38c38441f11">
+        <div><a href="#s-b38c38441f11">one</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1164">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> one(_: typeof([])) <span class="hljs-meta">{.error: &quot;`one` requires at least one future&quot;.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-ab3c43d096c8">
+        <div><a href="#s-ab3c43d096c8">race</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1166">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> race(futs: openArray[<span class="hljs-type">FutureBase</span>]): <span class="hljs-type">Future</span>[<span class="hljs-type">FutureBase</span>] <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-db1dd019d34d">
+        <div><a href="#s-db1dd019d34d">race</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1185">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> race(fut0: <span class="hljs-type">SomeFuture</span>, futs: openArray[<span class="hljs-type">SomeFuture</span>]): <span class="hljs-type">Future</span>[<span class="hljs-type">SomeFuture</span>] <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-8ae6b957cf9a">
+        <div><a href="#s-8ae6b957cf9a">race</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1198">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> race(futs: openArray[<span class="hljs-type">SomeFuture</span>]): <span class="hljs-type">Future</span>[<span class="hljs-type">SomeFuture</span>] <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-5c01f74236ac">
+        <div><a href="#s-5c01f74236ac">race</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1217">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> race(_: typeof([])) <span class="hljs-meta">{.error: &quot;`race` requires at least one future&quot;.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-9925c1c349e6">
+        <div><a href="#s-9925c1c349e6">sleepAsync</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1257">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> sleepAsync(duration: <span class="hljs-type">Duration</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-baca870fa99f">
+        <div><a href="#s-baca870fa99f">sleepAsync</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1279">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> sleepAsync(ms: <span class="hljs-type">int</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-d914efca32e1">
+        <div><a href="#s-d914efca32e1">stepsAsync</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1284">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> stepsAsync(number: <span class="hljs-type">int</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-aca450e45f50">
+        <div><a href="#s-aca450e45f50">idleAsync</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1312">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> idleAsync(): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-6d945fbd91d1">
+        <div><a href="#s-6d945fbd91d1">withTimeout</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1331">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> withTimeout[T](fut: <span class="hljs-type">Future</span>[T], timeout: <span class="hljs-type">Duration</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">bool</span>] <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-8e804f3df621">
+        <div><a href="#s-8e804f3df621">withTimeout</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1407">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> withTimeout[T](fut: <span class="hljs-type">Future</span>[T], timeout: <span class="hljs-type">int</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">bool</span>] <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-ef71a35ecbcf">
+        <div><a href="#s-ef71a35ecbcf">wait</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1532">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> wait[T](fut: <span class="hljs-type">Future</span>[T], timeout = <span class="hljs-type">InfiniteDuration</span>): <span class="hljs-type">Future</span>[T]</code></pre>
+        <div class="docs-description">Returns a future which will complete once future <code>fut</code> completes
+or if timeout of <code>timeout</code> milliseconds has been expired.
+
+If <code>timeout</code> is <code>-<span class="hljs-number">1</span></code>, then statement <code>await wait(fut)</code> is
+equal to <code>await fut</code>.
+
+TODO: In case when <code>fut</code> got cancelled, what result Future[T]
+should return, because it can&#39;t be cancelled too.</div>
+      </div><div class="docs-entry" id="s-5a493f5eb8af">
+        <div><a href="#s-5a493f5eb8af">wait</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1549">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> wait[T](fut: <span class="hljs-type">Future</span>[T], timeout = -<span class="hljs-number">1</span>): <span class="hljs-type">Future</span>[T] <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-49c53d44ba23">
+        <div><a href="#s-49c53d44ba23">wait</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1558">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> wait[T](fut: <span class="hljs-type">Future</span>[T], deadline: <span class="hljs-type">SomeFuture</span>): <span class="hljs-type">Future</span>[T]</code></pre>
+        <div class="docs-description">Returns a future which will complete once future <code>fut</code> completes
+or if <code>deadline</code> future completes.
+
+If <code>deadline</code> future completes before future <code>fut</code> -
+<code><span class="hljs-type">AsyncTimeoutError</span></code> exception will be raised.
+
+Note: <code>deadline</code> future will not be cancelled and/or failed.
+
+Note: While <code>waitUntil(future)</code> operation is pending, please avoid any
+attempts to cancel future <code>fut</code>. If it happens <code>waitUntil()</code> could
+introduce undefined behavior - it could raise<code><span class="hljs-type">CancelledError</span></code> or
+<code><span class="hljs-type">AsyncTimeoutError</span></code>.
+
+If you need to cancel <code>future</code> - cancel <code>waitUntil(future)</code> instead.</div>
+      </div><div class="docs-entry" id="s-de178d0def54">
+        <div><a href="#s-de178d0def54">join</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1580">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> join(future: <span class="hljs-type">FutureBase</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-aa7d2718f134">
+        <div><a href="#s-aa7d2718f134">join</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1605">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> join(future: <span class="hljs-type">SomeFuture</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] <span class="hljs-meta">{.</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-7201d8814250">
+        <div><a href="#s-7201d8814250">read</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1679">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> read[T: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>, E](fut: <span class="hljs-type">InternalRaisesFuture</span>[T, E]): lent T</code></pre>
+        <div class="docs-description">Retrieves the value of <code>fut</code>.
+
+If the future failed or was cancelled, the corresponding exception will be
+raised.
+
+If the future is still pending, <code><span class="hljs-type">FuturePendingError</span></code> will be raised.</div>
+      </div><div class="docs-entry" id="s-2558ca88dc88">
+        <div><a href="#s-2558ca88dc88">read</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1691">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> read[E](fut: <span class="hljs-type">InternalRaisesFuture</span>[<span class="hljs-type">void</span>, E])</code></pre>
+        <div class="docs-description">Checks that <code>fut</code> completed.
+
+If the future failed or was cancelled, the corresponding exception will be
+raised.
+
+If the future is still pending, <code><span class="hljs-type">FuturePendingError</span></code> will be raised.</div>
+      </div><div class="docs-entry" id="s-7f814c967938">
+        <div><a href="#s-7f814c967938">waitFor</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1703">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> waitFor[T: <span class="hljs-keyword">not</span> <span class="hljs-type">void</span>; E](fut: <span class="hljs-type">InternalRaisesFuture</span>[T, E]): lent T</code></pre>
+        <div class="docs-description">Blocks the current thread of execution until <code>fut</code> has finished, returning
+its value.
+
+If the future failed or was cancelled, the corresponding exception will be
+raised.
+
+Must not be called recursively (from inside <code>async</code> procedures).
+
+See also <code>await</code>, <code><span class="hljs-type">Future</span>.read</code></div>
+      </div><div class="docs-entry" id="s-956f0123d53f">
+        <div><a href="#s-956f0123d53f">waitFor</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1715">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> waitFor[E](fut: <span class="hljs-type">InternalRaisesFuture</span>[<span class="hljs-type">void</span>, E])</code></pre>
+        <div class="docs-description">Blocks the current thread of execution until <code>fut</code> has finished.
+
+If the future failed or was cancelled, the corresponding exception will be
+raised.
+
+Must not be called recursively (from inside <code>async</code> procedures).
+
+See also <code>await</code>, <code><span class="hljs-type">Future</span>.read</code></div>
+      </div><div class="docs-entry" id="s-fc434e54b592">
+        <div><a href="#s-fc434e54b592">or</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1726">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `<span class="hljs-keyword">or</span>`[T, Y, <span class="hljs-type">E1</span>, <span class="hljs-type">E2</span>]( fut1: <span class="hljs-type">InternalRaisesFuture</span>[T, <span class="hljs-type">E1</span>], fut2: <span class="hljs-type">InternalRaisesFuture</span>[Y, <span class="hljs-type">E2</span>]): <span class="hljs-type">auto</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-702be7159d68">
+        <div><a href="#s-702be7159d68">wait</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1735">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> wait(fut: <span class="hljs-type">InternalRaisesFuture</span>, timeout = <span class="hljs-type">InfiniteDuration</span>): <span class="hljs-type">auto</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-4a6ffe40ce90">
+        <div><a href="#s-4a6ffe40ce90">wait</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L1748">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> wait(fut: <span class="hljs-type">InternalRaisesFuture</span>, deadline: <span class="hljs-type">SomeFuture</span>): <span class="hljs-type">auto</span></code></pre>
+        
+      </div></section><section id="kind-macro"><h2>Macros <small>2</small></h2>
+      <div class="docs-entry" id="s-f14ee32d6921">
+        <div><a href="#s-f14ee32d6921">internalRaiseIfError</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L493">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">macro</span> internalRaiseIfError(fut: <span class="hljs-type">FutureBase</span>, info: typed)</code></pre>
+        
+      </div><div class="docs-entry" id="s-13ccc580ab95">
+        <div><a href="#s-13ccc580ab95">internalRaiseIfError</a> <a href="https://github.com/status-im/nim-chronos/blob/40f8087c815403d64e3dd4044411022cc4bedd5b/chronos/internal/asyncfutures.nim#L507">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">macro</span> internalRaiseIfError(fut: <span class="hljs-type">InternalRaisesFuture</span>, raises, info: typed)</code></pre>
+        
+      </div></section>
+    </article></div></div>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

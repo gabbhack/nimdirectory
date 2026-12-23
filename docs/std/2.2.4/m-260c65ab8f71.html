@@ -1,0 +1,933 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>std/pcre · Standard library 2.2.4 · Nim Directory</title>
+  <meta name="description" content="std/pcre in Standard library 2.2.4. 204 API symbols, signatures and source links.">
+  <link rel="canonical" href="https://nimble.eu.org/docs/std/2.2.4/m-260c65ab8f71.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="std/pcre · Standard library 2.2.4 · Nim Directory">
+  <meta property="og:description" content="std/pcre in Standard library 2.2.4. 204 API symbols, signatures and source links.">
+  <meta property="og:url" content="https://nimble.eu.org/docs/std/2.2.4/m-260c65ab8f71.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="std/pcre · Standard library 2.2.4 · Nim Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="std/pcre · Standard library 2.2.4 · Nim Directory">
+  <meta name="twitter:description" content="std/pcre in Standard library 2.2.4. 204 API symbols, signatures and source links.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta name="twitter:image:alt" content="std/pcre · Standard library 2.2.4 · Nim Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
+    <div class="docs">
+    <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/std/2.2.4/">Standard library 2.2.4</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><a href="/docs/std/2.4.4/m-260c65ab8f71.html">2.4.4</a><strong aria-current="page">2.2.4</strong></nav>
+      <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-const">Constants</a><small>166</small></li><li><a href="#kind-type">Types</a><small>11</small></li><li><a href="#kind-proc">Procedures</a><small>27</small></li></ul></nav>
+      <details><summary>All modules · 181</summary><ul class="docs-list"><li><a href="/docs/std/2.2.4/m-cbc4d5016c6d.html">std/algorithm</a></li><li><a href="/docs/std/2.2.4/m-bd22201222b4.html">std/appdirs</a></li><li><a href="/docs/std/2.2.4/m-37d9f588f5f5.html">std/assertions</a></li><li><a href="/docs/std/2.2.4/m-8718bd20d8f6.html">std/asyncdispatch</a></li><li><a href="/docs/std/2.2.4/m-4660da1d55ff.html">std/asyncfile</a></li><li><a href="/docs/std/2.2.4/m-ba16b549390c.html">std/asyncfutures</a></li><li><a href="/docs/std/2.2.4/m-fc0fd624b33f.html">std/asynchttpserver</a></li><li><a href="/docs/std/2.2.4/m-5a4968d51cf0.html">std/asyncjs</a></li><li><a href="/docs/std/2.2.4/m-3d9f322d9a99.html">std/asyncmacro</a></li><li><a href="/docs/std/2.2.4/m-9f70fdd37f83.html">std/asyncnet</a></li><li><a href="/docs/std/2.2.4/m-ff61b8f2c9f9.html">std/asyncstreams</a></li><li><a href="/docs/std/2.2.4/m-d09847397079.html">std/atomics</a></li><li><a href="/docs/std/2.2.4/m-cc4f63a53ac1.html">std/base64</a></li><li><a href="/docs/std/2.2.4/m-90f02eea936d.html">std/bitops</a></li><li><a href="/docs/std/2.2.4/m-db4b2d71ffc9.html">std/browsers</a></li><li><a href="/docs/std/2.2.4/m-9dd025d7c659.html">std/cgi</a></li><li><a href="/docs/std/2.2.4/m-57e426e6eb31.html">std/chains</a></li><li><a href="/docs/std/2.2.4/m-e159a2050def.html">std/cmdline</a></li><li><a href="/docs/std/2.2.4/m-123aafda1f86.html">std/colors</a></li><li><a href="/docs/std/2.2.4/m-89173eb9858a.html">std/compilesettings</a></li><li><a href="/docs/std/2.2.4/m-4beb02970977.html">std/complex</a></li><li><a href="/docs/std/2.2.4/m-82ec20ade0c2.html">std/cookies</a></li><li><a href="/docs/std/2.2.4/m-ffb4a3e3dd69.html">std/coro</a></li><li><a href="/docs/std/2.2.4/m-3951d345226b.html">std/cpuinfo</a></li><li><a href="/docs/std/2.2.4/m-3ecfcf5c502f.html">std/cpuload</a></li><li><a href="/docs/std/2.2.4/m-82fda78bcf02.html">std/critbits</a></li><li><a href="/docs/std/2.2.4/m-d202c3a2e829.html">std/cstrutils</a></li><li><a href="/docs/std/2.2.4/m-dde4814af41d.html">std/decls</a></li><li><a href="/docs/std/2.2.4/m-8791c4b564f2.html">std/deques</a></li><li><a href="/docs/std/2.2.4/m-12fec15d2d24.html">std/dirs</a></li><li><a href="/docs/std/2.2.4/m-88b6e3afdd40.html">std/distros</a></li><li><a href="/docs/std/2.2.4/m-1651b2b7686b.html">std/dom</a></li><li><a href="/docs/std/2.2.4/m-13af0944cb60.html">std/dynlib</a></li><li><a href="/docs/std/2.2.4/m-b92dc6445ef8.html">std/editdistance</a></li><li><a href="/docs/std/2.2.4/m-b4aaff688b69.html">std/effecttraits</a></li><li><a href="/docs/std/2.2.4/m-63070542ba5c.html">std/encodings</a></li><li><a href="/docs/std/2.2.4/m-5e279f5abc2d.html">std/enumerate</a></li><li><a href="/docs/std/2.2.4/m-8f55c21d8ba1.html">std/enumutils</a></li><li><a href="/docs/std/2.2.4/m-3cc9919e8d5e.html">std/envvars</a></li><li><a href="/docs/std/2.2.4/m-44d2d189e746.html">std/epoll</a></li><li><a href="/docs/std/2.2.4/m-bb4b2ecfd196.html">std/exitprocs</a></li><li><a href="/docs/std/2.2.4/m-46ce252bbee7.html">std/fenv</a></li><li><a href="/docs/std/2.2.4/m-d290cebdb048.html">std/files</a></li><li><a href="/docs/std/2.2.4/m-592d600b418e.html">std/formatfloat</a></li><li><a href="/docs/std/2.2.4/m-9174d028ef85.html">std/genasts</a></li><li><a href="/docs/std/2.2.4/m-8f98e7617bc9.html">std/hashes</a></li><li><a href="/docs/std/2.2.4/m-146f69845986.html">std/heapqueue</a></li><li><a href="/docs/std/2.2.4/m-06996fb43b87.html">std/htmlgen</a></li><li><a href="/docs/std/2.2.4/m-d2dc5dceec72.html">std/htmlparser</a></li><li><a href="/docs/std/2.2.4/m-89519b45aad1.html">std/httpclient</a></li><li><a href="/docs/std/2.2.4/m-e28ca7f118c4.html">std/httpcore</a></li><li><a href="/docs/std/2.2.4/m-47770fa762b2.html">std/importutils</a></li><li><a href="/docs/std/2.2.4/m-3c1155289a00.html">std/inotify</a></li><li><a href="/docs/std/2.2.4/m-47f6340ba460.html">std/intsets</a></li><li><a href="/docs/std/2.2.4/m-0cfaf0226bf9.html">std/ioselectors_epoll</a></li><li><a href="/docs/std/2.2.4/m-9f0fbedfc896.html">std/ioselectors_kqueue</a></li><li><a href="/docs/std/2.2.4/m-44edcf89c323.html">std/ioselectors_poll</a></li><li><a href="/docs/std/2.2.4/m-0e904f4db754.html">std/ioselectors_select</a></li><li><a href="/docs/std/2.2.4/m-948a6ea8a920.html">std/isolation</a></li><li><a href="/docs/std/2.2.4/m-88eb442efd66.html">std/jsbigints</a></li><li><a href="/docs/std/2.2.4/m-73dff50a2be5.html">std/jsconsole</a></li><li><a href="/docs/std/2.2.4/m-dd3c7b5ad07b.html">std/jscore</a></li><li><a href="/docs/std/2.2.4/m-cc2473f886c7.html">std/jsfetch</a></li><li><a href="/docs/std/2.2.4/m-67d0640796d6.html">std/jsffi</a></li><li><a href="/docs/std/2.2.4/m-63f7655905f1.html">std/jsformdata</a></li><li><a href="/docs/std/2.2.4/m-ec193fa9f137.html">std/jsheaders</a></li><li><a href="/docs/std/2.2.4/m-14742d433bdc.html">std/json</a></li><li><a href="/docs/std/2.2.4/m-df899b74400a.html">std/jsonutils</a></li><li><a href="/docs/std/2.2.4/m-a5795e4fdb7f.html">std/jsre</a></li><li><a href="/docs/std/2.2.4/m-2aeba47f7570.html">std/kqueue</a></li><li><a href="/docs/std/2.2.4/m-e648ca1399cb.html">std/lenientops</a></li><li><a href="/docs/std/2.2.4/m-6a7d8a23a318.html">std/lexbase</a></li><li><a href="/docs/std/2.2.4/m-a12f8b55ae58.html">std/linenoise</a></li><li><a href="/docs/std/2.2.4/m-d861ab2c9df0.html">std/linux</a></li><li><a href="/docs/std/2.2.4/m-fdf1533a1724.html">std/lists</a></li><li><a href="/docs/std/2.2.4/m-05bbde871328.html">std/locks</a></li><li><a href="/docs/std/2.2.4/m-0118439b9152.html">std/logging</a></li><li><a href="/docs/std/2.2.4/m-2e5db01f0154.html">std/logic</a></li><li><a href="/docs/std/2.2.4/m-6ec2b2ffd5df.html">std/macrocache</a></li><li><a href="/docs/std/2.2.4/m-152f3299e4c0.html">std/macros</a></li><li><a href="/docs/std/2.2.4/m-c95b88ad4f94.html">std/marshal</a></li><li><a href="/docs/std/2.2.4/m-79435f2e7167.html">std/math</a></li><li><a href="/docs/std/2.2.4/m-289c185fb3cd.html">std/md5</a></li><li><a href="/docs/std/2.2.4/m-5ced7555443a.html">std/memfiles</a></li><li><a href="/docs/std/2.2.4/m-82c841095d0b.html">std/mimetypes</a></li><li><a href="/docs/std/2.2.4/m-edb327837147.html">std/monotimes</a></li><li><a href="/docs/std/2.2.4/m-28a609b47cac.html">std/nativesockets</a></li><li><a href="/docs/std/2.2.4/m-123d798b3975.html">std/net</a></li><li><a href="/docs/std/2.2.4/m-d1b064da8b48.html">std/nimprof</a></li><li><a href="/docs/std/2.2.4/m-bc3243faae4e.html">std/nre</a></li><li><a href="/docs/std/2.2.4/m-f41b2489d99a.html">std/objectdollar</a></li><li><a href="/docs/std/2.2.4/m-67e56047a199.html">std/oids</a></li><li><a href="/docs/std/2.2.4/m-4bbe89009e84.html">std/openssl</a></li><li><a href="/docs/std/2.2.4/m-2e9c0c86dd4d.html">std/options</a></li><li><a href="/docs/std/2.2.4/m-8ed10106605d.html">std/os</a></li><li><a href="/docs/std/2.2.4/m-c793a226a46e.html">std/oserrors</a></li><li><a href="/docs/std/2.2.4/m-c96b1ed9edac.html">std/osproc</a></li><li><a href="/docs/std/2.2.4/m-dc4f32766b17.html">std/outparams</a></li><li><a href="/docs/std/2.2.4/m-212e1ade23e9.html">std/packedsets</a></li><li><a href="/docs/std/2.2.4/m-656db060851a.html">std/parsecfg</a></li><li><a href="/docs/std/2.2.4/m-8d3b32a49fd2.html">std/parsecsv</a></li><li><a href="/docs/std/2.2.4/m-60065435e4f9.html">std/parsejson</a></li><li><a href="/docs/std/2.2.4/m-eb6241dba4f4.html">std/parseopt</a></li><li><a href="/docs/std/2.2.4/m-01ac84e1a50d.html">std/parsesql</a></li><li><a href="/docs/std/2.2.4/m-21ec27c4d180.html">std/parseutils</a></li><li><a href="/docs/std/2.2.4/m-cf3c60bb8666.html">std/parsexml</a></li><li><a href="/docs/std/2.2.4/m-eb1701abdcf6.html">std/pathnorm</a></li><li><a href="/docs/std/2.2.4/m-42187d8e75a1.html">std/paths</a></li><li><a href="/docs/std/2.2.4/m-260c65ab8f71.html">std/pcre</a></li><li><a href="/docs/std/2.2.4/m-834470add8bf.html">std/pegs</a></li><li><a href="/docs/std/2.2.4/m-c41c09133bbe.html">std/posix</a></li><li><a href="/docs/std/2.2.4/m-da8504f590bf.html">std/posix_freertos_consts</a></li><li><a href="/docs/std/2.2.4/m-c40f30ff467d.html">std/posix_haiku</a></li><li><a href="/docs/std/2.2.4/m-5c4e97913baf.html">std/posix_linux_amd64</a></li><li><a href="/docs/std/2.2.4/m-c1cbe4128704.html">std/posix_linux_amd64_consts</a></li><li><a href="/docs/std/2.2.4/m-3628558fe0ff.html">std/posix_macos_amd64</a></li><li><a href="/docs/std/2.2.4/m-124f717cf27d.html">std/posix_nintendoswitch</a></li><li><a href="/docs/std/2.2.4/m-ace70d6e098f.html">std/posix_nintendoswitch_consts</a></li><li><a href="/docs/std/2.2.4/m-de31a05a741f.html">std/posix_openbsd_amd64</a></li><li><a href="/docs/std/2.2.4/m-8e62b60c287d.html">std/posix_other</a></li><li><a href="/docs/std/2.2.4/m-7a3beb701491.html">std/posix_other_consts</a></li><li><a href="/docs/std/2.2.4/m-8abcd15ceed2.html">std/posix_utils</a></li><li><a href="/docs/std/2.2.4/m-5f912f84d43f.html">std/random</a></li><li><a href="/docs/std/2.2.4/m-732bbd87f64e.html">std/rationals</a></li><li><a href="/docs/std/2.2.4/m-bb692b68faee.html">std/re</a></li><li><a href="/docs/std/2.2.4/m-bdc19bcf1518.html">std/reservedmem</a></li><li><a href="/docs/std/2.2.4/m-188e4f02c777.html">std/rlocks</a></li><li><a href="/docs/std/2.2.4/m-447e1df2f3b5.html">std/ropes</a></li><li><a href="/docs/std/2.2.4/m-f43c651d9e30.html">std/rtarrays</a></li><li><a href="/docs/std/2.2.4/m-1372142d85c3.html">std/selectors</a></li><li><a href="/docs/std/2.2.4/m-5bcacc6f2c56.html">std/sequtils</a></li><li><a href="/docs/std/2.2.4/m-02028d3ed3a6.html">std/sets</a></li><li><a href="/docs/std/2.2.4/m-d16024709782.html">std/setutils</a></li><li><a href="/docs/std/2.2.4/m-9da99a9a36e2.html">std/sha1</a></li><li><a href="/docs/std/2.2.4/m-b9dec97cfea2.html">std/sharedlist</a></li><li><a href="/docs/std/2.2.4/m-8e9f8e76a722.html">std/sharedtables</a></li><li><a href="/docs/std/2.2.4/m-598ed1fd7fcf.html">std/socketstreams</a></li><li><a href="/docs/std/2.2.4/m-2e08cb9b8b05.html">std/ssl_certs</a></li><li><a href="/docs/std/2.2.4/m-10cc14b4f7ae.html">std/ssl_config</a></li><li><a href="/docs/std/2.2.4/m-d02c2fb5f8b7.html">std/stackframes</a></li><li><a href="/docs/std/2.2.4/m-d2ac8e293625.html">std/staticos</a></li><li><a href="/docs/std/2.2.4/m-d06610073370.html">std/stats</a></li><li><a href="/docs/std/2.2.4/m-5526ac76682c.html">std/strbasics</a></li><li><a href="/docs/std/2.2.4/m-f11c2c914b65.html">std/streams</a></li><li><a href="/docs/std/2.2.4/m-f9e684ac80f7.html">std/streamwrapper</a></li><li><a href="/docs/std/2.2.4/m-41e0f628f509.html">std/strformat</a></li><li><a href="/docs/std/2.2.4/m-63ee5cff6c8f.html">std/strmisc</a></li><li><a href="/docs/std/2.2.4/m-41b140463ade.html">std/strscans</a></li><li><a href="/docs/std/2.2.4/m-c48a9f785e5a.html">std/strtabs</a></li><li><a href="/docs/std/2.2.4/m-ad8c647a76e9.html">std/strutils</a></li><li><a href="/docs/std/2.2.4/m-45269214f0d8.html">std/sugar</a></li><li><a href="/docs/std/2.2.4/m-43cad6c53dab.html">std/symlinks</a></li><li><a href="/docs/std/2.2.4/m-5654978e663c.html">std/syncio</a></li><li><a href="/docs/std/2.2.4/m-0cfe551c570c.html">std/sysatomics</a></li><li><a href="/docs/std/2.2.4/m-61a8e333d8ed.html">std/sysrand</a></li><li><a href="/docs/std/2.2.4/m-c7ae564e6108.html">std/system</a></li><li><a href="/docs/std/2.2.4/m-2590cea3d1e8.html">std/tableimpl</a></li><li><a href="/docs/std/2.2.4/m-1847303fe789.html">std/tables</a></li><li><a href="/docs/std/2.2.4/m-b297f8938d5c.html">std/tasks</a></li><li><a href="/docs/std/2.2.4/m-febbb1932f1c.html">std/tempfiles</a></li><li><a href="/docs/std/2.2.4/m-eb1ea9401277.html">std/terminal</a></li><li><a href="/docs/std/2.2.4/m-75117e2b47dc.html">std/termios</a></li><li><a href="/docs/std/2.2.4/m-d1ad82f00dce.html">std/threadpool</a></li><li><a href="/docs/std/2.2.4/m-4312c4d5284d.html">std/times</a></li><li><a href="/docs/std/2.2.4/m-43b28c80ca2d.html">std/tinyc</a></li><li><a href="/docs/std/2.2.4/m-7f92d57aad43.html">std/typedthreads</a></li><li><a href="/docs/std/2.2.4/m-abd3a10386cf.html">std/typeinfo</a></li><li><a href="/docs/std/2.2.4/m-dddc0583d16f.html">std/typetraits</a></li><li><a href="/docs/std/2.2.4/m-13155beae11f.html">std/unicode</a></li><li><a href="/docs/std/2.2.4/m-ca782abcff12.html">std/unidecode</a></li><li><a href="/docs/std/2.2.4/m-5743174b7c8b.html">std/unittest</a></li><li><a href="/docs/std/2.2.4/m-1745c2e05055.html">std/uri</a></li><li><a href="/docs/std/2.2.4/m-f875cb1ad0a4.html">std/varints</a></li><li><a href="/docs/std/2.2.4/m-0c722f9010f9.html">std/vmutils</a></li><li><a href="/docs/std/2.2.4/m-c95c18cbc335.html">std/volatile</a></li><li><a href="/docs/std/2.2.4/m-2b2250c9e2b3.html">std/widestrs</a></li><li><a href="/docs/std/2.2.4/m-eac9a0950e09.html">std/with</a></li><li><a href="/docs/std/2.2.4/m-803b746c9e64.html">std/wordwrap</a></li><li><a href="/docs/std/2.2.4/m-37ff387a2324.html">std/wrapnils</a></li><li><a href="/docs/std/2.2.4/m-d25147dc1134.html">std/xmlparser</a></li><li><a href="/docs/std/2.2.4/m-0958e0402f55.html">std/xmltree</a></li></ul></details>
+    </aside>
+    <article><h1>std/pcre</h1><p>Source index · <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim">View source ↗</a></p>
+    
+    
+    <section id="kind-const"><h2>Constants <small>166</small></h2>
+      <div class="docs-entry" id="s-d98727cd9cd4">
+        <div><a href="#s-d98727cd9cd4">PCRE_MAJOR</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L13">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">PCRE_MAJOR</span> = <span class="hljs-number">8</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-d35670091f67">
+        <div><a href="#s-d35670091f67">PCRE_MINOR</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L14">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">PCRE_MINOR</span> = <span class="hljs-number">36</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-af32d7621a1f">
+        <div><a href="#s-af32d7621a1f">PCRE_PRERELEASE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L15">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">PCRE_PRERELEASE</span> = <span class="hljs-literal">true</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-12b852bc2663">
+        <div><a href="#s-12b852bc2663">PCRE_DATE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L16">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">PCRE_DATE</span> = <span class="hljs-string">&quot;2014-09-26&quot;</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-e8ceb8a7db3e">
+        <div><a href="#s-e8ceb8a7db3e">CASELESS</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L57">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">CASELESS</span>          = <span class="hljs-number">0x00000001</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-f6462f573998">
+        <div><a href="#s-f6462f573998">MULTILINE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L58">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">MULTILINE</span>         = <span class="hljs-number">0x00000002</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-c85d2425dc49">
+        <div><a href="#s-c85d2425dc49">DOTALL</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L59">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">DOTALL</span>            = <span class="hljs-number">0x00000004</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-365d562aa0c4">
+        <div><a href="#s-365d562aa0c4">EXTENDED</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L60">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">EXTENDED</span>          = <span class="hljs-number">0x00000008</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-7f6e868ff14f">
+        <div><a href="#s-7f6e868ff14f">ANCHORED</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L61">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ANCHORED</span>          = <span class="hljs-number">0x00000010</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-15d0e3109650">
+        <div><a href="#s-15d0e3109650">DOLLAR_ENDONLY</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L62">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">DOLLAR_ENDONLY</span>    = <span class="hljs-number">0x00000020</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-a1305e0cfd4c">
+        <div><a href="#s-a1305e0cfd4c">EXTRA</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L63">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">EXTRA</span>             = <span class="hljs-number">0x00000040</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-391212a69da1">
+        <div><a href="#s-391212a69da1">NOTBOL</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L64">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">NOTBOL</span>            = <span class="hljs-number">0x00000080</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-f4f61fa97a58">
+        <div><a href="#s-f4f61fa97a58">NOTEOL</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L65">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">NOTEOL</span>            = <span class="hljs-number">0x00000100</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-e6dc867c9634">
+        <div><a href="#s-e6dc867c9634">UNGREEDY</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L66">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UNGREEDY</span>          = <span class="hljs-number">0x00000200</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-2ecd241c3a47">
+        <div><a href="#s-2ecd241c3a47">NOTEMPTY</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L67">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">NOTEMPTY</span>          = <span class="hljs-number">0x00000400</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-e8695de4f1e0">
+        <div><a href="#s-e8695de4f1e0">UTF8</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L68">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8</span>              = <span class="hljs-number">0x00000800</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-16a8124038bb">
+        <div><a href="#s-16a8124038bb">UTF16</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L69">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF16</span>             = <span class="hljs-number">0x00000800</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-8353994e06a9">
+        <div><a href="#s-8353994e06a9">UTF32</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L70">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF32</span>             = <span class="hljs-number">0x00000800</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-7405a5adeaa5">
+        <div><a href="#s-7405a5adeaa5">NO_AUTO_CAPTURE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L71">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">NO_AUTO_CAPTURE</span>   = <span class="hljs-number">0x00001000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-f1b1d95f1a2c">
+        <div><a href="#s-f1b1d95f1a2c">NO_UTF8_CHECK</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L72">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">NO_UTF8_CHECK</span>     = <span class="hljs-number">0x00002000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-16d6932d7bbf">
+        <div><a href="#s-16d6932d7bbf">NO_UTF16_CHECK</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L73">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">NO_UTF16_CHECK</span>    = <span class="hljs-number">0x00002000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-49d39b8d0cc6">
+        <div><a href="#s-49d39b8d0cc6">NO_UTF32_CHECK</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L74">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">NO_UTF32_CHECK</span>    = <span class="hljs-number">0x00002000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-e11cf02fd696">
+        <div><a href="#s-e11cf02fd696">AUTO_CALLOUT</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L75">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">AUTO_CALLOUT</span>      = <span class="hljs-number">0x00004000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-43629e08b8fa">
+        <div><a href="#s-43629e08b8fa">PARTIAL_SOFT</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L76">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">PARTIAL_SOFT</span>      = <span class="hljs-number">0x00008000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-86bb89b09de1">
+        <div><a href="#s-86bb89b09de1">PARTIAL</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L77">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">PARTIAL</span>           = <span class="hljs-number">0x00008000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-c8187b083981">
+        <div><a href="#s-c8187b083981">NEVER_UTF</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L81">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">NEVER_UTF</span>         = <span class="hljs-number">0x00010000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-4f985f67879b">
+        <div><a href="#s-4f985f67879b">DFA_SHORTEST</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L82">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">DFA_SHORTEST</span>      = <span class="hljs-number">0x00010000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-c56df45b0afb">
+        <div><a href="#s-c56df45b0afb">NO_AUTO_POSSESS</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L86">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">NO_AUTO_POSSESS</span>   = <span class="hljs-number">0x00020000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-d6e8e22b1533">
+        <div><a href="#s-d6e8e22b1533">DFA_RESTART</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L87">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">DFA_RESTART</span>       = <span class="hljs-number">0x00020000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-7e7e061fefdb">
+        <div><a href="#s-7e7e061fefdb">FIRSTLINE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L90">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">FIRSTLINE</span>         = <span class="hljs-number">0x00040000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-159ef90ef8fb">
+        <div><a href="#s-159ef90ef8fb">DUPNAMES</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L91">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">DUPNAMES</span>          = <span class="hljs-number">0x00080000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-cf043b411db6">
+        <div><a href="#s-cf043b411db6">NEWLINE_CR</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L92">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">NEWLINE_CR</span>        = <span class="hljs-number">0x00100000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-4c4e66ce4e2e">
+        <div><a href="#s-4c4e66ce4e2e">NEWLINE_LF</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L93">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">NEWLINE_LF</span>        = <span class="hljs-number">0x00200000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-d99fc172150a">
+        <div><a href="#s-d99fc172150a">NEWLINE_CRLF</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L94">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">NEWLINE_CRLF</span>      = <span class="hljs-number">0x00300000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-fc8c3f0a9ce7">
+        <div><a href="#s-fc8c3f0a9ce7">NEWLINE_ANY</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L95">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">NEWLINE_ANY</span>       = <span class="hljs-number">0x00400000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-8b65503a4a89">
+        <div><a href="#s-8b65503a4a89">NEWLINE_ANYCRLF</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L96">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">NEWLINE_ANYCRLF</span>   = <span class="hljs-number">0x00500000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-bdc84dea3c2a">
+        <div><a href="#s-bdc84dea3c2a">BSR_ANYCRLF</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L97">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">BSR_ANYCRLF</span>       = <span class="hljs-number">0x00800000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-5d2a0d1ec260">
+        <div><a href="#s-5d2a0d1ec260">BSR_UNICODE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L98">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">BSR_UNICODE</span>       = <span class="hljs-number">0x01000000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-45064ef8becf">
+        <div><a href="#s-45064ef8becf">JAVASCRIPT_COMPAT</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L99">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">JAVASCRIPT_COMPAT</span> = <span class="hljs-number">0x02000000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-85a41a69db59">
+        <div><a href="#s-85a41a69db59">NO_START_OPTIMIZE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L100">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">NO_START_OPTIMIZE</span> = <span class="hljs-number">0x04000000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-92f76b28c26e">
+        <div><a href="#s-92f76b28c26e">NO_START_OPTIMISE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L101">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">NO_START_OPTIMISE</span> = <span class="hljs-number">0x04000000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-81885f8309e1">
+        <div><a href="#s-81885f8309e1">PARTIAL_HARD</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L102">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">PARTIAL_HARD</span>      = <span class="hljs-number">0x08000000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-964dd4dbe33e">
+        <div><a href="#s-964dd4dbe33e">NOTEMPTY_ATSTART</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L103">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">NOTEMPTY_ATSTART</span>  = <span class="hljs-number">0x10000000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-1c9b8ca031fe">
+        <div><a href="#s-1c9b8ca031fe">UCP</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L104">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UCP</span>               = <span class="hljs-number">0x20000000</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-33d36692a652">
+        <div><a href="#s-33d36692a652">ERROR_NOMATCH</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L108">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_NOMATCH</span>          =  -<span class="hljs-number">1</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-dc208a2c21c8">
+        <div><a href="#s-dc208a2c21c8">ERROR_NULL</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L109">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_NULL</span>             =  -<span class="hljs-number">2</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-213ec5740eee">
+        <div><a href="#s-213ec5740eee">ERROR_BADOPTION</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L110">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_BADOPTION</span>        =  -<span class="hljs-number">3</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-c1f702b0f8ef">
+        <div><a href="#s-c1f702b0f8ef">ERROR_BADMAGIC</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L111">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_BADMAGIC</span>         =  -<span class="hljs-number">4</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-732549a73720">
+        <div><a href="#s-732549a73720">ERROR_UNKNOWN_OPCODE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L112">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_UNKNOWN_OPCODE</span>   =  -<span class="hljs-number">5</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-7ed5b91f6590">
+        <div><a href="#s-7ed5b91f6590">ERROR_UNKNOWN_NODE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L113">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_UNKNOWN_NODE</span>     =  -<span class="hljs-number">5</span></code></pre>
+        <div class="docs-description">For backward compatibility</div>
+      </div><div class="docs-entry" id="s-475348ac439a">
+        <div><a href="#s-475348ac439a">ERROR_NOMEMORY</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L114">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_NOMEMORY</span>         =  -<span class="hljs-number">6</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-b199c31a385e">
+        <div><a href="#s-b199c31a385e">ERROR_NOSUBSTRING</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L115">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_NOSUBSTRING</span>      =  -<span class="hljs-number">7</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-45fd5c3d41dd">
+        <div><a href="#s-45fd5c3d41dd">ERROR_MATCHLIMIT</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L116">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_MATCHLIMIT</span>       =  -<span class="hljs-number">8</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-752b40fa7089">
+        <div><a href="#s-752b40fa7089">ERROR_CALLOUT</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L117">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_CALLOUT</span>          =  -<span class="hljs-number">9</span></code></pre>
+        <div class="docs-description">Never used by PCRE itself</div>
+      </div><div class="docs-entry" id="s-c6649977a66c">
+        <div><a href="#s-c6649977a66c">ERROR_BADUTF8</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L118">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_BADUTF8</span>          = -<span class="hljs-number">10</span></code></pre>
+        <div class="docs-description">Same for 8/16/32</div>
+      </div><div class="docs-entry" id="s-2787af0a07e9">
+        <div><a href="#s-2787af0a07e9">ERROR_BADUTF16</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L119">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_BADUTF16</span>         = -<span class="hljs-number">10</span></code></pre>
+        <div class="docs-description">Same for 8/16/32</div>
+      </div><div class="docs-entry" id="s-43df52d74464">
+        <div><a href="#s-43df52d74464">ERROR_BADUTF32</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L120">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_BADUTF32</span>         = -<span class="hljs-number">10</span></code></pre>
+        <div class="docs-description">Same for 8/16/32</div>
+      </div><div class="docs-entry" id="s-3ba34c9430a0">
+        <div><a href="#s-3ba34c9430a0">ERROR_BADUTF8_OFFSET</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L121">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_BADUTF8_OFFSET</span>   = -<span class="hljs-number">11</span></code></pre>
+        <div class="docs-description">Same for 8/16</div>
+      </div><div class="docs-entry" id="s-9869d593620d">
+        <div><a href="#s-9869d593620d">ERROR_BADUTF16_OFFSET</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L122">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_BADUTF16_OFFSET</span>  = -<span class="hljs-number">11</span></code></pre>
+        <div class="docs-description">Same for 8/16</div>
+      </div><div class="docs-entry" id="s-e96cf8fdeb36">
+        <div><a href="#s-e96cf8fdeb36">ERROR_PARTIAL</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L123">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_PARTIAL</span>          = -<span class="hljs-number">12</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-c2114e835637">
+        <div><a href="#s-c2114e835637">ERROR_BADPARTIAL</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L124">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_BADPARTIAL</span>       = -<span class="hljs-number">13</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-1f58cb5f4466">
+        <div><a href="#s-1f58cb5f4466">ERROR_INTERNAL</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L125">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_INTERNAL</span>         = -<span class="hljs-number">14</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-becc3031e72c">
+        <div><a href="#s-becc3031e72c">ERROR_BADCOUNT</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L126">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_BADCOUNT</span>         = -<span class="hljs-number">15</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-3105449dd0b5">
+        <div><a href="#s-3105449dd0b5">ERROR_DFA_UITEM</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L127">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_DFA_UITEM</span>        = -<span class="hljs-number">16</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-dac1baa003ca">
+        <div><a href="#s-dac1baa003ca">ERROR_DFA_UCOND</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L128">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_DFA_UCOND</span>        = -<span class="hljs-number">17</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-ac38e47baf6d">
+        <div><a href="#s-ac38e47baf6d">ERROR_DFA_UMLIMIT</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L129">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_DFA_UMLIMIT</span>      = -<span class="hljs-number">18</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-7ac6262610fc">
+        <div><a href="#s-7ac6262610fc">ERROR_DFA_WSSIZE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L130">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_DFA_WSSIZE</span>       = -<span class="hljs-number">19</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-7c6e7a7792ed">
+        <div><a href="#s-7c6e7a7792ed">ERROR_DFA_RECURSE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L131">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_DFA_RECURSE</span>      = -<span class="hljs-number">20</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-dfafea37b2a9">
+        <div><a href="#s-dfafea37b2a9">ERROR_RECURSIONLIMIT</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L132">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_RECURSIONLIMIT</span>   = -<span class="hljs-number">21</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-b72c799e72b6">
+        <div><a href="#s-b72c799e72b6">ERROR_NULLWSLIMIT</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L133">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_NULLWSLIMIT</span>      = -<span class="hljs-number">22</span></code></pre>
+        <div class="docs-description">No longer actually used</div>
+      </div><div class="docs-entry" id="s-84c43e143865">
+        <div><a href="#s-84c43e143865">ERROR_BADNEWLINE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L134">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_BADNEWLINE</span>       = -<span class="hljs-number">23</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-cd75f4e68c46">
+        <div><a href="#s-cd75f4e68c46">ERROR_BADOFFSET</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L135">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_BADOFFSET</span>        = -<span class="hljs-number">24</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-4c611cd5dd09">
+        <div><a href="#s-4c611cd5dd09">ERROR_SHORTUTF8</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L136">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_SHORTUTF8</span>        = -<span class="hljs-number">25</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-5ec100cfcd1f">
+        <div><a href="#s-5ec100cfcd1f">ERROR_SHORTUTF16</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L137">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_SHORTUTF16</span>       = -<span class="hljs-number">25</span></code></pre>
+        <div class="docs-description">Same for 8/16</div>
+      </div><div class="docs-entry" id="s-7c464c32aa1b">
+        <div><a href="#s-7c464c32aa1b">ERROR_RECURSELOOP</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L138">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_RECURSELOOP</span>      = -<span class="hljs-number">26</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-4d6c677df89e">
+        <div><a href="#s-4d6c677df89e">ERROR_JIT_STACKLIMIT</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L139">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_JIT_STACKLIMIT</span>   = -<span class="hljs-number">27</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-c480f3f8f919">
+        <div><a href="#s-c480f3f8f919">ERROR_BADMODE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L140">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_BADMODE</span>          = -<span class="hljs-number">28</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-f502abe623ec">
+        <div><a href="#s-f502abe623ec">ERROR_BADENDIANNESS</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L141">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_BADENDIANNESS</span>    = -<span class="hljs-number">29</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-a0c2a7f3e604">
+        <div><a href="#s-a0c2a7f3e604">ERROR_DFA_BADRESTART</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L142">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_DFA_BADRESTART</span>   = -<span class="hljs-number">30</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-0005d8674012">
+        <div><a href="#s-0005d8674012">ERROR_JIT_BADOPTION</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L143">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_JIT_BADOPTION</span>    = -<span class="hljs-number">31</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-ae27195107d9">
+        <div><a href="#s-ae27195107d9">ERROR_BADLENGTH</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L144">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_BADLENGTH</span>        = -<span class="hljs-number">32</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-8cfc1f022049">
+        <div><a href="#s-8cfc1f022049">ERROR_UNSET</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L145">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">ERROR_UNSET</span>            = -<span class="hljs-number">33</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-4e94a9cc58d5">
+        <div><a href="#s-4e94a9cc58d5">UTF8_ERR0</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L149">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR0</span>  =  <span class="hljs-number">0</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-aa62d07159db">
+        <div><a href="#s-aa62d07159db">UTF8_ERR1</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L150">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR1</span>  =  <span class="hljs-number">1</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-a66fa1f62121">
+        <div><a href="#s-a66fa1f62121">UTF8_ERR2</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L151">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR2</span>  =  <span class="hljs-number">2</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-887b99b3f7aa">
+        <div><a href="#s-887b99b3f7aa">UTF8_ERR3</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L152">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR3</span>  =  <span class="hljs-number">3</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-2e7aa2c860a1">
+        <div><a href="#s-2e7aa2c860a1">UTF8_ERR4</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L153">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR4</span>  =  <span class="hljs-number">4</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-34fcd211eb67">
+        <div><a href="#s-34fcd211eb67">UTF8_ERR5</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L154">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR5</span>  =  <span class="hljs-number">5</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-e5dad2ca5e1c">
+        <div><a href="#s-e5dad2ca5e1c">UTF8_ERR6</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L155">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR6</span>  =  <span class="hljs-number">6</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-d34676cbaa3e">
+        <div><a href="#s-d34676cbaa3e">UTF8_ERR7</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L156">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR7</span>  =  <span class="hljs-number">7</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-90719910bdea">
+        <div><a href="#s-90719910bdea">UTF8_ERR8</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L157">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR8</span>  =  <span class="hljs-number">8</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-a0c8514faf7b">
+        <div><a href="#s-a0c8514faf7b">UTF8_ERR9</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L158">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR9</span>  =  <span class="hljs-number">9</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-0795a83a23fa">
+        <div><a href="#s-0795a83a23fa">UTF8_ERR10</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L159">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR10</span> = <span class="hljs-number">10</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-1a5310380339">
+        <div><a href="#s-1a5310380339">UTF8_ERR11</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L160">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR11</span> = <span class="hljs-number">11</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-00c5fc88a0d7">
+        <div><a href="#s-00c5fc88a0d7">UTF8_ERR12</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L161">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR12</span> = <span class="hljs-number">12</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-fb82c1503cfe">
+        <div><a href="#s-fb82c1503cfe">UTF8_ERR13</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L162">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR13</span> = <span class="hljs-number">13</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-bd38a0d1cd7d">
+        <div><a href="#s-bd38a0d1cd7d">UTF8_ERR14</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L163">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR14</span> = <span class="hljs-number">14</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-f23c979a2e5d">
+        <div><a href="#s-f23c979a2e5d">UTF8_ERR15</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L164">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR15</span> = <span class="hljs-number">15</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-8ffa20dc382f">
+        <div><a href="#s-8ffa20dc382f">UTF8_ERR16</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L165">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR16</span> = <span class="hljs-number">16</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-0c1b4cd2b947">
+        <div><a href="#s-0c1b4cd2b947">UTF8_ERR17</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L166">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR17</span> = <span class="hljs-number">17</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-3f35176e4db7">
+        <div><a href="#s-3f35176e4db7">UTF8_ERR18</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L167">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR18</span> = <span class="hljs-number">18</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-918773c21827">
+        <div><a href="#s-918773c21827">UTF8_ERR19</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L168">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR19</span> = <span class="hljs-number">19</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-89fc2bd43127">
+        <div><a href="#s-89fc2bd43127">UTF8_ERR20</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L169">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR20</span> = <span class="hljs-number">20</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-300f95efb82a">
+        <div><a href="#s-300f95efb82a">UTF8_ERR21</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L170">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR21</span> = <span class="hljs-number">21</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-ab803caad912">
+        <div><a href="#s-ab803caad912">UTF8_ERR22</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L171">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF8_ERR22</span> = <span class="hljs-number">22</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-5d31a4ae2b84">
+        <div><a href="#s-5d31a4ae2b84">UTF16_ERR0</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L175">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF16_ERR0</span> = <span class="hljs-number">0</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-c1c9400a6c19">
+        <div><a href="#s-c1c9400a6c19">UTF16_ERR1</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L176">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF16_ERR1</span> = <span class="hljs-number">1</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-f4d92ebed8d1">
+        <div><a href="#s-f4d92ebed8d1">UTF16_ERR2</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L177">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF16_ERR2</span> = <span class="hljs-number">2</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-4bfd06892614">
+        <div><a href="#s-4bfd06892614">UTF16_ERR3</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L178">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF16_ERR3</span> = <span class="hljs-number">3</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-07e258527a69">
+        <div><a href="#s-07e258527a69">UTF16_ERR4</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L179">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF16_ERR4</span> = <span class="hljs-number">4</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-38c4f1bb1199">
+        <div><a href="#s-38c4f1bb1199">UTF32_ERR0</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L183">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF32_ERR0</span> = <span class="hljs-number">0</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-0add1b0e1dba">
+        <div><a href="#s-0add1b0e1dba">UTF32_ERR1</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L184">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF32_ERR1</span> = <span class="hljs-number">1</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-d4510208cd72">
+        <div><a href="#s-d4510208cd72">UTF32_ERR2</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L185">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF32_ERR2</span> = <span class="hljs-number">2</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-fdd2193e27e9">
+        <div><a href="#s-fdd2193e27e9">UTF32_ERR3</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L186">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">UTF32_ERR3</span> = <span class="hljs-number">3</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-8b74e43aa43e">
+        <div><a href="#s-8b74e43aa43e">INFO_OPTIONS</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L190">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_OPTIONS</span>             =  <span class="hljs-number">0</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-f7d08215c3d9">
+        <div><a href="#s-f7d08215c3d9">INFO_SIZE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L191">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_SIZE</span>                =  <span class="hljs-number">1</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-d868e18e2f8f">
+        <div><a href="#s-d868e18e2f8f">INFO_CAPTURECOUNT</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L192">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_CAPTURECOUNT</span>        =  <span class="hljs-number">2</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-b52229b8444f">
+        <div><a href="#s-b52229b8444f">INFO_BACKREFMAX</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L193">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_BACKREFMAX</span>          =  <span class="hljs-number">3</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-b217b4f52da0">
+        <div><a href="#s-b217b4f52da0">INFO_FIRSTBYTE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L194">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_FIRSTBYTE</span>           =  <span class="hljs-number">4</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-de5905099d48">
+        <div><a href="#s-de5905099d48">INFO_FIRSTCHAR</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L195">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_FIRSTCHAR</span>           =  <span class="hljs-number">4</span></code></pre>
+        <div class="docs-description">For backwards compatibility</div>
+      </div><div class="docs-entry" id="s-1bb151a6ac5d">
+        <div><a href="#s-1bb151a6ac5d">INFO_FIRSTTABLE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L196">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_FIRSTTABLE</span>          =  <span class="hljs-number">5</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-f6f1a01c384c">
+        <div><a href="#s-f6f1a01c384c">INFO_LASTLITERAL</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L197">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_LASTLITERAL</span>         =  <span class="hljs-number">6</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-71c08f419453">
+        <div><a href="#s-71c08f419453">INFO_NAMEENTRYSIZE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L198">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_NAMEENTRYSIZE</span>       =  <span class="hljs-number">7</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-7bfdc69b514b">
+        <div><a href="#s-7bfdc69b514b">INFO_NAMECOUNT</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L199">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_NAMECOUNT</span>           =  <span class="hljs-number">8</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-2995736a2f84">
+        <div><a href="#s-2995736a2f84">INFO_NAMETABLE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L200">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_NAMETABLE</span>           =  <span class="hljs-number">9</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-c1d05bab354a">
+        <div><a href="#s-c1d05bab354a">INFO_STUDYSIZE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L201">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_STUDYSIZE</span>           = <span class="hljs-number">10</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-427a17c607df">
+        <div><a href="#s-427a17c607df">INFO_DEFAULT_TABLES</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L202">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_DEFAULT_TABLES</span>      = <span class="hljs-number">11</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-ae0dcadfc85d">
+        <div><a href="#s-ae0dcadfc85d">INFO_OKPARTIAL</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L203">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_OKPARTIAL</span>           = <span class="hljs-number">12</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-ff93a24e22db">
+        <div><a href="#s-ff93a24e22db">INFO_JCHANGED</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L204">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_JCHANGED</span>            = <span class="hljs-number">13</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-1b7b7a6dfdea">
+        <div><a href="#s-1b7b7a6dfdea">INFO_HASCRORLF</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L205">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_HASCRORLF</span>           = <span class="hljs-number">14</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-d35bd62b31b0">
+        <div><a href="#s-d35bd62b31b0">INFO_MINLENGTH</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L206">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_MINLENGTH</span>           = <span class="hljs-number">15</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-9125ce05ffc6">
+        <div><a href="#s-9125ce05ffc6">INFO_JIT</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L207">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_JIT</span>                 = <span class="hljs-number">16</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-13346686ff90">
+        <div><a href="#s-13346686ff90">INFO_JITSIZE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L208">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_JITSIZE</span>             = <span class="hljs-number">17</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-c37280c746e8">
+        <div><a href="#s-c37280c746e8">INFO_MAXLOOKBEHIND</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L209">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_MAXLOOKBEHIND</span>       = <span class="hljs-number">18</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-ffead1a9cd32">
+        <div><a href="#s-ffead1a9cd32">INFO_FIRSTCHARACTER</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L210">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_FIRSTCHARACTER</span>      = <span class="hljs-number">19</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-c514a1c9b79f">
+        <div><a href="#s-c514a1c9b79f">INFO_FIRSTCHARACTERFLAGS</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L211">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_FIRSTCHARACTERFLAGS</span> = <span class="hljs-number">20</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-41372c6d0b9b">
+        <div><a href="#s-41372c6d0b9b">INFO_REQUIREDCHAR</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L212">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_REQUIREDCHAR</span>        = <span class="hljs-number">21</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-cb096212b27f">
+        <div><a href="#s-cb096212b27f">INFO_REQUIREDCHARFLAGS</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L213">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_REQUIREDCHARFLAGS</span>   = <span class="hljs-number">22</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-5d9e5f4c99ad">
+        <div><a href="#s-5d9e5f4c99ad">INFO_MATCHLIMIT</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L214">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_MATCHLIMIT</span>          = <span class="hljs-number">23</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-0b79505a37d9">
+        <div><a href="#s-0b79505a37d9">INFO_RECURSIONLIMIT</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L215">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_RECURSIONLIMIT</span>      = <span class="hljs-number">24</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-25a782c75034">
+        <div><a href="#s-25a782c75034">INFO_MATCH_EMPTY</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L216">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">INFO_MATCH_EMPTY</span>         = <span class="hljs-number">25</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-c90a209967d6">
+        <div><a href="#s-c90a209967d6">CONFIG_UTF8</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L221">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">CONFIG_UTF8</span>                   =  <span class="hljs-number">0</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-61e834fe3ea0">
+        <div><a href="#s-61e834fe3ea0">CONFIG_NEWLINE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L222">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">CONFIG_NEWLINE</span>                =  <span class="hljs-number">1</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-e1dfcdf1fc20">
+        <div><a href="#s-e1dfcdf1fc20">CONFIG_LINK_SIZE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L223">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">CONFIG_LINK_SIZE</span>              =  <span class="hljs-number">2</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-0867fc22d7fe">
+        <div><a href="#s-0867fc22d7fe">CONFIG_POSIX_MALLOC_THRESHOLD</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L224">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">CONFIG_POSIX_MALLOC_THRESHOLD</span> =  <span class="hljs-number">3</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-258bf9f4f7c0">
+        <div><a href="#s-258bf9f4f7c0">CONFIG_MATCH_LIMIT</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L225">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">CONFIG_MATCH_LIMIT</span>            =  <span class="hljs-number">4</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-657b5950ef6f">
+        <div><a href="#s-657b5950ef6f">CONFIG_STACKRECURSE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L226">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">CONFIG_STACKRECURSE</span>           =  <span class="hljs-number">5</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-d8d00c05e075">
+        <div><a href="#s-d8d00c05e075">CONFIG_UNICODE_PROPERTIES</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L227">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">CONFIG_UNICODE_PROPERTIES</span>     =  <span class="hljs-number">6</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-0b330ed03bdd">
+        <div><a href="#s-0b330ed03bdd">CONFIG_MATCH_LIMIT_RECURSION</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L228">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">CONFIG_MATCH_LIMIT_RECURSION</span>  =  <span class="hljs-number">7</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-1ee69f07e38e">
+        <div><a href="#s-1ee69f07e38e">CONFIG_BSR</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L229">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">CONFIG_BSR</span>                    =  <span class="hljs-number">8</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-a40ac9cfc669">
+        <div><a href="#s-a40ac9cfc669">CONFIG_JIT</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L230">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">CONFIG_JIT</span>                    =  <span class="hljs-number">9</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-84c8c2acad5c">
+        <div><a href="#s-84c8c2acad5c">CONFIG_UTF16</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L231">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">CONFIG_UTF16</span>                  = <span class="hljs-number">10</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-3aa73ea7054e">
+        <div><a href="#s-3aa73ea7054e">CONFIG_JITTARGET</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L232">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">CONFIG_JITTARGET</span>              = <span class="hljs-number">11</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-5501f91c9b50">
+        <div><a href="#s-5501f91c9b50">CONFIG_UTF32</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L233">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">CONFIG_UTF32</span>                  = <span class="hljs-number">12</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-302dc3f87796">
+        <div><a href="#s-302dc3f87796">CONFIG_PARENS_LIMIT</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L234">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">CONFIG_PARENS_LIMIT</span>           = <span class="hljs-number">13</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-20110466c7b1">
+        <div><a href="#s-20110466c7b1">STUDY_JIT_COMPILE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L239">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">STUDY_JIT_COMPILE</span>              = <span class="hljs-number">0x0001</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-9263cd4048e4">
+        <div><a href="#s-9263cd4048e4">STUDY_JIT_PARTIAL_SOFT_COMPILE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L240">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">STUDY_JIT_PARTIAL_SOFT_COMPILE</span> = <span class="hljs-number">0x0002</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-873fa5531c9b">
+        <div><a href="#s-873fa5531c9b">STUDY_JIT_PARTIAL_HARD_COMPILE</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L241">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">STUDY_JIT_PARTIAL_HARD_COMPILE</span> = <span class="hljs-number">0x0004</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-757ec89f8516">
+        <div><a href="#s-757ec89f8516">STUDY_EXTRA_NEEDED</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L242">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">STUDY_EXTRA_NEEDED</span>             = <span class="hljs-number">0x0008</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-767973b30c5f">
+        <div><a href="#s-767973b30c5f">EXTRA_STUDY_DATA</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L247">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">EXTRA_STUDY_DATA</span>            = <span class="hljs-number">0x0001</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-8160fbd0d46c">
+        <div><a href="#s-8160fbd0d46c">EXTRA_MATCH_LIMIT</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L248">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">EXTRA_MATCH_LIMIT</span>           = <span class="hljs-number">0x0002</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-27d0b3acd872">
+        <div><a href="#s-27d0b3acd872">EXTRA_CALLOUT_DATA</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L249">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">EXTRA_CALLOUT_DATA</span>          = <span class="hljs-number">0x0004</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-79d42dd66d2a">
+        <div><a href="#s-79d42dd66d2a">EXTRA_TABLES</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L250">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">EXTRA_TABLES</span>                = <span class="hljs-number">0x0008</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-03ffa26e4c13">
+        <div><a href="#s-03ffa26e4c13">EXTRA_MATCH_LIMIT_RECURSION</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L251">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">EXTRA_MATCH_LIMIT_RECURSION</span> = <span class="hljs-number">0x0010</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-f91822e51f10">
+        <div><a href="#s-f91822e51f10">EXTRA_MARK</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L252">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">EXTRA_MARK</span>                  = <span class="hljs-number">0x0020</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-34e432705121">
+        <div><a href="#s-34e432705121">EXTRA_EXECUTABLE_JIT</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L253">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">const</span> <span class="hljs-type">EXTRA_EXECUTABLE_JIT</span>        = <span class="hljs-number">0x0040</span></code></pre>
+        
+      </div></section><section id="kind-type"><h2>Types <small>11</small></h2>
+      <div class="docs-entry" id="s-ec9d8466be4b">
+        <div><a href="#s-ec9d8466be4b">Pcre</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L257">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Pcre</span> = <span class="hljs-keyword">object</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-a1c8efb3af31">
+        <div><a href="#s-a1c8efb3af31">Pcre16</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L258">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Pcre16</span> = <span class="hljs-keyword">object</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-8002c11fd30f">
+        <div><a href="#s-8002c11fd30f">Pcre32</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L259">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Pcre32</span> = <span class="hljs-keyword">object</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-337b8fdc470d">
+        <div><a href="#s-337b8fdc470d">JitStack</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L260">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">JitStack</span> = <span class="hljs-keyword">object</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-bfef4005cb39">
+        <div><a href="#s-bfef4005cb39">JitStack16</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L261">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">JitStack16</span> = <span class="hljs-keyword">object</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-ae42a577687e">
+        <div><a href="#s-ae42a577687e">JitStack32</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L262">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">JitStack32</span> = <span class="hljs-keyword">object</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-5963b1047f8a">
+        <div><a href="#s-5963b1047f8a">ExtraData</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L271">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ExtraData</span> = <span class="hljs-keyword">object</span>
+  flags*: <span class="hljs-type">clong</span>
+  study_data*: <span class="hljs-type">pointer</span>
+  match_limit*: <span class="hljs-type">clong</span>
+  callout_data*: <span class="hljs-type">pointer</span>
+  tables*: <span class="hljs-type">pointer</span>
+  match_limit_recursion*: <span class="hljs-type">clong</span>
+  mark*: <span class="hljs-type">pointer</span>
+  executable_jit*: <span class="hljs-type">pointer</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-c596c7f3b0a8">
+        <div><a href="#s-c596c7f3b0a8">CalloutBlock</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L286">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CalloutBlock</span> = <span class="hljs-keyword">object</span>
+  version*: <span class="hljs-type">cint</span>
+  callout_number*: <span class="hljs-type">cint</span>
+  offset_vector*: <span class="hljs-keyword">ptr</span> <span class="hljs-type">cint</span>
+  subject*: <span class="hljs-type">cstring</span>
+  subject_length*: <span class="hljs-type">cint</span>
+  start_match*: <span class="hljs-type">cint</span>
+  current_position*: <span class="hljs-type">cint</span>
+  capture_top*: <span class="hljs-type">cint</span>
+  capture_last*: <span class="hljs-type">cint</span>
+  callout_data*: <span class="hljs-type">pointer</span>
+  pattern_position*: <span class="hljs-type">cint</span>
+  next_item_length*: <span class="hljs-type">cint</span>
+  mark*: <span class="hljs-type">pointer</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-685db59cd7c6">
+        <div><a href="#s-685db59cd7c6">JitCallback</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L310">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">JitCallback</span> = <span class="hljs-keyword">proc</span> (a: <span class="hljs-type">pointer</span>): <span class="hljs-keyword">ptr</span> <span class="hljs-type">JitStack</span> <span class="hljs-meta">{.cdecl.}</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-fc06ab6a87d4">
+        <div><a href="#s-fc06ab6a87d4">PPcre</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L472">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">PPcre</span> <span class="hljs-meta">{.deprecated.}</span> = <span class="hljs-keyword">ptr</span> <span class="hljs-type">Pcre</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-2da89975cee9">
+        <div><a href="#s-2da89975cee9">PJitStack</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L473">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">PJitStack</span> <span class="hljs-meta">{.deprecated.}</span> = <span class="hljs-keyword">ptr</span> <span class="hljs-type">JitStack</span></code></pre>
+        
+      </div></section><section id="kind-proc"><h2>Procedures <small>27</small></h2>
+      <div class="docs-entry" id="s-ac33e65e5512">
+        <div><a href="#s-ac33e65e5512">compile</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L333">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> compile(pattern: <span class="hljs-type">cstring</span>, options: <span class="hljs-type">cint</span>, errptr: <span class="hljs-keyword">ptr</span> <span class="hljs-type">cstring</span>, erroffset: <span class="hljs-keyword">ptr</span> <span class="hljs-type">cint</span>, tableptr: <span class="hljs-type">pointer</span>): <span class="hljs-keyword">ptr</span> <span class="hljs-type">Pcre</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-cf8c512cbfb7">
+        <div><a href="#s-cf8c512cbfb7">compile2</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L339">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> compile2(pattern: <span class="hljs-type">cstring</span>, options: <span class="hljs-type">cint</span>, errorcodeptr: <span class="hljs-keyword">ptr</span> <span class="hljs-type">cint</span>, errptr: <span class="hljs-keyword">ptr</span> <span class="hljs-type">cstring</span>, erroffset: <span class="hljs-keyword">ptr</span> <span class="hljs-type">cint</span>, tableptr: <span class="hljs-type">pointer</span>): <span class="hljs-keyword">ptr</span> <span class="hljs-type">Pcre</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-459a1c2a173e">
+        <div><a href="#s-459a1c2a173e">config</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L346">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> config(what: <span class="hljs-type">cint</span>, where: <span class="hljs-type">pointer</span>): <span class="hljs-type">cint</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-d874bacf677a">
+        <div><a href="#s-d874bacf677a">copy_named_substring</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L349">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> copy_named_substring(code: <span class="hljs-keyword">ptr</span> <span class="hljs-type">Pcre</span>, subject: <span class="hljs-type">cstring</span>, ovector: <span class="hljs-keyword">ptr</span> <span class="hljs-type">cint</span>, stringcount: <span class="hljs-type">cint</span>, stringname: <span class="hljs-type">cstring</span>, buffer: <span class="hljs-type">cstring</span>, buffersize: <span class="hljs-type">cint</span>): <span class="hljs-type">cint</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-d2dcc10ec1b4">
+        <div><a href="#s-d2dcc10ec1b4">copy_substring</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L357">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> copy_substring(subject: <span class="hljs-type">cstring</span>, ovector: <span class="hljs-keyword">ptr</span> <span class="hljs-type">cint</span>, stringcount: <span class="hljs-type">cint</span>, stringnumber: <span class="hljs-type">cint</span>, buffer: <span class="hljs-type">cstring</span>, buffersize: <span class="hljs-type">cint</span>): <span class="hljs-type">cint</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-9816ccd821c0">
+        <div><a href="#s-9816ccd821c0">dfa_exec</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L364">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> dfa_exec(code: <span class="hljs-keyword">ptr</span> <span class="hljs-type">Pcre</span>, extra: <span class="hljs-keyword">ptr</span> <span class="hljs-type">ExtraData</span>, subject: <span class="hljs-type">cstring</span>, length: <span class="hljs-type">cint</span>, startoffset: <span class="hljs-type">cint</span>, options: <span class="hljs-type">cint</span>, ovector: <span class="hljs-keyword">ptr</span> <span class="hljs-type">cint</span>, ovecsize: <span class="hljs-type">cint</span>, workspace: <span class="hljs-keyword">ptr</span> <span class="hljs-type">cint</span>, wscount: <span class="hljs-type">cint</span>): <span class="hljs-type">cint</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-915884f0909e">
+        <div><a href="#s-915884f0909e">exec</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L375">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> exec(code: <span class="hljs-keyword">ptr</span> <span class="hljs-type">Pcre</span>, extra: <span class="hljs-keyword">ptr</span> <span class="hljs-type">ExtraData</span>, subject: <span class="hljs-type">cstring</span>, length: <span class="hljs-type">cint</span>, startoffset: <span class="hljs-type">cint</span>, options: <span class="hljs-type">cint</span>, ovector: <span class="hljs-keyword">ptr</span> <span class="hljs-type">cint</span>, ovecsize: <span class="hljs-type">cint</span>): <span class="hljs-type">cint</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-6bc9e83cd944">
+        <div><a href="#s-6bc9e83cd944">jit_exec</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L384">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> jit_exec(code: <span class="hljs-keyword">ptr</span> <span class="hljs-type">Pcre</span>, extra: <span class="hljs-keyword">ptr</span> <span class="hljs-type">ExtraData</span>, subject: <span class="hljs-type">cstring</span>, length: <span class="hljs-type">cint</span>, startoffset: <span class="hljs-type">cint</span>, options: <span class="hljs-type">cint</span>, ovector: <span class="hljs-keyword">ptr</span> <span class="hljs-type">cint</span>, ovecsize: <span class="hljs-type">cint</span>, jstack: <span class="hljs-keyword">ptr</span> <span class="hljs-type">JitStack</span>): <span class="hljs-type">cint</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-78fbbe99155d">
+        <div><a href="#s-78fbbe99155d">free_substring</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L394">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> free_substring(stringptr: <span class="hljs-type">cstring</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-7959f600e499">
+        <div><a href="#s-7959f600e499">free_substring_list</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L396">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> free_substring_list(stringptr: cstringArray)</code></pre>
+        
+      </div><div class="docs-entry" id="s-f18a2f0c16f7">
+        <div><a href="#s-f18a2f0c16f7">fullinfo</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L398">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> fullinfo(code: <span class="hljs-keyword">ptr</span> <span class="hljs-type">Pcre</span>, extra: <span class="hljs-keyword">ptr</span> <span class="hljs-type">ExtraData</span>, what: <span class="hljs-type">cint</span>, where: <span class="hljs-type">pointer</span>): <span class="hljs-type">cint</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-4546e29780bc">
+        <div><a href="#s-4546e29780bc">get_named_substring</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L403">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> get_named_substring(code: <span class="hljs-keyword">ptr</span> <span class="hljs-type">Pcre</span>, subject: <span class="hljs-type">cstring</span>, ovector: <span class="hljs-keyword">ptr</span> <span class="hljs-type">cint</span>, stringcount: <span class="hljs-type">cint</span>, stringname: <span class="hljs-type">cstring</span>, stringptr: cstringArray): <span class="hljs-type">cint</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-8a9a7904d463">
+        <div><a href="#s-8a9a7904d463">get_stringnumber</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L410">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> get_stringnumber(code: <span class="hljs-keyword">ptr</span> <span class="hljs-type">Pcre</span>, name: <span class="hljs-type">cstring</span>): <span class="hljs-type">cint</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-c31f36b282f9">
+        <div><a href="#s-c31f36b282f9">get_stringtable_entries</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L413">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> get_stringtable_entries(code: <span class="hljs-keyword">ptr</span> <span class="hljs-type">Pcre</span>, name: <span class="hljs-type">cstring</span>, first: cstringArray, last: cstringArray): <span class="hljs-type">cint</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-6f99aa2fe89a">
+        <div><a href="#s-6f99aa2fe89a">get_substring</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L418">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> get_substring(subject: <span class="hljs-type">cstring</span>, ovector: <span class="hljs-keyword">ptr</span> <span class="hljs-type">cint</span>, stringcount: <span class="hljs-type">cint</span>, stringnumber: <span class="hljs-type">cint</span>, stringptr: cstringArray): <span class="hljs-type">cint</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-f89e789fd82e">
+        <div><a href="#s-f89e789fd82e">get_substring_list</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L424">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> get_substring_list(subject: <span class="hljs-type">cstring</span>, ovector: <span class="hljs-keyword">ptr</span> <span class="hljs-type">cint</span>, stringcount: <span class="hljs-type">cint</span>, listptr: <span class="hljs-keyword">ptr</span> cstringArray): <span class="hljs-type">cint</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-03d85babce63">
+        <div><a href="#s-03d85babce63">maketables</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L429">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> maketables(): <span class="hljs-type">pointer</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-a06894227fb8">
+        <div><a href="#s-a06894227fb8">refcount</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L431">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> refcount(code: <span class="hljs-keyword">ptr</span> <span class="hljs-type">Pcre</span>, adjust: <span class="hljs-type">cint</span>): <span class="hljs-type">cint</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-7a7674c86eb3">
+        <div><a href="#s-7a7674c86eb3">study</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L434">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> study(code: <span class="hljs-keyword">ptr</span> <span class="hljs-type">Pcre</span>, options: <span class="hljs-type">cint</span>, errptr: <span class="hljs-keyword">ptr</span> <span class="hljs-type">cstring</span>): <span class="hljs-keyword">ptr</span> <span class="hljs-type">ExtraData</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-9fe632ade9f0">
+        <div><a href="#s-9fe632ade9f0">free_study</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L438">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> free_study(extra: <span class="hljs-keyword">ptr</span> <span class="hljs-type">ExtraData</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-7e99fc31fa5c">
+        <div><a href="#s-7e99fc31fa5c">version</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L440">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> version(): <span class="hljs-type">cstring</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-6b6c1c4b7b01">
+        <div><a href="#s-6b6c1c4b7b01">pattern_to_host_byte_order</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L444">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> pattern_to_host_byte_order(code: <span class="hljs-keyword">ptr</span> <span class="hljs-type">Pcre</span>, extra: <span class="hljs-keyword">ptr</span> <span class="hljs-type">ExtraData</span>, tables: <span class="hljs-type">pointer</span>): <span class="hljs-type">cint</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-9a640b677e48">
+        <div><a href="#s-9a640b677e48">jit_stack_alloc</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L450">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> jit_stack_alloc(startsize: <span class="hljs-type">cint</span>, maxsize: <span class="hljs-type">cint</span>): <span class="hljs-keyword">ptr</span> <span class="hljs-type">JitStack</span></code></pre>
+        
+      </div><div class="docs-entry" id="s-f0afaef1face">
+        <div><a href="#s-f0afaef1face">jit_stack_free</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L453">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> jit_stack_free(stack: <span class="hljs-keyword">ptr</span> <span class="hljs-type">JitStack</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-e2504c3e7165">
+        <div><a href="#s-e2504c3e7165">assign_jit_stack</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L455">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> assign_jit_stack(extra: <span class="hljs-keyword">ptr</span> <span class="hljs-type">ExtraData</span>, callback: <span class="hljs-type">JitCallback</span>, data: <span class="hljs-type">pointer</span>)</code></pre>
+        
+      </div><div class="docs-entry" id="s-4b47dec37f06">
+        <div><a href="#s-4b47dec37f06">jit_free_unused_memory</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L459">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> jit_free_unused_memory()</code></pre>
+        
+      </div><div class="docs-entry" id="s-ddaa68274daf">
+        <div><a href="#s-ddaa68274daf">study</a> <a href="https://github.com/nim-lang/Nim/blob/f7145dd26efeeeb6eeae6fff649db244d81b212d/lib/wrappers/pcre.nim#L463">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> study(code: <span class="hljs-keyword">ptr</span> <span class="hljs-type">Pcre</span>, options: <span class="hljs-type">cint</span>, errptr: <span class="hljs-keyword">var</span> <span class="hljs-type">cstring</span>): <span class="hljs-keyword">ptr</span> <span class="hljs-type">ExtraData</span> <span class="hljs-meta">{.deprecated.}</span></code></pre>
+        
+      </div></section>
+    </article></div></div>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

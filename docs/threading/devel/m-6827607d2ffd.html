@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>threading/atomics · threading devel · Nim Directory</title>
+  <meta name="description" content="threading/atomics in threading devel. 20 API symbols, signatures and source links.">
+  <link rel="canonical" href="https://nimble.eu.org/docs/threading/devel/m-6827607d2ffd.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="threading/atomics · threading devel · Nim Directory">
+  <meta property="og:description" content="threading/atomics in threading devel. 20 API symbols, signatures and source links.">
+  <meta property="og:url" content="https://nimble.eu.org/docs/threading/devel/m-6827607d2ffd.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="threading/atomics · threading devel · Nim Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="threading/atomics · threading devel · Nim Directory">
+  <meta name="twitter:description" content="threading/atomics in threading devel. 20 API symbols, signatures and source links.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta name="twitter:image:alt" content="threading/atomics · threading devel · Nim Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
+    <div class="docs">
+    <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/threading/devel/">threading devel</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">devel</strong></nav>
+      <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>2</small></li><li><a href="#kind-proc">Procedures</a><small>18</small></li></ul></nav>
+      <details><summary>All modules · 8</summary><ul class="docs-list"><li><a href="/docs/threading/devel/m-6827607d2ffd.html">threading/atomics</a></li><li><a href="/docs/threading/devel/m-051d23e4cea9.html">threading/barrier</a></li><li><a href="/docs/threading/devel/m-4f106f059e9b.html">threading/channels</a></li><li><a href="/docs/threading/devel/m-4db7df4f0388.html">threading/once</a></li><li><a href="/docs/threading/devel/m-77442d822f24.html">threading/rwlock</a></li><li><a href="/docs/threading/devel/m-28180ba31ed5.html">threading/semaphore</a></li><li><a href="/docs/threading/devel/m-ace0902c42e3.html">threading/smartptrs</a></li><li><a href="/docs/threading/devel/m-96e803f3971f.html">threading/waitgroups</a></li></ul></details>
+    </aside>
+    <article><h1>threading/atomics</h1><p>Source index · <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/atomics.nim">View source ↗</a></p>
+    
+    
+    <section id="kind-type"><h2>Types <small>2</small></h2>
+      <div class="docs-entry" id="s-78f30c40cf18">
+        <div><a href="#s-78f30c40cf18">Ordering</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/atomics.nim#L48">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Ordering</span> <span class="hljs-meta">{.pure.}</span> = <span class="hljs-keyword">enum</span></code></pre>
+        <div class="docs-description">Specifies how non-atomic operations can be reordered around atomic
+operations.</div>
+      </div><div class="docs-entry" id="s-cb69e50dd2e4">
+        <div><a href="#s-cb69e50dd2e4">Atomic</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/atomics.nim#L74">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">Atomic</span>[T: <span class="hljs-type">AtomType</span>] = <span class="hljs-keyword">distinct</span> T</code></pre>
+        <div class="docs-description">An atomic object with underlying type <code>T</code>.</div>
+      </div></section><section id="kind-proc"><h2>Procedures <small>18</small></h2>
+      <div class="docs-entry" id="s-fbe3e219efd4">
+        <div><a href="#s-fbe3e219efd4">=copy</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/atomics.nim#L76">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `=copy`[T](dst: <span class="hljs-keyword">var</span> <span class="hljs-type">Atomic</span>[T]; src: <span class="hljs-type">Atomic</span>[T])</code></pre>
+        
+      </div><div class="docs-entry" id="s-b4f31b86e359">
+        <div><a href="#s-b4f31b86e359">=sink</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/atomics.nim#L79">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `=sink`[T](dst: <span class="hljs-keyword">var</span> <span class="hljs-type">Atomic</span>[T]; src: <span class="hljs-type">Atomic</span>[T])</code></pre>
+        
+      </div><div class="docs-entry" id="s-07c30ad6bf22">
+        <div><a href="#s-07c30ad6bf22">load</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/atomics.nim#L82">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> load[T](location: <span class="hljs-keyword">var</span> <span class="hljs-type">Atomic</span>[T]; order: <span class="hljs-type">Ordering</span> = <span class="hljs-type">SeqCst</span>): T</code></pre>
+        <div class="docs-description">Atomically obtains the value of the atomic object.</div>
+      </div><div class="docs-entry" id="s-1d93dbc7b985">
+        <div><a href="#s-1d93dbc7b985">store</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/atomics.nim#L86">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> store[T](location: <span class="hljs-keyword">var</span> <span class="hljs-type">Atomic</span>[T]; desired: T; order: <span class="hljs-type">Ordering</span> = <span class="hljs-type">SeqCst</span>)</code></pre>
+        <div class="docs-description">Atomically replaces the value of the atomic object with the <code>desired</code>
+value.</div>
+      </div><div class="docs-entry" id="s-b6a5aaff36dc">
+        <div><a href="#s-b6a5aaff36dc">exchange</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/atomics.nim#L91">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> exchange[T](location: <span class="hljs-keyword">var</span> <span class="hljs-type">Atomic</span>[T]; desired: T; order: <span class="hljs-type">Ordering</span> = <span class="hljs-type">SeqCst</span>): T</code></pre>
+        <div class="docs-description">Atomically replaces the value of the atomic object with the <code>desired</code>
+value and returns the old value.</div>
+      </div><div class="docs-entry" id="s-f2d3ff50c6f9">
+        <div><a href="#s-f2d3ff50c6f9">compareExchange</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/atomics.nim#L97">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> compareExchange[T](location: <span class="hljs-keyword">var</span> <span class="hljs-type">Atomic</span>[T]; expected: <span class="hljs-keyword">var</span> T; desired: T; order: <span class="hljs-type">Ordering</span> = <span class="hljs-type">SeqCst</span>): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Atomically compares the value of the atomic object with the <code>expected</code>
+value and performs exchange with the <code>desired</code> one if equal or load if
+not. Returns true if the exchange was successful.</div>
+      </div><div class="docs-entry" id="s-6c4c09ce15d2">
+        <div><a href="#s-6c4c09ce15d2">compareExchange</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/atomics.nim#L105">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> compareExchange[T](location: <span class="hljs-keyword">var</span> <span class="hljs-type">Atomic</span>[T]; expected: <span class="hljs-keyword">var</span> T; desired: T; success, failure: <span class="hljs-type">Ordering</span>): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Same as above, but allows for different memory orders for success and
+failure.</div>
+      </div><div class="docs-entry" id="s-8f58e7f5b322">
+        <div><a href="#s-8f58e7f5b322">compareExchangeWeak</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/atomics.nim#L112">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> compareExchangeWeak[T](location: <span class="hljs-keyword">var</span> <span class="hljs-type">Atomic</span>[T]; expected: <span class="hljs-keyword">var</span> T; desired: T; order: <span class="hljs-type">Ordering</span> = <span class="hljs-type">SeqCst</span>): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Same as above, but is allowed to fail spuriously.</div>
+      </div><div class="docs-entry" id="s-a3a0b5f7e6a3">
+        <div><a href="#s-a3a0b5f7e6a3">compareExchangeWeak</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/atomics.nim#L118">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> compareExchangeWeak[T](location: <span class="hljs-keyword">var</span> <span class="hljs-type">Atomic</span>[T]; expected: <span class="hljs-keyword">var</span> T; desired: T; success, failure: <span class="hljs-type">Ordering</span>): <span class="hljs-type">bool</span></code></pre>
+        <div class="docs-description">Same as above, but allows for different memory orders for success and
+failure.</div>
+      </div><div class="docs-entry" id="s-f8da55af5cca">
+        <div><a href="#s-f8da55af5cca">fetchAdd</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/atomics.nim#L127">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> fetchAdd[T: <span class="hljs-type">SomeInteger</span>](location: <span class="hljs-keyword">var</span> <span class="hljs-type">Atomic</span>[T]; value: T; order: <span class="hljs-type">Ordering</span> = <span class="hljs-type">SeqCst</span>): T</code></pre>
+        <div class="docs-description">Atomically adds a <code>value</code> to the atomic integer and returns the
+original value.</div>
+      </div><div class="docs-entry" id="s-7e404316408c">
+        <div><a href="#s-7e404316408c">fetchSub</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/atomics.nim#L133">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> fetchSub[T: <span class="hljs-type">SomeInteger</span>](location: <span class="hljs-keyword">var</span> <span class="hljs-type">Atomic</span>[T]; value: T; order: <span class="hljs-type">Ordering</span> = <span class="hljs-type">SeqCst</span>): T</code></pre>
+        <div class="docs-description">Atomically subtracts a <code>value</code> to the atomic integer and returns the
+original value.</div>
+      </div><div class="docs-entry" id="s-cd300df53f38">
+        <div><a href="#s-cd300df53f38">fetchAnd</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/atomics.nim#L139">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> fetchAnd[T: <span class="hljs-type">SomeInteger</span>](location: <span class="hljs-keyword">var</span> <span class="hljs-type">Atomic</span>[T]; value: T; order: <span class="hljs-type">Ordering</span> = <span class="hljs-type">SeqCst</span>): T</code></pre>
+        <div class="docs-description">Atomically replaces the atomic integer with it&#39;s bitwise AND
+with the specified <code>value</code> and returns the original value.</div>
+      </div><div class="docs-entry" id="s-350344f2614d">
+        <div><a href="#s-350344f2614d">fetchOr</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/atomics.nim#L145">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> fetchOr[T: <span class="hljs-type">SomeInteger</span>](location: <span class="hljs-keyword">var</span> <span class="hljs-type">Atomic</span>[T]; value: T; order: <span class="hljs-type">Ordering</span> = <span class="hljs-type">SeqCst</span>): T</code></pre>
+        <div class="docs-description">Atomically replaces the atomic integer with it&#39;s bitwise OR
+with the specified <code>value</code> and returns the original value.</div>
+      </div><div class="docs-entry" id="s-ea46c211348f">
+        <div><a href="#s-ea46c211348f">fetchXor</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/atomics.nim#L151">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> fetchXor[T: <span class="hljs-type">SomeInteger</span>](location: <span class="hljs-keyword">var</span> <span class="hljs-type">Atomic</span>[T]; value: T; order: <span class="hljs-type">Ordering</span> = <span class="hljs-type">SeqCst</span>): T</code></pre>
+        <div class="docs-description">Atomically replaces the atomic integer with it&#39;s bitwise XOR
+with the specified <code>value</code> and returns the original value.</div>
+      </div><div class="docs-entry" id="s-447a7f5c0b53">
+        <div><a href="#s-447a7f5c0b53">atomicInc</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/atomics.nim#L157">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> atomicInc[T: <span class="hljs-type">SomeInteger</span>](location: <span class="hljs-keyword">var</span> <span class="hljs-type">Atomic</span>[T]; value: T = <span class="hljs-number">1</span>) <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Atomically increments the atomic integer by some <code>value</code>.</div>
+      </div><div class="docs-entry" id="s-f61097b75f2e">
+        <div><a href="#s-f61097b75f2e">atomicDec</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/atomics.nim#L162">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> atomicDec[T: <span class="hljs-type">SomeInteger</span>](location: <span class="hljs-keyword">var</span> <span class="hljs-type">Atomic</span>[T]; value: T = <span class="hljs-number">1</span>) <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Atomically decrements the atomic integer by some <code>value</code>.</div>
+      </div><div class="docs-entry" id="s-f832b43a0a5f">
+        <div><a href="#s-f832b43a0a5f">+=</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/atomics.nim#L167">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `+=`[T: <span class="hljs-type">SomeInteger</span>](location: <span class="hljs-keyword">var</span> <span class="hljs-type">Atomic</span>[T]; value: T) <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Atomically increments the atomic integer by some <code>value</code>.</div>
+      </div><div class="docs-entry" id="s-6506a93036b5">
+        <div><a href="#s-6506a93036b5">-=</a> <a href="https://github.com/nim-lang/threading/blob/7744efbb8cd622950146890f0bea26311b1958f4/threading/atomics.nim#L171">Source ↗</a></div>
+        <pre><code><span class="hljs-keyword">proc</span> `-=`[T: <span class="hljs-type">SomeInteger</span>](location: <span class="hljs-keyword">var</span> <span class="hljs-type">Atomic</span>[T]; value: T) <span class="hljs-meta">{.inline.}</span></code></pre>
+        <div class="docs-description">Atomically decrements the atomic integer by some <code>value</code>.</div>
+      </div></section>
+    </article></div></div>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 10:19 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>
