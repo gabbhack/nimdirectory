@@ -10,9 +10,9 @@ let buildTime = today.format("yyyy-MM-dd HH:mm 'UTC'")
 proc boardList(board: Board, limit: int): string =
   compileTemplateFile(getScriptDir() / "templates/ranking.nimja", escapeWith = htmlEscape)
 
-proc ecosystemPage(count: int, data: Analytics): string =
+proc ecosystemPage(count: int, data: Analytics, path, dashboard: string): string =
   let title = "Nim ecosystem · Nim Package Directory"
-  let canonical = origin & "/analytics.html"
+  let canonical = origin & path
   let image = origin & "/previews/analytics.jpg"
   let description = "The Nim ecosystem in numbers: package rankings, new projects, release activity, downloads and the dependencies behind Nim libraries."
   compileTemplateFile(getScriptDir() / "templates/analytics.nimja", escapeWith = htmlEscape)
@@ -76,7 +76,9 @@ proc main() =
     writeFile(packageDir / pkg.id & ".html", packagePage(pkg, position, catalogId, panels[pkg.id]))
 
   writeFile("public/index.html", homePage(packages.len, data))
-  writeFile("public/analytics.html", ecosystemPage(packages.len, data))
+  createDir("public/analytics")
+  for path, dashboard in parseFile(".cache/dashboards.json"):
+    writeFile("public" & path, ecosystemPage(packages.len, data, path, dashboard.getStr))
   writeFile("public/about.html", aboutPage())
   copyFile("node_modules/fuse.js/dist/fuse.basic.min.mjs", "public/js/fuse.js")
   copyFile("node_modules/fuse.js/LICENSE", "public/js/fuse.LICENSE.txt")

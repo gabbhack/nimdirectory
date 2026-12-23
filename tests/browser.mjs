@@ -302,6 +302,7 @@ try {
   assert(await $('#month-0').isVisible());
   await $('.ix-range a[href="/analytics/7d.html"]').click();
   await page.waitForURL('**/analytics/7d.html');
+  await (await import('./analytics-header-browser.mjs')).testAnalyticsHeader(page);
   for (const path of ['/weekly/', '/years/', '/author/example.html', '/categories/web.html', '/compilers.html']) {
     await page.goto(path);
     await $('h1').first().waitFor();
