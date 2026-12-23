@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,28 +59,35 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:libp2p"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:libp2p"
            data-pagefind-sort="catalog:1231" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">libp2p</h1>
-      <span class="version">2.5.0</span>
+      <h1 itemprop="name">libp2p</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/iftech/nim-libp2p">
+      <span class="version">dev 2.5.0</span>
       
       
     </div>
-    <p>libp2p implementation in Nim</p>
+    <p itemprop="description">libp2p implementation in Nim</p>
+    <div class="package-actions">
+      <button type="button" data-follow="libp2p" hidden>☆ Follow</button>
+      <button type="button" data-compare="libp2p">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=library">library</a>
+        <a class="tag" href="/categories/library.html">library</a>
       
-        <a class="tag" href="/?tag=networking">networking</a>
+        <a class="tag" href="/categories/networking.html">networking</a>
       
-        <a class="tag" href="/?tag=libp2p">libp2p</a>
+        <a class="tag" href="/categories/libp2p.html">libp2p</a>
       
-        <a class="tag" href="/?tag=ipfs">ipfs</a>
+        <a class="tag" href="/categories/ipfs.html">ipfs</a>
       
-        <a class="tag" href="/?tag=ethereum">ethereum</a>
+        <a class="tag" href="/categories/ethereum.html">ethereum</a>
       
     </div>
   </section>
@@ -108,62 +124,117 @@
         
         <span role="status" id="copy-result"></span>
         <div class="project-links">
-          <a href="https://github.com/vacp2p/nim-libp2p">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          <a href="https://github.com/iftech/nim-libp2p">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
           
-          
+          <a href="https://github.com/vacp2p/nim-libp2p">Website <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
         </div>
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Status Research &amp; Development GmbH</dd>
-          <dt>Owner</dt> <dd>vacp2p</dd>
-          <dt>License</dt> <dd>Apache License 2.0</dd>
-          <dt>Last commit</dt> <dd>2026-12-22</dd>
+          <dt>Owner</dt> <dd><a href="/author/iftech.html">iftech</a></dd>
+          <dt>License</dt> <dd>Apache-2.0</dd>
+          <dt>Last commit</dt> <dd>2026-12-23</dd>
           <dt>Stars</dt> <dd>330</dd>
           
           <dt>Forks</dt> <dd>79</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.5.2">v2.5.2</a></dd>
-          <dt>Manifest</dt> <dd><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p.nimble">libp2p.nimble</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.2.14</dd>
+          <dt>Development</dt> <dd>2.5.0</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.5.2">v2.5.2</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v2.5.2</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p.nimble">libp2p.nimble</a></dd>
           
         </dl>
       </details>
       
         <details class="related">
-          <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <summary>Requirements (16)</summary>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.2.14</a></li>
+            
+              <li><a href="/pkg/nimcrypto.html">nimcrypto &gt;= 0.6.0</a></li>
+            
+              <li><a href="/pkg/bearssl.html">bearssl &gt;= 0.2.7</a></li>
+            
+              <li><a href="/pkg/boringssl.html">https://github.com/vacp2p/nim-boringssl &gt;= 0.0.17</a></li>
+            
+              <li><a href="/pkg/chronicles.html">chronicles &gt;= 0.12.3</a></li>
+            
+              <li><a href="/pkg/chronos.html">chronos &gt;= 4.6.0</a></li>
+            
+              <li><a href="/pkg/metrics.html">metrics &gt;= 0.2.2</a></li>
+            
+              <li><a href="/pkg/secp256k1.html">secp256k1</a></li>
+            
+              <li><a href="/pkg/stew.html">stew &gt;= 0.4.2</a></li>
+            
+              <li><a href="/pkg/results.html">results</a></li>
+            
+              <li><a href="/pkg/serialization.html">serialization &gt;= 0.5.0</a></li>
+            
+              <li><a href="/pkg/json_serialization.html">json_serialization &gt;= 0.4.4</a></li>
+            
+              <li><a href="/pkg/lsquic.html">lsquic &gt;= 0.13.0</a></li>
+            
+              <li><a href="/pkg/protobuf_serialization.html">protobuf_serialization &gt;= 0.6.2</a></li>
+            
+              <li><a href="/pkg/websock.html">https://github.com/status-im/nim-websock &gt;= 0.4.1</a></li>
+            
+              <li>https://github.com/logos-storage/nim-libplum &gt;= 0.6.2</li>
             
           </ul>
         </details>
       
       
         <details class="related" id="used-by">
-          <summary>Used by (1)</summary>
-          <ul><li><a href="/pkg/libp2pdht.html">libp2pdht</a></li></ul>
+          <summary>Used by (3)</summary>
+          <ul><li><a href="/pkg/waku.html">waku</a></li><li><a href="/pkg/libp2pdht.html">libp2pdht</a></li><li><a href="/pkg/beacon_chain.html">beacon_chain</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/libp2p.xml">RSS</a> · <a href="/feed/pkg/libp2p.atom.xml">Atom</a> · <a href="/api/v1/packages/libp2p.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/libp2p/version.svg" alt="Nim Directory · v2.5.2">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/libp2p/version.svg)](https://nimble.eu.org/pkg/libp2p.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/libp2p/used.svg" alt="used by · 3">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/libp2p/used.svg)](https://nimble.eu.org/pkg/libp2p.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/libp2p/nim.svg" alt="Nim · &gt;= 2.2.14">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/libp2p/nim.svg)](https://nimble.eu.org/pkg/libp2p.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/libp2p/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/libp2p/docs.svg)](https://nimble.eu.org/pkg/libp2p.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/libp2p/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/libp2p/coverage.svg)](https://nimble.eu.org/pkg/libp2p.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/libp2p/dependencies.svg" alt="dependencies · 15">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/libp2p/dependencies.svg)](https://nimble.eu.org/pkg/libp2p.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/libp2p/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/libp2p/builds.svg)](https://nimble.eu.org/pkg/libp2p.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>53</span></a>
         
-        <a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+        <a href="https://github.com/iftech/nim-libp2p/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
       </nav>
       <section id="activity" class="repo-panel" aria-label="Repository activity">
   <dl class="repo-metrics">
-    <div><dt>Stars</dt><dd><a href="https://github.com/vacp2p/nim-libp2p/stargazers">330</a></dd></div>
-    <div><dt>Forks</dt><dd><a href="https://github.com/vacp2p/nim-libp2p/forks">79</a></dd></div>
-    <div><dt>Open issues</dt><dd><a href="https://github.com/vacp2p/nim-libp2p/issues">109</a></dd></div>
-    <div><dt>Open PRs</dt><dd><a href="https://github.com/vacp2p/nim-libp2p/pulls">20</a></dd></div>
+    <div><dt>Stars</dt><dd><a href="https://github.com/iftech/nim-libp2p/stargazers">330</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/iftech/nim-libp2p/forks">79</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/iftech/nim-libp2p/issues">109</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/iftech/nim-libp2p/pulls">20</a></dd></div>
   </dl>
   <p>Repository created 2018-11-19. <a href="/about.html#statistics">How stats are collected</a></p>
   
   
+  <div class="ix"><p>Registered in Nimble on 2019-03-12.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>33</dd></div><div><dt>Median days apart</dt><dd>4</dd></div><div><dt>Days since last</dt><dd>12</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>3</dd></div><div><dt>Other owners</dt><dd>3</dd></div><div><dt>All levels · packages</dt><dd>3</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   <p>No historical observations available yet.</p>
 </section>
 
@@ -176,371 +247,371 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.5.2">v2.5.2</a><time datetime="2026-12-11">2026-12-11</time></td>
+          <td><a href="/versions/libp2p/v2.5.2.html">v2.5.2</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.5.2" aria-label="Release notes for v2.5.2">↗</a><time datetime="2026-12-11">2026-12-11</time></td>
           <td>2026-12-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.4.3">v2.4.3</a><time datetime="2026-11-30">2026-11-30</time></td>
+          <td><a href="/versions/libp2p/v2.4.3.html">v2.4.3</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.4.3" aria-label="Release notes for v2.4.3">↗</a><time datetime="2026-11-30">2026-11-30</time></td>
           <td>2026-11-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.3.9">v2.3.9</a><time datetime="2026-11-30">2026-11-30</time></td>
+          <td><a href="/versions/libp2p/v2.3.9.html">v2.3.9</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.3.9" aria-label="Release notes for v2.3.9">↗</a><time datetime="2026-11-30">2026-11-30</time></td>
           <td>2026-11-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.5.1">v2.5.1</a><time datetime="2026-11-24">2026-11-24</time></td>
+          <td><a href="/versions/libp2p/v2.5.1.html">v2.5.1</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.5.1" aria-label="Release notes for v2.5.1">↗</a><time datetime="2026-11-24">2026-11-24</time></td>
           <td>2026-11-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.5.0">v2.5.0</a><time datetime="2026-11-20">2026-11-20</time></td>
+          <td><a href="/versions/libp2p/v2.5.0.html">v2.5.0</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.5.0" aria-label="Release notes for v2.5.0">↗</a><time datetime="2026-11-20">2026-11-20</time></td>
           <td>2026-11-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.4.2">v2.4.2</a><time datetime="2026-10-22">2026-10-22</time></td>
+          <td><a href="/versions/libp2p/v2.4.2.html">v2.4.2</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.4.2" aria-label="Release notes for v2.4.2">↗</a><time datetime="2026-10-22">2026-10-22</time></td>
           <td>2026-10-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.3.8">v2.3.8</a><time datetime="2026-10-22">2026-10-22</time></td>
+          <td><a href="/versions/libp2p/v2.3.8.html">v2.3.8</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.3.8" aria-label="Release notes for v2.3.8">↗</a><time datetime="2026-10-22">2026-10-22</time></td>
           <td>2026-10-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.3.7">v2.3.7</a><time datetime="2026-10-06">2026-10-06</time></td>
+          <td><a href="/versions/libp2p/v2.4.1.html">v2.4.1</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.4.1" aria-label="Release notes for v2.4.1">↗</a><time datetime="2026-10-06">2026-10-06</time></td>
           <td>2026-10-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.4.1">v2.4.1</a><time datetime="2026-10-06">2026-10-06</time></td>
+          <td><a href="/versions/libp2p/v2.3.7.html">v2.3.7</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.3.7" aria-label="Release notes for v2.3.7">↗</a><time datetime="2026-10-06">2026-10-06</time></td>
           <td>2026-10-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.3.6">v2.3.6</a><time datetime="2026-10-02">2026-10-02</time></td>
+          <td><a href="/versions/libp2p/v2.3.6.html">v2.3.6</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.3.6" aria-label="Release notes for v2.3.6">↗</a><time datetime="2026-10-02">2026-10-02</time></td>
           <td>2026-10-02</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.4.0">v2.4.0</a><time datetime="2026-10-01">2026-10-01</time></td>
+          <td><a href="/versions/libp2p/v2.4.0.html">v2.4.0</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.4.0" aria-label="Release notes for v2.4.0">↗</a><time datetime="2026-10-01">2026-10-01</time></td>
           <td>2026-10-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.3.5">v2.3.5</a><time datetime="2026-09-24">2026-09-24</time></td>
+          <td><a href="/versions/libp2p/v2.3.5.html">v2.3.5</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.3.5" aria-label="Release notes for v2.3.5">↗</a><time datetime="2026-09-24">2026-09-24</time></td>
           <td>2026-09-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.3.4">v2.3.4</a><time datetime="2026-09-21">2026-09-21</time></td>
+          <td><a href="/versions/libp2p/v2.3.4.html">v2.3.4</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.3.4" aria-label="Release notes for v2.3.4">↗</a><time datetime="2026-09-21">2026-09-21</time></td>
           <td>2026-09-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.3.3">v2.3.3</a><time datetime="2026-09-18">2026-09-18</time></td>
+          <td><a href="/versions/libp2p/v2.3.3.html">v2.3.3</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.3.3" aria-label="Release notes for v2.3.3">↗</a><time datetime="2026-09-18">2026-09-18</time></td>
           <td>2026-09-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.3.2">v2.3.2</a><time datetime="2026-09-16">2026-09-16</time></td>
+          <td><a href="/versions/libp2p/v2.3.2.html">v2.3.2</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.3.2" aria-label="Release notes for v2.3.2">↗</a><time datetime="2026-09-16">2026-09-16</time></td>
           <td>2026-09-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.2.2">v2.2.2</a><time datetime="2026-09-10">2026-09-10</time></td>
+          <td><a href="/versions/libp2p/v2.2.2.html">v2.2.2</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.2.2" aria-label="Release notes for v2.2.2">↗</a><time datetime="2026-09-10">2026-09-10</time></td>
           <td>2026-09-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.1.7">v2.1.7</a><time datetime="2026-09-10">2026-09-10</time></td>
+          <td><a href="/versions/libp2p/v2.1.7.html">v2.1.7</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.1.7" aria-label="Release notes for v2.1.7">↗</a><time datetime="2026-09-10">2026-09-10</time></td>
           <td>2026-09-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.3.1">v2.3.1</a><time datetime="2026-08-28">2026-08-28</time></td>
+          <td><a href="/versions/libp2p/v2.3.1.html">v2.3.1</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.3.1" aria-label="Release notes for v2.3.1">↗</a><time datetime="2026-08-28">2026-08-28</time></td>
           <td>2026-08-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.3.0">v2.3.0</a><time datetime="2026-08-26">2026-08-26</time></td>
+          <td><a href="/versions/libp2p/v2.3.0.html">v2.3.0</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.3.0" aria-label="Release notes for v2.3.0">↗</a><time datetime="2026-08-26">2026-08-26</time></td>
           <td>2026-08-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.2.1">v2.2.1</a><time datetime="2026-08-15">2026-08-15</time></td>
+          <td><a href="/versions/libp2p/v2.2.1.html">v2.2.1</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.2.1" aria-label="Release notes for v2.2.1">↗</a><time datetime="2026-08-15">2026-08-15</time></td>
           <td>2026-08-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.1.6">v2.1.6</a><time datetime="2026-08-15">2026-08-15</time></td>
+          <td><a href="/versions/libp2p/v2.1.6.html">v2.1.6</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.1.6" aria-label="Release notes for v2.1.6">↗</a><time datetime="2026-08-15">2026-08-15</time></td>
           <td>2026-08-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.2.0">v2.2.0</a><time datetime="2026-07-13">2026-07-13</time></td>
+          <td><a href="/versions/libp2p/v2.2.0.html">v2.2.0</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.2.0" aria-label="Release notes for v2.2.0">↗</a><time datetime="2026-07-13">2026-07-13</time></td>
           <td>2026-07-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.1.5">v2.1.5</a><time datetime="2026-07-13">2026-07-13</time></td>
+          <td><a href="/versions/libp2p/v2.1.5.html">v2.1.5</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.1.5" aria-label="Release notes for v2.1.5">↗</a><time datetime="2026-07-13">2026-07-13</time></td>
           <td>2026-07-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.1.4">v2.1.4</a><time datetime="2026-07-06">2026-07-06</time></td>
+          <td><a href="/versions/libp2p/v2.1.4.html">v2.1.4</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.1.4" aria-label="Release notes for v2.1.4">↗</a><time datetime="2026-07-06">2026-07-06</time></td>
           <td>2026-07-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.1.3">v2.1.3</a><time datetime="2026-07-03">2026-07-03</time></td>
+          <td><a href="/versions/libp2p/v2.1.3.html">v2.1.3</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.1.3" aria-label="Release notes for v2.1.3">↗</a><time datetime="2026-07-03">2026-07-03</time></td>
           <td>2026-07-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.1.2">v2.1.2</a><time datetime="2026-07-02">2026-07-02</time></td>
+          <td><a href="/versions/libp2p/v2.1.2.html">v2.1.2</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.1.2" aria-label="Release notes for v2.1.2">↗</a><time datetime="2026-07-02">2026-07-02</time></td>
           <td>2026-07-02</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.1.1">v2.1.1</a><time datetime="2026-06-30">2026-06-30</time></td>
+          <td><a href="/versions/libp2p/v2.1.1.html">v2.1.1</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.1.1" aria-label="Release notes for v2.1.1">↗</a><time datetime="2026-06-30">2026-06-30</time></td>
           <td>2026-06-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.1.0">v2.1.0</a><time datetime="2026-06-30">2026-06-30</time></td>
+          <td><a href="/versions/libp2p/v2.1.0.html">v2.1.0</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.1.0" aria-label="Release notes for v2.1.0">↗</a><time datetime="2026-06-30">2026-06-30</time></td>
           <td>2026-06-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.0.0">v2.0.0</a><time datetime="2026-06-08">2026-06-08</time></td>
+          <td><a href="/versions/libp2p/v2.0.0.html">v2.0.0</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v2.0.0" aria-label="Release notes for v2.0.0">↗</a><time datetime="2026-06-08">2026-06-08</time></td>
           <td>2026-06-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.15.3">v1.15.3</a><time datetime="2026-04-13">2026-04-13</time></td>
+          <td><a href="/versions/libp2p/v1.15.3.html">v1.15.3</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.15.3" aria-label="Release notes for v1.15.3">↗</a><time datetime="2026-04-13">2026-04-13</time></td>
           <td>2026-04-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.15.2">v1.15.2</a><time datetime="2026-02-02">2026-02-02</time></td>
+          <td><a href="/versions/libp2p/v1.15.2.html">v1.15.2</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.15.2" aria-label="Release notes for v1.15.2">↗</a><time datetime="2026-02-02">2026-02-02</time></td>
           <td>2026-02-02</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.15.1">v1.15.1</a><time datetime="2026-01-23">2026-01-23</time></td>
+          <td><a href="/versions/libp2p/v1.15.1.html">v1.15.1</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.15.1" aria-label="Release notes for v1.15.1">↗</a><time datetime="2026-01-23">2026-01-23</time></td>
           <td>2026-01-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.15.0">v1.15.0</a><time datetime="2026-01-16">2026-01-16</time></td>
+          <td><a href="/versions/libp2p/v1.15.0.html">v1.15.0</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.15.0" aria-label="Release notes for v1.15.0">↗</a><time datetime="2026-01-16">2026-01-16</time></td>
           <td>2026-01-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.14.3">v1.14.3</a><time datetime="2025-10-28">2025-10-28</time></td>
+          <td><a href="/versions/libp2p/v1.14.3.html">v1.14.3</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.14.3" aria-label="Release notes for v1.14.3">↗</a><time datetime="2025-10-28">2025-10-28</time></td>
           <td>2025-10-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.14.2">v1.14.2</a><time datetime="2025-10-21">2025-10-21</time></td>
+          <td><a href="/versions/libp2p/v1.14.2.html">v1.14.2</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.14.2" aria-label="Release notes for v1.14.2">↗</a><time datetime="2025-10-21">2025-10-21</time></td>
           <td>2025-10-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.14.1">v1.14.1</a><time datetime="2025-10-20">2025-10-20</time></td>
+          <td><a href="/versions/libp2p/v1.14.1.html">v1.14.1</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.14.1" aria-label="Release notes for v1.14.1">↗</a><time datetime="2025-10-20">2025-10-20</time></td>
           <td>2025-10-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.14.0">v1.14.0</a><time datetime="2025-10-16">2025-10-16</time></td>
+          <td><a href="/versions/libp2p/v1.14.0.html">v1.14.0</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.14.0" aria-label="Release notes for v1.14.0">↗</a><time datetime="2025-10-16">2025-10-16</time></td>
           <td>2025-10-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.13.0">v1.13.0</a><time datetime="2025-09-17">2025-09-17</time></td>
+          <td><a href="/versions/libp2p/v1.13.0.html">v1.13.0</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.13.0" aria-label="Release notes for v1.13.0">↗</a><time datetime="2025-09-17">2025-09-17</time></td>
           <td>2025-09-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.12.0">v1.12.0</a><time datetime="2025-08-05">2025-08-05</time></td>
+          <td><a href="/versions/libp2p/v1.12.0.html">v1.12.0</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.12.0" aria-label="Release notes for v1.12.0">↗</a><time datetime="2025-08-05">2025-08-05</time></td>
           <td>2025-08-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.11.0">v1.11.0</a><time datetime="2025-06-23">2025-06-23</time></td>
+          <td><a href="/versions/libp2p/v1.11.0.html">v1.11.0</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.11.0" aria-label="Release notes for v1.11.0">↗</a><time datetime="2025-06-23">2025-06-23</time></td>
           <td>2025-06-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.10.1">v1.10.1</a><time datetime="2025-05-21">2025-05-21</time></td>
+          <td><a href="/versions/libp2p/v1.10.1.html">v1.10.1</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.10.1" aria-label="Release notes for v1.10.1">↗</a><time datetime="2025-05-21">2025-05-21</time></td>
           <td>2025-05-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.10.0">v1.10.0</a><time datetime="2025-05-19">2025-05-19</time></td>
+          <td><a href="/versions/libp2p/v1.10.0.html">v1.10.0</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.10.0" aria-label="Release notes for v1.10.0">↗</a><time datetime="2025-05-19">2025-05-19</time></td>
           <td>2025-05-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.9.0">v1.9.0</a><time datetime="2025-03-13">2025-03-13</time></td>
+          <td><a href="/versions/libp2p/v1.9.0.html">v1.9.0</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.9.0" aria-label="Release notes for v1.9.0">↗</a><time datetime="2025-03-13">2025-03-13</time></td>
           <td>2025-03-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.8.0">v1.8.0</a><time datetime="2025-01-22">2025-01-22</time></td>
+          <td><a href="/versions/libp2p/v1.8.0.html">v1.8.0</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.8.0" aria-label="Release notes for v1.8.0">↗</a><time datetime="2025-01-22">2025-01-22</time></td>
           <td>2025-01-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.7.1">v1.7.1</a><time datetime="2024-11-09">2024-11-09</time></td>
+          <td><a href="/versions/libp2p/v1.7.1.html">v1.7.1</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.7.1" aria-label="Release notes for v1.7.1">↗</a><time datetime="2024-11-09">2024-11-09</time></td>
           <td>2024-11-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.7.0">v1.7.0</a><time datetime="2024-11-03">2024-11-03</time></td>
+          <td><a href="/versions/libp2p/v1.7.0.html">v1.7.0</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.7.0" aria-label="Release notes for v1.7.0">↗</a><time datetime="2024-11-03">2024-11-03</time></td>
           <td>2024-11-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.6.0">v1.6.0</a><time datetime="2024-09-20">2024-09-20</time></td>
+          <td><a href="/versions/libp2p/v1.6.0.html">v1.6.0</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.6.0" aria-label="Release notes for v1.6.0">↗</a><time datetime="2024-09-20">2024-09-20</time></td>
           <td>2024-09-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.5.0">v1.5.0</a><time datetime="2024-08-13">2024-08-13</time></td>
+          <td><a href="/versions/libp2p/v1.5.0.html">v1.5.0</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.5.0" aria-label="Release notes for v1.5.0">↗</a><time datetime="2024-08-13">2024-08-13</time></td>
           <td>2024-08-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.4.0">v1.4.0</a><time datetime="2024-07-03">2024-07-03</time></td>
+          <td><a href="/versions/libp2p/v1.4.0.html">v1.4.0</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.4.0" aria-label="Release notes for v1.4.0">↗</a><time datetime="2024-07-03">2024-07-03</time></td>
           <td>2024-07-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.3.0">v1.3.0</a><time datetime="2024-06-07">2024-06-07</time></td>
+          <td><a href="/versions/libp2p/v1.3.0.html">v1.3.0</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.3.0" aria-label="Release notes for v1.3.0">↗</a><time datetime="2024-06-07">2024-06-07</time></td>
           <td>2024-06-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.2.0">v1.2.0</a><time datetime="2024-05-02">2024-05-02</time></td>
+          <td><a href="/versions/libp2p/v1.2.0.html">v1.2.0</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.2.0" aria-label="Release notes for v1.2.0">↗</a><time datetime="2024-05-02">2024-05-02</time></td>
           <td>2024-05-02</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.1.0">v1.1.0</a><time datetime="2023-12-05">2023-12-05</time></td>
+          <td><a href="/versions/libp2p/v1.1.0.html">v1.1.0</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.1.0" aria-label="Release notes for v1.1.0">↗</a><time datetime="2023-12-05">2023-12-05</time></td>
           <td>2023-12-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.0.0">v1.0.0</a><time datetime="2023-12-05">2023-12-05</time></td>
+          <td><a href="/versions/libp2p/v1.0.0.html">v1.0.0</a> <a href="https://github.com/iftech/nim-libp2p/releases/tag/v1.0.0" aria-label="Release notes for v1.0.0">↗</a><time datetime="2023-12-05">2023-12-05</time></td>
           <td>2023-12-05</td>
           <td>—</td>
           
@@ -548,14 +619,19 @@
       
       </tbody>
     </table>
-    <p>— No asset count available. <a href="https://github.com/vacp2p/nim-libp2p/releases">All releases on GitHub ↗</a></p>
+    <p>— No asset count available. <a href="https://github.com/iftech/nim-libp2p/releases">All releases on GitHub ↗</a></p>
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>14</dd><dt>Transitive dependencies</dt><dd>6</dd><dt>Unique dependencies</dt><dd>20</dd><dt>Maximum depth</dt><dd>7</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>1</dd><dt>Direct and indirect consumers</dt><dd>3</dd></dl>
+    
+    
+    <a href="/compare.html?packages=libp2p#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to libp2p</h3><ul><li><a href="/pkg/eth.html">eth</a> <small>#networking</small></li><li><a href="/pkg/web3.html">web3</a> <small>#ethereum</small></li><li><a href="/pkg/dnsdisc.html">dnsdisc</a> <small>#ethereum</small></li></ul><a href="/compare.html?packages=libp2p,eth,web3,dnsdisc">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/chronos.html">chronos</a> <small>3 shared consumers</small></li><li><a href="/pkg/chronicles.html">chronicles</a> <small>3 shared consumers</small></li><li><a href="/pkg/metrics.html">metrics</a> <small>3 shared consumers</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/ssz_serialization.html">ssz_serialization</a> <small>#ethereum</small></li><li><a href="/pkg/hashtree_abi.html">hashtree_abi</a> <small>#ethereum</small></li><li><a href="/pkg/joubako.html">joubako</a> <small>#networking</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/libp2pdht.html">libp2pdht</a> <small>uses nimcrypto</small></li><li><a href="/pkg/beacon_chain.html">beacon_chain</a> <small>uses nimcrypto</small></li><li><a href="/pkg/waku.html">waku</a> <small>uses nimcrypto</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/libp2pdht.html">libp2pdht</a></li><li><a href="/pkg/beacon_chain.html">beacon_chain</a></li><li><a href="/pkg/waku.html">waku</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1>
-  <a href="https://libp2p.io/"><img width="250" src="https://raw.githubusercontent.com/vacp2p/nim-libp2p/HEAD/.assets/full-logo.svg?raw=true" alt="nim-libp2p logo" loading="lazy" /></a>
+  <a href="https://libp2p.io/"><img width="250" src="https://raw.githubusercontent.com/iftech/nim-libp2p/HEAD/.assets/full-logo.svg?raw=true" alt="nim-libp2p logo" loading="lazy" /></a>
 </h1><h3>The <a href="https://nim-lang.org/">Nim</a> implementation of the <a href="https://libp2p.io/">libp2p</a> Networking Stack.</h3><p align="center">
 <a href="https://github.com/iftech/nim-libp2p/actions"><img src="https://github.com/iftech/nim-libp2p/actions/workflows/test_all.yml/badge.svg" loading="lazy" /></a></p><p align="center">
 <a href="https://opensource.org/licenses/Apache-2.0"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" loading="lazy" /></a>
@@ -568,20 +644,20 @@ This is a native Nim implementation, using <a href="https://github.com/status-im
 <h2 id="readme-contribute">Contribute</h2>
 <p>nim-libp2p is a great place to contribute. Your contribution will help drive thousands of decentralized nodes across networks worldwide.</p>
 <p>The best part is that nim-libp2p has <strong>good first issues</strong> that are especially suited for newcomers. Your contributions will be guided by core maintainers, just like an <strong>internship experience</strong> but decentralized.</p>
-<p>Jump into the <a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/docs/contributing.md">contributing</a> page to get started, <code>nim-libp2p</code> is expecting your contribution!</p>
+<p>Jump into the <a href="https://github.com/iftech/nim-libp2p/blob/HEAD/docs/contributing.md">contributing</a> page to get started, <code>nim-libp2p</code> is expecting your contribution!</p>
 <h2 id="readme-install">Install</h2>
 <p>The minimum supported Nim version is v2.2.14.</p>
 <pre><code>nimble install libp2p
 </code></pre>
-<p>You'll find the nim-libp2p documentation <a href="https://iftech.github.io/nim-libp2p/">here</a>. See <a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/examples">examples</a> for simple usage patterns.</p>
+<p>You'll find the nim-libp2p documentation <a href="https://iftech.github.io/nim-libp2p/">here</a>. See <a href="https://github.com/iftech/nim-libp2p/blob/HEAD/examples">examples</a> for simple usage patterns.</p>
 <h2 id="readme-development">Development</h2>
 <p>For local development:</p>
 <pre><code>git <span class="hljs-built_in">clone</span> <span class="hljs-attr">--recurse-submodules</span> https://github.com/iftech/nim-libp2p
 <span class="hljs-built_in">cd</span> nim-libp2p
 make
 make <span class="hljs-built_in">test</span></code></pre>
-<p><code>make</code> sets up local Nimble dependencies for the library and tests. See the <a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/docs/development.md">development guide</a> for details.
-For more details, refer to the <a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/docs/README.md">documentation</a>.</p>
+<p><code>make</code> sets up local Nimble dependencies for the library and tests. See the <a href="https://github.com/iftech/nim-libp2p/blob/HEAD/docs/development.md">development guide</a> for details.
+For more details, refer to the <a href="https://github.com/iftech/nim-libp2p/blob/HEAD/docs/README.md">documentation</a>.</p>
 <h2 id="readme-contributors">Contributors</h2>
 <p>Thanks to everyone who has contributed to nim-libp2p. Your support and efforts are greatly appreciated.</p>
 <p><a href="https://github.com/iftech/nim-libp2p/graphs/contributors"><img src="https://contrib.rocks/image?repo=iftech/nim-libp2p" alt="nim-libp2p contributors" loading="lazy" /></a></p>
@@ -608,8 +684,8 @@ Some modules are more recent and less stable.</p>
 <h2 id="readme-license">License</h2>
 <p>Licensed under either of:</p>
 <ul>
-<li>Apache License 2.0 (<a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/LICENSE-APACHEv2">LICENSE-APACHEv2</a>)</li>
-<li>MIT license (<a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/LICENSE-MIT">LICENSE-MIT</a>)</li>
+<li>Apache License 2.0 (<a href="https://github.com/iftech/nim-libp2p/blob/HEAD/LICENSE-APACHEv2">LICENSE-APACHEv2</a>)</li>
+<li>MIT license (<a href="https://github.com/iftech/nim-libp2p/blob/HEAD/LICENSE-MIT">LICENSE-MIT</a>)</li>
 </ul>
 <p>at your option.</p>
 <h2 id="readme-modules">Modules</h2>
@@ -626,23 +702,23 @@ Some modules are more recent and less stable.</p>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/switch.nim">libp2p</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/switch.nim">libp2p</a></td>
 <td>The core Switch orchestrating transports, connections, and protocols</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/builders.nim">builders</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/builders.nim">builders</a></td>
 <td>SwitchBuilder fluent API for configuring and instantiating nodes</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/connmanager.nim">connmanager</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/connmanager.nim">connmanager</a></td>
 <td>Connection manager</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/protocols/identify.nim">identify / push identify</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/protocols/identify.nim">identify / push identify</a></td>
 <td><a href="https://libp2p.io/docs/protocols/#identify">Identify</a> protocol</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/protocols/ping.nim">ping</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/protocols/ping.nim">ping</a></td>
 <td><a href="https://libp2p.io/docs/protocols/#ping">Ping</a> protocol</td>
 </tr>
 <tr>
@@ -650,23 +726,23 @@ Some modules are more recent and less stable.</p>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/transports/tcptransport.nim">tcp</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/transports/tcptransport.nim">tcp</a></td>
 <td>TCP transport</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/transports/wstransport.nim">ws</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/transports/wstransport.nim">ws</a></td>
 <td>WebSocket &amp; WebSocket Secure transport</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/transports/quictransport.nim">quic</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/transports/quictransport.nim">quic</a></td>
 <td>QUIC transport</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/transports/tortransport.nim">tor</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/transports/tortransport.nim">tor</a></td>
 <td>Tor transport</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/transports/memorytransport.nim">memory</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/transports/memorytransport.nim">memory</a></td>
 <td>In-memory transport for testing</td>
 </tr>
 <tr>
@@ -674,11 +750,11 @@ Some modules are more recent and less stable.</p>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/protocols/secure/noise.nim">noise</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/protocols/secure/noise.nim">noise</a></td>
 <td><a href="https://libp2p.io/docs/noise/">Noise</a> secure channel</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/protocols/secure/plaintext.nim">plaintext</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/protocols/secure/plaintext.nim">plaintext</a></td>
 <td>Plain text for development purposes</td>
 </tr>
 <tr>
@@ -686,11 +762,11 @@ Some modules are more recent and less stable.</p>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/muxers/mplex/mplex.nim">mplex</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/muxers/mplex/mplex.nim">mplex</a></td>
 <td><a href="https://github.com/libp2p/specs/tree/master/mplex">MPlex</a> multiplexer</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/muxers/yamux/yamux.nim">yamux</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/muxers/yamux/yamux.nim">yamux</a></td>
 <td><a href="https://github.com/libp2p/specs/tree/master/yamux">Yamux</a> multiplexer</td>
 </tr>
 <tr>
@@ -698,31 +774,31 @@ Some modules are more recent and less stable.</p>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/peerid.nim">peer-id</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/peerid.nim">peer-id</a></td>
 <td><a href="https://libp2p.io/docs/peers/#peer-id">Cryptographic peer identifiers</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/peerinfo.nim">peer-info</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/peerinfo.nim">peer-info</a></td>
 <td>Public peer snapshot containing identity, addresses, supported protocols, and metadata</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/peerstore.nim">peer-store</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/peerstore.nim">peer-store</a></td>
 <td><a href="https://libp2p.io/docs/peers/#peer-store">Address book of known peers</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/multiaddress.nim">multiaddress</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/multiaddress.nim">multiaddress</a></td>
 <td><a href="https://github.com/multiformats/multiaddr">Composable network addresses</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/signed_envelope.nim">signed-envelope</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/signed_envelope.nim">signed-envelope</a></td>
 <td><a href="https://github.com/libp2p/specs/blob/master/RFC/0002-signed-envelopes.md">Signed generic data container</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/routing_record.nim">routing-record</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/routing_record.nim">routing-record</a></td>
 <td><a href="https://github.com/libp2p/specs/blob/master/RFC/0003-routing-records.md">Signed peer dialing information</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/extended_peer_record.nim">extended-peer-record</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/extended_peer_record.nim">extended-peer-record</a></td>
 <td>Peer addresses and advertised services in a signable record</td>
 </tr>
 <tr>
@@ -730,31 +806,31 @@ Some modules are more recent and less stable.</p>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/protocols/connectivity/autonat/service.nim">autonat</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/protocols/connectivity/autonat/service.nim">autonat</a></td>
 <td><a href="https://github.com/libp2p/specs/blob/master/autonat/README.md">AutoNAT v1</a> - automatic NAT detection</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/protocols/connectivity/autonatv2/service.nim">autonat-v2</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/protocols/connectivity/autonatv2/service.nim">autonat-v2</a></td>
 <td><a href="https://github.com/libp2p/specs/blob/master/autonat/autonat-v2.md">AutoNAT v2</a> - improved NAT detection</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/protocols/connectivity/relay/relay.nim">relay</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/protocols/connectivity/relay/relay.nim">relay</a></td>
 <td><a href="https://libp2p.io/docs/circuit-relay/">Circuit Relay v2</a> for NAT traversal</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/protocols/connectivity/dcutr/core.nim">dcutr</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/protocols/connectivity/dcutr/core.nim">dcutr</a></td>
 <td><a href="https://github.com/libp2p/specs/blob/master/relay/DCUtR.md">Direct Connection Upgrade through Relay</a> (hole punching)</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/services/hpservice.nim">hole-punching service</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/services/hpservice.nim">hole-punching service</a></td>
 <td>Hole punching service coordinating AutoNAT, Relay, and DCUTR</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/services/autorelayservice.nim">auto-relay service</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/services/autorelayservice.nim">auto-relay service</a></td>
 <td>Automatic relay node discovery and management</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/services/natservice.nim">NAT port mapping service</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/services/natservice.nim">NAT port mapping service</a></td>
 <td>Maps listening ports on a NAT gateway using PCP, NAT-PMP, or UPnP IGD</td>
 </tr>
 <tr>
@@ -762,23 +838,23 @@ Some modules are more recent and less stable.</p>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/crypto/crypto.nim">crypto</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/crypto/crypto.nim">crypto</a></td>
 <td>Cryptographic backend (RSA, Ed25519, Secp256k1, ECDSA)</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/crypto/secp.nim">crypto-secp256k1</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/crypto/secp.nim">crypto-secp256k1</a></td>
 <td>Secp256k1 elliptic curve</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/multistream.nim">multistream-select</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/multistream.nim">multistream-select</a></td>
 <td><a href="https://github.com/multiformats/multistream-select">Protocol negotiation</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/autotls/service.nim">autotls</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/autotls/service.nim">autotls</a></td>
 <td><a href="https://github.com/libp2p/specs/blob/master/tls/autotls-client.md">Automatic TLS</a> certificate provisioning via ACME</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/nameresolving/dnsresolver.nim">nameresolving</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/nameresolving/dnsresolver.nim">nameresolving</a></td>
 <td>DNS name resolver for multiaddresses</td>
 </tr>
 <tr>
@@ -786,15 +862,15 @@ Some modules are more recent and less stable.</p>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/protocols/pubsub/pubsub.nim">pubsub</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/protocols/pubsub/pubsub.nim">pubsub</a></td>
 <td>Pub-Sub generic interface</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/protocols/pubsub/floodsub.nim">floodsub</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/protocols/pubsub/floodsub.nim">floodsub</a></td>
 <td>FloodSub implementation</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/protocols/pubsub/gossipsub.nim">gossipsub</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/protocols/pubsub/gossipsub.nim">gossipsub</a></td>
 <td><a href="https://github.com/libp2p/specs/tree/master/pubsub">GossipSub</a> implementation with optional Peer Exchange to learn about additional peers for a topic</td>
 </tr>
 <tr>
@@ -802,15 +878,15 @@ Some modules are more recent and less stable.</p>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/services/mdns.nim">mDNS</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/services/mdns.nim">mDNS</a></td>
 <td>Discovers peers on the local network using multicast DNS. Enable it with <code>SwitchBuilder.withMdns</code>.</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/protocols/rendezvous.nim">rendezvous</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/protocols/rendezvous.nim">rendezvous</a></td>
 <td>Registers and finds peers by namespace through a <a href="https://github.com/libp2p/specs/blob/master/rendezvous/README.md">Rendezvous</a> server.</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/protocols/service_discovery.nim">service discovery</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/protocols/service_discovery.nim">service discovery</a></td>
 <td>Advertises services and discovers peers offering them using Kademlia.</td>
 </tr>
 <tr>
@@ -818,11 +894,11 @@ Some modules are more recent and less stable.</p>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/builders.nim">configured seed peers</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/builders.nim">configured seed peers</a></td>
 <td>Supply known peer IDs and addresses through <code>withKademlia(bootstrapNodes = ...)</code> to seed the DHT routing table</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/nameresolving/nameresolver.nim">DNSADDR resolution</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/nameresolving/nameresolver.nim">DNSADDR resolution</a></td>
 <td>Resolves <code>/dnsaddr</code> multiaddresses into peer addresses published in DNS TXT records</td>
 </tr>
 <tr>
@@ -830,11 +906,11 @@ Some modules are more recent and less stable.</p>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/protocols/kademlia.nim">kademlia</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/protocols/kademlia.nim">kademlia</a></td>
 <td><a href="https://github.com/libp2p/specs/tree/master/kad-dht">Kademlia DHT</a> for peer routing and value lookups</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/protocols/service_discovery.nim">service discovery</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/protocols/service_discovery.nim">service discovery</a></td>
 <td>Uses Kademlia to locate service advertisements and maintains per-service routing tables</td>
 </tr>
 <tr>
@@ -842,7 +918,7 @@ Some modules are more recent and less stable.</p>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-libp2p/blob/HEAD/libp2p/protocols/perf/core.nim">perf</a></td>
+<td><a href="https://github.com/iftech/nim-libp2p/blob/HEAD/libp2p/protocols/perf/core.nim">perf</a></td>
 <td><a href="https://github.com/libp2p/specs/blob/master/perf/perf.md">Perf</a> protocol for benchmarking libp2p nodes</td>
 </tr>
 </tbody></table>
@@ -855,7 +931,16 @@ Some modules are more recent and less stable.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

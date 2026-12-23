@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,26 +59,33 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:lodns"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:lodns"
            data-pagefind-sort="catalog:1283" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">lodns</h1>
-      <span class="version">0.1.9</span>
+      <h1 itemprop="name">lodns</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/vandot/lodns">
+      <span class="version">dev 0.1.9</span>
       
       
     </div>
-    <p>Simple DNS server for local development.</p>
+    <p itemprop="description">Simple DNS server for local development.</p>
+    <div class="package-actions">
+      <button type="button" data-follow="lodns" hidden>☆ Follow</button>
+      <button type="button" data-compare="lodns">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=dns">dns</a>
+        <a class="tag" href="/categories/dns.html">dns</a>
       
-        <a class="tag" href="/?tag=udp">udp</a>
+        <a class="tag" href="/categories/udp.html">udp</a>
       
-        <a class="tag" href="/?tag=server">server</a>
+        <a class="tag" href="/categories/server.html">server</a>
       
-        <a class="tag" href="/?tag=developer-tools">developer-tools</a>
+        <a class="tag" href="/categories/developer-tools.html">developer-tools</a>
       
     </div>
   </section>
@@ -113,15 +129,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>vandot</dd>
-          <dt>Owner</dt> <dd>vandot</dd>
+          <dt>Owner</dt> <dd><a href="/author/vandot.html">vandot</a></dd>
           <dt>License</dt> <dd>BSD-3-Clause</dd>
           <dt>Last commit</dt> <dd>2023-12-05</dd>
           <dt>Stars</dt> <dd>12</dd>
           <dt>Asset downloads</dt> <dd><a href="#releases">488</a></dd>
           <dt>Forks</dt> <dd>0</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/vandot/lodns/releases/tag/0.1.9">0.1.9</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.6.6</dd>
+          <dt>Development</dt> <dd>0.1.9</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/vandot/lodns/releases/tag/0.1.9">0.1.9</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>0.1.9</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/vandot/lodns/blob/HEAD/lodns.nimble">lodns.nimble</a></dd>
           
         </dl>
@@ -129,7 +150,7 @@
       
         <details class="related">
           <summary>Requirements (3)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.6.6</a></li>
             
@@ -146,12 +167,31 @@
           <ul><li><a href="/pkg/lodev.html">lodev</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/lodns.xml">RSS</a> · <a href="/feed/pkg/lodns.atom.xml">Atom</a> · <a href="/api/v1/packages/lodns.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/lodns/version.svg" alt="Nim Directory · 0.1.9">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/lodns/version.svg)](https://nimble.eu.org/pkg/lodns.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/lodns/used.svg" alt="used by · 1">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/lodns/used.svg)](https://nimble.eu.org/pkg/lodns.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/lodns/nim.svg" alt="Nim · &gt;= 1.6.6">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/lodns/nim.svg)](https://nimble.eu.org/pkg/lodns.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/lodns/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/lodns/docs.svg)](https://nimble.eu.org/pkg/lodns.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/lodns/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/lodns/coverage.svg)](https://nimble.eu.org/pkg/lodns.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/lodns/dependencies.svg" alt="dependencies · 2">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/lodns/dependencies.svg)](https://nimble.eu.org/pkg/lodns.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/lodns/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/lodns/builds.svg)](https://nimble.eu.org/pkg/lodns.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>9</span></a>
         
         <a href="https://github.com/vandot/lodns/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -187,6 +227,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2022-10-13.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>1,114</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>1</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -220,63 +261,63 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/vandot/lodns/releases/tag/0.1.9">0.1.9</a><time datetime="2023-12-05">2023-12-05</time></td>
+          <td><a href="/versions/lodns/0.1.9.html">0.1.9</a> <a href="https://github.com/vandot/lodns/releases/tag/0.1.9" aria-label="Release notes for 0.1.9">↗</a><time datetime="2023-12-05">2023-12-05</time></td>
           <td>2023-12-05</td>
           <td>51</td>
           <td>10.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/vandot/lodns/releases/tag/0.1.8">0.1.8</a><time datetime="2023-04-12">2023-04-12</time></td>
+          <td><a href="/versions/lodns/0.1.8.html">0.1.8</a> <a href="https://github.com/vandot/lodns/releases/tag/0.1.8" aria-label="Release notes for 0.1.8">↗</a><time datetime="2023-04-12">2023-04-12</time></td>
           <td>2023-04-12</td>
           <td>82</td>
           <td>16.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/vandot/lodns/releases/tag/0.1.6">0.1.6</a><time datetime="2023-03-24">2023-03-24</time></td>
+          <td><a href="/versions/lodns/0.1.6.html">0.1.6</a> <a href="https://github.com/vandot/lodns/releases/tag/0.1.6" aria-label="Release notes for 0.1.6">↗</a><time datetime="2023-03-24">2023-03-24</time></td>
           <td>2023-03-24</td>
           <td>17</td>
           <td>3.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/vandot/lodns/releases/tag/0.1.5">0.1.5</a><time datetime="2023-02-07">2023-02-07</time></td>
+          <td><a href="/versions/lodns/0.1.5.html">0.1.5</a> <a href="https://github.com/vandot/lodns/releases/tag/0.1.5" aria-label="Release notes for 0.1.5">↗</a><time datetime="2023-02-07">2023-02-07</time></td>
           <td>2023-02-07</td>
           <td>45</td>
           <td>9.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/vandot/lodns/releases/tag/0.1.4">0.1.4</a><time datetime="2023-02-06">2023-02-06</time></td>
+          <td><a href="/versions/lodns/0.1.4.html">0.1.4</a> <a href="https://github.com/vandot/lodns/releases/tag/0.1.4" aria-label="Release notes for 0.1.4">↗</a><time datetime="2023-02-06">2023-02-06</time></td>
           <td>2023-02-06</td>
           <td>45</td>
           <td>9.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/vandot/lodns/releases/tag/0.1.3">0.1.3</a><time datetime="2022-10-27">2022-10-27</time></td>
+          <td><a href="/versions/lodns/0.1.3.html">0.1.3</a> <a href="https://github.com/vandot/lodns/releases/tag/0.1.3" aria-label="Release notes for 0.1.3">↗</a><time datetime="2022-10-27">2022-10-27</time></td>
           <td>2022-10-27</td>
           <td>81</td>
           <td>16.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/vandot/lodns/releases/tag/0.1.2">0.1.2</a><time datetime="2022-10-26">2022-10-26</time></td>
+          <td><a href="/versions/lodns/0.1.2.html">0.1.2</a> <a href="https://github.com/vandot/lodns/releases/tag/0.1.2" aria-label="Release notes for 0.1.2">↗</a><time datetime="2022-10-26">2022-10-26</time></td>
           <td>2022-10-26</td>
           <td>102</td>
           <td>20.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/vandot/lodns/releases/tag/0.1.1">0.1.1</a><time datetime="2022-10-13">2022-10-13</time></td>
+          <td><a href="/versions/lodns/0.1.1.html">0.1.1</a> <a href="https://github.com/vandot/lodns/releases/tag/0.1.1" aria-label="Release notes for 0.1.1">↗</a><time datetime="2022-10-13">2022-10-13</time></td>
           <td>2022-10-13</td>
           <td>34</td>
           <td>7.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/vandot/lodns/releases/tag/0.1.0">0.1.0</a><time datetime="2022-10-12">2022-10-12</time></td>
+          <td><a href="/versions/lodns/0.1.0.html">0.1.0</a> <a href="https://github.com/vandot/lodns/releases/tag/0.1.0" aria-label="Release notes for 0.1.0">↗</a><time datetime="2022-10-12">2022-10-12</time></td>
           <td>2022-10-12</td>
           <td>31</td>
           <td>6.4%</td>
@@ -288,6 +329,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>2</dd><dt>Transitive dependencies</dt><dd>3</dd><dt>Unique dependencies</dt><dd>5</dd><dt>Maximum depth</dt><dd>3</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>1</dd></dl>
+    
+    
+    <a href="/compare.html?packages=lodns#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to lodns</h3><ul><li><a href="/pkg/ndns.html">ndns</a> <small>#dns</small></li><li><a href="/pkg/powpow.html">powpow</a> <small>#udp</small></li><li><a href="/pkg/mummy.html">mummy</a> <small>#server</small></li></ul><a href="/compare.html?packages=lodns,ndns,powpow,mummy">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/locert.html">locert</a> <small>1 shared consumer</small></li><li><a href="/pkg/chronos.html">chronos</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/chronos_dnsc.html">chronos_dnsc</a> <small>#dns</small></li><li><a href="/pkg/hyperx.html">hyperx</a> <small>#server</small></li><li><a href="/pkg/guildenstern.html">guildenstern</a> <small>#server</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/mummy_utils.html">mummy_utils</a> <small>#server</small></li><li><a href="/pkg/dnsclient.html">dnsclient</a> <small>#dns</small></li><li><a href="/pkg/grpc.html">grpc</a> <small>#server</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/locert.html">locert</a></li><li><a href="/pkg/nim-sudo.html">nim-sudo</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-lodns">lodns</h1>
@@ -355,7 +401,16 @@ PING test.lo (127.0.0.1): 56 data bytes
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

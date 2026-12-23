@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,26 +59,33 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:loony"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:loony"
            data-pagefind-sort="catalog:1289" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">loony</h1>
-      <span class="version">0.3.1</span>
+      <h1 itemprop="name">loony</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/nim-works/loony">
+      <span class="version">dev 0.3.1</span>
       
       
     </div>
-    <p>Lock-free threadsafe MPMC with high throughput</p>
+    <p itemprop="description">Lock-free threadsafe MPMC with high throughput</p>
+    <div class="package-actions">
+      <button type="button" data-follow="loony" hidden>☆ Follow</button>
+      <button type="button" data-compare="loony">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=fifo">fifo</a>
+        <a class="tag" href="/categories/fifo.html">fifo</a>
       
-        <a class="tag" href="/?tag=queue">queue</a>
+        <a class="tag" href="/categories/queue.html">queue</a>
       
-        <a class="tag" href="/?tag=concurrency">concurrency</a>
+        <a class="tag" href="/categories/concurrency.html">concurrency</a>
       
-        <a class="tag" href="/?tag=cps">cps</a>
+        <a class="tag" href="/categories/cps.html">cps</a>
       
     </div>
   </section>
@@ -106,30 +122,35 @@
         
         <span role="status" id="copy-result"></span>
         <div class="project-links">
-          <a href="https://github.com/shayanhabibi/loony">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          <a href="https://github.com/nim-works/loony">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
           <a href="https://github.com/shayanhabibi/loony/blob/main/README.md">Documentation <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
-          
+          <a href="https://github.com/shayanhabibi/loony">Website <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
         </div>
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>cabboose</dd>
-          <dt>Owner</dt> <dd>shayanhabibi</dd>
+          <dt>Owner</dt> <dd><a href="/author/nim-works.html">nim-works</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-04-20</dd>
           <dt>Stars</dt> <dd>77</dd>
           
           <dt>Forks</dt> <dd>5</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/nim-works/loony/releases/tag/0.3.1">0.3.1</a></dd>
-          <dt>Manifest</dt> <dd><a href="https://github.com/shayanhabibi/loony/blob/HEAD/loony.nimble">loony.nimble</a></dd>
+          
+          <dt>Development</dt> <dd>0.3.1</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/nim-works/loony/releases/tag/0.3.1">0.3.1</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>0.3.1</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/nim-works/loony/blob/HEAD/loony.nimble">loony.nimble</a></dd>
           
         </dl>
       </details>
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li>https://github.com/nim-works/arc &lt; 1.0.0</li>
             
@@ -137,22 +158,46 @@
         </details>
       
       
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/threadButler.html">threadButler</a></li></ul>
+        </details>
+      
+      <p>Updates · <a href="/feed/pkg/loony.xml">RSS</a> · <a href="/feed/pkg/loony.atom.xml">Atom</a> · <a href="/api/v1/packages/loony.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/loony/version.svg" alt="Nim Directory · 0.3.1">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/loony/version.svg)](https://nimble.eu.org/pkg/loony.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/loony/used.svg" alt="used by · 1">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/loony/used.svg)](https://nimble.eu.org/pkg/loony.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/loony/nim.svg" alt="Nim · unknown">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/loony/nim.svg)](https://nimble.eu.org/pkg/loony.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/loony/docs.svg" alt="docs · external">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/loony/docs.svg)](https://nimble.eu.org/pkg/loony.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/loony/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/loony/coverage.svg)](https://nimble.eu.org/pkg/loony.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/loony/dependencies.svg" alt="dependencies · 1">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/loony/dependencies.svg)](https://nimble.eu.org/pkg/loony.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/loony/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/loony/builds.svg)](https://nimble.eu.org/pkg/loony.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=loony">Examples <span>2</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>13</span></a>
         
-        <a href="https://github.com/shayanhabibi/loony/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+        <a href="https://github.com/nim-works/loony/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
       </nav>
       <section id="activity" class="repo-panel" aria-label="Repository activity">
   <dl class="repo-metrics">
-    <div><dt>Stars</dt><dd><a href="https://github.com/shayanhabibi/loony/stargazers">77</a></dd></div>
-    <div><dt>Forks</dt><dd><a href="https://github.com/shayanhabibi/loony/forks">5</a></dd></div>
-    <div><dt>Open issues</dt><dd><a href="https://github.com/shayanhabibi/loony/issues">2</a></dd></div>
-    <div><dt>Open PRs</dt><dd><a href="https://github.com/shayanhabibi/loony/pulls">1</a></dd></div>
+    <div><dt>Stars</dt><dd><a href="https://github.com/nim-works/loony/stargazers">77</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/nim-works/loony/forks">5</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/nim-works/loony/issues">2</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/nim-works/loony/pulls">1</a></dd></div>
   </dl>
   <p>Repository created 2021-09-15. <a href="/about.html#statistics">How stats are collected</a></p>
   
@@ -180,6 +225,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2021-09-19.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>836</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>1</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>2</dd></div></dl><p>Documentation status · external.</p></section></div>
   
 </section>
 
@@ -192,91 +238,91 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/nim-works/loony/releases/tag/0.3.1">0.3.1</a><time datetime="2024-09-08">2024-09-08</time></td>
+          <td><a href="/versions/loony/0.3.1.html">0.3.1</a> <a href="https://github.com/nim-works/loony/releases/tag/0.3.1" aria-label="Release notes for 0.3.1">↗</a><time datetime="2024-09-08">2024-09-08</time></td>
           <td>2024-09-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nim-works/loony/releases/tag/0.3.0">0.3.0</a><time datetime="2024-08-27">2024-08-27</time></td>
+          <td><a href="/versions/loony/0.3.0.html">0.3.0</a> <a href="https://github.com/nim-works/loony/releases/tag/0.3.0" aria-label="Release notes for 0.3.0">↗</a><time datetime="2024-08-27">2024-08-27</time></td>
           <td>2024-08-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nim-works/loony/releases/tag/0.2.1">0.2.1</a><time datetime="2024-03-20">2024-03-20</time></td>
+          <td><a href="/versions/loony/0.2.1.html">0.2.1</a> <a href="https://github.com/nim-works/loony/releases/tag/0.2.1" aria-label="Release notes for 0.2.1">↗</a><time datetime="2024-03-20">2024-03-20</time></td>
           <td>2024-03-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nim-works/loony/releases/tag/0.2.0">0.2.0</a><time datetime="2024-02-21">2024-02-21</time></td>
+          <td><a href="/versions/loony/0.2.0.html">0.2.0</a> <a href="https://github.com/nim-works/loony/releases/tag/0.2.0" aria-label="Release notes for 0.2.0">↗</a><time datetime="2024-02-21">2024-02-21</time></td>
           <td>2024-02-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nim-works/loony/releases/tag/0.1.14">0.1.14</a><time datetime="2024-02-21">2024-02-21</time></td>
+          <td><a href="/versions/loony/0.1.14.html">0.1.14</a> <a href="https://github.com/nim-works/loony/releases/tag/0.1.14" aria-label="Release notes for 0.1.14">↗</a><time datetime="2024-02-21">2024-02-21</time></td>
           <td>2024-02-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nim-works/loony/releases/tag/0.1.13">0.1.13</a><time datetime="2024-01-24">2024-01-24</time></td>
+          <td><a href="/versions/loony/0.1.13.html">0.1.13</a> <a href="https://github.com/nim-works/loony/releases/tag/0.1.13" aria-label="Release notes for 0.1.13">↗</a><time datetime="2024-01-24">2024-01-24</time></td>
           <td>2024-01-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nim-works/loony/releases/tag/0.1.12">0.1.12</a><time datetime="2022-10-03">2022-10-03</time></td>
+          <td><a href="/versions/loony/0.1.12.html">0.1.12</a> <a href="https://github.com/nim-works/loony/releases/tag/0.1.12" aria-label="Release notes for 0.1.12">↗</a><time datetime="2022-10-03">2022-10-03</time></td>
           <td>2022-10-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nim-works/loony/releases/tag/0.1.11">0.1.11</a><time datetime="2021-11-26">2021-11-26</time></td>
+          <td><a href="/versions/loony/0.1.11.html">0.1.11</a> <a href="https://github.com/nim-works/loony/releases/tag/0.1.11" aria-label="Release notes for 0.1.11">↗</a><time datetime="2021-11-26">2021-11-26</time></td>
           <td>2021-11-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nim-works/loony/releases/tag/0.1.9">0.1.9</a><time datetime="2021-11-26">2021-11-26</time></td>
+          <td><a href="/versions/loony/0.1.9.html">0.1.9</a> <a href="https://github.com/nim-works/loony/releases/tag/0.1.9" aria-label="Release notes for 0.1.9">↗</a><time datetime="2021-11-26">2021-11-26</time></td>
           <td>2021-11-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nim-works/loony/releases/tag/0.1.8">0.1.8</a><time datetime="2021-10-27">2021-10-27</time></td>
+          <td><a href="/versions/loony/0.1.8.html">0.1.8</a> <a href="https://github.com/nim-works/loony/releases/tag/0.1.8" aria-label="Release notes for 0.1.8">↗</a><time datetime="2021-10-27">2021-10-27</time></td>
           <td>2021-10-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nim-works/loony/releases/tag/0.1.6">0.1.6</a><time datetime="2021-10-01">2021-10-01</time></td>
+          <td><a href="/versions/loony/0.1.6.html">0.1.6</a> <a href="https://github.com/nim-works/loony/releases/tag/0.1.6" aria-label="Release notes for 0.1.6">↗</a><time datetime="2021-10-01">2021-10-01</time></td>
           <td>2021-10-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nim-works/loony/releases/tag/0.1.3">0.1.3</a><time datetime="2021-09-27">2021-09-27</time></td>
+          <td><a href="/versions/loony/0.1.3.html">0.1.3</a> <a href="https://github.com/nim-works/loony/releases/tag/0.1.3" aria-label="Release notes for 0.1.3">↗</a><time datetime="2021-09-27">2021-09-27</time></td>
           <td>2021-09-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nim-works/loony/releases/tag/0.1.0">0.1.0</a><time datetime="2021-09-19">2021-09-19</time></td>
+          <td><a href="/versions/loony/0.1.0.html">0.1.0</a> <a href="https://github.com/nim-works/loony/releases/tag/0.1.0" aria-label="Release notes for 0.1.0">↗</a><time datetime="2021-09-19">2021-09-19</time></td>
           <td>2021-09-19</td>
           <td>—</td>
           
@@ -284,21 +330,26 @@
       
       </tbody>
     </table>
-    <p>— No asset count available. <a href="https://github.com/shayanhabibi/loony/releases">All releases on GitHub ↗</a></p>
+    <p>— No asset count available. <a href="https://github.com/nim-works/loony/releases">All releases on GitHub ↗</a></p>
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>1</dd><dt>Direct and indirect consumers</dt><dd>1</dd></dl>
+    
+    
+    <a href="/compare.html?packages=loony#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to loony</h3><ul><li><a href="/pkg/nimsync.html">nimsync</a> <small>#concurrency</small></li><li><a href="/pkg/lockfreequeues.html">lockfreequeues</a> <small>#queue</small></li><li><a href="/pkg/lockfree.html">lockfree</a> <small>#concurrency</small></li></ul><a href="/compare.html?packages=loony,nimsync,lockfreequeues,lockfree">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/taskpools.html">taskpools</a> <small>1 shared consumer</small></li><li><a href="/pkg/chronos.html">chronos</a> <small>1 shared consumer</small></li><li><a href="/pkg/chronicles.html">chronicles</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/malebolgia.html">malebolgia</a> <small>#concurrency</small></li><li><a href="/pkg/cps_runtime.html">cps_runtime</a> <small>#cps</small></li><li><a href="/pkg/zmq.html">zmq</a> <small>#queue</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/qwatcher.html">qwatcher</a> <small>#queue</small></li><li><a href="/pkg/whiz.html">whiz</a> <small>#queue</small></li><li><a href="/pkg/supranim_tasks.html">supranim_tasks</a> <small>#queue</small></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <div align="center">
 	<br />
 	<a href="https://github.com/nim-works/loony">
-		<img src="https://raw.githubusercontent.com/shayanhabibi/loony/HEAD/papers/header.svg" width="800" alt="Loony" loading="lazy" />
+		<img src="https://raw.githubusercontent.com/nim-works/loony/HEAD/papers/header.svg" width="800" alt="Loony" loading="lazy" />
 	</a>
 	<br /><p><a href="https://github.com/shayanhabibi/loony/actions?query=workflow%3ACI"><img src="https://github.com/disruptek/cps/workflows/CI/badge.svg" alt="Test Matrix" loading="lazy" /></a>
 <a href="https://github.com/shayanhabibi/loony/releases/latest"><img src="https://img.shields.io/github/v/release/shayanhabibi/loony?style=flat" alt="GitHub release (latest by date)" loading="lazy" /></a>
 <img src="https://img.shields.io/badge/nim-1.5.1%2B-informational?style=flat&amp;logo=nim" alt="Minimum supported Nim version" loading="lazy" />
-<a href="#readme-license"><img src="https://img.shields.io/github/license/shayanhabibi/loony?style=flat" alt="License" loading="lazy" /></a></p>
+<a><img src="https://img.shields.io/github/license/shayanhabibi/loony?style=flat" alt="License" loading="lazy" /></a></p>
 </div>
 <blockquote>
 <p><em>"Don't let me block you" - Araq</em></p>
@@ -317,7 +368,7 @@
 <blockquote>
 <p>A massive thank you to the author Oliver Giersch who proposed this algorithm and for being so kind as to have a look at our implementation and review it! We wish nothing but the best for the soon to be Dr Giersch.</p>
 </blockquote>
-<p>Loony is a 100% Nim-lang implementation of the algorithm depicted by Giersch &amp; Nolte in <a href="https://github.com/shayanhabibi/loony/blob/HEAD/papers/GierschEtAl.pdf">"Fast
+<p>Loony is a 100% Nim-lang implementation of the algorithm depicted by Giersch &amp; Nolte in <a href="https://github.com/nim-works/loony/blob/HEAD/papers/GierschEtAl.pdf">"Fast
 and Portable Concurrent FIFO Queues With Deterministic Memory Reclamation"</a>.</p>
 <p>The algorithm was chosen to help progress the concurrency story of <a href="https://github.com/nim-works/cps">CPS</a> for which this was bespokingly made.</p>
 <p>After adapting the algorithm to nim CPS, disruptek adapted the queue for <strong>any ref object</strong> and was instrumental in ironing out the bugs and improving the performance of Loony.</p>
@@ -430,7 +481,16 @@ is a cause of compilation failure.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

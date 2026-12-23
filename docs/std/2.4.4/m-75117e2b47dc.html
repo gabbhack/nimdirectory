@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>std/termios · Standard library 2.4.4 · Nim Directory</title>
+  <meta name="description" content="std/termios in Standard library 2.4.4. 132 API symbols, signatures and source links.">
+  <link rel="canonical" href="https://nimble.eu.org/docs/std/2.4.4/m-75117e2b47dc.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="std/termios · Standard library 2.4.4 · Nim Directory">
+  <meta property="og:description" content="std/termios in Standard library 2.4.4. 132 API symbols, signatures and source links.">
+  <meta property="og:url" content="https://nimble.eu.org/docs/std/2.4.4/m-75117e2b47dc.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="std/termios · Standard library 2.4.4 · Nim Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="std/termios · Standard library 2.4.4 · Nim Directory">
+  <meta name="twitter:description" content="std/termios in Standard library 2.4.4. 132 API symbols, signatures and source links.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta name="twitter:image:alt" content="std/termios · Standard library 2.4.4 · Nim Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
+    <div class="docs">
+    <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/std/2.4.4/">Standard library 2.4.4</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">2.4.4</strong></nav>
+      <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-type">Types</a><small>3</small></li><li><a href="#kind-const">Constants</a><small>1</small></li><li><a href="#kind-var">Variables</a><small>116</small></li><li><a href="#kind-template">Templates</a><small>1</small></li><li><a href="#kind-proc">Procedures</a><small>11</small></li></ul></nav>
+      <details><summary>All modules · 182</summary><ul class="docs-list"><li><a href="/docs/std/2.4.4/m-cbc4d5016c6d.html">std/algorithm</a></li><li><a href="/docs/std/2.4.4/m-bd22201222b4.html">std/appdirs</a></li><li><a href="/docs/std/2.4.4/m-37d9f588f5f5.html">std/assertions</a></li><li><a href="/docs/std/2.4.4/m-8718bd20d8f6.html">std/asyncdispatch</a></li><li><a href="/docs/std/2.4.4/m-4660da1d55ff.html">std/asyncfile</a></li><li><a href="/docs/std/2.4.4/m-ba16b549390c.html">std/asyncfutures</a></li><li><a href="/docs/std/2.4.4/m-fc0fd624b33f.html">std/asynchttpserver</a></li><li><a href="/docs/std/2.4.4/m-5a4968d51cf0.html">std/asyncjs</a></li><li><a href="/docs/std/2.4.4/m-3d9f322d9a99.html">std/asyncmacro</a></li><li><a href="/docs/std/2.4.4/m-9f70fdd37f83.html">std/asyncnet</a></li><li><a href="/docs/std/2.4.4/m-ff61b8f2c9f9.html">std/asyncstreams</a></li><li><a href="/docs/std/2.4.4/m-d09847397079.html">std/atomics</a></li><li><a href="/docs/std/2.4.4/m-cc4f63a53ac1.html">std/base64</a></li><li><a href="/docs/std/2.4.4/m-90f02eea936d.html">std/bitops</a></li><li><a href="/docs/std/2.4.4/m-db4b2d71ffc9.html">std/browsers</a></li><li><a href="/docs/std/2.4.4/m-9dd025d7c659.html">std/cgi</a></li><li><a href="/docs/std/2.4.4/m-57e426e6eb31.html">std/chains</a></li><li><a href="/docs/std/2.4.4/m-e159a2050def.html">std/cmdline</a></li><li><a href="/docs/std/2.4.4/m-123aafda1f86.html">std/colors</a></li><li><a href="/docs/std/2.4.4/m-89173eb9858a.html">std/compilesettings</a></li><li><a href="/docs/std/2.4.4/m-4beb02970977.html">std/complex</a></li><li><a href="/docs/std/2.4.4/m-82ec20ade0c2.html">std/cookies</a></li><li><a href="/docs/std/2.4.4/m-ffb4a3e3dd69.html">std/coro</a></li><li><a href="/docs/std/2.4.4/m-3951d345226b.html">std/cpuinfo</a></li><li><a href="/docs/std/2.4.4/m-3ecfcf5c502f.html">std/cpuload</a></li><li><a href="/docs/std/2.4.4/m-82fda78bcf02.html">std/critbits</a></li><li><a href="/docs/std/2.4.4/m-d202c3a2e829.html">std/cstrutils</a></li><li><a href="/docs/std/2.4.4/m-dde4814af41d.html">std/decls</a></li><li><a href="/docs/std/2.4.4/m-8791c4b564f2.html">std/deques</a></li><li><a href="/docs/std/2.4.4/m-12fec15d2d24.html">std/dirs</a></li><li><a href="/docs/std/2.4.4/m-88b6e3afdd40.html">std/distros</a></li><li><a href="/docs/std/2.4.4/m-1651b2b7686b.html">std/dom</a></li><li><a href="/docs/std/2.4.4/m-13af0944cb60.html">std/dynlib</a></li><li><a href="/docs/std/2.4.4/m-b92dc6445ef8.html">std/editdistance</a></li><li><a href="/docs/std/2.4.4/m-b4aaff688b69.html">std/effecttraits</a></li><li><a href="/docs/std/2.4.4/m-63070542ba5c.html">std/encodings</a></li><li><a href="/docs/std/2.4.4/m-5e279f5abc2d.html">std/enumerate</a></li><li><a href="/docs/std/2.4.4/m-8f55c21d8ba1.html">std/enumutils</a></li><li><a href="/docs/std/2.4.4/m-3cc9919e8d5e.html">std/envvars</a></li><li><a href="/docs/std/2.4.4/m-44d2d189e746.html">std/epoll</a></li><li><a href="/docs/std/2.4.4/m-bb4b2ecfd196.html">std/exitprocs</a></li><li><a href="/docs/std/2.4.4/m-46ce252bbee7.html">std/fenv</a></li><li><a href="/docs/std/2.4.4/m-d290cebdb048.html">std/files</a></li><li><a href="/docs/std/2.4.4/m-592d600b418e.html">std/formatfloat</a></li><li><a href="/docs/std/2.4.4/m-9174d028ef85.html">std/genasts</a></li><li><a href="/docs/std/2.4.4/m-8f98e7617bc9.html">std/hashes</a></li><li><a href="/docs/std/2.4.4/m-146f69845986.html">std/heapqueue</a></li><li><a href="/docs/std/2.4.4/m-06996fb43b87.html">std/htmlgen</a></li><li><a href="/docs/std/2.4.4/m-d2dc5dceec72.html">std/htmlparser</a></li><li><a href="/docs/std/2.4.4/m-89519b45aad1.html">std/httpclient</a></li><li><a href="/docs/std/2.4.4/m-e28ca7f118c4.html">std/httpcore</a></li><li><a href="/docs/std/2.4.4/m-47770fa762b2.html">std/importutils</a></li><li><a href="/docs/std/2.4.4/m-3c1155289a00.html">std/inotify</a></li><li><a href="/docs/std/2.4.4/m-47f6340ba460.html">std/intsets</a></li><li><a href="/docs/std/2.4.4/m-0cfaf0226bf9.html">std/ioselectors_epoll</a></li><li><a href="/docs/std/2.4.4/m-9f0fbedfc896.html">std/ioselectors_kqueue</a></li><li><a href="/docs/std/2.4.4/m-44edcf89c323.html">std/ioselectors_poll</a></li><li><a href="/docs/std/2.4.4/m-0e904f4db754.html">std/ioselectors_select</a></li><li><a href="/docs/std/2.4.4/m-948a6ea8a920.html">std/isolation</a></li><li><a href="/docs/std/2.4.4/m-88eb442efd66.html">std/jsbigints</a></li><li><a href="/docs/std/2.4.4/m-73dff50a2be5.html">std/jsconsole</a></li><li><a href="/docs/std/2.4.4/m-dd3c7b5ad07b.html">std/jscore</a></li><li><a href="/docs/std/2.4.4/m-cc2473f886c7.html">std/jsfetch</a></li><li><a href="/docs/std/2.4.4/m-67d0640796d6.html">std/jsffi</a></li><li><a href="/docs/std/2.4.4/m-63f7655905f1.html">std/jsformdata</a></li><li><a href="/docs/std/2.4.4/m-ec193fa9f137.html">std/jsheaders</a></li><li><a href="/docs/std/2.4.4/m-14742d433bdc.html">std/json</a></li><li><a href="/docs/std/2.4.4/m-df899b74400a.html">std/jsonutils</a></li><li><a href="/docs/std/2.4.4/m-a5795e4fdb7f.html">std/jsre</a></li><li><a href="/docs/std/2.4.4/m-2aeba47f7570.html">std/kqueue</a></li><li><a href="/docs/std/2.4.4/m-e648ca1399cb.html">std/lenientops</a></li><li><a href="/docs/std/2.4.4/m-6a7d8a23a318.html">std/lexbase</a></li><li><a href="/docs/std/2.4.4/m-a12f8b55ae58.html">std/linenoise</a></li><li><a href="/docs/std/2.4.4/m-d861ab2c9df0.html">std/linux</a></li><li><a href="/docs/std/2.4.4/m-fdf1533a1724.html">std/lists</a></li><li><a href="/docs/std/2.4.4/m-05bbde871328.html">std/locks</a></li><li><a href="/docs/std/2.4.4/m-0118439b9152.html">std/logging</a></li><li><a href="/docs/std/2.4.4/m-2e5db01f0154.html">std/logic</a></li><li><a href="/docs/std/2.4.4/m-6ec2b2ffd5df.html">std/macrocache</a></li><li><a href="/docs/std/2.4.4/m-152f3299e4c0.html">std/macros</a></li><li><a href="/docs/std/2.4.4/m-c95b88ad4f94.html">std/marshal</a></li><li><a href="/docs/std/2.4.4/m-79435f2e7167.html">std/math</a></li><li><a href="/docs/std/2.4.4/m-289c185fb3cd.html">std/md5</a></li><li><a href="/docs/std/2.4.4/m-5ced7555443a.html">std/memfiles</a></li><li><a href="/docs/std/2.4.4/m-82c841095d0b.html">std/mimetypes</a></li><li><a href="/docs/std/2.4.4/m-edb327837147.html">std/monotimes</a></li><li><a href="/docs/std/2.4.4/m-28a609b47cac.html">std/nativesockets</a></li><li><a href="/docs/std/2.4.4/m-123d798b3975.html">std/net</a></li><li><a href="/docs/std/2.4.4/m-d1b064da8b48.html">std/nimprof</a></li><li><a href="/docs/std/2.4.4/m-bc3243faae4e.html">std/nre</a></li><li><a href="/docs/std/2.4.4/m-7674a1af6bd1.html">std/nre2</a></li><li><a href="/docs/std/2.4.4/m-f41b2489d99a.html">std/objectdollar</a></li><li><a href="/docs/std/2.4.4/m-67e56047a199.html">std/oids</a></li><li><a href="/docs/std/2.4.4/m-4bbe89009e84.html">std/openssl</a></li><li><a href="/docs/std/2.4.4/m-2e9c0c86dd4d.html">std/options</a></li><li><a href="/docs/std/2.4.4/m-8ed10106605d.html">std/os</a></li><li><a href="/docs/std/2.4.4/m-c793a226a46e.html">std/oserrors</a></li><li><a href="/docs/std/2.4.4/m-c96b1ed9edac.html">std/osproc</a></li><li><a href="/docs/std/2.4.4/m-dc4f32766b17.html">std/outparams</a></li><li><a href="/docs/std/2.4.4/m-212e1ade23e9.html">std/packedsets</a></li><li><a href="/docs/std/2.4.4/m-656db060851a.html">std/parsecfg</a></li><li><a href="/docs/std/2.4.4/m-8d3b32a49fd2.html">std/parsecsv</a></li><li><a href="/docs/std/2.4.4/m-60065435e4f9.html">std/parsejson</a></li><li><a href="/docs/std/2.4.4/m-eb6241dba4f4.html">std/parseopt</a></li><li><a href="/docs/std/2.4.4/m-01ac84e1a50d.html">std/parsesql</a></li><li><a href="/docs/std/2.4.4/m-21ec27c4d180.html">std/parseutils</a></li><li><a href="/docs/std/2.4.4/m-cf3c60bb8666.html">std/parsexml</a></li><li><a href="/docs/std/2.4.4/m-eb1701abdcf6.html">std/pathnorm</a></li><li><a href="/docs/std/2.4.4/m-42187d8e75a1.html">std/paths</a></li><li><a href="/docs/std/2.4.4/m-260c65ab8f71.html">std/pcre</a></li><li><a href="/docs/std/2.4.4/m-834470add8bf.html">std/pegs</a></li><li><a href="/docs/std/2.4.4/m-c41c09133bbe.html">std/posix</a></li><li><a href="/docs/std/2.4.4/m-da8504f590bf.html">std/posix_freertos_consts</a></li><li><a href="/docs/std/2.4.4/m-c40f30ff467d.html">std/posix_haiku</a></li><li><a href="/docs/std/2.4.4/m-5c4e97913baf.html">std/posix_linux_amd64</a></li><li><a href="/docs/std/2.4.4/m-c1cbe4128704.html">std/posix_linux_amd64_consts</a></li><li><a href="/docs/std/2.4.4/m-3628558fe0ff.html">std/posix_macos_amd64</a></li><li><a href="/docs/std/2.4.4/m-124f717cf27d.html">std/posix_nintendoswitch</a></li><li><a href="/docs/std/2.4.4/m-ace70d6e098f.html">std/posix_nintendoswitch_consts</a></li><li><a href="/docs/std/2.4.4/m-de31a05a741f.html">std/posix_openbsd_amd64</a></li><li><a href="/docs/std/2.4.4/m-8e62b60c287d.html">std/posix_other</a></li><li><a href="/docs/std/2.4.4/m-7a3beb701491.html">std/posix_other_consts</a></li><li><a href="/docs/std/2.4.4/m-8abcd15ceed2.html">std/posix_utils</a></li><li><a href="/docs/std/2.4.4/m-5f912f84d43f.html">std/random</a></li><li><a href="/docs/std/2.4.4/m-732bbd87f64e.html">std/rationals</a></li><li><a href="/docs/std/2.4.4/m-bb692b68faee.html">std/re</a></li><li><a href="/docs/std/2.4.4/m-bdc19bcf1518.html">std/reservedmem</a></li><li><a href="/docs/std/2.4.4/m-188e4f02c777.html">std/rlocks</a></li><li><a href="/docs/std/2.4.4/m-447e1df2f3b5.html">std/ropes</a></li><li><a href="/docs/std/2.4.4/m-f43c651d9e30.html">std/rtarrays</a></li><li><a href="/docs/std/2.4.4/m-1372142d85c3.html">std/selectors</a></li><li><a href="/docs/std/2.4.4/m-5bcacc6f2c56.html">std/sequtils</a></li><li><a href="/docs/std/2.4.4/m-02028d3ed3a6.html">std/sets</a></li><li><a href="/docs/std/2.4.4/m-d16024709782.html">std/setutils</a></li><li><a href="/docs/std/2.4.4/m-9da99a9a36e2.html">std/sha1</a></li><li><a href="/docs/std/2.4.4/m-b9dec97cfea2.html">std/sharedlist</a></li><li><a href="/docs/std/2.4.4/m-8e9f8e76a722.html">std/sharedtables</a></li><li><a href="/docs/std/2.4.4/m-598ed1fd7fcf.html">std/socketstreams</a></li><li><a href="/docs/std/2.4.4/m-2e08cb9b8b05.html">std/ssl_certs</a></li><li><a href="/docs/std/2.4.4/m-10cc14b4f7ae.html">std/ssl_config</a></li><li><a href="/docs/std/2.4.4/m-d02c2fb5f8b7.html">std/stackframes</a></li><li><a href="/docs/std/2.4.4/m-d2ac8e293625.html">std/staticos</a></li><li><a href="/docs/std/2.4.4/m-d06610073370.html">std/stats</a></li><li><a href="/docs/std/2.4.4/m-5526ac76682c.html">std/strbasics</a></li><li><a href="/docs/std/2.4.4/m-f11c2c914b65.html">std/streams</a></li><li><a href="/docs/std/2.4.4/m-f9e684ac80f7.html">std/streamwrapper</a></li><li><a href="/docs/std/2.4.4/m-41e0f628f509.html">std/strformat</a></li><li><a href="/docs/std/2.4.4/m-63ee5cff6c8f.html">std/strmisc</a></li><li><a href="/docs/std/2.4.4/m-41b140463ade.html">std/strscans</a></li><li><a href="/docs/std/2.4.4/m-c48a9f785e5a.html">std/strtabs</a></li><li><a href="/docs/std/2.4.4/m-ad8c647a76e9.html">std/strutils</a></li><li><a href="/docs/std/2.4.4/m-45269214f0d8.html">std/sugar</a></li><li><a href="/docs/std/2.4.4/m-43cad6c53dab.html">std/symlinks</a></li><li><a href="/docs/std/2.4.4/m-5654978e663c.html">std/syncio</a></li><li><a href="/docs/std/2.4.4/m-0cfe551c570c.html">std/sysatomics</a></li><li><a href="/docs/std/2.4.4/m-61a8e333d8ed.html">std/sysrand</a></li><li><a href="/docs/std/2.4.4/m-c7ae564e6108.html">std/system</a></li><li><a href="/docs/std/2.4.4/m-2590cea3d1e8.html">std/tableimpl</a></li><li><a href="/docs/std/2.4.4/m-1847303fe789.html">std/tables</a></li><li><a href="/docs/std/2.4.4/m-b297f8938d5c.html">std/tasks</a></li><li><a href="/docs/std/2.4.4/m-febbb1932f1c.html">std/tempfiles</a></li><li><a href="/docs/std/2.4.4/m-eb1ea9401277.html">std/terminal</a></li><li><a href="/docs/std/2.4.4/m-75117e2b47dc.html">std/termios</a></li><li><a href="/docs/std/2.4.4/m-d1ad82f00dce.html">std/threadpool</a></li><li><a href="/docs/std/2.4.4/m-4312c4d5284d.html">std/times</a></li><li><a href="/docs/std/2.4.4/m-43b28c80ca2d.html">std/tinyc</a></li><li><a href="/docs/std/2.4.4/m-7f92d57aad43.html">std/typedthreads</a></li><li><a href="/docs/std/2.4.4/m-abd3a10386cf.html">std/typeinfo</a></li><li><a href="/docs/std/2.4.4/m-dddc0583d16f.html">std/typetraits</a></li><li><a href="/docs/std/2.4.4/m-13155beae11f.html">std/unicode</a></li><li><a href="/docs/std/2.4.4/m-ca782abcff12.html">std/unidecode</a></li><li><a href="/docs/std/2.4.4/m-5743174b7c8b.html">std/unittest</a></li><li><a href="/docs/std/2.4.4/m-1745c2e05055.html">std/uri</a></li><li><a href="/docs/std/2.4.4/m-f875cb1ad0a4.html">std/varints</a></li><li><a href="/docs/std/2.4.4/m-0c722f9010f9.html">std/vmutils</a></li><li><a href="/docs/std/2.4.4/m-c95c18cbc335.html">std/volatile</a></li><li><a href="/docs/std/2.4.4/m-2b2250c9e2b3.html">std/widestrs</a></li><li><a href="/docs/std/2.4.4/m-eac9a0950e09.html">std/with</a></li><li><a href="/docs/std/2.4.4/m-803b746c9e64.html">std/wordwrap</a></li><li><a href="/docs/std/2.4.4/m-37ff387a2324.html">std/wrapnils</a></li><li><a href="/docs/std/2.4.4/m-d25147dc1134.html">std/xmlparser</a></li><li><a href="/docs/std/2.4.4/m-0958e0402f55.html">std/xmltree</a></li></ul></details>
+    </aside>
+    <article><h1>std/termios</h1><p>Source index · <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim">View source ↗</a></p>
+    
+    
+    <section id="kind-type"><h2>Types <small>3</small></h2>
+      <div class="docs-entry" id="s-f455ba341480">
+        <div><a href="#s-f455ba341480">Speed</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L13">Source ↗</a></div>
+        <pre><code>type Speed = cuint</code></pre>
+        
+      </div><div class="docs-entry" id="s-0118b5d2484e">
+        <div><a href="#s-0118b5d2484e">Cflag</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L14">Source ↗</a></div>
+        <pre><code>type Cflag = cuint</code></pre>
+        
+      </div><div class="docs-entry" id="s-da657108da6d">
+        <div><a href="#s-da657108da6d">IOctl_WinSize</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L249">Source ↗</a></div>
+        <pre><code>type IOctl_WinSize = object
+  ws_row*, ws_col*, ws_xpixel*, ws_ypixel*: cushort</code></pre>
+        
+      </div></section><section id="kind-const"><h2>Constants <small>1</small></h2>
+      <div class="docs-entry" id="s-1e82ba2a6c0c">
+        <div><a href="#s-1e82ba2a6c0c">NCCS</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L17">Source ↗</a></div>
+        <pre><code>const NCCS = when defined(macosx): 20 else: 32</code></pre>
+        
+      </div></section><section id="kind-var"><h2>Variables <small>116</small></h2>
+      <div class="docs-entry" id="s-a3e502cd8af3">
+        <div><a href="#s-a3e502cd8af3">VINTR</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L42">Source ↗</a></div>
+        <pre><code>var VINTR {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: cint</code></pre>
+        
+      </div><div class="docs-entry" id="s-51b5bc871985">
+        <div><a href="#s-51b5bc871985">VQUIT</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L43">Source ↗</a></div>
+        <pre><code>var VQUIT {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: cint</code></pre>
+        
+      </div><div class="docs-entry" id="s-704a69e8fd40">
+        <div><a href="#s-704a69e8fd40">VERASE</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L44">Source ↗</a></div>
+        <pre><code>var VERASE {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: cint</code></pre>
+        
+      </div><div class="docs-entry" id="s-acf449daf85e">
+        <div><a href="#s-acf449daf85e">VKILL</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L45">Source ↗</a></div>
+        <pre><code>var VKILL {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: cint</code></pre>
+        
+      </div><div class="docs-entry" id="s-b33eef1cf834">
+        <div><a href="#s-b33eef1cf834">VEOF</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L46">Source ↗</a></div>
+        <pre><code>var VEOF {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: cint</code></pre>
+        
+      </div><div class="docs-entry" id="s-dc42c22f8102">
+        <div><a href="#s-dc42c22f8102">VTIME</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L47">Source ↗</a></div>
+        <pre><code>var VTIME {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: cint</code></pre>
+        
+      </div><div class="docs-entry" id="s-2bfcef1d5115">
+        <div><a href="#s-2bfcef1d5115">VMIN</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L48">Source ↗</a></div>
+        <pre><code>var VMIN {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: cint</code></pre>
+        
+      </div><div class="docs-entry" id="s-f5183dc7967c">
+        <div><a href="#s-f5183dc7967c">VSTART</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L49">Source ↗</a></div>
+        <pre><code>var VSTART {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: cint</code></pre>
+        
+      </div><div class="docs-entry" id="s-053a829a7fce">
+        <div><a href="#s-053a829a7fce">VSTOP</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L50">Source ↗</a></div>
+        <pre><code>var VSTOP {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: cint</code></pre>
+        
+      </div><div class="docs-entry" id="s-91eeed59a1b1">
+        <div><a href="#s-91eeed59a1b1">VSUSP</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L51">Source ↗</a></div>
+        <pre><code>var VSUSP {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: cint</code></pre>
+        
+      </div><div class="docs-entry" id="s-c1ee68d345bf">
+        <div><a href="#s-c1ee68d345bf">VEOL</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L52">Source ↗</a></div>
+        <pre><code>var VEOL {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: cint</code></pre>
+        
+      </div><div class="docs-entry" id="s-decba38f80d0">
+        <div><a href="#s-decba38f80d0">IGNBRK</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L57">Source ↗</a></div>
+        <pre><code>var IGNBRK {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-1795111a2009">
+        <div><a href="#s-1795111a2009">BRKINT</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L58">Source ↗</a></div>
+        <pre><code>var BRKINT {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-ff9a8cba4967">
+        <div><a href="#s-ff9a8cba4967">IGNPAR</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L59">Source ↗</a></div>
+        <pre><code>var IGNPAR {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-4ae8695fa2f0">
+        <div><a href="#s-4ae8695fa2f0">PARMRK</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L60">Source ↗</a></div>
+        <pre><code>var PARMRK {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-a69759822c85">
+        <div><a href="#s-a69759822c85">INPCK</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L61">Source ↗</a></div>
+        <pre><code>var INPCK {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-166ba6b0d4d5">
+        <div><a href="#s-166ba6b0d4d5">ISTRIP</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L62">Source ↗</a></div>
+        <pre><code>var ISTRIP {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-e8adafb6c192">
+        <div><a href="#s-e8adafb6c192">INLCR</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L63">Source ↗</a></div>
+        <pre><code>var INLCR {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-600636e1b36e">
+        <div><a href="#s-600636e1b36e">IGNCR</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L64">Source ↗</a></div>
+        <pre><code>var IGNCR {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-34b863688998">
+        <div><a href="#s-34b863688998">ICRNL</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L65">Source ↗</a></div>
+        <pre><code>var ICRNL {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-f8f1a605a265">
+        <div><a href="#s-f8f1a605a265">IUCLC</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L66">Source ↗</a></div>
+        <pre><code>var IUCLC {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-9b8ff54f2044">
+        <div><a href="#s-9b8ff54f2044">IXON</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L67">Source ↗</a></div>
+        <pre><code>var IXON {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-1e35de08c7f4">
+        <div><a href="#s-1e35de08c7f4">IXANY</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L68">Source ↗</a></div>
+        <pre><code>var IXANY {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-f0aeab7837de">
+        <div><a href="#s-f0aeab7837de">IXOFF</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L69">Source ↗</a></div>
+        <pre><code>var IXOFF {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-d1867f17e8ea">
+        <div><a href="#s-d1867f17e8ea">OPOST</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L74">Source ↗</a></div>
+        <pre><code>var OPOST {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-db2f5f27b39b">
+        <div><a href="#s-db2f5f27b39b">ONLCR</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L75">Source ↗</a></div>
+        <pre><code>var ONLCR {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-b605d186ad0b">
+        <div><a href="#s-b605d186ad0b">OCRNL</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L76">Source ↗</a></div>
+        <pre><code>var OCRNL {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-c048aafbf567">
+        <div><a href="#s-c048aafbf567">ONOCR</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L77">Source ↗</a></div>
+        <pre><code>var ONOCR {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-b29183262542">
+        <div><a href="#s-b29183262542">ONLRET</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L78">Source ↗</a></div>
+        <pre><code>var ONLRET {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-f39448e92dff">
+        <div><a href="#s-f39448e92dff">OFILL</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L79">Source ↗</a></div>
+        <pre><code>var OFILL {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-f355637d9145">
+        <div><a href="#s-f355637d9145">OFDEL</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L80">Source ↗</a></div>
+        <pre><code>var OFDEL {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-b37faba2dbcc">
+        <div><a href="#s-b37faba2dbcc">NLDLY</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L81">Source ↗</a></div>
+        <pre><code>var NLDLY {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-f7c22b89ab87">
+        <div><a href="#s-f7c22b89ab87">NL0</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L82">Source ↗</a></div>
+        <pre><code>var NL0 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-f947d343447a">
+        <div><a href="#s-f947d343447a">NL1</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L83">Source ↗</a></div>
+        <pre><code>var NL1 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-191f2b95dcc1">
+        <div><a href="#s-191f2b95dcc1">CRDLY</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L84">Source ↗</a></div>
+        <pre><code>var CRDLY {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-94ecfb982378">
+        <div><a href="#s-94ecfb982378">CR0</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L85">Source ↗</a></div>
+        <pre><code>var CR0 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-168b7bb14d9b">
+        <div><a href="#s-168b7bb14d9b">CR1</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L86">Source ↗</a></div>
+        <pre><code>var CR1 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-4799960cd62f">
+        <div><a href="#s-4799960cd62f">CR2</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L87">Source ↗</a></div>
+        <pre><code>var CR2 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-96e9b11e7beb">
+        <div><a href="#s-96e9b11e7beb">CR3</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L88">Source ↗</a></div>
+        <pre><code>var CR3 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-9fabd84dc966">
+        <div><a href="#s-9fabd84dc966">TABDLY</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L89">Source ↗</a></div>
+        <pre><code>var TABDLY {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-5b9e5a4ec579">
+        <div><a href="#s-5b9e5a4ec579">TAB0</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L90">Source ↗</a></div>
+        <pre><code>var TAB0 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-c1fa37752033">
+        <div><a href="#s-c1fa37752033">TAB1</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L91">Source ↗</a></div>
+        <pre><code>var TAB1 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-2c2c368d6360">
+        <div><a href="#s-2c2c368d6360">TAB2</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L92">Source ↗</a></div>
+        <pre><code>var TAB2 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-f85b1b1e0cbf">
+        <div><a href="#s-f85b1b1e0cbf">TAB3</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L93">Source ↗</a></div>
+        <pre><code>var TAB3 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-af982dbef2ed">
+        <div><a href="#s-af982dbef2ed">BSDLY</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L94">Source ↗</a></div>
+        <pre><code>var BSDLY {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-8c63587cc26e">
+        <div><a href="#s-8c63587cc26e">BS0</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L95">Source ↗</a></div>
+        <pre><code>var BS0 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-02d57906e3af">
+        <div><a href="#s-02d57906e3af">BS1</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L96">Source ↗</a></div>
+        <pre><code>var BS1 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-02965b120652">
+        <div><a href="#s-02965b120652">FFDLY</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L97">Source ↗</a></div>
+        <pre><code>var FFDLY {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-8f0130f07486">
+        <div><a href="#s-8f0130f07486">FF0</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L98">Source ↗</a></div>
+        <pre><code>var FF0 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-ea3f7d342c62">
+        <div><a href="#s-ea3f7d342c62">FF1</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L99">Source ↗</a></div>
+        <pre><code>var FF1 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-90c9d117d4e0">
+        <div><a href="#s-90c9d117d4e0">VTDLY</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L100">Source ↗</a></div>
+        <pre><code>var VTDLY {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-8c387d38afa9">
+        <div><a href="#s-8c387d38afa9">VT0</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L101">Source ↗</a></div>
+        <pre><code>var VT0 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-1466f54c4cc0">
+        <div><a href="#s-1466f54c4cc0">VT1</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L102">Source ↗</a></div>
+        <pre><code>var VT1 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-ddc2ea693140">
+        <div><a href="#s-ddc2ea693140">B0</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L107">Source ↗</a></div>
+        <pre><code>var B0 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-1dd69e412875">
+        <div><a href="#s-1dd69e412875">B50</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L108">Source ↗</a></div>
+        <pre><code>var B50 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-c1b7f356381d">
+        <div><a href="#s-c1b7f356381d">B75</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L109">Source ↗</a></div>
+        <pre><code>var B75 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-a5164231fe02">
+        <div><a href="#s-a5164231fe02">B110</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L110">Source ↗</a></div>
+        <pre><code>var B110 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-5f82668babd8">
+        <div><a href="#s-5f82668babd8">B134</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L111">Source ↗</a></div>
+        <pre><code>var B134 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-8d290b32cebc">
+        <div><a href="#s-8d290b32cebc">B150</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L112">Source ↗</a></div>
+        <pre><code>var B150 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-eb96fca3a58d">
+        <div><a href="#s-eb96fca3a58d">B200</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L113">Source ↗</a></div>
+        <pre><code>var B200 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-7b8fb64f15ff">
+        <div><a href="#s-7b8fb64f15ff">B300</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L114">Source ↗</a></div>
+        <pre><code>var B300 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-4e93cfe78440">
+        <div><a href="#s-4e93cfe78440">B600</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L115">Source ↗</a></div>
+        <pre><code>var B600 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-8d4adad44ea7">
+        <div><a href="#s-8d4adad44ea7">B1200</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L116">Source ↗</a></div>
+        <pre><code>var B1200 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-0e7e37d09dc4">
+        <div><a href="#s-0e7e37d09dc4">B1800</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L117">Source ↗</a></div>
+        <pre><code>var B1800 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-50f4381e91d0">
+        <div><a href="#s-50f4381e91d0">B2400</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L118">Source ↗</a></div>
+        <pre><code>var B2400 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-5212299e794b">
+        <div><a href="#s-5212299e794b">B4800</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L119">Source ↗</a></div>
+        <pre><code>var B4800 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-20c3776dcd41">
+        <div><a href="#s-20c3776dcd41">B9600</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L120">Source ↗</a></div>
+        <pre><code>var B9600 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-3df43477616f">
+        <div><a href="#s-3df43477616f">B19200</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L121">Source ↗</a></div>
+        <pre><code>var B19200 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-03a6f98d33f5">
+        <div><a href="#s-03a6f98d33f5">B38400</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L122">Source ↗</a></div>
+        <pre><code>var B38400 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-1b821d5117f9">
+        <div><a href="#s-1b821d5117f9">B57600</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L123">Source ↗</a></div>
+        <pre><code>var B57600 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-9a3e3100336c">
+        <div><a href="#s-9a3e3100336c">B115200</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L124">Source ↗</a></div>
+        <pre><code>var B115200 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-e202436bdb3a">
+        <div><a href="#s-e202436bdb3a">B230400</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L125">Source ↗</a></div>
+        <pre><code>var B230400 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-e13dc3f5128e">
+        <div><a href="#s-e13dc3f5128e">B460800</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L126">Source ↗</a></div>
+        <pre><code>var B460800 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-a37264dad49e">
+        <div><a href="#s-a37264dad49e">B500000</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L127">Source ↗</a></div>
+        <pre><code>var B500000 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-7e919aa63f62">
+        <div><a href="#s-7e919aa63f62">B576000</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L128">Source ↗</a></div>
+        <pre><code>var B576000 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-29a5c962e3d8">
+        <div><a href="#s-29a5c962e3d8">B921600</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L129">Source ↗</a></div>
+        <pre><code>var B921600 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-49b80a4f9c7a">
+        <div><a href="#s-49b80a4f9c7a">B1000000</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L130">Source ↗</a></div>
+        <pre><code>var B1000000 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-a8c1bf29d28c">
+        <div><a href="#s-a8c1bf29d28c">B1152000</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L131">Source ↗</a></div>
+        <pre><code>var B1152000 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-1f6a1a780583">
+        <div><a href="#s-1f6a1a780583">B1500000</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L132">Source ↗</a></div>
+        <pre><code>var B1500000 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-89965b454583">
+        <div><a href="#s-89965b454583">B2000000</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L133">Source ↗</a></div>
+        <pre><code>var B2000000 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-685c4985c4c6">
+        <div><a href="#s-685c4985c4c6">B2500000</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L134">Source ↗</a></div>
+        <pre><code>var B2500000 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-76718d05fe72">
+        <div><a href="#s-76718d05fe72">B3000000</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L135">Source ↗</a></div>
+        <pre><code>var B3000000 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-e5df182c35f2">
+        <div><a href="#s-e5df182c35f2">B3500000</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L136">Source ↗</a></div>
+        <pre><code>var B3500000 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-94bef5545bc1">
+        <div><a href="#s-94bef5545bc1">B4000000</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L137">Source ↗</a></div>
+        <pre><code>var B4000000 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-26c7369c0f83">
+        <div><a href="#s-26c7369c0f83">EXTA</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L138">Source ↗</a></div>
+        <pre><code>var EXTA {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-bd892ce0113d">
+        <div><a href="#s-bd892ce0113d">EXTB</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L139">Source ↗</a></div>
+        <pre><code>var EXTB {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Speed</code></pre>
+        
+      </div><div class="docs-entry" id="s-46f8fe97063c">
+        <div><a href="#s-46f8fe97063c">CSIZE</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L140">Source ↗</a></div>
+        <pre><code>var CSIZE {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-e99d45650dbb">
+        <div><a href="#s-e99d45650dbb">CS5</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L141">Source ↗</a></div>
+        <pre><code>var CS5 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-d9bac5f89d20">
+        <div><a href="#s-d9bac5f89d20">CS6</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L142">Source ↗</a></div>
+        <pre><code>var CS6 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-738832d89c2b">
+        <div><a href="#s-738832d89c2b">CS7</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L143">Source ↗</a></div>
+        <pre><code>var CS7 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-3ea3c85b1620">
+        <div><a href="#s-3ea3c85b1620">CS8</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L144">Source ↗</a></div>
+        <pre><code>var CS8 {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-691b94b8286b">
+        <div><a href="#s-691b94b8286b">CSTOPB</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L145">Source ↗</a></div>
+        <pre><code>var CSTOPB {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-8aae211532f4">
+        <div><a href="#s-8aae211532f4">CREAD</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L146">Source ↗</a></div>
+        <pre><code>var CREAD {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-a8d7c1a724a5">
+        <div><a href="#s-a8d7c1a724a5">PARENB</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L147">Source ↗</a></div>
+        <pre><code>var PARENB {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-a80e2193a343">
+        <div><a href="#s-a80e2193a343">PARODD</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L148">Source ↗</a></div>
+        <pre><code>var PARODD {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-862a2c13faae">
+        <div><a href="#s-862a2c13faae">HUPCL</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L149">Source ↗</a></div>
+        <pre><code>var HUPCL {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-2d4c68770dfe">
+        <div><a href="#s-2d4c68770dfe">CLOCAL</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L150">Source ↗</a></div>
+        <pre><code>var CLOCAL {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-75e312055a18">
+        <div><a href="#s-75e312055a18">ISIG</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L155">Source ↗</a></div>
+        <pre><code>var ISIG {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-e34fb28a1e88">
+        <div><a href="#s-e34fb28a1e88">ICANON</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L156">Source ↗</a></div>
+        <pre><code>var ICANON {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-19b1ec0f253e">
+        <div><a href="#s-19b1ec0f253e">ECHO</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L157">Source ↗</a></div>
+        <pre><code>var ECHO {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-dee7c6862fb5">
+        <div><a href="#s-dee7c6862fb5">ECHOE</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L158">Source ↗</a></div>
+        <pre><code>var ECHOE {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-323028377969">
+        <div><a href="#s-323028377969">ECHOK</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L159">Source ↗</a></div>
+        <pre><code>var ECHOK {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-3d632d543be0">
+        <div><a href="#s-3d632d543be0">ECHONL</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L160">Source ↗</a></div>
+        <pre><code>var ECHONL {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-64d32a62d79a">
+        <div><a href="#s-64d32a62d79a">NOFLSH</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L161">Source ↗</a></div>
+        <pre><code>var NOFLSH {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-eacce5baebf2">
+        <div><a href="#s-eacce5baebf2">TOSTOP</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L162">Source ↗</a></div>
+        <pre><code>var TOSTOP {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-eaac54ee9740">
+        <div><a href="#s-eaac54ee9740">IEXTEN</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L163">Source ↗</a></div>
+        <pre><code>var IEXTEN {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: Cflag</code></pre>
+        
+      </div><div class="docs-entry" id="s-750a9ce24e43">
+        <div><a href="#s-750a9ce24e43">TCOOFF</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L168">Source ↗</a></div>
+        <pre><code>var TCOOFF {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: cint</code></pre>
+        
+      </div><div class="docs-entry" id="s-baf3606ceb2f">
+        <div><a href="#s-baf3606ceb2f">TCOON</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L169">Source ↗</a></div>
+        <pre><code>var TCOON {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: cint</code></pre>
+        
+      </div><div class="docs-entry" id="s-132718c6f4c7">
+        <div><a href="#s-132718c6f4c7">TCIOFF</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L170">Source ↗</a></div>
+        <pre><code>var TCIOFF {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: cint</code></pre>
+        
+      </div><div class="docs-entry" id="s-1cacd1a98202">
+        <div><a href="#s-1cacd1a98202">TCION</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L171">Source ↗</a></div>
+        <pre><code>var TCION {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: cint</code></pre>
+        
+      </div><div class="docs-entry" id="s-a53859ee3b99">
+        <div><a href="#s-a53859ee3b99">TCIFLUSH</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L176">Source ↗</a></div>
+        <pre><code>var TCIFLUSH {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: cint</code></pre>
+        
+      </div><div class="docs-entry" id="s-3931262d00ef">
+        <div><a href="#s-3931262d00ef">TCOFLUSH</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L177">Source ↗</a></div>
+        <pre><code>var TCOFLUSH {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: cint</code></pre>
+        
+      </div><div class="docs-entry" id="s-462b366aae11">
+        <div><a href="#s-462b366aae11">TCIOFLUSH</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L178">Source ↗</a></div>
+        <pre><code>var TCIOFLUSH {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: cint</code></pre>
+        
+      </div><div class="docs-entry" id="s-57d2ca133c66">
+        <div><a href="#s-57d2ca133c66">TCSANOW</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L183">Source ↗</a></div>
+        <pre><code>var TCSANOW {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: cint</code></pre>
+        
+      </div><div class="docs-entry" id="s-0c9e617e3c35">
+        <div><a href="#s-0c9e617e3c35">TCSADRAIN</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L184">Source ↗</a></div>
+        <pre><code>var TCSADRAIN {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: cint</code></pre>
+        
+      </div><div class="docs-entry" id="s-d2650c03fd02">
+        <div><a href="#s-d2650c03fd02">TCSAFLUSH</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L185">Source ↗</a></div>
+        <pre><code>var TCSAFLUSH {.importc, header: &quot;&lt;termios.h&gt;&quot;.}: cint</code></pre>
+        
+      </div></section><section id="kind-template"><h2>Templates <small>1</small></h2>
+      <div class="docs-entry" id="s-d68ba1bd4191">
+        <div><a href="#s-d68ba1bd4191">cceq</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L190">Source ↗</a></div>
+        <pre><code>template cceq(val, c): untyped</code></pre>
+        
+      </div></section><section id="kind-proc"><h2>Procedures <small>11</small></h2>
+      <div class="docs-entry" id="s-d83de09afcb7">
+        <div><a href="#s-d83de09afcb7">cfGetOspeed</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L195">Source ↗</a></div>
+        <pre><code>proc cfGetOspeed(termios: ptr Termios): Speed {.importc: &quot;cfgetospeed&quot;, header: &quot;&lt;termios.h&gt;&quot;.}</code></pre>
+        
+      </div><div class="docs-entry" id="s-ce2550d76574">
+        <div><a href="#s-ce2550d76574">cfGetIspeed</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L199">Source ↗</a></div>
+        <pre><code>proc cfGetIspeed(termios: ptr Termios): Speed {.importc: &quot;cfgetispeed&quot;, header: &quot;&lt;termios.h&gt;&quot;.}</code></pre>
+        
+      </div><div class="docs-entry" id="s-7b56ef9b0952">
+        <div><a href="#s-7b56ef9b0952">cfSetOspeed</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L203">Source ↗</a></div>
+        <pre><code>proc cfSetOspeed(termios: ptr Termios; speed: Speed): cint {.</code></pre>
+        
+      </div><div class="docs-entry" id="s-846889da4dfb">
+        <div><a href="#s-846889da4dfb">cfSetIspeed</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L207">Source ↗</a></div>
+        <pre><code>proc cfSetIspeed(termios: ptr Termios; speed: Speed): cint {.</code></pre>
+        
+      </div><div class="docs-entry" id="s-30de8e9d04fd">
+        <div><a href="#s-30de8e9d04fd">tcGetAttr</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L211">Source ↗</a></div>
+        <pre><code>proc tcGetAttr(fd: cint; termios: ptr Termios): cint {.</code></pre>
+        
+      </div><div class="docs-entry" id="s-f0d4414761f4">
+        <div><a href="#s-f0d4414761f4">tcSetAttr</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L216">Source ↗</a></div>
+        <pre><code>proc tcSetAttr(fd: cint; optional_actions: cint; termios: ptr Termios): cint {.</code></pre>
+        
+      </div><div class="docs-entry" id="s-17e0db2a4e07">
+        <div><a href="#s-17e0db2a4e07">tcSendBreak</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L220">Source ↗</a></div>
+        <pre><code>proc tcSendBreak(fd: cint; duration: cint): cint {.importc: &quot;tcsendbreak&quot;, header: &quot;&lt;termios.h&gt;&quot;.}</code></pre>
+        
+      </div><div class="docs-entry" id="s-00b32acb1caa">
+        <div><a href="#s-00b32acb1caa">tcDrain</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L227">Source ↗</a></div>
+        <pre><code>proc tcDrain(fd: cint): cint {.importc: &quot;tcdrain&quot;, header: &quot;&lt;termios.h&gt;&quot;.}</code></pre>
+        
+      </div><div class="docs-entry" id="s-45bb88d13511">
+        <div><a href="#s-45bb88d13511">tcFlush</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L231">Source ↗</a></div>
+        <pre><code>proc tcFlush(fd: cint; queue_selector: cint): cint {.importc: &quot;tcflush&quot;, header: &quot;&lt;termios.h&gt;&quot;.}</code></pre>
+        
+      </div><div class="docs-entry" id="s-1981022d01b8">
+        <div><a href="#s-1981022d01b8">tcFlow</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L236">Source ↗</a></div>
+        <pre><code>proc tcFlow(fd: cint; action: cint): cint {.importc: &quot;tcflow&quot;, header: &quot;&lt;termios.h&gt;&quot;.}</code></pre>
+        
+      </div><div class="docs-entry" id="s-188346f5c4a8">
+        <div><a href="#s-188346f5c4a8">ioctl</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/posix/termios.nim#L255">Source ↗</a></div>
+        <pre><code>proc ioctl(fd: cint, request: culong, reply: ptr IOctl_WinSize): int {.</code></pre>
+        
+      </div></section>
+    </article></div></div>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

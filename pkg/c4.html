@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,26 +59,33 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:c4"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:c4"
            data-pagefind-sort="catalog:314" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">c4</h1>
-      <span class="version">0.2.2</span>
+      <h1 itemprop="name">c4</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/ksn-00/cat-400">
+      <span class="version">dev 0.2.2</span>
       
       
     </div>
-    <p>Game framework, modular and extensible</p>
+    <p itemprop="description">Game framework, modular and extensible</p>
+    <div class="package-actions">
+      <button type="button" data-follow="c4" hidden>☆ Follow</button>
+      <button type="button" data-compare="c4">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=game">game</a>
+        <a class="tag" href="/categories/game.html">game</a>
       
-        <a class="tag" href="/?tag=framework">framework</a>
+        <a class="tag" href="/categories/framework.html">framework</a>
       
-        <a class="tag" href="/?tag=2d">2d</a>
+        <a class="tag" href="/categories/2d.html">2d</a>
       
-        <a class="tag" href="/?tag=3d">3d</a>
+        <a class="tag" href="/categories/3d.html">3d</a>
       
     </div>
   </section>
@@ -106,30 +122,35 @@
         
         <span role="status" id="copy-result"></span>
         <div class="project-links">
-          <a href="https://github.com/c0ntribut0r/cat-400">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          <a href="https://github.com/ksn-00/cat-400">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
           <a href="https://github.com/c0ntribut0r/cat-400/tree/master/docs/tutorials">Documentation <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
-          
+          <a href="https://github.com/c0ntribut0r/cat-400">Website <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
         </div>
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>c0ntribut0r</dd>
-          <dt>Owner</dt> <dd>c0ntribut0r</dd>
+          <dt>Owner</dt> <dd><a href="/author/ksn-00.html">ksn-00</a></dd>
           <dt>License</dt> <dd>MPL-2.0</dd>
           <dt>Last commit</dt> <dd>2023-12-18</dd>
           <dt>Stars</dt> <dd>93</dd>
           
           <dt>Forks</dt> <dd>5</dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.0</dd>
+          <dt>Development</dt> <dd>0.2.2</dd>
           
-          <dt>Manifest</dt> <dd><a href="https://github.com/c0ntribut0r/cat-400/blob/HEAD/c4.nimble">c4.nimble</a></dd>
+          
+          
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/ksn-00/cat-400/blob/HEAD/c4.nimble">c4.nimble</a></dd>
           
         </dl>
       </details>
       
         <details class="related">
           <summary>Requirements (3)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.0</a></li>
             
@@ -141,30 +162,55 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/c4.xml">RSS</a> · <a href="/feed/pkg/c4.atom.xml">Atom</a> · <a href="/api/v1/packages/c4.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/c4/version.svg" alt="Nim Directory · dev 0.2.2">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/c4/version.svg)](https://nimble.eu.org/pkg/c4.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/c4/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/c4/used.svg)](https://nimble.eu.org/pkg/c4.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/c4/nim.svg" alt="Nim · &gt;= 2.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/c4/nim.svg)](https://nimble.eu.org/pkg/c4.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/c4/docs.svg" alt="docs · external">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/c4/docs.svg)](https://nimble.eu.org/pkg/c4.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/c4/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/c4/coverage.svg)](https://nimble.eu.org/pkg/c4.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/c4/dependencies.svg" alt="dependencies · 2">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/c4/dependencies.svg)](https://nimble.eu.org/pkg/c4.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/c4/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/c4/builds.svg)](https://nimble.eu.org/pkg/c4.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           
         
-        <a href="https://github.com/c0ntribut0r/cat-400/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+        <a href="https://github.com/ksn-00/cat-400/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
       </nav>
       <section id="activity" class="repo-panel" aria-label="Repository activity">
   <dl class="repo-metrics">
-    <div><dt>Stars</dt><dd><a href="https://github.com/c0ntribut0r/cat-400/stargazers">93</a></dd></div>
-    <div><dt>Forks</dt><dd><a href="https://github.com/c0ntribut0r/cat-400/forks">5</a></dd></div>
-    <div><dt>Open issues</dt><dd><a href="https://github.com/c0ntribut0r/cat-400/issues">9</a></dd></div>
-    <div><dt>Open PRs</dt><dd><a href="https://github.com/c0ntribut0r/cat-400/pulls">0</a></dd></div>
+    <div><dt>Stars</dt><dd><a href="https://github.com/ksn-00/cat-400/stargazers">93</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/ksn-00/cat-400/forks">5</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/ksn-00/cat-400/issues">9</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/ksn-00/cat-400/pulls">0</a></dd></div>
   </dl>
   <p>Repository created 2017-11-26. <a href="/about.html#statistics">How stats are collected</a></p>
   
   
+  <div class="ix"><p>Registered in Nimble on 2019-08-14.</p><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · external.</p></section></div>
   <p>No historical observations available yet.</p>
 </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>2</dd><dt>Transitive dependencies</dt><dd>7</dd><dt>Unique dependencies</dt><dd>9</dd><dt>Maximum depth</dt><dd>6</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=c4#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to c4</h3><ul><li><a href="/pkg/kirpi.html">kirpi</a> <small>#game</small></li><li><a href="/pkg/alasgar.html">alasgar</a> <small>#game</small></li><li><a href="/pkg/vmath.html">vmath</a> <small>#2d</small></li></ul><a href="/compare.html?packages=c4,kirpi,alasgar,vmath">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/norx.html">norx</a> <small>#game</small></li><li><a href="/pkg/nim2d.html">nim2d</a> <small>#game</small></li><li><a href="/pkg/nexus.html">nexus</a> <small>#framework</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/jester.html">jester</a> <small>#framework</small></li><li><a href="/pkg/godot.html">godot</a> <small>#game</small></li><li><a href="/pkg/owlkettle.html">owlkettle</a> <small>#framework</small></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-cat-400">Cat 400</h1>
@@ -207,22 +253,22 @@
 <p>WARNING! Due to active development documentation is very outdated. It will be fixed once framework's API is stable.</p>
 </blockquote>
 <h3 id="readme-tutorials">Tutorials</h3>
-<p>Visit <a href="https://github.com/c0ntribut0r/cat-400/blob/HEAD/docs/tutorials/">docs/tutorials</a> folder - it's the best place to learn <code>Cat 400</code>.</p>
+<p>Visit <a href="https://github.com/ksn-00/cat-400/blob/HEAD/docs/tutorials/">docs/tutorials</a> folder - it's the best place to learn <code>Cat 400</code>.</p>
 <h3 id="readme-reference-generation">Reference generation</h3>
 <p>In order to make repo clean, autogenerated reference is not included. You may generate it yourself: from repo root run</p>
 <pre><code>nimble genDocs
 </code></pre>
 <p>Generated reference files will be located in <code>docs/ref</code> folder.</p>
 <h3 id="readme-examples">Examples</h3>
-<p>All examples are available in <a href="https://github.com/c0ntribut0r/cat-400/blob/HEAD/c4/examples">examples folder</a>.</p>
-<p>You may also check <a href="https://github.com/c0ntribut0r/cat-400/blob/HEAD/c4/templates">templates folder</a>. Templates are just app skeletons which contain initialization and minimal game environment, like a movable player and couple of enemies.</p>
+<p>All examples are available in <a href="https://github.com/ksn-00/cat-400/blob/HEAD/c4/examples">examples folder</a>.</p>
+<p>You may also check <a href="https://github.com/ksn-00/cat-400/blob/HEAD/c4/templates">templates folder</a>. Templates are just app skeletons which contain initialization and minimal game environment, like a movable player and couple of enemies.</p>
 <h2 id="readme-submodules">Submodules</h2>
 <p>Although these modules are part of <code>Cat-400</code>, they may be used separately in any project.</p>
-<p><a href="https://github.com/c0ntribut0r/cat-400/blob/HEAD/c4/entities.nim"><code>c4.entities</code> module</a> - entity-component system, allowing to create lightweight entities and attach any user-defined components to them, with some basic CRUD operations.</p>
-<p><a href="https://github.com/c0ntribut0r/cat-400/blob/HEAD/c4/messages.nim"><code>c4.messages</code> module</a> - <code>Message</code> type and any user-defined subtypes, which may be packed and unpacked using msgpack, correctly preserving type information.</p>
-<p><a href="https://github.com/c0ntribut0r/cat-400/blob/HEAD/c4/threads.nim"><code>c4.threads</code> module</a> - module for spawning named threads and sending messages between them; allows programmer to focus on his multithreaded app, not on settings up connection between threads.</p>
+<p><a href="https://github.com/ksn-00/cat-400/blob/HEAD/c4/entities.nim"><code>c4.entities</code> module</a> - entity-component system, allowing to create lightweight entities and attach any user-defined components to them, with some basic CRUD operations.</p>
+<p><a href="https://github.com/ksn-00/cat-400/blob/HEAD/c4/messages.nim"><code>c4.messages</code> module</a> - <code>Message</code> type and any user-defined subtypes, which may be packed and unpacked using msgpack, correctly preserving type information.</p>
+<p><a href="https://github.com/ksn-00/cat-400/blob/HEAD/c4/threads.nim"><code>c4.threads</code> module</a> - module for spawning named threads and sending messages between them; allows programmer to focus on his multithreaded app, not on settings up connection between threads.</p>
 <h2 id="readme-wrappers">Wrappers</h2>
-<p>There are several wrappers which are subpackages of "Cat-400" and may be installed and used separately, see <a href="https://github.com/c0ntribut0r/cat-400/blob/HEAD/c4/lib">lib folder</a>.</p>
+<p>There are several wrappers which are subpackages of "Cat-400" and may be installed and used separately, see <a href="https://github.com/ksn-00/cat-400/blob/HEAD/c4/lib">lib folder</a>.</p>
 <h2 id="readme-statistics">Statistics</h2>
 <p><a href="https://starchart.cc/c0ntribut0r/cat-400"><img src="https://starchart.cc/c0ntribut0r/cat-400.svg" alt="Stargazers over time" loading="lazy" /></a></p>
 
@@ -234,7 +280,16 @@
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

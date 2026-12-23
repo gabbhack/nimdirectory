@@ -1,0 +1,1 @@
+[{"id":"subfield-88a66324a3d0ddb1","package":"subfield","code":"import subfield\n\ntype\n  C = object\n    y: int\n  B = object\n    x: int\n    c: C\n  A = ref object\n    b: B\n\nvar c = C(y: 0)\nvar b = B(x: 5, c: c)\nvar a = A(b: b)\n\necho a.x\necho a.y\n\n# Prints:\n#  5\n#  0","imports":["subfield"],"url":"/examples/?example=subfield-88a66324a3d0ddb1"}]

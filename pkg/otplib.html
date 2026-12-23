@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,32 +59,39 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:otplib"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:otplib"
            data-pagefind-sort="catalog:2044" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">otplib</h1>
-      <span class="version">0.1.0</span>
+      <h1 itemprop="name">otplib</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/dimspith/otplib">
+      <span class="version">dev 0.1.0</span>
       
       
     </div>
-    <p>Easy to use OTP library for Nim</p>
+    <p itemprop="description">Easy to use OTP library for Nim</p>
+    <div class="package-actions">
+      <button type="button" data-follow="otplib" hidden>☆ Follow</button>
+      <button type="button" data-compare="otplib">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=otp">otp</a>
+        <a class="tag" href="/categories/otp.html">otp</a>
       
-        <a class="tag" href="/?tag=totp">totp</a>
+        <a class="tag" href="/categories/totp.html">totp</a>
       
-        <a class="tag" href="/?tag=hotp">hotp</a>
+        <a class="tag" href="/categories/hotp.html">hotp</a>
       
-        <a class="tag" href="/?tag=two-factor-authentication">two-factor-authentication</a>
+        <a class="tag" href="/categories/two-factor-authentication.html">two-factor-authentication</a>
       
-        <a class="tag" href="/?tag=2fa">2fa</a>
+        <a class="tag" href="/categories/2fa.html">2fa</a>
       
-        <a class="tag" href="/?tag=one-time-password">one-time-password</a>
+        <a class="tag" href="/categories/one-time-password.html">one-time-password</a>
       
-        <a class="tag" href="/?tag=mfa">mfa</a>
+        <a class="tag" href="/categories/mfa.html">mfa</a>
       
     </div>
   </section>
@@ -119,14 +135,19 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>dimspith</dd>
-          <dt>Owner</dt> <dd>dimspith</dd>
+          <dt>Owner</dt> <dd><a href="/author/dimspith.html">dimspith</a></dd>
           <dt>License</dt> <dd>Unlicense</dd>
           <dt>Last commit</dt> <dd>2022-02-16</dd>
           <dt>Stars</dt> <dd>13</dd>
           
           <dt>Forks</dt> <dd>0</dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.6.0</dd>
+          <dt>Development</dt> <dd>0.1.0</dd>
+          
+          
+          
           
           <dt>Manifest</dt> <dd><a href="https://github.com/dimspith/otplib/blob/HEAD/otplib.nimble">otplib.nimble</a></dd>
           
@@ -135,7 +156,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.6.0</a></li>
             
@@ -143,12 +164,31 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/otplib.xml">RSS</a> · <a href="/feed/pkg/otplib.atom.xml">Atom</a> · <a href="/api/v1/packages/otplib.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/otplib/version.svg" alt="Nim Directory · dev 0.1.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/otplib/version.svg)](https://nimble.eu.org/pkg/otplib.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/otplib/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/otplib/used.svg)](https://nimble.eu.org/pkg/otplib.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/otplib/nim.svg" alt="Nim · &gt;= 1.6.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/otplib/nim.svg)](https://nimble.eu.org/pkg/otplib.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/otplib/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/otplib/docs.svg)](https://nimble.eu.org/pkg/otplib.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/otplib/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/otplib/coverage.svg)](https://nimble.eu.org/pkg/otplib.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/otplib/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/otplib/dependencies.svg)](https://nimble.eu.org/pkg/otplib.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/otplib/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/otplib/builds.svg)](https://nimble.eu.org/pkg/otplib.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=otplib">Examples <span>2</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           
         
         <a href="https://github.com/dimspith/otplib/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -184,10 +224,16 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2022-02-16.</p><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>2</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=otplib#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to otplib</h3><ul><li><a href="/pkg/otp.html">otp</a> <small>#otp</small></li><li><a href="/pkg/twofa.html">twofa</a> <small>#otp</small></li><li><a href="/pkg/nauthy.html">nauthy</a> <small>#otp</small></li></ul><a href="/compare.html?packages=otplib,otp,twofa,nauthy">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/yubikey_otp.html">yubikey_otp</a> <small>#otp</small></li><li><a href="/pkg/mersal.html">mersal</a> <small>#otp</small></li><li><a href="/pkg/nimcypher.html">nimcypher</a> <small>password</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/retroui.html">retroui</a> <small>reports</small></li><li><a href="/pkg/curly.html">curly</a> <small>requests</small></li><li><a href="/pkg/chalk.html">chalk</a> <small>feature</small></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-otplib---one-time-password-library-for-nim-">OTPLIB - One Time Password Library for Nim <a href="http://unlicense.org/"><img src="https://img.shields.io/badge/license-Unlicense-blue.svg" alt="License: Unlicense" loading="lazy" /></a></h1>
@@ -226,7 +272,16 @@ It can be used to implement 2FA or MFA in web applications and other systems tha
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,38 +59,45 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:stew"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:stew"
            data-pagefind-sort="catalog:2579" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">stew</h1>
-      <span class="version">0.7.0</span>
+      <h1 itemprop="name">stew</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/status-im/nim-stew">
+      <span class="version">dev 0.7.0</span>
       
       
     </div>
-    <p>stew is collection of utilities, std library extensions and budding libraries that are frequently used at Status, but are too small to deserve their own git repository.</p>
+    <p itemprop="description">stew is collection of utilities, std library extensions and budding libraries that are frequently used at Status, but are too small to deserve their own git repository.</p>
+    <div class="package-actions">
+      <button type="button" data-follow="stew" hidden>☆ Follow</button>
+      <button type="button" data-compare="stew">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=library">library</a>
+        <a class="tag" href="/categories/library.html">library</a>
       
-        <a class="tag" href="/?tag=backports">backports</a>
+        <a class="tag" href="/categories/backports.html">backports</a>
       
-        <a class="tag" href="/?tag=shims">shims</a>
+        <a class="tag" href="/categories/shims.html">shims</a>
       
-        <a class="tag" href="/?tag=ranges">ranges</a>
+        <a class="tag" href="/categories/ranges.html">ranges</a>
       
-        <a class="tag" href="/?tag=bitwise">bitwise</a>
+        <a class="tag" href="/categories/bitwise.html">bitwise</a>
       
-        <a class="tag" href="/?tag=bitops">bitops</a>
+        <a class="tag" href="/categories/bitops.html">bitops</a>
       
-        <a class="tag" href="/?tag=endianness">endianness</a>
+        <a class="tag" href="/categories/endianness.html">endianness</a>
       
-        <a class="tag" href="/?tag=bytes">bytes</a>
+        <a class="tag" href="/categories/bytes.html">bytes</a>
       
-        <a class="tag" href="/?tag=blobs">blobs</a>
+        <a class="tag" href="/categories/blobs.html">blobs</a>
       
-        <a class="tag" href="/?tag=pointer-arithmetic">pointer-arithmetic</a>
+        <a class="tag" href="/categories/pointer-arithmetic.html">pointer-arithmetic</a>
       
     </div>
   </section>
@@ -125,41 +141,69 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Status Research &amp; Development GmbH</dd>
-          <dt>Owner</dt> <dd>status-im</dd>
-          <dt>License</dt> <dd>Apache License 2.0</dd>
+          <dt>Owner</dt> <dd><a href="/author/status-im.html">status-im</a></dd>
+          <dt>License</dt> <dd>Apache-2.0</dd>
           <dt>Last commit</dt> <dd>2026-12-22</dd>
           <dt>Stars</dt> <dd>155</dd>
           
           <dt>Forks</dt> <dd>22</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/status-im/nim-stew/releases/tag/v0.6.5">v0.6.5</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.0.14</dd>
+          <dt>Development</dt> <dd>0.7.0</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/status-im/nim-stew/releases/tag/v0.6.5">v0.6.5</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v0.7.0</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/status-im/nim-stew/blob/HEAD/stew.nimble">stew.nimble</a></dd>
           
         </dl>
       </details>
       
         <details class="related">
-          <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <summary>Requirements (3)</summary>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.0.14</a></li>
+            
+              <li><a href="/pkg/results.html">results &gt;= 0.5.0</a></li>
+            
+              <li><a href="/pkg/unittest2.html">unittest2 &gt;= 0.3.0</a></li>
             
           </ul>
         </details>
       
       
         <details class="related" id="used-by">
-          <summary>Used by (21)</summary>
-          <ul><li><a href="/pkg/ethers.html">ethers</a></li><li><a href="/pkg/libp2pdht.html">libp2pdht</a></li><li><a href="/pkg/nitro.html">nitro</a></li><li><a href="/pkg/chronicles.html">chronicles</a></li><li><a href="/pkg/moe.html">moe</a></li><li><a href="/pkg/iputils.html">iputils</a></li><li><a href="/pkg/ndns.html">ndns</a></li><li><a href="/pkg/dnsprotocol.html">dnsprotocol</a></li><li><a href="/pkg/nesper.html">nesper</a></li><li><a href="/pkg/contractabi.html">contractabi</a></li><li><a href="/pkg/nephyr.html">nephyr</a></li><li><a href="/pkg/nimldap.html">nimldap</a></li><li><a href="/pkg/dnsstamps2.html">dnsstamps2</a></li><li><a href="/pkg/nmostr.html">nmostr</a></li><li><a href="/pkg/serde.html">serde</a></li><li><a href="/pkg/pon2.html">pon2</a></li><li><a href="/pkg/quic.html">quic</a></li><li><a href="/pkg/lsquic.html">lsquic</a></li><li><a href="/pkg/fastrpc.html">fastrpc</a></li><li><a href="/pkg/chronos_dnsc.html">chronos_dnsc</a></li><li><a href="/pkg/async_kafka.html">async_kafka</a></li></ul>
+          <summary>Used by (54)</summary>
+          <ul><li><a href="/pkg/nimlangserver.html">nimlangserver</a></li><li><a href="/pkg/waku.html">waku</a></li><li><a href="/pkg/dnsdisc.html">dnsdisc</a></li><li><a href="/pkg/presto.html">presto</a></li><li><a href="/pkg/json_rpc.html">json_rpc</a></li><li><a href="/pkg/chronos.html">chronos</a></li><li><a href="/pkg/serialization.html">serialization</a></li><li><a href="/pkg/json_serialization.html">json_serialization</a></li><li><a href="/pkg/cbor_serialization.html">cbor_serialization</a></li><li><a href="/pkg/ssz_serialization.html">ssz_serialization</a></li><li><a href="/pkg/binary_serialization.html">binary_serialization</a></li><li><a href="/pkg/confutils.html">confutils</a></li><li><a href="/pkg/faststreams.html">faststreams</a></li><li><a href="/pkg/bncurve.html">bncurve</a></li><li><a href="/pkg/eth.html">eth</a></li><li><a href="/pkg/ethers.html">ethers</a></li><li><a href="/pkg/metrics.html">metrics</a></li><li><a href="/pkg/blscurve.html">blscurve</a></li><li><a href="/pkg/libp2p.html">libp2p</a></li><li><a href="/pkg/libp2pdht.html">libp2pdht</a></li><li><a href="/pkg/nitro.html">nitro</a></li><li><a href="/pkg/evmc.html">evmc</a></li><li><a href="/pkg/httputils.html">httputils</a></li><li><a href="/pkg/secp256k1.html">secp256k1</a></li><li><a href="/pkg/testutils.html">testutils</a></li><li><a href="/pkg/beacon_chain.html">beacon_chain</a></li><li><a href="/pkg/stint.html">stint</a></li><li><a href="/pkg/chronicles.html">chronicles</a></li><li><a href="/pkg/snappy.html">snappy</a></li><li><a href="/pkg/moe.html">moe</a></li><li><a href="/pkg/web3.html">web3</a></li><li><a href="/pkg/iputils.html">iputils</a></li><li><a href="/pkg/fision.html">fision</a></li><li><a href="/pkg/toml_serialization.html">toml_serialization</a></li><li><a href="/pkg/protobuf_serialization.html">protobuf_serialization</a></li><li><a href="/pkg/ndns.html">ndns</a></li><li><a href="/pkg/dnsprotocol.html">dnsprotocol</a></li><li><a href="/pkg/nesper.html">nesper</a></li><li><a href="/pkg/graphql.html">graphql</a></li><li><a href="/pkg/websock.html">websock</a></li><li><a href="/pkg/notcurses.html">notcurses</a></li><li><a href="/pkg/contractabi.html">contractabi</a></li><li><a href="/pkg/nephyr.html">nephyr</a></li><li><a href="/pkg/nimldap.html">nimldap</a></li><li><a href="/pkg/dnsstamps2.html">dnsstamps2</a></li><li><a href="/pkg/nmostr.html">nmostr</a></li><li><a href="/pkg/serde.html">serde</a></li><li><a href="/pkg/pon2.html">pon2</a></li><li><a href="/pkg/quic.html">quic</a></li><li><a href="/pkg/lsquic.html">lsquic</a></li><li><a href="/pkg/fastrpc.html">fastrpc</a></li><li><a href="/pkg/noiseprotocol.html">noiseprotocol</a></li><li><a href="/pkg/chronos_dnsc.html">chronos_dnsc</a></li><li><a href="/pkg/async_kafka.html">async_kafka</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/stew.xml">RSS</a> · <a href="/feed/pkg/stew.atom.xml">Atom</a> · <a href="/api/v1/packages/stew.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/stew/version.svg" alt="Nim Directory · v0.6.5">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/stew/version.svg)](https://nimble.eu.org/pkg/stew.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/stew/used.svg" alt="used by · 54">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/stew/used.svg)](https://nimble.eu.org/pkg/stew.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/stew/nim.svg" alt="Nim · &gt;= 2.0.14">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/stew/nim.svg)](https://nimble.eu.org/pkg/stew.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/stew/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/stew/docs.svg)](https://nimble.eu.org/pkg/stew.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/stew/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/stew/coverage.svg)](https://nimble.eu.org/pkg/stew.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/stew/dependencies.svg" alt="dependencies · 2">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/stew/dependencies.svg)](https://nimble.eu.org/pkg/stew.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/stew/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/stew/builds.svg)](https://nimble.eu.org/pkg/stew.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=stew">Examples <span>2</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>13</span></a>
         
         <a href="https://github.com/status-im/nim-stew/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -201,6 +245,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2019-07-07.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>10</dd></div><div><dt>Median days apart</dt><dd>9</dd></div><div><dt>Days since last</dt><dd>54</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>37</dd></div><div><dt>Other owners</dt><dd>7</dd></div><div><dt>All levels · packages</dt><dd>90</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>2</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -213,91 +258,91 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-stew/releases/tag/v0.6.5">v0.6.5</a><time datetime="2026-10-30">2026-10-30</time></td>
+          <td><a href="/versions/stew/v0.6.5.html">v0.6.5</a> <a href="https://github.com/status-im/nim-stew/releases/tag/v0.6.5" aria-label="Release notes for v0.6.5">↗</a><time datetime="2026-10-30">2026-10-30</time></td>
           <td>2026-10-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-stew/releases/tag/v0.6.4">v0.6.4</a><time datetime="2026-10-18">2026-10-18</time></td>
+          <td><a href="/versions/stew/v0.6.4.html">v0.6.4</a> <a href="https://github.com/status-im/nim-stew/releases/tag/v0.6.4" aria-label="Release notes for v0.6.4">↗</a><time datetime="2026-10-18">2026-10-18</time></td>
           <td>2026-10-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-stew/releases/tag/v0.6.3">v0.6.3</a><time datetime="2026-10-15">2026-10-15</time></td>
+          <td><a href="/versions/stew/v0.6.3.html">v0.6.3</a> <a href="https://github.com/status-im/nim-stew/releases/tag/v0.6.3" aria-label="Release notes for v0.6.3">↗</a><time datetime="2026-10-15">2026-10-15</time></td>
           <td>2026-10-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-stew/releases/tag/v0.6.2">v0.6.2</a><time datetime="2026-10-15">2026-10-15</time></td>
+          <td><a href="/versions/stew/v0.6.2.html">v0.6.2</a> <a href="https://github.com/status-im/nim-stew/releases/tag/v0.6.2" aria-label="Release notes for v0.6.2">↗</a><time datetime="2026-10-15">2026-10-15</time></td>
           <td>2026-10-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-stew/releases/tag/v0.6.1">v0.6.1</a><time datetime="2026-10-14">2026-10-14</time></td>
+          <td><a href="/versions/stew/v0.6.1.html">v0.6.1</a> <a href="https://github.com/status-im/nim-stew/releases/tag/v0.6.1" aria-label="Release notes for v0.6.1">↗</a><time datetime="2026-10-14">2026-10-14</time></td>
           <td>2026-10-14</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-stew/releases/tag/v0.6.0">v0.6.0</a><time datetime="2026-10-05">2026-10-05</time></td>
+          <td><a href="/versions/stew/v0.6.0.html">v0.6.0</a> <a href="https://github.com/status-im/nim-stew/releases/tag/v0.6.0" aria-label="Release notes for v0.6.0">↗</a><time datetime="2026-10-05">2026-10-05</time></td>
           <td>2026-10-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-stew/releases/tag/v0.5.3">v0.5.3</a><time datetime="2026-10-05">2026-10-05</time></td>
+          <td><a href="/versions/stew/v0.5.3.html">v0.5.3</a> <a href="https://github.com/status-im/nim-stew/releases/tag/v0.5.3" aria-label="Release notes for v0.5.3">↗</a><time datetime="2026-10-05">2026-10-05</time></td>
           <td>2026-10-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-stew/releases/tag/v0.5.2">v0.5.2</a><time datetime="2026-08-24">2026-08-24</time></td>
+          <td><a href="/versions/stew/v0.5.2.html">v0.5.2</a> <a href="https://github.com/status-im/nim-stew/releases/tag/v0.5.2" aria-label="Release notes for v0.5.2">↗</a><time datetime="2026-08-24">2026-08-24</time></td>
           <td>2026-08-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-stew/releases/tag/v0.5.1">v0.5.1</a><time datetime="2026-08-04">2026-08-04</time></td>
+          <td><a href="/versions/stew/v0.5.1.html">v0.5.1</a> <a href="https://github.com/status-im/nim-stew/releases/tag/v0.5.1" aria-label="Release notes for v0.5.1">↗</a><time datetime="2026-08-04">2026-08-04</time></td>
           <td>2026-08-04</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-stew/releases/tag/v0.5.0">v0.5.0</a><time datetime="2026-06-18">2026-06-18</time></td>
+          <td><a href="/versions/stew/v0.5.0.html">v0.5.0</a> <a href="https://github.com/status-im/nim-stew/releases/tag/v0.5.0" aria-label="Release notes for v0.5.0">↗</a><time datetime="2026-06-18">2026-06-18</time></td>
           <td>2026-06-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-stew/releases/tag/v0.4.2">v0.4.2</a><time datetime="2025-10-03">2025-10-03</time></td>
+          <td><a href="/versions/stew/v0.4.2.html">v0.4.2</a> <a href="https://github.com/status-im/nim-stew/releases/tag/v0.4.2" aria-label="Release notes for v0.4.2">↗</a><time datetime="2025-10-03">2025-10-03</time></td>
           <td>2025-10-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-stew/releases/tag/v0.4.1">v0.4.1</a><time datetime="2025-06-23">2025-06-23</time></td>
+          <td><a href="/versions/stew/v0.4.1.html">v0.4.1</a> <a href="https://github.com/status-im/nim-stew/releases/tag/v0.4.1" aria-label="Release notes for v0.4.1">↗</a><time datetime="2025-06-23">2025-06-23</time></td>
           <td>2025-06-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/status-im/nim-stew/releases/tag/v0.4.0">v0.4.0</a><time datetime="2025-05-21">2025-05-21</time></td>
+          <td><a href="/versions/stew/v0.4.0.html">v0.4.0</a> <a href="https://github.com/status-im/nim-stew/releases/tag/v0.4.0" aria-label="Release notes for v0.4.0">↗</a><time datetime="2025-05-21">2025-05-21</time></td>
           <td>2025-05-21</td>
           <td>—</td>
           
@@ -309,6 +354,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>2</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>2</dd><dt>Maximum depth</dt><dd>1</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>90</dd></dl>
+    
+    
+    <a href="/compare.html?packages=stew#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to stew</h3><ul><li><a href="/pkg/c_alikes.html">c_alikes</a> <small>#bitwise</small></li><li><a href="/pkg/bight.html">bight</a> <small>#endianness</small></li><li><a href="/pkg/distributions.html">distributions</a> <small>their</small></li></ul><a href="/compare.html?packages=stew,c_alikes,bight,distributions">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/results.html">results</a> <small>24 shared consumers</small></li><li><a href="/pkg/unittest2.html">unittest2</a> <small>23 shared consumers</small></li><li><a href="/pkg/chronos.html">chronos</a> <small>20 shared consumers</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/bytes2human.html">bytes2human</a> <small>#bytes</small></li><li><a href="/pkg/riff.html">riff</a> <small>#endianness</small></li><li><a href="/pkg/binstreams.html">binstreams</a> <small>#endianness</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/eth.html">eth</a> <small>uses results</small></li><li><a href="/pkg/httputils.html">httputils</a> <small>uses results</small></li><li><a href="/pkg/nim.html">nim</a> <small>used</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/eth.html">eth</a></li><li><a href="/pkg/httputils.html">httputils</a></li><li><a href="/pkg/unittest2.html">unittest2</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-stew---status-e-something-w-something">stew - status e-something w-something</h1>
@@ -428,7 +478,16 @@ submodules:</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

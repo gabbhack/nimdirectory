@@ -1,0 +1,1 @@
+[{"id":"stdarg-bef7e8aabf2af92b","package":"stdarg","code":"import stdarg\n\nproc sum(x: int): int {.varargs.} =\n  var\n    args {.noInit.}: VAList\n    a: int\n  args.init(x)\n  result = x\n  while true:\n    args.next(a)\n    if a == 0:\n      break\n    result += a\n\necho sum(1, 2, 3, 0)","imports":["stdarg"],"url":"/examples/?example=stdarg-bef7e8aabf2af92b"}]

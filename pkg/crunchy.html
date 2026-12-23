@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,38 +59,45 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:crunchy"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:crunchy"
            data-pagefind-sort="catalog:495" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">crunchy</h1>
-      <span class="version">0.1.11</span>
+      <h1 itemprop="name">crunchy</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/guzba/crunchy">
+      <span class="version">dev 0.1.11</span>
       
       
     </div>
-    <p>SIMD-optimized hashing, checksums and CRCs</p>
+    <p itemprop="description">SIMD-optimized hashing, checksums and CRCs</p>
+    <div class="package-actions">
+      <button type="button" data-follow="crunchy" hidden>☆ Follow</button>
+      <button type="button" data-compare="crunchy">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=sha">sha</a>
+        <a class="tag" href="/categories/sha.html">sha</a>
       
-        <a class="tag" href="/?tag=sha256">sha256</a>
+        <a class="tag" href="/categories/sha256.html">sha256</a>
       
-        <a class="tag" href="/?tag=sha-256">sha-256</a>
+        <a class="tag" href="/categories/sha-256.html">sha-256</a>
       
-        <a class="tag" href="/?tag=crc32">crc32</a>
+        <a class="tag" href="/categories/crc32.html">crc32</a>
       
-        <a class="tag" href="/?tag=crc-32">crc-32</a>
+        <a class="tag" href="/categories/crc-32.html">crc-32</a>
       
-        <a class="tag" href="/?tag=adler32">adler32</a>
+        <a class="tag" href="/categories/adler32.html">adler32</a>
       
-        <a class="tag" href="/?tag=adler-32">adler-32</a>
+        <a class="tag" href="/categories/adler-32.html">adler-32</a>
       
-        <a class="tag" href="/?tag=crc">crc</a>
+        <a class="tag" href="/categories/crc.html">crc</a>
       
-        <a class="tag" href="/?tag=checksum">checksum</a>
+        <a class="tag" href="/categories/checksum.html">checksum</a>
       
-        <a class="tag" href="/?tag=hash">hash</a>
+        <a class="tag" href="/categories/hash.html">hash</a>
       
     </div>
   </section>
@@ -125,15 +141,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Ryan Oldenburg</dd>
-          <dt>Owner</dt> <dd>guzba</dd>
+          <dt>Owner</dt> <dd><a href="/author/guzba.html">guzba</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-11-15</dd>
           <dt>Stars</dt> <dd>42</dd>
           
           <dt>Forks</dt> <dd>4</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/guzba/crunchy/releases/tag/0.1.11">0.1.11</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.4.8</dd>
+          <dt>Development</dt> <dd>0.1.11</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/guzba/crunchy/releases/tag/0.1.11">0.1.11</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>0.1.11</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/guzba/crunchy/blob/HEAD/crunchy.nimble">crunchy.nimble</a></dd>
           
         </dl>
@@ -141,7 +162,7 @@
       
         <details class="related">
           <summary>Requirements (2)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.4.8</a></li>
             
@@ -156,12 +177,31 @@
           <ul><li><a href="/pkg/pixie.html">pixie</a></li><li><a href="/pkg/mummy.html">mummy</a></li><li><a href="/pkg/depot.html">depot</a></li><li><a href="/pkg/jwtea.html">jwtea</a></li><li><a href="/pkg/nmostr.html">nmostr</a></li><li><a href="/pkg/awsSigV4.html">awsSigV4</a></li><li><a href="/pkg/openai_leap.html">openai_leap</a></li><li><a href="/pkg/bali.html">bali</a></li><li><a href="/pkg/merenda.html">merenda</a></li><li><a href="/pkg/qummy.html">qummy</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/crunchy.xml">RSS</a> · <a href="/feed/pkg/crunchy.atom.xml">Atom</a> · <a href="/api/v1/packages/crunchy.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/crunchy/version.svg" alt="Nim Directory · 0.1.11">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/crunchy/version.svg)](https://nimble.eu.org/pkg/crunchy.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/crunchy/used.svg" alt="used by · 10">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/crunchy/used.svg)](https://nimble.eu.org/pkg/crunchy.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/crunchy/nim.svg" alt="Nim · &gt;= 1.4.8">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/crunchy/nim.svg)](https://nimble.eu.org/pkg/crunchy.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/crunchy/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/crunchy/docs.svg)](https://nimble.eu.org/pkg/crunchy.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/crunchy/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/crunchy/coverage.svg)](https://nimble.eu.org/pkg/crunchy.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/crunchy/dependencies.svg" alt="dependencies · 1">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/crunchy/dependencies.svg)](https://nimble.eu.org/pkg/crunchy.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/crunchy/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/crunchy/builds.svg)](https://nimble.eu.org/pkg/crunchy.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=crunchy">Examples <span>4</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>12</span></a>
         
         <a href="https://github.com/guzba/crunchy/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -195,6 +235,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2023-01-10.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>1,062</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>6</dd></div><div><dt>Other owners</dt><dd>5</dd></div><div><dt>All levels · packages</dt><dd>50</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>4</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -207,84 +248,84 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.11">0.1.11</a><time datetime="2024-01-26">2024-01-26</time></td>
+          <td><a href="/versions/crunchy/0.1.11.html">0.1.11</a> <a href="https://github.com/guzba/crunchy/releases/tag/0.1.11" aria-label="Release notes for 0.1.11">↗</a><time datetime="2024-01-26">2024-01-26</time></td>
           <td>2024-01-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.10">0.1.10</a><time datetime="2023-12-26">2023-12-26</time></td>
+          <td><a href="/versions/crunchy/0.1.10.html">0.1.10</a> <a href="https://github.com/guzba/crunchy/releases/tag/0.1.10" aria-label="Release notes for 0.1.10">↗</a><time datetime="2023-12-26">2023-12-26</time></td>
           <td>2023-12-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.9">0.1.9</a><time datetime="2023-07-08">2023-07-08</time></td>
+          <td><a href="/versions/crunchy/0.1.9.html">0.1.9</a> <a href="https://github.com/guzba/crunchy/releases/tag/0.1.9" aria-label="Release notes for 0.1.9">↗</a><time datetime="2023-07-08">2023-07-08</time></td>
           <td>2023-07-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.8">0.1.8</a><time datetime="2023-01-28">2023-01-28</time></td>
+          <td><a href="/versions/crunchy/0.1.8.html">0.1.8</a> <a href="https://github.com/guzba/crunchy/releases/tag/0.1.8" aria-label="Release notes for 0.1.8">↗</a><time datetime="2023-01-28">2023-01-28</time></td>
           <td>2023-01-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.7">0.1.7</a><time datetime="2023-01-27">2023-01-27</time></td>
+          <td><a href="/versions/crunchy/0.1.7.html">0.1.7</a> <a href="https://github.com/guzba/crunchy/releases/tag/0.1.7" aria-label="Release notes for 0.1.7">↗</a><time datetime="2023-01-27">2023-01-27</time></td>
           <td>2023-01-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.6">0.1.6</a><time datetime="2023-01-26">2023-01-26</time></td>
+          <td><a href="/versions/crunchy/0.1.6.html">0.1.6</a> <a href="https://github.com/guzba/crunchy/releases/tag/0.1.6" aria-label="Release notes for 0.1.6">↗</a><time datetime="2023-01-26">2023-01-26</time></td>
           <td>2023-01-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.5">0.1.5</a><time datetime="2023-01-26">2023-01-26</time></td>
+          <td><a href="/versions/crunchy/0.1.5.html">0.1.5</a> <a href="https://github.com/guzba/crunchy/releases/tag/0.1.5" aria-label="Release notes for 0.1.5">↗</a><time datetime="2023-01-26">2023-01-26</time></td>
           <td>2023-01-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.4">0.1.4</a><time datetime="2023-01-24">2023-01-24</time></td>
+          <td><a href="/versions/crunchy/0.1.4.html">0.1.4</a> <a href="https://github.com/guzba/crunchy/releases/tag/0.1.4" aria-label="Release notes for 0.1.4">↗</a><time datetime="2023-01-24">2023-01-24</time></td>
           <td>2023-01-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.3">0.1.3</a><time datetime="2023-01-22">2023-01-22</time></td>
+          <td><a href="/versions/crunchy/0.1.3.html">0.1.3</a> <a href="https://github.com/guzba/crunchy/releases/tag/0.1.3" aria-label="Release notes for 0.1.3">↗</a><time datetime="2023-01-22">2023-01-22</time></td>
           <td>2023-01-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.2">0.1.2</a><time datetime="2023-01-13">2023-01-13</time></td>
+          <td><a href="/versions/crunchy/0.1.2.html">0.1.2</a> <a href="https://github.com/guzba/crunchy/releases/tag/0.1.2" aria-label="Release notes for 0.1.2">↗</a><time datetime="2023-01-13">2023-01-13</time></td>
           <td>2023-01-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.1">0.1.1</a><time datetime="2023-01-13">2023-01-13</time></td>
+          <td><a href="/versions/crunchy/0.1.1.html">0.1.1</a> <a href="https://github.com/guzba/crunchy/releases/tag/0.1.1" aria-label="Release notes for 0.1.1">↗</a><time datetime="2023-01-13">2023-01-13</time></td>
           <td>2023-01-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.0">0.1.0</a><time datetime="2023-01-10">2023-01-10</time></td>
+          <td><a href="/versions/crunchy/0.1.0.html">0.1.0</a> <a href="https://github.com/guzba/crunchy/releases/tag/0.1.0" aria-label="Release notes for 0.1.0">↗</a><time datetime="2023-01-10">2023-01-10</time></td>
           <td>2023-01-10</td>
           <td>—</td>
           
@@ -296,6 +337,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>1</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>1</dd><dt>Maximum depth</dt><dd>1</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>50</dd></dl>
+    
+    
+    <a href="/compare.html?packages=crunchy#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to crunchy</h3><ul><li><a href="/pkg/crc32.html">crc32</a> <small>#crc32</small></li><li><a href="/pkg/constantine.html">constantine</a> <small>#sha256</small></li><li><a href="/pkg/hashtree_abi.html">hashtree_abi</a> <small>#sha256</small></li></ul><a href="/compare.html?packages=crunchy,crc32,constantine,hashtree_abi">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/webby.html">webby</a> <small>4 shared consumers</small></li><li><a href="/pkg/jsony.html">jsony</a> <small>3 shared consumers</small></li><li><a href="/pkg/zippy.html">zippy</a> <small>2 shared consumers</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/fletcher.html">fletcher</a> <small>#crc32</small></li><li><a href="/pkg/nimssl.html">nimssl</a> <small>#sha</small></li><li><a href="/pkg/w8crc.html">w8crc</a> <small>#crc</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/hmac.html">hmac</a> <small>#hash</small></li><li><a href="/pkg/nimsimd.html">nimsimd</a> <small>simd</small></li><li><a href="/pkg/argon2.html">argon2</a> <small>#hash</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/nimsimd.html">nimsimd</a></li><li><a href="/pkg/sunny.html">sunny</a></li><li><a href="/pkg/unicody.html">unicody</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-crunchy">Crunchy</h1>
@@ -387,7 +433,16 @@ memFile.close()</code></pre>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

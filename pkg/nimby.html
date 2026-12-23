@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,26 +59,33 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nimby"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:nimby"
            data-pagefind-sort="catalog:1636" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">nimby</h1>
-      <span class="version">0.2.5</span>
+      <h1 itemprop="name">nimby</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/treeform/nimby">
+      <span class="version">dev 0.2.5</span>
       
       
     </div>
-    <p>Unofficial package manager and installer.</p>
+    <p itemprop="description">Unofficial package manager and installer.</p>
+    <div class="package-actions">
+      <button type="button" data-follow="nimby" hidden>☆ Follow</button>
+      <button type="button" data-compare="nimby">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=packages">packages</a>
+        <a class="tag" href="/categories/packages.html">packages</a>
       
-        <a class="tag" href="/?tag=lockfile">lockfile</a>
+        <a class="tag" href="/categories/lockfile.html">lockfile</a>
       
-        <a class="tag" href="/?tag=install">install</a>
+        <a class="tag" href="/categories/install.html">install</a>
       
-        <a class="tag" href="/?tag=ci">ci</a>
+        <a class="tag" href="/categories/ci.html">ci</a>
       
     </div>
   </section>
@@ -113,15 +129,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Andre von Houck</dd>
-          <dt>Owner</dt> <dd>treeform</dd>
+          <dt>Owner</dt> <dd><a href="/author/treeform.html">treeform</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-12-15</dd>
           <dt>Stars</dt> <dd>45</dd>
-          <dt>Asset downloads</dt> <dd><a href="#releases">222,810</a></dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">222,814</a></dd>
           <dt>Forks</dt> <dd>6</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/treeform/nimby/releases/tag/0.2.5">0.2.5</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.0.0</dd>
+          <dt>Development</dt> <dd>0.2.5</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/treeform/nimby/releases/tag/0.2.5">0.2.5</a></dd>
+          <dt>Pre-release</dt> <dd><a href="https://github.com/treeform/nimby/releases/tag/0.2.2">0.2.2</a></dd>
+          <dt>Latest Git tag</dt> <dd>0.2.5</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/treeform/nimby/blob/HEAD/nimby.nimble">nimby.nimble</a></dd>
           
         </dl>
@@ -129,7 +150,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
             
@@ -137,12 +158,31 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/nimby.xml">RSS</a> · <a href="/feed/pkg/nimby.atom.xml">Atom</a> · <a href="/api/v1/packages/nimby.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/nimby/version.svg" alt="Nim Directory · 0.2.5">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/nimby/version.svg)](https://nimble.eu.org/pkg/nimby.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimby/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/nimby/used.svg)](https://nimble.eu.org/pkg/nimby.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimby/nim.svg" alt="Nim · &gt;= 2.0.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/nimby/nim.svg)](https://nimble.eu.org/pkg/nimby.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimby/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/nimby/docs.svg)](https://nimble.eu.org/pkg/nimby.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimby/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/nimby/coverage.svg)](https://nimble.eu.org/pkg/nimby.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimby/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/nimby/dependencies.svg)](https://nimble.eu.org/pkg/nimby.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimby/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/nimby/builds.svg)](https://nimble.eu.org/pkg/nimby.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>33</span></a>
         
         <a href="https://github.com/treeform/nimby/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -156,7 +196,7 @@
   </dl>
   <p>Repository created 2019-06-01. <a href="/about.html#statistics">How stats are collected</a></p>
   
-    <p><a href="#releases">222,810 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+    <p><a href="#releases">222,814 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
   
   
     <figure class="chart">
@@ -184,6 +224,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2025-12-03.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>20</dd></div><div><dt>Median days apart</dt><dd>1</dd></div><div><dt>Days since last</dt><dd>8</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -192,17 +233,17 @@
       <div class="download-summary">
         <div>
           <h2>Release file downloads</h2>
-          <strong>222,810</strong>
+          <strong>222,814</strong>
           <span>All versions · all time</span>
         </div>
         
           <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="37.97720030519277 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="37.97651853115154 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="22.21668686324671 100" stroke-dashoffset="-37.97720030519277" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="22.216288024989453 100" stroke-dashoffset="-37.97651853115154" transform="rotate(-90 51 51)"/>
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="39.806112831560526 100" stroke-dashoffset="-60.193887168439474" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="39.807193443859006 100" stroke-dashoffset="-60.192806556140994" transform="rotate(-90 51 51)"/>
             
           </svg>
           <dl class="split-key">
@@ -217,231 +258,231 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.2.5">0.2.5</a><time datetime="2026-12-15">2026-12-15</time></td>
+          <td><a href="/versions/nimby/0.2.5.html">0.2.5</a> <a href="https://github.com/treeform/nimby/releases/tag/0.2.5" aria-label="Release notes for 0.2.5">↗</a><time datetime="2026-12-15">2026-12-15</time></td>
           <td>2026-12-15</td>
           <td>25</td>
           <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.2.4">0.2.4</a><time datetime="2026-11-11">2026-11-11</time></td>
+          <td><a href="/versions/nimby/0.2.4.html">0.2.4</a> <a href="https://github.com/treeform/nimby/releases/tag/0.2.4" aria-label="Release notes for 0.2.4">↗</a><time datetime="2026-11-11">2026-11-11</time></td>
           <td>2026-11-11</td>
           <td>108</td>
           <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.2.3">0.2.3</a><time datetime="2026-09-09">2026-09-09</time></td>
+          <td><a href="/versions/nimby/0.2.3.html">0.2.3</a> <a href="https://github.com/treeform/nimby/releases/tag/0.2.3" aria-label="Release notes for 0.2.3">↗</a><time datetime="2026-09-09">2026-09-09</time></td>
           <td>2026-09-09</td>
           <td>615</td>
           <td>0.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.2.2">0.2.2</a> <small>Pre-release</small><time datetime="2026-09-09">2026-09-09</time></td>
+          <td><a href="/versions/nimby/0.2.2.html">0.2.2</a> <a href="https://github.com/treeform/nimby/releases/tag/0.2.2" aria-label="Release notes for 0.2.2">↗</a> <small>Pre-release</small><time datetime="2026-09-09">2026-09-09</time></td>
           <td>2026-09-09</td>
           <td>33</td>
           <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.2.1">0.2.1</a><time datetime="2026-08-23">2026-08-23</time></td>
+          <td><a href="/versions/nimby/0.2.1.html">0.2.1</a> <a href="https://github.com/treeform/nimby/releases/tag/0.2.1" aria-label="Release notes for 0.2.1">↗</a><time datetime="2026-08-23">2026-08-23</time></td>
           <td>2026-08-23</td>
           <td>277</td>
           <td>0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.2.0">0.2.0</a><time datetime="2026-08-23">2026-08-23</time></td>
+          <td><a href="/versions/nimby/0.2.0.html">0.2.0</a> <a href="https://github.com/treeform/nimby/releases/tag/0.2.0" aria-label="Release notes for 0.2.0">↗</a><time datetime="2026-08-23">2026-08-23</time></td>
           <td>2026-08-23</td>
           <td>55</td>
           <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.27">0.1.27</a><time datetime="2026-05-24">2026-05-24</time></td>
+          <td><a href="/versions/nimby/0.1.27.html">0.1.27</a> <a href="https://github.com/treeform/nimby/releases/tag/0.1.27" aria-label="Release notes for 0.1.27">↗</a><time datetime="2026-05-24">2026-05-24</time></td>
           <td>2026-05-24</td>
-          <td>11,284</td>
+          <td>11,288</td>
           <td>5.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.26">0.1.26</a><time datetime="2026-02-19">2026-02-19</time></td>
+          <td><a href="/versions/nimby/0.1.26.html">0.1.26</a> <a href="https://github.com/treeform/nimby/releases/tag/0.1.26" aria-label="Release notes for 0.1.26">↗</a><time datetime="2026-02-19">2026-02-19</time></td>
           <td>2026-02-19</td>
           <td>49,501</td>
           <td>22.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.25">0.1.25</a><time datetime="2026-02-19">2026-02-19</time></td>
+          <td><a href="/versions/nimby/0.1.25.html">0.1.25</a> <a href="https://github.com/treeform/nimby/releases/tag/0.1.25" aria-label="Release notes for 0.1.25">↗</a><time datetime="2026-02-19">2026-02-19</time></td>
           <td>2026-02-19</td>
           <td>34</td>
           <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.24">0.1.24</a><time datetime="2026-02-19">2026-02-19</time></td>
+          <td><a href="/versions/nimby/0.1.24.html">0.1.24</a> <a href="https://github.com/treeform/nimby/releases/tag/0.1.24" aria-label="Release notes for 0.1.24">↗</a><time datetime="2026-02-19">2026-02-19</time></td>
           <td>2026-02-19</td>
           <td>41</td>
           <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.23">0.1.23</a><time datetime="2026-02-13">2026-02-13</time></td>
+          <td><a href="/versions/nimby/0.1.23.html">0.1.23</a> <a href="https://github.com/treeform/nimby/releases/tag/0.1.23" aria-label="Release notes for 0.1.23">↗</a><time datetime="2026-02-13">2026-02-13</time></td>
           <td>2026-02-13</td>
           <td>788</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.22">0.1.22</a><time datetime="2026-02-12">2026-02-12</time></td>
+          <td><a href="/versions/nimby/0.1.22.html">0.1.22</a> <a href="https://github.com/treeform/nimby/releases/tag/0.1.22" aria-label="Release notes for 0.1.22">↗</a><time datetime="2026-02-12">2026-02-12</time></td>
           <td>2026-02-12</td>
           <td>18</td>
           <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.21">0.1.21</a><time datetime="2026-02-06">2026-02-06</time></td>
+          <td><a href="/versions/nimby/0.1.21.html">0.1.21</a> <a href="https://github.com/treeform/nimby/releases/tag/0.1.21" aria-label="Release notes for 0.1.21">↗</a><time datetime="2026-02-06">2026-02-06</time></td>
           <td>2026-02-06</td>
           <td>523</td>
           <td>0.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.20">0.1.20</a><time datetime="2026-02-05">2026-02-05</time></td>
+          <td><a href="/versions/nimby/0.1.20.html">0.1.20</a> <a href="https://github.com/treeform/nimby/releases/tag/0.1.20" aria-label="Release notes for 0.1.20">↗</a><time datetime="2026-02-05">2026-02-05</time></td>
           <td>2026-02-05</td>
           <td>21</td>
           <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.19">0.1.19</a><time datetime="2026-02-05">2026-02-05</time></td>
+          <td><a href="/versions/nimby/0.1.19.html">0.1.19</a> <a href="https://github.com/treeform/nimby/releases/tag/0.1.19" aria-label="Release notes for 0.1.19">↗</a><time datetime="2026-02-05">2026-02-05</time></td>
           <td>2026-02-05</td>
           <td>836</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.18">0.1.18</a><time datetime="2026-02-03">2026-02-03</time></td>
+          <td><a href="/versions/nimby/0.1.18.html">0.1.18</a> <a href="https://github.com/treeform/nimby/releases/tag/0.1.18" aria-label="Release notes for 0.1.18">↗</a><time datetime="2026-02-03">2026-02-03</time></td>
           <td>2026-02-03</td>
           <td>3,244</td>
           <td>1.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.17">0.1.17</a><time datetime="2026-02-01">2026-02-01</time></td>
+          <td><a href="/versions/nimby/0.1.17.html">0.1.17</a> <a href="https://github.com/treeform/nimby/releases/tag/0.1.17" aria-label="Release notes for 0.1.17">↗</a><time datetime="2026-02-01">2026-02-01</time></td>
           <td>2026-02-01</td>
           <td>3,184</td>
           <td>1.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.16">0.1.16</a><time datetime="2026-01-31">2026-01-31</time></td>
+          <td><a href="/versions/nimby/0.1.16.html">0.1.16</a> <a href="https://github.com/treeform/nimby/releases/tag/0.1.16" aria-label="Release notes for 0.1.16">↗</a><time datetime="2026-01-31">2026-01-31</time></td>
           <td>2026-01-31</td>
           <td>521</td>
           <td>0.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.15">0.1.15</a><time datetime="2026-01-31">2026-01-31</time></td>
+          <td><a href="/versions/nimby/0.1.15.html">0.1.15</a> <a href="https://github.com/treeform/nimby/releases/tag/0.1.15" aria-label="Release notes for 0.1.15">↗</a><time datetime="2026-01-31">2026-01-31</time></td>
           <td>2026-01-31</td>
           <td>35</td>
           <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.14">0.1.14</a><time datetime="2026-01-31">2026-01-31</time></td>
+          <td><a href="/versions/nimby/0.1.14.html">0.1.14</a> <a href="https://github.com/treeform/nimby/releases/tag/0.1.14" aria-label="Release notes for 0.1.14">↗</a><time datetime="2026-01-31">2026-01-31</time></td>
           <td>2026-01-31</td>
           <td>10</td>
           <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.13">0.1.13</a><time datetime="2025-11-21">2025-11-21</time></td>
+          <td><a href="/versions/nimby/0.1.13.html">0.1.13</a> <a href="https://github.com/treeform/nimby/releases/tag/0.1.13" aria-label="Release notes for 0.1.13">↗</a><time datetime="2025-11-21">2025-11-21</time></td>
           <td>2025-11-21</td>
           <td>84,617</td>
           <td>38.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.12">0.1.12</a><time datetime="2025-11-20">2025-11-20</time></td>
+          <td><a href="/versions/nimby/0.1.12.html">0.1.12</a> <a href="https://github.com/treeform/nimby/releases/tag/0.1.12" aria-label="Release notes for 0.1.12">↗</a><time datetime="2025-11-20">2025-11-20</time></td>
           <td>2025-11-20</td>
           <td>51</td>
           <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.11">0.1.11</a><time datetime="2025-11-19">2025-11-19</time></td>
+          <td><a href="/versions/nimby/0.1.11.html">0.1.11</a> <a href="https://github.com/treeform/nimby/releases/tag/0.1.11" aria-label="Release notes for 0.1.11">↗</a><time datetime="2025-11-19">2025-11-19</time></td>
           <td>2025-11-19</td>
           <td>19,404</td>
           <td>8.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.10">0.1.10</a><time datetime="2025-11-18">2025-11-18</time></td>
+          <td><a href="/versions/nimby/0.1.10.html">0.1.10</a> <a href="https://github.com/treeform/nimby/releases/tag/0.1.10" aria-label="Release notes for 0.1.10">↗</a><time datetime="2025-11-18">2025-11-18</time></td>
           <td>2025-11-18</td>
           <td>1,496</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.9">0.1.9</a><time datetime="2025-11-18">2025-11-18</time></td>
+          <td><a href="/versions/nimby/0.1.9.html">0.1.9</a> <a href="https://github.com/treeform/nimby/releases/tag/0.1.9" aria-label="Release notes for 0.1.9">↗</a><time datetime="2025-11-18">2025-11-18</time></td>
           <td>2025-11-18</td>
           <td>53</td>
           <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.8">0.1.8</a><time datetime="2025-11-18">2025-11-18</time></td>
+          <td><a href="/versions/nimby/0.1.8.html">0.1.8</a> <a href="https://github.com/treeform/nimby/releases/tag/0.1.8" aria-label="Release notes for 0.1.8">↗</a><time datetime="2025-11-18">2025-11-18</time></td>
           <td>2025-11-18</td>
           <td>31</td>
           <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.7">0.1.7</a><time datetime="2025-11-13">2025-11-13</time></td>
+          <td><a href="/versions/nimby/0.1.7.html">0.1.7</a> <a href="https://github.com/treeform/nimby/releases/tag/0.1.7" aria-label="Release notes for 0.1.7">↗</a><time datetime="2025-11-13">2025-11-13</time></td>
           <td>2025-11-13</td>
           <td>619</td>
           <td>0.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/0.1.6">0.1.6</a><time datetime="2025-11-04">2025-11-04</time></td>
+          <td><a href="/versions/nimby/0.1.6.html">0.1.6</a> <a href="https://github.com/treeform/nimby/releases/tag/0.1.6" aria-label="Release notes for 0.1.6">↗</a><time datetime="2025-11-04">2025-11-04</time></td>
           <td>2025-11-04</td>
           <td>45,266</td>
           <td>20.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/v0.1.5">v0.1.5</a><time datetime="2025-10-31">2025-10-31</time></td>
+          <td><a href="/versions/nimby/v0.1.5.html">v0.1.5</a> <a href="https://github.com/treeform/nimby/releases/tag/v0.1.5" aria-label="Release notes for v0.1.5">↗</a><time datetime="2025-10-31">2025-10-31</time></td>
           <td>2025-10-31</td>
           <td>31</td>
           <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/v0.1.4">v0.1.4</a><time datetime="2025-10-31">2025-10-31</time></td>
+          <td><a href="/versions/nimby/v0.1.4.html">v0.1.4</a> <a href="https://github.com/treeform/nimby/releases/tag/v0.1.4" aria-label="Release notes for v0.1.4">↗</a><time datetime="2025-10-31">2025-10-31</time></td>
           <td>2025-10-31</td>
           <td>12</td>
           <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/v0.1.3">v0.1.3</a><time datetime="2025-10-31">2025-10-31</time></td>
+          <td><a href="/versions/nimby/v0.1.3.html">v0.1.3</a> <a href="https://github.com/treeform/nimby/releases/tag/v0.1.3" aria-label="Release notes for v0.1.3">↗</a><time datetime="2025-10-31">2025-10-31</time></td>
           <td>2025-10-31</td>
           <td>40</td>
           <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/v0.1.2">v0.1.2</a><time datetime="2025-10-31">2025-10-31</time></td>
+          <td><a href="/versions/nimby/v0.1.2.html">v0.1.2</a> <a href="https://github.com/treeform/nimby/releases/tag/v0.1.2" aria-label="Release notes for v0.1.2">↗</a><time datetime="2025-10-31">2025-10-31</time></td>
           <td>2025-10-31</td>
           <td>22</td>
           <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/nimby/releases/tag/v0.1.1">v0.1.1</a><time datetime="2025-10-30">2025-10-30</time></td>
+          <td><a href="/versions/nimby/v0.1.1.html">v0.1.1</a> <a href="https://github.com/treeform/nimby/releases/tag/v0.1.1" aria-label="Release notes for v0.1.1">↗</a><time datetime="2025-10-30">2025-10-30</time></td>
           <td>2025-10-30</td>
           <td>15</td>
           <td>&lt;0.1%</td>
@@ -453,6 +494,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=nimby#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to nimby</h3><ul><li><a href="/pkg/dhbp.html">dhbp</a> <small>#ci</small></li><li><a href="/pkg/skybook.html">skybook</a> <small>manager</small></li><li><a href="/pkg/choosenim.html">choosenim</a> <small>installer</small></li></ul><a href="/compare.html?packages=nimby,dhbp,skybook,choosenim">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/nimp.html">nimp</a> <small>manager</small></li><li><a href="/pkg/datpkgr.html">datpkgr</a> <small>manager</small></li><li><a href="/pkg/puppy.html">puppy</a> <small>always</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/nimble.html">nimble</a> <small>manager</small></li><li><a href="/pkg/nife.html">nife</a> <small>manager</small></li><li><a href="/pkg/nimmm.html">nimmm</a> <small>manager</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/puppy.html">puppy</a></li><li><a href="/pkg/spacy.html">spacy</a></li><li><a href="/pkg/pretty.html">pretty</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <p><img src="https://raw.githubusercontent.com/treeform/nimby/HEAD/docs/nimbyLogo.png" alt="Nimby Logo" loading="lazy" /></p>
@@ -690,7 +736,16 @@ directory:</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

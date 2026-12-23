@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,30 +59,37 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nimgl"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:nimgl"
            data-pagefind-sort="catalog:1689" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">nimgl</h1>
-      <span class="version">1.3.2</span>
+      <h1 itemprop="name">nimgl</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/nimgl/nimgl">
+      <span class="version">dev 1.3.2</span>
       
       
     </div>
-    <p>Nim Game Library</p>
+    <p itemprop="description">Nim Game Library</p>
+    <div class="package-actions">
+      <button type="button" data-follow="nimgl" hidden>☆ Follow</button>
+      <button type="button" data-compare="nimgl">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=glfw">glfw</a>
+        <a class="tag" href="/categories/glfw.html">glfw</a>
       
-        <a class="tag" href="/?tag=imgui">imgui</a>
+        <a class="tag" href="/categories/imgui.html">imgui</a>
       
-        <a class="tag" href="/?tag=opengl">opengl</a>
+        <a class="tag" href="/categories/opengl.html">opengl</a>
       
-        <a class="tag" href="/?tag=bindings">bindings</a>
+        <a class="tag" href="/categories/bindings.html">bindings</a>
       
-        <a class="tag" href="/?tag=gl">gl</a>
+        <a class="tag" href="/categories/gl.html">gl</a>
       
-        <a class="tag" href="/?tag=graphics">graphics</a>
+        <a class="tag" href="/categories/graphics.html">graphics</a>
       
     </div>
   </section>
@@ -117,15 +133,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Leonardo Mariscal</dd>
-          <dt>Owner</dt> <dd>nimgl</dd>
+          <dt>Owner</dt> <dd><a href="/author/nimgl.html">nimgl</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2024-07-15</dd>
           <dt>Stars</dt> <dd>411</dd>
           
           <dt>Forks</dt> <dd>24</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/nimgl/nimgl/releases/tag/1.3.2">1.3.2</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.0.0</dd>
+          <dt>Development</dt> <dd>1.3.2</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/nimgl/nimgl/releases/tag/1.3.2">1.3.2</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>1.3.2</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/nimgl/nimgl/blob/HEAD/nimgl.nimble">nimgl.nimble</a></dd>
           
         </dl>
@@ -133,7 +154,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.0.0</a></li>
             
@@ -146,12 +167,31 @@
           <ul><li><a href="/pkg/paranim.html">paranim</a></li><li><a href="/pkg/NimbleImGui.html">NimbleImGui</a></li><li><a href="/pkg/imstyle.html">imstyle</a></li><li><a href="/pkg/imnotify.html">imnotify</a></li><li><a href="/pkg/implot.html">implot</a></li><li><a href="/pkg/imguin.html">imguin</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/nimgl.xml">RSS</a> · <a href="/feed/pkg/nimgl.atom.xml">Atom</a> · <a href="/api/v1/packages/nimgl.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/nimgl/version.svg" alt="Nim Directory · 1.3.2">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/nimgl/version.svg)](https://nimble.eu.org/pkg/nimgl.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimgl/used.svg" alt="used by · 6">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/nimgl/used.svg)](https://nimble.eu.org/pkg/nimgl.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimgl/nim.svg" alt="Nim · &gt;= 1.0.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/nimgl/nim.svg)](https://nimble.eu.org/pkg/nimgl.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimgl/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/nimgl/docs.svg)](https://nimble.eu.org/pkg/nimgl.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimgl/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/nimgl/coverage.svg)](https://nimble.eu.org/pkg/nimgl.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimgl/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/nimgl/dependencies.svg)](https://nimble.eu.org/pkg/nimgl.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nimgl/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/nimgl/builds.svg)](https://nimble.eu.org/pkg/nimgl.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=nimgl">Examples <span>2</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>29</span></a>
         
         <a href="https://github.com/nimgl/nimgl/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -193,6 +233,10 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2018-03-13.</p><details><summary>Registry history</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Rename, Tag changes">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Rename</th><th scope="col">Tag changes</th></tr></thead>
+    <tbody><tr><td>2018-11-06</td><td>—</td><td>+graphics, +imgui, −glew, −math</td></tr></tbody></table>
+  </div></div></details><section class="ix-section"><h2>Development</h2><p>Year through 2026-12-23 · commits on the default branch and identified GitHub contributors. New contributors are compared to the prior year.</p><dl class="ix-metrics"><div><dt>Commits · 30d</dt><dd>0</dd></div><div><dt>90d</dt><dd>0</dd></div><div><dt>365d</dt><dd>0</dd></div><div><dt>Active days</dt><dd>0</dd></div><div><dt>Contributors</dt><dd>0</dd></div><div><dt>New</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-23 · median hours for replies, closes and merges. </p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>1</dd></div><div><dt>Issues closed</dt><dd>0</dd></div><div><dt>First reply · h</dt><dd>—</dd></div><div><dt>Issue close · h</dt><dd>—</dd></div><div><dt>PR merge · h</dt><dd>—</dd></div><div><dt>PR reply rate</dt><dd>—</dd></div><div><dt>Oldest open · days</dt><dd>2,969</dd></div></dl></section><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>1,947</dd></div><div><dt>Commits since release</dt><dd>1</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>3</dd></div><div><dt>Other owners</dt><dd>2</dd></div><div><dt>All levels · packages</dt><dd>8</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>2</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -205,203 +249,203 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/1.3.2">1.3.2</a><time datetime="2021-08-24">2021-08-24</time></td>
+          <td><a href="/versions/nimgl/1.3.2.html">1.3.2</a> <a href="https://github.com/nimgl/nimgl/releases/tag/1.3.2" aria-label="Release notes for 1.3.2">↗</a><time datetime="2021-08-24">2021-08-24</time></td>
           <td>2021-08-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/1.3.1">1.3.1</a><time datetime="2021-08-20">2021-08-20</time></td>
+          <td><a href="/versions/nimgl/1.3.1.html">1.3.1</a> <a href="https://github.com/nimgl/nimgl/releases/tag/1.3.1" aria-label="Release notes for 1.3.1">↗</a><time datetime="2021-08-20">2021-08-20</time></td>
           <td>2021-08-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/1.3.0">1.3.0</a><time datetime="2021-08-20">2021-08-20</time></td>
+          <td><a href="/versions/nimgl/1.3.0.html">1.3.0</a> <a href="https://github.com/nimgl/nimgl/releases/tag/1.3.0" aria-label="Release notes for 1.3.0">↗</a><time datetime="2021-08-20">2021-08-20</time></td>
           <td>2021-08-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/1.2.0">1.2.0</a><time datetime="2021-08-17">2021-08-17</time></td>
+          <td><a href="/versions/nimgl/1.2.0.html">1.2.0</a> <a href="https://github.com/nimgl/nimgl/releases/tag/1.2.0" aria-label="Release notes for 1.2.0">↗</a><time datetime="2021-08-17">2021-08-17</time></td>
           <td>2021-08-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/1.1.10">1.1.10</a><time datetime="2021-03-18">2021-03-18</time></td>
+          <td><a href="/versions/nimgl/1.1.10.html">1.1.10</a> <a href="https://github.com/nimgl/nimgl/releases/tag/1.1.10" aria-label="Release notes for 1.1.10">↗</a><time datetime="2021-03-18">2021-03-18</time></td>
           <td>2021-03-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/1.1.9">1.1.9</a><time datetime="2021-02-18">2021-02-18</time></td>
+          <td><a href="/versions/nimgl/1.1.9.html">1.1.9</a> <a href="https://github.com/nimgl/nimgl/releases/tag/1.1.9" aria-label="Release notes for 1.1.9">↗</a><time datetime="2021-02-18">2021-02-18</time></td>
           <td>2021-02-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/1.1.8">1.1.8</a><time datetime="2021-02-18">2021-02-18</time></td>
+          <td><a href="/versions/nimgl/1.1.8.html">1.1.8</a> <a href="https://github.com/nimgl/nimgl/releases/tag/1.1.8" aria-label="Release notes for 1.1.8">↗</a><time datetime="2021-02-18">2021-02-18</time></td>
           <td>2021-02-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/1.1.7">1.1.7</a><time datetime="2021-02-18">2021-02-18</time></td>
+          <td><a href="/versions/nimgl/1.1.7.html">1.1.7</a> <a href="https://github.com/nimgl/nimgl/releases/tag/1.1.7" aria-label="Release notes for 1.1.7">↗</a><time datetime="2021-02-18">2021-02-18</time></td>
           <td>2021-02-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/1.1.6">1.1.6</a><time datetime="2020-12-19">2020-12-19</time></td>
+          <td><a href="/versions/nimgl/1.1.6.html">1.1.6</a> <a href="https://github.com/nimgl/nimgl/releases/tag/1.1.6" aria-label="Release notes for 1.1.6">↗</a><time datetime="2020-12-19">2020-12-19</time></td>
           <td>2020-12-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/1.1.5">1.1.5</a><time datetime="2020-08-20">2020-08-20</time></td>
+          <td><a href="/versions/nimgl/1.1.5.html">1.1.5</a> <a href="https://github.com/nimgl/nimgl/releases/tag/1.1.5" aria-label="Release notes for 1.1.5">↗</a><time datetime="2020-08-20">2020-08-20</time></td>
           <td>2020-08-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/1.1.4">1.1.4</a><time datetime="2020-07-11">2020-07-11</time></td>
+          <td><a href="/versions/nimgl/1.1.4.html">1.1.4</a> <a href="https://github.com/nimgl/nimgl/releases/tag/1.1.4" aria-label="Release notes for 1.1.4">↗</a><time datetime="2020-07-11">2020-07-11</time></td>
           <td>2020-07-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/1.1.3">1.1.3</a><time datetime="2020-06-30">2020-06-30</time></td>
+          <td><a href="/versions/nimgl/1.1.3.html">1.1.3</a> <a href="https://github.com/nimgl/nimgl/releases/tag/1.1.3" aria-label="Release notes for 1.1.3">↗</a><time datetime="2020-06-30">2020-06-30</time></td>
           <td>2020-06-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/1.1.2">1.1.2</a><time datetime="2020-04-17">2020-04-17</time></td>
+          <td><a href="/versions/nimgl/1.1.2.html">1.1.2</a> <a href="https://github.com/nimgl/nimgl/releases/tag/1.1.2" aria-label="Release notes for 1.1.2">↗</a><time datetime="2020-04-17">2020-04-17</time></td>
           <td>2020-04-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/1.1.1">1.1.1</a><time datetime="2020-02-10">2020-02-10</time></td>
+          <td><a href="/versions/nimgl/1.1.1.html">1.1.1</a> <a href="https://github.com/nimgl/nimgl/releases/tag/1.1.1" aria-label="Release notes for 1.1.1">↗</a><time datetime="2020-02-10">2020-02-10</time></td>
           <td>2020-02-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/1.1.0">1.1.0</a><time datetime="2019-11-26">2019-11-26</time></td>
+          <td><a href="/versions/nimgl/1.1.0.html">1.1.0</a> <a href="https://github.com/nimgl/nimgl/releases/tag/1.1.0" aria-label="Release notes for 1.1.0">↗</a><time datetime="2019-11-26">2019-11-26</time></td>
           <td>2019-11-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/1.0.1">1.0.1</a><time datetime="2019-11-07">2019-11-07</time></td>
+          <td><a href="/versions/nimgl/1.0.1.html">1.0.1</a> <a href="https://github.com/nimgl/nimgl/releases/tag/1.0.1" aria-label="Release notes for 1.0.1">↗</a><time datetime="2019-11-07">2019-11-07</time></td>
           <td>2019-11-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/1.0.0">1.0.0</a><time datetime="2019-11-05">2019-11-05</time></td>
+          <td><a href="/versions/nimgl/1.0.0.html">1.0.0</a> <a href="https://github.com/nimgl/nimgl/releases/tag/1.0.0" aria-label="Release notes for 1.0.0">↗</a><time datetime="2019-11-05">2019-11-05</time></td>
           <td>2019-11-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/0.3.7">0.3.7</a><time datetime="2019-09-26">2019-09-26</time></td>
+          <td><a href="/versions/nimgl/0.3.7.html">0.3.7</a> <a href="https://github.com/nimgl/nimgl/releases/tag/0.3.7" aria-label="Release notes for 0.3.7">↗</a><time datetime="2019-09-26">2019-09-26</time></td>
           <td>2019-09-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/0.3.6">0.3.6</a><time datetime="2019-06-03">2019-06-03</time></td>
+          <td><a href="/versions/nimgl/0.3.6.html">0.3.6</a> <a href="https://github.com/nimgl/nimgl/releases/tag/0.3.6" aria-label="Release notes for 0.3.6">↗</a><time datetime="2019-06-03">2019-06-03</time></td>
           <td>2019-06-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/0.3.5">0.3.5</a><time datetime="2019-05-08">2019-05-08</time></td>
+          <td><a href="/versions/nimgl/0.3.5.html">0.3.5</a> <a href="https://github.com/nimgl/nimgl/releases/tag/0.3.5" aria-label="Release notes for 0.3.5">↗</a><time datetime="2019-05-08">2019-05-08</time></td>
           <td>2019-05-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/0.3.4">0.3.4</a><time datetime="2019-03-13">2019-03-13</time></td>
+          <td><a href="/versions/nimgl/0.3.4.html">0.3.4</a> <a href="https://github.com/nimgl/nimgl/releases/tag/0.3.4" aria-label="Release notes for 0.3.4">↗</a><time datetime="2019-03-13">2019-03-13</time></td>
           <td>2019-03-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/0.3.3">0.3.3</a><time datetime="2019-02-19">2019-02-19</time></td>
+          <td><a href="/versions/nimgl/0.3.3.html">0.3.3</a> <a href="https://github.com/nimgl/nimgl/releases/tag/0.3.3" aria-label="Release notes for 0.3.3">↗</a><time datetime="2019-02-19">2019-02-19</time></td>
           <td>2019-02-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/0.3.2">0.3.2</a><time datetime="2019-01-17">2019-01-17</time></td>
+          <td><a href="/versions/nimgl/0.3.2.html">0.3.2</a> <a href="https://github.com/nimgl/nimgl/releases/tag/0.3.2" aria-label="Release notes for 0.3.2">↗</a><time datetime="2019-01-17">2019-01-17</time></td>
           <td>2019-01-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/0.3.1">0.3.1</a><time datetime="2019-01-05">2019-01-05</time></td>
+          <td><a href="/versions/nimgl/0.3.1.html">0.3.1</a> <a href="https://github.com/nimgl/nimgl/releases/tag/0.3.1" aria-label="Release notes for 0.3.1">↗</a><time datetime="2019-01-05">2019-01-05</time></td>
           <td>2019-01-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/0.3.0">0.3.0</a><time datetime="2018-11-06">2018-11-06</time></td>
+          <td><a href="/versions/nimgl/0.3.0.html">0.3.0</a> <a href="https://github.com/nimgl/nimgl/releases/tag/0.3.0" aria-label="Release notes for 0.3.0">↗</a><time datetime="2018-11-06">2018-11-06</time></td>
           <td>2018-11-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/0.2.2">0.2.2</a><time datetime="2018-10-01">2018-10-01</time></td>
+          <td><a href="/versions/nimgl/0.2.2.html">0.2.2</a> <a href="https://github.com/nimgl/nimgl/releases/tag/0.2.2" aria-label="Release notes for 0.2.2">↗</a><time datetime="2018-10-01">2018-10-01</time></td>
           <td>2018-10-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/0.2.1">0.2.1</a><time datetime="2018-09-26">2018-09-26</time></td>
+          <td><a href="/versions/nimgl/0.2.1.html">0.2.1</a> <a href="https://github.com/nimgl/nimgl/releases/tag/0.2.1" aria-label="Release notes for 0.2.1">↗</a><time datetime="2018-09-26">2018-09-26</time></td>
           <td>2018-09-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/0.2.0">0.2.0</a><time datetime="2018-09-26">2018-09-26</time></td>
+          <td><a href="/versions/nimgl/0.2.0.html">0.2.0</a> <a href="https://github.com/nimgl/nimgl/releases/tag/0.2.0" aria-label="Release notes for 0.2.0">↗</a><time datetime="2018-09-26">2018-09-26</time></td>
           <td>2018-09-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimgl/nimgl/releases/tag/0.1.0">0.1.0</a><time datetime="2018-09-26">2018-09-26</time></td>
+          <td><a href="/versions/nimgl/0.1.0.html">0.1.0</a> <a href="https://github.com/nimgl/nimgl/releases/tag/0.1.0" aria-label="Release notes for 0.1.0">↗</a><time datetime="2018-09-26">2018-09-26</time></td>
           <td>2018-09-26</td>
           <td>—</td>
           
@@ -413,6 +457,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>8</dd></dl>
+    
+    
+    <a href="/compare.html?packages=nimgl#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to nimgl</h3><ul><li><a href="/pkg/glfw.html">glfw</a> <small>#glfw</small></li><li><a href="/pkg/sdl3_nim.html">sdl3_nim</a> <small>#imgui</small></li><li><a href="/pkg/koi.html">koi</a> <small>#glfw</small></li></ul><a href="/compare.html?packages=nimgl,glfw,sdl3_nim,koi">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/glfw.html">glfw</a> <small>1 shared consumer</small></li><li><a href="/pkg/sdl3_nim.html">sdl3_nim</a> <small>1 shared consumer</small></li><li><a href="/pkg/glm.html">glm</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/sokol.html">sokol</a> <small>#imgui</small></li><li><a href="/pkg/alasgar.html">alasgar</a> <small>#opengl</small></li><li><a href="/pkg/fidget.html">fidget</a> <small>#glfw</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/imguin.html">imguin</a> <small>#glfw</small></li><li><a href="/pkg/implot.html">implot</a> <small>#glfw</small></li><li><a href="/pkg/kirpi.html">kirpi</a> <small>#graphics</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/figures.html">figures</a></li><li><a href="/pkg/owo.html">owo</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <p align="center">
@@ -443,9 +492,9 @@
 </li>
 <li><a href="#readme-contribute">Contribute</a></li>
 <li><a href="#readme-supported-bindings">Supported Bindings</a></li>
-<li><a href="#readme-roadmap">Roadmap</a></li>
+<li><a>Roadmap</a></li>
 <li><a href="#readme-gallery">Gallery</a></li>
-<li><a href="#readme-contact">Contact</a></li>
+<li><a>Contact</a></li>
 <li><a href="#readme-credits">Credits</a></li>
 <li><a href="#readme-license">License</a></li>
 </ul>
@@ -592,7 +641,16 @@ developer that uses it to make improvements and fork them here.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

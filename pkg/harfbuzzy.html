@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,30 +59,37 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:harfbuzzy"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:harfbuzzy"
            data-pagefind-sort="catalog:936" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">harfbuzzy</h1>
-      <span class="version">0.8.5</span>
+      <h1 itemprop="name">harfbuzzy</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/elcritch/harfbuzzy">
+      <span class="version">dev 0.8.5</span>
       
       
     </div>
-    <p>Idiomatic HarfBuzz wrappers with automatic handle management, bidirectional text shaping, font fallback, and subsetting.</p>
+    <p itemprop="description">Idiomatic HarfBuzz wrappers with automatic handle management, bidirectional text shaping, font fallback, and subsetting.</p>
+    <div class="package-actions">
+      <button type="button" data-follow="harfbuzzy" hidden>☆ Follow</button>
+      <button type="button" data-compare="harfbuzzy">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=harfbuzz">harfbuzz</a>
+        <a class="tag" href="/categories/harfbuzz.html">harfbuzz</a>
       
-        <a class="tag" href="/?tag=text">text</a>
+        <a class="tag" href="/categories/text.html">text</a>
       
-        <a class="tag" href="/?tag=shaping">shaping</a>
+        <a class="tag" href="/categories/shaping.html">shaping</a>
       
-        <a class="tag" href="/?tag=fonts">fonts</a>
+        <a class="tag" href="/categories/fonts.html">fonts</a>
       
-        <a class="tag" href="/?tag=unicode">unicode</a>
+        <a class="tag" href="/categories/unicode.html">unicode</a>
       
-        <a class="tag" href="/?tag=bindings">bindings</a>
+        <a class="tag" href="/categories/bindings.html">bindings</a>
       
     </div>
   </section>
@@ -117,15 +133,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>elcritch</dd>
-          <dt>Owner</dt> <dd>elcritch</dd>
+          <dt>Owner</dt> <dd><a href="/author/elcritch.html">elcritch</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-12-15</dd>
           <dt>Stars</dt> <dd>7</dd>
           
           <dt>Forks</dt> <dd>0</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.8.5">v0.8.5</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.2.10</dd>
+          <dt>Development</dt> <dd>0.8.5</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.8.5">v0.8.5</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v0.8.5</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/elcritch/harfbuzzy/blob/HEAD/harfbuzzy.nimble">harfbuzzy.nimble</a></dd>
           
         </dl>
@@ -133,7 +154,7 @@
       
         <details class="related">
           <summary>Requirements (2)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.2.10</a></li>
             
@@ -143,12 +164,31 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/harfbuzzy.xml">RSS</a> · <a href="/feed/pkg/harfbuzzy.atom.xml">Atom</a> · <a href="/api/v1/packages/harfbuzzy.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/harfbuzzy/version.svg" alt="Nim Directory · v0.8.5">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/harfbuzzy/version.svg)](https://nimble.eu.org/pkg/harfbuzzy.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/harfbuzzy/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/harfbuzzy/used.svg)](https://nimble.eu.org/pkg/harfbuzzy.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/harfbuzzy/nim.svg" alt="Nim · &gt;= 2.2.10">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/harfbuzzy/nim.svg)](https://nimble.eu.org/pkg/harfbuzzy.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/harfbuzzy/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/harfbuzzy/docs.svg)](https://nimble.eu.org/pkg/harfbuzzy.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/harfbuzzy/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/harfbuzzy/coverage.svg)](https://nimble.eu.org/pkg/harfbuzzy.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/harfbuzzy/dependencies.svg" alt="dependencies · 1">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/harfbuzzy/dependencies.svg)](https://nimble.eu.org/pkg/harfbuzzy.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/harfbuzzy/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/harfbuzzy/builds.svg)](https://nimble.eu.org/pkg/harfbuzzy.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=harfbuzzy">Examples <span>10</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>15</span></a>
         
         <a href="https://github.com/elcritch/harfbuzzy/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -163,6 +203,7 @@
   <p>Repository created 2026-05-30. <a href="/about.html#statistics">How stats are collected</a></p>
   
   
+  <div class="ix"><p>Registered in Nimble on 2026-10-25.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>15</dd></div><div><dt>Median days apart</dt><dd>1</dd></div><div><dt>Days since last</dt><dd>8</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>10</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   <p>No historical observations available yet.</p>
 </section>
 
@@ -175,105 +216,105 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.8.5">v0.8.5</a><time datetime="2026-12-15">2026-12-15</time></td>
+          <td><a href="/versions/harfbuzzy/v0.8.5.html">v0.8.5</a> <a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.8.5" aria-label="Release notes for v0.8.5">↗</a><time datetime="2026-12-15">2026-12-15</time></td>
           <td>2026-12-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.8.4">v0.8.4</a><time datetime="2026-12-11">2026-12-11</time></td>
+          <td><a href="/versions/harfbuzzy/v0.8.4.html">v0.8.4</a> <a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.8.4" aria-label="Release notes for v0.8.4">↗</a><time datetime="2026-12-11">2026-12-11</time></td>
           <td>2026-12-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.8.3">v0.8.3</a><time datetime="2026-12-11">2026-12-11</time></td>
+          <td><a href="/versions/harfbuzzy/v0.8.3.html">v0.8.3</a> <a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.8.3" aria-label="Release notes for v0.8.3">↗</a><time datetime="2026-12-11">2026-12-11</time></td>
           <td>2026-12-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.8.2">v0.8.2</a><time datetime="2026-12-11">2026-12-11</time></td>
+          <td><a href="/versions/harfbuzzy/v0.8.2.html">v0.8.2</a> <a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.8.2" aria-label="Release notes for v0.8.2">↗</a><time datetime="2026-12-11">2026-12-11</time></td>
           <td>2026-12-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.8.1">v0.8.1</a><time datetime="2026-12-10">2026-12-10</time></td>
+          <td><a href="/versions/harfbuzzy/v0.8.1.html">v0.8.1</a> <a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.8.1" aria-label="Release notes for v0.8.1">↗</a><time datetime="2026-12-10">2026-12-10</time></td>
           <td>2026-12-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.8.0">v0.8.0</a><time datetime="2026-12-05">2026-12-05</time></td>
+          <td><a href="/versions/harfbuzzy/v0.8.0.html">v0.8.0</a> <a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.8.0" aria-label="Release notes for v0.8.0">↗</a><time datetime="2026-12-05">2026-12-05</time></td>
           <td>2026-12-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.7.3">v0.7.3</a><time datetime="2026-11-21">2026-11-21</time></td>
+          <td><a href="/versions/harfbuzzy/v0.7.3.html">v0.7.3</a> <a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.7.3" aria-label="Release notes for v0.7.3">↗</a><time datetime="2026-11-21">2026-11-21</time></td>
           <td>2026-11-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.7.2">v0.7.2</a><time datetime="2026-11-20">2026-11-20</time></td>
+          <td><a href="/versions/harfbuzzy/v0.7.2.html">v0.7.2</a> <a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.7.2" aria-label="Release notes for v0.7.2">↗</a><time datetime="2026-11-20">2026-11-20</time></td>
           <td>2026-11-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.7.1">v0.7.1</a><time datetime="2026-11-19">2026-11-19</time></td>
+          <td><a href="/versions/harfbuzzy/v0.7.1.html">v0.7.1</a> <a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.7.1" aria-label="Release notes for v0.7.1">↗</a><time datetime="2026-11-19">2026-11-19</time></td>
           <td>2026-11-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.7.0">v0.7.0</a><time datetime="2026-10-28">2026-10-28</time></td>
+          <td><a href="/versions/harfbuzzy/v0.7.0.html">v0.7.0</a> <a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.7.0" aria-label="Release notes for v0.7.0">↗</a><time datetime="2026-10-28">2026-10-28</time></td>
           <td>2026-10-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.6.0">v0.6.0</a><time datetime="2026-10-28">2026-10-28</time></td>
+          <td><a href="/versions/harfbuzzy/v0.6.0.html">v0.6.0</a> <a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.6.0" aria-label="Release notes for v0.6.0">↗</a><time datetime="2026-10-28">2026-10-28</time></td>
           <td>2026-10-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.5.1">v0.5.1</a><time datetime="2026-10-26">2026-10-26</time></td>
+          <td><a href="/versions/harfbuzzy/v0.5.1.html">v0.5.1</a> <a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.5.1" aria-label="Release notes for v0.5.1">↗</a><time datetime="2026-10-26">2026-10-26</time></td>
           <td>2026-10-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.5.0">v0.5.0</a><time datetime="2026-10-25">2026-10-25</time></td>
+          <td><a href="/versions/harfbuzzy/v0.5.0.html">v0.5.0</a> <a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.5.0" aria-label="Release notes for v0.5.0">↗</a><time datetime="2026-10-25">2026-10-25</time></td>
           <td>2026-10-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.4.0">v0.4.0</a><time datetime="2026-10-25">2026-10-25</time></td>
+          <td><a href="/versions/harfbuzzy/v0.4.0.html">v0.4.0</a> <a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.4.0" aria-label="Release notes for v0.4.0">↗</a><time datetime="2026-10-25">2026-10-25</time></td>
           <td>2026-10-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.3.0">v0.3.0</a><time datetime="2026-10-19">2026-10-19</time></td>
+          <td><a href="/versions/harfbuzzy/v0.3.0.html">v0.3.0</a> <a href="https://github.com/elcritch/harfbuzzy/releases/tag/v0.3.0" aria-label="Release notes for v0.3.0">↗</a><time datetime="2026-10-19">2026-10-19</time></td>
           <td>2026-10-19</td>
           <td>—</td>
           
@@ -285,6 +326,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>1</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=harfbuzzy#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to harfbuzzy</h3><ul><li><a href="/pkg/harfbuzz.html">harfbuzz</a> <small>#text</small></li><li><a href="/pkg/harfnim.html">harfnim</a> <small>#harfbuzz</small></li><li><a href="/pkg/pixie.html">pixie</a> <small>#text</small></li></ul><a href="/compare.html?packages=harfbuzzy,harfbuzz,harfnim,pixie">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/terminal_style.html">terminal_style</a> <small>#unicode</small></li><li><a href="/pkg/segmentation.html">segmentation</a> <small>#unicode</small></li><li><a href="/pkg/fpdf.html">fpdf</a> <small>#text</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/moe.html">moe</a> <small>#text</small></li><li><a href="/pkg/nimbase.html">nimbase</a> <small>#bindings</small></li><li><a href="/pkg/unicodedb.html">unicodedb</a> <small>#unicode</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/thorvg.html">thorvg</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-harfbuzzy">harfbuzzy</h1>
@@ -544,7 +590,16 @@ The static archives can also be linked into a shared library on Unix.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

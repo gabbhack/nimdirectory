@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,70 +59,77 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:openparser"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:openparser"
            data-pagefind-sort="catalog:2016" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">openparser</h1>
-      <span class="version">0.4.11</span>
+      <h1 itemprop="name">openparser</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/openpeeps/openparser">
+      <span class="version">dev 0.4.11</span>
       
       
     </div>
-    <p>Tiny parsers and serializers for JSON, YAML, TOML, BSON, CSV, RSS/Atom feeds and more</p>
+    <p itemprop="description">Tiny parsers and serializers for JSON, YAML, TOML, BSON, CSV, RSS/Atom feeds and more</p>
+    <div class="package-actions">
+      <button type="button" data-follow="openparser" hidden>☆ Follow</button>
+      <button type="button" data-compare="openparser">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=json">json</a>
+        <a class="tag" href="/categories/json.html">json</a>
       
-        <a class="tag" href="/?tag=parser">parser</a>
+        <a class="tag" href="/categories/parser.html">parser</a>
       
-        <a class="tag" href="/?tag=feed">feed</a>
+        <a class="tag" href="/categories/feed.html">feed</a>
       
-        <a class="tag" href="/?tag=rss">rss</a>
+        <a class="tag" href="/categories/rss.html">rss</a>
       
-        <a class="tag" href="/?tag=xml">xml</a>
+        <a class="tag" href="/categories/xml.html">xml</a>
       
-        <a class="tag" href="/?tag=csv">csv</a>
+        <a class="tag" href="/categories/csv.html">csv</a>
       
-        <a class="tag" href="/?tag=memfiles">memfiles</a>
+        <a class="tag" href="/categories/memfiles.html">memfiles</a>
       
-        <a class="tag" href="/?tag=yaml">yaml</a>
+        <a class="tag" href="/categories/yaml.html">yaml</a>
       
-        <a class="tag" href="/?tag=toml">toml</a>
+        <a class="tag" href="/categories/toml.html">toml</a>
       
-        <a class="tag" href="/?tag=bson">bson</a>
+        <a class="tag" href="/categories/bson.html">bson</a>
       
-        <a class="tag" href="/?tag=html">html</a>
+        <a class="tag" href="/categories/html.html">html</a>
       
-        <a class="tag" href="/?tag=fbe">fbe</a>
+        <a class="tag" href="/categories/fbe.html">fbe</a>
       
-        <a class="tag" href="/?tag=gettext">gettext</a>
+        <a class="tag" href="/categories/gettext.html">gettext</a>
       
-        <a class="tag" href="/?tag=po">po</a>
+        <a class="tag" href="/categories/po.html">po</a>
       
-        <a class="tag" href="/?tag=i18n">i18n</a>
+        <a class="tag" href="/categories/i18n.html">i18n</a>
       
-        <a class="tag" href="/?tag=ical">ical</a>
+        <a class="tag" href="/categories/ical.html">ical</a>
       
-        <a class="tag" href="/?tag=dotenv">dotenv</a>
+        <a class="tag" href="/categories/dotenv.html">dotenv</a>
       
-        <a class="tag" href="/?tag=nif">nif</a>
+        <a class="tag" href="/categories/nif.html">nif</a>
       
-        <a class="tag" href="/?tag=sql">sql</a>
+        <a class="tag" href="/categories/sql.html">sql</a>
       
-        <a class="tag" href="/?tag=qr">qr</a>
+        <a class="tag" href="/categories/qr.html">qr</a>
       
-        <a class="tag" href="/?tag=svg">svg</a>
+        <a class="tag" href="/categories/svg.html">svg</a>
       
-        <a class="tag" href="/?tag=colors">colors</a>
+        <a class="tag" href="/categories/colors.html">colors</a>
       
-        <a class="tag" href="/?tag=plist">plist</a>
+        <a class="tag" href="/categories/plist.html">plist</a>
       
-        <a class="tag" href="/?tag=fuzzy">fuzzy</a>
+        <a class="tag" href="/categories/fuzzy.html">fuzzy</a>
       
-        <a class="tag" href="/?tag=regex">regex</a>
+        <a class="tag" href="/categories/regex.html">regex</a>
       
-        <a class="tag" href="/?tag=simd">simd</a>
+        <a class="tag" href="/categories/simd.html">simd</a>
       
     </div>
   </section>
@@ -157,15 +173,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>George Lemon</dd>
-          <dt>Owner</dt> <dd>openpeeps</dd>
+          <dt>Owner</dt> <dd><a href="/author/openpeeps.html">openpeeps</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-12-22</dd>
           <dt>Stars</dt> <dd>16</dd>
           <dt>Asset downloads</dt> <dd><a href="#releases">8</a></dd>
           <dt>Forks</dt> <dd>1</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/openpeeps/openparser/releases/tag/0.4.0">0.4.0</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.2.10</dd>
+          <dt>Development</dt> <dd>0.4.11</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/openpeeps/openparser/releases/tag/0.4.0">0.4.0</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>0.4.11</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/openpeeps/openparser/blob/HEAD/openparser.nimble">openparser.nimble</a></dd>
           
         </dl>
@@ -173,7 +194,7 @@
       
         <details class="related">
           <summary>Requirements (4)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.2.10</a></li>
             
@@ -192,12 +213,31 @@
           <ul><li><a href="/pkg/kapsis.html">kapsis</a></li><li><a href="/pkg/tim.html">tim</a></li><li><a href="/pkg/nyml.html">nyml</a></li><li><a href="/pkg/supranim.html">supranim</a></li><li><a href="/pkg/emitter.html">emitter</a></li><li><a href="/pkg/valido.html">valido</a></li><li><a href="/pkg/bowdy.html">bowdy</a></li><li><a href="/pkg/marvdown.html">marvdown</a></li><li><a href="/pkg/mimedb.html">mimedb</a></li><li><a href="/pkg/ozark.html">ozark</a></li><li><a href="/pkg/groovebox.html">groovebox</a></li><li><a href="/pkg/blackpaper.html">blackpaper</a></li><li><a href="/pkg/booyaka.html">booyaka</a></li><li><a href="/pkg/pluginkit.html">pluginkit</a></li><li><a href="/pkg/tiptap.html">tiptap</a></li><li><a href="/pkg/twofa.html">twofa</a></li><li><a href="/pkg/vancode.html">vancode</a></li><li><a href="/pkg/paddle.html">paddle</a></li><li><a href="/pkg/boogie.html">boogie</a></li><li><a href="/pkg/gumroad.html">gumroad</a></li><li><a href="/pkg/supra.html">supra</a></li><li><a href="/pkg/oris.html">oris</a></li><li><a href="/pkg/powpow.html">powpow</a></li><li><a href="/pkg/clue.html">clue</a></li><li><a href="/pkg/squeezy.html">squeezy</a></li><li><a href="/pkg/sweetsyntax.html">sweetsyntax</a></li><li><a href="/pkg/activitypub.html">activitypub</a></li><li><a href="/pkg/krantz.html">krantz</a></li><li><a href="/pkg/dfkup.html">dfkup</a></li><li><a href="/pkg/chopchop.html">chopchop</a></li><li><a href="/pkg/chachachat.html">chachachat</a></li><li><a href="/pkg/opencode.html">opencode</a></li><li><a href="/pkg/paypal.html">paypal</a></li><li><a href="/pkg/spinoza.html">spinoza</a></li><li><a href="/pkg/nimbase.html">nimbase</a></li><li><a href="/pkg/undo.html">undo</a></li><li><a href="/pkg/nkit.html">nkit</a></li><li><a href="/pkg/datpkgr.html">datpkgr</a></li><li><a href="/pkg/opendocs.html">opendocs</a></li><li><a href="/pkg/ndav.html">ndav</a></li><li><a href="/pkg/datcontext.html">datcontext</a></li><li><a href="/pkg/carne.html">carne</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/openparser.xml">RSS</a> · <a href="/feed/pkg/openparser.atom.xml">Atom</a> · <a href="/api/v1/packages/openparser.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/openparser/version.svg" alt="Nim Directory · 0.4.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/openparser/version.svg)](https://nimble.eu.org/pkg/openparser.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/openparser/used.svg" alt="used by · 42">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/openparser/used.svg)](https://nimble.eu.org/pkg/openparser.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/openparser/nim.svg" alt="Nim · &gt;= 2.2.10">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/openparser/nim.svg)](https://nimble.eu.org/pkg/openparser.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/openparser/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/openparser/docs.svg)](https://nimble.eu.org/pkg/openparser.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/openparser/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/openparser/coverage.svg)](https://nimble.eu.org/pkg/openparser.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/openparser/dependencies.svg" alt="dependencies · 3">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/openparser/dependencies.svg)](https://nimble.eu.org/pkg/openparser.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/openparser/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/openparser/builds.svg)](https://nimble.eu.org/pkg/openparser.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=openparser">Examples <span>28</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>6</span></a>
         
         <a href="https://github.com/openpeeps/openparser/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -214,6 +254,10 @@
     <p><a href="#releases">8 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
   
   
+  <div class="ix"><p>Registered in Nimble on 2026-04-16.</p><details><summary>Registry history</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Rename, Tag changes">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Rename</th><th scope="col">Tag changes</th></tr></thead>
+    <tbody><tr><td>2026-10-17</td><td>—</td><td>+bson, +colors, +dotenv, +fbe, +fuzzy, +gettext, +html, +i18n, +ical, +nif, +plist, +po, +qr, +regex, +simd, +sql, +svg, +toml, +yaml, −data, −datasets, −zero-copy</td></tr></tbody></table>
+  </div></div></details><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>6</dd></div><div><dt>Median days apart</dt><dd>4</dd></div><div><dt>Days since last</dt><dd>66</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>41</dd></div><div><dt>Other owners</dt><dd>5</dd></div><div><dt>All levels · packages</dt><dd>50</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>28</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   <p>No historical observations available yet.</p>
 </section>
 
@@ -247,42 +291,42 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/openparser/releases/tag/0.4.0">0.4.0</a><time datetime="2026-10-18">2026-10-18</time></td>
+          <td><a href="/versions/openparser/0.4.0.html">0.4.0</a> <a href="https://github.com/openpeeps/openparser/releases/tag/0.4.0" aria-label="Release notes for 0.4.0">↗</a><time datetime="2026-10-18">2026-10-18</time></td>
           <td>2026-10-18</td>
           <td>6</td>
           <td>75.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/openparser/releases/tag/0.3.10">0.3.10</a><time datetime="2026-10-17">2026-10-17</time></td>
+          <td><a href="/versions/openparser/0.3.10.html">0.3.10</a> <a href="https://github.com/openpeeps/openparser/releases/tag/0.3.10" aria-label="Release notes for 0.3.10">↗</a><time datetime="2026-10-17">2026-10-17</time></td>
           <td>2026-10-17</td>
           <td>1</td>
           <td>12.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/openparser/releases/tag/0.3.6">0.3.6</a><time datetime="2026-09-23">2026-09-23</time></td>
+          <td><a href="/versions/openparser/0.3.6.html">0.3.6</a> <a href="https://github.com/openpeeps/openparser/releases/tag/0.3.6" aria-label="Release notes for 0.3.6">↗</a><time datetime="2026-09-23">2026-09-23</time></td>
           <td>2026-09-23</td>
           <td>0</td>
           <td>0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/openparser/releases/tag/0.3.5">0.3.5</a><time datetime="2026-09-19">2026-09-19</time></td>
+          <td><a href="/versions/openparser/0.3.5.html">0.3.5</a> <a href="https://github.com/openpeeps/openparser/releases/tag/0.3.5" aria-label="Release notes for 0.3.5">↗</a><time datetime="2026-09-19">2026-09-19</time></td>
           <td>2026-09-19</td>
           <td>0</td>
           <td>0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/openparser/releases/tag/0.3.4">0.3.4</a><time datetime="2026-09-18">2026-09-18</time></td>
+          <td><a href="/versions/openparser/0.3.4.html">0.3.4</a> <a href="https://github.com/openpeeps/openparser/releases/tag/0.3.4" aria-label="Release notes for 0.3.4">↗</a><time datetime="2026-09-18">2026-09-18</time></td>
           <td>2026-09-18</td>
           <td>0</td>
           <td>0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/openparser/releases/tag/0.3.3">0.3.3</a><time datetime="2026-09-12">2026-09-12</time></td>
+          <td><a href="/versions/openparser/0.3.3.html">0.3.3</a> <a href="https://github.com/openpeeps/openparser/releases/tag/0.3.3" aria-label="Release notes for 0.3.3">↗</a><time datetime="2026-09-12">2026-09-12</time></td>
           <td>2026-09-12</td>
           <td>1</td>
           <td>12.5%</td>
@@ -294,6 +338,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>3</dd><dt>Transitive dependencies</dt><dd>1</dd><dt>Unique dependencies</dt><dd>4</dd><dt>Maximum depth</dt><dd>2</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>50</dd></dl>
+    
+    
+    <a href="/compare.html?packages=openparser#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to openparser</h3><ul><li><a href="/pkg/yaml.html">yaml</a> <small>#yaml</small></li><li><a href="/pkg/bson.html">bson</a> <small>#json</small></li><li><a href="/pkg/toml_serialization.html">toml_serialization</a> <small>#parser</small></li></ul><a href="/compare.html?packages=openparser,yaml,bson,toml_serialization">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/semver.html">semver</a> <small>11 shared consumers</small></li><li><a href="/pkg/powpow.html">powpow</a> <small>9 shared consumers</small></li><li><a href="/pkg/nimcypher.html">nimcypher</a> <small>8 shared consumers</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/regex.html">regex</a> <small>#regex</small></li><li><a href="/pkg/rss.html">rss</a> <small>#rss</small></li><li><a href="/pkg/qr.html">qr</a> <small>#qr</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/cligen.html">cligen</a> <small>#parser</small></li><li><a href="/pkg/yammy.html">yammy</a> <small>#parser</small></li><li><a href="/pkg/xml.html">xml</a> <small>#parser</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/archive.html">archive</a></li><li><a href="/pkg/duckdb.html">duckdb</a></li><li><a href="/pkg/twofa.html">twofa</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <p align="center">
@@ -1229,7 +1278,16 @@ Copyright OpenPeeps &amp; Contributors — All rights reserved.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

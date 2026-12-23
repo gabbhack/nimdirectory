@@ -1,0 +1,1598 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>std/strutils · Standard library 2.4.4 · Nim Directory</title>
+  <meta name="description" content="std/strutils in Standard library 2.4.4. 133 API symbols, signatures and source links.">
+  <link rel="canonical" href="https://nimble.eu.org/docs/std/2.4.4/m-ad8c647a76e9.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="std/strutils · Standard library 2.4.4 · Nim Directory">
+  <meta property="og:description" content="std/strutils in Standard library 2.4.4. 133 API symbols, signatures and source links.">
+  <meta property="og:url" content="https://nimble.eu.org/docs/std/2.4.4/m-ad8c647a76e9.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="std/strutils · Standard library 2.4.4 · Nim Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="std/strutils · Standard library 2.4.4 · Nim Directory">
+  <meta name="twitter:description" content="std/strutils in Standard library 2.4.4. 133 API symbols, signatures and source links.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/directory.jpg">
+  <meta name="twitter:image:alt" content="std/strutils · Standard library 2.4.4 · Nim Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/docs.css"><script type="module" src="/js/docs.js"></script>
+  <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
+    <div class="docs">
+    <div class="docs-head"><a href="/docs/">All documentation</a> <a href="/docs/std/2.4.4/">Standard library 2.4.4</a> <form class="docs-search" action="/docs/"><input type="search" name="q" id="docs-query" aria-label="Search all APIs" placeholder="Symbol or module" required><button>Search APIs</button></form></div>
+    <div class="docs-module"><aside><nav class="docs-versions" aria-label="Documentation versions"><strong aria-current="page">2.4.4</strong></nav>
+      <nav aria-label="On this page"><h2>On this page</h2><ul class="docs-list"><li><a href="#kind-const">Constants</a><small>12</small></li><li><a href="#kind-func">Functions</a><small>108</small></li><li><a href="#kind-iterator">Iterators</a><small>9</small></li><li><a href="#kind-proc">Procedures</a><small>1</small></li><li><a href="#kind-type">Types</a><small>3</small></li></ul></nav>
+      <details><summary>All modules · 182</summary><ul class="docs-list"><li><a href="/docs/std/2.4.4/m-cbc4d5016c6d.html">std/algorithm</a></li><li><a href="/docs/std/2.4.4/m-bd22201222b4.html">std/appdirs</a></li><li><a href="/docs/std/2.4.4/m-37d9f588f5f5.html">std/assertions</a></li><li><a href="/docs/std/2.4.4/m-8718bd20d8f6.html">std/asyncdispatch</a></li><li><a href="/docs/std/2.4.4/m-4660da1d55ff.html">std/asyncfile</a></li><li><a href="/docs/std/2.4.4/m-ba16b549390c.html">std/asyncfutures</a></li><li><a href="/docs/std/2.4.4/m-fc0fd624b33f.html">std/asynchttpserver</a></li><li><a href="/docs/std/2.4.4/m-5a4968d51cf0.html">std/asyncjs</a></li><li><a href="/docs/std/2.4.4/m-3d9f322d9a99.html">std/asyncmacro</a></li><li><a href="/docs/std/2.4.4/m-9f70fdd37f83.html">std/asyncnet</a></li><li><a href="/docs/std/2.4.4/m-ff61b8f2c9f9.html">std/asyncstreams</a></li><li><a href="/docs/std/2.4.4/m-d09847397079.html">std/atomics</a></li><li><a href="/docs/std/2.4.4/m-cc4f63a53ac1.html">std/base64</a></li><li><a href="/docs/std/2.4.4/m-90f02eea936d.html">std/bitops</a></li><li><a href="/docs/std/2.4.4/m-db4b2d71ffc9.html">std/browsers</a></li><li><a href="/docs/std/2.4.4/m-9dd025d7c659.html">std/cgi</a></li><li><a href="/docs/std/2.4.4/m-57e426e6eb31.html">std/chains</a></li><li><a href="/docs/std/2.4.4/m-e159a2050def.html">std/cmdline</a></li><li><a href="/docs/std/2.4.4/m-123aafda1f86.html">std/colors</a></li><li><a href="/docs/std/2.4.4/m-89173eb9858a.html">std/compilesettings</a></li><li><a href="/docs/std/2.4.4/m-4beb02970977.html">std/complex</a></li><li><a href="/docs/std/2.4.4/m-82ec20ade0c2.html">std/cookies</a></li><li><a href="/docs/std/2.4.4/m-ffb4a3e3dd69.html">std/coro</a></li><li><a href="/docs/std/2.4.4/m-3951d345226b.html">std/cpuinfo</a></li><li><a href="/docs/std/2.4.4/m-3ecfcf5c502f.html">std/cpuload</a></li><li><a href="/docs/std/2.4.4/m-82fda78bcf02.html">std/critbits</a></li><li><a href="/docs/std/2.4.4/m-d202c3a2e829.html">std/cstrutils</a></li><li><a href="/docs/std/2.4.4/m-dde4814af41d.html">std/decls</a></li><li><a href="/docs/std/2.4.4/m-8791c4b564f2.html">std/deques</a></li><li><a href="/docs/std/2.4.4/m-12fec15d2d24.html">std/dirs</a></li><li><a href="/docs/std/2.4.4/m-88b6e3afdd40.html">std/distros</a></li><li><a href="/docs/std/2.4.4/m-1651b2b7686b.html">std/dom</a></li><li><a href="/docs/std/2.4.4/m-13af0944cb60.html">std/dynlib</a></li><li><a href="/docs/std/2.4.4/m-b92dc6445ef8.html">std/editdistance</a></li><li><a href="/docs/std/2.4.4/m-b4aaff688b69.html">std/effecttraits</a></li><li><a href="/docs/std/2.4.4/m-63070542ba5c.html">std/encodings</a></li><li><a href="/docs/std/2.4.4/m-5e279f5abc2d.html">std/enumerate</a></li><li><a href="/docs/std/2.4.4/m-8f55c21d8ba1.html">std/enumutils</a></li><li><a href="/docs/std/2.4.4/m-3cc9919e8d5e.html">std/envvars</a></li><li><a href="/docs/std/2.4.4/m-44d2d189e746.html">std/epoll</a></li><li><a href="/docs/std/2.4.4/m-bb4b2ecfd196.html">std/exitprocs</a></li><li><a href="/docs/std/2.4.4/m-46ce252bbee7.html">std/fenv</a></li><li><a href="/docs/std/2.4.4/m-d290cebdb048.html">std/files</a></li><li><a href="/docs/std/2.4.4/m-592d600b418e.html">std/formatfloat</a></li><li><a href="/docs/std/2.4.4/m-9174d028ef85.html">std/genasts</a></li><li><a href="/docs/std/2.4.4/m-8f98e7617bc9.html">std/hashes</a></li><li><a href="/docs/std/2.4.4/m-146f69845986.html">std/heapqueue</a></li><li><a href="/docs/std/2.4.4/m-06996fb43b87.html">std/htmlgen</a></li><li><a href="/docs/std/2.4.4/m-d2dc5dceec72.html">std/htmlparser</a></li><li><a href="/docs/std/2.4.4/m-89519b45aad1.html">std/httpclient</a></li><li><a href="/docs/std/2.4.4/m-e28ca7f118c4.html">std/httpcore</a></li><li><a href="/docs/std/2.4.4/m-47770fa762b2.html">std/importutils</a></li><li><a href="/docs/std/2.4.4/m-3c1155289a00.html">std/inotify</a></li><li><a href="/docs/std/2.4.4/m-47f6340ba460.html">std/intsets</a></li><li><a href="/docs/std/2.4.4/m-0cfaf0226bf9.html">std/ioselectors_epoll</a></li><li><a href="/docs/std/2.4.4/m-9f0fbedfc896.html">std/ioselectors_kqueue</a></li><li><a href="/docs/std/2.4.4/m-44edcf89c323.html">std/ioselectors_poll</a></li><li><a href="/docs/std/2.4.4/m-0e904f4db754.html">std/ioselectors_select</a></li><li><a href="/docs/std/2.4.4/m-948a6ea8a920.html">std/isolation</a></li><li><a href="/docs/std/2.4.4/m-88eb442efd66.html">std/jsbigints</a></li><li><a href="/docs/std/2.4.4/m-73dff50a2be5.html">std/jsconsole</a></li><li><a href="/docs/std/2.4.4/m-dd3c7b5ad07b.html">std/jscore</a></li><li><a href="/docs/std/2.4.4/m-cc2473f886c7.html">std/jsfetch</a></li><li><a href="/docs/std/2.4.4/m-67d0640796d6.html">std/jsffi</a></li><li><a href="/docs/std/2.4.4/m-63f7655905f1.html">std/jsformdata</a></li><li><a href="/docs/std/2.4.4/m-ec193fa9f137.html">std/jsheaders</a></li><li><a href="/docs/std/2.4.4/m-14742d433bdc.html">std/json</a></li><li><a href="/docs/std/2.4.4/m-df899b74400a.html">std/jsonutils</a></li><li><a href="/docs/std/2.4.4/m-a5795e4fdb7f.html">std/jsre</a></li><li><a href="/docs/std/2.4.4/m-2aeba47f7570.html">std/kqueue</a></li><li><a href="/docs/std/2.4.4/m-e648ca1399cb.html">std/lenientops</a></li><li><a href="/docs/std/2.4.4/m-6a7d8a23a318.html">std/lexbase</a></li><li><a href="/docs/std/2.4.4/m-a12f8b55ae58.html">std/linenoise</a></li><li><a href="/docs/std/2.4.4/m-d861ab2c9df0.html">std/linux</a></li><li><a href="/docs/std/2.4.4/m-fdf1533a1724.html">std/lists</a></li><li><a href="/docs/std/2.4.4/m-05bbde871328.html">std/locks</a></li><li><a href="/docs/std/2.4.4/m-0118439b9152.html">std/logging</a></li><li><a href="/docs/std/2.4.4/m-2e5db01f0154.html">std/logic</a></li><li><a href="/docs/std/2.4.4/m-6ec2b2ffd5df.html">std/macrocache</a></li><li><a href="/docs/std/2.4.4/m-152f3299e4c0.html">std/macros</a></li><li><a href="/docs/std/2.4.4/m-c95b88ad4f94.html">std/marshal</a></li><li><a href="/docs/std/2.4.4/m-79435f2e7167.html">std/math</a></li><li><a href="/docs/std/2.4.4/m-289c185fb3cd.html">std/md5</a></li><li><a href="/docs/std/2.4.4/m-5ced7555443a.html">std/memfiles</a></li><li><a href="/docs/std/2.4.4/m-82c841095d0b.html">std/mimetypes</a></li><li><a href="/docs/std/2.4.4/m-edb327837147.html">std/monotimes</a></li><li><a href="/docs/std/2.4.4/m-28a609b47cac.html">std/nativesockets</a></li><li><a href="/docs/std/2.4.4/m-123d798b3975.html">std/net</a></li><li><a href="/docs/std/2.4.4/m-d1b064da8b48.html">std/nimprof</a></li><li><a href="/docs/std/2.4.4/m-bc3243faae4e.html">std/nre</a></li><li><a href="/docs/std/2.4.4/m-7674a1af6bd1.html">std/nre2</a></li><li><a href="/docs/std/2.4.4/m-f41b2489d99a.html">std/objectdollar</a></li><li><a href="/docs/std/2.4.4/m-67e56047a199.html">std/oids</a></li><li><a href="/docs/std/2.4.4/m-4bbe89009e84.html">std/openssl</a></li><li><a href="/docs/std/2.4.4/m-2e9c0c86dd4d.html">std/options</a></li><li><a href="/docs/std/2.4.4/m-8ed10106605d.html">std/os</a></li><li><a href="/docs/std/2.4.4/m-c793a226a46e.html">std/oserrors</a></li><li><a href="/docs/std/2.4.4/m-c96b1ed9edac.html">std/osproc</a></li><li><a href="/docs/std/2.4.4/m-dc4f32766b17.html">std/outparams</a></li><li><a href="/docs/std/2.4.4/m-212e1ade23e9.html">std/packedsets</a></li><li><a href="/docs/std/2.4.4/m-656db060851a.html">std/parsecfg</a></li><li><a href="/docs/std/2.4.4/m-8d3b32a49fd2.html">std/parsecsv</a></li><li><a href="/docs/std/2.4.4/m-60065435e4f9.html">std/parsejson</a></li><li><a href="/docs/std/2.4.4/m-eb6241dba4f4.html">std/parseopt</a></li><li><a href="/docs/std/2.4.4/m-01ac84e1a50d.html">std/parsesql</a></li><li><a href="/docs/std/2.4.4/m-21ec27c4d180.html">std/parseutils</a></li><li><a href="/docs/std/2.4.4/m-cf3c60bb8666.html">std/parsexml</a></li><li><a href="/docs/std/2.4.4/m-eb1701abdcf6.html">std/pathnorm</a></li><li><a href="/docs/std/2.4.4/m-42187d8e75a1.html">std/paths</a></li><li><a href="/docs/std/2.4.4/m-260c65ab8f71.html">std/pcre</a></li><li><a href="/docs/std/2.4.4/m-834470add8bf.html">std/pegs</a></li><li><a href="/docs/std/2.4.4/m-c41c09133bbe.html">std/posix</a></li><li><a href="/docs/std/2.4.4/m-da8504f590bf.html">std/posix_freertos_consts</a></li><li><a href="/docs/std/2.4.4/m-c40f30ff467d.html">std/posix_haiku</a></li><li><a href="/docs/std/2.4.4/m-5c4e97913baf.html">std/posix_linux_amd64</a></li><li><a href="/docs/std/2.4.4/m-c1cbe4128704.html">std/posix_linux_amd64_consts</a></li><li><a href="/docs/std/2.4.4/m-3628558fe0ff.html">std/posix_macos_amd64</a></li><li><a href="/docs/std/2.4.4/m-124f717cf27d.html">std/posix_nintendoswitch</a></li><li><a href="/docs/std/2.4.4/m-ace70d6e098f.html">std/posix_nintendoswitch_consts</a></li><li><a href="/docs/std/2.4.4/m-de31a05a741f.html">std/posix_openbsd_amd64</a></li><li><a href="/docs/std/2.4.4/m-8e62b60c287d.html">std/posix_other</a></li><li><a href="/docs/std/2.4.4/m-7a3beb701491.html">std/posix_other_consts</a></li><li><a href="/docs/std/2.4.4/m-8abcd15ceed2.html">std/posix_utils</a></li><li><a href="/docs/std/2.4.4/m-5f912f84d43f.html">std/random</a></li><li><a href="/docs/std/2.4.4/m-732bbd87f64e.html">std/rationals</a></li><li><a href="/docs/std/2.4.4/m-bb692b68faee.html">std/re</a></li><li><a href="/docs/std/2.4.4/m-bdc19bcf1518.html">std/reservedmem</a></li><li><a href="/docs/std/2.4.4/m-188e4f02c777.html">std/rlocks</a></li><li><a href="/docs/std/2.4.4/m-447e1df2f3b5.html">std/ropes</a></li><li><a href="/docs/std/2.4.4/m-f43c651d9e30.html">std/rtarrays</a></li><li><a href="/docs/std/2.4.4/m-1372142d85c3.html">std/selectors</a></li><li><a href="/docs/std/2.4.4/m-5bcacc6f2c56.html">std/sequtils</a></li><li><a href="/docs/std/2.4.4/m-02028d3ed3a6.html">std/sets</a></li><li><a href="/docs/std/2.4.4/m-d16024709782.html">std/setutils</a></li><li><a href="/docs/std/2.4.4/m-9da99a9a36e2.html">std/sha1</a></li><li><a href="/docs/std/2.4.4/m-b9dec97cfea2.html">std/sharedlist</a></li><li><a href="/docs/std/2.4.4/m-8e9f8e76a722.html">std/sharedtables</a></li><li><a href="/docs/std/2.4.4/m-598ed1fd7fcf.html">std/socketstreams</a></li><li><a href="/docs/std/2.4.4/m-2e08cb9b8b05.html">std/ssl_certs</a></li><li><a href="/docs/std/2.4.4/m-10cc14b4f7ae.html">std/ssl_config</a></li><li><a href="/docs/std/2.4.4/m-d02c2fb5f8b7.html">std/stackframes</a></li><li><a href="/docs/std/2.4.4/m-d2ac8e293625.html">std/staticos</a></li><li><a href="/docs/std/2.4.4/m-d06610073370.html">std/stats</a></li><li><a href="/docs/std/2.4.4/m-5526ac76682c.html">std/strbasics</a></li><li><a href="/docs/std/2.4.4/m-f11c2c914b65.html">std/streams</a></li><li><a href="/docs/std/2.4.4/m-f9e684ac80f7.html">std/streamwrapper</a></li><li><a href="/docs/std/2.4.4/m-41e0f628f509.html">std/strformat</a></li><li><a href="/docs/std/2.4.4/m-63ee5cff6c8f.html">std/strmisc</a></li><li><a href="/docs/std/2.4.4/m-41b140463ade.html">std/strscans</a></li><li><a href="/docs/std/2.4.4/m-c48a9f785e5a.html">std/strtabs</a></li><li><a href="/docs/std/2.4.4/m-ad8c647a76e9.html">std/strutils</a></li><li><a href="/docs/std/2.4.4/m-45269214f0d8.html">std/sugar</a></li><li><a href="/docs/std/2.4.4/m-43cad6c53dab.html">std/symlinks</a></li><li><a href="/docs/std/2.4.4/m-5654978e663c.html">std/syncio</a></li><li><a href="/docs/std/2.4.4/m-0cfe551c570c.html">std/sysatomics</a></li><li><a href="/docs/std/2.4.4/m-61a8e333d8ed.html">std/sysrand</a></li><li><a href="/docs/std/2.4.4/m-c7ae564e6108.html">std/system</a></li><li><a href="/docs/std/2.4.4/m-2590cea3d1e8.html">std/tableimpl</a></li><li><a href="/docs/std/2.4.4/m-1847303fe789.html">std/tables</a></li><li><a href="/docs/std/2.4.4/m-b297f8938d5c.html">std/tasks</a></li><li><a href="/docs/std/2.4.4/m-febbb1932f1c.html">std/tempfiles</a></li><li><a href="/docs/std/2.4.4/m-eb1ea9401277.html">std/terminal</a></li><li><a href="/docs/std/2.4.4/m-75117e2b47dc.html">std/termios</a></li><li><a href="/docs/std/2.4.4/m-d1ad82f00dce.html">std/threadpool</a></li><li><a href="/docs/std/2.4.4/m-4312c4d5284d.html">std/times</a></li><li><a href="/docs/std/2.4.4/m-43b28c80ca2d.html">std/tinyc</a></li><li><a href="/docs/std/2.4.4/m-7f92d57aad43.html">std/typedthreads</a></li><li><a href="/docs/std/2.4.4/m-abd3a10386cf.html">std/typeinfo</a></li><li><a href="/docs/std/2.4.4/m-dddc0583d16f.html">std/typetraits</a></li><li><a href="/docs/std/2.4.4/m-13155beae11f.html">std/unicode</a></li><li><a href="/docs/std/2.4.4/m-ca782abcff12.html">std/unidecode</a></li><li><a href="/docs/std/2.4.4/m-5743174b7c8b.html">std/unittest</a></li><li><a href="/docs/std/2.4.4/m-1745c2e05055.html">std/uri</a></li><li><a href="/docs/std/2.4.4/m-f875cb1ad0a4.html">std/varints</a></li><li><a href="/docs/std/2.4.4/m-0c722f9010f9.html">std/vmutils</a></li><li><a href="/docs/std/2.4.4/m-c95c18cbc335.html">std/volatile</a></li><li><a href="/docs/std/2.4.4/m-2b2250c9e2b3.html">std/widestrs</a></li><li><a href="/docs/std/2.4.4/m-eac9a0950e09.html">std/with</a></li><li><a href="/docs/std/2.4.4/m-803b746c9e64.html">std/wordwrap</a></li><li><a href="/docs/std/2.4.4/m-37ff387a2324.html">std/wrapnils</a></li><li><a href="/docs/std/2.4.4/m-d25147dc1134.html">std/xmlparser</a></li><li><a href="/docs/std/2.4.4/m-0958e0402f55.html">std/xmltree</a></li></ul></details>
+    </aside>
+    <article><h1>std/strutils</h1><p>Source index · <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim">View source ↗</a></p>
+    
+    <details class="docs-example"><summary>Example</summary>
+      <pre><code id="docs-code">import std/strutils
+
+let
+  numbers = @[867, 5309]
+  multiLineString = &quot;first line\nsecond line\nthird line&quot;
+
+let jenny = numbers.join(&quot;-&quot;)
+assert jenny == &quot;867-5309&quot;
+
+assert splitLines(multiLineString) ==
+       @[&quot;first line&quot;, &quot;second line&quot;, &quot;third line&quot;]
+assert split(multiLineString) == @[&quot;first&quot;, &quot;line&quot;, &quot;second&quot;,
+                                   &quot;line&quot;, &quot;third&quot;, &quot;line&quot;]
+assert indent(multiLineString, 4) ==
+       &quot;    first line\n    second line\n    third line&quot;
+assert &#39;z&#39;.repeat(5) == &quot;zzzzz&quot;</code></pre>
+      <a hidden id="docs-play" data-package="std" data-commit="fb70e19b9ad56e973408e95ddbf90eced9c41ce9" data-compiler="2.4.4">Open in NimPlay · Nim 2.4.4 ↗</a></details>
+    <section id="kind-const"><h2>Constants <small>12</small></h2>
+      <div class="docs-entry" id="s-6878933e4991">
+        <div><a href="#s-6878933e4991">Whitespace</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L92">Source ↗</a></div>
+        <pre><code>const Whitespace = {&#39; &#39;, &#39;\t&#39;, &#39;\v&#39;, &#39;\r&#39;, &#39;\l&#39;, &#39;\f&#39;}</code></pre>
+        <p class="docs-description">All the characters that count as whitespace (space, tab, vertical tab,
+carriage return, new line, form feed).</p>
+      </div><div class="docs-entry" id="s-7fff80a3b799">
+        <div><a href="#s-7fff80a3b799">Letters</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L96">Source ↗</a></div>
+        <pre><code>const Letters = {&#39;A&#39;..&#39;Z&#39;, &#39;a&#39;..&#39;z&#39;}</code></pre>
+        <p class="docs-description">The set of letters.</p>
+      </div><div class="docs-entry" id="s-1cd6b4cd399a">
+        <div><a href="#s-1cd6b4cd399a">UppercaseLetters</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L99">Source ↗</a></div>
+        <pre><code>const UppercaseLetters = {&#39;A&#39;..&#39;Z&#39;}</code></pre>
+        <p class="docs-description">The set of uppercase ASCII letters.</p>
+      </div><div class="docs-entry" id="s-0c7fa8a57b59">
+        <div><a href="#s-0c7fa8a57b59">LowercaseLetters</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L102">Source ↗</a></div>
+        <pre><code>const LowercaseLetters = {&#39;a&#39;..&#39;z&#39;}</code></pre>
+        <p class="docs-description">The set of lowercase ASCII letters.</p>
+      </div><div class="docs-entry" id="s-b26e618fe8f2">
+        <div><a href="#s-b26e618fe8f2">PunctuationChars</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L105">Source ↗</a></div>
+        <pre><code>const PunctuationChars = {&#39;!&#39;..&#39;/&#39;, &#39;:&#39;..&#39;@&#39;, &#39;[&#39;..&#39;`&#39;, &#39;{&#39;..&#39;~&#39;}</code></pre>
+        <p class="docs-description">The set of all ASCII punctuation characters.</p>
+      </div><div class="docs-entry" id="s-2e3ff16042b6">
+        <div><a href="#s-2e3ff16042b6">Digits</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L108">Source ↗</a></div>
+        <pre><code>const Digits = {&#39;0&#39;..&#39;9&#39;}</code></pre>
+        <p class="docs-description">The set of digits.</p>
+      </div><div class="docs-entry" id="s-5611e4f04e85">
+        <div><a href="#s-5611e4f04e85">HexDigits</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L111">Source ↗</a></div>
+        <pre><code>const HexDigits = {&#39;0&#39;..&#39;9&#39;, &#39;A&#39;..&#39;F&#39;, &#39;a&#39;..&#39;f&#39;}</code></pre>
+        <p class="docs-description">The set of hexadecimal digits.</p>
+      </div><div class="docs-entry" id="s-06e2abfd84ae">
+        <div><a href="#s-06e2abfd84ae">IdentChars</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L114">Source ↗</a></div>
+        <pre><code>const IdentChars = {&#39;a&#39;..&#39;z&#39;, &#39;A&#39;..&#39;Z&#39;, &#39;0&#39;..&#39;9&#39;, &#39;_&#39;}</code></pre>
+        <p class="docs-description">The set of characters an identifier can consist of.</p>
+      </div><div class="docs-entry" id="s-cb7162b712e7">
+        <div><a href="#s-cb7162b712e7">IdentStartChars</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L117">Source ↗</a></div>
+        <pre><code>const IdentStartChars = {&#39;a&#39;..&#39;z&#39;, &#39;A&#39;..&#39;Z&#39;, &#39;_&#39;}</code></pre>
+        <p class="docs-description">The set of characters an identifier can start with.</p>
+      </div><div class="docs-entry" id="s-669d48409394">
+        <div><a href="#s-669d48409394">Newlines</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L120">Source ↗</a></div>
+        <pre><code>const Newlines = {&#39;\13&#39;, &#39;\10&#39;}</code></pre>
+        <p class="docs-description">The set of characters a newline terminator can start with (carriage
+return, line feed).</p>
+      </div><div class="docs-entry" id="s-304c44835302">
+        <div><a href="#s-304c44835302">PrintableChars</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L124">Source ↗</a></div>
+        <pre><code>const PrintableChars = Letters + Digits + PunctuationChars + Whitespace</code></pre>
+        <p class="docs-description">The set of all printable ASCII characters (letters, digits, whitespace, and punctuation characters).</p>
+      </div><div class="docs-entry" id="s-f80ad88e96dd">
+        <div><a href="#s-f80ad88e96dd">AllChars</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L127">Source ↗</a></div>
+        <pre><code>const AllChars = {&#39;\x00&#39;..&#39;\xFF&#39;}</code></pre>
+        <p class="docs-description">A set with all the possible characters.
+
+Not very useful by its own, you can use it to create *inverted* sets to
+make the `find func&lt;#find,string,set[char],Natural,int&gt;`_
+find **invalid** characters in strings. Example:
+```nim
+let invalid = AllChars - Digits
+doAssert &quot;01234&quot;.find(invalid) == -1
+doAssert &quot;01A34&quot;.find(invalid) == 2
+```</p>
+      </div></section><section id="kind-func"><h2>Functions <small>108</small></h2>
+      <div class="docs-entry" id="s-95941dc9ba92">
+        <div><a href="#s-95941dc9ba92">isAlphaAscii</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L139">Source ↗</a></div>
+        <pre><code>func isAlphaAscii(c: char): bool {.rtl, extern: &quot;nsuIsAlphaAsciiChar&quot;.}</code></pre>
+        <p class="docs-description">Checks whether or not character `c` is alphabetical.
+
+This checks a-z, A-Z ASCII characters only.
+Use `Unicode module&lt;unicode.html&gt;`_ for UTF-8 support.</p>
+      </div><div class="docs-entry" id="s-33cc4aa1b361">
+        <div><a href="#s-33cc4aa1b361">isAlphaNumeric</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L150">Source ↗</a></div>
+        <pre><code>func isAlphaNumeric(c: char): bool {.rtl, extern: &quot;nsuIsAlphaNumericChar&quot;.}</code></pre>
+        <p class="docs-description">Checks whether or not `c` is alphanumeric.
+
+This checks a-z, A-Z, 0-9 ASCII characters only.</p>
+      </div><div class="docs-entry" id="s-f3576900c53b">
+        <div><a href="#s-f3576900c53b">isDigit</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L160">Source ↗</a></div>
+        <pre><code>func isDigit(c: char): bool {.rtl, extern: &quot;nsuIsDigitChar&quot;.}</code></pre>
+        <p class="docs-description">Checks whether or not `c` is a number.
+
+This checks 0-9 ASCII characters only.</p>
+      </div><div class="docs-entry" id="s-d615eb2ac82d">
+        <div><a href="#s-d615eb2ac82d">isSpaceAscii</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L169">Source ↗</a></div>
+        <pre><code>func isSpaceAscii(c: char): bool {.rtl, extern: &quot;nsuIsSpaceAsciiChar&quot;.}</code></pre>
+        <p class="docs-description">Checks whether or not `c` is a whitespace character.</p>
+      </div><div class="docs-entry" id="s-31c97e8034f4">
+        <div><a href="#s-31c97e8034f4">isLowerAscii</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L177">Source ↗</a></div>
+        <pre><code>func isLowerAscii(c: char): bool {.rtl, extern: &quot;nsuIsLowerAsciiChar&quot;.}</code></pre>
+        <p class="docs-description">Checks whether or not `c` is a lower case character.
+
+This checks ASCII characters only.
+Use `Unicode module&lt;unicode.html&gt;`_ for UTF-8 support.
+
+See also:
+* `toLowerAscii func&lt;#toLowerAscii,char&gt;`_</p>
+      </div><div class="docs-entry" id="s-e6f0986b06a3">
+        <div><a href="#s-e6f0986b06a3">isUpperAscii</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L191">Source ↗</a></div>
+        <pre><code>func isUpperAscii(c: char): bool {.rtl, extern: &quot;nsuIsUpperAsciiChar&quot;.}</code></pre>
+        <p class="docs-description">Checks whether or not `c` is an upper case character.
+
+This checks ASCII characters only.
+Use `Unicode module&lt;unicode.html&gt;`_ for UTF-8 support.
+
+See also:
+* `toUpperAscii func&lt;#toUpperAscii,char&gt;`_</p>
+      </div><div class="docs-entry" id="s-38e342369c91">
+        <div><a href="#s-38e342369c91">toLowerAscii</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L205">Source ↗</a></div>
+        <pre><code>func toLowerAscii(c: char): char {.rtl, extern: &quot;nsuToLowerAsciiChar&quot;.}</code></pre>
+        <p class="docs-description">Returns the lower case version of character `c`.
+
+This works only for the letters `A-Z`. See `unicode.toLower
+&lt;unicode.html#toLower,Rune&gt;`_ for a version that works for any Unicode
+character.
+
+See also:
+* `isLowerAscii func&lt;#isLowerAscii,char&gt;`_
+* `toLowerAscii func&lt;#toLowerAscii,string&gt;`_ for converting a string</p>
+      </div><div class="docs-entry" id="s-31c81d952620">
+        <div><a href="#s-31c81d952620">toLowerAscii</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L228">Source ↗</a></div>
+        <pre><code>func toLowerAscii(s: string): string {.rtl, extern: &quot;nsuToLowerAsciiStr&quot;.}</code></pre>
+        <p class="docs-description">Converts string `s` into lower case.
+
+This works only for the letters `A-Z`. See `unicode.toLower
+&lt;unicode.html#toLower,string&gt;`_ for a version that works for any Unicode
+character.
+
+See also:
+* `normalize func&lt;#normalize,string&gt;`_</p>
+      </div><div class="docs-entry" id="s-c2e6454fe0a1">
+        <div><a href="#s-c2e6454fe0a1">toUpperAscii</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L241">Source ↗</a></div>
+        <pre><code>func toUpperAscii(c: char): char {.rtl, extern: &quot;nsuToUpperAsciiChar&quot;.}</code></pre>
+        <p class="docs-description">Converts character `c` into upper case.
+
+This works only for the letters `A-Z`.  See `unicode.toUpper
+&lt;unicode.html#toUpper,Rune&gt;`_ for a version that works for any Unicode
+character.
+
+See also:
+* `isUpperAscii func&lt;#isUpperAscii,char&gt;`_
+* `toUpperAscii func&lt;#toUpperAscii,string&gt;`_ for converting a string
+* `capitalizeAscii func&lt;#capitalizeAscii,string&gt;`_</p>
+      </div><div class="docs-entry" id="s-38c6d9d9c748">
+        <div><a href="#s-38c6d9d9c748">toUpperAscii</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L260">Source ↗</a></div>
+        <pre><code>func toUpperAscii(s: string): string {.rtl, extern: &quot;nsuToUpperAsciiStr&quot;.}</code></pre>
+        <p class="docs-description">Converts string `s` into upper case.
+
+This works only for the letters `A-Z`.  See `unicode.toUpper
+&lt;unicode.html#toUpper,string&gt;`_ for a version that works for any Unicode
+character.
+
+See also:
+* `capitalizeAscii func&lt;#capitalizeAscii,string&gt;`_</p>
+      </div><div class="docs-entry" id="s-a00dff8baf44">
+        <div><a href="#s-a00dff8baf44">capitalizeAscii</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L273">Source ↗</a></div>
+        <pre><code>func capitalizeAscii(s: string): string {.rtl, extern: &quot;nsuCapitalizeAscii&quot;.}</code></pre>
+        <p class="docs-description">Converts the first character of string `s` into upper case.
+
+This works only for the letters `A-Z`.
+Use `Unicode module&lt;unicode.html&gt;`_ for UTF-8 support.
+
+See also:
+* `toUpperAscii func&lt;#toUpperAscii,char&gt;`_</p>
+      </div><div class="docs-entry" id="s-76b397df342f">
+        <div><a href="#s-76b397df342f">nimIdentNormalize</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L287">Source ↗</a></div>
+        <pre><code>func nimIdentNormalize(s: string): string</code></pre>
+        <p class="docs-description">Normalizes the string `s` as a Nim identifier.
+
+That means to convert to lower case and remove any &#39;_&#39; on all characters
+except first one.
+
+.. Warning:: Backticks (`) are not handled: they remain *as is* and
+spaces are preserved. See `nimIdentBackticksNormalize
+&lt;dochelpers.html#nimIdentBackticksNormalize,string&gt;`_ for
+an alternative approach.</p>
+      </div><div class="docs-entry" id="s-de8eeb9307c4">
+        <div><a href="#s-de8eeb9307c4">normalize</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L313">Source ↗</a></div>
+        <pre><code>func normalize(s: string): string {.rtl, extern: &quot;nsuNormalize&quot;.}</code></pre>
+        <p class="docs-description">Normalizes the string `s`.
+
+That means to convert it to lower case and remove any &#39;_&#39;. This
+should NOT be used to normalize Nim identifier names.
+
+See also:
+* `toLowerAscii func&lt;#toLowerAscii,string&gt;`_</p>
+      </div><div class="docs-entry" id="s-21f5479e4cc9">
+        <div><a href="#s-21f5479e4cc9">cmpIgnoreCase</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L335">Source ↗</a></div>
+        <pre><code>func cmpIgnoreCase(a, b: string): int {.rtl, extern: &quot;nsuCmpIgnoreCase&quot;.}</code></pre>
+        <p class="docs-description">Compares two strings in a case insensitive manner. Returns:
+
+| `0` if a == b
+| `&lt; 0` if a &lt; b
+| `&gt; 0` if a &gt; b</p>
+      </div><div class="docs-entry" id="s-33cb027a4cfa">
+        <div><a href="#s-33cb027a4cfa">cmpIgnoreStyle</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L350">Source ↗</a></div>
+        <pre><code>func cmpIgnoreStyle(a, b: string): int {.rtl, extern: &quot;nsuCmpIgnoreStyle&quot;.}</code></pre>
+        <p class="docs-description">Semantically the same as `cmp(normalize(a), normalize(b))`. It
+is just optimized to not allocate temporary strings. This should
+NOT be used to compare Nim identifier names.
+Use `macros.eqIdent&lt;macros.html#eqIdent,string,string&gt;`_ for that.
+
+Returns:
+
+| `0` if a == b
+| `&lt; 0` if a &lt; b
+| `&gt; 0` if a &gt; b</p>
+      </div><div class="docs-entry" id="s-e40fa85ab743">
+        <div><a href="#s-e40fa85ab743">split</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L750">Source ↗</a></div>
+        <pre><code>func split(s: string, sep: char, maxsplit: int = -1): seq[string] {.rtl, extern: &quot;nsuSplitChar&quot;.}</code></pre>
+        <p class="docs-description">The same as the `split iterator &lt;#split.i,string,char,int&gt;`_ (see its
+documentation), but is a func that returns a sequence of substrings.
+
+See also:
+* `split iterator &lt;#split.i,string,char,int&gt;`_
+* `rsplit func&lt;#rsplit,string,char,int&gt;`_
+* `splitLines func&lt;#splitLines,string&gt;`_
+* `splitWhitespace func&lt;#splitWhitespace,string,int&gt;`_</p>
+      </div><div class="docs-entry" id="s-e5904b010b6a">
+        <div><a href="#s-e5904b010b6a">split</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L765">Source ↗</a></div>
+        <pre><code>func split(s: string, seps: set[char] = Whitespace, maxsplit: int = -1): seq[</code></pre>
+        
+      </div><div class="docs-entry" id="s-6efc0e44c482">
+        <div><a href="#s-6efc0e44c482">split</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L784">Source ↗</a></div>
+        <pre><code>func split(s: string, sep: string, maxsplit: int = -1): seq[string] {.rtl, extern: &quot;nsuSplitString&quot;.}</code></pre>
+        <p class="docs-description">Splits the string `s` into substrings using a string separator.
+
+Substrings are separated by the string `sep`. This is a wrapper around the
+`split iterator &lt;#split.i,string,string,int&gt;`_.
+
+.. note:: Empty separator string results in returning an original string,
+following the interpretation &quot;split by no element&quot;.
+
+See also:
+* `split iterator &lt;#split.i,string,string,int&gt;`_
+* `rsplit func&lt;#rsplit,string,string,int&gt;`_
+* `splitLines func&lt;#splitLines,string&gt;`_
+* `splitWhitespace func&lt;#splitWhitespace,string,int&gt;`_</p>
+      </div><div class="docs-entry" id="s-a50e86d07489">
+        <div><a href="#s-a50e86d07489">rsplit</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L809">Source ↗</a></div>
+        <pre><code>func rsplit(s: string, sep: char, maxsplit: int = -1): seq[string] {.rtl, extern: &quot;nsuRSplitChar&quot;.}</code></pre>
+        <p class="docs-description">The same as the `rsplit iterator &lt;#rsplit.i,string,char,int&gt;`_, but is a func
+that returns a sequence of substrings in original order.
+
+A possible common use case for `rsplit` is path manipulation,
+particularly on systems that don&#39;t use a common delimiter.
+
+For example, if a system had `#` as a delimiter, you could
+do the following to get the tail of the path:
+
+```nim
+var tailSplit = rsplit(&quot;Root#Object#Method#Index&quot;, &#39;#&#39;, maxsplit=1)
+```
+
+Results in `tailSplit` containing:
+
+```nim
+@[&quot;Root#Object#Method&quot;, &quot;Index&quot;]
+```
+
+See also:
+* `rsplit iterator &lt;#rsplit.i,string,char,int&gt;`_
+* `split func&lt;#split,string,char,int&gt;`_
+* `splitLines func&lt;#splitLines,string&gt;`_
+* `splitWhitespace func&lt;#splitWhitespace,string,int&gt;`_</p>
+      </div><div class="docs-entry" id="s-f24da3312ee8">
+        <div><a href="#s-f24da3312ee8">rsplit</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L838">Source ↗</a></div>
+        <pre><code>func rsplit(s: string, seps: set[char] = Whitespace, maxsplit: int = -1): seq[string]</code></pre>
+        
+      </div><div class="docs-entry" id="s-b3c8a3ca2147">
+        <div><a href="#s-b3c8a3ca2147">rsplit</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L871">Source ↗</a></div>
+        <pre><code>func rsplit(s: string, sep: string, maxsplit: int = -1): seq[string] {.rtl, extern: &quot;nsuRSplitString&quot;.}</code></pre>
+        <p class="docs-description">The same as the `rsplit iterator &lt;#rsplit.i,string,string,int,bool&gt;`_, but is a func
+that returns a sequence of substrings in original order.
+
+A possible common use case for `rsplit` is path manipulation,
+particularly on systems that don&#39;t use a common delimiter.
+
+For example, if a system had `#` as a delimiter, you could
+do the following to get the tail of the path:
+
+```nim
+var tailSplit = rsplit(&quot;Root#Object#Method#Index&quot;, &quot;#&quot;, maxsplit=1)
+```
+
+Results in `tailSplit` containing:
+
+```nim
+@[&quot;Root#Object#Method&quot;, &quot;Index&quot;]
+```
+
+.. note:: Empty separator string results in returning an original string,
+following the interpretation &quot;split by no element&quot;.
+
+See also:
+* `rsplit iterator &lt;#rsplit.i,string,string,int,bool&gt;`_
+* `split func&lt;#split,string,string,int&gt;`_
+* `splitLines func&lt;#splitLines,string&gt;`_
+* `splitWhitespace func&lt;#splitWhitespace,string,int&gt;`_</p>
+      </div><div class="docs-entry" id="s-4c31c99e7855">
+        <div><a href="#s-4c31c99e7855">splitLines</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L913">Source ↗</a></div>
+        <pre><code>func splitLines(s: string, keepEol = false): seq[string] {.rtl, extern: &quot;nsuSplitLines&quot;.}</code></pre>
+        <p class="docs-description">The same as the `splitLines iterator&lt;#splitLines.i,string&gt;`_ (see its
+documentation), but is a func that returns a sequence of substrings.
+
+See also:
+* `splitLines iterator&lt;#splitLines.i,string&gt;`_
+* `splitWhitespace func&lt;#splitWhitespace,string,int&gt;`_
+* `countLines func&lt;#countLines,string&gt;`_</p>
+      </div><div class="docs-entry" id="s-f370d9782ba3">
+        <div><a href="#s-f370d9782ba3">splitWhitespace</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L924">Source ↗</a></div>
+        <pre><code>func splitWhitespace(s: string, maxsplit: int = -1): seq[string] {.rtl, extern: &quot;nsuSplitWhitespace&quot;.}</code></pre>
+        <p class="docs-description">The same as the `splitWhitespace iterator &lt;#splitWhitespace.i,string,int&gt;`_
+(see its documentation), but is a func that returns a sequence of substrings.
+
+See also:
+* `splitWhitespace iterator &lt;#splitWhitespace.i,string,int&gt;`_
+* `splitLines func&lt;#splitLines,string&gt;`_</p>
+      </div><div class="docs-entry" id="s-9927653bbe2d">
+        <div><a href="#s-9927653bbe2d">toBin</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L934">Source ↗</a></div>
+        <pre><code>func toBin(x: BiggestInt, len: Positive): string {.rtl, extern: &quot;nsuToBin&quot;.}</code></pre>
+        <p class="docs-description">Converts `x` into its binary representation.
+
+The resulting string is always `len` characters long. No leading `0b`
+prefix is generated.</p>
+      </div><div class="docs-entry" id="s-0fb61915c759">
+        <div><a href="#s-0fb61915c759">toOct</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L956">Source ↗</a></div>
+        <pre><code>func toOct(x: BiggestInt, len: Positive): string {.rtl, extern: &quot;nsuToOct&quot;.}</code></pre>
+        <p class="docs-description">Converts `x` into its octal representation.
+
+The resulting string is always `len` characters long. No leading `0o`
+prefix is generated.
+
+Do not confuse it with `toOctal func&lt;#toOctal,char&gt;`_.</p>
+      </div><div class="docs-entry" id="s-ecaf3f4efda7">
+        <div><a href="#s-ecaf3f4efda7">toHex</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L991">Source ↗</a></div>
+        <pre><code>func toHex[T: SomeInteger](x: T, len: Positive): string</code></pre>
+        <p class="docs-description">Converts `x` to its hexadecimal representation.
+
+The resulting string will be exactly `len` characters long. No prefix like
+`0x` is generated. `x` is treated as an unsigned value.</p>
+      </div><div class="docs-entry" id="s-b670d1ac2962">
+        <div><a href="#s-b670d1ac2962">toHex</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1013">Source ↗</a></div>
+        <pre><code>func toHex[T: SomeInteger](x: T): string</code></pre>
+        <p class="docs-description">Shortcut for `toHex(x, T.sizeof * 2)`</p>
+      </div><div class="docs-entry" id="s-6f5f8548c007">
+        <div><a href="#s-6f5f8548c007">toHex</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1026">Source ↗</a></div>
+        <pre><code>func toHex(s: string): string {.rtl.}</code></pre>
+        <p class="docs-description">Converts a bytes string to its hexadecimal representation.
+
+The output is twice the input long. No prefix like
+`0x` is generated.
+
+See also:
+* `parseHexStr func&lt;#parseHexStr,string&gt;`_ for the reverse operation</p>
+      </div><div class="docs-entry" id="s-3e0fd6e3cca2">
+        <div><a href="#s-3e0fd6e3cca2">toOctal</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1051">Source ↗</a></div>
+        <pre><code>func toOctal(c: char): string {.rtl, extern: &quot;nsuToOctal&quot;.}</code></pre>
+        <p class="docs-description">Converts a character `c` to its octal representation.
+
+The resulting string may not have a leading zero. Its length is always
+exactly 3.
+
+Do not confuse it with `toOct func&lt;#toOct,BiggestInt,Positive&gt;`_.</p>
+      </div><div class="docs-entry" id="s-4c3bb0cc9de1">
+        <div><a href="#s-4c3bb0cc9de1">fromBin</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1070">Source ↗</a></div>
+        <pre><code>func fromBin[T: SomeInteger](s: string): T</code></pre>
+        <p class="docs-description">Parses a binary integer value from a string `s`.
+
+If `s` is not a valid binary integer, `ValueError` is raised. `s` can have
+one of the following optional prefixes: `0b`, `0B`. Underscores within
+`s` are ignored.
+
+Does not check for overflow. If the value represented by `s`
+is too big to fit into a return type, only the value of the rightmost
+binary digits of `s` is returned without producing an error.</p>
+      </div><div class="docs-entry" id="s-105d9d631160">
+        <div><a href="#s-105d9d631160">fromOct</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1093">Source ↗</a></div>
+        <pre><code>func fromOct[T: SomeInteger](s: string): T</code></pre>
+        <p class="docs-description">Parses an octal integer value from a string `s`.
+
+If `s` is not a valid octal integer, `ValueError` is raised. `s` can have
+one of the following optional prefixes: `0o`, `0O`. Underscores within
+`s` are ignored.
+
+Does not check for overflow. If the value represented by `s`
+is too big to fit into a return type, only the value of the rightmost
+octal digits of `s` is returned without producing an error.</p>
+      </div><div class="docs-entry" id="s-321fabc9214f">
+        <div><a href="#s-321fabc9214f">fromHex</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1116">Source ↗</a></div>
+        <pre><code>func fromHex[T: SomeInteger](s: string): T</code></pre>
+        <p class="docs-description">Parses a hex integer value from a string `s`.
+
+If `s` is not a valid hex integer, `ValueError` is raised. `s` can have
+one of the following optional prefixes: `0x`, `0X`, `#`. Underscores within
+`s` are ignored.
+
+Does not check for overflow. If the value represented by `s`
+is too big to fit into a return type, only the value of the rightmost
+hex digits of `s` is returned without producing an error.</p>
+      </div><div class="docs-entry" id="s-550a1ce8f665">
+        <div><a href="#s-550a1ce8f665">intToStr</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1139">Source ↗</a></div>
+        <pre><code>func intToStr(x: int, minchars: Positive = 1): string {.rtl, extern: &quot;nsuIntToStr&quot;.}</code></pre>
+        <p class="docs-description">Converts `x` to its decimal representation.
+
+The resulting string will be minimally `minchars` characters long. This is
+achieved by adding leading zeros.</p>
+      </div><div class="docs-entry" id="s-485ecc425a8e">
+        <div><a href="#s-485ecc425a8e">parseInt</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1154">Source ↗</a></div>
+        <pre><code>func parseInt(s: string): int {.rtl, extern: &quot;nsuParseInt&quot;.}</code></pre>
+        <p class="docs-description">Parses a decimal integer value contained in `s`.
+
+If `s` is not a valid integer, `ValueError` is raised.</p>
+      </div><div class="docs-entry" id="s-dc2f46f03af8">
+        <div><a href="#s-dc2f46f03af8">parseBiggestInt</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1165">Source ↗</a></div>
+        <pre><code>func parseBiggestInt(s: string): BiggestInt {.rtl, extern: &quot;nsuParseBiggestInt&quot;.}</code></pre>
+        <p class="docs-description">Parses a decimal integer value contained in `s`.
+
+If `s` is not a valid integer, `ValueError` is raised.</p>
+      </div><div class="docs-entry" id="s-d1f7645238ed">
+        <div><a href="#s-d1f7645238ed">parseUInt</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1175">Source ↗</a></div>
+        <pre><code>func parseUInt(s: string): uint {.rtl, extern: &quot;nsuParseUInt&quot;.}</code></pre>
+        <p class="docs-description">Parses a decimal unsigned integer value contained in `s`.
+
+If `s` is not a valid integer, `ValueError` is raised.</p>
+      </div><div class="docs-entry" id="s-ec0f2e209a76">
+        <div><a href="#s-ec0f2e209a76">parseBiggestUInt</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1184">Source ↗</a></div>
+        <pre><code>func parseBiggestUInt(s: string): BiggestUInt {.rtl, extern: &quot;nsuParseBiggestUInt&quot;.}</code></pre>
+        <p class="docs-description">Parses a decimal unsigned integer value contained in `s`.
+
+If `s` is not a valid integer, `ValueError` is raised.</p>
+      </div><div class="docs-entry" id="s-1647f7fc1437">
+        <div><a href="#s-1647f7fc1437">parseFloat</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1194">Source ↗</a></div>
+        <pre><code>func parseFloat(s: string): float {.rtl, extern: &quot;nsuParseFloat&quot;.}</code></pre>
+        <p class="docs-description">Parses a decimal floating point value contained in `s`.
+
+If `s` is not a valid floating point number, `ValueError` is raised.
+`NAN`, `INF`, `-INF` are also supported (case insensitive comparison).</p>
+      </div><div class="docs-entry" id="s-da57d575d7eb">
+        <div><a href="#s-da57d575d7eb">parseBinInt</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1207">Source ↗</a></div>
+        <pre><code>func parseBinInt(s: string): int {.rtl, extern: &quot;nsuParseBinInt&quot;.}</code></pre>
+        <p class="docs-description">Parses a binary integer value contained in `s`.
+
+If `s` is not a valid binary integer, `ValueError` is raised. `s` can have
+one of the following optional prefixes: `0b`, `0B`. Underscores within
+`s` are ignored.</p>
+      </div><div class="docs-entry" id="s-e4dd7d046869">
+        <div><a href="#s-e4dd7d046869">parseOctInt</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1225">Source ↗</a></div>
+        <pre><code>func parseOctInt(s: string): int {.rtl, extern: &quot;nsuParseOctInt&quot;.}</code></pre>
+        <p class="docs-description">Parses an octal integer value contained in `s`.
+
+If `s` is not a valid oct integer, `ValueError` is raised. `s` can have one
+of the following optional prefixes: `0o`, `0O`.  Underscores within
+`s` are ignored.</p>
+      </div><div class="docs-entry" id="s-b45971e3de0e">
+        <div><a href="#s-b45971e3de0e">parseHexInt</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1236">Source ↗</a></div>
+        <pre><code>func parseHexInt(s: string): int {.rtl, extern: &quot;nsuParseHexInt&quot;.}</code></pre>
+        <p class="docs-description">Parses a hexadecimal integer value contained in `s`.
+
+If `s` is not a valid hex integer, `ValueError` is raised. `s` can have one
+of the following optional prefixes: `0x`, `0X`, `#`.  Underscores
+within `s` are ignored.</p>
+      </div><div class="docs-entry" id="s-856e06835618">
+        <div><a href="#s-856e06835618">parseHexStr</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1262">Source ↗</a></div>
+        <pre><code>func parseHexStr(s: string): string {.rtl, extern: &quot;nsuParseHexStr&quot;.}</code></pre>
+        <p class="docs-description">Converts hex-encoded string to byte string, e.g.:
+
+Raises `ValueError` for an invalid hex values. The comparison is
+case-insensitive.
+
+See also:
+* `toHex func&lt;#toHex,string&gt;`_ for the reverse operation</p>
+      </div><div class="docs-entry" id="s-494d0cec0723">
+        <div><a href="#s-494d0cec0723">parseBool</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1293">Source ↗</a></div>
+        <pre><code>func parseBool(s: string): bool</code></pre>
+        <p class="docs-description">Parses a value into a `bool`.
+
+If `s` is one of the following values: `y, yes, true, 1, on`, then
+returns `true`. If `s` is one of the following values: `n, no, false,
+0, off`, then returns `false`.  If `s` is something else a
+`ValueError` exception is raised.</p>
+      </div><div class="docs-entry" id="s-b3a01fe6b3e2">
+        <div><a href="#s-b3a01fe6b3e2">parseEnum</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1309">Source ↗</a></div>
+        <pre><code>func parseEnum[T: enum](s: string): T</code></pre>
+        <p class="docs-description">Parses an enum `T`. This errors at compile time, if the given enum
+type contains multiple fields with the same string value.
+
+Raises `ValueError` for an invalid value in `s`. The comparison is
+done in a style insensitive way (first letter is still case-sensitive).</p>
+      </div><div class="docs-entry" id="s-3df68f3a6c4f">
+        <div><a href="#s-3df68f3a6c4f">parseEnum</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1329">Source ↗</a></div>
+        <pre><code>func parseEnum[T: enum](s: string, default: T): T</code></pre>
+        <p class="docs-description">Parses an enum `T`. This errors at compile time, if the given enum
+type contains multiple fields with the same string value.
+
+Uses `default` for an invalid value in `s`. The comparison is done in a
+style insensitive way (first letter is still case-sensitive).</p>
+      </div><div class="docs-entry" id="s-841f87db0971">
+        <div><a href="#s-841f87db0971">repeat</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1348">Source ↗</a></div>
+        <pre><code>func repeat(c: char, count: Natural): string {.rtl, extern: &quot;nsuRepeatChar&quot;.}</code></pre>
+        <p class="docs-description">Returns a string of length `count` consisting only of
+the character `c`.</p>
+      </div><div class="docs-entry" id="s-c757ad034ff6">
+        <div><a href="#s-c757ad034ff6">repeat</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1357">Source ↗</a></div>
+        <pre><code>func repeat(s: string, n: Natural): string {.rtl, extern: &quot;nsuRepeatStr&quot;.}</code></pre>
+        <p class="docs-description">Returns string `s` concatenated `n` times.</p>
+      </div><div class="docs-entry" id="s-95863af1dfe2">
+        <div><a href="#s-95863af1dfe2">spaces</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1365">Source ↗</a></div>
+        <pre><code>func spaces(n: Natural): string {.inline.}</code></pre>
+        <p class="docs-description">Returns a string with `n` space characters. You can use this func
+to left align strings.
+
+See also:
+* `align func&lt;#align,string,Natural,char&gt;`_
+* `alignLeft func&lt;#alignLeft,string,Natural,char&gt;`_
+* `indent func&lt;#indent,string,Natural,string&gt;`_
+* `center func&lt;#center,string,int,char&gt;`_</p>
+      </div><div class="docs-entry" id="s-8f14e4397396">
+        <div><a href="#s-8f14e4397396">align</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1385">Source ↗</a></div>
+        <pre><code>func align(s: string, count: Natural, padding = &#39; &#39;): string {.rtl, extern: &quot;nsuAlignString&quot;.}</code></pre>
+        <p class="docs-description">Aligns a string `s` with `padding`, so that it is of length `count`.
+
+`padding` characters (by default spaces) are added before `s` resulting in
+right alignment. If `s.len &gt;= count`, no spaces are added and `s` is
+returned unchanged. If you need to left align a string use the `alignLeft
+func&lt;#alignLeft,string,Natural,char&gt;`_.
+
+See also:
+* `alignLeft func&lt;#alignLeft,string,Natural,char&gt;`_
+* `spaces func&lt;#spaces,Natural&gt;`_
+* `indent func&lt;#indent,string,Natural,string&gt;`_
+* `center func&lt;#center,string,int,char&gt;`_</p>
+      </div><div class="docs-entry" id="s-7e77a6c57f60">
+        <div><a href="#s-7e77a6c57f60">alignLeft</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1412">Source ↗</a></div>
+        <pre><code>func alignLeft(s: string, count: Natural, padding = &#39; &#39;): string</code></pre>
+        <p class="docs-description">Left-Aligns a string `s` with `padding`, so that it is of length `count`.
+
+`padding` characters (by default spaces) are added after `s` resulting in
+left alignment. If `s.len &gt;= count`, no spaces are added and `s` is
+returned unchanged. If you need to right align a string use the `align
+func&lt;#align,string,Natural,char&gt;`_.
+
+See also:
+* `align func&lt;#align,string,Natural,char&gt;`_
+* `spaces func&lt;#spaces,Natural&gt;`_
+* `indent func&lt;#indent,string,Natural,string&gt;`_
+* `center func&lt;#center,string,int,char&gt;`_</p>
+      </div><div class="docs-entry" id="s-0b7bbf2c1118">
+        <div><a href="#s-0b7bbf2c1118">center</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1439">Source ↗</a></div>
+        <pre><code>func center(s: string, width: int, fillChar: char = &#39; &#39;): string {.rtl, extern: &quot;nsuCenterString&quot;.}</code></pre>
+        <p class="docs-description">Return the contents of `s` centered in a string `width` long using
+`fillChar` (default: space) as padding.
+
+The original string is returned if `width` is less than or equal
+to `s.len`.
+
+See also:
+* `align func&lt;#align,string,Natural,char&gt;`_
+* `alignLeft func&lt;#alignLeft,string,Natural,char&gt;`_
+* `spaces func&lt;#spaces,Natural&gt;`_
+* `indent func&lt;#indent,string,Natural,string&gt;`_</p>
+      </div><div class="docs-entry" id="s-e34b21ef67db">
+        <div><a href="#s-e34b21ef67db">indent</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1474">Source ↗</a></div>
+        <pre><code>func indent(s: string, count: Natural, padding: string = &quot; &quot;): string {.rtl, extern: &quot;nsuIndent&quot;.}</code></pre>
+        <p class="docs-description">Indents each line in `s` by `count` amount of `padding`.
+
+**Note:** This does not preserve the new line characters used in `s`.
+
+See also:
+* `align func&lt;#align,string,Natural,char&gt;`_
+* `alignLeft func&lt;#alignLeft,string,Natural,char&gt;`_
+* `spaces func&lt;#spaces,Natural&gt;`_
+* `unindent func&lt;#unindent,string,Natural,string&gt;`_
+* `dedent func&lt;#dedent,string,Natural&gt;`_</p>
+      </div><div class="docs-entry" id="s-109734002e67">
+        <div><a href="#s-109734002e67">unindent</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1499">Source ↗</a></div>
+        <pre><code>func unindent(s: string, count: Natural = int.high, padding: string = &quot; &quot;): string {.rtl, extern: &quot;nsuUnindent&quot;.}</code></pre>
+        <p class="docs-description">Unindents each line in `s` by `count` amount of `padding`.
+
+**Note:** This does not preserve the new line characters used in `s`.
+
+See also:
+* `dedent func&lt;#dedent,string,Natural&gt;`_
+* `align func&lt;#align,string,Natural,char&gt;`_
+* `alignLeft func&lt;#alignLeft,string,Natural,char&gt;`_
+* `spaces func&lt;#spaces,Natural&gt;`_
+* `indent func&lt;#indent,string,Natural,string&gt;`_</p>
+      </div><div class="docs-entry" id="s-de55172976b8">
+        <div><a href="#s-de55172976b8">indentation</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1532">Source ↗</a></div>
+        <pre><code>func indentation(s: string): Natural {.since: (1, 3).}</code></pre>
+        <p class="docs-description">Returns the amount of indentation all lines of `s` have in common,
+ignoring lines that consist only of whitespace.</p>
+      </div><div class="docs-entry" id="s-270622095287">
+        <div><a href="#s-270622095287">dedent</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1545">Source ↗</a></div>
+        <pre><code>func dedent(s: string, count: Natural = indentation(s)): string {.rtl, extern: &quot;nsuDedent&quot;, since: (1, 3).}</code></pre>
+        <p class="docs-description">Unindents each line in `s` by `count` amount of `padding`.
+The only difference between this and the
+`unindent func&lt;#unindent,string,Natural,string&gt;`_ is that this by default
+only cuts off the amount of indentation that all lines of `s` share as
+opposed to all indentation. It only supports spaces as padding.
+
+**Note:** This does not preserve the new line characters used in `s`.
+
+See also:
+* `unindent func&lt;#unindent,string,Natural,string&gt;`_
+* `align func&lt;#align,string,Natural,char&gt;`_
+* `alignLeft func&lt;#alignLeft,string,Natural,char&gt;`_
+* `spaces func&lt;#spaces,Natural&gt;`_
+* `indent func&lt;#indent,string,Natural,string&gt;`_</p>
+      </div><div class="docs-entry" id="s-804afb2d5963">
+        <div><a href="#s-804afb2d5963">delete</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1570">Source ↗</a></div>
+        <pre><code>func delete(s: var string, slice: Slice[int])</code></pre>
+        <p class="docs-description">Deletes the items `s[slice]`, raising `IndexDefect` if the slice contains
+elements out of range.
+
+This operation moves all elements after `s[slice]` in linear time, and
+is the string analog to `sequtils.delete`.</p>
+      </div><div class="docs-entry" id="s-66ebe6690e0d">
+        <div><a href="#s-66ebe6690e0d">delete</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1600">Source ↗</a></div>
+        <pre><code>func delete(s: var string, first, last: int) {.rtl, extern: &quot;nsuDelete&quot;, deprecated: &quot;use `delete(s, first..last)`&quot;.}</code></pre>
+        <p class="docs-description">Deletes in `s` the characters at positions `first .. last` (both ends included).</p>
+      </div><div class="docs-entry" id="s-0f111e9404c2">
+        <div><a href="#s-0f111e9404c2">startsWith</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1624">Source ↗</a></div>
+        <pre><code>func startsWith(s: string, prefix: char): bool {.inline.}</code></pre>
+        <p class="docs-description">Returns true if `s` starts with character `prefix`.
+
+See also:
+* `endsWith func&lt;#endsWith,string,char&gt;`_
+* `continuesWith func&lt;#continuesWith,string,string,Natural&gt;`_
+* `removePrefix func&lt;#removePrefix,string,char&gt;`_</p>
+      </div><div class="docs-entry" id="s-1dfbca794bc5">
+        <div><a href="#s-1dfbca794bc5">startsWith</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1637">Source ↗</a></div>
+        <pre><code>func startsWith(s, prefix: string): bool {.rtl, extern: &quot;nsuStartsWith&quot;.}</code></pre>
+        <p class="docs-description">Returns true if `s` starts with string `prefix`.
+
+If `prefix == &quot;&quot;` true is returned.
+
+See also:
+* `endsWith func&lt;#endsWith,string,string&gt;`_
+* `continuesWith func&lt;#continuesWith,string,string,Natural&gt;`_
+* `removePrefix func&lt;#removePrefix,string,string&gt;`_</p>
+      </div><div class="docs-entry" id="s-ad6d841f14a0">
+        <div><a href="#s-ad6d841f14a0">endsWith</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1653">Source ↗</a></div>
+        <pre><code>func endsWith(s: string, suffix: char): bool {.inline.}</code></pre>
+        <p class="docs-description">Returns true if `s` ends with `suffix`.
+
+See also:
+* `startsWith func&lt;#startsWith,string,char&gt;`_
+* `continuesWith func&lt;#continuesWith,string,string,Natural&gt;`_
+* `removeSuffix func&lt;#removeSuffix,string,char&gt;`_</p>
+      </div><div class="docs-entry" id="s-117abe4ffc6d">
+        <div><a href="#s-117abe4ffc6d">endsWith</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1666">Source ↗</a></div>
+        <pre><code>func endsWith(s, suffix: string): bool {.rtl, extern: &quot;nsuEndsWith&quot;.}</code></pre>
+        <p class="docs-description">Returns true if `s` ends with `suffix`.
+
+If `suffix == &quot;&quot;` true is returned.
+
+See also:
+* `startsWith func&lt;#startsWith,string,string&gt;`_
+* `continuesWith func&lt;#continuesWith,string,string,Natural&gt;`_
+* `removeSuffix func&lt;#removeSuffix,string,string&gt;`_</p>
+      </div><div class="docs-entry" id="s-818660315182">
+        <div><a href="#s-818660315182">continuesWith</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1682">Source ↗</a></div>
+        <pre><code>func continuesWith(s, substr: string, start: Natural): bool {.rtl, extern: &quot;nsuContinuesWith&quot;.}</code></pre>
+        <p class="docs-description">Returns true if `s` continues with `substr` at position `start`.
+
+If `substr == &quot;&quot;` true is returned.
+
+See also:
+* `startsWith func&lt;#startsWith,string,string&gt;`_
+* `endsWith func&lt;#endsWith,string,string&gt;`_</p>
+      </div><div class="docs-entry" id="s-ba42500e4953">
+        <div><a href="#s-ba42500e4953">removePrefix</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1704">Source ↗</a></div>
+        <pre><code>func removePrefix(s: var string, chars: set[char] = Newlines) {.rtl, extern: &quot;nsuRemovePrefixCharSet&quot;.}</code></pre>
+        <p class="docs-description">Removes all characters from `chars` from the start of the string `s`
+(in-place).
+
+See also:
+* `removeSuffix func&lt;#removeSuffix,string,set[char]&gt;`_</p>
+      </div><div class="docs-entry" id="s-cd9ebe876827">
+        <div><a href="#s-cd9ebe876827">removePrefix</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1726">Source ↗</a></div>
+        <pre><code>func removePrefix(s: var string, c: char) {.rtl, extern: &quot;nsuRemovePrefixChar&quot;.}</code></pre>
+        <p class="docs-description">Removes all occurrences of a single character (in-place) from the start
+of a string.
+
+See also:
+* `removeSuffix func&lt;#removeSuffix,string,char&gt;`_
+* `startsWith func&lt;#startsWith,string,char&gt;`_</p>
+      </div><div class="docs-entry" id="s-c206c4ba0fee">
+        <div><a href="#s-c206c4ba0fee">removePrefix</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1740">Source ↗</a></div>
+        <pre><code>func removePrefix(s: var string, prefix: string) {.rtl, extern: &quot;nsuRemovePrefixString&quot;.}</code></pre>
+        <p class="docs-description">Remove the first matching prefix (in-place) from a string.
+
+See also:
+* `removeSuffix func&lt;#removeSuffix,string,string&gt;`_
+* `startsWith func&lt;#startsWith,string,string&gt;`_</p>
+      </div><div class="docs-entry" id="s-d3e27d92924c">
+        <div><a href="#s-d3e27d92924c">removeSuffix</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1754">Source ↗</a></div>
+        <pre><code>func removeSuffix(s: var string, chars: set[char] = Newlines) {.rtl, extern: &quot;nsuRemoveSuffixCharSet&quot;.}</code></pre>
+        <p class="docs-description">Removes all characters from `chars` from the end of the string `s`
+(in-place).
+
+See also:
+* `removePrefix func&lt;#removePrefix,string,set[char]&gt;`_</p>
+      </div><div class="docs-entry" id="s-853865281645">
+        <div><a href="#s-853865281645">removeSuffix</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1777">Source ↗</a></div>
+        <pre><code>func removeSuffix(s: var string, c: char) {.rtl, extern: &quot;nsuRemoveSuffixChar&quot;.}</code></pre>
+        <p class="docs-description">Removes all occurrences of a single character (in-place) from the end
+of a string.
+
+See also:
+* `removePrefix func&lt;#removePrefix,string,char&gt;`_
+* `endsWith func&lt;#endsWith,string,char&gt;`_</p>
+      </div><div class="docs-entry" id="s-78301fe3c510">
+        <div><a href="#s-78301fe3c510">removeSuffix</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1796">Source ↗</a></div>
+        <pre><code>func removeSuffix(s: var string, suffix: string) {.rtl, extern: &quot;nsuRemoveSuffixString&quot;.}</code></pre>
+        <p class="docs-description">Remove the first matching suffix (in-place) from a string.
+
+See also:
+* `removePrefix func&lt;#removePrefix,string,string&gt;`_
+* `endsWith func&lt;#endsWith,string,string&gt;`_</p>
+      </div><div class="docs-entry" id="s-49063d17c369">
+        <div><a href="#s-49063d17c369">addSep</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1813">Source ↗</a></div>
+        <pre><code>func addSep(dest: var string, sep = &quot;, &quot;, startLen: Natural = 0) {.inline.}</code></pre>
+        <p class="docs-description">Adds a separator to `dest` only if its length is bigger than `startLen`.
+
+A shorthand for:
+
+```nim
+if dest.len &gt; startLen: add(dest, sep)
+```
+
+This is often useful for generating some code where the items need to
+be *separated* by `sep`. `sep` is only added if `dest` is longer than
+`startLen`. The following example creates a string describing
+an array of integers.</p>
+      </div><div class="docs-entry" id="s-dd0969da9dd7">
+        <div><a href="#s-dd0969da9dd7">allCharsInSet</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1836">Source ↗</a></div>
+        <pre><code>func allCharsInSet(s: string, theSet: set[char]): bool</code></pre>
+        <p class="docs-description">Returns true if every character of `s` is in the set `theSet`.</p>
+      </div><div class="docs-entry" id="s-f2c68273a8ce">
+        <div><a href="#s-f2c68273a8ce">abbrev</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1846">Source ↗</a></div>
+        <pre><code>func abbrev(s: string, possibilities: openArray[string]): int</code></pre>
+        <p class="docs-description">Returns the index of the first item in `possibilities` which starts
+with `s`, if not ambiguous.
+
+Returns -1 if no item has been found and -2 if multiple items match.</p>
+      </div><div class="docs-entry" id="s-b6d582a99ec4">
+        <div><a href="#s-b6d582a99ec4">join</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1868">Source ↗</a></div>
+        <pre><code>func join(a: openArray[string], sep: string = &quot;&quot;): string {.rtl, extern: &quot;nsuJoinSep&quot;.}</code></pre>
+        <p class="docs-description">Concatenates all strings in the container `a`, separating them with `sep`.</p>
+      </div><div class="docs-entry" id="s-bfe980b94f1c">
+        <div><a href="#s-bfe980b94f1c">initSkipTable</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1900">Source ↗</a></div>
+        <pre><code>func initSkipTable(a: var SkipTable, sub: string) {.rtl, extern: &quot;nsuInitSkipTable&quot;.}</code></pre>
+        <p class="docs-description">Initializes table `a` for efficient search of substring `sub`.
+
+See also:
+* `initSkipTable func&lt;#initSkipTable,string&gt;`_
+* `find func&lt;#find,SkipTable,string,string,Natural,int&gt;`_</p>
+      </div><div class="docs-entry" id="s-9da6db619fd2">
+        <div><a href="#s-9da6db619fd2">initSkipTable</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1914">Source ↗</a></div>
+        <pre><code>func initSkipTable(sub: string): SkipTable {.noinit, rtl, extern: &quot;nsuInitNewSkipTable&quot;.}</code></pre>
+        <p class="docs-description">Returns a new table initialized for `sub`.
+
+See also:
+* `initSkipTable func&lt;#initSkipTable,SkipTable,string&gt;`_
+* `find func&lt;#find,SkipTable,string,string,Natural,int&gt;`_</p>
+      </div><div class="docs-entry" id="s-185041faefb6">
+        <div><a href="#s-185041faefb6">find</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1923">Source ↗</a></div>
+        <pre><code>func find(a: SkipTable, s, sub: string, start: Natural = 0, last = -1): int {.</code></pre>
+        
+      </div><div class="docs-entry" id="s-1c7ceca11056">
+        <div><a href="#s-1c7ceca11056">find</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1963">Source ↗</a></div>
+        <pre><code>func find(s: string, sub: char, start: Natural = 0, last = -1): int {.rtl, extern: &quot;nsuFindChar&quot;.}</code></pre>
+        <p class="docs-description">Searches for `sub` in `s` inside range `start..last` (both ends included).
+If `last` is unspecified or negative, it defaults to `s.high` (the last element).
+
+Searching is case-sensitive. If `sub` is not in `s`, -1 is returned.
+Otherwise the index returned is relative to `s[0]`, not `start`.
+Subtract `start` from the result for a `start`-origin index.
+
+See also:
+* `rfind func&lt;#rfind,string,char,Natural,int&gt;`_
+* `replace func&lt;#replace,string,char,char&gt;`_</p>
+      </div><div class="docs-entry" id="s-f3bfd7b3a1ef">
+        <div><a href="#s-f3bfd7b3a1ef">find</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1996">Source ↗</a></div>
+        <pre><code>func find(s: string, chars: set[char], start: Natural = 0, last = -1): int {.</code></pre>
+        
+      </div><div class="docs-entry" id="s-2a863549f2ba">
+        <div><a href="#s-2a863549f2ba">find</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2024">Source ↗</a></div>
+        <pre><code>func find(s, sub: string, start: Natural = 0, last = -1): int {.rtl, extern: &quot;nsuFindStr&quot;.}</code></pre>
+        <p class="docs-description">Searches for `sub` in `s` inside range `start..last` (both ends included).
+If `last` is unspecified or negative, it defaults to `s.high` (the last element).
+
+Searching is case-sensitive. If `sub` is not in `s`, -1 is returned.
+Otherwise the index returned is relative to `s[0]`, not `start`.
+Subtract `start` from the result for a `start`-origin index.
+
+See also:
+* `rfind func&lt;#rfind,string,string,Natural,int&gt;`_
+* `replace func&lt;#replace,string,string,string&gt;`_</p>
+      </div><div class="docs-entry" id="s-25bc6f666f97">
+        <div><a href="#s-25bc6f666f97">rfind</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2059">Source ↗</a></div>
+        <pre><code>func rfind(s: string, sub: char, start: Natural = 0, last = -1): int {.rtl, extern: &quot;nsuRFindChar&quot;.}</code></pre>
+        <p class="docs-description">Searches for `sub` in `s` inside range `start..last` (both ends included)
+in reverse -- starting at high indexes and moving lower to the first
+character or `start`.  If `last` is unspecified, it defaults to `s.high`
+(the last element).
+
+Searching is case-sensitive. If `sub` is not in `s`, -1 is returned.
+Otherwise the index returned is relative to `s[0]`, not `start`.
+Subtract `start` from the result for a `start`-origin index.
+
+See also:
+* `find func&lt;#find,string,char,Natural,int&gt;`_</p>
+      </div><div class="docs-entry" id="s-9b3056527936">
+        <div><a href="#s-9b3056527936">rfind</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2077">Source ↗</a></div>
+        <pre><code>func rfind(s: string, chars: set[char], start: Natural = 0, last = -1): int {.</code></pre>
+        
+      </div><div class="docs-entry" id="s-5830f403c2d0">
+        <div><a href="#s-5830f403c2d0">rfind</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2095">Source ↗</a></div>
+        <pre><code>func rfind(s, sub: string, start: Natural = 0, last = -1): int {.rtl, extern: &quot;nsuRFindStr&quot;.}</code></pre>
+        <p class="docs-description">Searches for `sub` in `s` inside range `start..last` (both ends included)
+included) in reverse -- starting at high indexes and moving lower to the
+first character or `start`. If `last` is unspecified, it defaults to
+`s.high` (the last element).
+
+Searching is case-sensitive. If `sub` is not in `s`, -1 is returned.
+Otherwise the index returned is relative to `s[0]`, not `start`.
+Subtract `start` from the result for a `start`-origin index.
+
+See also:
+* `find func&lt;#find,string,string,Natural,int&gt;`_</p>
+      </div><div class="docs-entry" id="s-7202a241a28b">
+        <div><a href="#s-7202a241a28b">count</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2125">Source ↗</a></div>
+        <pre><code>func count(s: string, sub: char): int {.rtl, extern: &quot;nsuCountChar&quot;.}</code></pre>
+        <p class="docs-description">Counts the occurrences of the character `sub` in the string `s`.
+
+See also:
+* `countLines func&lt;#countLines,string&gt;`_</p>
+      </div><div class="docs-entry" id="s-101614b5825b">
+        <div><a href="#s-101614b5825b">count</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2134">Source ↗</a></div>
+        <pre><code>func count(s: string, subs: set[char]): int {.rtl, extern: &quot;nsuCountCharSet&quot;.}</code></pre>
+        <p class="docs-description">Counts the occurrences of the group of character `subs` in the string `s`.
+
+See also:
+* `countLines func&lt;#countLines,string&gt;`_</p>
+      </div><div class="docs-entry" id="s-92a8e728e7dc">
+        <div><a href="#s-92a8e728e7dc">count</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2145">Source ↗</a></div>
+        <pre><code>func count(s: string, sub: string, overlapping: bool = false): int {.rtl, extern: &quot;nsuCountString&quot;.}</code></pre>
+        <p class="docs-description">Counts the occurrences of a substring `sub` in the string `s`.
+Overlapping occurrences of `sub` only count when `overlapping`
+is set to true (default: false).
+
+See also:
+* `countLines func&lt;#countLines,string&gt;`_</p>
+      </div><div class="docs-entry" id="s-67af1e4072c3">
+        <div><a href="#s-67af1e4072c3">countLines</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2163">Source ↗</a></div>
+        <pre><code>func countLines(s: string): int {.rtl, extern: &quot;nsuCountLines&quot;.}</code></pre>
+        <p class="docs-description">Returns the number of lines in the string `s`.
+
+This is the same as `len(splitLines(s))`, but much more efficient
+because it doesn&#39;t modify the string creating temporary objects. Every
+`character literal &lt;manual.html#lexical-analysis-character-literals&gt;`_
+newline combination (CR, LF, CR-LF) is supported.
+
+In this context, a line is any string separated by a newline combination.
+A line can be an empty string.
+
+See also:
+* `splitLines func&lt;#splitLines,string&gt;`_</p>
+      </div><div class="docs-entry" id="s-ef3ed7d61abb">
+        <div><a href="#s-ef3ed7d61abb">contains</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2190">Source ↗</a></div>
+        <pre><code>func contains(s, sub: string): bool</code></pre>
+        <p class="docs-description">Same as `find(s, sub) &gt;= 0`.
+
+See also:
+* `find func&lt;#find,string,string,Natural,int&gt;`_</p>
+      </div><div class="docs-entry" id="s-820159963082">
+        <div><a href="#s-820159963082">contains</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2197">Source ↗</a></div>
+        <pre><code>func contains(s: string, chars: set[char]): bool</code></pre>
+        <p class="docs-description">Same as `find(s, chars) &gt;= 0`.
+
+See also:
+* `find func&lt;#find,string,set[char],Natural,int&gt;`_</p>
+      </div><div class="docs-entry" id="s-4aaf0eac82ae">
+        <div><a href="#s-4aaf0eac82ae">replace</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2204">Source ↗</a></div>
+        <pre><code>func replace(s, sub: string, by = &quot;&quot;): string {.rtl, extern: &quot;nsuReplaceStr&quot;.}</code></pre>
+        <p class="docs-description">Replaces every occurrence of the string `sub` in `s` with the string `by`.
+
+See also:
+* `find func&lt;#find,string,string,Natural,int&gt;`_
+* `replace func&lt;#replace,string,char,char&gt;`_ for replacing
+single characters
+* `replaceWord func&lt;#replaceWord,string,string,string&gt;`_
+* `multiReplace func&lt;#multiReplace,string,varargs[]&gt;`_ for substrings
+* `multiReplace func&lt;#multiReplace,openArray[char],varargs[]&gt;`_ for single characters</p>
+      </div><div class="docs-entry" id="s-267483f3c3f7">
+        <div><a href="#s-267483f3c3f7">replace</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2246">Source ↗</a></div>
+        <pre><code>func replace(s: string, sub, by: char): string {.rtl, extern: &quot;nsuReplaceChar&quot;.}</code></pre>
+        <p class="docs-description">Replaces every occurrence of the character `sub` in `s` with the character
+`by`.
+
+Optimized version of `replace &lt;#replace,string,string,string&gt;`_ for
+characters.
+
+See also:
+* `find func&lt;#find,string,char,Natural,int&gt;`_
+* `replaceWord func&lt;#replaceWord,string,string,string&gt;`_
+* `multiReplace func&lt;#multiReplace,string,varargs[]&gt;`_ for substrings
+* `multiReplace func&lt;#multiReplace,openArray[char],varargs[]&gt;`_ for single characters</p>
+      </div><div class="docs-entry" id="s-325fdd672789">
+        <div><a href="#s-325fdd672789">replaceWord</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2266">Source ↗</a></div>
+        <pre><code>func replaceWord(s, sub: string, by = &quot;&quot;): string {.rtl, extern: &quot;nsuReplaceWord&quot;.}</code></pre>
+        <p class="docs-description">Replaces every occurrence of the string `sub` in `s` with the string `by`.
+
+Each occurrence of `sub` has to be surrounded by word boundaries
+(comparable to `\b` in regular expressions), otherwise it is not
+replaced.</p>
+      </div><div class="docs-entry" id="s-cf9f995d7248">
+        <div><a href="#s-cf9f995d7248">multiReplace</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2296">Source ↗</a></div>
+        <pre><code>func multiReplace(s: string, replacements: varargs[(string, string)]): string</code></pre>
+        <p class="docs-description">Same as `replace&lt;#replace,string,string,string&gt;`_, but specialized for
+doing multiple replacements in a single pass through the input string.
+
+`multiReplace` scans the input string from left to right and replaces the
+matching substrings in the same order as passed in the argument list.
+
+The implications of the order of scanning the string and matching the
+replacements:
+- In case of multiple matches at a given position, the earliest
+replacement is applied.
+- Overlaps are not handled. After performing a replacement, the scan
+continues from the character after the matched substring. If the
+resulting string then contains a possible match starting in a newly
+placed substring, the additional replacement is not performed.
+
+If the resulting string is not longer than the original input string,
+only a single memory allocation is required.</p>
+      </div><div class="docs-entry" id="s-b893b5fa1088">
+        <div><a href="#s-b893b5fa1088">multiReplace</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2343">Source ↗</a></div>
+        <pre><code>func multiReplace(s: openArray[char]; replacements: varargs[(set[char], char)]): string {.noinit.}</code></pre>
+        <p class="docs-description">Performs multiple character replacements in a single pass through the input.
+
+`multiReplace` scans the input `s` from left to right and replaces
+characters based on character sets, applying the first matching replacement
+at each position. Useful for sanitizing or transforming strings with
+predefined character mappings.
+
+The order of the `replacements` matters:
+- First matching replacement is applied
+- Subsequent replacements are not considered for the same character
+
+See also:
+- `multiReplace(s: string; replacements: varargs[(string, string)]) &lt;#multiReplace,string,varargs[]&gt;`_,</p>
+      </div><div class="docs-entry" id="s-2ec5684eedc6">
+        <div><a href="#s-2ec5684eedc6">insertSep</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2376">Source ↗</a></div>
+        <pre><code>func insertSep(s: string, sep = &#39;_&#39;, digits = 3): string {.rtl, extern: &quot;nsuInsertSep&quot;.}</code></pre>
+        <p class="docs-description">Inserts the separator `sep` after `digits` characters (default: 3)
+from right to left.
+
+Even though the algorithm works with any string `s`, it is only useful
+if `s` contains a number.</p>
+      </div><div class="docs-entry" id="s-c4e0a5ede689">
+        <div><a href="#s-c4e0a5ede689">escape</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2405">Source ↗</a></div>
+        <pre><code>func escape(s: string, prefix = &quot;\&quot;&quot;, suffix = &quot;\&quot;&quot;): string {.rtl, extern: &quot;nsuEscape&quot;.}</code></pre>
+        <p class="docs-description">Escapes a string `s`.
+
+.. note:: The escaping scheme is different from
+`system.addEscapedChar`.
+
+* replaces `&#39;\0&#39;..&#39;\31&#39;` and `&#39;\127&#39;..&#39;\255&#39;` by `\xHH` where `HH` is its hexadecimal value
+* replaces ``\`` by `\\`
+* replaces `&#39;` by `\&#39;`
+* replaces `&quot;` by `\&quot;`
+
+The resulting string is prefixed with `prefix` and suffixed with `suffix`.
+Both may be empty strings.
+
+See also:
+* `addEscapedChar proc&lt;system.html#addEscapedChar,string,char&gt;`_
+* `unescape func&lt;#unescape,string,string,string&gt;`_ for the opposite
+operation</p>
+      </div><div class="docs-entry" id="s-22c2541fa7fb">
+        <div><a href="#s-22c2541fa7fb">unescape</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2437">Source ↗</a></div>
+        <pre><code>func unescape(s: string, prefix = &quot;\&quot;&quot;, suffix = &quot;\&quot;&quot;): string {.rtl, extern: &quot;nsuUnescape&quot;.}</code></pre>
+        <p class="docs-description">Unescapes a string `s`.
+
+This complements `escape func&lt;#escape,string,string,string&gt;`_
+as it performs the opposite operations.
+
+If `s` does not begin with `prefix` and end with `suffix` a
+ValueError exception will be raised.</p>
+      </div><div class="docs-entry" id="s-c1d2dc665065">
+        <div><a href="#s-c1d2dc665065">validIdentifier</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2480">Source ↗</a></div>
+        <pre><code>func validIdentifier(s: string): bool {.rtl, extern: &quot;nsuValidIdentifier&quot;.}</code></pre>
+        <p class="docs-description">Returns true if `s` is a valid identifier.
+
+A valid identifier starts with a character of the set `IdentStartChars`
+and is followed by any number of characters of the set `IdentChars`.</p>
+      </div><div class="docs-entry" id="s-f8dd4f60b698">
+        <div><a href="#s-f8dd4f60b698">formatBiggestFloat</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2506">Source ↗</a></div>
+        <pre><code>func formatBiggestFloat(f: BiggestFloat, format: FloatFormatMode = ffDefault, precision: range[-1..32] = 16; decimalSep = &#39;.&#39;): string {.rtl, extern: &quot;nsu$1&quot;.}</code></pre>
+        <p class="docs-description">Converts a floating point value `f` to a string.
+
+If `format == ffDecimal` then precision is the number of digits to
+be printed after the decimal point.
+If `format == ffScientific` then precision is the maximum number
+of significant digits to be printed.
+`precision`&#39;s default value is the maximum number of meaningful digits
+after the decimal point for Nim&#39;s `biggestFloat` type.
+
+If `precision == -1`, it tries to format it nicely.</p>
+      </div><div class="docs-entry" id="s-ec053efbbaaf">
+        <div><a href="#s-ec053efbbaaf">formatFloat</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2582">Source ↗</a></div>
+        <pre><code>func formatFloat(f: float, format: FloatFormatMode = ffDefault, precision: range[-1..32] = 16; decimalSep = &#39;.&#39;): string {.</code></pre>
+        
+      </div><div class="docs-entry" id="s-0ffc6674c185">
+        <div><a href="#s-0ffc6674c185">trimZeros</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2603">Source ↗</a></div>
+        <pre><code>func trimZeros(x: var string; decimalSep = &#39;.&#39;)</code></pre>
+        <p class="docs-description">Trim trailing zeros from a formatted floating point
+value `x` (must be declared as `var`).
+
+This modifies `x` itself, it does not return a copy.</p>
+      </div><div class="docs-entry" id="s-a66ee294aa42">
+        <div><a href="#s-a66ee294aa42">formatSize</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2628">Source ↗</a></div>
+        <pre><code>func formatSize(bytes: int64, decimalSep = &#39;.&#39;, prefix = bpIEC, includeSpace = false): string</code></pre>
+        <p class="docs-description">Rounds and formats `bytes`.
+
+By default, uses the IEC/ISO standard binary prefixes, so 1024 will be
+formatted as 1KiB.  Set prefix to `bpColloquial` to use the colloquial
+names from the SI standard (e.g. k for 1000 being reused as 1024).
+
+`includeSpace` can be set to true to include the (SI preferred) space
+between the number and the unit (e.g. 1 KiB).
+
+See also:
+* `strformat module&lt;strformat.html&gt;`_ for string interpolation and formatting</p>
+      </div><div class="docs-entry" id="s-be90c36b1795">
+        <div><a href="#s-be90c36b1795">formatEng</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2682">Source ↗</a></div>
+        <pre><code>func formatEng(f: BiggestFloat, precision: range[0..32] = 10, trim: bool = true, siPrefix: bool = false, unit: string = &quot;&quot;, decimalSep = &#39;.&#39;, useUnitSpace = false): string</code></pre>
+        <p class="docs-description">Converts a floating point value `f` to a string using engineering notation.
+
+Numbers in of the range -1000.0&lt;f&lt;1000.0 will be formatted without an
+exponent. Numbers outside of this range will be formatted as a
+significand in the range -1000.0&lt;f&lt;1000.0 and an exponent that will always
+be an integer multiple of 3, corresponding with the SI prefix scale k, M,
+G, T etc for numbers with an absolute value greater than 1 and m, μ, n, p
+etc for numbers with an absolute value less than 1.
+
+The default configuration (`trim=true` and `precision=10`) shows the
+**shortest** form that precisely (up to a maximum of 10 decimal places)
+displays the value. For example, 4.100000 will be displayed as 4.1 (which
+is mathematically identical) whereas 4.1000003 will be displayed as
+4.1000003.
+
+If `trim` is set to true, trailing zeros will be removed; if false, the
+number of digits specified by `precision` will always be shown.
+
+`precision` can be used to set the number of digits to be shown after the
+decimal point or (if `trim` is true) the maximum number of digits to be
+shown.
+
+```nim
+formatEng(0, 2, trim=false) == &quot;0.00&quot;
+formatEng(0, 2) == &quot;0&quot;
+formatEng(0.053, 0) == &quot;53e-3&quot;
+formatEng(52731234, 2) == &quot;52.73e6&quot;
+formatEng(-52731234, 2) == &quot;-52.73e6&quot;
+```
+
+If `siPrefix` is set to true, the number will be displayed with the SI
+prefix corresponding to the exponent. For example 4100 will be displayed
+as &quot;4.1 k&quot; instead of &quot;4.1e3&quot;. Note that `u` is used for micro- in place
+of the greek letter mu (μ) as per ISO 2955. Numbers with an absolute
+value outside of the range 1e-18&lt;f&lt;1000e18 (1a&lt;f&lt;1000E) will be displayed
+with an exponent rather than an SI prefix, regardless of whether
+`siPrefix` is true.
+
+If `useUnitSpace` is true, the provided unit will be appended to the string
+(with a space as required by the SI standard). This behaviour is slightly
+different to appending the unit to the result as the location of the space
+is altered depending on whether there is an exponent.
+
+```nim
+formatEng(4100, siPrefix=true, unit=&quot;V&quot;) == &quot;4.1 kV&quot;
+formatEng(4.1, siPrefix=true, unit=&quot;V&quot;) == &quot;4.1 V&quot;
+formatEng(4.1, siPrefix=true) == &quot;4.1&quot; # Note lack of space
+formatEng(4100, siPrefix=true) == &quot;4.1 k&quot;
+formatEng(4.1, siPrefix=true, unit=&quot;&quot;) == &quot;4.1 &quot; # Space with unit=&quot;&quot;
+formatEng(4100, siPrefix=true, unit=&quot;&quot;) == &quot;4.1 k&quot;
+formatEng(4100) == &quot;4.1e3&quot;
+formatEng(4100, unit=&quot;V&quot;) == &quot;4.1e3 V&quot;
+formatEng(4100, unit=&quot;&quot;, useUnitSpace=true) == &quot;4.1e3 &quot; # Space with useUnitSpace=true
+```
+
+`decimalSep` is used as the decimal separator.
+
+NaN and the infinities are written as `$` writes them (`&quot;nan&quot;`,
+`&quot;inf&quot;`, `&quot;-inf&quot;`), followed by the unit as above.
+
+See also:
+* `strformat module&lt;strformat.html&gt;`_ for string interpolation and formatting</p>
+      </div><div class="docs-entry" id="s-a7770d08299c">
+        <div><a href="#s-a7770d08299c">addf</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2842">Source ↗</a></div>
+        <pre><code>func addf(s: var string, formatstr: string, a: varargs[string, `$`]) {.rtl, extern: &quot;nsuAddf&quot;.}</code></pre>
+        <p class="docs-description">The same as `add(s, formatstr % a)`, but more efficient.</p>
+      </div><div class="docs-entry" id="s-869deab9aea0">
+        <div><a href="#s-869deab9aea0">%</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2905">Source ↗</a></div>
+        <pre><code>func `%`(formatstr: string, a: openArray[string]): string {.rtl, extern: &quot;nsuFormatOpenArray&quot;.}</code></pre>
+        <p class="docs-description">Interpolates a format string with the values from `a`.
+
+The `substitution`:idx: operator performs string substitutions in
+`formatstr` and returns a modified `formatstr`. This is often called
+`string interpolation`:idx:.
+
+This is best explained by an example:
+
+```nim
+&quot;$1 eats $2.&quot; % [&quot;The cat&quot;, &quot;fish&quot;]
+```
+
+Results in:
+
+```nim
+&quot;The cat eats fish.&quot;
+```
+
+The substitution variables (the thing after the `$`) are enumerated
+from 1 to `a.len`.
+To produce a verbatim `$`, use `$$`.
+The notation `$#` can be used to refer to the next substitution
+variable:
+
+```nim
+&quot;$# eats $#.&quot; % [&quot;The cat&quot;, &quot;fish&quot;]
+```
+
+Substitution variables can also be words (that is
+`[A-Za-z_]+[A-Za-z0-9_]*`) in which case the arguments in `a` with even
+indices are keys and with odd indices are the corresponding values.
+An example:
+
+```nim
+&quot;$animal eats $food.&quot; % [&quot;animal&quot;, &quot;The cat&quot;, &quot;food&quot;, &quot;fish&quot;]
+```
+
+Results in:
+
+```nim
+&quot;The cat eats fish.&quot;
+```
+
+The variables are compared with `cmpIgnoreStyle`. `ValueError` is
+raised if an ill-formed format string has been passed to the `%` operator.
+
+See also:
+* `strformat module&lt;strformat.html&gt;`_ for string interpolation and formatting</p>
+      </div><div class="docs-entry" id="s-be1cb00dbf0d">
+        <div><a href="#s-be1cb00dbf0d">%</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2958">Source ↗</a></div>
+        <pre><code>func `%`(formatstr, a: string): string {.rtl, extern: &quot;nsuFormatSingleElem&quot;.}</code></pre>
+        <p class="docs-description">This is the same as `formatstr % [a]` (see
+`% func&lt;#%25,string,openArray[string]&gt;`_).</p>
+      </div><div class="docs-entry" id="s-e98fd55b7c88">
+        <div><a href="#s-e98fd55b7c88">format</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2965">Source ↗</a></div>
+        <pre><code>func format(formatstr: string, a: varargs[string, `$`]): string {.rtl, extern: &quot;nsuFormatVarargs&quot;.}</code></pre>
+        <p class="docs-description">This is the same as `formatstr % a` (see
+`% func&lt;#%25,string,openArray[string]&gt;`_) except that it supports
+auto stringification.
+
+See also:
+* `strformat module&lt;strformat.html&gt;`_ for string interpolation and formatting</p>
+      </div><div class="docs-entry" id="s-e4ad1a72a394">
+        <div><a href="#s-e4ad1a72a394">strip</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2977">Source ↗</a></div>
+        <pre><code>func strip(s: string, leading = true, trailing = true, chars: set[char] = Whitespace): string {.rtl, extern: &quot;nsuStrip&quot;.}</code></pre>
+        <p class="docs-description">Strips leading or trailing `chars` (default: whitespace characters)
+from `s` and returns the resulting string.
+
+If `leading` is true (default), leading `chars` are stripped.
+If `trailing` is true (default), trailing `chars` are stripped.
+If both are false, the string is returned unchanged.
+
+See also:
+* `strip proc&lt;strbasics.html#strip,string,set[char]&gt;`_ Inplace version.
+* `stripLineEnd func&lt;#stripLineEnd,string&gt;`_</p>
+      </div><div class="docs-entry" id="s-bf29f1f78266">
+        <div><a href="#s-bf29f1f78266">stripLineEnd</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L3013">Source ↗</a></div>
+        <pre><code>func stripLineEnd(s: var string)</code></pre>
+        <p class="docs-description">Strips one of these suffixes from `s` in-place:
+`\r, \n, \r\n, \f, \v` (at most once instance).
+For example, can be useful in conjunction with `osproc.execCmdEx`.
+aka: `chomp`:idx:</p>
+      </div><div class="docs-entry" id="s-7fd1fa4f8329">
+        <div><a href="#s-7fd1fa4f8329">isEmptyOrWhitespace</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L3075">Source ↗</a></div>
+        <pre><code>func isEmptyOrWhitespace(s: string): bool {.rtl, extern: &quot;nsuIsEmptyOrWhitespace&quot;.}</code></pre>
+        <p class="docs-description">Checks if `s` is empty or consists entirely of whitespace characters.</p>
+      </div></section><section id="kind-iterator"><h2>Iterators <small>9</small></h2>
+      <div class="docs-entry" id="s-9c6105bde1aa">
+        <div><a href="#s-9c6105bde1aa">split</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L422">Source ↗</a></div>
+        <pre><code>iterator split(s: string, sep: char, maxsplit: int = -1): string</code></pre>
+        <p class="docs-description">Splits the string `s` into substrings using a single separator.
+
+Substrings are separated by the character `sep`.
+The code:
+```nim
+for word in split(&quot;;;this;is;an;;example;;;&quot;, &#39;;&#39;):
+writeLine(stdout, word)
+```
+Results in:
+```
+&quot;&quot;
+&quot;&quot;
+&quot;this&quot;
+&quot;is&quot;
+&quot;an&quot;
+&quot;&quot;
+&quot;example&quot;
+&quot;&quot;
+&quot;&quot;
+&quot;&quot;
+```
+
+See also:
+* `rsplit iterator&lt;#rsplit.i,string,char,int&gt;`_
+* `splitLines iterator&lt;#splitLines.i,string&gt;`_
+* `splitWhitespace iterator&lt;#splitWhitespace.i,string,int&gt;`_
+* `split func&lt;#split,string,char,int&gt;`_</p>
+      </div><div class="docs-entry" id="s-75d80f6cd21b">
+        <div><a href="#s-75d80f6cd21b">split</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L452">Source ↗</a></div>
+        <pre><code>iterator split(s: string, seps: set[char] = Whitespace, maxsplit: int = -1): string</code></pre>
+        <p class="docs-description">Splits the string `s` into substrings using a group of separators.
+
+Substrings are separated by a substring containing only `seps`.
+
+```nim
+for word in split(&quot;this\lis an\texample&quot;):
+writeLine(stdout, word)
+```
+
+...generates this output:
+
+```
+&quot;this&quot;
+&quot;is&quot;
+&quot;an&quot;
+&quot;example&quot;
+```
+
+And the following code:
+
+```nim
+for word in split(&quot;this:is;an$example&quot;, {&#39;;&#39;, &#39;:&#39;, &#39;$&#39;}):
+writeLine(stdout, word)
+```
+
+...produces the same output as the first example. The code:
+
+```nim
+let date = &quot;2012-11-20T22:08:08.398990&quot;
+let separators = {&#39; &#39;, &#39;-&#39;, &#39;:&#39;, &#39;T&#39;}
+for number in split(date, separators):
+writeLine(stdout, number)
+```
+
+...results in:
+
+```
+&quot;2012&quot;
+&quot;11&quot;
+&quot;20&quot;
+&quot;22&quot;
+&quot;08&quot;
+&quot;08.398990&quot;
+```
+
+.. note:: Empty separator set results in returning an original string,
+following the interpretation &quot;split by no element&quot;.
+
+See also:
+* `rsplit iterator&lt;#rsplit.i,string,set[char],int&gt;`_
+* `splitLines iterator&lt;#splitLines.i,string&gt;`_
+* `splitWhitespace iterator&lt;#splitWhitespace.i,string,int&gt;`_
+* `split func&lt;#split,string,set[char],int&gt;`_</p>
+      </div><div class="docs-entry" id="s-2bcfdb7ec927">
+        <div><a href="#s-2bcfdb7ec927">split</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L509">Source ↗</a></div>
+        <pre><code>iterator split(s: string, sep: string, maxsplit: int = -1): string</code></pre>
+        <p class="docs-description">Splits the string `s` into substrings using a string separator.
+
+Substrings are separated by the string `sep`.
+The code:
+
+```nim
+for word in split(&quot;thisDATAisDATAcorrupted&quot;, &quot;DATA&quot;):
+writeLine(stdout, word)
+```
+
+Results in:
+
+```
+&quot;this&quot;
+&quot;is&quot;
+&quot;corrupted&quot;
+```
+
+.. note:: Empty separator string results in returning an original string,
+following the interpretation &quot;split by no element&quot;.
+
+See also:
+* `rsplit iterator&lt;#rsplit.i,string,string,int,bool&gt;`_
+* `splitLines iterator&lt;#splitLines.i,string&gt;`_
+* `splitWhitespace iterator&lt;#splitWhitespace.i,string,int&gt;`_
+* `split func&lt;#split,string,string,int&gt;`_</p>
+      </div><div class="docs-entry" id="s-e3ad96c56282">
+        <div><a href="#s-e3ad96c56282">rsplit</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L568">Source ↗</a></div>
+        <pre><code>iterator rsplit(s: string, sep: char, maxsplit: int = -1): string</code></pre>
+        <p class="docs-description">Splits the string `s` into substrings from the right using a
+string separator. Works exactly the same as `split iterator
+&lt;#split.i,string,char,int&gt;`_ except in **reverse** order.
+
+```nim
+for piece in &quot;foo:bar&quot;.rsplit(&#39;:&#39;):
+echo piece
+```
+
+Results in:
+
+```
+&quot;bar&quot;
+&quot;foo&quot;
+```
+
+Substrings are separated from the right by the char `sep`.
+
+See also:
+* `split iterator&lt;#split.i,string,char,int&gt;`_
+* `splitLines iterator&lt;#splitLines.i,string&gt;`_
+* `splitWhitespace iterator&lt;#splitWhitespace.i,string,int&gt;`_
+* `rsplit func&lt;#rsplit,string,char,int&gt;`_</p>
+      </div><div class="docs-entry" id="s-21ac2ad9e1e5">
+        <div><a href="#s-21ac2ad9e1e5">rsplit</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L595">Source ↗</a></div>
+        <pre><code>iterator rsplit(s: string, seps: set[char] = Whitespace, maxsplit: int = -1): string</code></pre>
+        <p class="docs-description">Splits the string `s` into substrings from the right using a
+string separator. Works exactly the same as `split iterator
+&lt;#split.i,string,char,int&gt;`_ except in **reverse** order.
+
+```nim
+for piece in &quot;foo bar&quot;.rsplit(WhiteSpace):
+echo piece
+```
+
+Results in:
+
+```
+&quot;bar&quot;
+&quot;foo&quot;
+```
+
+Substrings are separated from the right by the set of chars `seps`
+
+.. note:: Empty separator set results in returning an original string,
+following the interpretation &quot;split by no element&quot;.
+
+See also:
+* `split iterator&lt;#split.i,string,set[char],int&gt;`_
+* `splitLines iterator&lt;#splitLines.i,string&gt;`_
+* `splitWhitespace iterator&lt;#splitWhitespace.i,string,int&gt;`_
+* `rsplit func&lt;#rsplit,string,set[char],int&gt;`_</p>
+      </div><div class="docs-entry" id="s-5c8d04d33047">
+        <div><a href="#s-5c8d04d33047">rsplit</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L625">Source ↗</a></div>
+        <pre><code>iterator rsplit(s: string, sep: string, maxsplit: int = -1, keepSeparators: bool = false): string</code></pre>
+        <p class="docs-description">Splits the string `s` into substrings from the right using a
+string separator. Works exactly the same as `split iterator
+&lt;#split.i,string,string,int&gt;`_ except in **reverse** order.
+
+```nim
+for piece in &quot;foothebar&quot;.rsplit(&quot;the&quot;):
+echo piece
+```
+
+Results in:
+
+```
+&quot;bar&quot;
+&quot;foo&quot;
+```
+
+Substrings are separated from the right by the string `sep`
+
+.. note:: Empty separator string results in returning an original string,
+following the interpretation &quot;split by no element&quot;.
+
+See also:
+* `split iterator&lt;#split.i,string,string,int&gt;`_
+* `splitLines iterator&lt;#splitLines.i,string&gt;`_
+* `splitWhitespace iterator&lt;#splitWhitespace.i,string,int&gt;`_
+* `rsplit func&lt;#rsplit,string,string,int&gt;`_</p>
+      </div><div class="docs-entry" id="s-02fae5e5500e">
+        <div><a href="#s-02fae5e5500e">splitLines</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L657">Source ↗</a></div>
+        <pre><code>iterator splitLines(s: string, keepEol = false): string</code></pre>
+        <p class="docs-description">Splits the string `s` into its containing lines.
+
+Every `character literal &lt;manual.html#lexical-analysis-character-literals&gt;`_
+newline combination (CR, LF, CR-LF) is supported. The result strings
+contain no trailing end of line characters unless the parameter `keepEol`
+is set to `true`.
+
+Example:
+
+```nim
+for line in splitLines(&quot;\nthis\nis\nan\n\nexample\n&quot;):
+writeLine(stdout, line)
+```
+
+Results in:
+
+```nim
+&quot;&quot;
+&quot;this&quot;
+&quot;is&quot;
+&quot;an&quot;
+&quot;&quot;
+&quot;example&quot;
+&quot;&quot;
+```
+
+See also:
+* `splitWhitespace iterator&lt;#splitWhitespace.i,string,int&gt;`_
+* `splitLines func&lt;#splitLines,string&gt;`_</p>
+      </div><div class="docs-entry" id="s-01392f6bb4e7">
+        <div><a href="#s-01392f6bb4e7">splitWhitespace</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L708">Source ↗</a></div>
+        <pre><code>iterator splitWhitespace(s: string, maxsplit: int = -1): string</code></pre>
+        <p class="docs-description">Splits the string `s` at whitespace stripping leading and trailing
+whitespace if necessary. If `maxsplit` is specified and is positive,
+no more than `maxsplit` splits is made.
+
+The following code:
+
+```nim
+let s = &quot;  foo \t bar  baz  &quot;
+for ms in [-1, 1, 2, 3]:
+echo &quot;------ maxsplit = &quot;, ms, &quot;:&quot;
+for item in s.splitWhitespace(maxsplit=ms):
+echo &#39;&quot;&#39;, item, &#39;&quot;&#39;
+```
+
+...results in:
+
+```
+------ maxsplit = -1:
+&quot;foo&quot;
+&quot;bar&quot;
+&quot;baz&quot;
+------ maxsplit = 1:
+&quot;foo&quot;
+&quot;bar  baz  &quot;
+------ maxsplit = 2:
+&quot;foo&quot;
+&quot;bar&quot;
+&quot;baz  &quot;
+------ maxsplit = 3:
+&quot;foo&quot;
+&quot;bar&quot;
+&quot;baz&quot;
+```
+
+See also:
+* `splitLines iterator&lt;#splitLines.i,string&gt;`_
+* `splitWhitespace func&lt;#splitWhitespace,string,int&gt;`_</p>
+      </div><div class="docs-entry" id="s-0eb4d34f96c9">
+        <div><a href="#s-0eb4d34f96c9">tokenize</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L3039">Source ↗</a></div>
+        <pre><code>iterator tokenize(s: string, seps: set[char] = Whitespace): tuple[</code></pre>
+        
+      </div></section><section id="kind-proc"><h2>Procedures <small>1</small></h2>
+      <div class="docs-entry" id="s-0a4f8af6f88f">
+        <div><a href="#s-0a4f8af6f88f">join</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1885">Source ↗</a></div>
+        <pre><code>proc join[T: not string](a: openArray[T], sep: string = &quot;&quot;): string</code></pre>
+        <p class="docs-description">Converts all elements in the container `a` to strings using `$`,
+and concatenates them with `sep`.</p>
+      </div></section><section id="kind-type"><h2>Types <small>3</small></h2>
+      <div class="docs-entry" id="s-51e8565d9c97">
+        <div><a href="#s-51e8565d9c97">SkipTable</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L1898">Source ↗</a></div>
+        <pre><code>type SkipTable = array[char, int]</code></pre>
+        <p class="docs-description">Character table for efficient substring search.</p>
+      </div><div class="docs-entry" id="s-2b85b09ed269">
+        <div><a href="#s-2b85b09ed269">FloatFormatMode</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2500">Source ↗</a></div>
+        <pre><code>type FloatFormatMode = enum</code></pre>
+        <p class="docs-description">The different modes of floating point formatting.</p>
+      </div><div class="docs-entry" id="s-93327373e89e">
+        <div><a href="#s-93327373e89e">BinaryPrefixMode</a> <a href="https://github.com/nim-lang/Nim/blob/fb70e19b9ad56e973408e95ddbf90eced9c41ce9/lib/pure/strutils.nim#L2624">Source ↗</a></div>
+        <pre><code>type BinaryPrefixMode = enum</code></pre>
+        <p class="docs-description">The different names for binary prefixes.</p>
+      </div></section>
+    </article></div></div>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

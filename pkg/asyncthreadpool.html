@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,24 +59,31 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:asyncthreadpool"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:asyncthreadpool"
            data-pagefind-sort="catalog:159" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">asyncthreadpool</h1>
-      <span class="version">0.1.0</span>
+      <h1 itemprop="name">asyncthreadpool</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/yglukhov/asyncthreadpool">
+      <span class="version">dev 0.1.0</span>
       
       
     </div>
-    <p>Awaitable threadpool</p>
+    <p itemprop="description">Awaitable threadpool</p>
+    <div class="package-actions">
+      <button type="button" data-follow="asyncthreadpool" hidden>☆ Follow</button>
+      <button type="button" data-compare="asyncthreadpool">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=async">async</a>
+        <a class="tag" href="/categories/async.html">async</a>
       
-        <a class="tag" href="/?tag=threadpool">threadpool</a>
+        <a class="tag" href="/categories/threadpool.html">threadpool</a>
       
-        <a class="tag" href="/?tag=multithreading">multithreading</a>
+        <a class="tag" href="/categories/multithreading.html">multithreading</a>
       
     </div>
   </section>
@@ -111,14 +127,19 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Yuriy Glukhov</dd>
-          <dt>Owner</dt> <dd>yglukhov</dd>
+          <dt>Owner</dt> <dd><a href="/author/yglukhov.html">yglukhov</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2025-05-16</dd>
           <dt>Stars</dt> <dd>53</dd>
           
           <dt>Forks</dt> <dd>4</dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.4.2</dd>
+          <dt>Development</dt> <dd>0.1.0</dd>
+          
+          
+          
           
           <dt>Manifest</dt> <dd><a href="https://github.com/yglukhov/asyncthreadpool/blob/HEAD/asyncthreadpool.nimble">asyncthreadpool.nimble</a></dd>
           
@@ -127,7 +148,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.4.2</a></li>
             
@@ -135,12 +156,36 @@
         </details>
       
       
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/fision.html">fision</a></li></ul>
+        </details>
+      
+      <p>Updates · <a href="/feed/pkg/asyncthreadpool.xml">RSS</a> · <a href="/feed/pkg/asyncthreadpool.atom.xml">Atom</a> · <a href="/api/v1/packages/asyncthreadpool.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/asyncthreadpool/version.svg" alt="Nim Directory · dev 0.1.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/asyncthreadpool/version.svg)](https://nimble.eu.org/pkg/asyncthreadpool.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/asyncthreadpool/used.svg" alt="used by · 1">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/asyncthreadpool/used.svg)](https://nimble.eu.org/pkg/asyncthreadpool.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/asyncthreadpool/nim.svg" alt="Nim · &gt;= 1.4.2">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/asyncthreadpool/nim.svg)](https://nimble.eu.org/pkg/asyncthreadpool.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/asyncthreadpool/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/asyncthreadpool/docs.svg)](https://nimble.eu.org/pkg/asyncthreadpool.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/asyncthreadpool/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/asyncthreadpool/coverage.svg)](https://nimble.eu.org/pkg/asyncthreadpool.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/asyncthreadpool/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/asyncthreadpool/dependencies.svg)](https://nimble.eu.org/pkg/asyncthreadpool.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/asyncthreadpool/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/asyncthreadpool/builds.svg)](https://nimble.eu.org/pkg/asyncthreadpool.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=asyncthreadpool">Examples <span>3</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           
         
         <a href="https://github.com/yglukhov/asyncthreadpool/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -178,10 +223,16 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2021-07-06.</p><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>1</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>3</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>1</dd></dl>
+    
+    
+    <a href="/compare.html?packages=asyncthreadpool#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to asyncthreadpool</h3><ul><li><a href="/pkg/taskpools.html">taskpools</a> <small>#threadpool</small></li><li><a href="/pkg/cozytaskpool.html">cozytaskpool</a> <small>#threadpool</small></li><li><a href="/pkg/weave.html">weave</a> <small>#threadpool</small></li></ul><a href="/compare.html?packages=asyncthreadpool,taskpools,cozytaskpool,weave">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/taskpools.html">taskpools</a> <small>1 shared consumer</small></li><li><a href="/pkg/weave.html">weave</a> <small>1 shared consumer</small></li><li><a href="/pkg/chronos.html">chronos</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/cps_runtime.html">cps_runtime</a> <small>#async</small></li><li><a href="/pkg/sigils.html">sigils</a> <small>#multithreading</small></li><li><a href="/pkg/mimalloc.html">mimalloc</a> <small>#multithreading</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/servy.html">servy</a> <small>#async</small></li><li><a href="/pkg/threadButler.html">threadButler</a> <small>#multithreading</small></li><li><a href="/pkg/asyncchannels.html">asyncchannels</a> <small>#async</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/yasync.html">yasync</a></li><li><a href="/pkg/nimpy.html">nimpy</a></li><li><a href="/pkg/darwin.html">darwin</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-asyncthreadpool-">asyncthreadpool <a href="https://github.com/yglukhov/asyncthreadpool/actions?query=branch%3Amain"><img src="https://github.com/yglukhov/asyncthreadpool/workflows/CI/badge.svg?branch=main" alt="Build Status" loading="lazy" /></a></h1>
@@ -232,7 +283,16 @@ assert r == <span class="hljs-number">2</span></code></pre>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

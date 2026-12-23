@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,36 +59,43 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:Neel"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:Neel"
            data-pagefind-sort="catalog:22" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">Neel</h1>
-      <span class="version">2.2.0</span>
+      <h1 itemprop="name">Neel</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/Niminem/Neel">
+      <span class="version">dev 2.2.0</span>
       
       
     </div>
-    <p>A Nim library for making lightweight Electron-like HTML/JS GUI apps, with full access to Nim capabilities.</p>
+    <p itemprop="description">A Nim library for making lightweight Electron-like HTML/JS GUI apps, with full access to Nim capabilities.</p>
+    <div class="package-actions">
+      <button type="button" data-follow="Neel" hidden>☆ Follow</button>
+      <button type="button" data-compare="Neel">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=gui">gui</a>
+        <a class="tag" href="/categories/gui.html">gui</a>
       
-        <a class="tag" href="/?tag=nim">nim</a>
+        <a class="tag" href="/categories/nim.html">nim</a>
       
-        <a class="tag" href="/?tag=desktop-app">desktop-app</a>
+        <a class="tag" href="/categories/desktop-app.html">desktop-app</a>
       
-        <a class="tag" href="/?tag=electron">electron</a>
+        <a class="tag" href="/categories/electron.html">electron</a>
       
-        <a class="tag" href="/?tag=electron-app">electron-app</a>
+        <a class="tag" href="/categories/electron-app.html">electron-app</a>
       
-        <a class="tag" href="/?tag=desktop-application">desktop-application</a>
+        <a class="tag" href="/categories/desktop-application.html">desktop-application</a>
       
-        <a class="tag" href="/?tag=nim-language">nim-language</a>
+        <a class="tag" href="/categories/nim-language.html">nim-language</a>
       
-        <a class="tag" href="/?tag=nim-lang">nim-lang</a>
+        <a class="tag" href="/categories/nim-lang.html">nim-lang</a>
       
-        <a class="tag" href="/?tag=gui-application">gui-application</a>
+        <a class="tag" href="/categories/gui-application.html">gui-application</a>
       
     </div>
   </section>
@@ -123,15 +139,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Leon Lysak, Blane Lysak</dd>
-          <dt>Owner</dt> <dd>Niminem</dd>
+          <dt>Owner</dt> <dd><a href="/author/niminem.html">Niminem</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-11-23</dd>
           <dt>Stars</dt> <dd>266</dd>
           
           <dt>Forks</dt> <dd>9</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/Niminem/Neel/releases/tag/v2.2.0">v2.2.0</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.2.12</dd>
+          <dt>Development</dt> <dd>2.2.0</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/Niminem/Neel/releases/tag/v2.2.0">v2.2.0</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v2.2.0</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/Niminem/Neel/blob/HEAD/neel.nimble">neel.nimble</a></dd>
           
         </dl>
@@ -139,7 +160,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.2.12</a></li>
             
@@ -152,12 +173,31 @@
           <ul><li><a href="/pkg/nimium.html">nimium</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/Neel.xml">RSS</a> · <a href="/feed/pkg/Neel.atom.xml">Atom</a> · <a href="/api/v1/packages/Neel.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/Neel/version.svg" alt="Nim Directory · v2.2.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/Neel/version.svg)](https://nimble.eu.org/pkg/Neel.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/Neel/used.svg" alt="used by · 1">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/Neel/used.svg)](https://nimble.eu.org/pkg/Neel.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/Neel/nim.svg" alt="Nim · &gt;= 2.2.12">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/Neel/nim.svg)](https://nimble.eu.org/pkg/Neel.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/Neel/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/Neel/docs.svg)](https://nimble.eu.org/pkg/Neel.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/Neel/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/Neel/coverage.svg)](https://nimble.eu.org/pkg/Neel.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/Neel/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/Neel/dependencies.svg)](https://nimble.eu.org/pkg/Neel.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/Neel/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/Neel/builds.svg)](https://nimble.eu.org/pkg/Neel.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=Neel">Examples <span>7</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>19</span></a>
         
         <a href="https://github.com/Niminem/Neel/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -197,6 +237,11 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2020-09-30.</p><section class="ix-section"><h2>Development</h2><p>Year through 2026-12-23 · commits on the default branch and identified GitHub contributors. New contributors are compared to the prior year.</p><dl class="ix-metrics"><div><dt>Commits · 30d</dt><dd>0</dd></div><div><dt>90d</dt><dd>76</dd></div><div><dt>365d</dt><dd>76</dd></div><div><dt>Active days</dt><dd>9</dd></div><div><dt>Contributors</dt><dd>1</dd></div><div><dt>New</dt><dd>1</dd></div></dl><svg class="ix-calendar" viewBox="0 0 530 70" role="img" aria-label="Commit activity by day, 2025-12-24 to 2026-12-23"><rect x="400" y="20" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-10-02 · 1</title></rect><rect x="410" y="10" width="9" height="9" rx="1.5" opacity="1"><title>2026-10-08 · 9</title></rect><rect x="410" y="20" width="9" height="9" rx="1.5" opacity="1"><title>2026-10-09 · 6</title></rect><rect x="410" y="50" width="9" height="9" rx="1.5" opacity="1"><title>2026-10-12 · 18</title></rect><rect x="410" y="60" width="9" height="9" rx="1.5" opacity="1"><title>2026-10-13 · 6</title></rect><rect x="420" y="0" width="9" height="9" rx="1.5" opacity="0.85"><title>2026-10-14 · 3</title></rect><rect x="420" y="10" width="9" height="9" rx="1.5" opacity="1"><title>2026-10-15 · 15</title></rect><rect x="420" y="20" width="9" height="9" rx="1.5" opacity="1"><title>2026-10-16 · 11</title></rect><rect x="470" y="50" width="9" height="9" rx="1.5" opacity="1"><title>2026-11-23 · 7</title></rect></svg>
+    <details><summary>Commit counts by active day</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Commits">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Commits</th></tr></thead>
+    <tbody><tr><td>2026-10-02</td><td>1</td></tr><tr><td>2026-10-08</td><td>9</td></tr><tr><td>2026-10-09</td><td>6</td></tr><tr><td>2026-10-12</td><td>18</td></tr><tr><td>2026-10-13</td><td>6</td></tr><tr><td>2026-10-14</td><td>3</td></tr><tr><td>2026-10-15</td><td>15</td></tr><tr><td>2026-10-16</td><td>11</td></tr><tr><td>2026-11-23</td><td>7</td></tr></tbody></table>
+  </div></div></details></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-23 · median hours for replies, closes and merges. </p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>1</dd></div><div><dt>Issues closed</dt><dd>0</dd></div><div><dt>First reply · h</dt><dd>—</dd></div><div><dt>Issue close · h</dt><dd>—</dd></div><div><dt>PR merge · h</dt><dd>—</dd></div><div><dt>PR reply rate</dt><dd>—</dd></div><div><dt>Oldest open · days</dt><dd>2,111</dd></div></dl></section><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>3</dd></div><div><dt>Median days apart</dt><dd>20.5</dd></div><div><dt>Days since last</dt><dd>30</dd></div><div><dt>Commits since release</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>1</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>1</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>7</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -209,133 +254,133 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/Niminem/Neel/releases/tag/v2.2.0">v2.2.0</a><time datetime="2026-11-23">2026-11-23</time></td>
+          <td><a href="/versions/Neel/v2.2.0.html">v2.2.0</a> <a href="https://github.com/Niminem/Neel/releases/tag/v2.2.0" aria-label="Release notes for v2.2.0">↗</a><time datetime="2026-11-23">2026-11-23</time></td>
           <td>2026-11-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Niminem/Neel/releases/tag/v2.1.0">v2.1.0</a><time datetime="2026-10-16">2026-10-16</time></td>
+          <td><a href="/versions/Neel/v2.1.0.html">v2.1.0</a> <a href="https://github.com/Niminem/Neel/releases/tag/v2.1.0" aria-label="Release notes for v2.1.0">↗</a><time datetime="2026-10-16">2026-10-16</time></td>
           <td>2026-10-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Niminem/Neel/releases/tag/2.0.0">2.0.0</a><time datetime="2026-10-13">2026-10-13</time></td>
+          <td><a href="/versions/Neel/2.0.0.html">2.0.0</a> <a href="https://github.com/Niminem/Neel/releases/tag/2.0.0" aria-label="Release notes for 2.0.0">↗</a><time datetime="2026-10-13">2026-10-13</time></td>
           <td>2026-10-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Niminem/Neel/releases/tag/v1.1.0">v1.1.0</a><time datetime="2023-11-01">2023-11-01</time></td>
+          <td><a href="/versions/Neel/v1.1.0.html">v1.1.0</a> <a href="https://github.com/Niminem/Neel/releases/tag/v1.1.0" aria-label="Release notes for v1.1.0">↗</a><time datetime="2023-11-01">2023-11-01</time></td>
           <td>2023-11-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Niminem/Neel/releases/tag/v1.0.2">v1.0.2</a><time datetime="2023-10-30">2023-10-30</time></td>
+          <td><a href="/versions/Neel/v1.0.2.html">v1.0.2</a> <a href="https://github.com/Niminem/Neel/releases/tag/v1.0.2" aria-label="Release notes for v1.0.2">↗</a><time datetime="2023-10-30">2023-10-30</time></td>
           <td>2023-10-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Niminem/Neel/releases/tag/v1.0.1">v1.0.1</a><time datetime="2023-10-29">2023-10-29</time></td>
+          <td><a href="/versions/Neel/v1.0.1.html">v1.0.1</a> <a href="https://github.com/Niminem/Neel/releases/tag/v1.0.1" aria-label="Release notes for v1.0.1">↗</a><time datetime="2023-10-29">2023-10-29</time></td>
           <td>2023-10-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Niminem/Neel/releases/tag/v1.0.0">v1.0.0</a><time datetime="2023-10-28">2023-10-28</time></td>
+          <td><a href="/versions/Neel/v1.0.0.html">v1.0.0</a> <a href="https://github.com/Niminem/Neel/releases/tag/v1.0.0" aria-label="Release notes for v1.0.0">↗</a><time datetime="2023-10-28">2023-10-28</time></td>
           <td>2023-10-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Niminem/Neel/releases/tag/v0.4.0">v0.4.0</a><time datetime="2021-06-24">2021-06-24</time></td>
+          <td><a href="/versions/Neel/v0.4.0.html">v0.4.0</a> <a href="https://github.com/Niminem/Neel/releases/tag/v0.4.0" aria-label="Release notes for v0.4.0">↗</a><time datetime="2021-06-24">2021-06-24</time></td>
           <td>2021-06-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Niminem/Neel/releases/tag/v0.3.2">v0.3.2</a><time datetime="2021-06-07">2021-06-07</time></td>
+          <td><a href="/versions/Neel/v0.3.2.html">v0.3.2</a> <a href="https://github.com/Niminem/Neel/releases/tag/v0.3.2" aria-label="Release notes for v0.3.2">↗</a><time datetime="2021-06-07">2021-06-07</time></td>
           <td>2021-06-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Niminem/Neel/releases/tag/v0.3.1">v0.3.1</a><time datetime="2021-06-06">2021-06-06</time></td>
+          <td><a href="/versions/Neel/v0.3.1.html">v0.3.1</a> <a href="https://github.com/Niminem/Neel/releases/tag/v0.3.1" aria-label="Release notes for v0.3.1">↗</a><time datetime="2021-06-06">2021-06-06</time></td>
           <td>2021-06-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Niminem/Neel/releases/tag/v0.3.0">v0.3.0</a><time datetime="2021-04-05">2021-04-05</time></td>
+          <td><a href="/versions/Neel/v0.3.0.html">v0.3.0</a> <a href="https://github.com/Niminem/Neel/releases/tag/v0.3.0" aria-label="Release notes for v0.3.0">↗</a><time datetime="2021-04-05">2021-04-05</time></td>
           <td>2021-04-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Niminem/Neel/releases/tag/v0.2.7">v0.2.7</a><time datetime="2020-12-07">2020-12-07</time></td>
+          <td><a href="/versions/Neel/v0.2.7.html">v0.2.7</a> <a href="https://github.com/Niminem/Neel/releases/tag/v0.2.7" aria-label="Release notes for v0.2.7">↗</a><time datetime="2020-12-07">2020-12-07</time></td>
           <td>2020-12-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Niminem/Neel/releases/tag/v0.2.6">v0.2.6</a><time datetime="2020-12-04">2020-12-04</time></td>
+          <td><a href="/versions/Neel/v0.2.6.html">v0.2.6</a> <a href="https://github.com/Niminem/Neel/releases/tag/v0.2.6" aria-label="Release notes for v0.2.6">↗</a><time datetime="2020-12-04">2020-12-04</time></td>
           <td>2020-12-04</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Niminem/Neel/releases/tag/v0.2.5">v0.2.5</a><time datetime="2020-10-21">2020-10-21</time></td>
+          <td><a href="/versions/Neel/v0.2.5.html">v0.2.5</a> <a href="https://github.com/Niminem/Neel/releases/tag/v0.2.5" aria-label="Release notes for v0.2.5">↗</a><time datetime="2020-10-21">2020-10-21</time></td>
           <td>2020-10-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Niminem/Neel/releases/tag/v0.2.4">v0.2.4</a><time datetime="2020-10-20">2020-10-20</time></td>
+          <td><a href="/versions/Neel/v0.2.4.html">v0.2.4</a> <a href="https://github.com/Niminem/Neel/releases/tag/v0.2.4" aria-label="Release notes for v0.2.4">↗</a><time datetime="2020-10-20">2020-10-20</time></td>
           <td>2020-10-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Niminem/Neel/releases/tag/v0.2.3">v0.2.3</a><time datetime="2020-10-20">2020-10-20</time></td>
+          <td><a href="/versions/Neel/v0.2.3.html">v0.2.3</a> <a href="https://github.com/Niminem/Neel/releases/tag/v0.2.3" aria-label="Release notes for v0.2.3">↗</a><time datetime="2020-10-20">2020-10-20</time></td>
           <td>2020-10-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Niminem/Neel/releases/tag/v0.2.2">v0.2.2</a><time datetime="2020-10-16">2020-10-16</time></td>
+          <td><a href="/versions/Neel/v0.2.2.html">v0.2.2</a> <a href="https://github.com/Niminem/Neel/releases/tag/v0.2.2" aria-label="Release notes for v0.2.2">↗</a><time datetime="2020-10-16">2020-10-16</time></td>
           <td>2020-10-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Niminem/Neel/releases/tag/v0.2.1">v0.2.1</a><time datetime="2020-10-16">2020-10-16</time></td>
+          <td><a href="/versions/Neel/v0.2.1.html">v0.2.1</a> <a href="https://github.com/Niminem/Neel/releases/tag/v0.2.1" aria-label="Release notes for v0.2.1">↗</a><time datetime="2020-10-16">2020-10-16</time></td>
           <td>2020-10-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Niminem/Neel/releases/tag/0.2.0">0.2.0</a><time datetime="2020-10-16">2020-10-16</time></td>
+          <td><a href="/versions/Neel/0.2.0.html">0.2.0</a> <a href="https://github.com/Niminem/Neel/releases/tag/0.2.0" aria-label="Release notes for 0.2.0">↗</a><time datetime="2020-10-16">2020-10-16</time></td>
           <td>2020-10-16</td>
           <td>—</td>
           
@@ -347,6 +392,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>1</dd></dl>
+    
+    
+    <a href="/compare.html?packages=Neel#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to Neel</h3><ul><li><a href="/pkg/nimview.html">nimview</a> <small>#gui</small></li><li><a href="/pkg/pnimrp.html">pnimrp</a> <small>#nim-lang</small></li><li><a href="/pkg/nimx.html">nimx</a> <small>#gui</small></li></ul><a href="/compare.html?packages=Neel,nimview,pnimrp,nimx">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/nigui.html">nigui</a> <small>#gui</small></li><li><a href="/pkg/webgui.html">webgui</a> <small>#gui</small></li><li><a href="/pkg/merenda.html">merenda</a> <small>#gui</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/crowngui.html">crowngui</a> <small>#gui</small></li><li><a href="/pkg/libGTK4.html">libGTK4</a> <small>#gui</small></li><li><a href="/pkg/clay_board_style_system.html">clay_board_style_system</a> <small>#gui</small></li></ul></section><section><h3>Other projects by this owner</h3><ul><li><a href="/pkg/nasp.html">nasp</a></li><li><a href="/pkg/css3selectors.html">css3selectors</a></li><li><a href="/pkg/jschema.html">jschema</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-neel--htmljs-gui-library-for-nim">Neel | HTML/JS GUI Library for Nim</h1>
@@ -784,7 +834,16 @@ initLock historyLock
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

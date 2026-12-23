@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,26 +59,33 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:vtable"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:vtable"
            data-pagefind-sort="catalog:2904" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">vtable</h1>
-      <span class="version">0.3.3</span>
+      <h1 itemprop="name">vtable</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/codehz/nim-vtable">
+      <span class="version">dev 0.3.3</span>
       
       
     </div>
-    <p>Implement dynamic dispatch through vtable, should works for dynlib.</p>
+    <p itemprop="description">Implement dynamic dispatch through vtable, should works for dynlib.</p>
+    <div class="package-actions">
+      <button type="button" data-follow="vtable" hidden>☆ Follow</button>
+      <button type="button" data-compare="vtable">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=oop">oop</a>
+        <a class="tag" href="/categories/oop.html">oop</a>
       
-        <a class="tag" href="/?tag=method">method</a>
+        <a class="tag" href="/categories/method.html">method</a>
       
-        <a class="tag" href="/?tag=vtable">vtable</a>
+        <a class="tag" href="/categories/vtable.html">vtable</a>
       
-        <a class="tag" href="/?tag=trait">trait</a>
+        <a class="tag" href="/categories/trait.html">trait</a>
       
     </div>
   </section>
@@ -113,14 +129,19 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>CodeHz</dd>
-          <dt>Owner</dt> <dd>codehz</dd>
+          <dt>Owner</dt> <dd><a href="/author/codehz.html">codehz</a></dd>
           <dt>License</dt> <dd>LGPL-3.0</dd>
           <dt>Last commit</dt> <dd>2020-12-31</dd>
           <dt>Stars</dt> <dd>9</dd>
           
           <dt>Forks</dt> <dd>0</dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.4.2</dd>
+          <dt>Development</dt> <dd>0.3.3</dd>
+          
+          <dt>Pre-release</dt> <dd><a href="https://github.com/codehz/nim-vtable/releases/tag/v0.1.0">v0.1.0</a></dd>
+          <dt>Latest Git tag</dt> <dd>v0.3.3</dd>
           
           <dt>Manifest</dt> <dd><a href="https://github.com/codehz/nim-vtable/blob/HEAD/vtable.nimble">vtable.nimble</a></dd>
           
@@ -129,7 +150,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.4.2</a></li>
             
@@ -142,12 +163,31 @@
           <ul><li><a href="/pkg/xmlio.html">xmlio</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/vtable.xml">RSS</a> · <a href="/feed/pkg/vtable.atom.xml">Atom</a> · <a href="/api/v1/packages/vtable.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/vtable/version.svg" alt="Nim Directory · dev 0.3.3">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/vtable/version.svg)](https://nimble.eu.org/pkg/vtable.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/vtable/used.svg" alt="used by · 1">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/vtable/used.svg)](https://nimble.eu.org/pkg/vtable.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/vtable/nim.svg" alt="Nim · &gt;= 1.4.2">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/vtable/nim.svg)](https://nimble.eu.org/pkg/vtable.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/vtable/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/vtable/docs.svg)](https://nimble.eu.org/pkg/vtable.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/vtable/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/vtable/coverage.svg)](https://nimble.eu.org/pkg/vtable.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/vtable/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/vtable/dependencies.svg)](https://nimble.eu.org/pkg/vtable.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/vtable/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/vtable/builds.svg)](https://nimble.eu.org/pkg/vtable.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=vtable">Examples <span>1</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>1</span></a>
         
         <a href="https://github.com/codehz/nim-vtable/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -183,6 +223,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2020-12-25.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>2,190</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>1</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>1</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -195,7 +236,7 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/codehz/nim-vtable/releases/tag/v0.1.0">v0.1.0</a> <small>Pre-release</small><time datetime="2020-12-24">2020-12-24</time></td>
+          <td><a href="/versions/vtable/v0.1.0.html">v0.1.0</a> <a href="https://github.com/codehz/nim-vtable/releases/tag/v0.1.0" aria-label="Release notes for v0.1.0">↗</a> <small>Pre-release</small><time datetime="2020-12-24">2020-12-24</time></td>
           <td>2020-12-24</td>
           <td>—</td>
           
@@ -207,6 +248,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>1</dd></dl>
+    
+    
+    <a href="/compare.html?packages=vtable#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to vtable</h3><ul><li><a href="/pkg/traitor.html">traitor</a> <small>#vtable</small></li><li><a href="/pkg/classes.html">classes</a> <small>#oop</small></li><li><a href="/pkg/nimcls.html">nimcls</a> <small>#oop</small></li></ul><a href="/compare.html?packages=vtable,traitor,classes,nimcls">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/oolib.html">oolib</a> <small>#oop</small></li><li><a href="/pkg/oop_utils.html">oop_utils</a> <small>#oop</small></li><li><a href="/pkg/neoid.html">neoid</a> <small>works</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/nimcso.html">nimcso</a> <small>implement</small></li><li><a href="/pkg/dynasm.html">dynasm</a> <small>dynamic</small></li><li><a href="/pkg/intrashell.html">intrashell</a> <small>dynamic</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/xmlio.html">xmlio</a></li><li><a href="/pkg/easy_sqlite3.html">easy_sqlite3</a></li><li><a href="/pkg/dslutils.html">dslutils</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-vtable-for-nim">vtable for nim</h1>
@@ -255,7 +301,16 @@ check <span class="hljs-number">3</span> == testmethod(newMyClass(<span class="h
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

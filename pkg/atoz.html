@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,26 +59,33 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:atoz"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:atoz"
            data-pagefind-sort="catalog:164" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">atoz</h1>
-      <span class="version">2.803.0</span>
+      <h1 itemprop="name">atoz</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/disruptek/atoz">
+      <span class="version">dev 2.803.0</span>
       
       
     </div>
-    <p>Amazon Web Services (AWS) APIs</p>
+    <p itemprop="description">Amazon Web Services (AWS) APIs</p>
+    <div class="package-actions">
+      <button type="button" data-follow="atoz" hidden>☆ Follow</button>
+      <button type="button" data-compare="atoz">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=aws">aws</a>
+        <a class="tag" href="/categories/aws.html">aws</a>
       
-        <a class="tag" href="/?tag=api">api</a>
+        <a class="tag" href="/categories/api.html">api</a>
       
-        <a class="tag" href="/?tag=cloud">cloud</a>
+        <a class="tag" href="/categories/cloud.html">cloud</a>
       
-        <a class="tag" href="/?tag=amazon">amazon</a>
+        <a class="tag" href="/categories/amazon.html">amazon</a>
       
     </div>
   </section>
@@ -113,15 +129,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>disruptek</dd>
-          <dt>Owner</dt> <dd>disruptek</dd>
+          <dt>Owner</dt> <dd><a href="/author/disruptek.html">disruptek</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-04-17</dd>
           <dt>Stars</dt> <dd>47</dd>
           
           <dt>Forks</dt> <dd>5</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/disruptek/atoz/releases/tag/2.803.0">2.803.0</a></dd>
+          
+          <dt>Development</dt> <dd>2.803.0</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/disruptek/atoz/releases/tag/2.803.0">2.803.0</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>2.803.0</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/disruptek/atoz/blob/HEAD/atoz.nimble">atoz.nimble</a></dd>
           
         </dl>
@@ -129,7 +150,7 @@
       
         <details class="related">
           <summary>Requirements (4)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/sigv4.html">sigv4 &gt;= 1.3.0 &amp; &lt; 2.0.0</a></li>
             
@@ -143,12 +164,31 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/atoz.xml">RSS</a> · <a href="/feed/pkg/atoz.atom.xml">Atom</a> · <a href="/api/v1/packages/atoz.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/atoz/version.svg" alt="Nim Directory · 2.803.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/atoz/version.svg)](https://nimble.eu.org/pkg/atoz.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/atoz/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/atoz/used.svg)](https://nimble.eu.org/pkg/atoz.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/atoz/nim.svg" alt="Nim · unknown">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/atoz/nim.svg)](https://nimble.eu.org/pkg/atoz.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/atoz/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/atoz/docs.svg)](https://nimble.eu.org/pkg/atoz.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/atoz/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/atoz/coverage.svg)](https://nimble.eu.org/pkg/atoz.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/atoz/dependencies.svg" alt="dependencies · 4">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/atoz/dependencies.svg)](https://nimble.eu.org/pkg/atoz.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/atoz/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/atoz/builds.svg)](https://nimble.eu.org/pkg/atoz.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=atoz">Examples <span>1</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>47</span></a>
         
         <a href="https://github.com/disruptek/atoz/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -188,6 +228,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2019-09-21.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>1</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>250</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>1</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -200,329 +241,329 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2.803.0">2.803.0</a><time datetime="2026-04-17">2026-04-17</time></td>
+          <td><a href="/versions/atoz/2.803.0.html">2.803.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2.803.0" aria-label="Release notes for 2.803.0">↗</a><time datetime="2026-04-17">2026-04-17</time></td>
           <td>2026-04-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2626.4.0">2626.4.0</a><time datetime="2022-02-05">2022-02-05</time></td>
+          <td><a href="/versions/atoz/2626.4.0.html">2626.4.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2626.4.0" aria-label="Release notes for 2626.4.0">↗</a><time datetime="2022-02-05">2022-02-05</time></td>
           <td>2022-02-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2626.1.0">2626.1.0</a><time datetime="2020-06-25">2020-06-25</time></td>
+          <td><a href="/versions/atoz/2626.1.0.html">2626.1.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2626.1.0" aria-label="Release notes for 2626.1.0">↗</a><time datetime="2020-06-25">2020-06-25</time></td>
           <td>2020-06-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2626.0.0">2626.0.0</a><time datetime="2020-02-27">2020-02-27</time></td>
+          <td><a href="/versions/atoz/2626.0.0.html">2626.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2626.0.0" aria-label="Release notes for 2626.0.0">↗</a><time datetime="2020-02-27">2020-02-27</time></td>
           <td>2020-02-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2622.0.0">2622.0.0</a><time datetime="2020-02-23">2020-02-23</time></td>
+          <td><a href="/versions/atoz/2622.0.0.html">2622.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2622.0.0" aria-label="Release notes for 2622.0.0">↗</a><time datetime="2020-02-23">2020-02-23</time></td>
           <td>2020-02-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2621.0.0">2621.0.0</a><time datetime="2020-02-19">2020-02-19</time></td>
+          <td><a href="/versions/atoz/2621.0.0.html">2621.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2621.0.0" aria-label="Release notes for 2621.0.0">↗</a><time datetime="2020-02-19">2020-02-19</time></td>
           <td>2020-02-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2619.0.1">2619.0.1</a><time datetime="2020-02-17">2020-02-17</time></td>
+          <td><a href="/versions/atoz/2619.0.1.html">2619.0.1</a> <a href="https://github.com/disruptek/atoz/releases/tag/2619.0.1" aria-label="Release notes for 2619.0.1">↗</a><time datetime="2020-02-17">2020-02-17</time></td>
           <td>2020-02-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2619.0.0">2619.0.0</a><time datetime="2020-02-16">2020-02-16</time></td>
+          <td><a href="/versions/atoz/2619.0.0.html">2619.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2619.0.0" aria-label="Release notes for 2619.0.0">↗</a><time datetime="2020-02-16">2020-02-16</time></td>
           <td>2020-02-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2618.0.0">2618.0.0</a><time datetime="2020-02-13">2020-02-13</time></td>
+          <td><a href="/versions/atoz/2618.0.0.html">2618.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2618.0.0" aria-label="Release notes for 2618.0.0">↗</a><time datetime="2020-02-13">2020-02-13</time></td>
           <td>2020-02-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2617.0.0">2617.0.0</a><time datetime="2020-02-13">2020-02-13</time></td>
+          <td><a href="/versions/atoz/2617.0.0.html">2617.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2617.0.0" aria-label="Release notes for 2617.0.0">↗</a><time datetime="2020-02-13">2020-02-13</time></td>
           <td>2020-02-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2616.0.0">2616.0.0</a><time datetime="2020-02-12">2020-02-12</time></td>
+          <td><a href="/versions/atoz/2616.0.0.html">2616.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2616.0.0" aria-label="Release notes for 2616.0.0">↗</a><time datetime="2020-02-12">2020-02-12</time></td>
           <td>2020-02-12</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2614.0.1">2614.0.1</a><time datetime="2020-02-08">2020-02-08</time></td>
+          <td><a href="/versions/atoz/2614.0.1.html">2614.0.1</a> <a href="https://github.com/disruptek/atoz/releases/tag/2614.0.1" aria-label="Release notes for 2614.0.1">↗</a><time datetime="2020-02-08">2020-02-08</time></td>
           <td>2020-02-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2614.0.0">2614.0.0</a><time datetime="2020-02-08">2020-02-08</time></td>
+          <td><a href="/versions/atoz/2614.0.0.html">2614.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2614.0.0" aria-label="Release notes for 2614.0.0">↗</a><time datetime="2020-02-08">2020-02-08</time></td>
           <td>2020-02-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2613.0.0">2613.0.0</a><time datetime="2020-02-07">2020-02-07</time></td>
+          <td><a href="/versions/atoz/2613.0.0.html">2613.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2613.0.0" aria-label="Release notes for 2613.0.0">↗</a><time datetime="2020-02-07">2020-02-07</time></td>
           <td>2020-02-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2612.0.0">2612.0.0</a><time datetime="2020-02-05">2020-02-05</time></td>
+          <td><a href="/versions/atoz/2612.0.0.html">2612.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2612.0.0" aria-label="Release notes for 2612.0.0">↗</a><time datetime="2020-02-05">2020-02-05</time></td>
           <td>2020-02-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2610.0.0">2610.0.0</a><time datetime="2020-01-26">2020-01-26</time></td>
+          <td><a href="/versions/atoz/2610.0.0.html">2610.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2610.0.0" aria-label="Release notes for 2610.0.0">↗</a><time datetime="2020-01-26">2020-01-26</time></td>
           <td>2020-01-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2609.0.1">2609.0.1</a><time datetime="2020-01-24">2020-01-24</time></td>
+          <td><a href="/versions/atoz/2609.0.1.html">2609.0.1</a> <a href="https://github.com/disruptek/atoz/releases/tag/2609.0.1" aria-label="Release notes for 2609.0.1">↗</a><time datetime="2020-01-24">2020-01-24</time></td>
           <td>2020-01-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2606.0.1">2606.0.1</a><time datetime="2020-01-21">2020-01-21</time></td>
+          <td><a href="/versions/atoz/2606.0.1.html">2606.0.1</a> <a href="https://github.com/disruptek/atoz/releases/tag/2606.0.1" aria-label="Release notes for 2606.0.1">↗</a><time datetime="2020-01-21">2020-01-21</time></td>
           <td>2020-01-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2606.0.0">2606.0.0</a><time datetime="2020-01-20">2020-01-20</time></td>
+          <td><a href="/versions/atoz/2606.0.0.html">2606.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2606.0.0" aria-label="Release notes for 2606.0.0">↗</a><time datetime="2020-01-20">2020-01-20</time></td>
           <td>2020-01-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2605.0.0">2605.0.0</a><time datetime="2020-01-17">2020-01-17</time></td>
+          <td><a href="/versions/atoz/2605.0.0.html">2605.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2605.0.0" aria-label="Release notes for 2605.0.0">↗</a><time datetime="2020-01-17">2020-01-17</time></td>
           <td>2020-01-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2604.0.0">2604.0.0</a><time datetime="2020-01-16">2020-01-16</time></td>
+          <td><a href="/versions/atoz/2604.0.0.html">2604.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2604.0.0" aria-label="Release notes for 2604.0.0">↗</a><time datetime="2020-01-16">2020-01-16</time></td>
           <td>2020-01-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2603.0.0">2603.0.0</a><time datetime="2020-01-16">2020-01-16</time></td>
+          <td><a href="/versions/atoz/2603.0.0.html">2603.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2603.0.0" aria-label="Release notes for 2603.0.0">↗</a><time datetime="2020-01-16">2020-01-16</time></td>
           <td>2020-01-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2602.0.0">2602.0.0</a><time datetime="2020-01-14">2020-01-14</time></td>
+          <td><a href="/versions/atoz/2602.0.0.html">2602.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2602.0.0" aria-label="Release notes for 2602.0.0">↗</a><time datetime="2020-01-14">2020-01-14</time></td>
           <td>2020-01-14</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2601.0.0">2601.0.0</a><time datetime="2020-01-11">2020-01-11</time></td>
+          <td><a href="/versions/atoz/2601.0.0.html">2601.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2601.0.0" aria-label="Release notes for 2601.0.0">↗</a><time datetime="2020-01-11">2020-01-11</time></td>
           <td>2020-01-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2600.0.0">2600.0.0</a><time datetime="2020-01-09">2020-01-09</time></td>
+          <td><a href="/versions/atoz/2600.0.0.html">2600.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2600.0.0" aria-label="Release notes for 2600.0.0">↗</a><time datetime="2020-01-09">2020-01-09</time></td>
           <td>2020-01-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2599.0.0">2599.0.0</a><time datetime="2020-01-08">2020-01-08</time></td>
+          <td><a href="/versions/atoz/2599.0.0.html">2599.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2599.0.0" aria-label="Release notes for 2599.0.0">↗</a><time datetime="2020-01-08">2020-01-08</time></td>
           <td>2020-01-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2597.0.0">2597.0.0</a><time datetime="2020-01-04">2020-01-04</time></td>
+          <td><a href="/versions/atoz/2597.0.0.html">2597.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2597.0.0" aria-label="Release notes for 2597.0.0">↗</a><time datetime="2020-01-04">2020-01-04</time></td>
           <td>2020-01-04</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2596.0.0">2596.0.0</a><time datetime="2020-01-02">2020-01-02</time></td>
+          <td><a href="/versions/atoz/2596.0.0.html">2596.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2596.0.0" aria-label="Release notes for 2596.0.0">↗</a><time datetime="2020-01-02">2020-01-02</time></td>
           <td>2020-01-02</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2595.0.0">2595.0.0</a><time datetime="2019-12-23">2019-12-23</time></td>
+          <td><a href="/versions/atoz/2595.0.0.html">2595.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2595.0.0" aria-label="Release notes for 2595.0.0">↗</a><time datetime="2019-12-23">2019-12-23</time></td>
           <td>2019-12-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2590.0.0">2590.0.0</a><time datetime="2019-12-16">2019-12-16</time></td>
+          <td><a href="/versions/atoz/2590.0.0.html">2590.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2590.0.0" aria-label="Release notes for 2590.0.0">↗</a><time datetime="2019-12-16">2019-12-16</time></td>
           <td>2019-12-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2587.0.0">2587.0.0</a><time datetime="2019-12-11">2019-12-11</time></td>
+          <td><a href="/versions/atoz/2587.0.0.html">2587.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2587.0.0" aria-label="Release notes for 2587.0.0">↗</a><time datetime="2019-12-11">2019-12-11</time></td>
           <td>2019-12-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2580.0.0">2580.0.0</a><time datetime="2019-11-28">2019-11-28</time></td>
+          <td><a href="/versions/atoz/2580.0.0.html">2580.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2580.0.0" aria-label="Release notes for 2580.0.0">↗</a><time datetime="2019-11-28">2019-11-28</time></td>
           <td>2019-11-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2579.0.1">2579.0.1</a><time datetime="2019-11-27">2019-11-27</time></td>
+          <td><a href="/versions/atoz/2579.0.1.html">2579.0.1</a> <a href="https://github.com/disruptek/atoz/releases/tag/2579.0.1" aria-label="Release notes for 2579.0.1">↗</a><time datetime="2019-11-27">2019-11-27</time></td>
           <td>2019-11-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2579.0.0">2579.0.0</a><time datetime="2019-11-27">2019-11-27</time></td>
+          <td><a href="/versions/atoz/2579.0.0.html">2579.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2579.0.0" aria-label="Release notes for 2579.0.0">↗</a><time datetime="2019-11-27">2019-11-27</time></td>
           <td>2019-11-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2572.0.1">2572.0.1</a><time datetime="2019-11-15">2019-11-15</time></td>
+          <td><a href="/versions/atoz/2572.0.1.html">2572.0.1</a> <a href="https://github.com/disruptek/atoz/releases/tag/2572.0.1" aria-label="Release notes for 2572.0.1">↗</a><time datetime="2019-11-15">2019-11-15</time></td>
           <td>2019-11-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2571.0.0">2571.0.0</a><time datetime="2019-11-14">2019-11-14</time></td>
+          <td><a href="/versions/atoz/2571.0.0.html">2571.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2571.0.0" aria-label="Release notes for 2571.0.0">↗</a><time datetime="2019-11-14">2019-11-14</time></td>
           <td>2019-11-14</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2570.0.0">2570.0.0</a><time datetime="2019-11-13">2019-11-13</time></td>
+          <td><a href="/versions/atoz/2570.0.0.html">2570.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2570.0.0" aria-label="Release notes for 2570.0.0">↗</a><time datetime="2019-11-13">2019-11-13</time></td>
           <td>2019-11-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2561.0.1">2561.0.1</a><time datetime="2019-11-05">2019-11-05</time></td>
+          <td><a href="/versions/atoz/2561.0.1.html">2561.0.1</a> <a href="https://github.com/disruptek/atoz/releases/tag/2561.0.1" aria-label="Release notes for 2561.0.1">↗</a><time datetime="2019-11-05">2019-11-05</time></td>
           <td>2019-11-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2561.0.0">2561.0.0</a><time datetime="2019-11-01">2019-11-01</time></td>
+          <td><a href="/versions/atoz/2561.0.0.html">2561.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2561.0.0" aria-label="Release notes for 2561.0.0">↗</a><time datetime="2019-11-01">2019-11-01</time></td>
           <td>2019-11-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2556.0.1">2556.0.1</a><time datetime="2019-10-29">2019-10-29</time></td>
+          <td><a href="/versions/atoz/2556.0.1.html">2556.0.1</a> <a href="https://github.com/disruptek/atoz/releases/tag/2556.0.1" aria-label="Release notes for 2556.0.1">↗</a><time datetime="2019-10-29">2019-10-29</time></td>
           <td>2019-10-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2556.0.0">2556.0.0</a><time datetime="2019-10-28">2019-10-28</time></td>
+          <td><a href="/versions/atoz/2556.0.0.html">2556.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2556.0.0" aria-label="Release notes for 2556.0.0">↗</a><time datetime="2019-10-28">2019-10-28</time></td>
           <td>2019-10-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2543.0.1">2543.0.1</a><time datetime="2019-10-20">2019-10-20</time></td>
+          <td><a href="/versions/atoz/2543.0.1.html">2543.0.1</a> <a href="https://github.com/disruptek/atoz/releases/tag/2543.0.1" aria-label="Release notes for 2543.0.1">↗</a><time datetime="2019-10-20">2019-10-20</time></td>
           <td>2019-10-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2543.0.0">2543.0.0</a><time datetime="2019-10-10">2019-10-10</time></td>
+          <td><a href="/versions/atoz/2543.0.0.html">2543.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/2543.0.0" aria-label="Release notes for 2543.0.0">↗</a><time datetime="2019-10-10">2019-10-10</time></td>
           <td>2019-10-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2538.0.1">2538.0.1</a><time datetime="2019-09-29">2019-09-29</time></td>
+          <td><a href="/versions/atoz/2538.0.1.html">2538.0.1</a> <a href="https://github.com/disruptek/atoz/releases/tag/2538.0.1" aria-label="Release notes for 2538.0.1">↗</a><time datetime="2019-09-29">2019-09-29</time></td>
           <td>2019-09-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/2533.0.1">2533.0.1</a><time datetime="2019-09-23">2019-09-23</time></td>
+          <td><a href="/versions/atoz/2533.0.1.html">2533.0.1</a> <a href="https://github.com/disruptek/atoz/releases/tag/2533.0.1" aria-label="Release notes for 2533.0.1">↗</a><time datetime="2019-09-23">2019-09-23</time></td>
           <td>2019-09-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/1.0.3">1.0.3</a><time datetime="2019-09-22">2019-09-22</time></td>
+          <td><a href="/versions/atoz/1.0.3.html">1.0.3</a> <a href="https://github.com/disruptek/atoz/releases/tag/1.0.3" aria-label="Release notes for 1.0.3">↗</a><time datetime="2019-09-22">2019-09-22</time></td>
           <td>2019-09-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/disruptek/atoz/releases/tag/1.0.0">1.0.0</a><time datetime="2019-09-19">2019-09-19</time></td>
+          <td><a href="/versions/atoz/1.0.0.html">1.0.0</a> <a href="https://github.com/disruptek/atoz/releases/tag/1.0.0" aria-label="Release notes for 1.0.0">↗</a><time datetime="2019-09-19">2019-09-19</time></td>
           <td>2019-09-19</td>
           <td>—</td>
           
@@ -534,6 +575,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>3</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>3</dd><dt>Maximum depth</dt><dd>2</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>2</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=atoz#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to atoz</h3><ul><li><a href="/pkg/aws_sdk.html">aws_sdk</a> <small>#aws</small></li><li><a href="/pkg/awsS3.html">awsS3</a> <small>#aws</small></li><li><a href="/pkg/depot.html">depot</a> <small>#aws</small></li></ul><a href="/compare.html?packages=atoz,aws_sdk,awsS3,depot">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/gcplat.html">gcplat</a> <small>#api</small></li><li><a href="/pkg/bluu.html">bluu</a> <small>#api</small></li><li><a href="/pkg/awsSTS.html">awsSTS</a> <small>#aws</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/openapi.html">openapi</a> <small>uses npeg</small></li><li><a href="/pkg/aws.html">aws</a> <small>#aws</small></li><li><a href="/pkg/awslambda.html">awslambda</a> <small>#aws</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/openapi.html">openapi</a></li><li><a href="/pkg/gcplat.html">gcplat</a></li><li><a href="/pkg/bluu.html">bluu</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-atoz">atoz</h1>
@@ -594,7 +640,16 @@ elle build.lisp nim sqs    <span class="hljs-comment"># single service</span></c
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

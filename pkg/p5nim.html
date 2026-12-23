@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,30 +59,37 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:p5nim"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:p5nim"
            data-pagefind-sort="catalog:2053" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">p5nim</h1>
-      <span class="version">0.1.0</span>
+      <h1 itemprop="name">p5nim</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/pietroppeter/p5nim">
+      <span class="version">dev 0.1.0</span>
       
       
     </div>
-    <p>Nim bindings for p5.js.</p>
+    <p itemprop="description">Nim bindings for p5.js.</p>
+    <div class="package-actions">
+      <button type="button" data-follow="p5nim" hidden>☆ Follow</button>
+      <button type="button" data-compare="p5nim">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=p5">p5</a>
+        <a class="tag" href="/categories/p5.html">p5</a>
       
-        <a class="tag" href="/?tag=javascript">javascript</a>
+        <a class="tag" href="/categories/javascript.html">javascript</a>
       
-        <a class="tag" href="/?tag=creative">creative</a>
+        <a class="tag" href="/categories/creative.html">creative</a>
       
-        <a class="tag" href="/?tag=coding">coding</a>
+        <a class="tag" href="/categories/coding.html">coding</a>
       
-        <a class="tag" href="/?tag=processing">processing</a>
+        <a class="tag" href="/categories/processing.html">processing</a>
       
-        <a class="tag" href="/?tag=library">library</a>
+        <a class="tag" href="/categories/library.html">library</a>
       
     </div>
   </section>
@@ -117,14 +133,19 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Jacob Romano, Pietro Peterlongo</dd>
-          <dt>Owner</dt> <dd>pietroppeter</dd>
+          <dt>Owner</dt> <dd><a href="/author/pietroppeter.html">pietroppeter</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2023-06-09</dd>
           <dt>Stars</dt> <dd>63</dd>
           
           <dt>Forks</dt> <dd>4</dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.6.0</dd>
+          <dt>Development</dt> <dd>0.1.0</dd>
+          
+          
+          
           
           <dt>Manifest</dt> <dd><a href="https://github.com/pietroppeter/p5nim/blob/HEAD/p5.nimble">p5.nimble</a></dd>
           <dt>Aliases</dt> <dd>nimp5</dd>
@@ -133,7 +154,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.6.0</a></li>
             
@@ -141,12 +162,31 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/p5nim.xml">RSS</a> · <a href="/feed/pkg/p5nim.atom.xml">Atom</a> · <a href="/api/v1/packages/p5nim.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/p5nim/version.svg" alt="Nim Directory · dev 0.1.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/p5nim/version.svg)](https://nimble.eu.org/pkg/p5nim.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/p5nim/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/p5nim/used.svg)](https://nimble.eu.org/pkg/p5nim.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/p5nim/nim.svg" alt="Nim · &gt;= 1.6.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/p5nim/nim.svg)](https://nimble.eu.org/pkg/p5nim.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/p5nim/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/p5nim/docs.svg)](https://nimble.eu.org/pkg/p5nim.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/p5nim/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/p5nim/coverage.svg)](https://nimble.eu.org/pkg/p5nim.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/p5nim/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/p5nim/dependencies.svg)](https://nimble.eu.org/pkg/p5nim.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/p5nim/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/p5nim/builds.svg)](https://nimble.eu.org/pkg/p5nim.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=p5nim">Examples <span>2</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           
         
         <a href="https://github.com/pietroppeter/p5nim/blob/HEAD/README.MD" class="source-link" aria-label="View README source">Source ↗</a>
@@ -182,10 +222,19 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2018-02-19.</p><details><summary>Registry history</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Rename, Tag changes">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Rename</th><th scope="col">Tag changes</th></tr></thead>
+    <tbody><tr><td>2023-01-01</td><td>nimp5 → p5nim</td><td>—</td></tr></tbody></table>
+  </div></div></details><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>2</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=p5nim#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to p5nim</h3><ul><li><a href="/pkg/mvb.html">mvb</a> <small>#processing</small></li><li><a href="/pkg/javascriptcore.html">javascriptcore</a> <small>#javascript</small></li><li><a href="/pkg/metacall.html">metacall</a> <small>#javascript</small></li></ul><a href="/compare.html?packages=p5nim,mvb,javascriptcore,metacall">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/nimview.html">nimview</a> <small>#javascript</small></li><li><a href="/pkg/zopflipng.html">zopflipng</a> <small>#processing</small></li><li><a href="/pkg/nodejs.html">nodejs</a> <small>#javascript</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/jsbind.html">jsbind</a> <small>#javascript</small></li><li><a href="/pkg/openlayers.html">openlayers</a> <small>#javascript</small></li><li><a href="/pkg/NPython.html">NPython</a> <small>#javascript</small></li></ul></section><section><h3>Other projects by this owner</h3><ul><li><a href="/pkg/nimaki.html">nimaki</a></li><li><a href="/pkg/nimib.html">nimib</a></li><li><a href="/pkg/nimibook.html">nimibook</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme--p5nim">🌸👑 p5nim</h1>
@@ -323,7 +372,16 @@ This is actually something for which a solution should be found in this library 
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

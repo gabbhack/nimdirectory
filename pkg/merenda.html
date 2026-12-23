@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,34 +59,41 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:merenda"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:merenda"
            data-pagefind-sort="catalog:1373" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">merenda</h1>
-      <span class="version">0.39.1</span>
+      <h1 itemprop="name">merenda</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/elcritch/merenda">
+      <span class="version">dev 0.39.1</span>
       
       
     </div>
-    <p>full-featured pure Nim UI toolkit based on Cocoa</p>
+    <p itemprop="description">full-featured pure Nim UI toolkit based on Cocoa</p>
+    <div class="package-actions">
+      <button type="button" data-follow="merenda" hidden>☆ Follow</button>
+      <button type="button" data-compare="merenda">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=gui">gui</a>
+        <a class="tag" href="/categories/gui.html">gui</a>
       
-        <a class="tag" href="/?tag=ui">ui</a>
+        <a class="tag" href="/categories/ui.html">ui</a>
       
-        <a class="tag" href="/?tag=desktop">desktop</a>
+        <a class="tag" href="/categories/desktop.html">desktop</a>
       
-        <a class="tag" href="/?tag=cocoa">cocoa</a>
+        <a class="tag" href="/categories/cocoa.html">cocoa</a>
       
-        <a class="tag" href="/?tag=gnustep">gnustep</a>
+        <a class="tag" href="/categories/gnustep.html">gnustep</a>
       
-        <a class="tag" href="/?tag=openstep">openstep</a>
+        <a class="tag" href="/categories/openstep.html">openstep</a>
       
-        <a class="tag" href="/?tag=graphical-user-interface">graphical-user-interface</a>
+        <a class="tag" href="/categories/graphical-user-interface.html">graphical-user-interface</a>
       
-        <a class="tag" href="/?tag=themes">themes</a>
+        <a class="tag" href="/categories/themes.html">themes</a>
       
     </div>
   </section>
@@ -121,15 +137,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Jaremy Creechley</dd>
-          <dt>Owner</dt> <dd>elcritch</dd>
+          <dt>Owner</dt> <dd><a href="/author/elcritch.html">elcritch</a></dd>
           <dt>License</dt> <dd>BSD-3-Clause</dd>
           <dt>Last commit</dt> <dd>2026-12-22</dd>
           <dt>Stars</dt> <dd>46</dd>
           <dt>Asset downloads</dt> <dd><a href="#releases">939</a></dd>
           <dt>Forks</dt> <dd>7</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/elcritch/merenda/releases/tag/v0.39.0">v0.39.0</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.2.12</dd>
+          <dt>Development</dt> <dd>0.39.1</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/elcritch/merenda/releases/tag/v0.39.0">v0.39.0</a></dd>
+          <dt>Pre-release</dt> <dd><a href="https://github.com/elcritch/merenda/releases/tag/v0.39.1">v0.39.1</a></dd>
+          <dt>Latest Git tag</dt> <dd>v0.39.1</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/elcritch/merenda/blob/HEAD/merenda.nimble">merenda.nimble</a></dd>
           
         </dl>
@@ -137,7 +158,7 @@
       
         <details class="related">
           <summary>Requirements (21)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.2.12</a></li>
             
@@ -185,12 +206,31 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/merenda.xml">RSS</a> · <a href="/feed/pkg/merenda.atom.xml">Atom</a> · <a href="/api/v1/packages/merenda.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/merenda/version.svg" alt="Nim Directory · v0.39.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/merenda/version.svg)](https://nimble.eu.org/pkg/merenda.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/merenda/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/merenda/used.svg)](https://nimble.eu.org/pkg/merenda.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/merenda/nim.svg" alt="Nim · &gt;= 2.2.12">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/merenda/nim.svg)](https://nimble.eu.org/pkg/merenda.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/merenda/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/merenda/docs.svg)](https://nimble.eu.org/pkg/merenda.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/merenda/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/merenda/coverage.svg)](https://nimble.eu.org/pkg/merenda.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/merenda/dependencies.svg" alt="dependencies · 20">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/merenda/dependencies.svg)](https://nimble.eu.org/pkg/merenda.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/merenda/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/merenda/builds.svg)](https://nimble.eu.org/pkg/merenda.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=merenda">Examples <span>12</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>89</span></a>
         
         <a href="https://github.com/elcritch/merenda/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -207,6 +247,7 @@
     <p><a href="#releases">939 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
   
   
+  <div class="ix"><p>Registered in Nimble on 2026-08-12.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>89</dd></div><div><dt>Median days apart</dt><dd>1</dd></div><div><dt>Days since last</dt><dd>1</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>12</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   <p>No historical observations available yet.</p>
 </section>
 
@@ -240,623 +281,623 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.39.1">v0.39.1</a> <small>Pre-release</small><time datetime="2026-12-22">2026-12-22</time></td>
+          <td><a href="/versions/merenda/v0.39.1.html">v0.39.1</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.39.1" aria-label="Release notes for v0.39.1">↗</a> <small>Pre-release</small><time datetime="2026-12-22">2026-12-22</time></td>
           <td>2026-12-22</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.39.0">v0.39.0</a><time datetime="2026-12-22">2026-12-22</time></td>
+          <td><a href="/versions/merenda/v0.39.0.html">v0.39.0</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.39.0" aria-label="Release notes for v0.39.0">↗</a><time datetime="2026-12-22">2026-12-22</time></td>
           <td>2026-12-22</td>
           <td>14</td>
           <td>1.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.38.9">v0.38.9</a><time datetime="2026-12-22">2026-12-22</time></td>
+          <td><a href="/versions/merenda/v0.38.9.html">v0.38.9</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.38.9" aria-label="Release notes for v0.38.9">↗</a><time datetime="2026-12-22">2026-12-22</time></td>
           <td>2026-12-22</td>
           <td>40</td>
           <td>4.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.38.8">v0.38.8</a><time datetime="2026-12-21">2026-12-21</time></td>
+          <td><a href="/versions/merenda/v0.38.8.html">v0.38.8</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.38.8" aria-label="Release notes for v0.38.8">↗</a><time datetime="2026-12-21">2026-12-21</time></td>
           <td>2026-12-21</td>
           <td>17</td>
           <td>1.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.38.7">v0.38.7</a><time datetime="2026-12-21">2026-12-21</time></td>
+          <td><a href="/versions/merenda/v0.38.7.html">v0.38.7</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.38.7" aria-label="Release notes for v0.38.7">↗</a><time datetime="2026-12-21">2026-12-21</time></td>
           <td>2026-12-21</td>
           <td>10</td>
           <td>1.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.38.6">v0.38.6</a><time datetime="2026-12-21">2026-12-21</time></td>
+          <td><a href="/versions/merenda/v0.38.6.html">v0.38.6</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.38.6" aria-label="Release notes for v0.38.6">↗</a><time datetime="2026-12-21">2026-12-21</time></td>
           <td>2026-12-21</td>
           <td>17</td>
           <td>1.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.38.4">v0.38.4</a><time datetime="2026-12-18">2026-12-18</time></td>
+          <td><a href="/versions/merenda/v0.38.4.html">v0.38.4</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.38.4" aria-label="Release notes for v0.38.4">↗</a><time datetime="2026-12-18">2026-12-18</time></td>
           <td>2026-12-18</td>
           <td>11</td>
           <td>1.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.38.1">v0.38.1</a> <small>Pre-release</small><time datetime="2026-12-17">2026-12-17</time></td>
+          <td><a href="/versions/merenda/v0.38.1.html">v0.38.1</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.38.1" aria-label="Release notes for v0.38.1">↗</a> <small>Pre-release</small><time datetime="2026-12-17">2026-12-17</time></td>
           <td>2026-12-17</td>
           <td>8</td>
           <td>0.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.38.0">v0.38.0</a><time datetime="2026-12-17">2026-12-17</time></td>
+          <td><a href="/versions/merenda/v0.38.0.html">v0.38.0</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.38.0" aria-label="Release notes for v0.38.0">↗</a><time datetime="2026-12-17">2026-12-17</time></td>
           <td>2026-12-17</td>
           <td>8</td>
           <td>0.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.37.1">v0.37.1</a><time datetime="2026-12-15">2026-12-15</time></td>
+          <td><a href="/versions/merenda/v0.37.1.html">v0.37.1</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.37.1" aria-label="Release notes for v0.37.1">↗</a><time datetime="2026-12-15">2026-12-15</time></td>
           <td>2026-12-15</td>
           <td>16</td>
           <td>1.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.37.0">v0.37.0</a> <small>Pre-release</small><time datetime="2026-12-15">2026-12-15</time></td>
+          <td><a href="/versions/merenda/v0.37.0.html">v0.37.0</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.37.0" aria-label="Release notes for v0.37.0">↗</a> <small>Pre-release</small><time datetime="2026-12-15">2026-12-15</time></td>
           <td>2026-12-15</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.36.3">v0.36.3</a> <small>Pre-release</small><time datetime="2026-12-15">2026-12-15</time></td>
+          <td><a href="/versions/merenda/v0.36.3.html">v0.36.3</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.36.3" aria-label="Release notes for v0.36.3">↗</a> <small>Pre-release</small><time datetime="2026-12-15">2026-12-15</time></td>
           <td>2026-12-15</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.36.2">v0.36.2</a> <small>Pre-release</small><time datetime="2026-12-10">2026-12-10</time></td>
+          <td><a href="/versions/merenda/v0.36.2.html">v0.36.2</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.36.2" aria-label="Release notes for v0.36.2">↗</a> <small>Pre-release</small><time datetime="2026-12-10">2026-12-10</time></td>
           <td>2026-12-10</td>
           <td>11</td>
           <td>1.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.36.0">v0.36.0</a> <small>Pre-release</small><time datetime="2026-12-09">2026-12-09</time></td>
+          <td><a href="/versions/merenda/v0.36.0.html">v0.36.0</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.36.0" aria-label="Release notes for v0.36.0">↗</a> <small>Pre-release</small><time datetime="2026-12-09">2026-12-09</time></td>
           <td>2026-12-09</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.34.2">v0.34.2</a><time datetime="2026-12-04">2026-12-04</time></td>
+          <td><a href="/versions/merenda/v0.34.2.html">v0.34.2</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.34.2" aria-label="Release notes for v0.34.2">↗</a><time datetime="2026-12-04">2026-12-04</time></td>
           <td>2026-12-04</td>
           <td>15</td>
           <td>1.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.34.1">v0.34.1</a><time datetime="2026-12-03">2026-12-03</time></td>
+          <td><a href="/versions/merenda/v0.34.1.html">v0.34.1</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.34.1" aria-label="Release notes for v0.34.1">↗</a><time datetime="2026-12-03">2026-12-03</time></td>
           <td>2026-12-03</td>
           <td>17</td>
           <td>1.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.34.0">v0.34.0</a><time datetime="2026-12-02">2026-12-02</time></td>
+          <td><a href="/versions/merenda/v0.34.0.html">v0.34.0</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.34.0" aria-label="Release notes for v0.34.0">↗</a><time datetime="2026-12-02">2026-12-02</time></td>
           <td>2026-12-02</td>
           <td>8</td>
           <td>0.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.33.1">v0.33.1</a><time datetime="2026-12-01">2026-12-01</time></td>
+          <td><a href="/versions/merenda/v0.33.1.html">v0.33.1</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.33.1" aria-label="Release notes for v0.33.1">↗</a><time datetime="2026-12-01">2026-12-01</time></td>
           <td>2026-12-01</td>
           <td>9</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.32.8">v0.32.8</a><time datetime="2026-11-25">2026-11-25</time></td>
+          <td><a href="/versions/merenda/v0.32.8.html">v0.32.8</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.32.8" aria-label="Release notes for v0.32.8">↗</a><time datetime="2026-11-25">2026-11-25</time></td>
           <td>2026-11-25</td>
           <td>16</td>
           <td>1.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.32.5">v0.32.5</a> <small>Pre-release</small><time datetime="2026-11-23">2026-11-23</time></td>
+          <td><a href="/versions/merenda/v0.32.5.html">v0.32.5</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.32.5" aria-label="Release notes for v0.32.5">↗</a> <small>Pre-release</small><time datetime="2026-11-23">2026-11-23</time></td>
           <td>2026-11-23</td>
           <td>15</td>
           <td>1.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.32.4">v0.32.4</a><time datetime="2026-11-23">2026-11-23</time></td>
+          <td><a href="/versions/merenda/v0.32.4.html">v0.32.4</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.32.4" aria-label="Release notes for v0.32.4">↗</a><time datetime="2026-11-23">2026-11-23</time></td>
           <td>2026-11-23</td>
           <td>15</td>
           <td>1.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.32.3">v0.32.3</a><time datetime="2026-11-22">2026-11-22</time></td>
+          <td><a href="/versions/merenda/v0.32.3.html">v0.32.3</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.32.3" aria-label="Release notes for v0.32.3">↗</a><time datetime="2026-11-22">2026-11-22</time></td>
           <td>2026-11-22</td>
           <td>15</td>
           <td>1.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.32.2">v0.32.2</a> <small>Pre-release</small><time datetime="2026-11-22">2026-11-22</time></td>
+          <td><a href="/versions/merenda/v0.32.2.html">v0.32.2</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.32.2" aria-label="Release notes for v0.32.2">↗</a> <small>Pre-release</small><time datetime="2026-11-22">2026-11-22</time></td>
           <td>2026-11-22</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.32.1">v0.32.1</a><time datetime="2026-11-20">2026-11-20</time></td>
+          <td><a href="/versions/merenda/v0.32.1.html">v0.32.1</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.32.1" aria-label="Release notes for v0.32.1">↗</a><time datetime="2026-11-20">2026-11-20</time></td>
           <td>2026-11-20</td>
           <td>17</td>
           <td>1.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.32.0">v0.32.0</a><time datetime="2026-11-19">2026-11-19</time></td>
+          <td><a href="/versions/merenda/v0.32.0.html">v0.32.0</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.32.0" aria-label="Release notes for v0.32.0">↗</a><time datetime="2026-11-19">2026-11-19</time></td>
           <td>2026-11-19</td>
           <td>15</td>
           <td>1.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.31.2">v0.31.2</a><time datetime="2026-11-09">2026-11-09</time></td>
+          <td><a href="/versions/merenda/v0.31.2.html">v0.31.2</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.31.2" aria-label="Release notes for v0.31.2">↗</a><time datetime="2026-11-09">2026-11-09</time></td>
           <td>2026-11-09</td>
           <td>9</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.31.0">v0.31.0</a><time datetime="2026-11-07">2026-11-07</time></td>
+          <td><a href="/versions/merenda/v0.31.0.html">v0.31.0</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.31.0" aria-label="Release notes for v0.31.0">↗</a><time datetime="2026-11-07">2026-11-07</time></td>
           <td>2026-11-07</td>
           <td>10</td>
           <td>1.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.30.4">v0.30.4</a><time datetime="2026-11-06">2026-11-06</time></td>
+          <td><a href="/versions/merenda/v0.30.4.html">v0.30.4</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.30.4" aria-label="Release notes for v0.30.4">↗</a><time datetime="2026-11-06">2026-11-06</time></td>
           <td>2026-11-06</td>
           <td>10</td>
           <td>1.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.30.3">v0.30.3</a><time datetime="2026-10-31">2026-10-31</time></td>
+          <td><a href="/versions/merenda/v0.30.3.html">v0.30.3</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.30.3" aria-label="Release notes for v0.30.3">↗</a><time datetime="2026-10-31">2026-10-31</time></td>
           <td>2026-10-31</td>
           <td>26</td>
           <td>2.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.30.2">v0.30.2</a> <small>Pre-release</small><time datetime="2026-10-30">2026-10-30</time></td>
+          <td><a href="/versions/merenda/v0.30.2.html">v0.30.2</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.30.2" aria-label="Release notes for v0.30.2">↗</a> <small>Pre-release</small><time datetime="2026-10-30">2026-10-30</time></td>
           <td>2026-10-30</td>
           <td>17</td>
           <td>1.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.30.1">v0.30.1</a><time datetime="2026-10-29">2026-10-29</time></td>
+          <td><a href="/versions/merenda/v0.30.1.html">v0.30.1</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.30.1" aria-label="Release notes for v0.30.1">↗</a><time datetime="2026-10-29">2026-10-29</time></td>
           <td>2026-10-29</td>
           <td>16</td>
           <td>1.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.30.0">v0.30.0</a><time datetime="2026-10-29">2026-10-29</time></td>
+          <td><a href="/versions/merenda/v0.30.0.html">v0.30.0</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.30.0" aria-label="Release notes for v0.30.0">↗</a><time datetime="2026-10-29">2026-10-29</time></td>
           <td>2026-10-29</td>
           <td>21</td>
           <td>2.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.29.3">v0.29.3</a><time datetime="2026-10-28">2026-10-28</time></td>
+          <td><a href="/versions/merenda/v0.29.3.html">v0.29.3</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.29.3" aria-label="Release notes for v0.29.3">↗</a><time datetime="2026-10-28">2026-10-28</time></td>
           <td>2026-10-28</td>
           <td>15</td>
           <td>1.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.29.2">v0.29.2</a><time datetime="2026-10-28">2026-10-28</time></td>
+          <td><a href="/versions/merenda/v0.29.2.html">v0.29.2</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.29.2" aria-label="Release notes for v0.29.2">↗</a><time datetime="2026-10-28">2026-10-28</time></td>
           <td>2026-10-28</td>
           <td>19</td>
           <td>2.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.29.0">v0.29.0</a><time datetime="2026-10-25">2026-10-25</time></td>
+          <td><a href="/versions/merenda/v0.29.0.html">v0.29.0</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.29.0" aria-label="Release notes for v0.29.0">↗</a><time datetime="2026-10-25">2026-10-25</time></td>
           <td>2026-10-25</td>
           <td>16</td>
           <td>1.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.28.0">v0.28.0</a><time datetime="2026-10-19">2026-10-19</time></td>
+          <td><a href="/versions/merenda/v0.28.0.html">v0.28.0</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.28.0" aria-label="Release notes for v0.28.0">↗</a><time datetime="2026-10-19">2026-10-19</time></td>
           <td>2026-10-19</td>
           <td>15</td>
           <td>1.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.27.6">v0.27.6</a><time datetime="2026-10-19">2026-10-19</time></td>
+          <td><a href="/versions/merenda/v0.27.6.html">v0.27.6</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.27.6" aria-label="Release notes for v0.27.6">↗</a><time datetime="2026-10-19">2026-10-19</time></td>
           <td>2026-10-19</td>
           <td>9</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.27.5">v0.27.5</a><time datetime="2026-10-15">2026-10-15</time></td>
+          <td><a href="/versions/merenda/v0.27.5.html">v0.27.5</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.27.5" aria-label="Release notes for v0.27.5">↗</a><time datetime="2026-10-15">2026-10-15</time></td>
           <td>2026-10-15</td>
           <td>10</td>
           <td>1.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.27.4">v0.27.4</a><time datetime="2026-10-14">2026-10-14</time></td>
+          <td><a href="/versions/merenda/v0.27.4.html">v0.27.4</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.27.4" aria-label="Release notes for v0.27.4">↗</a><time datetime="2026-10-14">2026-10-14</time></td>
           <td>2026-10-14</td>
           <td>7</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.27.3">v0.27.3</a><time datetime="2026-10-13">2026-10-13</time></td>
+          <td><a href="/versions/merenda/v0.27.3.html">v0.27.3</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.27.3" aria-label="Release notes for v0.27.3">↗</a><time datetime="2026-10-13">2026-10-13</time></td>
           <td>2026-10-13</td>
           <td>9</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.27.2">v0.27.2</a><time datetime="2026-10-12">2026-10-12</time></td>
+          <td><a href="/versions/merenda/v0.27.2.html">v0.27.2</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.27.2" aria-label="Release notes for v0.27.2">↗</a><time datetime="2026-10-12">2026-10-12</time></td>
           <td>2026-10-12</td>
           <td>7</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.27.1">v0.27.1</a><time datetime="2026-10-11">2026-10-11</time></td>
+          <td><a href="/versions/merenda/v0.27.1.html">v0.27.1</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.27.1" aria-label="Release notes for v0.27.1">↗</a><time datetime="2026-10-11">2026-10-11</time></td>
           <td>2026-10-11</td>
           <td>7</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.27.0">v0.27.0</a><time datetime="2026-10-11">2026-10-11</time></td>
+          <td><a href="/versions/merenda/v0.27.0.html">v0.27.0</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.27.0" aria-label="Release notes for v0.27.0">↗</a><time datetime="2026-10-11">2026-10-11</time></td>
           <td>2026-10-11</td>
           <td>10</td>
           <td>1.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.26.0">v0.26.0</a><time datetime="2026-10-10">2026-10-10</time></td>
+          <td><a href="/versions/merenda/v0.26.0.html">v0.26.0</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.26.0" aria-label="Release notes for v0.26.0">↗</a><time datetime="2026-10-10">2026-10-10</time></td>
           <td>2026-10-10</td>
           <td>16</td>
           <td>1.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.25.9">v0.25.9</a><time datetime="2026-10-09">2026-10-09</time></td>
+          <td><a href="/versions/merenda/v0.25.9.html">v0.25.9</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.25.9" aria-label="Release notes for v0.25.9">↗</a><time datetime="2026-10-09">2026-10-09</time></td>
           <td>2026-10-09</td>
           <td>10</td>
           <td>1.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.25.8">v0.25.8</a><time datetime="2026-10-08">2026-10-08</time></td>
+          <td><a href="/versions/merenda/v0.25.8.html">v0.25.8</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.25.8" aria-label="Release notes for v0.25.8">↗</a><time datetime="2026-10-08">2026-10-08</time></td>
           <td>2026-10-08</td>
           <td>9</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.25.7.0">v0.25.7.0</a><time datetime="2026-10-07">2026-10-07</time></td>
+          <td><a href="/versions/merenda/v0.25.7.0.html">v0.25.7.0</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.25.7.0" aria-label="Release notes for v0.25.7.0">↗</a><time datetime="2026-10-07">2026-10-07</time></td>
           <td>2026-10-07</td>
           <td>11</td>
           <td>1.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.25.6">v0.25.6</a><time datetime="2026-10-05">2026-10-05</time></td>
+          <td><a href="/versions/merenda/v0.25.6.html">v0.25.6</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.25.6" aria-label="Release notes for v0.25.6">↗</a><time datetime="2026-10-05">2026-10-05</time></td>
           <td>2026-10-05</td>
           <td>8</td>
           <td>0.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.25.5">v0.25.5</a><time datetime="2026-10-05">2026-10-05</time></td>
+          <td><a href="/versions/merenda/v0.25.5.html">v0.25.5</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.25.5" aria-label="Release notes for v0.25.5">↗</a><time datetime="2026-10-05">2026-10-05</time></td>
           <td>2026-10-05</td>
           <td>10</td>
           <td>1.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.25.4">v0.25.4</a><time datetime="2026-10-02">2026-10-02</time></td>
+          <td><a href="/versions/merenda/v0.25.4.html">v0.25.4</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.25.4" aria-label="Release notes for v0.25.4">↗</a><time datetime="2026-10-02">2026-10-02</time></td>
           <td>2026-10-02</td>
           <td>16</td>
           <td>1.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.25.2">v0.25.2</a><time datetime="2026-10-01">2026-10-01</time></td>
+          <td><a href="/versions/merenda/v0.25.2.html">v0.25.2</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.25.2" aria-label="Release notes for v0.25.2">↗</a><time datetime="2026-10-01">2026-10-01</time></td>
           <td>2026-10-01</td>
           <td>9</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.25.1">v0.25.1</a><time datetime="2026-09-28">2026-09-28</time></td>
+          <td><a href="/versions/merenda/v0.25.1.html">v0.25.1</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.25.1" aria-label="Release notes for v0.25.1">↗</a><time datetime="2026-09-28">2026-09-28</time></td>
           <td>2026-09-28</td>
           <td>9</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.25.0">v0.25.0</a><time datetime="2026-09-27">2026-09-27</time></td>
+          <td><a href="/versions/merenda/v0.25.0.html">v0.25.0</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.25.0" aria-label="Release notes for v0.25.0">↗</a><time datetime="2026-09-27">2026-09-27</time></td>
           <td>2026-09-27</td>
           <td>9</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.24.0">v0.24.0</a><time datetime="2026-09-26">2026-09-26</time></td>
+          <td><a href="/versions/merenda/v0.24.0.html">v0.24.0</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.24.0" aria-label="Release notes for v0.24.0">↗</a><time datetime="2026-09-26">2026-09-26</time></td>
           <td>2026-09-26</td>
           <td>10</td>
           <td>1.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.23.0">v0.23.0</a><time datetime="2026-09-25">2026-09-25</time></td>
+          <td><a href="/versions/merenda/v0.23.0.html">v0.23.0</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.23.0" aria-label="Release notes for v0.23.0">↗</a><time datetime="2026-09-25">2026-09-25</time></td>
           <td>2026-09-25</td>
           <td>9</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.22.0.1">v0.22.0.1</a><time datetime="2026-09-23">2026-09-23</time></td>
+          <td><a href="/versions/merenda/v0.22.0.1.html">v0.22.0.1</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.22.0.1" aria-label="Release notes for v0.22.0.1">↗</a><time datetime="2026-09-23">2026-09-23</time></td>
           <td>2026-09-23</td>
           <td>9</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.21.3">v0.21.3</a><time datetime="2026-09-22">2026-09-22</time></td>
+          <td><a href="/versions/merenda/v0.21.3.html">v0.21.3</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.21.3" aria-label="Release notes for v0.21.3">↗</a><time datetime="2026-09-22">2026-09-22</time></td>
           <td>2026-09-22</td>
           <td>9</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.21.1">v0.21.1</a><time datetime="2026-09-21">2026-09-21</time></td>
+          <td><a href="/versions/merenda/v0.21.1.html">v0.21.1</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.21.1" aria-label="Release notes for v0.21.1">↗</a><time datetime="2026-09-21">2026-09-21</time></td>
           <td>2026-09-21</td>
           <td>9</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.20.9">v0.20.9</a><time datetime="2026-09-21">2026-09-21</time></td>
+          <td><a href="/versions/merenda/v0.20.9.html">v0.20.9</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.20.9" aria-label="Release notes for v0.20.9">↗</a><time datetime="2026-09-21">2026-09-21</time></td>
           <td>2026-09-21</td>
           <td>7</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.20.8">v0.20.8</a><time datetime="2026-09-20">2026-09-20</time></td>
+          <td><a href="/versions/merenda/v0.20.8.html">v0.20.8</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.20.8" aria-label="Release notes for v0.20.8">↗</a><time datetime="2026-09-20">2026-09-20</time></td>
           <td>2026-09-20</td>
           <td>12</td>
           <td>1.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.20.7">v0.20.7</a><time datetime="2026-09-17">2026-09-17</time></td>
+          <td><a href="/versions/merenda/v0.20.7.html">v0.20.7</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.20.7" aria-label="Release notes for v0.20.7">↗</a><time datetime="2026-09-17">2026-09-17</time></td>
           <td>2026-09-17</td>
           <td>21</td>
           <td>2.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.20.6">v0.20.6</a><time datetime="2026-09-16">2026-09-16</time></td>
+          <td><a href="/versions/merenda/v0.20.6.html">v0.20.6</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.20.6" aria-label="Release notes for v0.20.6">↗</a><time datetime="2026-09-16">2026-09-16</time></td>
           <td>2026-09-16</td>
           <td>12</td>
           <td>1.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.20.5">v0.20.5</a><time datetime="2026-09-15">2026-09-15</time></td>
+          <td><a href="/versions/merenda/v0.20.5.html">v0.20.5</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.20.5" aria-label="Release notes for v0.20.5">↗</a><time datetime="2026-09-15">2026-09-15</time></td>
           <td>2026-09-15</td>
           <td>12</td>
           <td>1.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.20.4">v0.20.4</a><time datetime="2026-09-15">2026-09-15</time></td>
+          <td><a href="/versions/merenda/v0.20.4.html">v0.20.4</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.20.4" aria-label="Release notes for v0.20.4">↗</a><time datetime="2026-09-15">2026-09-15</time></td>
           <td>2026-09-15</td>
           <td>12</td>
           <td>1.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.20.3">v0.20.3</a><time datetime="2026-09-15">2026-09-15</time></td>
+          <td><a href="/versions/merenda/v0.20.3.html">v0.20.3</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.20.3" aria-label="Release notes for v0.20.3">↗</a><time datetime="2026-09-15">2026-09-15</time></td>
           <td>2026-09-15</td>
           <td>9</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.20.2">v0.20.2</a><time datetime="2026-09-14">2026-09-14</time></td>
+          <td><a href="/versions/merenda/v0.20.2.html">v0.20.2</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.20.2" aria-label="Release notes for v0.20.2">↗</a><time datetime="2026-09-14">2026-09-14</time></td>
           <td>2026-09-14</td>
           <td>11</td>
           <td>1.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.20.1">v0.20.1</a><time datetime="2026-09-14">2026-09-14</time></td>
+          <td><a href="/versions/merenda/v0.20.1.html">v0.20.1</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.20.1" aria-label="Release notes for v0.20.1">↗</a><time datetime="2026-09-14">2026-09-14</time></td>
           <td>2026-09-14</td>
           <td>9</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.20.0">v0.20.0</a><time datetime="2026-09-14">2026-09-14</time></td>
+          <td><a href="/versions/merenda/v0.20.0.html">v0.20.0</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.20.0" aria-label="Release notes for v0.20.0">↗</a><time datetime="2026-09-14">2026-09-14</time></td>
           <td>2026-09-14</td>
           <td>11</td>
           <td>1.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.19.0">v0.19.0</a><time datetime="2026-09-13">2026-09-13</time></td>
+          <td><a href="/versions/merenda/v0.19.0.html">v0.19.0</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.19.0" aria-label="Release notes for v0.19.0">↗</a><time datetime="2026-09-13">2026-09-13</time></td>
           <td>2026-09-13</td>
           <td>10</td>
           <td>1.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.18.4">v0.18.4</a><time datetime="2026-09-12">2026-09-12</time></td>
+          <td><a href="/versions/merenda/v0.18.4.html">v0.18.4</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.18.4" aria-label="Release notes for v0.18.4">↗</a><time datetime="2026-09-12">2026-09-12</time></td>
           <td>2026-09-12</td>
           <td>15</td>
           <td>1.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.18.3">v0.18.3</a><time datetime="2026-09-11">2026-09-11</time></td>
+          <td><a href="/versions/merenda/v0.18.3.html">v0.18.3</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.18.3" aria-label="Release notes for v0.18.3">↗</a><time datetime="2026-09-11">2026-09-11</time></td>
           <td>2026-09-11</td>
           <td>18</td>
           <td>1.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.18.2">v0.18.2</a><time datetime="2026-09-11">2026-09-11</time></td>
+          <td><a href="/versions/merenda/v0.18.2.html">v0.18.2</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.18.2" aria-label="Release notes for v0.18.2">↗</a><time datetime="2026-09-11">2026-09-11</time></td>
           <td>2026-09-11</td>
           <td>5</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.18.1">v0.18.1</a><time datetime="2026-09-10">2026-09-10</time></td>
+          <td><a href="/versions/merenda/v0.18.1.html">v0.18.1</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.18.1" aria-label="Release notes for v0.18.1">↗</a><time datetime="2026-09-10">2026-09-10</time></td>
           <td>2026-09-10</td>
           <td>6</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.18.0">v0.18.0</a><time datetime="2026-09-09">2026-09-09</time></td>
+          <td><a href="/versions/merenda/v0.18.0.html">v0.18.0</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.18.0" aria-label="Release notes for v0.18.0">↗</a><time datetime="2026-09-09">2026-09-09</time></td>
           <td>2026-09-09</td>
           <td>13</td>
           <td>1.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.17.11">v0.17.11</a><time datetime="2026-09-09">2026-09-09</time></td>
+          <td><a href="/versions/merenda/v0.17.11.html">v0.17.11</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.17.11" aria-label="Release notes for v0.17.11">↗</a><time datetime="2026-09-09">2026-09-09</time></td>
           <td>2026-09-09</td>
           <td>7</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.17.10">v0.17.10</a><time datetime="2026-09-09">2026-09-09</time></td>
+          <td><a href="/versions/merenda/v0.17.10.html">v0.17.10</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.17.10" aria-label="Release notes for v0.17.10">↗</a><time datetime="2026-09-09">2026-09-09</time></td>
           <td>2026-09-09</td>
           <td>6</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.17.9">v0.17.9</a><time datetime="2026-09-08">2026-09-08</time></td>
+          <td><a href="/versions/merenda/v0.17.9.html">v0.17.9</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.17.9" aria-label="Release notes for v0.17.9">↗</a><time datetime="2026-09-08">2026-09-08</time></td>
           <td>2026-09-08</td>
           <td>6</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.17.8">v0.17.8</a><time datetime="2026-09-08">2026-09-08</time></td>
+          <td><a href="/versions/merenda/v0.17.8.html">v0.17.8</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.17.8" aria-label="Release notes for v0.17.8">↗</a><time datetime="2026-09-08">2026-09-08</time></td>
           <td>2026-09-08</td>
           <td>6</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.17.7">v0.17.7</a><time datetime="2026-09-08">2026-09-08</time></td>
+          <td><a href="/versions/merenda/v0.17.7.html">v0.17.7</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.17.7" aria-label="Release notes for v0.17.7">↗</a><time datetime="2026-09-08">2026-09-08</time></td>
           <td>2026-09-08</td>
           <td>6</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.17.6">v0.17.6</a><time datetime="2026-09-07">2026-09-07</time></td>
+          <td><a href="/versions/merenda/v0.17.6.html">v0.17.6</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.17.6" aria-label="Release notes for v0.17.6">↗</a><time datetime="2026-09-07">2026-09-07</time></td>
           <td>2026-09-07</td>
           <td>8</td>
           <td>0.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.17.5">v0.17.5</a><time datetime="2026-09-07">2026-09-07</time></td>
+          <td><a href="/versions/merenda/v0.17.5.html">v0.17.5</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.17.5" aria-label="Release notes for v0.17.5">↗</a><time datetime="2026-09-07">2026-09-07</time></td>
           <td>2026-09-07</td>
           <td>6</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.17.4">v0.17.4</a><time datetime="2026-09-07">2026-09-07</time></td>
+          <td><a href="/versions/merenda/v0.17.4.html">v0.17.4</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.17.4" aria-label="Release notes for v0.17.4">↗</a><time datetime="2026-09-07">2026-09-07</time></td>
           <td>2026-09-07</td>
           <td>6</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.17.3">v0.17.3</a><time datetime="2026-09-07">2026-09-07</time></td>
+          <td><a href="/versions/merenda/v0.17.3.html">v0.17.3</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.17.3" aria-label="Release notes for v0.17.3">↗</a><time datetime="2026-09-07">2026-09-07</time></td>
           <td>2026-09-07</td>
           <td>6</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.17.2">v0.17.2</a><time datetime="2026-09-07">2026-09-07</time></td>
+          <td><a href="/versions/merenda/v0.17.2.html">v0.17.2</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.17.2" aria-label="Release notes for v0.17.2">↗</a><time datetime="2026-09-07">2026-09-07</time></td>
           <td>2026-09-07</td>
           <td>6</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.17.1">v0.17.1</a><time datetime="2026-09-07">2026-09-07</time></td>
+          <td><a href="/versions/merenda/v0.17.1.html">v0.17.1</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.17.1" aria-label="Release notes for v0.17.1">↗</a><time datetime="2026-09-07">2026-09-07</time></td>
           <td>2026-09-07</td>
           <td>6</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.17.0">v0.17.0</a><time datetime="2026-09-07">2026-09-07</time></td>
+          <td><a href="/versions/merenda/v0.17.0.html">v0.17.0</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.17.0" aria-label="Release notes for v0.17.0">↗</a><time datetime="2026-09-07">2026-09-07</time></td>
           <td>2026-09-07</td>
           <td>7</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.16.1">v0.16.1</a><time datetime="2026-09-04">2026-09-04</time></td>
+          <td><a href="/versions/merenda/v0.16.1.html">v0.16.1</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.16.1" aria-label="Release notes for v0.16.1">↗</a><time datetime="2026-09-04">2026-09-04</time></td>
           <td>2026-09-04</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.16.0">v0.16.0</a><time datetime="2026-09-03">2026-09-03</time></td>
+          <td><a href="/versions/merenda/v0.16.0.html">v0.16.0</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.16.0" aria-label="Release notes for v0.16.0">↗</a><time datetime="2026-09-03">2026-09-03</time></td>
           <td>2026-09-03</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/elcritch/merenda/releases/tag/v0.15.5">v0.15.5</a><time datetime="2026-09-03">2026-09-03</time></td>
+          <td><a href="/versions/merenda/v0.15.5.html">v0.15.5</a> <a href="https://github.com/elcritch/merenda/releases/tag/v0.15.5" aria-label="Release notes for v0.15.5">↗</a><time datetime="2026-09-03">2026-09-03</time></td>
           <td>2026-09-03</td>
           <td>—</td>
           <td>—</td>
@@ -868,6 +909,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>12</dd><dt>Transitive dependencies</dt><dd>8</dd><dt>Unique dependencies</dt><dd>20</dd><dt>Maximum depth</dt><dd>6</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>8</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=merenda#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to merenda</h3><ul><li><a href="/pkg/uirelays.html">uirelays</a> <small>#gui</small></li><li><a href="/pkg/pixie.html">pixie</a> <small>full</small></li><li><a href="/pkg/owlkettle.html">owlkettle</a> <small>#gui</small></li></ul><a href="/compare.html?packages=merenda,uirelays,pixie,owlkettle">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/nimvcl.html">nimvcl</a> <small>#gui</small></li><li><a href="/pkg/libGTK4.html">libGTK4</a> <small>#gui</small></li><li><a href="/pkg/buju.html">buju</a> <small>#gui</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/Neel.html">Neel</a> <small>#gui</small></li><li><a href="/pkg/nigui.html">nigui</a> <small>#gui</small></li><li><a href="/pkg/fidget.html">fidget</a> <small>#ui</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/figdraw.html">figdraw</a></li><li><a href="/pkg/sigils.html">sigils</a></li><li><a href="/pkg/cssgrid.html">cssgrid</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-merenda">Merenda</h1>
@@ -1331,7 +1377,16 @@ This feature pulls in Chronos for Terminex.</li>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,46 +59,53 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:adix"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:adix"
            data-pagefind-sort="catalog:66" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">adix</h1>
-      <span class="version">0.7.9</span>
+      <h1 itemprop="name">adix</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/c-blake/adix">
+      <span class="version">dev 0.7.9</span>
       
       
     </div>
-    <p>An Adaptive Index Library For Nim</p>
+    <p itemprop="description">An Adaptive Index Library For Nim</p>
+    <div class="package-actions">
+      <button type="button" data-follow="adix" hidden>☆ Follow</button>
+      <button type="button" data-compare="adix">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=library">library</a>
+        <a class="tag" href="/categories/library.html">library</a>
       
-        <a class="tag" href="/?tag=dictionary">dictionary</a>
+        <a class="tag" href="/categories/dictionary.html">dictionary</a>
       
-        <a class="tag" href="/?tag=hash+tables">hash tables</a>
+        <a class="tag" href="/categories/x~cdb40c70e0e47be639f3.html">hash tables</a>
       
-        <a class="tag" href="/?tag=data+structures">data structures</a>
+        <a class="tag" href="/categories/x~32b4764f0a043671888d.html">data structures</a>
       
-        <a class="tag" href="/?tag=algorithms">algorithms</a>
+        <a class="tag" href="/categories/algorithms.html">algorithms</a>
       
-        <a class="tag" href="/?tag=hash">hash</a>
+        <a class="tag" href="/categories/hash.html">hash</a>
       
-        <a class="tag" href="/?tag=hashes">hashes</a>
+        <a class="tag" href="/categories/hashes.html">hashes</a>
       
-        <a class="tag" href="/?tag=compact">compact</a>
+        <a class="tag" href="/categories/compact.html">compact</a>
       
-        <a class="tag" href="/?tag=Fenwick+Tree">Fenwick Tree</a>
+        <a class="tag" href="/categories/x~e75ee5afe814dd9d5c63.html">fenwick tree</a>
       
-        <a class="tag" href="/?tag=BIST">BIST</a>
+        <a class="tag" href="/categories/bist.html">bist</a>
       
-        <a class="tag" href="/?tag=binary+trees">binary trees</a>
+        <a class="tag" href="/categories/x~5bb3fa8183969501b602.html">binary trees</a>
       
-        <a class="tag" href="/?tag=sketch">sketch</a>
+        <a class="tag" href="/categories/sketch.html">sketch</a>
       
-        <a class="tag" href="/?tag=sketches">sketches</a>
+        <a class="tag" href="/categories/sketches.html">sketches</a>
       
-        <a class="tag" href="/?tag=B-Tree">B-Tree</a>
+        <a class="tag" href="/categories/b-tree.html">b-tree</a>
       
     </div>
   </section>
@@ -133,15 +149,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Charles Blake</dd>
-          <dt>Owner</dt> <dd>c-blake</dd>
+          <dt>Owner</dt> <dd><a href="/author/c-blake.html">c-blake</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-12-03</dd>
           <dt>Stars</dt> <dd>41</dd>
           
           <dt>Forks</dt> <dd>3</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/c-blake/adix/releases/tag/0.7.9">0.7.9</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.0.0</dd>
+          <dt>Development</dt> <dd>0.7.9</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/c-blake/adix/releases/tag/0.7.9">0.7.9</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>0.7.9</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/c-blake/adix/blob/HEAD/adix.nimble">adix.nimble</a></dd>
           
         </dl>
@@ -149,7 +170,7 @@
       
         <details class="related">
           <summary>Requirements (2)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
             
@@ -160,16 +181,35 @@
       
       
         <details class="related" id="used-by">
-          <summary>Used by (1)</summary>
-          <ul><li><a href="/pkg/hldiff.html">hldiff</a></li></ul>
+          <summary>Used by (2)</summary>
+          <ul><li><a href="/pkg/hldiff.html">hldiff</a></li><li><a href="/pkg/bu.html">bu</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/adix.xml">RSS</a> · <a href="/feed/pkg/adix.atom.xml">Atom</a> · <a href="/api/v1/packages/adix.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/adix/version.svg" alt="Nim Directory · 0.7.9">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/adix/version.svg)](https://nimble.eu.org/pkg/adix.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/adix/used.svg" alt="used by · 2">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/adix/used.svg)](https://nimble.eu.org/pkg/adix.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/adix/nim.svg" alt="Nim · &gt;= 2.0.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/adix/nim.svg)](https://nimble.eu.org/pkg/adix.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/adix/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/adix/docs.svg)](https://nimble.eu.org/pkg/adix.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/adix/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/adix/coverage.svg)](https://nimble.eu.org/pkg/adix.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/adix/dependencies.svg" alt="dependencies · 1">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/adix/dependencies.svg)](https://nimble.eu.org/pkg/adix.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/adix/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/adix/builds.svg)](https://nimble.eu.org/pkg/adix.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>46</span></a>
         
         <a href="https://github.com/c-blake/adix/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -209,6 +249,10 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2020-03-29.</p><details><summary>Registry history</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Rename, Tag changes">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Rename</th><th scope="col">Tag changes</th></tr></thead>
+    <tbody><tr><td>2023-04-01</td><td>—</td><td>+algorithms, +hashes, +sketch, +sketches</td></tr></tbody></table>
+  </div></div></details><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>3</dd></div><div><dt>Median days apart</dt><dd>159</dd></div><div><dt>Days since last</dt><dd>20</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>1</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>3</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -221,322 +265,322 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.7.9">0.7.9</a><time datetime="2026-12-03">2026-12-03</time></td>
+          <td><a href="/versions/adix/0.7.9.html">0.7.9</a> <a href="https://github.com/c-blake/adix/releases/tag/0.7.9" aria-label="Release notes for 0.7.9">↗</a><time datetime="2026-12-03">2026-12-03</time></td>
           <td>2026-12-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.7.8">0.7.8</a><time datetime="2026-06-18">2026-06-18</time></td>
+          <td><a href="/versions/adix/0.7.8.html">0.7.8</a> <a href="https://github.com/c-blake/adix/releases/tag/0.7.8" aria-label="Release notes for 0.7.8">↗</a><time datetime="2026-06-18">2026-06-18</time></td>
           <td>2026-06-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.7.7">0.7.7</a><time datetime="2026-01-19">2026-01-19</time></td>
+          <td><a href="/versions/adix/0.7.7.html">0.7.7</a> <a href="https://github.com/c-blake/adix/releases/tag/0.7.7" aria-label="Release notes for 0.7.7">↗</a><time datetime="2026-01-19">2026-01-19</time></td>
           <td>2026-01-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.7.6">0.7.6</a><time datetime="2025-11-04">2025-11-04</time></td>
+          <td><a href="/versions/adix/0.7.6.html">0.7.6</a> <a href="https://github.com/c-blake/adix/releases/tag/0.7.6" aria-label="Release notes for 0.7.6">↗</a><time datetime="2025-11-04">2025-11-04</time></td>
           <td>2025-11-04</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.7.5">0.7.5</a><time datetime="2025-11-01">2025-11-01</time></td>
+          <td><a href="/versions/adix/0.7.5.html">0.7.5</a> <a href="https://github.com/c-blake/adix/releases/tag/0.7.5" aria-label="Release notes for 0.7.5">↗</a><time datetime="2025-11-01">2025-11-01</time></td>
           <td>2025-11-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.7.4">0.7.4</a><time datetime="2025-10-03">2025-10-03</time></td>
+          <td><a href="/versions/adix/0.7.4.html">0.7.4</a> <a href="https://github.com/c-blake/adix/releases/tag/0.7.4" aria-label="Release notes for 0.7.4">↗</a><time datetime="2025-10-03">2025-10-03</time></td>
           <td>2025-10-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.7.3">0.7.3</a><time datetime="2025-09-24">2025-09-24</time></td>
+          <td><a href="/versions/adix/0.7.3.html">0.7.3</a> <a href="https://github.com/c-blake/adix/releases/tag/0.7.3" aria-label="Release notes for 0.7.3">↗</a><time datetime="2025-09-24">2025-09-24</time></td>
           <td>2025-09-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.7.2">0.7.2</a><time datetime="2025-09-18">2025-09-18</time></td>
+          <td><a href="/versions/adix/0.7.2.html">0.7.2</a> <a href="https://github.com/c-blake/adix/releases/tag/0.7.2" aria-label="Release notes for 0.7.2">↗</a><time datetime="2025-09-18">2025-09-18</time></td>
           <td>2025-09-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.7.1">0.7.1</a><time datetime="2025-08-20">2025-08-20</time></td>
+          <td><a href="/versions/adix/0.7.1.html">0.7.1</a> <a href="https://github.com/c-blake/adix/releases/tag/0.7.1" aria-label="Release notes for 0.7.1">↗</a><time datetime="2025-08-20">2025-08-20</time></td>
           <td>2025-08-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.7.0">0.7.0</a><time datetime="2025-08-07">2025-08-07</time></td>
+          <td><a href="/versions/adix/0.7.0.html">0.7.0</a> <a href="https://github.com/c-blake/adix/releases/tag/0.7.0" aria-label="Release notes for 0.7.0">↗</a><time datetime="2025-08-07">2025-08-07</time></td>
           <td>2025-08-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.6.6">0.6.6</a><time datetime="2025-06-22">2025-06-22</time></td>
+          <td><a href="/versions/adix/0.6.6.html">0.6.6</a> <a href="https://github.com/c-blake/adix/releases/tag/0.6.6" aria-label="Release notes for 0.6.6">↗</a><time datetime="2025-06-22">2025-06-22</time></td>
           <td>2025-06-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.6.5">0.6.5</a><time datetime="2025-05-02">2025-05-02</time></td>
+          <td><a href="/versions/adix/0.6.5.html">0.6.5</a> <a href="https://github.com/c-blake/adix/releases/tag/0.6.5" aria-label="Release notes for 0.6.5">↗</a><time datetime="2025-05-02">2025-05-02</time></td>
           <td>2025-05-02</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.6.4">0.6.4</a><time datetime="2025-02-20">2025-02-20</time></td>
+          <td><a href="/versions/adix/0.6.4.html">0.6.4</a> <a href="https://github.com/c-blake/adix/releases/tag/0.6.4" aria-label="Release notes for 0.6.4">↗</a><time datetime="2025-02-20">2025-02-20</time></td>
           <td>2025-02-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.6.3">0.6.3</a><time datetime="2024-10-22">2024-10-22</time></td>
+          <td><a href="/versions/adix/0.6.3.html">0.6.3</a> <a href="https://github.com/c-blake/adix/releases/tag/0.6.3" aria-label="Release notes for 0.6.3">↗</a><time datetime="2024-10-22">2024-10-22</time></td>
           <td>2024-10-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.6.2">0.6.2</a><time datetime="2024-09-27">2024-09-27</time></td>
+          <td><a href="/versions/adix/0.6.2.html">0.6.2</a> <a href="https://github.com/c-blake/adix/releases/tag/0.6.2" aria-label="Release notes for 0.6.2">↗</a><time datetime="2024-09-27">2024-09-27</time></td>
           <td>2024-09-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.6.1">0.6.1</a><time datetime="2024-09-07">2024-09-07</time></td>
+          <td><a href="/versions/adix/0.6.1.html">0.6.1</a> <a href="https://github.com/c-blake/adix/releases/tag/0.6.1" aria-label="Release notes for 0.6.1">↗</a><time datetime="2024-09-07">2024-09-07</time></td>
           <td>2024-09-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.6.0">0.6.0</a><time datetime="2024-07-30">2024-07-30</time></td>
+          <td><a href="/versions/adix/0.6.0.html">0.6.0</a> <a href="https://github.com/c-blake/adix/releases/tag/0.6.0" aria-label="Release notes for 0.6.0">↗</a><time datetime="2024-07-30">2024-07-30</time></td>
           <td>2024-07-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.18">0.5.18</a><time datetime="2024-07-25">2024-07-25</time></td>
+          <td><a href="/versions/adix/0.5.18.html">0.5.18</a> <a href="https://github.com/c-blake/adix/releases/tag/0.5.18" aria-label="Release notes for 0.5.18">↗</a><time datetime="2024-07-25">2024-07-25</time></td>
           <td>2024-07-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.17">0.5.17</a><time datetime="2024-06-23">2024-06-23</time></td>
+          <td><a href="/versions/adix/0.5.17.html">0.5.17</a> <a href="https://github.com/c-blake/adix/releases/tag/0.5.17" aria-label="Release notes for 0.5.17">↗</a><time datetime="2024-06-23">2024-06-23</time></td>
           <td>2024-06-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.16">0.5.16</a><time datetime="2024-06-05">2024-06-05</time></td>
+          <td><a href="/versions/adix/0.5.16.html">0.5.16</a> <a href="https://github.com/c-blake/adix/releases/tag/0.5.16" aria-label="Release notes for 0.5.16">↗</a><time datetime="2024-06-05">2024-06-05</time></td>
           <td>2024-06-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.15">0.5.15</a><time datetime="2024-05-06">2024-05-06</time></td>
+          <td><a href="/versions/adix/0.5.15.html">0.5.15</a> <a href="https://github.com/c-blake/adix/releases/tag/0.5.15" aria-label="Release notes for 0.5.15">↗</a><time datetime="2024-05-06">2024-05-06</time></td>
           <td>2024-05-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.14">0.5.14</a><time datetime="2024-04-23">2024-04-23</time></td>
+          <td><a href="/versions/adix/0.5.14.html">0.5.14</a> <a href="https://github.com/c-blake/adix/releases/tag/0.5.14" aria-label="Release notes for 0.5.14">↗</a><time datetime="2024-04-23">2024-04-23</time></td>
           <td>2024-04-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.13">0.5.13</a><time datetime="2024-04-22">2024-04-22</time></td>
+          <td><a href="/versions/adix/0.5.13.html">0.5.13</a> <a href="https://github.com/c-blake/adix/releases/tag/0.5.13" aria-label="Release notes for 0.5.13">↗</a><time datetime="2024-04-22">2024-04-22</time></td>
           <td>2024-04-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.12">0.5.12</a><time datetime="2024-04-09">2024-04-09</time></td>
+          <td><a href="/versions/adix/0.5.12.html">0.5.12</a> <a href="https://github.com/c-blake/adix/releases/tag/0.5.12" aria-label="Release notes for 0.5.12">↗</a><time datetime="2024-04-09">2024-04-09</time></td>
           <td>2024-04-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.11">0.5.11</a><time datetime="2024-02-22">2024-02-22</time></td>
+          <td><a href="/versions/adix/0.5.11.html">0.5.11</a> <a href="https://github.com/c-blake/adix/releases/tag/0.5.11" aria-label="Release notes for 0.5.11">↗</a><time datetime="2024-02-22">2024-02-22</time></td>
           <td>2024-02-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.10">0.5.10</a><time datetime="2024-01-16">2024-01-16</time></td>
+          <td><a href="/versions/adix/0.5.10.html">0.5.10</a> <a href="https://github.com/c-blake/adix/releases/tag/0.5.10" aria-label="Release notes for 0.5.10">↗</a><time datetime="2024-01-16">2024-01-16</time></td>
           <td>2024-01-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.9">0.5.9</a><time datetime="2023-10-10">2023-10-10</time></td>
+          <td><a href="/versions/adix/0.5.9.html">0.5.9</a> <a href="https://github.com/c-blake/adix/releases/tag/0.5.9" aria-label="Release notes for 0.5.9">↗</a><time datetime="2023-10-10">2023-10-10</time></td>
           <td>2023-10-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.8">0.5.8</a><time datetime="2023-08-23">2023-08-23</time></td>
+          <td><a href="/versions/adix/0.5.8.html">0.5.8</a> <a href="https://github.com/c-blake/adix/releases/tag/0.5.8" aria-label="Release notes for 0.5.8">↗</a><time datetime="2023-08-23">2023-08-23</time></td>
           <td>2023-08-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.7">0.5.7</a><time datetime="2023-07-10">2023-07-10</time></td>
+          <td><a href="/versions/adix/0.5.7.html">0.5.7</a> <a href="https://github.com/c-blake/adix/releases/tag/0.5.7" aria-label="Release notes for 0.5.7">↗</a><time datetime="2023-07-10">2023-07-10</time></td>
           <td>2023-07-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.6">0.5.6</a><time datetime="2023-06-28">2023-06-28</time></td>
+          <td><a href="/versions/adix/0.5.6.html">0.5.6</a> <a href="https://github.com/c-blake/adix/releases/tag/0.5.6" aria-label="Release notes for 0.5.6">↗</a><time datetime="2023-06-28">2023-06-28</time></td>
           <td>2023-06-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.5">0.5.5</a><time datetime="2023-06-02">2023-06-02</time></td>
+          <td><a href="/versions/adix/0.5.5.html">0.5.5</a> <a href="https://github.com/c-blake/adix/releases/tag/0.5.5" aria-label="Release notes for 0.5.5">↗</a><time datetime="2023-06-02">2023-06-02</time></td>
           <td>2023-06-02</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.4">0.5.4</a><time datetime="2023-05-12">2023-05-12</time></td>
+          <td><a href="/versions/adix/0.5.4.html">0.5.4</a> <a href="https://github.com/c-blake/adix/releases/tag/0.5.4" aria-label="Release notes for 0.5.4">↗</a><time datetime="2023-05-12">2023-05-12</time></td>
           <td>2023-05-12</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.3">0.5.3</a><time datetime="2023-03-31">2023-03-31</time></td>
+          <td><a href="/versions/adix/0.5.3.html">0.5.3</a> <a href="https://github.com/c-blake/adix/releases/tag/0.5.3" aria-label="Release notes for 0.5.3">↗</a><time datetime="2023-03-31">2023-03-31</time></td>
           <td>2023-03-31</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.2">0.5.2</a><time datetime="2023-03-29">2023-03-29</time></td>
+          <td><a href="/versions/adix/0.5.2.html">0.5.2</a> <a href="https://github.com/c-blake/adix/releases/tag/0.5.2" aria-label="Release notes for 0.5.2">↗</a><time datetime="2023-03-29">2023-03-29</time></td>
           <td>2023-03-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.1">0.5.1</a><time datetime="2023-03-29">2023-03-29</time></td>
+          <td><a href="/versions/adix/0.5.1.html">0.5.1</a> <a href="https://github.com/c-blake/adix/releases/tag/0.5.1" aria-label="Release notes for 0.5.1">↗</a><time datetime="2023-03-29">2023-03-29</time></td>
           <td>2023-03-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.0">0.5.0</a><time datetime="2023-03-19">2023-03-19</time></td>
+          <td><a href="/versions/adix/0.5.0.html">0.5.0</a> <a href="https://github.com/c-blake/adix/releases/tag/0.5.0" aria-label="Release notes for 0.5.0">↗</a><time datetime="2023-03-19">2023-03-19</time></td>
           <td>2023-03-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/v0.4.8">v0.4.8</a><time datetime="2023-03-12">2023-03-12</time></td>
+          <td><a href="/versions/adix/v0.4.8.html">v0.4.8</a> <a href="https://github.com/c-blake/adix/releases/tag/v0.4.8" aria-label="Release notes for v0.4.8">↗</a><time datetime="2023-03-12">2023-03-12</time></td>
           <td>2023-03-12</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/v0.4.7">v0.4.7</a><time datetime="2023-01-24">2023-01-24</time></td>
+          <td><a href="/versions/adix/v0.4.7.html">v0.4.7</a> <a href="https://github.com/c-blake/adix/releases/tag/v0.4.7" aria-label="Release notes for v0.4.7">↗</a><time datetime="2023-01-24">2023-01-24</time></td>
           <td>2023-01-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/v0.4.6">v0.4.6</a><time datetime="2023-01-14">2023-01-14</time></td>
+          <td><a href="/versions/adix/v0.4.6.html">v0.4.6</a> <a href="https://github.com/c-blake/adix/releases/tag/v0.4.6" aria-label="Release notes for v0.4.6">↗</a><time datetime="2023-01-14">2023-01-14</time></td>
           <td>2023-01-14</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/v0.4.5">v0.4.5</a><time datetime="2022-12-23">2022-12-23</time></td>
+          <td><a href="/versions/adix/v0.4.5.html">v0.4.5</a> <a href="https://github.com/c-blake/adix/releases/tag/v0.4.5" aria-label="Release notes for v0.4.5">↗</a><time datetime="2022-12-23">2022-12-23</time></td>
           <td>2022-12-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/v0.4.4">v0.4.4</a><time datetime="2022-12-08">2022-12-08</time></td>
+          <td><a href="/versions/adix/v0.4.4.html">v0.4.4</a> <a href="https://github.com/c-blake/adix/releases/tag/v0.4.4" aria-label="Release notes for v0.4.4">↗</a><time datetime="2022-12-08">2022-12-08</time></td>
           <td>2022-12-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/v0.4.1">v0.4.1</a><time datetime="2022-10-14">2022-10-14</time></td>
+          <td><a href="/versions/adix/v0.4.1.html">v0.4.1</a> <a href="https://github.com/c-blake/adix/releases/tag/v0.4.1" aria-label="Release notes for v0.4.1">↗</a><time datetime="2022-10-14">2022-10-14</time></td>
           <td>2022-10-14</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.4.0">0.4.0</a><time datetime="2022-06-17">2022-06-17</time></td>
+          <td><a href="/versions/adix/0.4.0.html">0.4.0</a> <a href="https://github.com/c-blake/adix/releases/tag/0.4.0" aria-label="Release notes for 0.4.0">↗</a><time datetime="2022-06-17">2022-06-17</time></td>
           <td>2022-06-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/v0.3.0">v0.3.0</a><time datetime="2021-12-15">2021-12-15</time></td>
+          <td><a href="/versions/adix/v0.3.0.html">v0.3.0</a> <a href="https://github.com/c-blake/adix/releases/tag/v0.3.0" aria-label="Release notes for v0.3.0">↗</a><time datetime="2021-12-15">2021-12-15</time></td>
           <td>2021-12-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.2.1">0.2.1</a><time datetime="2021-08-31">2021-08-31</time></td>
+          <td><a href="/versions/adix/0.2.1.html">0.2.1</a> <a href="https://github.com/c-blake/adix/releases/tag/0.2.1" aria-label="Release notes for 0.2.1">↗</a><time datetime="2021-08-31">2021-08-31</time></td>
           <td>2021-08-31</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/adix/releases/tag/0.2.0">0.2.0</a><time datetime="2021-08-27">2021-08-27</time></td>
+          <td><a href="/versions/adix/0.2.0.html">0.2.0</a> <a href="https://github.com/c-blake/adix/releases/tag/0.2.0" aria-label="Release notes for 0.2.0">↗</a><time datetime="2021-08-27">2021-08-27</time></td>
           <td>2021-08-27</td>
           <td>—</td>
           
@@ -548,6 +592,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>1</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>1</dd><dt>Maximum depth</dt><dd>1</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>3</dd></dl>
+    
+    
+    <a href="/compare.html?packages=adix#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to adix</h3><ul><li><a href="/pkg/nimcrypto.html">nimcrypto</a> <small>#hashes</small></li><li><a href="/pkg/bearssl.html">bearssl</a> <small>#hashes</small></li><li><a href="/pkg/isaac.html">isaac</a> <small>#algorithms</small></li></ul><a href="/compare.html?packages=adix,nimcrypto,bearssl,isaac">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/cligen.html">cligen</a> <small>2 shared consumers</small></li><li><a href="/pkg/fitl.html">fitl</a> <small>1 shared consumer</small></li><li><a href="/pkg/nio.html">nio</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/constantine.html">constantine</a> <small>#hash</small></li><li><a href="/pkg/flatty.html">flatty</a> <small>#hash</small></li><li><a href="/pkg/checksums.html">checksums</a> <small>#hash</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/nmqtt.html">nmqtt</a> <small>uses cligen</small></li><li><a href="/pkg/ndup.html">ndup</a> <small>uses cligen</small></li><li><a href="/pkg/fidget.html">fidget</a> <small>uses cligen</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/fitl.html">fitl</a></li><li><a href="/pkg/ndup.html">ndup</a></li><li><a href="/pkg/xm.html">xm</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <p>While this began just as a kind of adaptive index/hash table library, it has
@@ -695,7 +744,16 @@ great and more folks are at work.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

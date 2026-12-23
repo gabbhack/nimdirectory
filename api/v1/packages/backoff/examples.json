@@ -1,0 +1,1 @@
+[{"id":"backoff-df9cd540d182f04e","package":"backoff","code":"let\n  client = ApiClient()\n  # Full Jitter\n  waiter = newBackoff(TypeFull, 10, 16000)\nwhile true:\n  let response = client.request()\n  if response.code.is2xx:\n    break\n  waiter.wait() # or await waiter.waitAsync()","imports":[],"url":"/examples/?example=backoff-df9cd540d182f04e"}]

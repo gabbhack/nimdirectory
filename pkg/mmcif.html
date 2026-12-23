@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,24 +59,31 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:mmcif"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:mmcif"
            data-pagefind-sort="catalog:1408" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">mmcif</h1>
-      <span class="version">0.0.22</span>
+      <h1 itemprop="name">mmcif</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/lucidrains/nim-mmcif">
+      <span class="version">dev 0.0.22</span>
       
       
     </div>
-    <p>Simple parser for mmCIF files (macromolecular structural data)</p>
+    <p itemprop="description">Simple parser for mmCIF files (macromolecular structural data)</p>
+    <div class="package-actions">
+      <button type="button" data-follow="mmcif" hidden>☆ Follow</button>
+      <button type="button" data-compare="mmcif">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=mmcif">mmcif</a>
+        <a class="tag" href="/categories/mmcif.html">mmcif</a>
       
-        <a class="tag" href="/?tag=biomolecules">biomolecules</a>
+        <a class="tag" href="/categories/biomolecules.html">biomolecules</a>
       
-        <a class="tag" href="/?tag=parsing">parsing</a>
+        <a class="tag" href="/categories/parsing.html">parsing</a>
       
     </div>
   </section>
@@ -111,15 +127,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>lucidrains</dd>
-          <dt>Owner</dt> <dd>lucidrains</dd>
+          <dt>Owner</dt> <dd><a href="/author/lucidrains.html">lucidrains</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2025-12-18</dd>
           <dt>Stars</dt> <dd>7</dd>
           
           <dt>Forks</dt> <dd>0</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.21">0.0.21</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.0.0</dd>
+          <dt>Development</dt> <dd>0.0.22</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.21">0.0.21</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>0.0.21</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/lucidrains/nim-mmcif/blob/HEAD/mmcif.nimble">mmcif.nimble</a></dd>
           
         </dl>
@@ -127,7 +148,7 @@
       
         <details class="related">
           <summary>Requirements (2)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
             
@@ -137,12 +158,31 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/mmcif.xml">RSS</a> · <a href="/feed/pkg/mmcif.atom.xml">Atom</a> · <a href="/api/v1/packages/mmcif.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/mmcif/version.svg" alt="Nim Directory · 0.0.21">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/mmcif/version.svg)](https://nimble.eu.org/pkg/mmcif.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/mmcif/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/mmcif/used.svg)](https://nimble.eu.org/pkg/mmcif.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/mmcif/nim.svg" alt="Nim · &gt;= 2.0.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/mmcif/nim.svg)](https://nimble.eu.org/pkg/mmcif.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/mmcif/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/mmcif/docs.svg)](https://nimble.eu.org/pkg/mmcif.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/mmcif/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/mmcif/coverage.svg)](https://nimble.eu.org/pkg/mmcif.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/mmcif/dependencies.svg" alt="dependencies · 1">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/mmcif/dependencies.svg)](https://nimble.eu.org/pkg/mmcif.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/mmcif/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/mmcif/builds.svg)](https://nimble.eu.org/pkg/mmcif.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=mmcif">Examples <span>1</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>53</span></a>
         
         <a href="https://github.com/lucidrains/nim-mmcif/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -172,6 +212,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2025-08-24.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>370</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>1</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -184,371 +225,371 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.21">0.0.21</a><time datetime="2025-12-18">2025-12-18</time></td>
+          <td><a href="/versions/mmcif/0.0.21.html">0.0.21</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.21" aria-label="Release notes for 0.0.21">↗</a><time datetime="2025-12-18">2025-12-18</time></td>
           <td>2025-12-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.20">0.0.20</a><time datetime="2025-12-18">2025-12-18</time></td>
+          <td><a href="/versions/mmcif/0.0.20.html">0.0.20</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.20" aria-label="Release notes for 0.0.20">↗</a><time datetime="2025-12-18">2025-12-18</time></td>
           <td>2025-12-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.19">0.0.19</a><time datetime="2025-08-24">2025-08-24</time></td>
+          <td><a href="/versions/mmcif/0.0.19.html">0.0.19</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.19" aria-label="Release notes for 0.0.19">↗</a><time datetime="2025-08-24">2025-08-24</time></td>
           <td>2025-08-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.18">0.0.18</a><time datetime="2025-08-23">2025-08-23</time></td>
+          <td><a href="/versions/mmcif/0.0.18.html">0.0.18</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.18" aria-label="Release notes for 0.0.18">↗</a><time datetime="2025-08-23">2025-08-23</time></td>
           <td>2025-08-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.17">0.0.17</a><time datetime="2025-08-23">2025-08-23</time></td>
+          <td><a href="/versions/mmcif/0.0.17.html">0.0.17</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.17" aria-label="Release notes for 0.0.17">↗</a><time datetime="2025-08-23">2025-08-23</time></td>
           <td>2025-08-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.16">0.0.16</a><time datetime="2025-08-23">2025-08-23</time></td>
+          <td><a href="/versions/mmcif/0.0.16.html">0.0.16</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.16" aria-label="Release notes for 0.0.16">↗</a><time datetime="2025-08-23">2025-08-23</time></td>
           <td>2025-08-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.15">0.0.15</a><time datetime="2025-08-23">2025-08-23</time></td>
+          <td><a href="/versions/mmcif/0.0.15.html">0.0.15</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.15" aria-label="Release notes for 0.0.15">↗</a><time datetime="2025-08-23">2025-08-23</time></td>
           <td>2025-08-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.14">0.0.14</a><time datetime="2025-08-23">2025-08-23</time></td>
+          <td><a href="/versions/mmcif/0.0.14.html">0.0.14</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.14" aria-label="Release notes for 0.0.14">↗</a><time datetime="2025-08-23">2025-08-23</time></td>
           <td>2025-08-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.12">0.0.12</a><time datetime="2025-08-23">2025-08-23</time></td>
+          <td><a href="/versions/mmcif/0.0.12.html">0.0.12</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.12" aria-label="Release notes for 0.0.12">↗</a><time datetime="2025-08-23">2025-08-23</time></td>
           <td>2025-08-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.11b">0.0.11b</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.11b.html">0.0.11b</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.11b" aria-label="Release notes for 0.0.11b">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.11a">0.0.11a</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.11a.html">0.0.11a</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.11a" aria-label="Release notes for 0.0.11a">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.11">0.0.11</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.11.html">0.0.11</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.11" aria-label="Release notes for 0.0.11">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.10">0.0.10</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.10.html">0.0.10</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.10" aria-label="Release notes for 0.0.10">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.9h">0.0.9h</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.9h.html">0.0.9h</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.9h" aria-label="Release notes for 0.0.9h">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.9g">0.0.9g</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.9g.html">0.0.9g</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.9g" aria-label="Release notes for 0.0.9g">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.9f">0.0.9f</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.9f.html">0.0.9f</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.9f" aria-label="Release notes for 0.0.9f">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.9e">0.0.9e</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.9e.html">0.0.9e</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.9e" aria-label="Release notes for 0.0.9e">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.9d">0.0.9d</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.9d.html">0.0.9d</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.9d" aria-label="Release notes for 0.0.9d">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.9c">0.0.9c</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.9c.html">0.0.9c</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.9c" aria-label="Release notes for 0.0.9c">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.9b">0.0.9b</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.9b.html">0.0.9b</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.9b" aria-label="Release notes for 0.0.9b">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.9a">0.0.9a</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.9a.html">0.0.9a</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.9a" aria-label="Release notes for 0.0.9a">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.9">0.0.9</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.9.html">0.0.9</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.9" aria-label="Release notes for 0.0.9">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.7l">0.0.7l</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.7l.html">0.0.7l</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.7l" aria-label="Release notes for 0.0.7l">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.7k">0.0.7k</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.7k.html">0.0.7k</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.7k" aria-label="Release notes for 0.0.7k">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.7j">0.0.7j</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.7j.html">0.0.7j</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.7j" aria-label="Release notes for 0.0.7j">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.7i">0.0.7i</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.7i.html">0.0.7i</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.7i" aria-label="Release notes for 0.0.7i">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.7h">0.0.7h</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.7h.html">0.0.7h</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.7h" aria-label="Release notes for 0.0.7h">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.7g">0.0.7g</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.7g.html">0.0.7g</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.7g" aria-label="Release notes for 0.0.7g">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.7f">0.0.7f</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.7f.html">0.0.7f</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.7f" aria-label="Release notes for 0.0.7f">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.7e">0.0.7e</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.7e.html">0.0.7e</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.7e" aria-label="Release notes for 0.0.7e">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.7c">0.0.7c</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.7c.html">0.0.7c</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.7c" aria-label="Release notes for 0.0.7c">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.7b">0.0.7b</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.7b.html">0.0.7b</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.7b" aria-label="Release notes for 0.0.7b">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.6d">0.0.6d</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.6d.html">0.0.6d</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.6d" aria-label="Release notes for 0.0.6d">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.6c">0.0.6c</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.6c.html">0.0.6c</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.6c" aria-label="Release notes for 0.0.6c">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.6b">0.0.6b</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.6b.html">0.0.6b</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.6b" aria-label="Release notes for 0.0.6b">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.6a">0.0.6a</a><time datetime="2025-08-22">2025-08-22</time></td>
+          <td><a href="/versions/mmcif/0.0.6a.html">0.0.6a</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.6a" aria-label="Release notes for 0.0.6a">↗</a><time datetime="2025-08-22">2025-08-22</time></td>
           <td>2025-08-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.6">0.0.6</a><time datetime="2025-08-21">2025-08-21</time></td>
+          <td><a href="/versions/mmcif/0.0.6.html">0.0.6</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.6" aria-label="Release notes for 0.0.6">↗</a><time datetime="2025-08-21">2025-08-21</time></td>
           <td>2025-08-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.5">0.0.5</a><time datetime="2025-08-21">2025-08-21</time></td>
+          <td><a href="/versions/mmcif/0.0.5.html">0.0.5</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.5" aria-label="Release notes for 0.0.5">↗</a><time datetime="2025-08-21">2025-08-21</time></td>
           <td>2025-08-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.4b">0.0.4b</a><time datetime="2025-08-21">2025-08-21</time></td>
+          <td><a href="/versions/mmcif/0.0.4b.html">0.0.4b</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.4b" aria-label="Release notes for 0.0.4b">↗</a><time datetime="2025-08-21">2025-08-21</time></td>
           <td>2025-08-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.4a">0.0.4a</a><time datetime="2025-08-21">2025-08-21</time></td>
+          <td><a href="/versions/mmcif/0.0.4a.html">0.0.4a</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.4a" aria-label="Release notes for 0.0.4a">↗</a><time datetime="2025-08-21">2025-08-21</time></td>
           <td>2025-08-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.4">0.0.4</a><time datetime="2025-08-21">2025-08-21</time></td>
+          <td><a href="/versions/mmcif/0.0.4.html">0.0.4</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.4" aria-label="Release notes for 0.0.4">↗</a><time datetime="2025-08-21">2025-08-21</time></td>
           <td>2025-08-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.3a">0.0.3a</a><time datetime="2025-08-21">2025-08-21</time></td>
+          <td><a href="/versions/mmcif/0.0.3a.html">0.0.3a</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.3a" aria-label="Release notes for 0.0.3a">↗</a><time datetime="2025-08-21">2025-08-21</time></td>
           <td>2025-08-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.3">0.0.3</a><time datetime="2025-08-21">2025-08-21</time></td>
+          <td><a href="/versions/mmcif/0.0.3.html">0.0.3</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.3" aria-label="Release notes for 0.0.3">↗</a><time datetime="2025-08-21">2025-08-21</time></td>
           <td>2025-08-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.2">0.0.2</a><time datetime="2025-08-21">2025-08-21</time></td>
+          <td><a href="/versions/mmcif/0.0.2.html">0.0.2</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.2" aria-label="Release notes for 0.0.2">↗</a><time datetime="2025-08-21">2025-08-21</time></td>
           <td>2025-08-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.1i">0.0.1i</a><time datetime="2025-08-21">2025-08-21</time></td>
+          <td><a href="/versions/mmcif/0.0.1i.html">0.0.1i</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.1i" aria-label="Release notes for 0.0.1i">↗</a><time datetime="2025-08-21">2025-08-21</time></td>
           <td>2025-08-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.1h">0.0.1h</a><time datetime="2025-08-21">2025-08-21</time></td>
+          <td><a href="/versions/mmcif/0.0.1h.html">0.0.1h</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.1h" aria-label="Release notes for 0.0.1h">↗</a><time datetime="2025-08-21">2025-08-21</time></td>
           <td>2025-08-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.1g">0.0.1g</a><time datetime="2025-08-21">2025-08-21</time></td>
+          <td><a href="/versions/mmcif/0.0.1g.html">0.0.1g</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.1g" aria-label="Release notes for 0.0.1g">↗</a><time datetime="2025-08-21">2025-08-21</time></td>
           <td>2025-08-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.1f">0.0.1f</a><time datetime="2025-08-20">2025-08-20</time></td>
+          <td><a href="/versions/mmcif/0.0.1f.html">0.0.1f</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.1f" aria-label="Release notes for 0.0.1f">↗</a><time datetime="2025-08-20">2025-08-20</time></td>
           <td>2025-08-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.1e">0.0.1e</a><time datetime="2025-08-20">2025-08-20</time></td>
+          <td><a href="/versions/mmcif/0.0.1e.html">0.0.1e</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.1e" aria-label="Release notes for 0.0.1e">↗</a><time datetime="2025-08-20">2025-08-20</time></td>
           <td>2025-08-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.1c">0.0.1c</a><time datetime="2025-08-20">2025-08-20</time></td>
+          <td><a href="/versions/mmcif/0.0.1c.html">0.0.1c</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.1c" aria-label="Release notes for 0.0.1c">↗</a><time datetime="2025-08-20">2025-08-20</time></td>
           <td>2025-08-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.1b">0.0.1b</a><time datetime="2025-08-20">2025-08-20</time></td>
+          <td><a href="/versions/mmcif/0.0.1b.html">0.0.1b</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.1b" aria-label="Release notes for 0.0.1b">↗</a><time datetime="2025-08-20">2025-08-20</time></td>
           <td>2025-08-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.1a">0.0.1a</a><time datetime="2025-08-20">2025-08-20</time></td>
+          <td><a href="/versions/mmcif/0.0.1a.html">0.0.1a</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.1a" aria-label="Release notes for 0.0.1a">↗</a><time datetime="2025-08-20">2025-08-20</time></td>
           <td>2025-08-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.1">0.0.1</a><time datetime="2025-08-20">2025-08-20</time></td>
+          <td><a href="/versions/mmcif/0.0.1.html">0.0.1</a> <a href="https://github.com/lucidrains/nim-mmcif/releases/tag/0.0.1" aria-label="Release notes for 0.0.1">↗</a><time datetime="2025-08-20">2025-08-20</time></td>
           <td>2025-08-20</td>
           <td>—</td>
           
@@ -560,6 +601,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>1</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>1</dd><dt>Maximum depth</dt><dd>1</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=mmcif#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to mmcif</h3><ul><li><a href="/pkg/stylus.html">stylus</a> <small>#parsing</small></li><li><a href="/pkg/cligen.html">cligen</a> <small>#parsing</small></li><li><a href="/pkg/docopt.html">docopt</a> <small>#parsing</small></li></ul><a href="/compare.html?packages=mmcif,stylus,cligen,docopt">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/yaml.html">yaml</a> <small>#parsing</small></li><li><a href="/pkg/binaryparse.html">binaryparse</a> <small>#parsing</small></li><li><a href="/pkg/textformats.html">textformats</a> <small>#parsing</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/bouncer.html">bouncer</a> <small>#parsing</small></li><li><a href="/pkg/csv.html">csv</a> <small>#parsing</small></li><li><a href="/pkg/sim.html">sim</a> <small>#parsing</small></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-nim-mmcif">nim-mmcif</h1>
@@ -889,7 +935,16 @@ pytest tests/ <span class="hljs-attr">-v</span></code></pre>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,26 +59,33 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:chalk"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:chalk"
            data-pagefind-sort="catalog:354" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">chalk</h1>
+      <h1 itemprop="name">chalk</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/crashappsec/chalk">
       
       
       
     </div>
-    <p>Software artifact metadata to make it easy to tie deployments to source code and collect metadata.</p>
+    <p itemprop="description">Software artifact metadata to make it easy to tie deployments to source code and collect metadata.</p>
+    <div class="package-actions">
+      <button type="button" data-follow="chalk" hidden>☆ Follow</button>
+      <button type="button" data-compare="chalk">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=observability">observability</a>
+        <a class="tag" href="/categories/observability.html">observability</a>
       
-        <a class="tag" href="/?tag=security">security</a>
+        <a class="tag" href="/categories/security.html">security</a>
       
-        <a class="tag" href="/?tag=docker">docker</a>
+        <a class="tag" href="/categories/docker.html">docker</a>
       
-        <a class="tag" href="/?tag=sbom">sbom</a>
+        <a class="tag" href="/categories/sbom.html">sbom</a>
       
     </div>
   </section>
@@ -113,15 +129,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>John Viega</dd>
-          <dt>Owner</dt> <dd>crashappsec</dd>
+          <dt>Owner</dt> <dd><a href="/author/crashappsec.html">crashappsec</a></dd>
           <dt>License</dt> <dd>GPLv3</dd>
           <dt>Last commit</dt> <dd>2026-12-08</dd>
           <dt>Stars</dt> <dd>439</dd>
           
           <dt>Forks</dt> <dd>25</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/crashappsec/chalk/releases/tag/v1.2.0">v1.2.0</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.0.8</dd>
+          
+          <dt>Stable release</dt> <dd><a href="https://github.com/crashappsec/chalk/releases/tag/v1.2.0">v1.2.0</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v1.2.0</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/crashappsec/chalk/blob/HEAD/chalk.nimble">chalk.nimble</a></dd>
           
         </dl>
@@ -129,7 +150,7 @@
       
         <details class="related">
           <summary>Requirements (4)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.0.8</a></li>
             
@@ -143,12 +164,31 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/chalk.xml">RSS</a> · <a href="/feed/pkg/chalk.atom.xml">Atom</a> · <a href="/api/v1/packages/chalk.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/chalk/version.svg" alt="Nim Directory · v1.2.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/chalk/version.svg)](https://nimble.eu.org/pkg/chalk.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/chalk/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/chalk/used.svg)](https://nimble.eu.org/pkg/chalk.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/chalk/nim.svg" alt="Nim · &gt;= 2.0.8">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/chalk/nim.svg)](https://nimble.eu.org/pkg/chalk.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/chalk/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/chalk/docs.svg)](https://nimble.eu.org/pkg/chalk.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/chalk/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/chalk/coverage.svg)](https://nimble.eu.org/pkg/chalk.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/chalk/dependencies.svg" alt="dependencies · 3">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/chalk/dependencies.svg)](https://nimble.eu.org/pkg/chalk.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/chalk/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/chalk/builds.svg)](https://nimble.eu.org/pkg/chalk.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>53</span></a>
         
         <a href="https://github.com/crashappsec/chalk/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -182,6 +222,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2023-09-27.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>11</dd></div><div><dt>Median days apart</dt><dd>12</dd></div><div><dt>Days since last</dt><dd>134</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -194,371 +235,371 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v1.2.0">v1.2.0</a><time datetime="2026-08-11">2026-08-11</time></td>
+          <td><a href="/versions/chalk/v1.2.0.html">v1.2.0</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v1.2.0" aria-label="Release notes for v1.2.0">↗</a><time datetime="2026-08-11">2026-08-11</time></td>
           <td>2026-08-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v1.1.3">v1.1.3</a><time datetime="2026-07-06">2026-07-06</time></td>
+          <td><a href="/versions/chalk/v1.1.3.html">v1.1.3</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v1.1.3" aria-label="Release notes for v1.1.3">↗</a><time datetime="2026-07-06">2026-07-06</time></td>
           <td>2026-07-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v1.1.2">v1.1.2</a><time datetime="2026-06-26">2026-06-26</time></td>
+          <td><a href="/versions/chalk/v1.1.2.html">v1.1.2</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v1.1.2" aria-label="Release notes for v1.1.2">↗</a><time datetime="2026-06-26">2026-06-26</time></td>
           <td>2026-06-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v1.1.1">v1.1.1</a><time datetime="2026-06-22">2026-06-22</time></td>
+          <td><a href="/versions/chalk/v1.1.1.html">v1.1.1</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v1.1.1" aria-label="Release notes for v1.1.1">↗</a><time datetime="2026-06-22">2026-06-22</time></td>
           <td>2026-06-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v1.1.0">v1.1.0</a><time datetime="2026-06-08">2026-06-08</time></td>
+          <td><a href="/versions/chalk/v1.1.0.html">v1.1.0</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v1.1.0" aria-label="Release notes for v1.1.0">↗</a><time datetime="2026-06-08">2026-06-08</time></td>
           <td>2026-06-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v1.0.2">v1.0.2</a><time datetime="2026-04-30">2026-04-30</time></td>
+          <td><a href="/versions/chalk/v1.0.2.html">v1.0.2</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v1.0.2" aria-label="Release notes for v1.0.2">↗</a><time datetime="2026-04-30">2026-04-30</time></td>
           <td>2026-04-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v1.0.1">v1.0.1</a><time datetime="2026-04-30">2026-04-30</time></td>
+          <td><a href="/versions/chalk/v1.0.1.html">v1.0.1</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v1.0.1" aria-label="Release notes for v1.0.1">↗</a><time datetime="2026-04-30">2026-04-30</time></td>
           <td>2026-04-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v1.0.0">v1.0.0</a><time datetime="2026-03-24">2026-03-24</time></td>
+          <td><a href="/versions/chalk/v1.0.0.html">v1.0.0</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v1.0.0" aria-label="Release notes for v1.0.0">↗</a><time datetime="2026-03-24">2026-03-24</time></td>
           <td>2026-03-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.8">v0.6.8</a><time datetime="2026-02-23">2026-02-23</time></td>
+          <td><a href="/versions/chalk/v0.6.8.html">v0.6.8</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.8" aria-label="Release notes for v0.6.8">↗</a><time datetime="2026-02-23">2026-02-23</time></td>
           <td>2026-02-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.7">v0.6.7</a><time datetime="2026-02-18">2026-02-18</time></td>
+          <td><a href="/versions/chalk/v0.6.7.html">v0.6.7</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.7" aria-label="Release notes for v0.6.7">↗</a><time datetime="2026-02-18">2026-02-18</time></td>
           <td>2026-02-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.6">v0.6.6</a><time datetime="2026-02-10">2026-02-10</time></td>
+          <td><a href="/versions/chalk/v0.6.6.html">v0.6.6</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.6" aria-label="Release notes for v0.6.6">↗</a><time datetime="2026-02-10">2026-02-10</time></td>
           <td>2026-02-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.5">v0.6.5</a><time datetime="2025-12-19">2025-12-19</time></td>
+          <td><a href="/versions/chalk/v0.6.5.html">v0.6.5</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.5" aria-label="Release notes for v0.6.5">↗</a><time datetime="2025-12-19">2025-12-19</time></td>
           <td>2025-12-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.4">v0.6.4</a><time datetime="2025-12-12">2025-12-12</time></td>
+          <td><a href="/versions/chalk/v0.6.4.html">v0.6.4</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.4" aria-label="Release notes for v0.6.4">↗</a><time datetime="2025-12-12">2025-12-12</time></td>
           <td>2025-12-12</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.3">v0.6.3</a><time datetime="2025-10-28">2025-10-28</time></td>
+          <td><a href="/versions/chalk/v0.6.3.html">v0.6.3</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.3" aria-label="Release notes for v0.6.3">↗</a><time datetime="2025-10-28">2025-10-28</time></td>
           <td>2025-10-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.2">v0.6.2</a><time datetime="2025-09-30">2025-09-30</time></td>
+          <td><a href="/versions/chalk/v0.6.2.html">v0.6.2</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.2" aria-label="Release notes for v0.6.2">↗</a><time datetime="2025-09-30">2025-09-30</time></td>
           <td>2025-09-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.1">v0.6.1</a><time datetime="2025-09-23">2025-09-23</time></td>
+          <td><a href="/versions/chalk/v0.6.1.html">v0.6.1</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.1" aria-label="Release notes for v0.6.1">↗</a><time datetime="2025-09-23">2025-09-23</time></td>
           <td>2025-09-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.0">v0.6.0</a><time datetime="2025-09-09">2025-09-09</time></td>
+          <td><a href="/versions/chalk/v0.6.0.html">v0.6.0</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.0" aria-label="Release notes for v0.6.0">↗</a><time datetime="2025-09-09">2025-09-09</time></td>
           <td>2025-09-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/dust-0.0.0">dust-0.0.0</a><time datetime="2025-09-09">2025-09-09</time></td>
+          <td><a href="/versions/chalk/dust-0.0.0.html">dust-0.0.0</a> <a href="https://github.com/crashappsec/chalk/releases/tag/dust-0.0.0" aria-label="Release notes for dust-0.0.0">↗</a><time datetime="2025-09-09">2025-09-09</time></td>
           <td>2025-09-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.9">v0.5.9</a><time datetime="2025-08-14">2025-08-14</time></td>
+          <td><a href="/versions/chalk/v0.5.9.html">v0.5.9</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.9" aria-label="Release notes for v0.5.9">↗</a><time datetime="2025-08-14">2025-08-14</time></td>
           <td>2025-08-14</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.8">v0.5.8</a><time datetime="2025-07-29">2025-07-29</time></td>
+          <td><a href="/versions/chalk/v0.5.8.html">v0.5.8</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.8" aria-label="Release notes for v0.5.8">↗</a><time datetime="2025-07-29">2025-07-29</time></td>
           <td>2025-07-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.7">v0.5.7</a><time datetime="2025-05-23">2025-05-23</time></td>
+          <td><a href="/versions/chalk/v0.5.7.html">v0.5.7</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.7" aria-label="Release notes for v0.5.7">↗</a><time datetime="2025-05-23">2025-05-23</time></td>
           <td>2025-05-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.6">v0.5.6</a><time datetime="2025-04-30">2025-04-30</time></td>
+          <td><a href="/versions/chalk/v0.5.6.html">v0.5.6</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.6" aria-label="Release notes for v0.5.6">↗</a><time datetime="2025-04-30">2025-04-30</time></td>
           <td>2025-04-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.5">v0.5.5</a><time datetime="2025-04-15">2025-04-15</time></td>
+          <td><a href="/versions/chalk/v0.5.5.html">v0.5.5</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.5" aria-label="Release notes for v0.5.5">↗</a><time datetime="2025-04-15">2025-04-15</time></td>
           <td>2025-04-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.4">v0.5.4</a><time datetime="2025-02-19">2025-02-19</time></td>
+          <td><a href="/versions/chalk/v0.5.4.html">v0.5.4</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.4" aria-label="Release notes for v0.5.4">↗</a><time datetime="2025-02-19">2025-02-19</time></td>
           <td>2025-02-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.3">v0.5.3</a><time datetime="2025-02-03">2025-02-03</time></td>
+          <td><a href="/versions/chalk/v0.5.3.html">v0.5.3</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.3" aria-label="Release notes for v0.5.3">↗</a><time datetime="2025-02-03">2025-02-03</time></td>
           <td>2025-02-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.2">v0.5.2</a><time datetime="2025-01-29">2025-01-29</time></td>
+          <td><a href="/versions/chalk/v0.5.2.html">v0.5.2</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.2" aria-label="Release notes for v0.5.2">↗</a><time datetime="2025-01-29">2025-01-29</time></td>
           <td>2025-01-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.1">v0.5.1</a><time datetime="2025-01-17">2025-01-17</time></td>
+          <td><a href="/versions/chalk/v0.5.1.html">v0.5.1</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.1" aria-label="Release notes for v0.5.1">↗</a><time datetime="2025-01-17">2025-01-17</time></td>
           <td>2025-01-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.0">v0.5.0</a><time datetime="2025-01-08">2025-01-08</time></td>
+          <td><a href="/versions/chalk/v0.5.0.html">v0.5.0</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.0" aria-label="Release notes for v0.5.0">↗</a><time datetime="2025-01-08">2025-01-08</time></td>
           <td>2025-01-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.14">v0.4.14</a><time datetime="2024-11-11">2024-11-11</time></td>
+          <td><a href="/versions/chalk/v0.4.14.html">v0.4.14</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.14" aria-label="Release notes for v0.4.14">↗</a><time datetime="2024-11-11">2024-11-11</time></td>
           <td>2024-11-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.13">v0.4.13</a><time datetime="2024-10-10">2024-10-10</time></td>
+          <td><a href="/versions/chalk/v0.4.13.html">v0.4.13</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.13" aria-label="Release notes for v0.4.13">↗</a><time datetime="2024-10-10">2024-10-10</time></td>
           <td>2024-10-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.12">v0.4.12</a><time datetime="2024-08-29">2024-08-29</time></td>
+          <td><a href="/versions/chalk/v0.4.12.html">v0.4.12</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.12" aria-label="Release notes for v0.4.12">↗</a><time datetime="2024-08-29">2024-08-29</time></td>
           <td>2024-08-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.11">v0.4.11</a><time datetime="2024-08-13">2024-08-13</time></td>
+          <td><a href="/versions/chalk/v0.4.11.html">v0.4.11</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.11" aria-label="Release notes for v0.4.11">↗</a><time datetime="2024-08-13">2024-08-13</time></td>
           <td>2024-08-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.10">v0.4.10</a><time datetime="2024-08-05">2024-08-05</time></td>
+          <td><a href="/versions/chalk/v0.4.10.html">v0.4.10</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.10" aria-label="Release notes for v0.4.10">↗</a><time datetime="2024-08-05">2024-08-05</time></td>
           <td>2024-08-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.9">v0.4.9</a><time datetime="2024-07-30">2024-07-30</time></td>
+          <td><a href="/versions/chalk/v0.4.9.html">v0.4.9</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.9" aria-label="Release notes for v0.4.9">↗</a><time datetime="2024-07-30">2024-07-30</time></td>
           <td>2024-07-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.8">v0.4.8</a><time datetime="2024-07-12">2024-07-12</time></td>
+          <td><a href="/versions/chalk/v0.4.8.html">v0.4.8</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.8" aria-label="Release notes for v0.4.8">↗</a><time datetime="2024-07-12">2024-07-12</time></td>
           <td>2024-07-12</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.7">v0.4.7</a><time datetime="2024-06-24">2024-06-24</time></td>
+          <td><a href="/versions/chalk/v0.4.7.html">v0.4.7</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.7" aria-label="Release notes for v0.4.7">↗</a><time datetime="2024-06-24">2024-06-24</time></td>
           <td>2024-06-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.6">v0.4.6</a><time datetime="2024-06-20">2024-06-20</time></td>
+          <td><a href="/versions/chalk/v0.4.6.html">v0.4.6</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.6" aria-label="Release notes for v0.4.6">↗</a><time datetime="2024-06-20">2024-06-20</time></td>
           <td>2024-06-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.5">v0.4.5</a><time datetime="2024-06-14">2024-06-14</time></td>
+          <td><a href="/versions/chalk/v0.4.5.html">v0.4.5</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.5" aria-label="Release notes for v0.4.5">↗</a><time datetime="2024-06-14">2024-06-14</time></td>
           <td>2024-06-14</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.4">v0.4.4</a><time datetime="2024-06-12">2024-06-12</time></td>
+          <td><a href="/versions/chalk/v0.4.4.html">v0.4.4</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.4" aria-label="Release notes for v0.4.4">↗</a><time datetime="2024-06-12">2024-06-12</time></td>
           <td>2024-06-12</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.3">v0.4.3</a><time datetime="2024-06-10">2024-06-10</time></td>
+          <td><a href="/versions/chalk/v0.4.3.html">v0.4.3</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.3" aria-label="Release notes for v0.4.3">↗</a><time datetime="2024-06-10">2024-06-10</time></td>
           <td>2024-06-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.2">v0.4.2</a><time datetime="2024-06-05">2024-06-05</time></td>
+          <td><a href="/versions/chalk/v0.4.2.html">v0.4.2</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.2" aria-label="Release notes for v0.4.2">↗</a><time datetime="2024-06-05">2024-06-05</time></td>
           <td>2024-06-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.1">v0.4.1</a><time datetime="2024-05-30">2024-05-30</time></td>
+          <td><a href="/versions/chalk/v0.4.1.html">v0.4.1</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.1" aria-label="Release notes for v0.4.1">↗</a><time datetime="2024-05-30">2024-05-30</time></td>
           <td>2024-05-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.0">v0.4.0</a><time datetime="2024-05-29">2024-05-29</time></td>
+          <td><a href="/versions/chalk/v0.4.0.html">v0.4.0</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.0" aria-label="Release notes for v0.4.0">↗</a><time datetime="2024-05-29">2024-05-29</time></td>
           <td>2024-05-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.3.5">v0.3.5</a><time datetime="2024-04-05">2024-04-05</time></td>
+          <td><a href="/versions/chalk/v0.3.5.html">v0.3.5</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.3.5" aria-label="Release notes for v0.3.5">↗</a><time datetime="2024-04-05">2024-04-05</time></td>
           <td>2024-04-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.3.4">v0.3.4</a><time datetime="2024-03-18">2024-03-18</time></td>
+          <td><a href="/versions/chalk/v0.3.4.html">v0.3.4</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.3.4" aria-label="Release notes for v0.3.4">↗</a><time datetime="2024-03-18">2024-03-18</time></td>
           <td>2024-03-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.3.3">v0.3.3</a><time datetime="2024-02-26">2024-02-26</time></td>
+          <td><a href="/versions/chalk/v0.3.3.html">v0.3.3</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.3.3" aria-label="Release notes for v0.3.3">↗</a><time datetime="2024-02-26">2024-02-26</time></td>
           <td>2024-02-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.3.2">v0.3.2</a><time datetime="2024-02-05">2024-02-05</time></td>
+          <td><a href="/versions/chalk/v0.3.2.html">v0.3.2</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.3.2" aria-label="Release notes for v0.3.2">↗</a><time datetime="2024-02-05">2024-02-05</time></td>
           <td>2024-02-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.3.1">v0.3.1</a><time datetime="2024-01-23">2024-01-23</time></td>
+          <td><a href="/versions/chalk/v0.3.1.html">v0.3.1</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.3.1" aria-label="Release notes for v0.3.1">↗</a><time datetime="2024-01-23">2024-01-23</time></td>
           <td>2024-01-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.3.0">v0.3.0</a><time datetime="2024-01-18">2024-01-18</time></td>
+          <td><a href="/versions/chalk/v0.3.0.html">v0.3.0</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.3.0" aria-label="Release notes for v0.3.0">↗</a><time datetime="2024-01-18">2024-01-18</time></td>
           <td>2024-01-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.2.2">v0.2.2</a><time datetime="2024-01-18">2024-01-18</time></td>
+          <td><a href="/versions/chalk/v0.2.2.html">v0.2.2</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.2.2" aria-label="Release notes for v0.2.2">↗</a><time datetime="2024-01-18">2024-01-18</time></td>
           <td>2024-01-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.2.1">v0.2.1</a><time datetime="2024-01-18">2024-01-18</time></td>
+          <td><a href="/versions/chalk/v0.2.1.html">v0.2.1</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.2.1" aria-label="Release notes for v0.2.1">↗</a><time datetime="2024-01-18">2024-01-18</time></td>
           <td>2024-01-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.2.0">v0.2.0</a><time datetime="2024-01-18">2024-01-18</time></td>
+          <td><a href="/versions/chalk/v0.2.0.html">v0.2.0</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.2.0" aria-label="Release notes for v0.2.0">↗</a><time datetime="2024-01-18">2024-01-18</time></td>
           <td>2024-01-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.1.2">v0.1.2</a><time datetime="2024-01-18">2024-01-18</time></td>
+          <td><a href="/versions/chalk/v0.1.2.html">v0.1.2</a> <a href="https://github.com/crashappsec/chalk/releases/tag/v0.1.2" aria-label="Release notes for v0.1.2">↗</a><time datetime="2024-01-18">2024-01-18</time></td>
           <td>2024-01-18</td>
           <td>—</td>
           
@@ -570,6 +611,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>2</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>2</dd><dt>Maximum depth</dt><dd>1</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>1</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=chalk#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to chalk</h3><ul><li><a href="/pkg/firejail.html">firejail</a> <small>#security</small></li><li><a href="/pkg/userdef.html">userdef</a> <small>#security</small></li><li><a href="/pkg/threecode.html">threecode</a> <small>source</small></li></ul><a href="/compare.html?packages=chalk,firejail,userdef,threecode">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/constantine.html">constantine</a> <small>#security</small></li><li><a href="/pkg/useradd.html">useradd</a> <small>#security</small></li><li><a href="/pkg/asyncdocker.html">asyncdocker</a> <small>#docker</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/nim.html">nim</a> <small>source</small></li><li><a href="/pkg/sue.html">sue</a> <small>#docker</small></li><li><a href="/pkg/blackpaper.html">blackpaper</a> <small>#security</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/cap10.html">cap10</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <p><img src="https://chalkproject.io/logo.svg" alt="Chalk Logo" loading="lazy" /></p>
@@ -664,7 +710,16 @@ CHALK_PASSWORD=p66oICCD8ME7xdjcClWEQg== ./chalk insert ./hello 2&gt;/dev/null | 
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

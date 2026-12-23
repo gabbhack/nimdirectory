@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,24 +59,31 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nph"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:nph"
            data-pagefind-sort="catalog:1944" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">nph</h1>
-      <span class="version">0.7.0</span>
+      <h1 itemprop="name">nph</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/arnetheduck/nph">
+      <span class="version">dev 0.7.0</span>
       
       
     </div>
-    <p>Opinionated code formatter</p>
+    <p itemprop="description">Opinionated code formatter</p>
+    <div class="package-actions">
+      <button type="button" data-follow="nph" hidden>☆ Follow</button>
+      <button type="button" data-compare="nph">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=nim">nim</a>
+        <a class="tag" href="/categories/nim.html">nim</a>
       
-        <a class="tag" href="/?tag=formatter">formatter</a>
+        <a class="tag" href="/categories/formatter.html">formatter</a>
       
-        <a class="tag" href="/?tag=vscode">vscode</a>
+        <a class="tag" href="/categories/vscode.html">vscode</a>
       
     </div>
   </section>
@@ -111,15 +127,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Jacek Sieka</dd>
-          <dt>Owner</dt> <dd>arnetheduck</dd>
-          <dt>License</dt> <dd>MIT License</dd>
+          <dt>Owner</dt> <dd><a href="/author/arnetheduck.html">arnetheduck</a></dd>
+          <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-12-05</dd>
           <dt>Stars</dt> <dd>146</dd>
-          <dt>Asset downloads</dt> <dd><a href="#releases">44,808</a></dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">44,818</a></dd>
           <dt>Forks</dt> <dd>23</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/arnetheduck/nph/releases/tag/v0.7.0">v0.7.0</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.2.0 &amp; &lt; 2.3</dd>
+          <dt>Development</dt> <dd>0.7.0</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/arnetheduck/nph/releases/tag/v0.7.0">v0.7.0</a></dd>
+          <dt>Pre-release</dt> <dd><a href="https://github.com/arnetheduck/nph/releases/tag/prerelease">prerelease</a></dd>
+          <dt>Latest Git tag</dt> <dd>prerelease</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/arnetheduck/nph/blob/HEAD/nph.nimble">nph.nimble</a></dd>
           
         </dl>
@@ -127,7 +148,7 @@
       
         <details class="related">
           <summary>Requirements (5)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.2.0 &amp; &lt; 2.3</a></li>
             
@@ -143,12 +164,31 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/nph.xml">RSS</a> · <a href="/feed/pkg/nph.atom.xml">Atom</a> · <a href="/api/v1/packages/nph.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/nph/version.svg" alt="Nim Directory · v0.7.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/nph/version.svg)](https://nimble.eu.org/pkg/nph.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nph/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/nph/used.svg)](https://nimble.eu.org/pkg/nph.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nph/nim.svg" alt="Nim · &gt;= 2.2.0 &amp; &lt; 2.3">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/nph/nim.svg)](https://nimble.eu.org/pkg/nph.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nph/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/nph/docs.svg)](https://nimble.eu.org/pkg/nph.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nph/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/nph/coverage.svg)](https://nimble.eu.org/pkg/nph.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nph/dependencies.svg" alt="dependencies · 3">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/nph/dependencies.svg)](https://nimble.eu.org/pkg/nph.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nph/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/nph/builds.svg)](https://nimble.eu.org/pkg/nph.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>11</span></a>
         
         <a href="https://github.com/arnetheduck/nph/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -162,7 +202,7 @@
   </dl>
   <p>Repository created 2023-12-10. <a href="/about.html#statistics">How stats are collected</a></p>
   
-    <p><a href="#releases">44,808 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+    <p><a href="#releases">44,818 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
   
   
     <figure class="chart">
@@ -184,6 +224,11 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2023-12-21.</p><section class="ix-section"><h2>Development</h2><p>Year through 2026-12-23 · commits on the default branch and identified GitHub contributors. New contributors are compared to the prior year.</p><dl class="ix-metrics"><div><dt>Commits · 30d</dt><dd>5</dd></div><div><dt>90d</dt><dd>5</dd></div><div><dt>365d</dt><dd>24</dd></div><div><dt>Active days</dt><dd>8</dd></div><div><dt>Contributors</dt><dd>3</dd></div><div><dt>New</dt><dd>1</dd></div></dl><svg class="ix-calendar" viewBox="0 0 530 70" role="img" aria-label="Commit activity by day, 2025-12-24 to 2026-12-23"><rect x="0" y="10" width="9" height="9" rx="1.5" opacity="1"><title>2025-12-25 · 5</title></rect><rect x="0" y="20" width="9" height="9" rx="1.5" opacity="0.85"><title>2025-12-26 · 3</title></rect><rect x="30" y="30" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-01-17 · 1</title></rect><rect x="30" y="40" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-01-18 · 2</title></rect><rect x="30" y="50" width="9" height="9" rx="1.5" opacity="0.85"><title>2026-01-19 · 3</title></rect><rect x="60" y="60" width="9" height="9" rx="1.5" opacity="0.85"><title>2026-02-10 · 3</title></rect><rect x="70" y="50" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-02-16 · 2</title></rect><rect x="490" y="30" width="9" height="9" rx="1.5" opacity="1"><title>2026-12-05 · 5</title></rect></svg>
+    <details><summary>Commit counts by active day</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Commits">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Commits</th></tr></thead>
+    <tbody><tr><td>2025-12-25</td><td>5</td></tr><tr><td>2025-12-26</td><td>3</td></tr><tr><td>2026-01-17</td><td>1</td></tr><tr><td>2026-01-18</td><td>2</td></tr><tr><td>2026-01-19</td><td>3</td></tr><tr><td>2026-02-10</td><td>3</td></tr><tr><td>2026-02-16</td><td>2</td></tr><tr><td>2026-12-05</td><td>5</td></tr></tbody></table>
+  </div></div></details></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-23 · median hours for replies, closes and merges. </p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>5</dd></div><div><dt>Issues closed</dt><dd>11</dd></div><div><dt>First reply · h</dt><dd>96.8</dd></div><div><dt>Issue close · h</dt><dd>2,259.1</dd></div><div><dt>PR merge · h</dt><dd>2.1</dd></div><div><dt>PR reply rate</dt><dd>11.1%</dd></div><div><dt>Oldest open · days</dt><dd>613</dd></div></dl></section><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>2</dd></div><div><dt>Median days apart</dt><dd>292</dd></div><div><dt>Days since last</dt><dd>18</dd></div><div><dt>Commits since release</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -192,17 +237,17 @@
       <div class="download-summary">
         <div>
           <h2>Release file downloads</h2>
-          <strong>44,808</strong>
+          <strong>44,818</strong>
           <span>All versions · all time</span>
         </div>
         
           <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="46.51624709873237 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="46.528180641706456 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="32.67273701124799 100" stroke-dashoffset="-46.51624709873237" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="32.665446918648755 100" stroke-dashoffset="-46.528180641706456" transform="rotate(-90 51 51)"/>
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="20.81101589001964 100" stroke-dashoffset="-79.18898410998037" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="20.806372439644786 100" stroke-dashoffset="-79.19362756035521" transform="rotate(-90 51 51)"/>
             
           </svg>
           <dl class="split-key">
@@ -217,77 +262,77 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/arnetheduck/nph/releases/tag/prerelease">prerelease</a> <small>Pre-release</small><time datetime="2026-12-05">2026-12-05</time></td>
+          <td><a href="/versions/nph/prerelease.html">prerelease</a> <a href="https://github.com/arnetheduck/nph/releases/tag/prerelease" aria-label="Release notes for prerelease">↗</a> <small>Pre-release</small><time datetime="2026-12-05">2026-12-05</time></td>
           <td>2026-12-05</td>
           <td>16</td>
           <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arnetheduck/nph/releases/tag/v0.7.0">v0.7.0</a><time datetime="2026-02-16">2026-02-16</time></td>
+          <td><a href="/versions/nph/v0.7.0.html">v0.7.0</a> <a href="https://github.com/arnetheduck/nph/releases/tag/v0.7.0" aria-label="Release notes for v0.7.0">↗</a><time datetime="2026-02-16">2026-02-16</time></td>
           <td>2026-02-16</td>
-          <td>20,843</td>
+          <td>20,853</td>
           <td>46.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arnetheduck/nph/releases/tag/v0.6.2">v0.6.2</a><time datetime="2025-12-07">2025-12-07</time></td>
+          <td><a href="/versions/nph/v0.6.2.html">v0.6.2</a> <a href="https://github.com/arnetheduck/nph/releases/tag/v0.6.2" aria-label="Release notes for v0.6.2">↗</a><time datetime="2025-12-07">2025-12-07</time></td>
           <td>2025-12-07</td>
           <td>2,058</td>
           <td>4.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arnetheduck/nph/releases/tag/v0.6.1">v0.6.1</a><time datetime="2025-01-08">2025-01-08</time></td>
+          <td><a href="/versions/nph/v0.6.1.html">v0.6.1</a> <a href="https://github.com/arnetheduck/nph/releases/tag/v0.6.1" aria-label="Release notes for v0.6.1">↗</a><time datetime="2025-01-08">2025-01-08</time></td>
           <td>2025-01-08</td>
           <td>14,640</td>
           <td>32.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arnetheduck/nph/releases/tag/v0.6.0">v0.6.0</a><time datetime="2024-07-19">2024-07-19</time></td>
+          <td><a href="/versions/nph/v0.6.0.html">v0.6.0</a> <a href="https://github.com/arnetheduck/nph/releases/tag/v0.6.0" aria-label="Release notes for v0.6.0">↗</a><time datetime="2024-07-19">2024-07-19</time></td>
           <td>2024-07-19</td>
           <td>3,003</td>
           <td>6.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arnetheduck/nph/releases/tag/v0.5.1">v0.5.1</a><time datetime="2024-02-28">2024-02-28</time></td>
+          <td><a href="/versions/nph/v0.5.1.html">v0.5.1</a> <a href="https://github.com/arnetheduck/nph/releases/tag/v0.5.1" aria-label="Release notes for v0.5.1">↗</a><time datetime="2024-02-28">2024-02-28</time></td>
           <td>2024-02-28</td>
           <td>3,764</td>
           <td>8.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arnetheduck/nph/releases/tag/v0.5">v0.5</a><time datetime="2024-02-26">2024-02-26</time></td>
+          <td><a href="/versions/nph/v0.5.html">v0.5</a> <a href="https://github.com/arnetheduck/nph/releases/tag/v0.5" aria-label="Release notes for v0.5">↗</a><time datetime="2024-02-26">2024-02-26</time></td>
           <td>2024-02-26</td>
           <td>76</td>
           <td>0.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arnetheduck/nph/releases/tag/v0.4.1">v0.4.1</a><time datetime="2024-02-09">2024-02-09</time></td>
+          <td><a href="/versions/nph/v0.4.1.html">v0.4.1</a> <a href="https://github.com/arnetheduck/nph/releases/tag/v0.4.1" aria-label="Release notes for v0.4.1">↗</a><time datetime="2024-02-09">2024-02-09</time></td>
           <td>2024-02-09</td>
           <td>171</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arnetheduck/nph/releases/tag/v0.4">v0.4</a><time datetime="2024-02-05">2024-02-05</time></td>
+          <td><a href="/versions/nph/v0.4.html">v0.4</a> <a href="https://github.com/arnetheduck/nph/releases/tag/v0.4" aria-label="Release notes for v0.4">↗</a><time datetime="2024-02-05">2024-02-05</time></td>
           <td>2024-02-05</td>
           <td>75</td>
           <td>0.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arnetheduck/nph/releases/tag/v0.3">v0.3</a><time datetime="2024-01-04">2024-01-04</time></td>
+          <td><a href="/versions/nph/v0.3.html">v0.3</a> <a href="https://github.com/arnetheduck/nph/releases/tag/v0.3" aria-label="Release notes for v0.3">↗</a><time datetime="2024-01-04">2024-01-04</time></td>
           <td>2024-01-04</td>
           <td>80</td>
           <td>0.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/arnetheduck/nph/releases/tag/v0.2">v0.2</a><time datetime="2023-12-21">2023-12-21</time></td>
+          <td><a href="/versions/nph/v0.2.html">v0.2</a> <a href="https://github.com/arnetheduck/nph/releases/tag/v0.2" aria-label="Release notes for v0.2">↗</a><time datetime="2023-12-21">2023-12-21</time></td>
           <td>2023-12-21</td>
           <td>82</td>
           <td>0.2%</td>
@@ -299,6 +344,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>3</dd><dt>Transitive dependencies</dt><dd>6</dd><dt>Unique dependencies</dt><dd>9</dd><dt>Maximum depth</dt><dd>5</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=nph#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to nph</h3><ul><li><a href="/pkg/nimAdif.html">nimAdif</a> <small>#formatter</small></li><li><a href="/pkg/nimpsort.html">nimpsort</a> <small>#formatter</small></li><li><a href="/pkg/nimpretty_t.html">nimpretty_t</a> <small>#formatter</small></li></ul><a href="/compare.html?packages=nph,nimAdif,nimpsort,nimpretty_t">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/json_schema_import.html">json_schema_import</a> <small>configuration</small></li><li><a href="/pkg/lumber.html">lumber</a> <small>configuration</small></li><li><a href="/pkg/FastKiss.html">FastKiss</a> <small>configuration</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/surfer.html">surfer</a> <small>opinionated</small></li><li><a href="/pkg/waku.html">waku</a> <small>uses toml_serialization</small></li><li><a href="/pkg/nasher.html">nasher</a> <small>uses glob</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/results.html">results</a></li><li><a href="/pkg/minilru.html">minilru</a></li><li><a href="/pkg/fftr.html">fftr</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-nph">nph</h1>
@@ -375,7 +425,16 @@ nimble build</code></pre>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

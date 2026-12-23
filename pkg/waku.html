@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,30 +59,37 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:waku"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:waku"
            data-pagefind-sort="catalog:2910" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">waku</h1>
-      <span class="version">0.42.0</span>
+      <h1 itemprop="name">waku</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/logos-messaging/logos-delivery">
+      <span class="version">dev 0.42.0</span>
       
       
     </div>
-    <p>Implementation of the Waku protocol</p>
+    <p itemprop="description">Implementation of the Waku protocol</p>
+    <div class="package-actions">
+      <button type="button" data-follow="waku" hidden>☆ Follow</button>
+      <button type="button" data-compare="waku">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=peet-to-peer">peet-to-peer</a>
+        <a class="tag" href="/categories/peet-to-peer.html">peet-to-peer</a>
       
-        <a class="tag" href="/?tag=communication">communication</a>
+        <a class="tag" href="/categories/communication.html">communication</a>
       
-        <a class="tag" href="/?tag=messaging">messaging</a>
+        <a class="tag" href="/categories/messaging.html">messaging</a>
       
-        <a class="tag" href="/?tag=networking">networking</a>
+        <a class="tag" href="/categories/networking.html">networking</a>
       
-        <a class="tag" href="/?tag=cryptography">cryptography</a>
+        <a class="tag" href="/categories/cryptography.html">cryptography</a>
       
-        <a class="tag" href="/?tag=protocols">protocols</a>
+        <a class="tag" href="/categories/protocols.html">protocols</a>
       
     </div>
   </section>
@@ -110,32 +126,105 @@
         
         <span role="status" id="copy-result"></span>
         <div class="project-links">
-          <a href="https://github.com/waku-org/nwaku">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          <a href="https://github.com/logos-messaging/logos-delivery">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
           
-          
+          <a href="https://github.com/waku-org/nwaku">Website <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
         </div>
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Status Research &amp; Development GmbH</dd>
-          <dt>Owner</dt> <dd>waku-org</dd>
-          <dt>License</dt> <dd>Apache License 2.0</dd>
+          <dt>Owner</dt> <dd><a href="/author/logos-messaging.html">logos-messaging</a></dd>
+          <dt>License</dt> <dd>Apache-2.0</dd>
           <dt>Last commit</dt> <dd>2026-12-23</dd>
           <dt>Stars</dt> <dd>249</dd>
-          <dt>Asset downloads</dt> <dd><a href="#releases">22,606</a></dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">22,619</a></dd>
           <dt>Forks</dt> <dd>94</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.42.0">v0.42.0</a></dd>
-          <dt>Manifest</dt> <dd><a href="https://github.com/waku-org/nwaku/blob/HEAD/logos_delivery.nimble">logos_delivery.nimble</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.2.12</dd>
+          <dt>Development</dt> <dd>0.42.0</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.42.0">v0.42.0</a></dd>
+          <dt>Pre-release</dt> <dd><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/nightly">nightly</a></dd>
+          <dt>Latest Git tag</dt> <dd>nightly</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/logos-messaging/logos-delivery/blob/HEAD/logos_delivery.nimble">logos_delivery.nimble</a></dd>
           
         </dl>
       </details>
       
         <details class="related">
-          <summary>Requirements (5)</summary>
-          <ul data-pagefind-body>
+          <summary>Requirements (39)</summary>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.2.12</a></li>
+            
+              <li><a href="/pkg/chronos.html">chronos#0de7b335d0ad5557ad5ba71a4b7662f7b201750e</a></li>
+            
+              <li><a href="/pkg/taskpools.html">taskpools</a></li>
+            
+              <li><a href="/pkg/chronicles.html">chronicles</a></li>
+            
+              <li><a href="/pkg/confutils.html">confutils</a></li>
+            
+              <li><a href="/pkg/serialization.html">serialization</a></li>
+            
+              <li><a href="/pkg/json_serialization.html">json_serialization</a></li>
+            
+              <li><a href="/pkg/toml_serialization.html">toml_serialization</a></li>
+            
+              <li><a href="/pkg/protobuf_serialization.html">protobuf_serialization</a></li>
+            
+              <li><a href="/pkg/faststreams.html">faststreams</a></li>
+            
+              <li><a href="/pkg/libp2p.html">libp2p == 2.5.2</a></li>
+            
+              <li><a href="/pkg/eth.html">eth == 0.9.0</a></li>
+            
+              <li><a href="/pkg/dnsdisc.html">dnsdisc</a></li>
+            
+              <li><a href="/pkg/dnsclient.html">dnsclient</a></li>
+            
+              <li><a href="/pkg/httputils.html">httputils &gt;= 0.4.1</a></li>
+            
+              <li><a href="/pkg/websock.html">https://github.com/status-im/nim-websock#3f7ec0e0241f0abe6b4d6a124c6a2b6755c4b9da</a></li>
+            
+              <li><a href="/pkg/nimcrypto.html">nimcrypto &gt;= 0.7.3</a></li>
+            
+              <li><a href="/pkg/secp256k1.html">secp256k1 &gt;= 0.8.0.8.0</a></li>
+            
+              <li><a href="/pkg/bearssl.html">bearssl == 0.2.13</a></li>
+            
+              <li><a href="/pkg/json_rpc.html">json_rpc == 0.7.0</a></li>
+            
+              <li><a href="/pkg/presto.html">presto</a></li>
+            
+              <li><a href="/pkg/web3.html">https://github.com/status-im/nim-web3#cdfe5601d2812a58e54faf53ee634452d01e5918</a></li>
+            
+              <li><a href="/pkg/db_connector.html">db_connector</a></li>
+            
+              <li><a href="/pkg/sqlite3_abi.html">sqlite3_abi</a></li>
+            
+              <li><a href="/pkg/stew.html">stew</a></li>
+            
+              <li><a href="/pkg/stint.html">stint</a></li>
+            
+              <li><a href="/pkg/metrics.html">https://github.com/status-im/nim-metrics#b56bfb8656bd135f0be17d4da95680e86f71e8b4</a></li>
+            
+              <li><a href="/pkg/regex.html">regex</a></li>
+            
+              <li><a href="/pkg/unicodedb.html">unicodedb</a></li>
+            
+              <li><a href="/pkg/results.html">results</a></li>
+            
+              <li><a href="/pkg/minilru.html">minilru</a></li>
+            
+              <li><a href="/pkg/zlib.html">zlib</a></li>
+            
+              <li><a href="/pkg/snappy.html">https://github.com/status-im/nim-snappy#a99d113197e81bf764a3b005b0ade3f9f3758069</a></li>
+            
+              <li><a href="/pkg/testutils.html">testutils == 0.8.1</a></li>
+            
+              <li><a href="/pkg/unittest2.html">unittest2</a></li>
             
               <li><a href="/pkg/ffi.html">https://github.com/logos-messaging/nim-ffi#d98f77141de9c95c0c543d191a79aee18e7536a4</a></li>
             
@@ -149,28 +238,48 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/waku.xml">RSS</a> · <a href="/feed/pkg/waku.atom.xml">Atom</a> · <a href="/api/v1/packages/waku.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/waku/version.svg" alt="Nim Directory · v0.42.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/waku/version.svg)](https://nimble.eu.org/pkg/waku.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/waku/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/waku/used.svg)](https://nimble.eu.org/pkg/waku.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/waku/nim.svg" alt="Nim · &gt;= 2.2.12">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/waku/nim.svg)](https://nimble.eu.org/pkg/waku.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/waku/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/waku/docs.svg)](https://nimble.eu.org/pkg/waku.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/waku/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/waku/coverage.svg)](https://nimble.eu.org/pkg/waku.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/waku/dependencies.svg" alt="dependencies · 38">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/waku/dependencies.svg)](https://nimble.eu.org/pkg/waku.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/waku/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/waku/builds.svg)](https://nimble.eu.org/pkg/waku.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>68</span></a>
         
-        <a href="https://github.com/waku-org/nwaku/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+        <a href="https://github.com/logos-messaging/logos-delivery/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
       </nav>
       <section id="activity" class="repo-panel" aria-label="Repository activity">
   <dl class="repo-metrics">
-    <div><dt>Stars</dt><dd><a href="https://github.com/waku-org/nwaku/stargazers">249</a></dd></div>
-    <div><dt>Forks</dt><dd><a href="https://github.com/waku-org/nwaku/forks">94</a></dd></div>
-    <div><dt>Open issues</dt><dd><a href="https://github.com/waku-org/nwaku/issues">69</a></dd></div>
-    <div><dt>Open PRs</dt><dd><a href="https://github.com/waku-org/nwaku/pulls">35</a></dd></div>
+    <div><dt>Stars</dt><dd><a href="https://github.com/logos-messaging/logos-delivery/stargazers">249</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/logos-messaging/logos-delivery/forks">94</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/logos-messaging/logos-delivery/issues">70</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/logos-messaging/logos-delivery/pulls">41</a></dd></div>
   </dl>
   <p>Repository created 2020-04-28. <a href="/about.html#statistics">How stats are collected</a></p>
   
-    <p><a href="#releases">22,606 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+    <p><a href="#releases">22,619 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
   
   
+  <div class="ix"><p>Registered in Nimble on 2024-01-09.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>24</dd></div><div><dt>Median days apart</dt><dd>6</dd></div><div><dt>Days since last</dt><dd>0</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   <p>No historical observations available yet.</p>
 </section>
 
@@ -179,17 +288,17 @@
       <div class="download-summary">
         <div>
           <h2>Release file downloads</h2>
-          <strong>22,606</strong>
+          <strong>22,619</strong>
           <span>All versions · all time</span>
         </div>
         
           <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="19.02149871715474 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="19.010566338034394 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="5.573741484561621 100" stroke-dashoffset="-19.02149871715474" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="5.570538043237986 100" stroke-dashoffset="-19.010566338034394" transform="rotate(-90 51 51)"/>
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="75.40475979828364 100" stroke-dashoffset="-24.595240201716358" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="75.41889561872762 100" stroke-dashoffset="-24.581104381272382" transform="rotate(-90 51 51)"/>
             
           </svg>
           <dl class="split-key">
@@ -204,476 +313,476 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/nightly">nightly</a> <small>Pre-release</small><time datetime="2026-12-23">2026-12-23</time></td>
+          <td><a href="/versions/waku/nightly.html">nightly</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/nightly" aria-label="Release notes for nightly">↗</a> <small>Pre-release</small><time datetime="2026-12-23">2026-12-23</time></td>
           <td>2026-12-23</td>
-          <td>7</td>
+          <td>8</td>
           <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.42.0">v0.42.0</a><time datetime="2026-12-18">2026-12-18</time></td>
+          <td><a href="/versions/waku/v0.42.0.html">v0.42.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.42.0" aria-label="Release notes for v0.42.0">↗</a><time datetime="2026-12-18">2026-12-18</time></td>
           <td>2026-12-18</td>
-          <td>634</td>
-          <td>2.8%</td>
+          <td>646</td>
+          <td>2.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.42.0-rc.1">v0.42.0-rc.1</a> <small>Pre-release</small><time datetime="2026-12-18">2026-12-18</time></td>
+          <td><a href="/versions/waku/v0.42.0-rc.1.html">v0.42.0-rc.1</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.42.0-rc.1" aria-label="Release notes for v0.42.0-rc.1">↗</a> <small>Pre-release</small><time datetime="2026-12-18">2026-12-18</time></td>
           <td>2026-12-18</td>
           <td>12</td>
           <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.42.0-rc.0">v0.42.0-rc.0</a> <small>Pre-release</small><time datetime="2026-12-15">2026-12-15</time></td>
+          <td><a href="/versions/waku/v0.42.0-rc.0.html">v0.42.0-rc.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.42.0-rc.0" aria-label="Release notes for v0.42.0-rc.0">↗</a> <small>Pre-release</small><time datetime="2026-12-15">2026-12-15</time></td>
           <td>2026-12-15</td>
           <td>20</td>
           <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.41.1">v0.41.1</a><time datetime="2026-11-30">2026-11-30</time></td>
+          <td><a href="/versions/waku/v0.41.1.html">v0.41.1</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.41.1" aria-label="Release notes for v0.41.1">↗</a><time datetime="2026-11-30">2026-11-30</time></td>
           <td>2026-11-30</td>
           <td>4,300</td>
           <td>19.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.41.0">v0.41.0</a><time datetime="2026-11-27">2026-11-27</time></td>
+          <td><a href="/versions/waku/v0.41.0.html">v0.41.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.41.0" aria-label="Release notes for v0.41.0">↗</a><time datetime="2026-11-27">2026-11-27</time></td>
           <td>2026-11-27</td>
           <td>23</td>
           <td>0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.41.0-rc.2">v0.41.0-rc.2</a> <small>Pre-release</small><time datetime="2026-11-24">2026-11-24</time></td>
+          <td><a href="/versions/waku/v0.41.0-rc.2.html">v0.41.0-rc.2</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.41.0-rc.2" aria-label="Release notes for v0.41.0-rc.2">↗</a> <small>Pre-release</small><time datetime="2026-11-24">2026-11-24</time></td>
           <td>2026-11-24</td>
           <td>24</td>
           <td>0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.41.0-rc.1">v0.41.0-rc.1</a> <small>Pre-release</small><time datetime="2026-11-24">2026-11-24</time></td>
+          <td><a href="/versions/waku/v0.41.0-rc.1.html">v0.41.0-rc.1</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.41.0-rc.1" aria-label="Release notes for v0.41.0-rc.1">↗</a> <small>Pre-release</small><time datetime="2026-11-24">2026-11-24</time></td>
           <td>2026-11-24</td>
           <td>24</td>
           <td>0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.41.0-rc.0">v0.41.0-rc.0</a> <small>Pre-release</small><time datetime="2026-11-23">2026-11-23</time></td>
+          <td><a href="/versions/waku/v0.41.0-rc.0.html">v0.41.0-rc.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.41.0-rc.0" aria-label="Release notes for v0.41.0-rc.0">↗</a> <small>Pre-release</small><time datetime="2026-11-23">2026-11-23</time></td>
           <td>2026-11-23</td>
           <td>25</td>
           <td>0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.40.0">v0.40.0</a><time datetime="2026-11-13">2026-11-13</time></td>
+          <td><a href="/versions/waku/v0.40.0.html">v0.40.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.40.0" aria-label="Release notes for v0.40.0">↗</a><time datetime="2026-11-13">2026-11-13</time></td>
           <td>2026-11-13</td>
           <td>36</td>
           <td>0.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.40.0-rc.3">v0.40.0-rc.3</a> <small>Pre-release</small><time datetime="2026-11-12">2026-11-12</time></td>
+          <td><a href="/versions/waku/v0.40.0-rc.3.html">v0.40.0-rc.3</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.40.0-rc.3" aria-label="Release notes for v0.40.0-rc.3">↗</a> <small>Pre-release</small><time datetime="2026-11-12">2026-11-12</time></td>
           <td>2026-11-12</td>
           <td>31</td>
           <td>0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.40.0-rc.2">v0.40.0-rc.2</a> <small>Pre-release</small><time datetime="2026-11-10">2026-11-10</time></td>
+          <td><a href="/versions/waku/v0.40.0-rc.2.html">v0.40.0-rc.2</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.40.0-rc.2" aria-label="Release notes for v0.40.0-rc.2">↗</a> <small>Pre-release</small><time datetime="2026-11-10">2026-11-10</time></td>
           <td>2026-11-10</td>
           <td>36</td>
           <td>0.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.40.0-rc.1">v0.40.0-rc.1</a> <small>Pre-release</small><time datetime="2026-11-04">2026-11-04</time></td>
+          <td><a href="/versions/waku/v0.40.0-rc.1.html">v0.40.0-rc.1</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.40.0-rc.1" aria-label="Release notes for v0.40.0-rc.1">↗</a> <small>Pre-release</small><time datetime="2026-11-04">2026-11-04</time></td>
           <td>2026-11-04</td>
           <td>43</td>
           <td>0.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.40.0-rc.0">v0.40.0-rc.0</a> <small>Pre-release</small><time datetime="2026-10-27">2026-10-27</time></td>
+          <td><a href="/versions/waku/v0.40.0-rc.0.html">v0.40.0-rc.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.40.0-rc.0" aria-label="Release notes for v0.40.0-rc.0">↗</a> <small>Pre-release</small><time datetime="2026-10-27">2026-10-27</time></td>
           <td>2026-10-27</td>
           <td>67</td>
           <td>0.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.39.2">v0.39.2</a><time datetime="2026-10-13">2026-10-13</time></td>
+          <td><a href="/versions/waku/v0.39.2.html">v0.39.2</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.39.2" aria-label="Release notes for v0.39.2">↗</a><time datetime="2026-10-13">2026-10-13</time></td>
           <td>2026-10-13</td>
           <td>1,260</td>
           <td>5.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.39.2-rc.1">v0.39.2-rc.1</a> <small>Pre-release</small><time datetime="2026-10-13">2026-10-13</time></td>
+          <td><a href="/versions/waku/v0.39.2-rc.1.html">v0.39.2-rc.1</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.39.2-rc.1" aria-label="Release notes for v0.39.2-rc.1">↗</a> <small>Pre-release</small><time datetime="2026-10-13">2026-10-13</time></td>
           <td>2026-10-13</td>
           <td>55</td>
           <td>0.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.39.1">v0.39.1</a><time datetime="2026-10-06">2026-10-06</time></td>
+          <td><a href="/versions/waku/v0.39.1.html">v0.39.1</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.39.1" aria-label="Release notes for v0.39.1">↗</a><time datetime="2026-10-06">2026-10-06</time></td>
           <td>2026-10-06</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.39.0">v0.39.0</a><time datetime="2026-09-30">2026-09-30</time></td>
+          <td><a href="/versions/waku/v0.39.0.html">v0.39.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.39.0" aria-label="Release notes for v0.39.0">↗</a><time datetime="2026-09-30">2026-09-30</time></td>
           <td>2026-09-30</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.38.1">v0.38.1</a><time datetime="2026-05-11">2026-05-11</time></td>
+          <td><a href="/versions/waku/v0.38.1.html">v0.38.1</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.38.1" aria-label="Release notes for v0.38.1">↗</a><time datetime="2026-05-11">2026-05-11</time></td>
           <td>2026-05-11</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.38.0">v0.38.0</a><time datetime="2026-04-10">2026-04-10</time></td>
+          <td><a href="/versions/waku/v0.38.0.html">v0.38.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.38.0" aria-label="Release notes for v0.38.0">↗</a><time datetime="2026-04-10">2026-04-10</time></td>
           <td>2026-04-10</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.37.4">v0.37.4</a><time datetime="2026-04-07">2026-04-07</time></td>
+          <td><a href="/versions/waku/v0.37.4.html">v0.37.4</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.37.4" aria-label="Release notes for v0.37.4">↗</a><time datetime="2026-04-07">2026-04-07</time></td>
           <td>2026-04-07</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.37.3">v0.37.3</a><time datetime="2026-03-26">2026-03-26</time></td>
+          <td><a href="/versions/waku/v0.37.3.html">v0.37.3</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.37.3" aria-label="Release notes for v0.37.3">↗</a><time datetime="2026-03-26">2026-03-26</time></td>
           <td>2026-03-26</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.37.2">v0.37.2</a><time datetime="2026-03-20">2026-03-20</time></td>
+          <td><a href="/versions/waku/v0.37.2.html">v0.37.2</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.37.2" aria-label="Release notes for v0.37.2">↗</a><time datetime="2026-03-20">2026-03-20</time></td>
           <td>2026-03-20</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.37.1">v0.37.1</a><time datetime="2026-03-12">2026-03-12</time></td>
+          <td><a href="/versions/waku/v0.37.1.html">v0.37.1</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.37.1" aria-label="Release notes for v0.37.1">↗</a><time datetime="2026-03-12">2026-03-12</time></td>
           <td>2026-03-12</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.37.0-beta">v0.37.0-beta</a><time datetime="2025-11-19">2025-11-19</time></td>
+          <td><a href="/versions/waku/v0.37.0-beta.html">v0.37.0-beta</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.37.0-beta" aria-label="Release notes for v0.37.0-beta">↗</a><time datetime="2025-11-19">2025-11-19</time></td>
           <td>2025-11-19</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.36.0">v0.36.0</a><time datetime="2025-07-15">2025-07-15</time></td>
+          <td><a href="/versions/waku/v0.36.0.html">v0.36.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.36.0" aria-label="Release notes for v0.36.0">↗</a><time datetime="2025-07-15">2025-07-15</time></td>
           <td>2025-07-15</td>
           <td>221</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.35.1">v0.35.1</a><time datetime="2025-04-08">2025-04-08</time></td>
+          <td><a href="/versions/waku/v0.35.1.html">v0.35.1</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.35.1" aria-label="Release notes for v0.35.1">↗</a><time datetime="2025-04-08">2025-04-08</time></td>
           <td>2025-04-08</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.35.0">v0.35.0</a><time datetime="2025-03-11">2025-03-11</time></td>
+          <td><a href="/versions/waku/v0.35.0.html">v0.35.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.35.0" aria-label="Release notes for v0.35.0">↗</a><time datetime="2025-03-11">2025-03-11</time></td>
           <td>2025-03-11</td>
           <td>298</td>
           <td>1.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.34.0">v0.34.0</a><time datetime="2024-12-09">2024-12-09</time></td>
+          <td><a href="/versions/waku/v0.34.0.html">v0.34.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.34.0" aria-label="Release notes for v0.34.0">↗</a><time datetime="2024-12-09">2024-12-09</time></td>
           <td>2024-12-09</td>
           <td>297</td>
           <td>1.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.33.1">v0.33.1</a><time datetime="2024-10-03">2024-10-03</time></td>
+          <td><a href="/versions/waku/v0.33.1.html">v0.33.1</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.33.1" aria-label="Release notes for v0.33.1">↗</a><time datetime="2024-10-03">2024-10-03</time></td>
           <td>2024-10-03</td>
           <td>275</td>
           <td>1.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.33.0">v0.33.0</a><time datetime="2024-09-30">2024-09-30</time></td>
+          <td><a href="/versions/waku/v0.33.0.html">v0.33.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.33.0" aria-label="Release notes for v0.33.0">↗</a><time datetime="2024-09-30">2024-09-30</time></td>
           <td>2024-09-30</td>
           <td>277</td>
           <td>1.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.32.0">v0.32.0</a><time datetime="2024-08-30">2024-08-30</time></td>
+          <td><a href="/versions/waku/v0.32.0.html">v0.32.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.32.0" aria-label="Release notes for v0.32.0">↗</a><time datetime="2024-08-30">2024-08-30</time></td>
           <td>2024-08-30</td>
           <td>308</td>
           <td>1.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.31.1">v0.31.1</a><time datetime="2024-08-19">2024-08-19</time></td>
+          <td><a href="/versions/waku/v0.31.1.html">v0.31.1</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.31.1" aria-label="Release notes for v0.31.1">↗</a><time datetime="2024-08-19">2024-08-19</time></td>
           <td>2024-08-19</td>
           <td>517</td>
           <td>2.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.31.0">v0.31.0</a><time datetime="2024-07-30">2024-07-30</time></td>
+          <td><a href="/versions/waku/v0.31.0.html">v0.31.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.31.0" aria-label="Release notes for v0.31.0">↗</a><time datetime="2024-07-30">2024-07-30</time></td>
           <td>2024-07-30</td>
           <td>290</td>
           <td>1.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.30.2">v0.30.2</a><time datetime="2024-07-08">2024-07-08</time></td>
+          <td><a href="/versions/waku/v0.30.2.html">v0.30.2</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.30.2" aria-label="Release notes for v0.30.2">↗</a><time datetime="2024-07-08">2024-07-08</time></td>
           <td>2024-07-08</td>
           <td>513</td>
           <td>2.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.30.1">v0.30.1</a><time datetime="2024-07-02">2024-07-02</time></td>
+          <td><a href="/versions/waku/v0.30.1.html">v0.30.1</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.30.1" aria-label="Release notes for v0.30.1">↗</a><time datetime="2024-07-02">2024-07-02</time></td>
           <td>2024-07-02</td>
           <td>500</td>
           <td>2.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.29.0">v0.29.0</a><time datetime="2024-06-19">2024-06-19</time></td>
+          <td><a href="/versions/waku/v0.29.0.html">v0.29.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.29.0" aria-label="Release notes for v0.29.0">↗</a><time datetime="2024-06-19">2024-06-19</time></td>
           <td>2024-06-19</td>
           <td>472</td>
           <td>2.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.28.0">v0.28.0</a><time datetime="2024-05-22">2024-05-22</time></td>
+          <td><a href="/versions/waku/v0.28.0.html">v0.28.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.28.0" aria-label="Release notes for v0.28.0">↗</a><time datetime="2024-05-22">2024-05-22</time></td>
           <td>2024-05-22</td>
           <td>531</td>
           <td>2.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.27.0">v0.27.0</a><time datetime="2024-04-19">2024-04-19</time></td>
+          <td><a href="/versions/waku/v0.27.0.html">v0.27.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.27.0" aria-label="Release notes for v0.27.0">↗</a><time datetime="2024-04-19">2024-04-19</time></td>
           <td>2024-04-19</td>
           <td>488</td>
           <td>2.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.26.0">v0.26.0</a><time datetime="2024-03-11">2024-03-11</time></td>
+          <td><a href="/versions/waku/v0.26.0.html">v0.26.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.26.0" aria-label="Release notes for v0.26.0">↗</a><time datetime="2024-03-11">2024-03-11</time></td>
           <td>2024-03-11</td>
           <td>518</td>
           <td>2.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.25.0">v0.25.0</a><time datetime="2024-02-14">2024-02-14</time></td>
+          <td><a href="/versions/waku/v0.25.0.html">v0.25.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.25.0" aria-label="Release notes for v0.25.0">↗</a><time datetime="2024-02-14">2024-02-14</time></td>
           <td>2024-02-14</td>
           <td>525</td>
           <td>2.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.24.0">v0.24.0</a><time datetime="2024-01-23">2024-01-23</time></td>
+          <td><a href="/versions/waku/v0.24.0.html">v0.24.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.24.0" aria-label="Release notes for v0.24.0">↗</a><time datetime="2024-01-23">2024-01-23</time></td>
           <td>2024-01-23</td>
           <td>540</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.23.0">v0.23.0</a><time datetime="2023-12-20">2023-12-20</time></td>
+          <td><a href="/versions/waku/v0.23.0.html">v0.23.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.23.0" aria-label="Release notes for v0.23.0">↗</a><time datetime="2023-12-20">2023-12-20</time></td>
           <td>2023-12-20</td>
           <td>488</td>
           <td>2.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.22.0">v0.22.0</a><time datetime="2023-11-15">2023-11-15</time></td>
+          <td><a href="/versions/waku/v0.22.0.html">v0.22.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.22.0" aria-label="Release notes for v0.22.0">↗</a><time datetime="2023-11-15">2023-11-15</time></td>
           <td>2023-11-15</td>
           <td>262</td>
           <td>1.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.21.3">v0.21.3</a><time datetime="2023-11-09">2023-11-09</time></td>
+          <td><a href="/versions/waku/v0.21.3.html">v0.21.3</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.21.3" aria-label="Release notes for v0.21.3">↗</a><time datetime="2023-11-09">2023-11-09</time></td>
           <td>2023-11-09</td>
           <td>258</td>
           <td>1.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.21.2">v0.21.2</a><time datetime="2023-11-07">2023-11-07</time></td>
+          <td><a href="/versions/waku/v0.21.2.html">v0.21.2</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.21.2" aria-label="Release notes for v0.21.2">↗</a><time datetime="2023-11-07">2023-11-07</time></td>
           <td>2023-11-07</td>
           <td>255</td>
           <td>1.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.21.1">v0.21.1</a><time datetime="2023-10-26">2023-10-26</time></td>
+          <td><a href="/versions/waku/v0.21.1.html">v0.21.1</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.21.1" aria-label="Release notes for v0.21.1">↗</a><time datetime="2023-10-26">2023-10-26</time></td>
           <td>2023-10-26</td>
           <td>262</td>
           <td>1.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.21.0">v0.21.0</a><time datetime="2023-10-18">2023-10-18</time></td>
+          <td><a href="/versions/waku/v0.21.0.html">v0.21.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.21.0" aria-label="Release notes for v0.21.0">↗</a><time datetime="2023-10-18">2023-10-18</time></td>
           <td>2023-10-18</td>
           <td>262</td>
           <td>1.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.20.0">v0.20.0</a><time datetime="2023-09-14">2023-09-14</time></td>
+          <td><a href="/versions/waku/v0.20.0.html">v0.20.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.20.0" aria-label="Release notes for v0.20.0">↗</a><time datetime="2023-09-14">2023-09-14</time></td>
           <td>2023-09-14</td>
           <td>271</td>
           <td>1.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.19.0">v0.19.0</a><time datetime="2023-08-16">2023-08-16</time></td>
+          <td><a href="/versions/waku/v0.19.0.html">v0.19.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.19.0" aria-label="Release notes for v0.19.0">↗</a><time datetime="2023-08-16">2023-08-16</time></td>
           <td>2023-08-16</td>
           <td>269</td>
           <td>1.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.18.0">v0.18.0</a><time datetime="2023-06-13">2023-06-13</time></td>
+          <td><a href="/versions/waku/v0.18.0.html">v0.18.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.18.0" aria-label="Release notes for v0.18.0">↗</a><time datetime="2023-06-13">2023-06-13</time></td>
           <td>2023-06-13</td>
           <td>546</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.17.0">v0.17.0</a><time datetime="2023-05-17">2023-05-17</time></td>
+          <td><a href="/versions/waku/v0.17.0.html">v0.17.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.17.0" aria-label="Release notes for v0.17.0">↗</a><time datetime="2023-05-17">2023-05-17</time></td>
           <td>2023-05-17</td>
           <td>172</td>
           <td>0.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.16.0">v0.16.0</a><time datetime="2023-03-15">2023-03-15</time></td>
+          <td><a href="/versions/waku/v0.16.0.html">v0.16.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.16.0" aria-label="Release notes for v0.16.0">↗</a><time datetime="2023-03-15">2023-03-15</time></td>
           <td>2023-03-15</td>
           <td>344</td>
           <td>1.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.15.0">v0.15.0</a><time datetime="2023-02-14">2023-02-14</time></td>
+          <td><a href="/versions/waku/v0.15.0.html">v0.15.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.15.0" aria-label="Release notes for v0.15.0">↗</a><time datetime="2023-02-14">2023-02-14</time></td>
           <td>2023-02-14</td>
           <td>584</td>
           <td>2.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.14.0">v0.14.0</a><time datetime="2023-01-16">2023-01-16</time></td>
+          <td><a href="/versions/waku/v0.14.0.html">v0.14.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.14.0" aria-label="Release notes for v0.14.0">↗</a><time datetime="2023-01-16">2023-01-16</time></td>
           <td>2023-01-16</td>
           <td>176</td>
           <td>0.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.13.0">v0.13.0</a><time datetime="2022-11-15">2022-11-15</time></td>
+          <td><a href="/versions/waku/v0.13.0.html">v0.13.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.13.0" aria-label="Release notes for v0.13.0">↗</a><time datetime="2022-11-15">2022-11-15</time></td>
           <td>2022-11-15</td>
           <td>1,000</td>
           <td>4.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.12.0">v0.12.0</a><time datetime="2022-10-06">2022-10-06</time></td>
+          <td><a href="/versions/waku/v0.12.0.html">v0.12.0</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.12.0" aria-label="Release notes for v0.12.0">↗</a><time datetime="2022-10-06">2022-10-06</time></td>
           <td>2022-10-06</td>
           <td>98</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.11">v0.11</a><time datetime="2022-08-15">2022-08-15</time></td>
+          <td><a href="/versions/waku/v0.11.html">v0.11</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.11" aria-label="Release notes for v0.11">↗</a><time datetime="2022-08-15">2022-08-15</time></td>
           <td>2022-08-15</td>
           <td>789</td>
           <td>3.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.10">v0.10</a><time datetime="2022-06-14">2022-06-14</time></td>
+          <td><a href="/versions/waku/v0.10.html">v0.10</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.10" aria-label="Release notes for v0.10">↗</a><time datetime="2022-06-14">2022-06-14</time></td>
           <td>2022-06-14</td>
           <td>178</td>
           <td>0.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.9">v0.9</a><time datetime="2022-03-31">2022-03-31</time></td>
+          <td><a href="/versions/waku/v0.9.html">v0.9</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.9" aria-label="Release notes for v0.9">↗</a><time datetime="2022-03-31">2022-03-31</time></td>
           <td>2022-03-31</td>
           <td>1,114</td>
           <td>4.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.8">v0.8</a><time datetime="2022-03-03">2022-03-03</time></td>
+          <td><a href="/versions/waku/v0.8.html">v0.8</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.8" aria-label="Release notes for v0.8">↗</a><time datetime="2022-03-03">2022-03-03</time></td>
           <td>2022-03-03</td>
           <td>183</td>
           <td>0.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.7">v0.7</a> <small>Pre-release</small><time datetime="2022-01-18">2022-01-18</time></td>
+          <td><a href="/versions/waku/v0.7.html">v0.7</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.7" aria-label="Release notes for v0.7">↗</a> <small>Pre-release</small><time datetime="2022-01-18">2022-01-18</time></td>
           <td>2022-01-18</td>
           <td>1,258</td>
           <td>5.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.6">v0.6</a> <small>Pre-release</small><time datetime="2021-11-04">2021-11-04</time></td>
+          <td><a href="/versions/waku/v0.6.html">v0.6</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.6" aria-label="Release notes for v0.6">↗</a> <small>Pre-release</small><time datetime="2021-11-04">2021-11-04</time></td>
           <td>2021-11-04</td>
           <td>295</td>
           <td>1.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.5">v0.5</a> <small>Pre-release</small><time datetime="2021-07-23">2021-07-23</time></td>
+          <td><a href="/versions/waku/v0.5.html">v0.5</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.5" aria-label="Release notes for v0.5">↗</a> <small>Pre-release</small><time datetime="2021-07-23">2021-07-23</time></td>
           <td>2021-07-23</td>
           <td>184</td>
           <td>0.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.4">v0.4</a> <small>Pre-release</small><time datetime="2021-06-10">2021-06-10</time></td>
+          <td><a href="/versions/waku/v0.4.html">v0.4</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.4" aria-label="Release notes for v0.4">↗</a> <small>Pre-release</small><time datetime="2021-06-10">2021-06-10</time></td>
           <td>2021-06-10</td>
           <td>191</td>
           <td>0.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.3">v0.3</a> <small>Pre-release</small><time datetime="2021-05-12">2021-05-12</time></td>
+          <td><a href="/versions/waku/v0.3.html">v0.3</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.3" aria-label="Release notes for v0.3">↗</a> <small>Pre-release</small><time datetime="2021-05-12">2021-05-12</time></td>
           <td>2021-05-12</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.2">v0.2</a> <small>Pre-release</small><time datetime="2021-01-06">2021-01-06</time></td>
+          <td><a href="/versions/waku/v0.2.html">v0.2</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.2" aria-label="Release notes for v0.2">↗</a> <small>Pre-release</small><time datetime="2021-01-06">2021-01-06</time></td>
           <td>2021-01-06</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.1">v0.1</a> <small>Pre-release</small><time datetime="2020-11-30">2020-11-30</time></td>
+          <td><a href="/versions/waku/v0.1.html">v0.1</a> <a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.1" aria-label="Release notes for v0.1">↗</a> <small>Pre-release</small><time datetime="2020-11-30">2020-11-30</time></td>
           <td>2020-11-30</td>
           <td>—</td>
           <td>—</td>
@@ -681,10 +790,15 @@
       
       </tbody>
     </table>
-    <p>— No asset count available. <a href="https://github.com/waku-org/nwaku/releases">All releases on GitHub ↗</a></p>
+    <p>— No asset count available. <a href="https://github.com/logos-messaging/logos-delivery/releases">All releases on GitHub ↗</a></p>
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>36</dd><dt>Transitive dependencies</dt><dd>6</dd><dt>Unique dependencies</dt><dd>42</dd><dt>Maximum depth</dt><dd>9</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>3</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=waku#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to waku</h3><ul><li><a href="/pkg/libp2pdht.html">libp2pdht</a> <small>#networking</small></li><li><a href="/pkg/blscurve.html">blscurve</a> <small>#cryptography</small></li><li><a href="/pkg/joubako.html">joubako</a> <small>#networking</small></li></ul><a href="/compare.html?packages=waku,libp2pdht,blscurve,joubako">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/beacon_chain.html">beacon_chain</a> <small>test</small></li><li><a href="/pkg/graphql.html">graphql</a> <small>introduction</small></li><li><a href="/pkg/zmq.html">zmq</a> <small>#messaging</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/eth.html">eth</a> <small>uses chronos</small></li><li><a href="/pkg/libp2p.html">libp2p</a> <small>uses chronos</small></li><li><a href="/pkg/web3.html">web3</a> <small>uses chronos</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/beacon_chain.html">beacon_chain</a></li><li><a href="/pkg/eth.html">eth</a></li><li><a href="/pkg/libp2p.html">libp2p</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-logos-delivery">Logos Delivery</h1>
@@ -701,7 +815,7 @@ private communication.</p>
 <li>Examples.</li>
 <li>Tests for all of the above.</li>
 </ul>
-<p>For more details see the <a href="https://github.com/waku-org/nwaku/blob/HEAD/logos_delivery/waku/README.md">source code</a></p>
+<p>For more details see the <a href="https://github.com/logos-messaging/logos-delivery/blob/HEAD/logos_delivery/waku/README.md">source code</a></p>
 <h2 id="readme-how-to-build--run--linux-macos--wsl-">How to Build &amp; Run ( Linux, MacOS &amp; WSL )</h2>
 <p>These instructions are generic. For more detailed instructions, see the source code above.</p>
 <p>Recommended and tested toolchain versions (these are installed when you follow the build instructions below):</p>
@@ -830,7 +944,16 @@ The chat apps (<code>chat2</code>, <code>chat2mix</code>, <code>chat2bridge</cod
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

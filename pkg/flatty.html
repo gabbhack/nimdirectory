@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,26 +59,33 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:flatty"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:flatty"
            data-pagefind-sort="catalog:749" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">flatty</h1>
-      <span class="version">0.4.0</span>
+      <h1 itemprop="name">flatty</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/treeform/flatty">
+      <span class="version">dev 0.4.0</span>
       
       
     </div>
-    <p>Serializer and tools for flat binary files.</p>
+    <p itemprop="description">Serializer and tools for flat binary files.</p>
+    <div class="package-actions">
+      <button type="button" data-follow="flatty" hidden>☆ Follow</button>
+      <button type="button" data-compare="flatty">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=binary">binary</a>
+        <a class="tag" href="/categories/binary.html">binary</a>
       
-        <a class="tag" href="/?tag=serialize">serialize</a>
+        <a class="tag" href="/categories/serialize.html">serialize</a>
       
-        <a class="tag" href="/?tag=marshal">marshal</a>
+        <a class="tag" href="/categories/marshal.html">marshal</a>
       
-        <a class="tag" href="/?tag=hash">hash</a>
+        <a class="tag" href="/categories/hash.html">hash</a>
       
     </div>
   </section>
@@ -113,15 +129,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Andre von Houck</dd>
-          <dt>Owner</dt> <dd>treeform</dd>
+          <dt>Owner</dt> <dd><a href="/author/treeform.html">treeform</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-08-13</dd>
           <dt>Stars</dt> <dd>97</dd>
           
           <dt>Forks</dt> <dd>9</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/treeform/flatty/releases/tag/0.4.0">0.4.0</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.0.0</dd>
+          <dt>Development</dt> <dd>0.4.0</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/treeform/flatty/releases/tag/0.4.0">0.4.0</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>0.4.0</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/treeform/flatty/blob/HEAD/flatty.nimble">flatty.nimble</a></dd>
           
         </dl>
@@ -129,7 +150,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
             
@@ -142,12 +163,31 @@
           <ul><li><a href="/pkg/pixie.html">pixie</a></li><li><a href="/pkg/gltf.html">gltf</a></li><li><a href="/pkg/netty.html">netty</a></li><li><a href="/pkg/dimscord.html">dimscord</a></li><li><a href="/pkg/wavecore.html">wavecore</a></li><li><a href="/pkg/enkodo.html">enkodo</a></li><li><a href="/pkg/ants.html">ants</a></li><li><a href="/pkg/num_crunch.html">num_crunch</a></li><li><a href="/pkg/mirage.html">mirage</a></li><li><a href="/pkg/Espirit.html">Espirit</a></li><li><a href="/pkg/ybus.html">ybus</a></li><li><a href="/pkg/supra.html">supra</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/flatty.xml">RSS</a> · <a href="/feed/pkg/flatty.atom.xml">Atom</a> · <a href="/api/v1/packages/flatty.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/flatty/version.svg" alt="Nim Directory · 0.4.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/flatty/version.svg)](https://nimble.eu.org/pkg/flatty.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/flatty/used.svg" alt="used by · 12">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/flatty/used.svg)](https://nimble.eu.org/pkg/flatty.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/flatty/nim.svg" alt="Nim · &gt;= 2.0.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/flatty/nim.svg)](https://nimble.eu.org/pkg/flatty.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/flatty/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/flatty/docs.svg)](https://nimble.eu.org/pkg/flatty.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/flatty/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/flatty/coverage.svg)](https://nimble.eu.org/pkg/flatty.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/flatty/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/flatty/dependencies.svg)](https://nimble.eu.org/pkg/flatty.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/flatty/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/flatty/builds.svg)](https://nimble.eu.org/pkg/flatty.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=flatty">Examples <span>1</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>17</span></a>
         
         <a href="https://github.com/treeform/flatty/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -187,6 +227,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2020-06-24.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>1</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>212</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>7</dd></div><div><dt>Other owners</dt><dd>4</dd></div><div><dt>All levels · packages</dt><dd>44</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>1</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -199,119 +240,119 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/treeform/flatty/releases/tag/0.4.0">0.4.0</a><time datetime="2026-05-25">2026-05-25</time></td>
+          <td><a href="/versions/flatty/0.4.0.html">0.4.0</a> <a href="https://github.com/treeform/flatty/releases/tag/0.4.0" aria-label="Release notes for 0.4.0">↗</a><time datetime="2026-05-25">2026-05-25</time></td>
           <td>2026-05-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/flatty/releases/tag/0.3.4">0.3.4</a><time datetime="2022-06-09">2022-06-09</time></td>
+          <td><a href="/versions/flatty/0.3.4.html">0.3.4</a> <a href="https://github.com/treeform/flatty/releases/tag/0.3.4" aria-label="Release notes for 0.3.4">↗</a><time datetime="2022-06-09">2022-06-09</time></td>
           <td>2022-06-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/flatty/releases/tag/0.3.3">0.3.3</a><time datetime="2022-05-21">2022-05-21</time></td>
+          <td><a href="/versions/flatty/0.3.3.html">0.3.3</a> <a href="https://github.com/treeform/flatty/releases/tag/0.3.3" aria-label="Release notes for 0.3.3">↗</a><time datetime="2022-05-21">2022-05-21</time></td>
           <td>2022-05-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/flatty/releases/tag/0.3.2">0.3.2</a><time datetime="2022-05-18">2022-05-18</time></td>
+          <td><a href="/versions/flatty/0.3.2.html">0.3.2</a> <a href="https://github.com/treeform/flatty/releases/tag/0.3.2" aria-label="Release notes for 0.3.2">↗</a><time datetime="2022-05-18">2022-05-18</time></td>
           <td>2022-05-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/flatty/releases/tag/0.3.1">0.3.1</a><time datetime="2022-05-17">2022-05-17</time></td>
+          <td><a href="/versions/flatty/0.3.1.html">0.3.1</a> <a href="https://github.com/treeform/flatty/releases/tag/0.3.1" aria-label="Release notes for 0.3.1">↗</a><time datetime="2022-05-17">2022-05-17</time></td>
           <td>2022-05-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/flatty/releases/tag/0.3.0">0.3.0</a><time datetime="2022-05-17">2022-05-17</time></td>
+          <td><a href="/versions/flatty/0.3.0.html">0.3.0</a> <a href="https://github.com/treeform/flatty/releases/tag/0.3.0" aria-label="Release notes for 0.3.0">↗</a><time datetime="2022-05-17">2022-05-17</time></td>
           <td>2022-05-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/flatty/releases/tag/0.2.4">0.2.4</a><time datetime="2022-02-13">2022-02-13</time></td>
+          <td><a href="/versions/flatty/0.2.4.html">0.2.4</a> <a href="https://github.com/treeform/flatty/releases/tag/0.2.4" aria-label="Release notes for 0.2.4">↗</a><time datetime="2022-02-13">2022-02-13</time></td>
           <td>2022-02-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/flatty/releases/tag/0.2.3">0.2.3</a><time datetime="2021-10-12">2021-10-12</time></td>
+          <td><a href="/versions/flatty/0.2.3.html">0.2.3</a> <a href="https://github.com/treeform/flatty/releases/tag/0.2.3" aria-label="Release notes for 0.2.3">↗</a><time datetime="2021-10-12">2021-10-12</time></td>
           <td>2021-10-12</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/flatty/releases/tag/0.2.2">0.2.2</a><time datetime="2021-06-30">2021-06-30</time></td>
+          <td><a href="/versions/flatty/0.2.2.html">0.2.2</a> <a href="https://github.com/treeform/flatty/releases/tag/0.2.2" aria-label="Release notes for 0.2.2">↗</a><time datetime="2021-06-30">2021-06-30</time></td>
           <td>2021-06-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/flatty/releases/tag/0.2.1">0.2.1</a><time datetime="2021-02-12">2021-02-12</time></td>
+          <td><a href="/versions/flatty/0.2.1.html">0.2.1</a> <a href="https://github.com/treeform/flatty/releases/tag/0.2.1" aria-label="Release notes for 0.2.1">↗</a><time datetime="2021-02-12">2021-02-12</time></td>
           <td>2021-02-12</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/flatty/releases/tag/0.2.0">0.2.0</a><time datetime="2021-02-11">2021-02-11</time></td>
+          <td><a href="/versions/flatty/0.2.0.html">0.2.0</a> <a href="https://github.com/treeform/flatty/releases/tag/0.2.0" aria-label="Release notes for 0.2.0">↗</a><time datetime="2021-02-11">2021-02-11</time></td>
           <td>2021-02-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/flatty/releases/tag/0.1.5">0.1.5</a><time datetime="2021-01-02">2021-01-02</time></td>
+          <td><a href="/versions/flatty/0.1.5.html">0.1.5</a> <a href="https://github.com/treeform/flatty/releases/tag/0.1.5" aria-label="Release notes for 0.1.5">↗</a><time datetime="2021-01-02">2021-01-02</time></td>
           <td>2021-01-02</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/flatty/releases/tag/0.1.4">0.1.4</a><time datetime="2021-01-01">2021-01-01</time></td>
+          <td><a href="/versions/flatty/0.1.4.html">0.1.4</a> <a href="https://github.com/treeform/flatty/releases/tag/0.1.4" aria-label="Release notes for 0.1.4">↗</a><time datetime="2021-01-01">2021-01-01</time></td>
           <td>2021-01-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/flatty/releases/tag/0.1.3">0.1.3</a><time datetime="2020-12-27">2020-12-27</time></td>
+          <td><a href="/versions/flatty/0.1.3.html">0.1.3</a> <a href="https://github.com/treeform/flatty/releases/tag/0.1.3" aria-label="Release notes for 0.1.3">↗</a><time datetime="2020-12-27">2020-12-27</time></td>
           <td>2020-12-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/flatty/releases/tag/0.1.2">0.1.2</a><time datetime="2020-11-21">2020-11-21</time></td>
+          <td><a href="/versions/flatty/0.1.2.html">0.1.2</a> <a href="https://github.com/treeform/flatty/releases/tag/0.1.2" aria-label="Release notes for 0.1.2">↗</a><time datetime="2020-11-21">2020-11-21</time></td>
           <td>2020-11-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/flatty/releases/tag/0.1.1">0.1.1</a><time datetime="2020-07-28">2020-07-28</time></td>
+          <td><a href="/versions/flatty/0.1.1.html">0.1.1</a> <a href="https://github.com/treeform/flatty/releases/tag/0.1.1" aria-label="Release notes for 0.1.1">↗</a><time datetime="2020-07-28">2020-07-28</time></td>
           <td>2020-07-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/flatty/releases/tag/0.1.0">0.1.0</a><time datetime="2020-06-25">2020-06-25</time></td>
+          <td><a href="/versions/flatty/0.1.0.html">0.1.0</a> <a href="https://github.com/treeform/flatty/releases/tag/0.1.0" aria-label="Release notes for 0.1.0">↗</a><time datetime="2020-06-25">2020-06-25</time></td>
           <td>2020-06-25</td>
           <td>—</td>
           
@@ -323,6 +364,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>44</dd></dl>
+    
+    
+    <a href="/compare.html?packages=flatty#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to flatty</h3><ul><li><a href="/pkg/nio.html">nio</a> <small>#serialize</small></li><li><a href="/pkg/bingo.html">bingo</a> <small>#binary</small></li><li><a href="/pkg/unibs.html">unibs</a> <small>#serialize</small></li></ul><a href="/compare.html?packages=flatty,nio,bingo,unibs">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/zippy.html">zippy</a> <small>2 shared consumers</small></li><li><a href="/pkg/vmath.html">vmath</a> <small>2 shared consumers</small></li><li><a href="/pkg/chroma.html">chroma</a> <small>2 shared consumers</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/jser.html">jser</a> <small>#serialize</small></li><li><a href="/pkg/binaryparse.html">binaryparse</a> <small>#binary</small></li><li><a href="/pkg/bson.html">bson</a> <small>#serialize</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/binarylang.html">binarylang</a> <small>#binary</small></li><li><a href="/pkg/binary_serialization.html">binary_serialization</a> <small>#binary</small></li><li><a href="/pkg/ndf.html">ndf</a> <small>#binary</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/quickjwt.html">quickjwt</a></li><li><a href="/pkg/fluffy.html">fluffy</a></li><li><a href="/pkg/jsony.html">jsony</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-flatty---serializer-and-tools-for-flat-binary-blobs">Flatty - serializer and tools for flat binary blobs.</h1>
@@ -401,7 +447,16 @@ treeform/jsony .................... 12.023 ms     13.514 ms    +/-1.143   x100
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

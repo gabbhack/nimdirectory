@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,26 +59,33 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:normalize"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:normalize"
            data-pagefind-sort="catalog:1928" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">normalize</h1>
-      <span class="version">0.9.0</span>
+      <h1 itemprop="name">normalize</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/nitely/nim-normalize">
+      <span class="version">dev 0.9.0</span>
       
       
     </div>
-    <p>Unicode normalization forms (tr15)</p>
+    <p itemprop="description">Unicode normalization forms (tr15)</p>
+    <div class="package-actions">
+      <button type="button" data-follow="normalize" hidden>☆ Follow</button>
+      <button type="button" data-compare="normalize">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=unicode">unicode</a>
+        <a class="tag" href="/categories/unicode.html">unicode</a>
       
-        <a class="tag" href="/?tag=normalization">normalization</a>
+        <a class="tag" href="/categories/normalization.html">normalization</a>
       
-        <a class="tag" href="/?tag=nfc">nfc</a>
+        <a class="tag" href="/categories/nfc.html">nfc</a>
       
-        <a class="tag" href="/?tag=nfd">nfd</a>
+        <a class="tag" href="/categories/nfd.html">nfd</a>
       
     </div>
   </section>
@@ -113,15 +129,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Esteban Castro Borsani (@nitely)</dd>
-          <dt>Owner</dt> <dd>nitely</dd>
+          <dt>Owner</dt> <dd><a href="/author/nitely.html">nitely</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-08-24</dd>
           <dt>Stars</dt> <dd>23</dd>
           
           <dt>Forks</dt> <dd>0</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/nitely/nim-normalize/releases/tag/v0.9.0">v0.9.0</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.0.0</dd>
+          <dt>Development</dt> <dd>0.9.0</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/nitely/nim-normalize/releases/tag/v0.9.0">v0.9.0</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v0.9.0</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/nitely/nim-normalize/blob/HEAD/normalize.nimble">normalize.nimble</a></dd>
           
         </dl>
@@ -129,7 +150,7 @@
       
         <details class="related">
           <summary>Requirements (2)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.0.0</a></li>
             
@@ -140,16 +161,35 @@
       
       
         <details class="related" id="used-by">
-          <summary>Used by (2)</summary>
-          <ul><li><a href="/pkg/strunicode.html">strunicode</a></li><li><a href="/pkg/async_postgres.html">async_postgres</a></li></ul>
+          <summary>Used by (3)</summary>
+          <ul><li><a href="/pkg/beacon_chain.html">beacon_chain</a></li><li><a href="/pkg/strunicode.html">strunicode</a></li><li><a href="/pkg/async_postgres.html">async_postgres</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/normalize.xml">RSS</a> · <a href="/feed/pkg/normalize.atom.xml">Atom</a> · <a href="/api/v1/packages/normalize.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/normalize/version.svg" alt="Nim Directory · v0.9.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/normalize/version.svg)](https://nimble.eu.org/pkg/normalize.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/normalize/used.svg" alt="used by · 3">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/normalize/used.svg)](https://nimble.eu.org/pkg/normalize.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/normalize/nim.svg" alt="Nim · &gt;= 1.0.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/normalize/nim.svg)](https://nimble.eu.org/pkg/normalize.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/normalize/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/normalize/docs.svg)](https://nimble.eu.org/pkg/normalize.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/normalize/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/normalize/coverage.svg)](https://nimble.eu.org/pkg/normalize.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/normalize/dependencies.svg" alt="dependencies · 1">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/normalize/dependencies.svg)](https://nimble.eu.org/pkg/normalize.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/normalize/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/normalize/builds.svg)](https://nimble.eu.org/pkg/normalize.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=normalize">Examples <span>2</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>12</span></a>
         
         <a href="https://github.com/nitely/nim-normalize/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -193,6 +233,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2017-11-27.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>826</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>2</dd></div><div><dt>Other owners</dt><dd>2</dd></div><div><dt>All levels · packages</dt><dd>6</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>2</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -205,84 +246,84 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-normalize/releases/tag/v0.9.0">v0.9.0</a><time datetime="2024-09-18">2024-09-18</time></td>
+          <td><a href="/versions/normalize/v0.9.0.html">v0.9.0</a> <a href="https://github.com/nitely/nim-normalize/releases/tag/v0.9.0" aria-label="Release notes for v0.9.0">↗</a><time datetime="2024-09-18">2024-09-18</time></td>
           <td>2024-09-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-normalize/releases/tag/v0.8.0">v0.8.0</a><time datetime="2020-05-30">2020-05-30</time></td>
+          <td><a href="/versions/normalize/v0.8.0.html">v0.8.0</a> <a href="https://github.com/nitely/nim-normalize/releases/tag/v0.8.0" aria-label="Release notes for v0.8.0">↗</a><time datetime="2020-05-30">2020-05-30</time></td>
           <td>2020-05-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-normalize/releases/tag/v0.6.0">v0.6.0</a><time datetime="2019-05-18">2019-05-18</time></td>
+          <td><a href="/versions/normalize/v0.6.0.html">v0.6.0</a> <a href="https://github.com/nitely/nim-normalize/releases/tag/v0.6.0" aria-label="Release notes for v0.6.0">↗</a><time datetime="2019-05-18">2019-05-18</time></td>
           <td>2019-05-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-normalize/releases/tag/v0.5.0">v0.5.0</a><time datetime="2019-05-17">2019-05-17</time></td>
+          <td><a href="/versions/normalize/v0.5.0.html">v0.5.0</a> <a href="https://github.com/nitely/nim-normalize/releases/tag/v0.5.0" aria-label="Release notes for v0.5.0">↗</a><time datetime="2019-05-17">2019-05-17</time></td>
           <td>2019-05-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-normalize/releases/tag/v0.4.0">v0.4.0</a><time datetime="2018-10-08">2018-10-08</time></td>
+          <td><a href="/versions/normalize/v0.4.0.html">v0.4.0</a> <a href="https://github.com/nitely/nim-normalize/releases/tag/v0.4.0" aria-label="Release notes for v0.4.0">↗</a><time datetime="2018-10-08">2018-10-08</time></td>
           <td>2018-10-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-normalize/releases/tag/v0.3.1">v0.3.1</a><time datetime="2018-06-09">2018-06-09</time></td>
+          <td><a href="/versions/normalize/v0.3.1.html">v0.3.1</a> <a href="https://github.com/nitely/nim-normalize/releases/tag/v0.3.1" aria-label="Release notes for v0.3.1">↗</a><time datetime="2018-06-09">2018-06-09</time></td>
           <td>2018-06-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-normalize/releases/tag/v0.3.0">v0.3.0</a><time datetime="2018-06-07">2018-06-07</time></td>
+          <td><a href="/versions/normalize/v0.3.0.html">v0.3.0</a> <a href="https://github.com/nitely/nim-normalize/releases/tag/v0.3.0" aria-label="Release notes for v0.3.0">↗</a><time datetime="2018-06-07">2018-06-07</time></td>
           <td>2018-06-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-normalize/releases/tag/v0.2.2">v0.2.2</a><time datetime="2018-04-21">2018-04-21</time></td>
+          <td><a href="/versions/normalize/v0.2.2.html">v0.2.2</a> <a href="https://github.com/nitely/nim-normalize/releases/tag/v0.2.2" aria-label="Release notes for v0.2.2">↗</a><time datetime="2018-04-21">2018-04-21</time></td>
           <td>2018-04-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-normalize/releases/tag/v0.2.1">v0.2.1</a><time datetime="2018-04-14">2018-04-14</time></td>
+          <td><a href="/versions/normalize/v0.2.1.html">v0.2.1</a> <a href="https://github.com/nitely/nim-normalize/releases/tag/v0.2.1" aria-label="Release notes for v0.2.1">↗</a><time datetime="2018-04-14">2018-04-14</time></td>
           <td>2018-04-14</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-normalize/releases/tag/v0.2.0">v0.2.0</a><time datetime="2018-03-16">2018-03-16</time></td>
+          <td><a href="/versions/normalize/v0.2.0.html">v0.2.0</a> <a href="https://github.com/nitely/nim-normalize/releases/tag/v0.2.0" aria-label="Release notes for v0.2.0">↗</a><time datetime="2018-03-16">2018-03-16</time></td>
           <td>2018-03-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-normalize/releases/tag/v0.1.1">v0.1.1</a><time datetime="2018-01-12">2018-01-12</time></td>
+          <td><a href="/versions/normalize/v0.1.1.html">v0.1.1</a> <a href="https://github.com/nitely/nim-normalize/releases/tag/v0.1.1" aria-label="Release notes for v0.1.1">↗</a><time datetime="2018-01-12">2018-01-12</time></td>
           <td>2018-01-12</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-normalize/releases/tag/v0.1.0">v0.1.0</a><time datetime="2017-11-27">2017-11-27</time></td>
+          <td><a href="/versions/normalize/v0.1.0.html">v0.1.0</a> <a href="https://github.com/nitely/nim-normalize/releases/tag/v0.1.0" aria-label="Release notes for v0.1.0">↗</a><time datetime="2017-11-27">2017-11-27</time></td>
           <td>2017-11-27</td>
           <td>—</td>
           
@@ -294,6 +335,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>1</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>1</dd><dt>Maximum depth</dt><dd>1</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>6</dd></dl>
+    
+    
+    <a href="/compare.html?packages=normalize#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to normalize</h3><ul><li><a href="/pkg/segmentation.html">segmentation</a> <small>#unicode</small></li><li><a href="/pkg/unicodeplus.html">unicodeplus</a> <small>#unicode</small></li><li><a href="/pkg/unislug.html">unislug</a> <small>#unicode</small></li></ul><a href="/compare.html?packages=normalize,segmentation,unicodeplus,unislug">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/unicodedb.html">unicodedb</a> <small>2 shared consumers</small></li><li><a href="/pkg/nimcrypto.html">nimcrypto</a> <small>2 shared consumers</small></li><li><a href="/pkg/graphemes.html">graphemes</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/unicody.html">unicody</a> <small>#unicode</small></li><li><a href="/pkg/figures.html">figures</a> <small>#unicode</small></li><li><a href="/pkg/nbaser.html">nbaser</a> <small>#unicode</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/unicode_numbers.html">unicode_numbers</a> <small>#unicode</small></li><li><a href="/pkg/nlp.html">nlp</a> <small>normalization</small></li><li><a href="/pkg/regex.html">regex</a> <small>uses unicodedb</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/unicodedb.html">unicodedb</a></li><li><a href="/pkg/segmentation.html">segmentation</a></li><li><a href="/pkg/unicodeplus.html">unicodeplus</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-normalize">Normalize</h1>
@@ -366,7 +412,16 @@ always be "MayBe" for certain texts.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

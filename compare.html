@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>Compare packages · Nim Trends · Nim Directory</title>
+  <meta name="description" content="Compare Nim packages, explore their dependencies and track popularity with Nim Trends.">
+  <link rel="canonical" href="https://nimble.eu.org/compare.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="Compare packages · Nim Trends · Nim Directory">
+  <meta property="og:description" content="Compare Nim packages, explore their dependencies and track popularity with Nim Trends.">
+  <meta property="og:url" content="https://nimble.eu.org/compare.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/compare.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Compare packages · Nim Trends · Nim Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Compare packages · Nim Trends · Nim Directory">
+  <meta name="twitter:description" content="Compare Nim packages, explore their dependencies and track popularity with Nim Trends.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/compare.jpg">
+  <meta name="twitter:image:alt" content="Compare packages · Nim Trends · Nim Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="module" src="/js/compare-view.js"></script>
+  <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
+    
+    <div id="compare">
+      <h1>Compare packages</h1>
+      <p>Compare Nim packages, explore their dependencies and track popularity with Nim Trends.</p>
+      <form id="compare-add">
+        <label for="compare-name" class="visually-hidden">Package name or alias</label>
+        <input id="compare-name" list="compare-options" autocomplete="off" placeholder="Package name or alias" required disabled>
+        <datalist id="compare-options"></datalist>
+        <button disabled>Add package</button>
+        <button type="button" id="compare-share" hidden>Copy link</button>
+      </form>
+      <div id="compare-status" role="status">Loading package names…</div>
+      <div id="compare-selected" aria-label="Selected packages"></div>
+      <p id="compare-demo">Try <a href="/compare.html?packages=jester,prologue,mummy">jester vs prologue vs mummy</a></p>
+      <noscript>Enable JavaScript to compare packages and expand the dependency graph.</noscript>
+      <div id="compare-content" hidden>
+        <nav aria-label="Comparison sections">
+          <a href="#trends">Nim Trends</a><a href="#comparison">Overview</a>
+          <a href="#dependencies">Dependencies</a><a href="#examples">Examples</a>
+        </nav>
+        <section id="trends">
+          <h2>Nim Trends</h2>
+          <div class="compare-controls">
+            <label>Metric <select id="compare-metric"><option value="stars">Stars</option><option value="growth">Star growth</option><option value="dependents">Dependents</option><option value="active">Active dependents</option><option value="releases">Releases</option><option value="contributors">Contributors</option><option value="commits">Commits</option><option value="issues">Open issues</option><option value="downloads">Asset downloads</option></select></label>
+            <label>Period <select id="compare-period"><option value="1y">1Y</option><option value="3y">3Y</option>
+              <option value="5y">5Y</option><option value="all">All</option></select></label>
+          </div>
+          <div id="compare-chart"></div>
+        </section>
+        <section id="comparison">
+          <h2>Package overview</h2>
+          <label>My Nim version <input id="compare-nim" placeholder="e.g. 2.4.4" size="9" maxlength="20"></label>
+          <div class="compare-scroll" id="compare-table" tabindex="0" role="region" aria-label="Package overview"></div>
+          <p>Compiler compatibility uses manifest declarations. Successful builds are not verified here. A dash means no data.</p>
+        </section>
+        <section id="dependencies">
+          <h2>Dependency Explorer</h2>
+          <label>Direction <select id="compare-direction"><option value="requires">Dependencies</option>
+            <option value="usedBy">Reverse dependencies</option></select></label>
+          <p>Expand a branch for the next level. Counts cover resolved packages, excluding the compiler and root. Transitive counts exclude direct links.</p>
+          <div id="compare-tree"></div>
+        </section>
+        <section id="examples">
+          <h2>Compare examples</h2>
+          <label>Find the same task <input id="compare-task" type="search" placeholder="e.g. parseJson" list="compare-tasks"></label>
+          <datalist id="compare-tasks"></datalist>
+          <div id="compare-code"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

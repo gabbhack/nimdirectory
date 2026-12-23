@@ -1,0 +1,1 @@
+[{"id":"autoderef-1bce4eff07fd08e5","package":"autoderef","code":"import autoderef\n\ntype Foo = object\n  a: int\n\nproc get(self: var Foo): int =\n  inc(self.a)\n  return self.a\n\nvar f: ref Foo = new Foo\necho f.get() #instead of (f[]).get()","imports":["autoderef"],"url":"/examples/?example=autoderef-1bce4eff07fd08e5"}]

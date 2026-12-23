@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,28 +59,35 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:peni"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:peni"
            data-pagefind-sort="catalog:2101" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">peni</h1>
-      <span class="version">0.4.5</span>
+      <h1 itemprop="name">peni</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/srozb/peni">
+      <span class="version">dev 0.4.5</span>
       
       
     </div>
-    <p>PE tool based on libpe (with no S)</p>
+    <p itemprop="description">PE tool based on libpe (with no S)</p>
+    <div class="package-actions">
+      <button type="button" data-follow="peni" hidden>☆ Follow</button>
+      <button type="button" data-compare="peni">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=pe">pe</a>
+        <a class="tag" href="/categories/pe.html">pe</a>
       
-        <a class="tag" href="/?tag=tool">tool</a>
+        <a class="tag" href="/categories/tool.html">tool</a>
       
-        <a class="tag" href="/?tag=static">static</a>
+        <a class="tag" href="/categories/static.html">static</a>
       
-        <a class="tag" href="/?tag=analysis">analysis</a>
+        <a class="tag" href="/categories/analysis.html">analysis</a>
       
-        <a class="tag" href="/?tag=malware">malware</a>
+        <a class="tag" href="/categories/malware.html">malware</a>
       
     </div>
   </section>
@@ -115,36 +131,72 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>srozb</dd>
-          <dt>Owner</dt> <dd>srozb</dd>
+          <dt>Owner</dt> <dd><a href="/author/srozb.html">srozb</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2022-10-11</dd>
           <dt>Stars</dt> <dd>9</dd>
           <dt>Asset downloads</dt> <dd><a href="#releases">48</a></dd>
           <dt>Forks</dt> <dd>0</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/srozb/peni/releases/tag/v0.4.5">v0.4.5</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.6.6</dd>
+          <dt>Development</dt> <dd>0.4.5</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/srozb/peni/releases/tag/v0.4.5">v0.4.5</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v0.4.5</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/srozb/peni/blob/HEAD/peni.nimble">peni.nimble</a></dd>
           
         </dl>
       </details>
       
         <details class="related">
-          <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <summary>Requirements (7)</summary>
+          <ul>
             
-              <li><a href="/pkg/nim.html">nim &gt;= 1.6.6, libpe &gt;= 0.3.6, cligen &gt;= 1.5.24, nancy &gt;= 0.1.0, termstyle &gt;= 0.1.0, authenticode &gt;= 0.1.1, regex &gt;= 0.20.0</a></li>
+              <li><a href="/pkg/nim.html">nim &gt;= 1.6.6</a></li>
+            
+              <li><a href="/pkg/libpe.html">libpe &gt;= 0.3.6</a></li>
+            
+              <li><a href="/pkg/cligen.html">cligen &gt;= 1.5.24</a></li>
+            
+              <li><a href="/pkg/nancy.html">nancy &gt;= 0.1.0</a></li>
+            
+              <li><a href="/pkg/termstyle.html">termstyle &gt;= 0.1.0</a></li>
+            
+              <li><a href="/pkg/authenticode.html">authenticode &gt;= 0.1.1</a></li>
+            
+              <li><a href="/pkg/regex.html">regex &gt;= 0.20.0</a></li>
             
           </ul>
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/peni.xml">RSS</a> · <a href="/feed/pkg/peni.atom.xml">Atom</a> · <a href="/api/v1/packages/peni.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/peni/version.svg" alt="Nim Directory · v0.4.5">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/peni/version.svg)](https://nimble.eu.org/pkg/peni.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/peni/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/peni/used.svg)](https://nimble.eu.org/pkg/peni.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/peni/nim.svg" alt="Nim · &gt;= 1.6.6">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/peni/nim.svg)](https://nimble.eu.org/pkg/peni.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/peni/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/peni/docs.svg)](https://nimble.eu.org/pkg/peni.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/peni/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/peni/coverage.svg)](https://nimble.eu.org/pkg/peni.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/peni/dependencies.svg" alt="dependencies · 6">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/peni/dependencies.svg)](https://nimble.eu.org/pkg/peni.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/peni/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/peni/builds.svg)](https://nimble.eu.org/pkg/peni.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>8</span></a>
         
         <a href="https://github.com/srozb/peni/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -180,6 +232,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2022-09-08.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>1,534</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -213,56 +266,56 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/srozb/peni/releases/tag/v0.4.5">v0.4.5</a><time datetime="2022-10-11">2022-10-11</time></td>
+          <td><a href="/versions/peni/v0.4.5.html">v0.4.5</a> <a href="https://github.com/srozb/peni/releases/tag/v0.4.5" aria-label="Release notes for v0.4.5">↗</a><time datetime="2022-10-11">2022-10-11</time></td>
           <td>2022-10-11</td>
           <td>9</td>
           <td>18.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/srozb/peni/releases/tag/v0.4.4">v0.4.4</a><time datetime="2022-10-10">2022-10-10</time></td>
+          <td><a href="/versions/peni/v0.4.4.html">v0.4.4</a> <a href="https://github.com/srozb/peni/releases/tag/v0.4.4" aria-label="Release notes for v0.4.4">↗</a><time datetime="2022-10-10">2022-10-10</time></td>
           <td>2022-10-10</td>
           <td>5</td>
           <td>10.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/srozb/peni/releases/tag/v0.4.3">v0.4.3</a><time datetime="2022-10-06">2022-10-06</time></td>
+          <td><a href="/versions/peni/v0.4.3.html">v0.4.3</a> <a href="https://github.com/srozb/peni/releases/tag/v0.4.3" aria-label="Release notes for v0.4.3">↗</a><time datetime="2022-10-06">2022-10-06</time></td>
           <td>2022-10-06</td>
           <td>2</td>
           <td>4.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/srozb/peni/releases/tag/v0.4.1-1">v0.4.1-1</a><time datetime="2022-10-05">2022-10-05</time></td>
+          <td><a href="/versions/peni/v0.4.1-1.html">v0.4.1-1</a> <a href="https://github.com/srozb/peni/releases/tag/v0.4.1-1" aria-label="Release notes for v0.4.1-1">↗</a><time datetime="2022-10-05">2022-10-05</time></td>
           <td>2022-10-05</td>
           <td>5</td>
           <td>10.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/srozb/peni/releases/tag/v0.3.4">v0.3.4</a><time datetime="2022-10-03">2022-10-03</time></td>
+          <td><a href="/versions/peni/v0.3.4.html">v0.3.4</a> <a href="https://github.com/srozb/peni/releases/tag/v0.3.4" aria-label="Release notes for v0.3.4">↗</a><time datetime="2022-10-03">2022-10-03</time></td>
           <td>2022-10-03</td>
           <td>5</td>
           <td>10.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/srozb/peni/releases/tag/v0.3.3-test6">v0.3.3-test6</a><time datetime="2022-09-30">2022-09-30</time></td>
+          <td><a href="/versions/peni/v0.3.3-test6.html">v0.3.3-test6</a> <a href="https://github.com/srozb/peni/releases/tag/v0.3.3-test6" aria-label="Release notes for v0.3.3-test6">↗</a><time datetime="2022-09-30">2022-09-30</time></td>
           <td>2022-09-30</td>
           <td>6</td>
           <td>12.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/srozb/peni/releases/tag/v0.3.3-test5">v0.3.3-test5</a><time datetime="2022-09-30">2022-09-30</time></td>
+          <td><a href="/versions/peni/v0.3.3-test5.html">v0.3.3-test5</a> <a href="https://github.com/srozb/peni/releases/tag/v0.3.3-test5" aria-label="Release notes for v0.3.3-test5">↗</a><time datetime="2022-09-30">2022-09-30</time></td>
           <td>2022-09-30</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/srozb/peni/releases/tag/v0.3.3">v0.3.3</a><time datetime="2022-09-07">2022-09-07</time></td>
+          <td><a href="/versions/peni/v0.3.3.html">v0.3.3</a> <a href="https://github.com/srozb/peni/releases/tag/v0.3.3" aria-label="Release notes for v0.3.3">↗</a><time datetime="2022-09-07">2022-09-07</time></td>
           <td>2022-09-07</td>
           <td>16</td>
           <td>33.3%</td>
@@ -274,6 +327,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>6</dd><dt>Transitive dependencies</dt><dd>5</dd><dt>Unique dependencies</dt><dd>11</dd><dt>Maximum depth</dt><dd>3</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=peni#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to peni</h3><ul><li><a href="/pkg/c2nim.html">c2nim</a> <small>#tool</small></li><li><a href="/pkg/bump.html">bump</a> <small>#tool</small></li><li><a href="/pkg/buffalo.html">buffalo</a> <small>#static</small></li></ul><a href="/compare.html?packages=peni,c2nim,bump,buffalo">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/flowsurveyor.html">flowsurveyor</a> <small>#analysis</small></li><li><a href="/pkg/badgemaker.html">badgemaker</a> <small>#tool</small></li><li><a href="/pkg/pas2nim.html">pas2nim</a> <small>#tool</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/libpe.html">libpe</a> <small>#pe</small></li><li><a href="/pkg/tinyfetch.html">tinyfetch</a> <small>#tool</small></li><li><a href="/pkg/fugitive.html">fugitive</a> <small>#tool</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/libpe.html">libpe</a></li><li><a href="/pkg/authenticode.html">authenticode</a></li><li><a href="/pkg/entgrep.html">entgrep</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-peni">Peni</h1>
@@ -329,7 +387,16 @@ file will be processed - other files are skipped.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

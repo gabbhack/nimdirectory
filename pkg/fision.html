@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,20 +59,27 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:fision"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:fision"
            data-pagefind-sort="catalog:742" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">fision</h1>
-      <span class="version">2023.02.01</span>
+      <h1 itemprop="name">fision</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/juancarlospaco/fision">
+      <span class="version">dev 2023.02.01</span>
       
       
     </div>
-    <p>important_packages with 0 dependencies and all unittests passing</p>
+    <p itemprop="description">important_packages with 0 dependencies and all unittests passing</p>
+    <div class="package-actions">
+      <button type="button" data-follow="fision" hidden>☆ Follow</button>
+      <button type="button" data-compare="fision">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=libraries">libraries</a>
+        <a class="tag" href="/categories/libraries.html">libraries</a>
       
     </div>
   </section>
@@ -107,14 +123,19 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Juan_Carlos.nim</dd>
-          <dt>Owner</dt> <dd>juancarlospaco</dd>
+          <dt>Owner</dt> <dd><a href="/author/juancarlospaco.html">juancarlospaco</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2023-02-01</dd>
           <dt>Stars</dt> <dd>8</dd>
           
           <dt>Forks</dt> <dd>0</dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.6.10</dd>
+          <dt>Development</dt> <dd>2023.02.01</dd>
+          
+          
+          
           
           <dt>Manifest</dt> <dd><a href="https://github.com/juancarlospaco/fision/blob/HEAD/fision.nimble">fision.nimble</a></dd>
           
@@ -122,21 +143,274 @@
       </details>
       
         <details class="related">
-          <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <summary>Requirements (118)</summary>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.6.10</a></li>
+            
+              <li><a href="/pkg/alea.html">alea</a></li>
+            
+              <li><a href="/pkg/argparse.html">argparse</a></li>
+            
+              <li><a href="/pkg/arraymancer.html">arraymancer</a></li>
+            
+              <li><a href="/pkg/ast_pattern_matching.html">ast_pattern_matching</a></li>
+            
+              <li><a href="/pkg/asyncftpclient.html">asyncftpclient</a></li>
+            
+              <li><a href="/pkg/asyncthreadpool.html">asyncthreadpool</a></li>
+            
+              <li><a href="/pkg/awk.html">awk</a></li>
+            
+              <li><a href="/pkg/binaryheap.html">binaryheap</a></li>
+            
+              <li><a href="/pkg/BipBuffer.html">bipbuffer</a></li>
+            
+              <li><a href="/pkg/bncurve.html">bncurve</a></li>
+            
+              <li><a href="/pkg/brainfuck.html">brainfuck</a></li>
+            
+              <li><a href="/pkg/c2nim.html">c2nim</a></li>
+            
+              <li><a href="/pkg/cascade.html">cascade</a></li>
+            
+              <li><a href="/pkg/cello.html">cello</a></li>
+            
+              <li><a href="/pkg/chroma.html">chroma</a></li>
+            
+              <li><a href="/pkg/chronicles.html">chronicles</a></li>
+            
+              <li><a href="/pkg/chronos.html">chronos</a></li>
+            
+              <li><a href="/pkg/cligen.html">cligen</a></li>
+            
+              <li><a href="/pkg/combparser.html">combparser</a></li>
+            
+              <li><a href="/pkg/compactdict.html">compactdict</a></li>
+            
+              <li><a href="/pkg/dashing.html">dashing</a></li>
+            
+              <li><a href="/pkg/datamancer.html">datamancer</a></li>
+            
+              <li><a href="/pkg/delaunay.html">delaunay</a></li>
+            
+              <li><a href="/pkg/docopt.html">docopt</a></li>
+            
+              <li>easygl</li>
+            
+              <li><a href="/pkg/elvis.html">elvis</a></li>
+            
+              <li><a href="/pkg/fidget.html">fidget</a></li>
+            
+              <li><a href="/pkg/fusion.html">fusion</a></li>
+            
+              <li><a href="/pkg/gara.html">gara</a></li>
+            
+              <li><a href="/pkg/ggplotnim.html">ggplotnim</a></li>
+            
+              <li><a href="/pkg/glob.html">glob</a></li>
+            
+              <li><a href="/pkg/gnuplot.html">gnuplot</a></li>
+            
+              <li><a href="/pkg/hts.html">hts</a></li>
+            
+              <li><a href="/pkg/httpauth.html">httpauth</a></li>
+            
+              <li><a href="/pkg/illwill.html">illwill</a></li>
+            
+              <li><a href="/pkg/inim.html">inim</a></li>
+            
+              <li><a href="/pkg/itertools.html">itertools</a></li>
+            
+              <li><a href="/pkg/iterutils.html">iterutils</a></li>
+            
+              <li><a href="/pkg/jstin.html">jstin</a></li>
+            
+              <li><a href="/pkg/karax.html">karax</a></li>
+            
+              <li><a href="/pkg/lockfreequeues.html">lockfreequeues</a></li>
+            
+              <li><a href="/pkg/loopfusion.html">loopfusion</a></li>
+            
+              <li><a href="/pkg/macroutils.html">macroutils</a></li>
+            
+              <li><a href="/pkg/manu.html">manu</a></li>
+            
+              <li><a href="/pkg/markdown.html">markdown</a></li>
+            
+              <li><a href="/pkg/measuremancer.html">measuremancer</a></li>
+            
+              <li><a href="/pkg/memo.html">memo</a></li>
+            
+              <li><a href="/pkg/msgpack4nim.html">msgpack4nim</a></li>
+            
+              <li><a href="/pkg/nake.html">nake</a></li>
+            
+              <li><a href="/pkg/neo.html">neo</a></li>
+            
+              <li><a href="/pkg/nesm.html">nesm</a></li>
+            
+              <li><a href="/pkg/netty.html">netty</a></li>
+            
+              <li><a href="/pkg/nicy.html">nicy</a></li>
+            
+              <li><a href="/pkg/nigui.html">nigui</a></li>
+            
+              <li><a href="/pkg/nimcrypto.html">nimcrypto</a></li>
+            
+              <li><a href="/pkg/NimData.html">nimdata</a></li>
+            
+              <li><a href="/pkg/nimes.html">nimes</a></li>
+            
+              <li><a href="/pkg/nimfp.html">nimfp</a></li>
+            
+              <li><a href="/pkg/nimgame2.html">nimgame2</a></li>
+            
+              <li><a href="/pkg/nimgen.html">nimgen</a></li>
+            
+              <li><a href="/pkg/nimlsp.html">nimlsp</a></li>
+            
+              <li><a href="/pkg/nimly.html">nimly</a></li>
+            
+              <li><a href="/pkg/nimPNG.html">nimpng</a></li>
+            
+              <li><a href="/pkg/nimpy.html">nimpy</a></li>
+            
+              <li><a href="/pkg/nimquery.html">nimquery</a></li>
+            
+              <li><a href="/pkg/nimsl.html">nimsl</a></li>
+            
+              <li><a href="/pkg/nimsvg.html">nimsvg</a></li>
+            
+              <li><a href="/pkg/nimterop.html">nimterop</a></li>
+            
+              <li>nitter</li>
+            
+              <li><a href="/pkg/npeg.html">npeg</a></li>
+            
+              <li><a href="/pkg/numericalnim.html">numericalnim</a></li>
+            
+              <li><a href="/pkg/optionsutils.html">optionsutils</a></li>
+            
+              <li><a href="/pkg/ormin.html">ormin</a></li>
+            
+              <li><a href="/pkg/parsetoml.html">parsetoml</a></li>
+            
+              <li><a href="/pkg/patty.html">patty</a></li>
+            
+              <li><a href="/pkg/pixie.html">pixie</a></li>
+            
+              <li><a href="/pkg/plotly.html">plotly</a></li>
+            
+              <li><a href="/pkg/pnm.html">pnm</a></li>
+            
+              <li><a href="/pkg/polypbren.html">polypbren</a></li>
+            
+              <li><a href="/pkg/prologue.html">prologue</a></li>
+            
+              <li><a href="/pkg/protobuf.html">protobuf</a></li>
+            
+              <li><a href="/pkg/pylib.html">pylib</a></li>
+            
+              <li><a href="/pkg/rbtree.html">rbtree</a></li>
+            
+              <li><a href="/pkg/react.html">react</a></li>
+            
+              <li><a href="/pkg/regex.html">regex</a></li>
+            
+              <li><a href="/pkg/results.html">result</a></li>
+            
+              <li><a href="/pkg/RollingHash.html">rollinghash</a></li>
+            
+              <li><a href="/pkg/rosencrantz.html">rosencrantz</a></li>
+            
+              <li><a href="/pkg/sdl1.html">sdl1</a></li>
+            
+              <li><a href="/pkg/sdl2_nim.html">sdl2_nim</a></li>
+            
+              <li><a href="/pkg/sigv4.html">sigv4</a></li>
+            
+              <li><a href="/pkg/sim.html">sim</a></li>
+            
+              <li><a href="/pkg/smtp.html">smtp</a></li>
+            
+              <li><a href="/pkg/stew.html">stew</a></li>
+            
+              <li><a href="/pkg/stint.html">stint</a></li>
+            
+              <li><a href="/pkg/strslice.html">strslice</a></li>
+            
+              <li><a href="/pkg/strunicode.html">strunicode</a></li>
+            
+              <li><a href="/pkg/supersnappy.html">supersnappy</a></li>
+            
+              <li><a href="/pkg/synthesis.html">synthesis</a></li>
+            
+              <li><a href="/pkg/taskpools.html">taskpools</a></li>
+            
+              <li><a href="/pkg/telebot.html">telebot</a></li>
+            
+              <li><a href="/pkg/tempdir.html">tempdir</a></li>
+            
+              <li><a href="/pkg/templates.html">templates</a></li>
+            
+              <li><a href="/pkg/terminaltables.html">terminaltables</a></li>
+            
+              <li><a href="/pkg/termstyle.html">termstyle</a></li>
+            
+              <li><a href="/pkg/timeit.html">timeit</a></li>
+            
+              <li><a href="/pkg/timezones.html">timezones</a></li>
+            
+              <li><a href="/pkg/tiny_sqlite.html">tiny_sqlite</a></li>
+            
+              <li><a href="/pkg/unicodedb.html">unicodedb</a></li>
+            
+              <li><a href="/pkg/unicodeplus.html">unicodeplus</a></li>
+            
+              <li><a href="/pkg/unpack.html">unpack</a></li>
+            
+              <li><a href="/pkg/weave.html">weave</a></li>
+            
+              <li><a href="/pkg/websocket.html">websocket</a></li>
+            
+              <li><a href="/pkg/winim.html">winim</a></li>
+            
+              <li><a href="/pkg/yaml.html">yaml</a></li>
+            
+              <li><a href="/pkg/zero_functional.html">zero_functional</a></li>
+            
+              <li><a href="/pkg/zippy.html">zippy</a></li>
             
           </ul>
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/fision.xml">RSS</a> · <a href="/feed/pkg/fision.atom.xml">Atom</a> · <a href="/api/v1/packages/fision.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/fision/version.svg" alt="Nim Directory · dev 2023.02.01">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/fision/version.svg)](https://nimble.eu.org/pkg/fision.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/fision/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/fision/used.svg)](https://nimble.eu.org/pkg/fision.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/fision/nim.svg" alt="Nim · &gt;= 1.6.10">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/fision/nim.svg)](https://nimble.eu.org/pkg/fision.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/fision/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/fision/docs.svg)](https://nimble.eu.org/pkg/fision.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/fision/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/fision/coverage.svg)](https://nimble.eu.org/pkg/fision.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/fision/dependencies.svg" alt="dependencies · 117">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/fision/dependencies.svg)](https://nimble.eu.org/pkg/fision.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/fision/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/fision/builds.svg)](https://nimble.eu.org/pkg/fision.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           
         
         <a href="https://github.com/juancarlospaco/fision/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -172,10 +446,16 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2020-07-05.</p><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>115</dd><dt>Transitive dependencies</dt><dd>61</dd><dt>Unique dependencies</dt><dd>176</dd><dt>Maximum depth</dt><dd>6</dd><dt>Archived dependencies</dt><dd>8</dd><dt>Unresolved requirements</dt><dd>10</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=fision#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to fision</h3><ul><li><a href="/pkg/nimctx.html">nimctx</a> <small>dependencies</small></li><li><a href="/pkg/testutils.html">testutils</a> <small>all</small></li><li><a href="/pkg/cidr.html">cidr</a> <small>dependencies</small></li></ul><a href="/compare.html?packages=fision,nimctx,testutils,cidr">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/nimib.html">nimib</a> <small>why</small></li><li><a href="/pkg/nimview.html">nimview</a> <small>why</small></li><li><a href="/pkg/nesper.html">nesper</a> <small>why</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/beacon_chain.html">beacon_chain</a> <small>uses chronicles</small></li><li><a href="/pkg/waku.html">waku</a> <small>uses chronicles</small></li><li><a href="/pkg/eth.html">eth</a> <small>uses chronicles</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/cpython.html">cpython</a></li><li><a href="/pkg/plz.html">plz</a></li><li><a href="/pkg/nodejs.html">nodejs</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-fision">Fision</h1>
@@ -209,7 +489,16 @@ or if you just want to get important packages because you can.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,46 +59,53 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:clue"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:clue"
            data-pagefind-sort="catalog:415" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">clue</h1>
-      <span class="version">0.3.13</span>
+      <h1 itemprop="name">clue</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/openpeeps/clue">
+      <span class="version">dev 0.3.13</span>
       
       
     </div>
-    <p>A cool toolkit for Nim developers</p>
+    <p itemprop="description">A cool toolkit for Nim developers</p>
+    <div class="package-actions">
+      <button type="button" data-follow="clue" hidden>☆ Follow</button>
+      <button type="button" data-compare="clue">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=extension">extension</a>
+        <a class="tag" href="/categories/extension.html">extension</a>
       
-        <a class="tag" href="/?tag=php">php</a>
+        <a class="tag" href="/categories/php.html">php</a>
       
-        <a class="tag" href="/?tag=library">library</a>
+        <a class="tag" href="/categories/library.html">library</a>
       
-        <a class="tag" href="/?tag=js">js</a>
+        <a class="tag" href="/categories/js.html">js</a>
       
-        <a class="tag" href="/?tag=ruby">ruby</a>
+        <a class="tag" href="/categories/ruby.html">ruby</a>
       
-        <a class="tag" href="/?tag=lua">lua</a>
+        <a class="tag" href="/categories/lua.html">lua</a>
       
-        <a class="tag" href="/?tag=plugin">plugin</a>
+        <a class="tag" href="/categories/plugin.html">plugin</a>
       
-        <a class="tag" href="/?tag=python">python</a>
+        <a class="tag" href="/categories/python.html">python</a>
       
-        <a class="tag" href="/?tag=wrapper">wrapper</a>
+        <a class="tag" href="/categories/wrapper.html">wrapper</a>
       
-        <a class="tag" href="/?tag=node">node</a>
+        <a class="tag" href="/categories/node.html">node</a>
       
-        <a class="tag" href="/?tag=bindings">bindings</a>
+        <a class="tag" href="/categories/bindings.html">bindings</a>
       
-        <a class="tag" href="/?tag=toolkit">toolkit</a>
+        <a class="tag" href="/categories/toolkit.html">toolkit</a>
       
-        <a class="tag" href="/?tag=openapi">openapi</a>
+        <a class="tag" href="/categories/openapi.html">openapi</a>
       
-        <a class="tag" href="/?tag=codegen">codegen</a>
+        <a class="tag" href="/categories/codegen.html">codegen</a>
       
     </div>
   </section>
@@ -133,15 +149,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>OpenPeeps</dd>
-          <dt>Owner</dt> <dd>openpeeps</dd>
+          <dt>Owner</dt> <dd><a href="/author/openpeeps.html">openpeeps</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-12-20</dd>
           <dt>Stars</dt> <dd>11</dd>
           <dt>Asset downloads</dt> <dd><a href="#releases">5,342</a></dd>
           <dt>Forks</dt> <dd>1</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/openpeeps/clue/releases/tag/0.3.10">0.3.10</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.2.12</dd>
+          <dt>Development</dt> <dd>0.3.13</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/openpeeps/clue/releases/tag/0.3.10">0.3.10</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>0.3.12</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/openpeeps/clue/blob/HEAD/clue.nimble">clue.nimble</a></dd>
           
         </dl>
@@ -149,7 +170,7 @@
       
         <details class="related">
           <summary>Requirements (8)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.2.12</a></li>
             
@@ -171,12 +192,31 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/clue.xml">RSS</a> · <a href="/feed/pkg/clue.atom.xml">Atom</a> · <a href="/api/v1/packages/clue.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/clue/version.svg" alt="Nim Directory · 0.3.10">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/clue/version.svg)](https://nimble.eu.org/pkg/clue.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/clue/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/clue/used.svg)](https://nimble.eu.org/pkg/clue.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/clue/nim.svg" alt="Nim · &gt;= 2.2.12">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/clue/nim.svg)](https://nimble.eu.org/pkg/clue.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/clue/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/clue/docs.svg)](https://nimble.eu.org/pkg/clue.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/clue/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/clue/coverage.svg)](https://nimble.eu.org/pkg/clue.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/clue/dependencies.svg" alt="dependencies · 7">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/clue/dependencies.svg)](https://nimble.eu.org/pkg/clue.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/clue/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/clue/builds.svg)](https://nimble.eu.org/pkg/clue.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>25</span></a>
         
         <a href="https://github.com/openpeeps/clue/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -193,6 +233,7 @@
     <p><a href="#releases">5,342 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
   
   
+  <div class="ix"><p>Registered in Nimble on 2026-06-30.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>25</dd></div><div><dt>Median days apart</dt><dd>3</dd></div><div><dt>Days since last</dt><dd>19</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   <p>No historical observations available yet.</p>
 </section>
 
@@ -226,175 +267,175 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.3.10">0.3.10</a><time datetime="2026-12-04">2026-12-04</time></td>
+          <td><a href="/versions/clue/0.3.10.html">0.3.10</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.3.10" aria-label="Release notes for 0.3.10">↗</a><time datetime="2026-12-04">2026-12-04</time></td>
           <td>2026-12-04</td>
           <td>755</td>
           <td>14.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.3.9">0.3.9</a><time datetime="2026-11-25">2026-11-25</time></td>
+          <td><a href="/versions/clue/0.3.9.html">0.3.9</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.3.9" aria-label="Release notes for 0.3.9">↗</a><time datetime="2026-11-25">2026-11-25</time></td>
           <td>2026-11-25</td>
           <td>536</td>
           <td>10.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.3.8">0.3.8</a><time datetime="2026-11-08">2026-11-08</time></td>
+          <td><a href="/versions/clue/0.3.8.html">0.3.8</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.3.8" aria-label="Release notes for 0.3.8">↗</a><time datetime="2026-11-08">2026-11-08</time></td>
           <td>2026-11-08</td>
           <td>773</td>
           <td>14.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.3.7">0.3.7</a><time datetime="2026-11-08">2026-11-08</time></td>
+          <td><a href="/versions/clue/0.3.7.html">0.3.7</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.3.7" aria-label="Release notes for 0.3.7">↗</a><time datetime="2026-11-08">2026-11-08</time></td>
           <td>2026-11-08</td>
           <td>9</td>
           <td>0.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.3.6">0.3.6</a><time datetime="2026-10-22">2026-10-22</time></td>
+          <td><a href="/versions/clue/0.3.6.html">0.3.6</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.3.6" aria-label="Release notes for 0.3.6">↗</a><time datetime="2026-10-22">2026-10-22</time></td>
           <td>2026-10-22</td>
           <td>794</td>
           <td>14.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.3.5">0.3.5</a><time datetime="2026-10-20">2026-10-20</time></td>
+          <td><a href="/versions/clue/0.3.5.html">0.3.5</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.3.5" aria-label="Release notes for 0.3.5">↗</a><time datetime="2026-10-20">2026-10-20</time></td>
           <td>2026-10-20</td>
           <td>154</td>
           <td>2.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.3.4">0.3.4</a><time datetime="2026-10-17">2026-10-17</time></td>
+          <td><a href="/versions/clue/0.3.4.html">0.3.4</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.3.4" aria-label="Release notes for 0.3.4">↗</a><time datetime="2026-10-17">2026-10-17</time></td>
           <td>2026-10-17</td>
           <td>96</td>
           <td>1.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.3.3">0.3.3</a><time datetime="2026-10-06">2026-10-06</time></td>
+          <td><a href="/versions/clue/0.3.3.html">0.3.3</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.3.3" aria-label="Release notes for 0.3.3">↗</a><time datetime="2026-10-06">2026-10-06</time></td>
           <td>2026-10-06</td>
           <td>493</td>
           <td>9.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.3.2">0.3.2</a><time datetime="2026-09-25">2026-09-25</time></td>
+          <td><a href="/versions/clue/0.3.2.html">0.3.2</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.3.2" aria-label="Release notes for 0.3.2">↗</a><time datetime="2026-09-25">2026-09-25</time></td>
           <td>2026-09-25</td>
           <td>209</td>
           <td>3.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.3.1">0.3.1</a><time datetime="2026-09-23">2026-09-23</time></td>
+          <td><a href="/versions/clue/0.3.1.html">0.3.1</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.3.1" aria-label="Release notes for 0.3.1">↗</a><time datetime="2026-09-23">2026-09-23</time></td>
           <td>2026-09-23</td>
           <td>136</td>
           <td>2.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.3.0">0.3.0</a><time datetime="2026-09-15">2026-09-15</time></td>
+          <td><a href="/versions/clue/0.3.0.html">0.3.0</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.3.0" aria-label="Release notes for 0.3.0">↗</a><time datetime="2026-09-15">2026-09-15</time></td>
           <td>2026-09-15</td>
           <td>269</td>
           <td>5.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.2.9">0.2.9</a><time datetime="2026-09-11">2026-09-11</time></td>
+          <td><a href="/versions/clue/0.2.9.html">0.2.9</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.2.9" aria-label="Release notes for 0.2.9">↗</a><time datetime="2026-09-11">2026-09-11</time></td>
           <td>2026-09-11</td>
           <td>143</td>
           <td>2.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.2.8">0.2.8</a><time datetime="2026-09-10">2026-09-10</time></td>
+          <td><a href="/versions/clue/0.2.8.html">0.2.8</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.2.8" aria-label="Release notes for 0.2.8">↗</a><time datetime="2026-09-10">2026-09-10</time></td>
           <td>2026-09-10</td>
           <td>43</td>
           <td>0.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.2.7">0.2.7</a><time datetime="2026-09-04">2026-09-04</time></td>
+          <td><a href="/versions/clue/0.2.7.html">0.2.7</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.2.7" aria-label="Release notes for 0.2.7">↗</a><time datetime="2026-09-04">2026-09-04</time></td>
           <td>2026-09-04</td>
           <td>115</td>
           <td>2.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.2.6">0.2.6</a><time datetime="2026-09-01">2026-09-01</time></td>
+          <td><a href="/versions/clue/0.2.6.html">0.2.6</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.2.6" aria-label="Release notes for 0.2.6">↗</a><time datetime="2026-09-01">2026-09-01</time></td>
           <td>2026-09-01</td>
           <td>78</td>
           <td>1.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.2.5">0.2.5</a><time datetime="2026-09-01">2026-09-01</time></td>
+          <td><a href="/versions/clue/0.2.5.html">0.2.5</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.2.5" aria-label="Release notes for 0.2.5">↗</a><time datetime="2026-09-01">2026-09-01</time></td>
           <td>2026-09-01</td>
           <td>43</td>
           <td>0.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.2.4">0.2.4</a><time datetime="2026-08-25">2026-08-25</time></td>
+          <td><a href="/versions/clue/0.2.4.html">0.2.4</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.2.4" aria-label="Release notes for 0.2.4">↗</a><time datetime="2026-08-25">2026-08-25</time></td>
           <td>2026-08-25</td>
           <td>344</td>
           <td>6.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.2.3">0.2.3</a><time datetime="2026-08-22">2026-08-22</time></td>
+          <td><a href="/versions/clue/0.2.3.html">0.2.3</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.2.3" aria-label="Release notes for 0.2.3">↗</a><time datetime="2026-08-22">2026-08-22</time></td>
           <td>2026-08-22</td>
           <td>46</td>
           <td>0.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.2.2">0.2.2</a><time datetime="2026-08-21">2026-08-21</time></td>
+          <td><a href="/versions/clue/0.2.2.html">0.2.2</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.2.2" aria-label="Release notes for 0.2.2">↗</a><time datetime="2026-08-21">2026-08-21</time></td>
           <td>2026-08-21</td>
           <td>56</td>
           <td>1.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.2.1">0.2.1</a><time datetime="2026-08-20">2026-08-20</time></td>
+          <td><a href="/versions/clue/0.2.1.html">0.2.1</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.2.1" aria-label="Release notes for 0.2.1">↗</a><time datetime="2026-08-20">2026-08-20</time></td>
           <td>2026-08-20</td>
           <td>32</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.2.0">0.2.0</a><time datetime="2026-08-19">2026-08-19</time></td>
+          <td><a href="/versions/clue/0.2.0.html">0.2.0</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.2.0" aria-label="Release notes for 0.2.0">↗</a><time datetime="2026-08-19">2026-08-19</time></td>
           <td>2026-08-19</td>
           <td>22</td>
           <td>0.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.1.9">0.1.9</a><time datetime="2026-08-18">2026-08-18</time></td>
+          <td><a href="/versions/clue/0.1.9.html">0.1.9</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.1.9" aria-label="Release notes for 0.1.9">↗</a><time datetime="2026-08-18">2026-08-18</time></td>
           <td>2026-08-18</td>
           <td>103</td>
           <td>1.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.1.8">0.1.8</a><time datetime="2026-08-16">2026-08-16</time></td>
+          <td><a href="/versions/clue/0.1.8.html">0.1.8</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.1.8" aria-label="Release notes for 0.1.8">↗</a><time datetime="2026-08-16">2026-08-16</time></td>
           <td>2026-08-16</td>
           <td>25</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.1.7">0.1.7</a><time datetime="2026-08-15">2026-08-15</time></td>
+          <td><a href="/versions/clue/0.1.7.html">0.1.7</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.1.7" aria-label="Release notes for 0.1.7">↗</a><time datetime="2026-08-15">2026-08-15</time></td>
           <td>2026-08-15</td>
           <td>37</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/openpeeps/clue/releases/tag/0.1.6">0.1.6</a><time datetime="2026-08-10">2026-08-10</time></td>
+          <td><a href="/versions/clue/0.1.6.html">0.1.6</a> <a href="https://github.com/openpeeps/clue/releases/tag/0.1.6" aria-label="Release notes for 0.1.6">↗</a><time datetime="2026-08-10">2026-08-10</time></td>
           <td>2026-08-10</td>
           <td>31</td>
           <td>0.6%</td>
@@ -406,6 +447,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>7</dd><dt>Transitive dependencies</dt><dd>8</dd><dt>Unique dependencies</dt><dd>15</dd><dt>Maximum depth</dt><dd>6</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=clue#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to clue</h3><ul><li><a href="/pkg/nimbase.html">nimbase</a> <small>#bindings</small></li><li><a href="/pkg/metacall.html">metacall</a> <small>#ruby</small></li><li><a href="/pkg/openapi.html">openapi</a> <small>#openapi</small></li></ul><a href="/compare.html?packages=clue,nimbase,metacall,openapi">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/javascriptcore.html">javascriptcore</a> <small>#js</small></li><li><a href="/pkg/vancode.html">vancode</a> <small>#codegen</small></li><li><a href="/pkg/kapsis.html">kapsis</a> <small>#toolkit</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/denim.html">denim</a> <small>#node</small></li><li><a href="/pkg/carne.html">carne</a> <small>uses semver</small></li><li><a href="/pkg/booyaka.html">booyaka</a> <small>uses semver</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/nimbase.html">nimbase</a></li><li><a href="/pkg/supranim.html">supranim</a></li><li><a href="/pkg/tim.html">tim</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <p align="center">
@@ -799,7 +845,16 @@ Copyright OpenPeeps &amp; Contributors — All rights reserved.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

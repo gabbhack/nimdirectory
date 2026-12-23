@@ -1,0 +1,1 @@
+[{"id":"ed2ksum-48ac45356501a522","package":"ed2ksum","code":"import ed2ksum\n\n# hash a file\nlet fn = \"test.bin\"\nvar ctx: ED2K_CTX\nctx = NewED2K(fn)\nctx.Run_threaded()\nlet rawoutput = ctx.Final()\nlet hexoutput = toLowerAscii(map(rawoutput, proc(x: byte): string = toHex(x)).join)\necho hexoutput","imports":["ed2ksum"],"url":"/examples/?example=ed2ksum-48ac45356501a522"}]

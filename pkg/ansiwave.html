@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,22 +59,29 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:ansiwave"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:ansiwave"
            data-pagefind-sort="catalog:97" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">ansiwave</h1>
-      <span class="version">1.8.0</span>
+      <h1 itemprop="name">ansiwave</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/ansiwave/ansiwave">
+      <span class="version">dev 1.8.0</span>
       
       
     </div>
-    <p>ANSI art + MIDI music editor</p>
+    <p itemprop="description">ANSI art + MIDI music editor</p>
+    <div class="package-actions">
+      <button type="button" data-follow="ansiwave" hidden>☆ Follow</button>
+      <button type="button" data-compare="ansiwave">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=ansi">ansi</a>
+        <a class="tag" href="/categories/ansi.html">ansi</a>
       
-        <a class="tag" href="/?tag=midi">midi</a>
+        <a class="tag" href="/categories/midi.html">midi</a>
       
     </div>
   </section>
@@ -109,15 +125,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>oakes</dd>
-          <dt>Owner</dt> <dd>ansiwave</dd>
+          <dt>Owner</dt> <dd><a href="/author/ansiwave.html">ansiwave</a></dd>
           <dt>License</dt> <dd>Public Domain</dd>
           <dt>Last commit</dt> <dd>2023-09-22</dd>
           <dt>Stars</dt> <dd>408</dd>
           <dt>Asset downloads</dt> <dd><a href="#releases">2,433</a></dd>
           <dt>Forks</dt> <dd>6</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.8.0">1.8.0</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.4.2</dd>
+          <dt>Development</dt> <dd>1.8.0</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.8.0">1.8.0</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>1.8.0</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/ansiwave/ansiwave/blob/HEAD/ansiwave.nimble">ansiwave.nimble</a></dd>
           
         </dl>
@@ -125,7 +146,7 @@
       
         <details class="related">
           <summary>Requirements (10)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.4.2</a></li>
             
@@ -151,12 +172,31 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/ansiwave.xml">RSS</a> · <a href="/feed/pkg/ansiwave.atom.xml">Atom</a> · <a href="/api/v1/packages/ansiwave.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/ansiwave/version.svg" alt="Nim Directory · 1.8.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/ansiwave/version.svg)](https://nimble.eu.org/pkg/ansiwave.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/ansiwave/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/ansiwave/used.svg)](https://nimble.eu.org/pkg/ansiwave.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/ansiwave/nim.svg" alt="Nim · &gt;= 1.4.2">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/ansiwave/nim.svg)](https://nimble.eu.org/pkg/ansiwave.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/ansiwave/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/ansiwave/docs.svg)](https://nimble.eu.org/pkg/ansiwave.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/ansiwave/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/ansiwave/coverage.svg)](https://nimble.eu.org/pkg/ansiwave.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/ansiwave/dependencies.svg" alt="dependencies · 9">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/ansiwave/dependencies.svg)](https://nimble.eu.org/pkg/ansiwave.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/ansiwave/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/ansiwave/builds.svg)](https://nimble.eu.org/pkg/ansiwave.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>50</span></a>
         
         <a href="https://github.com/ansiwave/ansiwave/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -196,6 +236,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2021-04-18.</p><section class="ix-section"><h2>Development</h2><p>Year through 2026-12-23 · commits on the default branch and identified GitHub contributors. New contributors are compared to the prior year.</p><dl class="ix-metrics"><div><dt>Commits · 30d</dt><dd>0</dd></div><div><dt>90d</dt><dd>0</dd></div><div><dt>365d</dt><dd>0</dd></div><div><dt>Active days</dt><dd>0</dd></div><div><dt>Contributors</dt><dd>0</dd></div><div><dt>New</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-23 · median hours for replies, closes and merges. </p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>0</dd></div><div><dt>Issues closed</dt><dd>0</dd></div><div><dt>First reply · h</dt><dd>—</dd></div><div><dt>Issue close · h</dt><dd>—</dd></div><div><dt>PR merge · h</dt><dd>—</dd></div><div><dt>PR reply rate</dt><dd>—</dd></div><div><dt>Oldest open · days</dt><dd>2,075</dd></div></dl></section><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>1,462</dd></div><div><dt>Commits since release</dt><dd>9</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -229,350 +270,350 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.8.0-macos">1.8.0-macos</a><time datetime="2022-12-22">2022-12-22</time></td>
+          <td><a href="/versions/ansiwave/1.8.0.html">1.8.0</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.8.0" aria-label="Release notes for 1.8.0">↗</a><time datetime="2022-12-22">2022-12-22</time></td>
           <td>2022-12-22</td>
-          <td>488</td>
-          <td>20.1%</td>
+          <td>—</td>
+          <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.8.0-linux">1.8.0-linux</a><time datetime="2022-12-22">2022-12-22</time></td>
-          <td>2022-12-22</td>
-          <td>687</td>
-          <td>28.2%</td>
-        </tr>
-      
-        <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.8.0-windows">1.8.0-windows</a><time datetime="2022-12-22">2022-12-22</time></td>
+          <td><a href="/versions/ansiwave/1.8.0-windows.html">1.8.0-windows</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.8.0-windows" aria-label="Release notes for 1.8.0-windows">↗</a><time datetime="2022-12-22">2022-12-22</time></td>
           <td>2022-12-22</td>
           <td>228</td>
           <td>9.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.8.0">1.8.0</a><time datetime="2022-12-22">2022-12-22</time></td>
+          <td><a href="/versions/ansiwave/1.8.0-linux.html">1.8.0-linux</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.8.0-linux" aria-label="Release notes for 1.8.0-linux">↗</a><time datetime="2022-12-22">2022-12-22</time></td>
           <td>2022-12-22</td>
-          <td>—</td>
-          <td>—</td>
+          <td>687</td>
+          <td>28.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.11-linux">1.7.11-linux</a><time datetime="2022-08-06">2022-08-06</time></td>
-          <td>2022-08-06</td>
-          <td>61</td>
-          <td>2.5%</td>
+          <td><a href="/versions/ansiwave/1.8.0-macos.html">1.8.0-macos</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.8.0-macos" aria-label="Release notes for 1.8.0-macos">↗</a><time datetime="2022-12-22">2022-12-22</time></td>
+          <td>2022-12-22</td>
+          <td>488</td>
+          <td>20.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.11-windows">1.7.11-windows</a><time datetime="2022-08-06">2022-08-06</time></td>
+          <td><a href="/versions/ansiwave/1.7.11-windows.html">1.7.11-windows</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.11-windows" aria-label="Release notes for 1.7.11-windows">↗</a><time datetime="2022-08-06">2022-08-06</time></td>
           <td>2022-08-06</td>
           <td>45</td>
           <td>1.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.11-macos">1.7.11-macos</a><time datetime="2022-08-06">2022-08-06</time></td>
+          <td><a href="/versions/ansiwave/1.7.11-linux.html">1.7.11-linux</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.11-linux" aria-label="Release notes for 1.7.11-linux">↗</a><time datetime="2022-08-06">2022-08-06</time></td>
+          <td>2022-08-06</td>
+          <td>61</td>
+          <td>2.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="/versions/ansiwave/1.7.11-macos.html">1.7.11-macos</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.11-macos" aria-label="Release notes for 1.7.11-macos">↗</a><time datetime="2022-08-06">2022-08-06</time></td>
           <td>2022-08-06</td>
           <td>33</td>
           <td>1.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.9-windows">1.7.9-windows</a><time datetime="2022-07-09">2022-07-09</time></td>
+          <td><a href="/versions/ansiwave/1.7.9-windows.html">1.7.9-windows</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.9-windows" aria-label="Release notes for 1.7.9-windows">↗</a><time datetime="2022-07-09">2022-07-09</time></td>
           <td>2022-07-09</td>
           <td>28</td>
           <td>1.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.9-linux">1.7.9-linux</a><time datetime="2022-07-09">2022-07-09</time></td>
+          <td><a href="/versions/ansiwave/1.7.9-linux.html">1.7.9-linux</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.9-linux" aria-label="Release notes for 1.7.9-linux">↗</a><time datetime="2022-07-09">2022-07-09</time></td>
           <td>2022-07-09</td>
           <td>23</td>
           <td>0.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.9-macos">1.7.9-macos</a><time datetime="2022-07-09">2022-07-09</time></td>
+          <td><a href="/versions/ansiwave/1.7.9-macos.html">1.7.9-macos</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.9-macos" aria-label="Release notes for 1.7.9-macos">↗</a><time datetime="2022-07-09">2022-07-09</time></td>
           <td>2022-07-09</td>
           <td>16</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.7-windows">1.7.7-windows</a><time datetime="2022-06-24">2022-06-24</time></td>
+          <td><a href="/versions/ansiwave/1.7.7-windows.html">1.7.7-windows</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.7-windows" aria-label="Release notes for 1.7.7-windows">↗</a><time datetime="2022-06-24">2022-06-24</time></td>
           <td>2022-06-24</td>
           <td>19</td>
           <td>0.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.7-linux">1.7.7-linux</a><time datetime="2022-06-24">2022-06-24</time></td>
+          <td><a href="/versions/ansiwave/1.7.7-linux.html">1.7.7-linux</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.7-linux" aria-label="Release notes for 1.7.7-linux">↗</a><time datetime="2022-06-24">2022-06-24</time></td>
           <td>2022-06-24</td>
           <td>22</td>
           <td>0.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.7-macos">1.7.7-macos</a><time datetime="2022-06-24">2022-06-24</time></td>
+          <td><a href="/versions/ansiwave/1.7.7-macos.html">1.7.7-macos</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.7-macos" aria-label="Release notes for 1.7.7-macos">↗</a><time datetime="2022-06-24">2022-06-24</time></td>
           <td>2022-06-24</td>
           <td>14</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.5-linux">1.7.5-linux</a><time datetime="2022-06-16">2022-06-16</time></td>
-          <td>2022-06-16</td>
-          <td>22</td>
-          <td>0.9%</td>
-        </tr>
-      
-        <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.5-windows">1.7.5-windows</a><time datetime="2022-06-16">2022-06-16</time></td>
+          <td><a href="/versions/ansiwave/1.7.5-windows.html">1.7.5-windows</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.5-windows" aria-label="Release notes for 1.7.5-windows">↗</a><time datetime="2022-06-16">2022-06-16</time></td>
           <td>2022-06-16</td>
           <td>15</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.5-macos">1.7.5-macos</a><time datetime="2022-06-16">2022-06-16</time></td>
+          <td><a href="/versions/ansiwave/1.7.5-linux.html">1.7.5-linux</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.5-linux" aria-label="Release notes for 1.7.5-linux">↗</a><time datetime="2022-06-16">2022-06-16</time></td>
+          <td>2022-06-16</td>
+          <td>22</td>
+          <td>0.9%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="/versions/ansiwave/1.7.5-macos.html">1.7.5-macos</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.5-macos" aria-label="Release notes for 1.7.5-macos">↗</a><time datetime="2022-06-16">2022-06-16</time></td>
           <td>2022-06-16</td>
           <td>12</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.3-linux">1.7.3-linux</a><time datetime="2022-05-29">2022-05-29</time></td>
+          <td><a href="/versions/ansiwave/1.7.3-linux.html">1.7.3-linux</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.3-linux" aria-label="Release notes for 1.7.3-linux">↗</a><time datetime="2022-05-29">2022-05-29</time></td>
           <td>2022-05-29</td>
           <td>23</td>
           <td>0.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.3-windows">1.7.3-windows</a><time datetime="2022-05-29">2022-05-29</time></td>
+          <td><a href="/versions/ansiwave/1.7.3-windows.html">1.7.3-windows</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.3-windows" aria-label="Release notes for 1.7.3-windows">↗</a><time datetime="2022-05-29">2022-05-29</time></td>
           <td>2022-05-29</td>
           <td>18</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.3-macos">1.7.3-macos</a><time datetime="2022-05-29">2022-05-29</time></td>
+          <td><a href="/versions/ansiwave/1.7.3-macos.html">1.7.3-macos</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.3-macos" aria-label="Release notes for 1.7.3-macos">↗</a><time datetime="2022-05-29">2022-05-29</time></td>
           <td>2022-05-29</td>
           <td>16</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.2-linux">1.7.2-linux</a><time datetime="2022-05-28">2022-05-28</time></td>
+          <td><a href="/versions/ansiwave/1.7.2-windows.html">1.7.2-windows</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.2-windows" aria-label="Release notes for 1.7.2-windows">↗</a><time datetime="2022-05-28">2022-05-28</time></td>
           <td>2022-05-28</td>
           <td>12</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.2-windows">1.7.2-windows</a><time datetime="2022-05-28">2022-05-28</time></td>
+          <td><a href="/versions/ansiwave/1.7.2-linux.html">1.7.2-linux</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.2-linux" aria-label="Release notes for 1.7.2-linux">↗</a><time datetime="2022-05-28">2022-05-28</time></td>
           <td>2022-05-28</td>
           <td>12</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.2-macos">1.7.2-macos</a><time datetime="2022-05-28">2022-05-28</time></td>
+          <td><a href="/versions/ansiwave/1.7.2-macos.html">1.7.2-macos</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.2-macos" aria-label="Release notes for 1.7.2-macos">↗</a><time datetime="2022-05-28">2022-05-28</time></td>
           <td>2022-05-28</td>
           <td>11</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.1-windows">1.7.1-windows</a><time datetime="2022-05-23">2022-05-23</time></td>
-          <td>2022-05-23</td>
-          <td>11</td>
-          <td>0.5%</td>
-        </tr>
-      
-        <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.1-linux">1.7.1-linux</a><time datetime="2022-05-23">2022-05-23</time></td>
+          <td><a href="/versions/ansiwave/1.7.1-linux.html">1.7.1-linux</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.1-linux" aria-label="Release notes for 1.7.1-linux">↗</a><time datetime="2022-05-23">2022-05-23</time></td>
           <td>2022-05-23</td>
           <td>17</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.1-macos">1.7.1-macos</a><time datetime="2022-05-23">2022-05-23</time></td>
+          <td><a href="/versions/ansiwave/1.7.1-windows.html">1.7.1-windows</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.1-windows" aria-label="Release notes for 1.7.1-windows">↗</a><time datetime="2022-05-23">2022-05-23</time></td>
+          <td>2022-05-23</td>
+          <td>11</td>
+          <td>0.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="/versions/ansiwave/1.7.1-macos.html">1.7.1-macos</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.1-macos" aria-label="Release notes for 1.7.1-macos">↗</a><time datetime="2022-05-23">2022-05-23</time></td>
           <td>2022-05-23</td>
           <td>12</td>
           <td>0.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.0-macos">1.7.0-macos</a><time datetime="2022-05-17">2022-05-17</time></td>
-          <td>2022-05-17</td>
-          <td>11</td>
-          <td>0.5%</td>
-        </tr>
-      
-        <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.0-windows">1.7.0-windows</a><time datetime="2022-05-17">2022-05-17</time></td>
+          <td><a href="/versions/ansiwave/1.7.0-windows.html">1.7.0-windows</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.0-windows" aria-label="Release notes for 1.7.0-windows">↗</a><time datetime="2022-05-17">2022-05-17</time></td>
           <td>2022-05-17</td>
           <td>14</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.0-linux">1.7.0-linux</a><time datetime="2022-05-17">2022-05-17</time></td>
+          <td><a href="/versions/ansiwave/1.7.0-linux.html">1.7.0-linux</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.0-linux" aria-label="Release notes for 1.7.0-linux">↗</a><time datetime="2022-05-17">2022-05-17</time></td>
           <td>2022-05-17</td>
           <td>42</td>
           <td>1.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.2.1">1.2.1</a><time datetime="2021-12-30">2021-12-30</time></td>
+          <td><a href="/versions/ansiwave/1.7.0-macos.html">1.7.0-macos</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.7.0-macos" aria-label="Release notes for 1.7.0-macos">↗</a><time datetime="2022-05-17">2022-05-17</time></td>
+          <td>2022-05-17</td>
+          <td>11</td>
+          <td>0.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="/versions/ansiwave/1.2.1.html">1.2.1</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.2.1" aria-label="Release notes for 1.2.1">↗</a><time datetime="2021-12-30">2021-12-30</time></td>
           <td>2021-12-30</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/1.1.0">1.1.0</a><time datetime="2021-12-28">2021-12-28</time></td>
+          <td><a href="/versions/ansiwave/1.1.0.html">1.1.0</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/1.1.0" aria-label="Release notes for 1.1.0">↗</a><time datetime="2021-12-28">2021-12-28</time></td>
           <td>2021-12-28</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/0.7.0">0.7.0</a><time datetime="2021-09-25">2021-09-25</time></td>
+          <td><a href="/versions/ansiwave/0.7.0.html">0.7.0</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/0.7.0" aria-label="Release notes for 0.7.0">↗</a><time datetime="2021-09-25">2021-09-25</time></td>
           <td>2021-09-25</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/0.7.0-windows">0.7.0-windows</a><time datetime="2021-09-25">2021-09-25</time></td>
+          <td><a href="/versions/ansiwave/0.7.0-windows.html">0.7.0-windows</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/0.7.0-windows" aria-label="Release notes for 0.7.0-windows">↗</a><time datetime="2021-09-25">2021-09-25</time></td>
           <td>2021-09-25</td>
           <td>28</td>
           <td>1.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/0.7.0-linux">0.7.0-linux</a><time datetime="2021-09-25">2021-09-25</time></td>
+          <td><a href="/versions/ansiwave/0.7.0-linux.html">0.7.0-linux</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/0.7.0-linux" aria-label="Release notes for 0.7.0-linux">↗</a><time datetime="2021-09-25">2021-09-25</time></td>
           <td>2021-09-25</td>
           <td>15</td>
           <td>0.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/0.7.0-macos">0.7.0-macos</a><time datetime="2021-09-25">2021-09-25</time></td>
+          <td><a href="/versions/ansiwave/0.7.0-macos.html">0.7.0-macos</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/0.7.0-macos" aria-label="Release notes for 0.7.0-macos">↗</a><time datetime="2021-09-25">2021-09-25</time></td>
           <td>2021-09-25</td>
           <td>18</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/0.4.0">0.4.0</a><time datetime="2021-05-01">2021-05-01</time></td>
+          <td><a href="/versions/ansiwave/0.4.0.html">0.4.0</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/0.4.0" aria-label="Release notes for 0.4.0">↗</a><time datetime="2021-05-01">2021-05-01</time></td>
           <td>2021-05-01</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/0.4.0-macos">0.4.0-macos</a><time datetime="2021-05-01">2021-05-01</time></td>
+          <td><a href="/versions/ansiwave/0.4.0-macos.html">0.4.0-macos</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/0.4.0-macos" aria-label="Release notes for 0.4.0-macos">↗</a><time datetime="2021-05-01">2021-05-01</time></td>
           <td>2021-05-01</td>
           <td>30</td>
           <td>1.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/0.4.0-linux">0.4.0-linux</a><time datetime="2021-05-01">2021-05-01</time></td>
+          <td><a href="/versions/ansiwave/0.4.0-linux.html">0.4.0-linux</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/0.4.0-linux" aria-label="Release notes for 0.4.0-linux">↗</a><time datetime="2021-05-01">2021-05-01</time></td>
           <td>2021-05-01</td>
           <td>40</td>
           <td>1.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/0.4.0-windows">0.4.0-windows</a><time datetime="2021-05-01">2021-05-01</time></td>
+          <td><a href="/versions/ansiwave/0.4.0-windows.html">0.4.0-windows</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/0.4.0-windows" aria-label="Release notes for 0.4.0-windows">↗</a><time datetime="2021-05-01">2021-05-01</time></td>
           <td>2021-05-01</td>
           <td>42</td>
           <td>1.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/0.3.0">0.3.0</a><time datetime="2021-04-28">2021-04-28</time></td>
+          <td><a href="/versions/ansiwave/0.3.0.html">0.3.0</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/0.3.0" aria-label="Release notes for 0.3.0">↗</a><time datetime="2021-04-28">2021-04-28</time></td>
           <td>2021-04-28</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/0.3.0-macos">0.3.0-macos</a><time datetime="2021-04-28">2021-04-28</time></td>
+          <td><a href="/versions/ansiwave/0.3.0-macos.html">0.3.0-macos</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/0.3.0-macos" aria-label="Release notes for 0.3.0-macos">↗</a><time datetime="2021-04-28">2021-04-28</time></td>
           <td>2021-04-28</td>
           <td>17</td>
           <td>0.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/0.3.0-linux">0.3.0-linux</a><time datetime="2021-04-28">2021-04-28</time></td>
+          <td><a href="/versions/ansiwave/0.3.0-linux.html">0.3.0-linux</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/0.3.0-linux" aria-label="Release notes for 0.3.0-linux">↗</a><time datetime="2021-04-28">2021-04-28</time></td>
           <td>2021-04-28</td>
           <td>56</td>
           <td>2.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/0.3.0-windows">0.3.0-windows</a><time datetime="2021-04-28">2021-04-28</time></td>
+          <td><a href="/versions/ansiwave/0.3.0-windows.html">0.3.0-windows</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/0.3.0-windows" aria-label="Release notes for 0.3.0-windows">↗</a><time datetime="2021-04-28">2021-04-28</time></td>
           <td>2021-04-28</td>
           <td>22</td>
           <td>0.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/0.2.0">0.2.0</a><time datetime="2021-04-23">2021-04-23</time></td>
+          <td><a href="/versions/ansiwave/0.2.0.html">0.2.0</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/0.2.0" aria-label="Release notes for 0.2.0">↗</a><time datetime="2021-04-23">2021-04-23</time></td>
           <td>2021-04-23</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/0.2.0-macos">0.2.0-macos</a><time datetime="2021-04-23">2021-04-23</time></td>
+          <td><a href="/versions/ansiwave/0.2.0-macos.html">0.2.0-macos</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/0.2.0-macos" aria-label="Release notes for 0.2.0-macos">↗</a><time datetime="2021-04-23">2021-04-23</time></td>
           <td>2021-04-23</td>
           <td>32</td>
           <td>1.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/0.2.0-linux">0.2.0-linux</a><time datetime="2021-04-23">2021-04-23</time></td>
+          <td><a href="/versions/ansiwave/0.2.0-linux.html">0.2.0-linux</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/0.2.0-linux" aria-label="Release notes for 0.2.0-linux">↗</a><time datetime="2021-04-23">2021-04-23</time></td>
           <td>2021-04-23</td>
           <td>52</td>
           <td>2.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/0.2.0-windows">0.2.0-windows</a><time datetime="2021-04-23">2021-04-23</time></td>
+          <td><a href="/versions/ansiwave/0.2.0-windows.html">0.2.0-windows</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/0.2.0-windows" aria-label="Release notes for 0.2.0-windows">↗</a><time datetime="2021-04-23">2021-04-23</time></td>
           <td>2021-04-23</td>
           <td>38</td>
           <td>1.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/0.1.0">0.1.0</a><time datetime="2021-04-17">2021-04-17</time></td>
+          <td><a href="/versions/ansiwave/0.1.0.html">0.1.0</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/0.1.0" aria-label="Release notes for 0.1.0">↗</a><time datetime="2021-04-17">2021-04-17</time></td>
           <td>2021-04-17</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/0.1.0-macos">0.1.0-macos</a><time datetime="2021-04-17">2021-04-17</time></td>
+          <td><a href="/versions/ansiwave/0.1.0-macos.html">0.1.0-macos</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/0.1.0-macos" aria-label="Release notes for 0.1.0-macos">↗</a><time datetime="2021-04-17">2021-04-17</time></td>
           <td>2021-04-17</td>
           <td>39</td>
           <td>1.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/0.1.0-linux">0.1.0-linux</a><time datetime="2021-04-17">2021-04-17</time></td>
+          <td><a href="/versions/ansiwave/0.1.0-linux.html">0.1.0-linux</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/0.1.0-linux" aria-label="Release notes for 0.1.0-linux">↗</a><time datetime="2021-04-17">2021-04-17</time></td>
           <td>2021-04-17</td>
           <td>35</td>
           <td>1.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/ansiwave/ansiwave/releases/tag/0.1.0-windows">0.1.0-windows</a><time datetime="2021-04-17">2021-04-17</time></td>
+          <td><a href="/versions/ansiwave/0.1.0-windows.html">0.1.0-windows</a> <a href="https://github.com/ansiwave/ansiwave/releases/tag/0.1.0-windows" aria-label="Release notes for 0.1.0-windows">↗</a><time datetime="2021-04-17">2021-04-17</time></td>
           <td>2021-04-17</td>
           <td>57</td>
           <td>2.3%</td>
@@ -584,6 +625,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>9</dd><dt>Transitive dependencies</dt><dd>7</dd><dt>Unique dependencies</dt><dd>16</dd><dt>Maximum depth</dt><dd>3</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=ansiwave#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to ansiwave</h3><ul><li><a href="/pkg/terminal_style.html">terminal_style</a> <small>#ansi</small></li><li><a href="/pkg/ttty.html">ttty</a> <small>#ansi</small></li><li><a href="/pkg/ngum.html">ngum</a> <small>#ansi</small></li></ul><a href="/compare.html?packages=ansiwave,terminal_style,ttty,ngum">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/paramidib.html">paramidib</a> <small>#midi</small></li><li><a href="/pkg/terminal_graph.html">terminal_graph</a> <small>#ansi</small></li><li><a href="/pkg/terminal_table.html">terminal_table</a> <small>#ansi</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/paramidi.html">paramidi</a> <small>#midi</small></li><li><a href="/pkg/nim_midi.html">nim_midi</a> <small>#midi</small></li><li><a href="/pkg/mash.html">mash</a> <small>#midi</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/paramidi.html">paramidi</a></li><li><a href="/pkg/ansiutils.html">ansiutils</a></li><li><a href="/pkg/paravim.html">paravim</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <p>The haters told me BBSes, ANSI art and MIDI music were dead so I combined them together.</p>
@@ -635,7 +681,16 @@ ansiwave .
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

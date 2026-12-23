@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,26 +59,33 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nap"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:nap"
            data-pagefind-sort="catalog:1475" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">nap</h1>
-      <span class="version">6.0.0</span>
+      <h1 itemprop="name">nap</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/Merkoba/NAP">
+      <span class="version">dev 6.0.0</span>
       
       
     </div>
-    <p>Argument parser</p>
+    <p itemprop="description">Argument parser</p>
+    <div class="package-actions">
+      <button type="button" data-follow="nap" hidden>☆ Follow</button>
+      <button type="button" data-compare="nap">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=arguments">arguments</a>
+        <a class="tag" href="/categories/arguments.html">arguments</a>
       
-        <a class="tag" href="/?tag=parser">parser</a>
+        <a class="tag" href="/categories/parser.html">parser</a>
       
-        <a class="tag" href="/?tag=opts">opts</a>
+        <a class="tag" href="/categories/opts.html">opts</a>
       
-        <a class="tag" href="/?tag=library">library</a>
+        <a class="tag" href="/categories/library.html">library</a>
       
     </div>
   </section>
@@ -106,30 +122,35 @@
         
         <span role="status" id="copy-result"></span>
         <div class="project-links">
-          <a href="https://github.com/madprops/nap">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          <a href="https://github.com/Merkoba/NAP">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
           
-          
+          <a href="https://github.com/madprops/nap">Website <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
         </div>
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>madprops</dd>
-          <dt>Owner</dt> <dd>madprops</dd>
+          <dt>Owner</dt> <dd><a href="/author/merkoba.html">Merkoba</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-12-07</dd>
           <dt>Stars</dt> <dd>4</dd>
           
           <dt>Forks</dt> <dd>0</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/Merkoba/NAP/releases/tag/v5.2.0">v5.2.0</a></dd>
-          <dt>Manifest</dt> <dd><a href="https://github.com/madprops/nap/blob/HEAD/nap.nimble">nap.nimble</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.0.0</dd>
+          <dt>Development</dt> <dd>6.0.0</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/Merkoba/NAP/releases/tag/v5.2.0">v5.2.0</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v6.0.0</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/Merkoba/NAP/blob/HEAD/nap.nimble">nap.nimble</a></dd>
           
         </dl>
       </details>
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
             
@@ -142,26 +163,46 @@
           <ul><li><a href="/pkg/lq.html">lq</a></li><li><a href="/pkg/goldie.html">goldie</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/nap.xml">RSS</a> · <a href="/feed/pkg/nap.atom.xml">Atom</a> · <a href="/api/v1/packages/nap.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/nap/version.svg" alt="Nim Directory · v5.2.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/nap/version.svg)](https://nimble.eu.org/pkg/nap.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nap/used.svg" alt="used by · 2">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/nap/used.svg)](https://nimble.eu.org/pkg/nap.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nap/nim.svg" alt="Nim · &gt;= 2.0.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/nap/nim.svg)](https://nimble.eu.org/pkg/nap.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nap/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/nap/docs.svg)](https://nimble.eu.org/pkg/nap.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nap/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/nap/coverage.svg)](https://nimble.eu.org/pkg/nap.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nap/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/nap/dependencies.svg)](https://nimble.eu.org/pkg/nap.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nap/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/nap/builds.svg)](https://nimble.eu.org/pkg/nap.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=nap">Examples <span>2</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>32</span></a>
         
-        <a href="https://github.com/madprops/nap/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+        <a href="https://github.com/Merkoba/NAP/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
       </nav>
       <section id="activity" class="repo-panel" aria-label="Repository activity">
   <dl class="repo-metrics">
-    <div><dt>Stars</dt><dd><a href="https://github.com/madprops/nap/stargazers">4</a></dd></div>
-    <div><dt>Forks</dt><dd><a href="https://github.com/madprops/nap/forks">0</a></dd></div>
-    <div><dt>Open issues</dt><dd><a href="https://github.com/madprops/nap/issues">0</a></dd></div>
-    <div><dt>Open PRs</dt><dd><a href="https://github.com/madprops/nap/pulls">0</a></dd></div>
+    <div><dt>Stars</dt><dd><a href="https://github.com/Merkoba/NAP/stargazers">4</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/Merkoba/NAP/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/Merkoba/NAP/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/Merkoba/NAP/pulls">0</a></dd></div>
   </dl>
   <p>Repository created 2019-11-15. <a href="/about.html#statistics">How stats are collected</a></p>
   
   
+  <div class="ix"><p>Registered in Nimble on 2019-11-15.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>957</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>2</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>2</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>2</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   <p>No historical observations available yet.</p>
 </section>
 
@@ -174,224 +215,224 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v5.2.0">v5.2.0</a><time datetime="2024-05-10">2024-05-10</time></td>
+          <td><a href="/versions/nap/v5.2.0.html">v5.2.0</a> <a href="https://github.com/Merkoba/NAP/releases/tag/v5.2.0" aria-label="Release notes for v5.2.0">↗</a><time datetime="2024-05-10">2024-05-10</time></td>
           <td>2024-05-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v5.1.0">v5.1.0</a><time datetime="2024-05-10">2024-05-10</time></td>
+          <td><a href="/versions/nap/v5.1.0.html">v5.1.0</a> <a href="https://github.com/Merkoba/NAP/releases/tag/v5.1.0" aria-label="Release notes for v5.1.0">↗</a><time datetime="2024-05-10">2024-05-10</time></td>
           <td>2024-05-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v5.0.0">v5.0.0</a><time datetime="2024-05-07">2024-05-07</time></td>
+          <td><a href="/versions/nap/v5.0.0.html">v5.0.0</a> <a href="https://github.com/Merkoba/NAP/releases/tag/v5.0.0" aria-label="Release notes for v5.0.0">↗</a><time datetime="2024-05-07">2024-05-07</time></td>
           <td>2024-05-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v4.9.0">v4.9.0</a><time datetime="2024-05-07">2024-05-07</time></td>
+          <td><a href="/versions/nap/v4.9.0.html">v4.9.0</a> <a href="https://github.com/Merkoba/NAP/releases/tag/v4.9.0" aria-label="Release notes for v4.9.0">↗</a><time datetime="2024-05-07">2024-05-07</time></td>
           <td>2024-05-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v4.8.0">v4.8.0</a><time datetime="2024-05-06">2024-05-06</time></td>
+          <td><a href="/versions/nap/v4.8.0.html">v4.8.0</a> <a href="https://github.com/Merkoba/NAP/releases/tag/v4.8.0" aria-label="Release notes for v4.8.0">↗</a><time datetime="2024-05-06">2024-05-06</time></td>
           <td>2024-05-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v4.7.0">v4.7.0</a><time datetime="2024-05-06">2024-05-06</time></td>
+          <td><a href="/versions/nap/v4.7.0.html">v4.7.0</a> <a href="https://github.com/Merkoba/NAP/releases/tag/v4.7.0" aria-label="Release notes for v4.7.0">↗</a><time datetime="2024-05-06">2024-05-06</time></td>
           <td>2024-05-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v4.6.0">v4.6.0</a><time datetime="2024-05-06">2024-05-06</time></td>
+          <td><a href="/versions/nap/v4.6.0.html">v4.6.0</a> <a href="https://github.com/Merkoba/NAP/releases/tag/v4.6.0" aria-label="Release notes for v4.6.0">↗</a><time datetime="2024-05-06">2024-05-06</time></td>
           <td>2024-05-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v4.4.0">v4.4.0</a><time datetime="2024-05-06">2024-05-06</time></td>
+          <td><a href="/versions/nap/v4.4.0.html">v4.4.0</a> <a href="https://github.com/Merkoba/NAP/releases/tag/v4.4.0" aria-label="Release notes for v4.4.0">↗</a><time datetime="2024-05-06">2024-05-06</time></td>
           <td>2024-05-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v4.2.0">v4.2.0</a><time datetime="2024-05-06">2024-05-06</time></td>
+          <td><a href="/versions/nap/v4.2.0.html">v4.2.0</a> <a href="https://github.com/Merkoba/NAP/releases/tag/v4.2.0" aria-label="Release notes for v4.2.0">↗</a><time datetime="2024-05-06">2024-05-06</time></td>
           <td>2024-05-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v4.0.0">v4.0.0</a><time datetime="2024-05-06">2024-05-06</time></td>
+          <td><a href="/versions/nap/v4.0.0.html">v4.0.0</a> <a href="https://github.com/Merkoba/NAP/releases/tag/v4.0.0" aria-label="Release notes for v4.0.0">↗</a><time datetime="2024-05-06">2024-05-06</time></td>
           <td>2024-05-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v3.0.0">v3.0.0</a><time datetime="2021-08-11">2021-08-11</time></td>
+          <td><a href="/versions/nap/v3.0.0.html">v3.0.0</a> <a href="https://github.com/Merkoba/NAP/releases/tag/v3.0.0" aria-label="Release notes for v3.0.0">↗</a><time datetime="2021-08-11">2021-08-11</time></td>
           <td>2021-08-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v2.0.0">v2.0.0</a><time datetime="2021-08-10">2021-08-10</time></td>
+          <td><a href="/versions/nap/v2.0.0.html">v2.0.0</a> <a href="https://github.com/Merkoba/NAP/releases/tag/v2.0.0" aria-label="Release notes for v2.0.0">↗</a><time datetime="2021-08-10">2021-08-10</time></td>
           <td>2021-08-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.5.1">1.5.1</a><time datetime="2019-12-13">2019-12-13</time></td>
+          <td><a href="/versions/nap/1.5.1.html">1.5.1</a> <a href="https://github.com/Merkoba/NAP/releases/tag/1.5.1" aria-label="Release notes for 1.5.1">↗</a><time datetime="2019-12-13">2019-12-13</time></td>
           <td>2019-12-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.4.2">1.4.2</a><time datetime="2019-12-03">2019-12-03</time></td>
+          <td><a href="/versions/nap/1.4.2.html">1.4.2</a> <a href="https://github.com/Merkoba/NAP/releases/tag/1.4.2" aria-label="Release notes for 1.4.2">↗</a><time datetime="2019-12-03">2019-12-03</time></td>
           <td>2019-12-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.4.1">1.4.1</a><time datetime="2019-12-03">2019-12-03</time></td>
+          <td><a href="/versions/nap/1.4.1.html">1.4.1</a> <a href="https://github.com/Merkoba/NAP/releases/tag/1.4.1" aria-label="Release notes for 1.4.1">↗</a><time datetime="2019-12-03">2019-12-03</time></td>
           <td>2019-12-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.4.0">1.4.0</a><time datetime="2019-12-03">2019-12-03</time></td>
+          <td><a href="/versions/nap/1.4.0.html">1.4.0</a> <a href="https://github.com/Merkoba/NAP/releases/tag/1.4.0" aria-label="Release notes for 1.4.0">↗</a><time datetime="2019-12-03">2019-12-03</time></td>
           <td>2019-12-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.3.1">1.3.1</a><time datetime="2019-11-30">2019-11-30</time></td>
+          <td><a href="/versions/nap/1.3.1.html">1.3.1</a> <a href="https://github.com/Merkoba/NAP/releases/tag/1.3.1" aria-label="Release notes for 1.3.1">↗</a><time datetime="2019-11-30">2019-11-30</time></td>
           <td>2019-11-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.3.0">1.3.0</a><time datetime="2019-11-29">2019-11-29</time></td>
+          <td><a href="/versions/nap/1.3.0.html">1.3.0</a> <a href="https://github.com/Merkoba/NAP/releases/tag/1.3.0" aria-label="Release notes for 1.3.0">↗</a><time datetime="2019-11-29">2019-11-29</time></td>
           <td>2019-11-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.2.3">1.2.3</a><time datetime="2019-11-27">2019-11-27</time></td>
+          <td><a href="/versions/nap/1.2.3.html">1.2.3</a> <a href="https://github.com/Merkoba/NAP/releases/tag/1.2.3" aria-label="Release notes for 1.2.3">↗</a><time datetime="2019-11-27">2019-11-27</time></td>
           <td>2019-11-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.2.2">1.2.2</a><time datetime="2019-11-27">2019-11-27</time></td>
+          <td><a href="/versions/nap/1.2.2.html">1.2.2</a> <a href="https://github.com/Merkoba/NAP/releases/tag/1.2.2" aria-label="Release notes for 1.2.2">↗</a><time datetime="2019-11-27">2019-11-27</time></td>
           <td>2019-11-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/v1.2.1">v1.2.1</a><time datetime="2019-11-27">2019-11-27</time></td>
+          <td><a href="/versions/nap/v1.2.1.html">v1.2.1</a> <a href="https://github.com/Merkoba/NAP/releases/tag/v1.2.1" aria-label="Release notes for v1.2.1">↗</a><time datetime="2019-11-27">2019-11-27</time></td>
           <td>2019-11-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.2.0">1.2.0</a><time datetime="2019-11-27">2019-11-27</time></td>
+          <td><a href="/versions/nap/1.2.0.html">1.2.0</a> <a href="https://github.com/Merkoba/NAP/releases/tag/1.2.0" aria-label="Release notes for 1.2.0">↗</a><time datetime="2019-11-27">2019-11-27</time></td>
           <td>2019-11-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.1.0">1.1.0</a><time datetime="2019-11-26">2019-11-26</time></td>
+          <td><a href="/versions/nap/1.1.0.html">1.1.0</a> <a href="https://github.com/Merkoba/NAP/releases/tag/1.1.0" aria-label="Release notes for 1.1.0">↗</a><time datetime="2019-11-26">2019-11-26</time></td>
           <td>2019-11-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.0.1">1.0.1</a><time datetime="2019-11-22">2019-11-22</time></td>
+          <td><a href="/versions/nap/1.0.1.html">1.0.1</a> <a href="https://github.com/Merkoba/NAP/releases/tag/1.0.1" aria-label="Release notes for 1.0.1">↗</a><time datetime="2019-11-22">2019-11-22</time></td>
           <td>2019-11-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/1.0.0">1.0.0</a><time datetime="2019-11-22">2019-11-22</time></td>
+          <td><a href="/versions/nap/1.0.0.html">1.0.0</a> <a href="https://github.com/Merkoba/NAP/releases/tag/1.0.0" aria-label="Release notes for 1.0.0">↗</a><time datetime="2019-11-22">2019-11-22</time></td>
           <td>2019-11-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/0.9.1">0.9.1</a><time datetime="2019-11-21">2019-11-21</time></td>
+          <td><a href="/versions/nap/0.9.1.html">0.9.1</a> <a href="https://github.com/Merkoba/NAP/releases/tag/0.9.1" aria-label="Release notes for 0.9.1">↗</a><time datetime="2019-11-21">2019-11-21</time></td>
           <td>2019-11-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/0.9.0">0.9.0</a><time datetime="2019-11-21">2019-11-21</time></td>
+          <td><a href="/versions/nap/0.9.0.html">0.9.0</a> <a href="https://github.com/Merkoba/NAP/releases/tag/0.9.0" aria-label="Release notes for 0.9.0">↗</a><time datetime="2019-11-21">2019-11-21</time></td>
           <td>2019-11-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/0.8.0">0.8.0</a><time datetime="2019-11-21">2019-11-21</time></td>
+          <td><a href="/versions/nap/0.8.0.html">0.8.0</a> <a href="https://github.com/Merkoba/NAP/releases/tag/0.8.0" aria-label="Release notes for 0.8.0">↗</a><time datetime="2019-11-21">2019-11-21</time></td>
           <td>2019-11-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/0.7.1">0.7.1</a><time datetime="2019-11-16">2019-11-16</time></td>
+          <td><a href="/versions/nap/0.7.1.html">0.7.1</a> <a href="https://github.com/Merkoba/NAP/releases/tag/0.7.1" aria-label="Release notes for 0.7.1">↗</a><time datetime="2019-11-16">2019-11-16</time></td>
           <td>2019-11-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/0.7.0">0.7.0</a><time datetime="2019-11-16">2019-11-16</time></td>
+          <td><a href="/versions/nap/0.7.0.html">0.7.0</a> <a href="https://github.com/Merkoba/NAP/releases/tag/0.7.0" aria-label="Release notes for 0.7.0">↗</a><time datetime="2019-11-16">2019-11-16</time></td>
           <td>2019-11-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/0.6.0">0.6.0</a><time datetime="2019-11-15">2019-11-15</time></td>
+          <td><a href="/versions/nap/0.6.0.html">0.6.0</a> <a href="https://github.com/Merkoba/NAP/releases/tag/0.6.0" aria-label="Release notes for 0.6.0">↗</a><time datetime="2019-11-15">2019-11-15</time></td>
           <td>2019-11-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Merkoba/NAP/releases/tag/0.5.1">0.5.1</a><time datetime="2019-11-15">2019-11-15</time></td>
+          <td><a href="/versions/nap/0.5.1.html">0.5.1</a> <a href="https://github.com/Merkoba/NAP/releases/tag/0.5.1" aria-label="Release notes for 0.5.1">↗</a><time datetime="2019-11-15">2019-11-15</time></td>
           <td>2019-11-15</td>
           <td>—</td>
           
@@ -399,10 +440,15 @@
       
       </tbody>
     </table>
-    <p>— No asset count available. <a href="https://github.com/madprops/nap/releases">All releases on GitHub ↗</a></p>
+    <p>— No asset count available. <a href="https://github.com/Merkoba/NAP/releases">All releases on GitHub ↗</a></p>
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>2</dd></dl>
+    
+    
+    <a href="/compare.html?packages=nap#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to nap</h3><ul><li><a href="/pkg/cligen.html">cligen</a> <small>#arguments</small></li><li><a href="/pkg/easyargs.html">easyargs</a> <small>#arguments</small></li><li><a href="/pkg/argumint.html">argumint</a> <small>#arguments</small></li></ul><a href="/compare.html?packages=nap,cligen,easyargs,argumint">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/docopt.html">docopt</a> <small>#arguments</small></li><li><a href="/pkg/clapfn.html">clapfn</a> <small>#parser</small></li><li><a href="/pkg/blarg.html">blarg</a> <small>#arguments</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/cozycliparser.html">cozycliparser</a> <small>#parser</small></li><li><a href="/pkg/nclap.html">nclap</a> <small>#parser</small></li><li><a href="/pkg/sweetsyntax.html">sweetsyntax</a> <small>#parser</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/lq.html">lq</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-nap">nap</h1>
@@ -662,7 +708,7 @@ C library) is gone, so nap now uses only the standard library.</li>
 <pre><code>nimble <span class="hljs-built_in">test</span>          <span class="hljs-comment"># unit + end-to-end tests</span>
 ./test.sh <span class="hljs-attr">--help</span>     <span class="hljs-comment"># run the integration demo program</span></code></pre>
 <h2 id="readme-license">License</h2>
-<p>MIT, see <a href="https://github.com/madprops/nap/blob/HEAD/LICENSE">LICENSE</a>.</p>
+<p>MIT, see <a href="https://github.com/Merkoba/NAP/blob/HEAD/LICENSE">LICENSE</a>.</p>
 
         
       </article>
@@ -672,7 +718,16 @@ C library) is gone, so nap now uses only the standard library.</li>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

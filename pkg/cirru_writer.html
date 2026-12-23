@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,20 +59,27 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:cirru_writer"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:cirru_writer"
            data-pagefind-sort="catalog:387" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">cirru_writer</h1>
-      <span class="version">0.1.4</span>
+      <h1 itemprop="name">cirru_writer</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/Cirru/writer.nim">
+      <span class="version">dev 0.1.4</span>
       
       
     </div>
-    <p>Code writer for Cirru syntax</p>
+    <p itemprop="description">Code writer for Cirru syntax</p>
+    <div class="package-actions">
+      <button type="button" data-follow="cirru_writer" hidden>☆ Follow</button>
+      <button type="button" data-compare="cirru_writer">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=cirru">cirru</a>
+        <a class="tag" href="/categories/cirru.html">cirru</a>
       
     </div>
   </section>
@@ -107,15 +123,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>jiyinyiyong</dd>
-          <dt>Owner</dt> <dd>Cirru</dd>
+          <dt>Owner</dt> <dd><a href="/author/cirru.html">Cirru</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2021-03-14</dd>
           <dt>Stars</dt> <dd>2</dd>
           
           <dt>Forks</dt> <dd>1</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/Cirru/writer.nim/releases/tag/v0.1.4">v0.1.4</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.2.6</dd>
+          <dt>Development</dt> <dd>0.1.4</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/Cirru/writer.nim/releases/tag/v0.1.4">v0.1.4</a></dd>
+          <dt>Pre-release</dt> <dd><a href="https://github.com/Cirru/writer.nim/releases/tag/v0.1.0">v0.1.0</a></dd>
+          <dt>Latest Git tag</dt> <dd>v0.1.4</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/Cirru/writer.nim/blob/HEAD/cirru_writer.nimble">cirru_writer.nimble</a></dd>
           
         </dl>
@@ -123,7 +144,7 @@
       
         <details class="related">
           <summary>Requirements (2)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.2.6</a></li>
             
@@ -138,12 +159,31 @@
           <ul><li><a href="/pkg/cirru_edn.html">cirru_edn</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/cirru_writer.xml">RSS</a> · <a href="/feed/pkg/cirru_writer.atom.xml">Atom</a> · <a href="/api/v1/packages/cirru_writer.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/cirru_writer/version.svg" alt="Nim Directory · v0.1.4">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/cirru_writer/version.svg)](https://nimble.eu.org/pkg/cirru_writer.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/cirru_writer/used.svg" alt="used by · 1">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/cirru_writer/used.svg)](https://nimble.eu.org/pkg/cirru_writer.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/cirru_writer/nim.svg" alt="Nim · &gt;= 1.2.6">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/cirru_writer/nim.svg)](https://nimble.eu.org/pkg/cirru_writer.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/cirru_writer/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/cirru_writer/docs.svg)](https://nimble.eu.org/pkg/cirru_writer.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/cirru_writer/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/cirru_writer/coverage.svg)](https://nimble.eu.org/pkg/cirru_writer.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/cirru_writer/dependencies.svg" alt="dependencies · 1">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/cirru_writer/dependencies.svg)](https://nimble.eu.org/pkg/cirru_writer.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/cirru_writer/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/cirru_writer/builds.svg)](https://nimble.eu.org/pkg/cirru_writer.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=cirru_writer">Examples <span>2</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>5</span></a>
         
         <a href="https://github.com/Cirru/writer.nim/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -173,6 +213,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2021-02-22.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>2,111</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>1</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>2</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -185,35 +226,35 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/Cirru/writer.nim/releases/tag/v0.1.4">v0.1.4</a><time datetime="2021-03-13">2021-03-13</time></td>
+          <td><a href="/versions/cirru_writer/v0.1.4.html">v0.1.4</a> <a href="https://github.com/Cirru/writer.nim/releases/tag/v0.1.4" aria-label="Release notes for v0.1.4">↗</a><time datetime="2021-03-13">2021-03-13</time></td>
           <td>2021-03-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Cirru/writer.nim/releases/tag/v0.1.3">v0.1.3</a><time datetime="2021-02-22">2021-02-22</time></td>
+          <td><a href="/versions/cirru_writer/v0.1.3.html">v0.1.3</a> <a href="https://github.com/Cirru/writer.nim/releases/tag/v0.1.3" aria-label="Release notes for v0.1.3">↗</a><time datetime="2021-02-22">2021-02-22</time></td>
           <td>2021-02-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Cirru/writer.nim/releases/tag/v0.1.2">v0.1.2</a><time datetime="2021-02-18">2021-02-18</time></td>
+          <td><a href="/versions/cirru_writer/v0.1.2.html">v0.1.2</a> <a href="https://github.com/Cirru/writer.nim/releases/tag/v0.1.2" aria-label="Release notes for v0.1.2">↗</a><time datetime="2021-02-18">2021-02-18</time></td>
           <td>2021-02-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Cirru/writer.nim/releases/tag/v0.1.1">v0.1.1</a><time datetime="2020-12-29">2020-12-29</time></td>
+          <td><a href="/versions/cirru_writer/v0.1.1.html">v0.1.1</a> <a href="https://github.com/Cirru/writer.nim/releases/tag/v0.1.1" aria-label="Release notes for v0.1.1">↗</a><time datetime="2020-12-29">2020-12-29</time></td>
           <td>2020-12-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/Cirru/writer.nim/releases/tag/v0.1.0">v0.1.0</a> <small>Pre-release</small><time datetime="2020-12-08">2020-12-08</time></td>
+          <td><a href="/versions/cirru_writer/v0.1.0.html">v0.1.0</a> <a href="https://github.com/Cirru/writer.nim/releases/tag/v0.1.0" aria-label="Release notes for v0.1.0">↗</a> <small>Pre-release</small><time datetime="2020-12-08">2020-12-08</time></td>
           <td>2020-12-08</td>
           <td>—</td>
           
@@ -225,6 +266,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>1</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>1</dd><dt>Maximum depth</dt><dd>1</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>1</dd></dl>
+    
+    
+    <a href="/compare.html?packages=cirru_writer#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to cirru_writer</h3><ul><li><a href="/pkg/cirru_parser.html">cirru_parser</a> <small>#cirru</small></li><li><a href="/pkg/nimony~nim-nation~tome.html">tome</a> <small>nim-nation · Nimony</small> <small>writer</small></li><li><a href="/pkg/nimony~nim-nation~yurt.html">yurt</a> <small>nim-nation · Nimony</small> <small>writer</small></li></ul><a href="/compare.html?packages=cirru_writer,cirru_parser,nimony~nim-nation~tome,nimony~nim-nation~yurt">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/cirru_parser.html">cirru_parser</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/serialization.html">serialization</a> <small>writer</small></li><li><a href="/pkg/gltf.html">gltf</a> <small>writer</small></li><li><a href="/pkg/memkit.html">memkit</a> <small>writer</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/cirru_edn.html">cirru_edn</a> <small>#cirru</small></li><li><a href="/pkg/stint.html">stint</a> <small>syntax</small></li><li><a href="/pkg/glm.html">glm</a> <small>syntax</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/cirru_edn.html">cirru_edn</a></li><li><a href="/pkg/cirru_parser.html">cirru_parser</a></li><li><a href="/pkg/ternary_tree.html">ternary_tree</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h2 id="readme-cirru-writer-in-nim">Cirru Writer in Nim</h2>
@@ -254,7 +300,16 @@ writeCirruCode(xs, (useInline: <span class="hljs-literal">true</span>)) <span cl
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

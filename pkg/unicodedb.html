@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,24 +59,31 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:unicodedb"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:unicodedb"
            data-pagefind-sort="catalog:2821" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">unicodedb</h1>
-      <span class="version">0.14.1</span>
+      <h1 itemprop="name">unicodedb</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/nitely/nim-unicodedb">
+      <span class="version">dev 0.14.1</span>
       
       
     </div>
-    <p>Unicode Character Database (UCD) access for Nim</p>
+    <p itemprop="description">Unicode Character Database (UCD) access for Nim</p>
+    <div class="package-actions">
+      <button type="button" data-follow="unicodedb" hidden>☆ Follow</button>
+      <button type="button" data-compare="unicodedb">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=unicode">unicode</a>
+        <a class="tag" href="/categories/unicode.html">unicode</a>
       
-        <a class="tag" href="/?tag=UCD">UCD</a>
+        <a class="tag" href="/categories/ucd.html">ucd</a>
       
-        <a class="tag" href="/?tag=unicodedata">unicodedata</a>
+        <a class="tag" href="/categories/unicodedata.html">unicodedata</a>
       
     </div>
   </section>
@@ -111,15 +127,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Esteban Castro Borsani (@nitely)</dd>
-          <dt>Owner</dt> <dd>nitely</dd>
+          <dt>Owner</dt> <dd><a href="/author/nitely.html">nitely</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-12-07</dd>
           <dt>Stars</dt> <dd>37</dd>
           
           <dt>Forks</dt> <dd>7</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.14.1">v0.14.1</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.6.20</dd>
+          <dt>Development</dt> <dd>0.14.1</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.14.1">v0.14.1</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v0.14.1</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/nitely/nim-unicodedb/blob/HEAD/unicodedb.nimble">unicodedb.nimble</a></dd>
           
         </dl>
@@ -127,7 +148,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.6.20</a></li>
             
@@ -136,16 +157,35 @@
       
       
         <details class="related" id="used-by">
-          <summary>Used by (17)</summary>
-          <ul><li><a href="/pkg/ngum.html">ngum</a></li><li><a href="/pkg/normalize.html">normalize</a></li><li><a href="/pkg/unicodeplus.html">unicodeplus</a></li><li><a href="/pkg/regex.html">regex</a></li><li><a href="/pkg/finalseg.html">finalseg</a></li><li><a href="/pkg/nregex.html">nregex</a></li><li><a href="/pkg/segmentation.html">segmentation</a></li><li><a href="/pkg/hmisc.html">hmisc</a></li><li><a href="/pkg/valido.html">valido</a></li><li><a href="/pkg/chalk.html">chalk</a></li><li><a href="/pkg/celina.html">celina</a></li><li><a href="/pkg/nimkdl.html">nimkdl</a></li><li><a href="/pkg/async_postgres.html">async_postgres</a></li><li><a href="/pkg/reni.html">reni</a></li><li><a href="/pkg/merenda.html">merenda</a></li><li><a href="/pkg/threecode.html">threecode</a></li><li><a href="/pkg/nimaki.html">nimaki</a></li></ul>
+          <summary>Used by (21)</summary>
+          <ul><li><a href="/pkg/ngum.html">ngum</a></li><li><a href="/pkg/waku.html">waku</a></li><li><a href="/pkg/beacon_chain.html">beacon_chain</a></li><li><a href="/pkg/normalize.html">normalize</a></li><li><a href="/pkg/unicodeplus.html">unicodeplus</a></li><li><a href="/pkg/regex.html">regex</a></li><li><a href="/pkg/finalseg.html">finalseg</a></li><li><a href="/pkg/prompt.html">prompt</a></li><li><a href="/pkg/nregex.html">nregex</a></li><li><a href="/pkg/segmentation.html">segmentation</a></li><li><a href="/pkg/fision.html">fision</a></li><li><a href="/pkg/hmisc.html">hmisc</a></li><li><a href="/pkg/valido.html">valido</a></li><li><a href="/pkg/chalk.html">chalk</a></li><li><a href="/pkg/celina.html">celina</a></li><li><a href="/pkg/nimkdl.html">nimkdl</a></li><li><a href="/pkg/async_postgres.html">async_postgres</a></li><li><a href="/pkg/reni.html">reni</a></li><li><a href="/pkg/merenda.html">merenda</a></li><li><a href="/pkg/threecode.html">threecode</a></li><li><a href="/pkg/nimaki.html">nimaki</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/unicodedb.xml">RSS</a> · <a href="/feed/pkg/unicodedb.atom.xml">Atom</a> · <a href="/api/v1/packages/unicodedb.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/unicodedb/version.svg" alt="Nim Directory · v0.14.1">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/unicodedb/version.svg)](https://nimble.eu.org/pkg/unicodedb.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/unicodedb/used.svg" alt="used by · 21">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/unicodedb/used.svg)](https://nimble.eu.org/pkg/unicodedb.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/unicodedb/nim.svg" alt="Nim · &gt;= 1.6.20">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/unicodedb/nim.svg)](https://nimble.eu.org/pkg/unicodedb.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/unicodedb/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/unicodedb/docs.svg)](https://nimble.eu.org/pkg/unicodedb.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/unicodedb/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/unicodedb/coverage.svg)](https://nimble.eu.org/pkg/unicodedb.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/unicodedb/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/unicodedb/dependencies.svg)](https://nimble.eu.org/pkg/unicodedb.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/unicodedb/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/unicodedb/builds.svg)](https://nimble.eu.org/pkg/unicodedb.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=unicodedb">Examples <span>9</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>28</span></a>
         
         <a href="https://github.com/nitely/nim-unicodedb/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -191,6 +231,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2017-11-23.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>2</dd></div><div><dt>Median days apart</dt><dd>0</dd></div><div><dt>Days since last</dt><dd>121</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>17</dd></div><div><dt>Other owners</dt><dd>11</dd></div><div><dt>All levels · packages</dt><dd>201</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>9</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -203,196 +244,196 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.14.1">v0.14.1</a><time datetime="2026-08-24">2026-08-24</time></td>
+          <td><a href="/versions/unicodedb/v0.14.1.html">v0.14.1</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.14.1" aria-label="Release notes for v0.14.1">↗</a><time datetime="2026-08-24">2026-08-24</time></td>
           <td>2026-08-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.14.0">v0.14.0</a><time datetime="2026-08-24">2026-08-24</time></td>
+          <td><a href="/versions/unicodedb/v0.14.0.html">v0.14.0</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.14.0" aria-label="Release notes for v0.14.0">↗</a><time datetime="2026-08-24">2026-08-24</time></td>
           <td>2026-08-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.13.2">v0.13.2</a><time datetime="2024-12-31">2024-12-31</time></td>
+          <td><a href="/versions/unicodedb/v0.13.2.html">v0.13.2</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.13.2" aria-label="Release notes for v0.13.2">↗</a><time datetime="2024-12-31">2024-12-31</time></td>
           <td>2024-12-31</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.13.1">v0.13.1</a><time datetime="2024-12-30">2024-12-30</time></td>
+          <td><a href="/versions/unicodedb/v0.13.1.html">v0.13.1</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.13.1" aria-label="Release notes for v0.13.1">↗</a><time datetime="2024-12-30">2024-12-30</time></td>
           <td>2024-12-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.13.0">v0.13.0</a><time datetime="2024-09-18">2024-09-18</time></td>
+          <td><a href="/versions/unicodedb/v0.13.0.html">v0.13.0</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.13.0" aria-label="Release notes for v0.13.0">↗</a><time datetime="2024-09-18">2024-09-18</time></td>
           <td>2024-09-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/0.12.0">0.12.0</a><time datetime="2023-04-06">2023-04-06</time></td>
+          <td><a href="/versions/unicodedb/0.12.0.html">0.12.0</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/0.12.0" aria-label="Release notes for 0.12.0">↗</a><time datetime="2023-04-06">2023-04-06</time></td>
           <td>2023-04-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/0.11.2">0.11.2</a><time datetime="2022-12-18">2022-12-18</time></td>
+          <td><a href="/versions/unicodedb/0.11.2.html">0.11.2</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/0.11.2" aria-label="Release notes for 0.11.2">↗</a><time datetime="2022-12-18">2022-12-18</time></td>
           <td>2022-12-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/0.11.1">0.11.1</a><time datetime="2022-11-06">2022-11-06</time></td>
+          <td><a href="/versions/unicodedb/0.11.1.html">0.11.1</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/0.11.1" aria-label="Release notes for 0.11.1">↗</a><time datetime="2022-11-06">2022-11-06</time></td>
           <td>2022-11-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.10.0">v0.10.0</a><time datetime="2021-10-24">2021-10-24</time></td>
+          <td><a href="/versions/unicodedb/v0.10.0.html">v0.10.0</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.10.0" aria-label="Release notes for v0.10.0">↗</a><time datetime="2021-10-24">2021-10-24</time></td>
           <td>2021-10-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.9.0">v0.9.0</a><time datetime="2020-03-12">2020-03-12</time></td>
+          <td><a href="/versions/unicodedb/v0.9.0.html">v0.9.0</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.9.0" aria-label="Release notes for v0.9.0">↗</a><time datetime="2020-03-12">2020-03-12</time></td>
           <td>2020-03-12</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.8.0">v0.8.0</a><time datetime="2020-02-15">2020-02-15</time></td>
+          <td><a href="/versions/unicodedb/v0.8.0.html">v0.8.0</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.8.0" aria-label="Release notes for v0.8.0">↗</a><time datetime="2020-02-15">2020-02-15</time></td>
           <td>2020-02-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.7.2">v0.7.2</a><time datetime="2019-07-20">2019-07-20</time></td>
+          <td><a href="/versions/unicodedb/v0.7.2.html">v0.7.2</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.7.2" aria-label="Release notes for v0.7.2">↗</a><time datetime="2019-07-20">2019-07-20</time></td>
           <td>2019-07-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.7.1">v0.7.1</a><time datetime="2019-07-03">2019-07-03</time></td>
+          <td><a href="/versions/unicodedb/v0.7.1.html">v0.7.1</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.7.1" aria-label="Release notes for v0.7.1">↗</a><time datetime="2019-07-03">2019-07-03</time></td>
           <td>2019-07-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.7.0">v0.7.0</a><time datetime="2019-05-17">2019-05-17</time></td>
+          <td><a href="/versions/unicodedb/v0.7.0.html">v0.7.0</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.7.0" aria-label="Release notes for v0.7.0">↗</a><time datetime="2019-05-17">2019-05-17</time></td>
           <td>2019-05-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.6.0">v0.6.0</a><time datetime="2018-10-08">2018-10-08</time></td>
+          <td><a href="/versions/unicodedb/v0.6.0.html">v0.6.0</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.6.0" aria-label="Release notes for v0.6.0">↗</a><time datetime="2018-10-08">2018-10-08</time></td>
           <td>2018-10-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.5.2">v0.5.2</a><time datetime="2018-08-24">2018-08-24</time></td>
+          <td><a href="/versions/unicodedb/v0.5.2.html">v0.5.2</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.5.2" aria-label="Release notes for v0.5.2">↗</a><time datetime="2018-08-24">2018-08-24</time></td>
           <td>2018-08-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.5.1">v0.5.1</a><time datetime="2018-06-09">2018-06-09</time></td>
+          <td><a href="/versions/unicodedb/v0.5.1.html">v0.5.1</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.5.1" aria-label="Release notes for v0.5.1">↗</a><time datetime="2018-06-09">2018-06-09</time></td>
           <td>2018-06-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.5.0">v0.5.0</a><time datetime="2018-06-09">2018-06-09</time></td>
+          <td><a href="/versions/unicodedb/v0.5.0.html">v0.5.0</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.5.0" aria-label="Release notes for v0.5.0">↗</a><time datetime="2018-06-09">2018-06-09</time></td>
           <td>2018-06-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.4.0">v0.4.0</a><time datetime="2018-06-06">2018-06-06</time></td>
+          <td><a href="/versions/unicodedb/v0.4.0.html">v0.4.0</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.4.0" aria-label="Release notes for v0.4.0">↗</a><time datetime="2018-06-06">2018-06-06</time></td>
           <td>2018-06-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.3.2">v0.3.2</a><time datetime="2018-05-10">2018-05-10</time></td>
+          <td><a href="/versions/unicodedb/v0.3.2.html">v0.3.2</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.3.2" aria-label="Release notes for v0.3.2">↗</a><time datetime="2018-05-10">2018-05-10</time></td>
           <td>2018-05-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.3.1">v0.3.1</a><time datetime="2018-05-02">2018-05-02</time></td>
+          <td><a href="/versions/unicodedb/v0.3.1.html">v0.3.1</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.3.1" aria-label="Release notes for v0.3.1">↗</a><time datetime="2018-05-02">2018-05-02</time></td>
           <td>2018-05-02</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.2.5">v0.2.5</a><time datetime="2018-04-22">2018-04-22</time></td>
+          <td><a href="/versions/unicodedb/v0.2.5.html">v0.2.5</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.2.5" aria-label="Release notes for v0.2.5">↗</a><time datetime="2018-04-22">2018-04-22</time></td>
           <td>2018-04-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.2.4">v0.2.4</a><time datetime="2018-04-04">2018-04-04</time></td>
+          <td><a href="/versions/unicodedb/v0.2.4.html">v0.2.4</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.2.4" aria-label="Release notes for v0.2.4">↗</a><time datetime="2018-04-04">2018-04-04</time></td>
           <td>2018-04-04</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.2.3">v0.2.3</a><time datetime="2018-02-11">2018-02-11</time></td>
+          <td><a href="/versions/unicodedb/v0.2.3.html">v0.2.3</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.2.3" aria-label="Release notes for v0.2.3">↗</a><time datetime="2018-02-11">2018-02-11</time></td>
           <td>2018-02-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.2.2">v0.2.2</a><time datetime="2018-02-03">2018-02-03</time></td>
+          <td><a href="/versions/unicodedb/v0.2.2.html">v0.2.2</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.2.2" aria-label="Release notes for v0.2.2">↗</a><time datetime="2018-02-03">2018-02-03</time></td>
           <td>2018-02-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.2.1">v0.2.1</a><time datetime="2018-01-27">2018-01-27</time></td>
+          <td><a href="/versions/unicodedb/v0.2.1.html">v0.2.1</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.2.1" aria-label="Release notes for v0.2.1">↗</a><time datetime="2018-01-27">2018-01-27</time></td>
           <td>2018-01-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.2">v0.2</a><time datetime="2018-01-12">2018-01-12</time></td>
+          <td><a href="/versions/unicodedb/v0.2.html">v0.2</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.2" aria-label="Release notes for v0.2">↗</a><time datetime="2018-01-12">2018-01-12</time></td>
           <td>2018-01-12</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.1">v0.1</a><time datetime="2017-11-23">2017-11-23</time></td>
+          <td><a href="/versions/unicodedb/v0.1.html">v0.1</a> <a href="https://github.com/nitely/nim-unicodedb/releases/tag/v0.1" aria-label="Release notes for v0.1">↗</a><time datetime="2017-11-23">2017-11-23</time></td>
           <td>2017-11-23</td>
           <td>—</td>
           
@@ -404,6 +445,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>201</dd></dl>
+    
+    
+    <a href="/compare.html?packages=unicodedb#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to unicodedb</h3><ul><li><a href="/pkg/unislug.html">unislug</a> <small>#unicode</small></li><li><a href="/pkg/chardet.html">chardet</a> <small>#unicode</small></li><li><a href="/pkg/graphemes.html">graphemes</a> <small>#unicode</small></li></ul><a href="/compare.html?packages=unicodedb,unislug,chardet,graphemes">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/chronicles.html">chronicles</a> <small>4 shared consumers</small></li><li><a href="/pkg/nimcrypto.html">nimcrypto</a> <small>4 shared consumers</small></li><li><a href="/pkg/graphemes.html">graphemes</a> <small>3 shared consumers</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/unicody.html">unicody</a> <small>#unicode</small></li><li><a href="/pkg/figures.html">figures</a> <small>#unicode</small></li><li><a href="/pkg/nbaser.html">nbaser</a> <small>#unicode</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/normalize.html">normalize</a> <small>#unicode</small></li><li><a href="/pkg/segmentation.html">segmentation</a> <small>#unicode</small></li><li><a href="/pkg/unicodeplus.html">unicodeplus</a> <small>#unicode</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/normalize.html">normalize</a></li><li><a href="/pkg/segmentation.html">segmentation</a></li><li><a href="/pkg/unicodeplus.html">unicodeplus</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-unicodedb">UnicodeDB</h1>
@@ -588,7 +634,16 @@ issue or a PR.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

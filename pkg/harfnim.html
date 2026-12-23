@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,44 +59,51 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:harfnim"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:harfnim"
            data-pagefind-sort="catalog:937" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">harfnim</h1>
-      <span class="version">0.4.0</span>
+      <h1 itemprop="name">harfnim</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/nimbase/harfnim">
+      <span class="version">dev 0.4.0</span>
       
       
     </div>
-    <p>Pure Nim port of the HarfBuzz text shaping engine</p>
+    <p itemprop="description">Pure Nim port of the HarfBuzz text shaping engine</p>
+    <div class="package-actions">
+      <button type="button" data-follow="harfnim" hidden>☆ Follow</button>
+      <button type="button" data-compare="harfnim">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=typography">typography</a>
+        <a class="tag" href="/categories/typography.html">typography</a>
       
-        <a class="tag" href="/?tag=text">text</a>
+        <a class="tag" href="/categories/text.html">text</a>
       
-        <a class="tag" href="/?tag=shape">shape</a>
+        <a class="tag" href="/categories/shape.html">shape</a>
       
-        <a class="tag" href="/?tag=ttf">ttf</a>
+        <a class="tag" href="/categories/ttf.html">ttf</a>
       
-        <a class="tag" href="/?tag=otf">otf</a>
+        <a class="tag" href="/categories/otf.html">otf</a>
       
-        <a class="tag" href="/?tag=harfbuzz">harfbuzz</a>
+        <a class="tag" href="/categories/harfbuzz.html">harfbuzz</a>
       
-        <a class="tag" href="/?tag=scripts">scripts</a>
+        <a class="tag" href="/categories/scripts.html">scripts</a>
       
-        <a class="tag" href="/?tag=glyf">glyf</a>
+        <a class="tag" href="/categories/glyf.html">glyf</a>
       
-        <a class="tag" href="/?tag=ligature">ligature</a>
+        <a class="tag" href="/categories/ligature.html">ligature</a>
       
-        <a class="tag" href="/?tag=latin">latin</a>
+        <a class="tag" href="/categories/latin.html">latin</a>
       
-        <a class="tag" href="/?tag=arabic">arabic</a>
+        <a class="tag" href="/categories/arabic.html">arabic</a>
       
-        <a class="tag" href="/?tag=hebrew">hebrew</a>
+        <a class="tag" href="/categories/hebrew.html">hebrew</a>
       
-        <a class="tag" href="/?tag=port">port</a>
+        <a class="tag" href="/categories/port.html">port</a>
       
     </div>
   </section>
@@ -131,15 +147,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>George Lemon</dd>
-          <dt>Owner</dt> <dd>nimbase</dd>
+          <dt>Owner</dt> <dd><a href="/author/nimbase.html">nimbase</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-12-18</dd>
           <dt>Stars</dt> <dd>6</dd>
           
           <dt>Forks</dt> <dd>2</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/nimbase/harfnim/releases/tag/v0.4.0">v0.4.0</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.2.12</dd>
+          <dt>Development</dt> <dd>0.4.0</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/nimbase/harfnim/releases/tag/v0.4.0">v0.4.0</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v0.4.0</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/nimbase/harfnim/blob/HEAD/harfnim.nimble">harfnim.nimble</a></dd>
           
         </dl>
@@ -147,7 +168,7 @@
       
         <details class="related">
           <summary>Requirements (2)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.2.12</a></li>
             
@@ -162,12 +183,31 @@
           <ul><li><a href="/pkg/opendocs.html">opendocs</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/harfnim.xml">RSS</a> · <a href="/feed/pkg/harfnim.atom.xml">Atom</a> · <a href="/api/v1/packages/harfnim.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/harfnim/version.svg" alt="Nim Directory · v0.4.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/harfnim/version.svg)](https://nimble.eu.org/pkg/harfnim.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/harfnim/used.svg" alt="used by · 1">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/harfnim/used.svg)](https://nimble.eu.org/pkg/harfnim.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/harfnim/nim.svg" alt="Nim · &gt;= 2.2.12">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/harfnim/nim.svg)](https://nimble.eu.org/pkg/harfnim.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/harfnim/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/harfnim/docs.svg)](https://nimble.eu.org/pkg/harfnim.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/harfnim/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/harfnim/coverage.svg)](https://nimble.eu.org/pkg/harfnim.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/harfnim/dependencies.svg" alt="dependencies · 1">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/harfnim/dependencies.svg)](https://nimble.eu.org/pkg/harfnim.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/harfnim/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/harfnim/builds.svg)](https://nimble.eu.org/pkg/harfnim.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=harfnim">Examples <span>2</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>3</span></a>
         
         <a href="https://github.com/nimbase/harfnim/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -182,6 +222,7 @@
   <p>Repository created 2026-10-28. <a href="/about.html#statistics">How stats are collected</a></p>
   
   
+  <div class="ix"><p>Registered in Nimble on 2026-11-08.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>3</dd></div><div><dt>Median days apart</dt><dd>3.5</dd></div><div><dt>Days since last</dt><dd>5</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>1</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>1</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>2</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   <p>No historical observations available yet.</p>
 </section>
 
@@ -194,21 +235,21 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/nimbase/harfnim/releases/tag/v0.4.0">v0.4.0</a><time datetime="2026-12-18">2026-12-18</time></td>
+          <td><a href="/versions/harfnim/v0.4.0.html">v0.4.0</a> <a href="https://github.com/nimbase/harfnim/releases/tag/v0.4.0" aria-label="Release notes for v0.4.0">↗</a><time datetime="2026-12-18">2026-12-18</time></td>
           <td>2026-12-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimbase/harfnim/releases/tag/v0.3.7">v0.3.7</a><time datetime="2026-12-16">2026-12-16</time></td>
+          <td><a href="/versions/harfnim/v0.3.7.html">v0.3.7</a> <a href="https://github.com/nimbase/harfnim/releases/tag/v0.3.7" aria-label="Release notes for v0.3.7">↗</a><time datetime="2026-12-16">2026-12-16</time></td>
           <td>2026-12-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/nimbase/harfnim/releases/tag/v0.3.6">v0.3.6</a><time datetime="2026-12-11">2026-12-11</time></td>
+          <td><a href="/versions/harfnim/v0.3.6.html">v0.3.6</a> <a href="https://github.com/nimbase/harfnim/releases/tag/v0.3.6" aria-label="Release notes for v0.3.6">↗</a><time datetime="2026-12-11">2026-12-11</time></td>
           <td>2026-12-11</td>
           <td>—</td>
           
@@ -220,6 +261,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>1</dd><dt>Direct and indirect consumers</dt><dd>1</dd></dl>
+    
+    
+    <a href="/compare.html?packages=harfnim#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to harfnim</h3><ul><li><a href="/pkg/harfbuzz.html">harfbuzz</a> <small>#typography</small></li><li><a href="/pkg/harfbuzzy.html">harfbuzzy</a> <small>#text</small></li><li><a href="/pkg/moe.html">moe</a> <small>#text</small></li></ul><a href="/compare.html?packages=harfnim,harfbuzz,harfbuzzy,moe">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/image.html">image</a> <small>1 shared consumer</small></li><li><a href="/pkg/nimcypher.html">nimcypher</a> <small>1 shared consumer</small></li><li><a href="/pkg/openparser.html">openparser</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/typography.html">typography</a> <small>#text</small></li><li><a href="/pkg/fpdf.html">fpdf</a> <small>#text</small></li><li><a href="/pkg/pixie.html">pixie</a> <small>#text</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/nbrotli.html">nbrotli</a> <small>#port</small></li><li><a href="/pkg/impeller.html">impeller</a> <small>#typography</small></li><li><a href="/pkg/wiki2text.html">wiki2text</a> <small>#text</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/harfbuzz.html">harfbuzz</a></li><li><a href="/pkg/nbrotli.html">nbrotli</a></li><li><a href="/pkg/impeller.html">impeller</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <p align="center">
@@ -430,7 +476,16 @@ reference implementation. Both upstream projects are MIT licensed.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

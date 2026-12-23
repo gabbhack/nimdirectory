@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,20 +59,27 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:lsquic"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:lsquic"
            data-pagefind-sort="catalog:1300" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">lsquic</h1>
-      <span class="version">0.14.0</span>
+      <h1 itemprop="name">lsquic</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/iftech/nim-lsquic">
+      <span class="version">dev 0.14.0</span>
       
       
     </div>
-    <p>Nim wrapper around lsquic with a Chronos-based async API</p>
+    <p itemprop="description">Nim wrapper around lsquic with a Chronos-based async API</p>
+    <div class="package-actions">
+      <button type="button" data-follow="lsquic" hidden>☆ Follow</button>
+      <button type="button" data-compare="lsquic">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=quic">quic</a>
+        <a class="tag" href="/categories/quic.html">quic</a>
       
     </div>
   </section>
@@ -100,30 +116,35 @@
         
         <span role="status" id="copy-result"></span>
         <div class="project-links">
-          <a href="https://github.com/vacp2p/nim-lsquic">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          <a href="https://github.com/iftech/nim-lsquic">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
           
-          
+          <a href="https://github.com/vacp2p/nim-lsquic">Website <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
         </div>
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Status Research &amp; Development GmbH</dd>
-          <dt>Owner</dt> <dd>vacp2p</dd>
+          <dt>Owner</dt> <dd><a href="/author/iftech.html">iftech</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-12-22</dd>
           <dt>Stars</dt> <dd>2</dd>
           
           <dt>Forks</dt> <dd>6</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.14.0">v0.14.0</a></dd>
-          <dt>Manifest</dt> <dd><a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/lsquic.nimble">lsquic.nimble</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.2.6</dd>
+          <dt>Development</dt> <dd>0.14.0</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.14.0">v0.14.0</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v0.14.0</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/iftech/nim-lsquic/blob/HEAD/lsquic.nimble">lsquic.nimble</a></dd>
           
         </dl>
       </details>
       
         <details class="related">
           <summary>Requirements (7)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.2.6</a></li>
             
@@ -143,26 +164,51 @@
         </details>
       
       
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/libp2p.html">libp2p</a></li></ul>
+        </details>
+      
+      <p>Updates · <a href="/feed/pkg/lsquic.xml">RSS</a> · <a href="/feed/pkg/lsquic.atom.xml">Atom</a> · <a href="/api/v1/packages/lsquic.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/lsquic/version.svg" alt="Nim Directory · v0.14.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/lsquic/version.svg)](https://nimble.eu.org/pkg/lsquic.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/lsquic/used.svg" alt="used by · 1">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/lsquic/used.svg)](https://nimble.eu.org/pkg/lsquic.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/lsquic/nim.svg" alt="Nim · &gt;= 2.2.6">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/lsquic/nim.svg)](https://nimble.eu.org/pkg/lsquic.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/lsquic/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/lsquic/docs.svg)](https://nimble.eu.org/pkg/lsquic.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/lsquic/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/lsquic/coverage.svg)](https://nimble.eu.org/pkg/lsquic.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/lsquic/dependencies.svg" alt="dependencies · 6">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/lsquic/dependencies.svg)](https://nimble.eu.org/pkg/lsquic.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/lsquic/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/lsquic/builds.svg)](https://nimble.eu.org/pkg/lsquic.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=lsquic">Examples <span>2</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>29</span></a>
         
-        <a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+        <a href="https://github.com/iftech/nim-lsquic/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
       </nav>
       <section id="activity" class="repo-panel" aria-label="Repository activity">
   <dl class="repo-metrics">
-    <div><dt>Stars</dt><dd><a href="https://github.com/vacp2p/nim-lsquic/stargazers">2</a></dd></div>
-    <div><dt>Forks</dt><dd><a href="https://github.com/vacp2p/nim-lsquic/forks">6</a></dd></div>
-    <div><dt>Open issues</dt><dd><a href="https://github.com/vacp2p/nim-lsquic/issues">8</a></dd></div>
-    <div><dt>Open PRs</dt><dd><a href="https://github.com/vacp2p/nim-lsquic/pulls">6</a></dd></div>
+    <div><dt>Stars</dt><dd><a href="https://github.com/iftech/nim-lsquic/stargazers">2</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/iftech/nim-lsquic/forks">6</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/iftech/nim-lsquic/issues">8</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/iftech/nim-lsquic/pulls">6</a></dd></div>
   </dl>
   <p>Repository created 2025-11-06. <a href="/about.html#statistics">How stats are collected</a></p>
   
   
+  <div class="ix"><p>Registered in Nimble on 2026-04-15.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>29</dd></div><div><dt>Median days apart</dt><dd>6.5</dd></div><div><dt>Days since last</dt><dd>1</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>1</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>4</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>2</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   <p>No historical observations available yet.</p>
 </section>
 
@@ -175,203 +221,203 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.14.0">v0.14.0</a><time datetime="2026-12-22">2026-12-22</time></td>
+          <td><a href="/versions/lsquic/v0.14.0.html">v0.14.0</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.14.0" aria-label="Release notes for v0.14.0">↗</a><time datetime="2026-12-22">2026-12-22</time></td>
           <td>2026-12-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.13.0">v0.13.0</a><time datetime="2026-12-17">2026-12-17</time></td>
+          <td><a href="/versions/lsquic/v0.13.0.html">v0.13.0</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.13.0" aria-label="Release notes for v0.13.0">↗</a><time datetime="2026-12-17">2026-12-17</time></td>
           <td>2026-12-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.12.1">v0.12.1</a><time datetime="2026-12-10">2026-12-10</time></td>
+          <td><a href="/versions/lsquic/v0.12.1.html">v0.12.1</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.12.1" aria-label="Release notes for v0.12.1">↗</a><time datetime="2026-12-10">2026-12-10</time></td>
           <td>2026-12-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.12.0">v0.12.0</a><time datetime="2026-12-10">2026-12-10</time></td>
+          <td><a href="/versions/lsquic/v0.12.0.html">v0.12.0</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.12.0" aria-label="Release notes for v0.12.0">↗</a><time datetime="2026-12-10">2026-12-10</time></td>
           <td>2026-12-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.11.3">v0.11.3</a><time datetime="2026-10-26">2026-10-26</time></td>
+          <td><a href="/versions/lsquic/v0.11.3.html">v0.11.3</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.11.3" aria-label="Release notes for v0.11.3">↗</a><time datetime="2026-10-26">2026-10-26</time></td>
           <td>2026-10-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.11.2">v0.11.2</a><time datetime="2026-10-13">2026-10-13</time></td>
+          <td><a href="/versions/lsquic/v0.11.2.html">v0.11.2</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.11.2" aria-label="Release notes for v0.11.2">↗</a><time datetime="2026-10-13">2026-10-13</time></td>
           <td>2026-10-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.11.1">v0.11.1</a><time datetime="2026-10-13">2026-10-13</time></td>
+          <td><a href="/versions/lsquic/v0.11.1.html">v0.11.1</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.11.1" aria-label="Release notes for v0.11.1">↗</a><time datetime="2026-10-13">2026-10-13</time></td>
           <td>2026-10-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.11.0">v0.11.0</a><time datetime="2026-10-08">2026-10-08</time></td>
+          <td><a href="/versions/lsquic/v0.11.0.html">v0.11.0</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.11.0" aria-label="Release notes for v0.11.0">↗</a><time datetime="2026-10-08">2026-10-08</time></td>
           <td>2026-10-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.10.0">v0.10.0</a><time datetime="2026-09-21">2026-09-21</time></td>
+          <td><a href="/versions/lsquic/v0.10.0.html">v0.10.0</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.10.0" aria-label="Release notes for v0.10.0">↗</a><time datetime="2026-09-21">2026-09-21</time></td>
           <td>2026-09-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.9.0">v0.9.0</a><time datetime="2026-09-11">2026-09-11</time></td>
+          <td><a href="/versions/lsquic/v0.9.0.html">v0.9.0</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.9.0" aria-label="Release notes for v0.9.0">↗</a><time datetime="2026-09-11">2026-09-11</time></td>
           <td>2026-09-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.8.1">v0.8.1</a><time datetime="2026-08-10">2026-08-10</time></td>
+          <td><a href="/versions/lsquic/v0.8.1.html">v0.8.1</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.8.1" aria-label="Release notes for v0.8.1">↗</a><time datetime="2026-08-10">2026-08-10</time></td>
           <td>2026-08-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.8.0">v0.8.0</a><time datetime="2026-08-02">2026-08-02</time></td>
+          <td><a href="/versions/lsquic/v0.8.0.html">v0.8.0</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.8.0" aria-label="Release notes for v0.8.0">↗</a><time datetime="2026-08-02">2026-08-02</time></td>
           <td>2026-08-02</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.7.0">v0.7.0</a><time datetime="2026-07-27">2026-07-27</time></td>
+          <td><a href="/versions/lsquic/v0.7.0.html">v0.7.0</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.7.0" aria-label="Release notes for v0.7.0">↗</a><time datetime="2026-07-27">2026-07-27</time></td>
           <td>2026-07-27</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.6.0">v0.6.0</a><time datetime="2026-07-23">2026-07-23</time></td>
+          <td><a href="/versions/lsquic/v0.6.0.html">v0.6.0</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.6.0" aria-label="Release notes for v0.6.0">↗</a><time datetime="2026-07-23">2026-07-23</time></td>
           <td>2026-07-23</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.5.6">v0.5.6</a><time datetime="2026-07-14">2026-07-14</time></td>
+          <td><a href="/versions/lsquic/v0.5.6.html">v0.5.6</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.5.6" aria-label="Release notes for v0.5.6">↗</a><time datetime="2026-07-14">2026-07-14</time></td>
           <td>2026-07-14</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.5.5">v0.5.5</a><time datetime="2026-07-11">2026-07-11</time></td>
+          <td><a href="/versions/lsquic/v0.5.5.html">v0.5.5</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.5.5" aria-label="Release notes for v0.5.5">↗</a><time datetime="2026-07-11">2026-07-11</time></td>
           <td>2026-07-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.5.4">v0.5.4</a><time datetime="2026-06-26">2026-06-26</time></td>
+          <td><a href="/versions/lsquic/v0.5.4.html">v0.5.4</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.5.4" aria-label="Release notes for v0.5.4">↗</a><time datetime="2026-06-26">2026-06-26</time></td>
           <td>2026-06-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.5.3">v0.5.3</a><time datetime="2026-06-25">2026-06-25</time></td>
+          <td><a href="/versions/lsquic/v0.5.3.html">v0.5.3</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.5.3" aria-label="Release notes for v0.5.3">↗</a><time datetime="2026-06-25">2026-06-25</time></td>
           <td>2026-06-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.5.2">v0.5.2</a><time datetime="2026-06-17">2026-06-17</time></td>
+          <td><a href="/versions/lsquic/v0.5.2.html">v0.5.2</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.5.2" aria-label="Release notes for v0.5.2">↗</a><time datetime="2026-06-17">2026-06-17</time></td>
           <td>2026-06-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.5.1">v0.5.1</a><time datetime="2026-06-03">2026-06-03</time></td>
+          <td><a href="/versions/lsquic/v0.5.1.html">v0.5.1</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.5.1" aria-label="Release notes for v0.5.1">↗</a><time datetime="2026-06-03">2026-06-03</time></td>
           <td>2026-06-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.5.0">v0.5.0</a><time datetime="2026-06-01">2026-06-01</time></td>
+          <td><a href="/versions/lsquic/v0.5.0.html">v0.5.0</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.5.0" aria-label="Release notes for v0.5.0">↗</a><time datetime="2026-06-01">2026-06-01</time></td>
           <td>2026-06-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.4.4">v0.4.4</a><time datetime="2026-06-01">2026-06-01</time></td>
+          <td><a href="/versions/lsquic/v0.4.4.html">v0.4.4</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.4.4" aria-label="Release notes for v0.4.4">↗</a><time datetime="2026-06-01">2026-06-01</time></td>
           <td>2026-06-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.4.3">v0.4.3</a><time datetime="2026-05-29">2026-05-29</time></td>
+          <td><a href="/versions/lsquic/v0.4.3.html">v0.4.3</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.4.3" aria-label="Release notes for v0.4.3">↗</a><time datetime="2026-05-29">2026-05-29</time></td>
           <td>2026-05-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.4.2">v0.4.2</a><time datetime="2026-05-19">2026-05-19</time></td>
+          <td><a href="/versions/lsquic/v0.4.2.html">v0.4.2</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.4.2" aria-label="Release notes for v0.4.2">↗</a><time datetime="2026-05-19">2026-05-19</time></td>
           <td>2026-05-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.4.1">v0.4.1</a><time datetime="2026-05-07">2026-05-07</time></td>
+          <td><a href="/versions/lsquic/v0.4.1.html">v0.4.1</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.4.1" aria-label="Release notes for v0.4.1">↗</a><time datetime="2026-05-07">2026-05-07</time></td>
           <td>2026-05-07</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.4.0">v0.4.0</a><time datetime="2026-05-06">2026-05-06</time></td>
+          <td><a href="/versions/lsquic/v0.4.0.html">v0.4.0</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.4.0" aria-label="Release notes for v0.4.0">↗</a><time datetime="2026-05-06">2026-05-06</time></td>
           <td>2026-05-06</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.3.0">v0.3.0</a><time datetime="2026-04-24">2026-04-24</time></td>
+          <td><a href="/versions/lsquic/v0.3.0.html">v0.3.0</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.3.0" aria-label="Release notes for v0.3.0">↗</a><time datetime="2026-04-24">2026-04-24</time></td>
           <td>2026-04-24</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.2.0">v0.2.0</a><time datetime="2026-04-20">2026-04-20</time></td>
+          <td><a href="/versions/lsquic/v0.2.0.html">v0.2.0</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.2.0" aria-label="Release notes for v0.2.0">↗</a><time datetime="2026-04-20">2026-04-20</time></td>
           <td>2026-04-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.1.0">v0.1.0</a><time datetime="2026-04-15">2026-04-15</time></td>
+          <td><a href="/versions/lsquic/v0.1.0.html">v0.1.0</a> <a href="https://github.com/iftech/nim-lsquic/releases/tag/v0.1.0" aria-label="Release notes for v0.1.0">↗</a><time datetime="2026-04-15">2026-04-15</time></td>
           <td>2026-04-15</td>
           <td>—</td>
           
@@ -379,16 +425,21 @@
       
       </tbody>
     </table>
-    <p>— No asset count available. <a href="https://github.com/vacp2p/nim-lsquic/releases">All releases on GitHub ↗</a></p>
+    <p>— No asset count available. <a href="https://github.com/iftech/nim-lsquic/releases">All releases on GitHub ↗</a></p>
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>6</dd><dt>Transitive dependencies</dt><dd>7</dd><dt>Unique dependencies</dt><dd>13</dd><dt>Maximum depth</dt><dd>6</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>4</dd></dl>
+    
+    
+    <a href="/compare.html?packages=lsquic#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to lsquic</h3><ul><li><a href="/pkg/nimlangserver.html">nimlangserver</a> <small>based</small></li><li><a href="/pkg/web3.html">web3</a> <small>api</small></li><li><a href="/pkg/presto.html">presto</a> <small>api</small></li></ul><a href="/compare.html?packages=lsquic,nimlangserver,web3,presto">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/websock.html">websock</a> <small>1 shared consumer</small></li><li><a href="/pkg/metrics.html">metrics</a> <small>1 shared consumer</small></li><li><a href="/pkg/serialization.html">serialization</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/waku.html">waku</a> <small>run</small></li><li><a href="/pkg/kairos.html">kairos</a> <small>chronos</small></li><li><a href="/pkg/moonlight.html">moonlight</a> <small>chronos</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/libp2p.html">libp2p</a> <small>uses stew</small></li><li><a href="/pkg/beacon_chain.html">beacon_chain</a> <small>uses zlib</small></li><li><a href="/pkg/stint.html">stint</a> <small>uses stew</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/web3.html">web3</a></li><li><a href="/pkg/libp2p.html">libp2p</a></li><li><a href="/pkg/beacon_chain.html">beacon_chain</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-nim-lsquic">nim-lsquic</h1>
 <p><a href="https://github.com/vacp2p/nim-lsquic/actions/workflows/test.yml"><img src="https://github.com/vacp2p/nim-lsquic/actions/workflows/test.yml/badge.svg" alt="Tests" loading="lazy" /></a>
-<a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/LICENSE-APACHEv2"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License: Apache 2.0" loading="lazy" /></a>
-<a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/LICENSE-MIT"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" loading="lazy" /></a></p>
+<a href="https://github.com/iftech/nim-lsquic/blob/HEAD/LICENSE-APACHEv2"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License: Apache 2.0" loading="lazy" /></a>
+<a href="https://github.com/iftech/nim-lsquic/blob/HEAD/LICENSE-MIT"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" loading="lazy" /></a></p>
 <p><code>nim-lsquic</code> is a Nim wrapper around <a href="https://github.com/litespeedtech/lsquic"><code>lsquic</code></a> with a Chronos-based async API for QUIC clients, servers, connections, and streams.</p>
 <p>The repository vendors <code>lsquic</code> as a submodule and exposes a higher-level Nim interface on top of the generated FFI bindings. The current public API is focused on transport primitives: runtime setup, TLS configuration, dialing, listening, connection lifecycle, and bidirectional QUIC streams.</p>
 <h2 id="readme-background">Background</h2>
@@ -400,7 +451,7 @@
 <li><code>Listener</code>, <code>Connection</code>, and <code>Stream</code> abstractions over the underlying <code>lsquic</code> engine</li>
 <li>TLS setup via <code>TLSConfig</code></li>
 <li>Pluggable certificate verification with <code>CustomCertificateVerifier</code> or <code>InsecureCertificateVerifier</code></li>
-<li>Generated low-level bindings in <a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/lsquic/lsquic_ffi.nim"><code>lsquic/lsquic_ffi.nim</code></a></li>
+<li>Generated low-level bindings in <a href="https://github.com/iftech/nim-lsquic/blob/HEAD/lsquic/lsquic_ffi.nim"><code>lsquic/lsquic_ffi.nim</code></a></li>
 <li>CI coverage on Linux, macOS, and Windows across Nim 2.0 and 2.2</li>
 </ul>
 <h2 id="readme-install">Install</h2>
@@ -417,7 +468,7 @@ nimble install</code></pre>
 </ul>
 <p>The project links through a C++ linker profile on non-Windows platforms, so <code>g++</code> or <code>clang++</code> must be available.</p>
 <h2 id="readme-quick-start">Quick Start</h2>
-<p>The main entry point is <a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/lsquic.nim"><code>lsquic.nim</code></a>:</p>
+<p>The main entry point is <a href="https://github.com/iftech/nim-lsquic/blob/HEAD/lsquic.nim"><code>lsquic.nim</code></a>:</p>
 <pre><code><span class="hljs-keyword">import</span> std/sequtils
 <span class="hljs-keyword">import</span> chronos
 <span class="hljs-keyword">import</span> results
@@ -593,10 +644,10 @@ values are rejected when a client, server, or endpoint is created.</p>
 <span class="hljs-keyword">let</span> client = <span class="hljs-type">QuicClient</span>.new(tlsConfig, engineConfig = engineConfig)</code></pre>
 <p>For more complete usage patterns, see:</p>
 <ul>
-<li><a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/tests/test_connection.nim"><code>tests/test_connection.nim</code></a></li>
-<li><a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/tests/test_lifecycle.nim"><code>tests/test_lifecycle.nim</code></a></li>
-<li><a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/tests/test_verifier.nim"><code>tests/test_verifier.nim</code></a></li>
-<li><a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/tests/test_stress.nim"><code>tests/test_stress.nim</code></a></li>
+<li><a href="https://github.com/iftech/nim-lsquic/blob/HEAD/tests/test_connection.nim"><code>tests/test_connection.nim</code></a></li>
+<li><a href="https://github.com/iftech/nim-lsquic/blob/HEAD/tests/test_lifecycle.nim"><code>tests/test_lifecycle.nim</code></a></li>
+<li><a href="https://github.com/iftech/nim-lsquic/blob/HEAD/tests/test_verifier.nim"><code>tests/test_verifier.nim</code></a></li>
+<li><a href="https://github.com/iftech/nim-lsquic/blob/HEAD/tests/test_stress.nim"><code>tests/test_stress.nim</code></a></li>
 </ul>
 <h2 id="readme-development">Development</h2>
 <h3 id="readme-run-tests">Run tests</h3>
@@ -613,7 +664,7 @@ nimble test_release</code></pre>
 <h3 id="readme-format">Format</h3>
 <pre><code>nimble format</code></pre>
 <h3 id="readme-regenerate-the-ffi-bindings">Regenerate the FFI bindings</h3>
-<p>If the vendored <code>lsquic</code> headers change, regenerate <a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/lsquic/lsquic_ffi.nim"><code>lsquic/lsquic_ffi.nim</code></a>:</p>
+<p>If the vendored <code>lsquic</code> headers change, regenerate <a href="https://github.com/iftech/nim-lsquic/blob/HEAD/lsquic/lsquic_ffi.nim"><code>lsquic/lsquic_ffi.nim</code></a>:</p>
 <pre><code>./build.sh</code></pre>
 <p>The script installs <code>futhark@0.15.0</code>, regenerates the binding file, and appends the project-specific prelude and extras.</p>
 <h2 id="readme-modules">Modules</h2>
@@ -625,58 +676,58 @@ nimble test_release</code></pre>
 </tr>
 </thead>
 <tbody><tr>
-<td><a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/lsquic.nim"><code>lsquic</code></a></td>
+<td><a href="https://github.com/iftech/nim-lsquic/blob/HEAD/lsquic.nim"><code>lsquic</code></a></td>
 <td>Top-level import that re-exports the main public API</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/lsquic/lsquic.nim"><code>lsquic/lsquic</code></a></td>
+<td><a href="https://github.com/iftech/nim-lsquic/blob/HEAD/lsquic/lsquic.nim"><code>lsquic/lsquic</code></a></td>
 <td>Process-wide <code>lsquic</code> initialization and cleanup</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/lsquic/client.nim"><code>lsquic/client</code></a></td>
+<td><a href="https://github.com/iftech/nim-lsquic/blob/HEAD/lsquic/client.nim"><code>lsquic/client</code></a></td>
 <td><code>QuicClient</code> creation, dialing, and transport shutdown</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/lsquic/server.nim"><code>lsquic/server</code></a></td>
+<td><a href="https://github.com/iftech/nim-lsquic/blob/HEAD/lsquic/server.nim"><code>lsquic/server</code></a></td>
 <td><code>QuicServer</code>, <code>Listener</code>, binding, and <code>accept()</code></td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/lsquic/connection.nim"><code>lsquic/connection</code></a></td>
+<td><a href="https://github.com/iftech/nim-lsquic/blob/HEAD/lsquic/connection.nim"><code>lsquic/connection</code></a></td>
 <td>Connection lifecycle, stream creation, certificate access</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/lsquic/stream.nim"><code>lsquic/stream</code></a></td>
+<td><a href="https://github.com/iftech/nim-lsquic/blob/HEAD/lsquic/stream.nim"><code>lsquic/stream</code></a></td>
 <td>Async stream reads, writes, close, and abort</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/lsquic/tlsconfig.nim"><code>lsquic/tlsconfig</code></a></td>
+<td><a href="https://github.com/iftech/nim-lsquic/blob/HEAD/lsquic/tlsconfig.nim"><code>lsquic/tlsconfig</code></a></td>
 <td>TLS configuration plus PEM-to-X509/PKey helpers</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/lsquic/socketconfig.nim"><code>lsquic/socketconfig</code></a></td>
+<td><a href="https://github.com/iftech/nim-lsquic/blob/HEAD/lsquic/socketconfig.nim"><code>lsquic/socketconfig</code></a></td>
 <td>UDP socket configuration</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/lsquic/engine_config.nim"><code>lsquic/engine_config</code></a></td>
+<td><a href="https://github.com/iftech/nim-lsquic/blob/HEAD/lsquic/engine_config.nim"><code>lsquic/engine_config</code></a></td>
 <td>Typed LSQUIC engine configuration</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/lsquic/certificateverifier.nim"><code>lsquic/certificateverifier</code></a></td>
+<td><a href="https://github.com/iftech/nim-lsquic/blob/HEAD/lsquic/certificateverifier.nim"><code>lsquic/certificateverifier</code></a></td>
 <td>Base, custom, and insecure certificate verifier adapters</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/lsquic/lsquic_ffi.nim"><code>lsquic/lsquic_ffi</code></a></td>
+<td><a href="https://github.com/iftech/nim-lsquic/blob/HEAD/lsquic/lsquic_ffi.nim"><code>lsquic/lsquic_ffi</code></a></td>
 <td>Generated low-level bindings to the vendored native libraries</td>
 </tr>
 </tbody></table>
 <h2 id="readme-license">License</h2>
 <p>Licensed and distributed under either of</p>
 <ul>
-<li>MIT license: <a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/LICENSE-MIT">LICENSE-MIT</a> or <a href="http://opensource.org/licenses/MIT">http://opensource.org/licenses/MIT</a></li>
+<li>MIT license: <a href="https://github.com/iftech/nim-lsquic/blob/HEAD/LICENSE-MIT">LICENSE-MIT</a> or <a href="http://opensource.org/licenses/MIT">http://opensource.org/licenses/MIT</a></li>
 </ul>
 <p>or</p>
 <ul>
-<li>Apache License, Version 2.0, (<a href="https://github.com/vacp2p/nim-lsquic/blob/HEAD/LICENSE-APACHEv2">LICENSE-APACHEv2</a> or <a href="http://www.apache.org/licenses/LICENSE-2.0">http://www.apache.org/licenses/LICENSE-2.0</a>)</li>
+<li>Apache License, Version 2.0, (<a href="https://github.com/iftech/nim-lsquic/blob/HEAD/LICENSE-APACHEv2">LICENSE-APACHEv2</a> or <a href="http://www.apache.org/licenses/LICENSE-2.0">http://www.apache.org/licenses/LICENSE-2.0</a>)</li>
 </ul>
 <p>at your option. These files may not be copied, modified, or distributed except according to those terms.</p>
 
@@ -688,7 +739,16 @@ nimble test_release</code></pre>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

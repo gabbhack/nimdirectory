@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,32 +59,39 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:results"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:results"
            data-pagefind-sort="catalog:2298" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">results</h1>
-      <span class="version">0.5.1</span>
+      <h1 itemprop="name">results</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/arnetheduck/nim-results">
+      <span class="version">dev 0.5.1</span>
       
       
     </div>
-    <p>Friendly value-or-error type</p>
+    <p itemprop="description">Friendly value-or-error type</p>
+    <div class="package-actions">
+      <button type="button" data-follow="results" hidden>☆ Follow</button>
+      <button type="button" data-compare="results">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=library">library</a>
+        <a class="tag" href="/categories/library.html">library</a>
       
-        <a class="tag" href="/?tag=result">result</a>
+        <a class="tag" href="/categories/result.html">result</a>
       
-        <a class="tag" href="/?tag=results">results</a>
+        <a class="tag" href="/categories/results.html">results</a>
       
-        <a class="tag" href="/?tag=errors">errors</a>
+        <a class="tag" href="/categories/errors.html">errors</a>
       
-        <a class="tag" href="/?tag=functional">functional</a>
+        <a class="tag" href="/categories/functional.html">functional</a>
       
-        <a class="tag" href="/?tag=option">option</a>
+        <a class="tag" href="/categories/option.html">option</a>
       
-        <a class="tag" href="/?tag=options">options</a>
+        <a class="tag" href="/categories/options.html">options</a>
       
     </div>
   </section>
@@ -119,14 +135,19 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Jacek Sieka</dd>
-          <dt>Owner</dt> <dd>arnetheduck</dd>
+          <dt>Owner</dt> <dd><a href="/author/arnetheduck.html">arnetheduck</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-10-18</dd>
           <dt>Stars</dt> <dd>177</dd>
           
           <dt>Forks</dt> <dd>15</dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.2</dd>
+          <dt>Development</dt> <dd>0.5.1</dd>
+          
+          
+          <dt>Latest Git tag</dt> <dd>v0.5.1</dd>
           
           <dt>Manifest</dt> <dd><a href="https://github.com/arnetheduck/nim-results/blob/HEAD/results.nimble">results.nimble</a></dd>
           <dt>Aliases</dt> <dd>result</dd>
@@ -135,7 +156,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.2</a></li>
             
@@ -144,16 +165,35 @@
       
       
         <details class="related" id="used-by">
-          <summary>Used by (29)</summary>
-          <ul><li><a href="/pkg/nimver.html">nimver</a></li><li><a href="/pkg/rocksdb.html">rocksdb</a></li><li><a href="/pkg/moe.html">moe</a></li><li><a href="/pkg/distributions.html">distributions</a></li><li><a href="/pkg/statistical_tests.html">statistical_tests</a></li><li><a href="/pkg/microparsec.html">microparsec</a></li><li><a href="/pkg/resultsutils.html">resultsutils</a></li><li><a href="/pkg/pon2.html">pon2</a></li><li><a href="/pkg/stylus.html">stylus</a></li><li><a href="/pkg/sudo.html">sudo</a></li><li><a href="/pkg/monoucha.html">monoucha</a></li><li><a href="/pkg/lsblk.html">lsblk</a></li><li><a href="/pkg/simdutf.html">simdutf</a></li><li><a href="/pkg/minilru.html">minilru</a></li><li><a href="/pkg/sigils.html">sigils</a></li><li><a href="/pkg/ferrite.html">ferrite</a></li><li><a href="/pkg/shakar.html">shakar</a></li><li><a href="/pkg/agify.html">agify</a></li><li><a href="/pkg/genderize.html">genderize</a></li><li><a href="/pkg/nationalize.html">nationalize</a></li><li><a href="/pkg/bali.html">bali</a></li><li><a href="/pkg/url.html">url</a></li><li><a href="/pkg/ybus.html">ybus</a></li><li><a href="/pkg/brokers.html">brokers</a></li><li><a href="/pkg/h3.html">h3</a></li><li><a href="/pkg/jev_nim_client.html">jev_nim_client</a></li><li><a href="/pkg/jevvy.html">jevvy</a></li><li><a href="/pkg/async_kafka.html">async_kafka</a></li><li><a href="/pkg/nimbra.html">nimbra</a></li></ul>
+          <summary>Used by (55)</summary>
+          <ul><li><a href="/pkg/nimver.html">nimver</a></li><li><a href="/pkg/waku.html">waku</a></li><li><a href="/pkg/dnsdisc.html">dnsdisc</a></li><li><a href="/pkg/presto.html">presto</a></li><li><a href="/pkg/zlib.html">zlib</a></li><li><a href="/pkg/chronos.html">chronos</a></li><li><a href="/pkg/json_serialization.html">json_serialization</a></li><li><a href="/pkg/cbor_serialization.html">cbor_serialization</a></li><li><a href="/pkg/ssz_serialization.html">ssz_serialization</a></li><li><a href="/pkg/confutils.html">confutils</a></li><li><a href="/pkg/stew.html">stew</a></li><li><a href="/pkg/eth.html">eth</a></li><li><a href="/pkg/metrics.html">metrics</a></li><li><a href="/pkg/blscurve.html">blscurve</a></li><li><a href="/pkg/libp2p.html">libp2p</a></li><li><a href="/pkg/httputils.html">httputils</a></li><li><a href="/pkg/rocksdb.html">rocksdb</a></li><li><a href="/pkg/secp256k1.html">secp256k1</a></li><li><a href="/pkg/testutils.html">testutils</a></li><li><a href="/pkg/snappy.html">snappy</a></li><li><a href="/pkg/moe.html">moe</a></li><li><a href="/pkg/nat_traversal.html">nat_traversal</a></li><li><a href="/pkg/web3.html">web3</a></li><li><a href="/pkg/fision.html">fision</a></li><li><a href="/pkg/graphql.html">graphql</a></li><li><a href="/pkg/distributions.html">distributions</a></li><li><a href="/pkg/statistical_tests.html">statistical_tests</a></li><li><a href="/pkg/microparsec.html">microparsec</a></li><li><a href="/pkg/websock.html">websock</a></li><li><a href="/pkg/notcurses.html">notcurses</a></li><li><a href="/pkg/resultsutils.html">resultsutils</a></li><li><a href="/pkg/leopard.html">leopard</a></li><li><a href="/pkg/pon2.html">pon2</a></li><li><a href="/pkg/stylus.html">stylus</a></li><li><a href="/pkg/sudo.html">sudo</a></li><li><a href="/pkg/monoucha.html">monoucha</a></li><li><a href="/pkg/lsblk.html">lsblk</a></li><li><a href="/pkg/simdutf.html">simdutf</a></li><li><a href="/pkg/minilru.html">minilru</a></li><li><a href="/pkg/sigils.html">sigils</a></li><li><a href="/pkg/ferrite.html">ferrite</a></li><li><a href="/pkg/shakar.html">shakar</a></li><li><a href="/pkg/agify.html">agify</a></li><li><a href="/pkg/genderize.html">genderize</a></li><li><a href="/pkg/nationalize.html">nationalize</a></li><li><a href="/pkg/bali.html">bali</a></li><li><a href="/pkg/url.html">url</a></li><li><a href="/pkg/asyncchannels.html">asyncchannels</a></li><li><a href="/pkg/ybus.html">ybus</a></li><li><a href="/pkg/brokers.html">brokers</a></li><li><a href="/pkg/h3.html">h3</a></li><li><a href="/pkg/jev_nim_client.html">jev_nim_client</a></li><li><a href="/pkg/jevvy.html">jevvy</a></li><li><a href="/pkg/async_kafka.html">async_kafka</a></li><li><a href="/pkg/nimbra.html">nimbra</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/results.xml">RSS</a> · <a href="/feed/pkg/results.atom.xml">Atom</a> · <a href="/api/v1/packages/results.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/results/version.svg" alt="Nim Directory · dev 0.5.1">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/results/version.svg)](https://nimble.eu.org/pkg/results.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/results/used.svg" alt="used by · 55">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/results/used.svg)](https://nimble.eu.org/pkg/results.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/results/nim.svg" alt="Nim · &gt;= 1.2">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/results/nim.svg)](https://nimble.eu.org/pkg/results.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/results/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/results/docs.svg)](https://nimble.eu.org/pkg/results.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/results/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/results/coverage.svg)](https://nimble.eu.org/pkg/results.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/results/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/results/dependencies.svg)](https://nimble.eu.org/pkg/results.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/results/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/results/builds.svg)](https://nimble.eu.org/pkg/results.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=results">Examples <span>1</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           
         
         <a href="https://github.com/arnetheduck/nim-results/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -187,10 +227,23 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2018-11-09.</p><details><summary>Registry history</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Rename, Tag changes">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Rename</th><th scope="col">Tag changes</th></tr></thead>
+    <tbody><tr><td>2023-04-26</td><td>result → results</td><td>+option, +options, +results</td></tr></tbody></table>
+  </div></div></details><section class="ix-section"><h2>Development</h2><p>Year through 2026-12-23 · commits on the default branch and identified GitHub contributors. New contributors are compared to the prior year.</p><dl class="ix-metrics"><div><dt>Commits · 30d</dt><dd>0</dd></div><div><dt>90d</dt><dd>1</dd></div><div><dt>365d</dt><dd>8</dd></div><div><dt>Active days</dt><dd>4</dd></div><div><dt>Contributors</dt><dd>2</dd></div><div><dt>New</dt><dd>2</dd></div></dl><svg class="ix-calendar" viewBox="0 0 530 70" role="img" aria-label="Commit activity by day, 2025-12-24 to 2026-12-23"><rect x="220" y="0" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-05-27 · 1</title></rect><rect x="240" y="60" width="9" height="9" rx="1.5" opacity="1"><title>2026-06-16 · 4</title></rect><rect x="350" y="40" width="9" height="9" rx="1.5" opacity="0.7"><title>2026-08-30 · 2</title></rect><rect x="420" y="40" width="9" height="9" rx="1.5" opacity="0.55"><title>2026-10-18 · 1</title></rect></svg>
+    <details><summary>Commit counts by active day</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Commits">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Commits</th></tr></thead>
+    <tbody><tr><td>2026-05-27</td><td>1</td></tr><tr><td>2026-06-16</td><td>4</td></tr><tr><td>2026-08-30</td><td>2</td></tr><tr><td>2026-10-18</td><td>1</td></tr></tbody></table>
+  </div></div></details></section><section class="ix-section"><h2>Maintenance</h2><p>Year through 2026-12-23 · median hours for replies, closes and merges. </p><dl class="ix-metrics"><div><dt>Issues opened</dt><dd>4</dd></div><div><dt>Issues closed</dt><dd>1</dd></div><div><dt>First reply · h</dt><dd>294.3</dd></div><div><dt>Issue close · h</dt><dd>42.5</dd></div><div><dt>PR merge · h</dt><dd>2,208.4</dd></div><div><dt>PR reply rate</dt><dd>40%</dd></div><div><dt>Oldest open · days</dt><dd>2,031</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>42</dd></div><div><dt>Other owners</dt><dd>15</dd></div><div><dt>All levels · packages</dt><dd>123</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>1</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>123</dd></dl>
+    
+    
+    <a href="/compare.html?packages=results#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to results</h3><ul><li><a href="/pkg/questionable.html">questionable</a> <small>#result</small></li><li><a href="/pkg/cligen.html">cligen</a> <small>#options</small></li><li><a href="/pkg/argumint.html">argumint</a> <small>#option</small></li></ul><a href="/compare.html?packages=results,questionable,cligen,argumint">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/stew.html">stew</a> <small>24 shared consumers</small></li><li><a href="/pkg/unittest2.html">unittest2</a> <small>17 shared consumers</small></li><li><a href="/pkg/chronos.html">chronos</a> <small>14 shared consumers</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/rz.html">rz</a> <small>#result</small></li><li><a href="/pkg/simple_parseopt.html">simple_parseopt</a> <small>#option</small></li><li><a href="/pkg/sugerror.html">sugerror</a> <small>#errors</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/maybe.html">maybe</a> <small>#functional</small></li><li><a href="/pkg/json_serialization.html">json_serialization</a> <small>type</small></li><li><a href="/pkg/jazzy.html">jazzy</a> <small>friendly</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/minilru.html">minilru</a></li><li><a href="/pkg/nph.html">nph</a></li><li><a href="/pkg/fftr.html">fftr</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-introduction">Introduction</h1>
@@ -271,7 +324,16 @@ towards the end where there are plenty of examples!</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

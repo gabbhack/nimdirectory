@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,36 +59,43 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:winrm"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:winrm"
            data-pagefind-sort="catalog:2967" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">winrm</h1>
-      <span class="version">1.0.0</span>
+      <h1 itemprop="name">winrm</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/blue0x1/nim-winrm">
+      <span class="version">dev 1.0.0</span>
       
       
     </div>
-    <p>Native WinRM client library for Nim with NTLM, Kerberos, PSRP, and WinRS support</p>
+    <p itemprop="description">Native WinRM client library for Nim with NTLM, Kerberos, PSRP, and WinRS support</p>
+    <div class="package-actions">
+      <button type="button" data-follow="winrm" hidden>☆ Follow</button>
+      <button type="button" data-compare="winrm">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=winrm">winrm</a>
+        <a class="tag" href="/categories/winrm.html">winrm</a>
       
-        <a class="tag" href="/?tag=ntlm">ntlm</a>
+        <a class="tag" href="/categories/ntlm.html">ntlm</a>
       
-        <a class="tag" href="/?tag=kerberos">kerberos</a>
+        <a class="tag" href="/categories/kerberos.html">kerberos</a>
       
-        <a class="tag" href="/?tag=powershell">powershell</a>
+        <a class="tag" href="/categories/powershell.html">powershell</a>
       
-        <a class="tag" href="/?tag=psrp">psrp</a>
+        <a class="tag" href="/categories/psrp.html">psrp</a>
       
-        <a class="tag" href="/?tag=windows">windows</a>
+        <a class="tag" href="/categories/windows.html">windows</a>
       
-        <a class="tag" href="/?tag=remote">remote</a>
+        <a class="tag" href="/categories/remote.html">remote</a>
       
-        <a class="tag" href="/?tag=network">network</a>
+        <a class="tag" href="/categories/network.html">network</a>
       
-        <a class="tag" href="/?tag=security">security</a>
+        <a class="tag" href="/categories/security.html">security</a>
       
     </div>
   </section>
@@ -123,14 +139,19 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Chokri Hammedi (blue0x1)</dd>
-          <dt>Owner</dt> <dd>blue0x1</dd>
+          <dt>Owner</dt> <dd><a href="/author/blue0x1.html">blue0x1</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-06-10</dd>
           <dt>Stars</dt> <dd>1</dd>
           
           <dt>Forks</dt> <dd>0</dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.6.0</dd>
+          <dt>Development</dt> <dd>1.0.0</dd>
+          
+          
+          
           
           <dt>Manifest</dt> <dd><a href="https://github.com/blue0x1/nim-winrm/blob/HEAD/winrm.nimble">winrm.nimble</a></dd>
           
@@ -139,7 +160,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.6.0</a></li>
             
@@ -147,12 +168,31 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/winrm.xml">RSS</a> · <a href="/feed/pkg/winrm.atom.xml">Atom</a> · <a href="/api/v1/packages/winrm.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/winrm/version.svg" alt="Nim Directory · dev 1.0.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/winrm/version.svg)](https://nimble.eu.org/pkg/winrm.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/winrm/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/winrm/used.svg)](https://nimble.eu.org/pkg/winrm.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/winrm/nim.svg" alt="Nim · &gt;= 1.6.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/winrm/nim.svg)](https://nimble.eu.org/pkg/winrm.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/winrm/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/winrm/docs.svg)](https://nimble.eu.org/pkg/winrm.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/winrm/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/winrm/coverage.svg)](https://nimble.eu.org/pkg/winrm.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/winrm/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/winrm/dependencies.svg)](https://nimble.eu.org/pkg/winrm.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/winrm/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/winrm/builds.svg)](https://nimble.eu.org/pkg/winrm.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=winrm">Examples <span>9</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           
         
         <a href="https://github.com/blue0x1/nim-winrm/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -167,10 +207,16 @@
   <p>Repository created 2026-05-03. <a href="/about.html#statistics">How stats are collected</a></p>
   
   
+  <div class="ix"><p>Registered in Nimble on 2026-05-03.</p><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>9</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   <p>No historical observations available yet.</p>
 </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=winrm#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to winrm</h3><ul><li><a href="/pkg/nimrm.html">nimrm</a> <small>#winrm</small></li><li><a href="/pkg/nimux.html">nimux</a> <small>#winrm</small></li><li><a href="/pkg/uirelays.html">uirelays</a> <small>#windows</small></li></ul><a href="/compare.html?packages=winrm,nimrm,nimux,uirelays">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/nigui.html">nigui</a> <small>#windows</small></li><li><a href="/pkg/mailclient.html">mailclient</a> <small>#network</small></li><li><a href="/pkg/irc.html">irc</a> <small>#network</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/SMBExec.html">SMBExec</a> <small>#ntlm</small></li><li><a href="/pkg/bearssl_tls.html">bearssl_tls</a> <small>#network</small></li><li><a href="/pkg/sandwall.html">sandwall</a> <small>#security</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/nimrm.html">nimrm</a></li><li><a href="/pkg/nimux.html">nimux</a></li><li><a href="/pkg/xpath.html">xpath</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1>winrm.nim</h1><p align="center">
@@ -536,7 +582,16 @@ deleteShell(client)</code></pre>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,36 +59,43 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:ngum"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:ngum"
            data-pagefind-sort="catalog:1538" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">ngum</h1>
-      <span class="version">0.4.0</span>
+      <h1 itemprop="name">ngum</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/cheeseonamonkey/nim-ngum">
+      <span class="version">dev 0.4.0</span>
       
       
     </div>
-    <p>Composable TUI toolkit for Nim (evolved from a Charm gum port): ANSI styling, layout, nested menus with checkboxes/typeahead, and keyboard/mouse input as library modules plus a gum-style CLI.</p>
+    <p itemprop="description">Composable TUI toolkit for Nim (evolved from a Charm gum port): ANSI styling, layout, nested menus with checkboxes/typeahead, and keyboard/mouse input as library modules plus a gum-style CLI.</p>
+    <div class="package-actions">
+      <button type="button" data-follow="ngum" hidden>☆ Follow</button>
+      <button type="button" data-compare="ngum">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=tui">tui</a>
+        <a class="tag" href="/categories/tui.html">tui</a>
       
-        <a class="tag" href="/?tag=terminal">terminal</a>
+        <a class="tag" href="/categories/terminal.html">terminal</a>
       
-        <a class="tag" href="/?tag=cli">cli</a>
+        <a class="tag" href="/categories/cli.html">cli</a>
       
-        <a class="tag" href="/?tag=ansi">ansi</a>
+        <a class="tag" href="/categories/ansi.html">ansi</a>
       
-        <a class="tag" href="/?tag=styling">styling</a>
+        <a class="tag" href="/categories/styling.html">styling</a>
       
-        <a class="tag" href="/?tag=prompts">prompts</a>
+        <a class="tag" href="/categories/prompts.html">prompts</a>
       
-        <a class="tag" href="/?tag=widgets">widgets</a>
+        <a class="tag" href="/categories/widgets.html">widgets</a>
       
-        <a class="tag" href="/?tag=library">library</a>
+        <a class="tag" href="/categories/library.html">library</a>
       
-        <a class="tag" href="/?tag=gum">gum</a>
+        <a class="tag" href="/categories/gum.html">gum</a>
       
     </div>
   </section>
@@ -123,15 +139,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>adh</dd>
-          <dt>Owner</dt> <dd>cheeseonamonkey</dd>
+          <dt>Owner</dt> <dd><a href="/author/cheeseonamonkey.html">cheeseonamonkey</a></dd>
           <dt>License</dt> <dd>MIT+</dd>
           <dt>Last commit</dt> <dd>2026-12-20</dd>
           <dt>Stars</dt> <dd>1</dd>
           <dt>Asset downloads</dt> <dd><a href="#releases">1</a></dd>
           <dt>Forks</dt> <dd>0</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/cheeseonamonkey/nim-ngum/releases/tag/v0.4.0">v0.4.0</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.0.0</dd>
+          <dt>Development</dt> <dd>0.4.0</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/cheeseonamonkey/nim-ngum/releases/tag/v0.4.0">v0.4.0</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v0.4.0</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/cheeseonamonkey/nim-ngum/blob/HEAD/ngum.nimble">ngum.nimble</a></dd>
           
         </dl>
@@ -139,7 +160,7 @@
       
         <details class="related">
           <summary>Requirements (3)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
             
@@ -156,12 +177,31 @@
           <ul><li><a href="/pkg/mini_nim_agent.html">mini_nim_agent</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/ngum.xml">RSS</a> · <a href="/feed/pkg/ngum.atom.xml">Atom</a> · <a href="/api/v1/packages/ngum.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/ngum/version.svg" alt="Nim Directory · v0.4.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/ngum/version.svg)](https://nimble.eu.org/pkg/ngum.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/ngum/used.svg" alt="used by · 1">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/ngum/used.svg)](https://nimble.eu.org/pkg/ngum.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/ngum/nim.svg" alt="Nim · &gt;= 2.0.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/ngum/nim.svg)](https://nimble.eu.org/pkg/ngum.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/ngum/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/ngum/docs.svg)](https://nimble.eu.org/pkg/ngum.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/ngum/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/ngum/coverage.svg)](https://nimble.eu.org/pkg/ngum.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/ngum/dependencies.svg" alt="dependencies · 2">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/ngum/dependencies.svg)](https://nimble.eu.org/pkg/ngum.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/ngum/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/ngum/builds.svg)](https://nimble.eu.org/pkg/ngum.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=ngum">Examples <span>4</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>1</span></a>
         
         <a href="https://github.com/cheeseonamonkey/nim-ngum/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -178,6 +218,10 @@
     <p><a href="#releases">1 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
   
   
+  <div class="ix"><p>Registered in Nimble on 2026-12-04.</p><details><summary>Registry history</summary><div class="ix-table"><div class="ix-scroll" tabindex="0" role="region" aria-label="Date, Rename, Tag changes">
+    <table><thead><tr><th scope="col">Date</th><th scope="col">Rename</th><th scope="col">Tag changes</th></tr></thead>
+    <tbody><tr><td>2026-12-05</td><td>—</td><td>+gum, +library</td></tr></tbody></table>
+  </div></div></details><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>1</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>18</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>1</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>1</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>4</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   <p>No historical observations available yet.</p>
 </section>
 
@@ -198,7 +242,7 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/cheeseonamonkey/nim-ngum/releases/tag/v0.4.0">v0.4.0</a><time datetime="2026-12-05">2026-12-05</time></td>
+          <td><a href="/versions/ngum/v0.4.0.html">v0.4.0</a> <a href="https://github.com/cheeseonamonkey/nim-ngum/releases/tag/v0.4.0" aria-label="Release notes for v0.4.0">↗</a><time datetime="2026-12-05">2026-12-05</time></td>
           <td>2026-12-05</td>
           <td>1</td>
           <td>100%</td>
@@ -210,6 +254,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>2</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>2</dd><dt>Maximum depth</dt><dd>1</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>1</dd></dl>
+    
+    
+    <a href="/compare.html?packages=ngum#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to ngum</h3><ul><li><a href="/pkg/terminal_style.html">terminal_style</a> <small>#terminal</small></li><li><a href="/pkg/terminal_widgets.html">terminal_widgets</a> <small>#tui</small></li><li><a href="/pkg/terminal_prompt.html">terminal_prompt</a> <small>#tui</small></li></ul><a href="/compare.html?packages=ngum,terminal_style,terminal_widgets,terminal_prompt">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/terminal_layout.html">terminal_layout</a> <small>#tui</small></li><li><a href="/pkg/terminal_deck.html">terminal_deck</a> <small>#tui</small></li><li><a href="/pkg/illview.html">illview</a> <small>#tui</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/cliprompts.html">cliprompts</a> <small>#terminal</small></li><li><a href="/pkg/celina.html">celina</a> <small>uses unicodedb</small></li><li><a href="/pkg/nimwave.html">nimwave</a> <small>#tui</small></li></ul></section><section><h3>Other projects by this owner</h3><ul><li><a href="/pkg/nlp.html">nlp</a></li><li><a href="/pkg/mini_nim_agent.html">mini_nim_agent</a></li><li><a href="/pkg/nimaroma.html">nimaroma</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-ngum">ngum</h1>
@@ -379,7 +428,16 @@ step from creating a GitHub release.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

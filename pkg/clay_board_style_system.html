@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,30 +59,37 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:clay_board_style_system"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:clay_board_style_system"
            data-pagefind-sort="catalog:395" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">clay_board_style_system</h1>
-      <span class="version">0.10.0</span>
+      <h1 itemprop="name">clay_board_style_system</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/puffball1567/clay-board-style-system">
+      <span class="version">dev 0.10.0</span>
       
       
     </div>
-    <p>A CSS-inspired primitive engine for native GUI toolkits.</p>
+    <p itemprop="description">A CSS-inspired primitive engine for native GUI toolkits.</p>
+    <div class="package-actions">
+      <button type="button" data-follow="clay_board_style_system" hidden>☆ Follow</button>
+      <button type="button" data-compare="clay_board_style_system">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=gui">gui</a>
+        <a class="tag" href="/categories/gui.html">gui</a>
       
-        <a class="tag" href="/?tag=native-ui">native-ui</a>
+        <a class="tag" href="/categories/native-ui.html">native-ui</a>
       
-        <a class="tag" href="/?tag=css-like">css-like</a>
+        <a class="tag" href="/categories/css-like.html">css-like</a>
       
-        <a class="tag" href="/?tag=style-system">style-system</a>
+        <a class="tag" href="/categories/style-system.html">style-system</a>
       
-        <a class="tag" href="/?tag=sdl3">sdl3</a>
+        <a class="tag" href="/categories/sdl3.html">sdl3</a>
       
-        <a class="tag" href="/?tag=c-abi">c-abi</a>
+        <a class="tag" href="/categories/c-abi.html">c-abi</a>
       
     </div>
   </section>
@@ -117,15 +133,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Clay Board Style System contributors</dd>
-          <dt>Owner</dt> <dd>puffball1567</dd>
+          <dt>Owner</dt> <dd><a href="/author/puffball1567.html">puffball1567</a></dd>
           <dt>License</dt> <dd>Apache-2.0</dd>
           <dt>Last commit</dt> <dd>2026-12-21</dd>
           <dt>Stars</dt> <dd>10</dd>
           <dt>Asset downloads</dt> <dd><a href="#releases">16</a></dd>
           <dt>Forks</dt> <dd>0</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.10.0">v0.10.0</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.2.0</dd>
+          <dt>Development</dt> <dd>0.10.0</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.10.0">v0.10.0</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v0.10.0</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/puffball1567/clay-board-style-system/blob/HEAD/clay_board_style_system.nimble">clay_board_style_system.nimble</a></dd>
           
         </dl>
@@ -133,7 +154,7 @@
       
         <details class="related">
           <summary>Requirements (2)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.2.0</a></li>
             
@@ -143,12 +164,31 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/clay_board_style_system.xml">RSS</a> · <a href="/feed/pkg/clay_board_style_system.atom.xml">Atom</a> · <a href="/api/v1/packages/clay_board_style_system.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/clay_board_style_system/version.svg" alt="Nim Directory · v0.10.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/clay_board_style_system/version.svg)](https://nimble.eu.org/pkg/clay_board_style_system.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/clay_board_style_system/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/clay_board_style_system/used.svg)](https://nimble.eu.org/pkg/clay_board_style_system.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/clay_board_style_system/nim.svg" alt="Nim · &gt;= 2.2.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/clay_board_style_system/nim.svg)](https://nimble.eu.org/pkg/clay_board_style_system.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/clay_board_style_system/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/clay_board_style_system/docs.svg)](https://nimble.eu.org/pkg/clay_board_style_system.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/clay_board_style_system/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/clay_board_style_system/coverage.svg)](https://nimble.eu.org/pkg/clay_board_style_system.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/clay_board_style_system/dependencies.svg" alt="dependencies · 1">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/clay_board_style_system/dependencies.svg)](https://nimble.eu.org/pkg/clay_board_style_system.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/clay_board_style_system/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/clay_board_style_system/builds.svg)](https://nimble.eu.org/pkg/clay_board_style_system.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=clay_board_style_system">Examples <span>1</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>24</span></a>
         
         <a href="https://github.com/puffball1567/clay-board-style-system/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -165,6 +205,7 @@
     <p><a href="#releases">16 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
   
   
+  <div class="ix"><p>Registered in Nimble on 2026-08-03.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>24</dd></div><div><dt>Median days apart</dt><dd>1</dd></div><div><dt>Days since last</dt><dd>2</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>1</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   <p>No historical observations available yet.</p>
 </section>
 
@@ -185,168 +226,168 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.10.0">v0.10.0</a><time datetime="2026-12-21">2026-12-21</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.10.0.html">v0.10.0</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.10.0" aria-label="Release notes for v0.10.0">↗</a><time datetime="2026-12-21">2026-12-21</time></td>
           <td>2026-12-21</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.9.0">v0.9.0</a><time datetime="2026-12-18">2026-12-18</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.9.0.html">v0.9.0</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.9.0" aria-label="Release notes for v0.9.0">↗</a><time datetime="2026-12-18">2026-12-18</time></td>
           <td>2026-12-18</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.8.0">v0.8.0</a><time datetime="2026-12-14">2026-12-14</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.8.0.html">v0.8.0</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.8.0" aria-label="Release notes for v0.8.0">↗</a><time datetime="2026-12-14">2026-12-14</time></td>
           <td>2026-12-14</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.7.2">v0.7.2</a><time datetime="2026-10-12">2026-10-12</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.7.2.html">v0.7.2</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.7.2" aria-label="Release notes for v0.7.2">↗</a><time datetime="2026-10-12">2026-10-12</time></td>
           <td>2026-10-12</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.7.1">v0.7.1</a><time datetime="2026-09-20">2026-09-20</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.7.1.html">v0.7.1</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.7.1" aria-label="Release notes for v0.7.1">↗</a><time datetime="2026-09-20">2026-09-20</time></td>
           <td>2026-09-20</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.7.0">v0.7.0</a><time datetime="2026-09-19">2026-09-19</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.7.0.html">v0.7.0</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.7.0" aria-label="Release notes for v0.7.0">↗</a><time datetime="2026-09-19">2026-09-19</time></td>
           <td>2026-09-19</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.6.0">v0.6.0</a><time datetime="2026-08-28">2026-08-28</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.6.0.html">v0.6.0</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.6.0" aria-label="Release notes for v0.6.0">↗</a><time datetime="2026-08-28">2026-08-28</time></td>
           <td>2026-08-28</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.5.0">v0.5.0</a><time datetime="2026-08-18">2026-08-18</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.5.0.html">v0.5.0</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.5.0" aria-label="Release notes for v0.5.0">↗</a><time datetime="2026-08-18">2026-08-18</time></td>
           <td>2026-08-18</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.4.2">v0.4.2</a><time datetime="2026-08-13">2026-08-13</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.4.2.html">v0.4.2</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.4.2" aria-label="Release notes for v0.4.2">↗</a><time datetime="2026-08-13">2026-08-13</time></td>
           <td>2026-08-13</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.4.1">v0.4.1</a><time datetime="2026-08-12">2026-08-12</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.4.1.html">v0.4.1</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.4.1" aria-label="Release notes for v0.4.1">↗</a><time datetime="2026-08-12">2026-08-12</time></td>
           <td>2026-08-12</td>
           <td>16</td>
           <td>100%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.4.0">v0.4.0</a><time datetime="2026-08-11">2026-08-11</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.4.0.html">v0.4.0</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.4.0" aria-label="Release notes for v0.4.0">↗</a><time datetime="2026-08-11">2026-08-11</time></td>
           <td>2026-08-11</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.3.2">v0.3.2</a><time datetime="2026-08-04">2026-08-04</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.3.2.html">v0.3.2</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.3.2" aria-label="Release notes for v0.3.2">↗</a><time datetime="2026-08-04">2026-08-04</time></td>
           <td>2026-08-04</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.3.1">v0.3.1</a><time datetime="2026-08-04">2026-08-04</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.3.1.html">v0.3.1</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.3.1" aria-label="Release notes for v0.3.1">↗</a><time datetime="2026-08-04">2026-08-04</time></td>
           <td>2026-08-04</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.3.0">v0.3.0</a><time datetime="2026-08-03">2026-08-03</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.3.0.html">v0.3.0</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.3.0" aria-label="Release notes for v0.3.0">↗</a><time datetime="2026-08-03">2026-08-03</time></td>
           <td>2026-08-03</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.2.0">v0.2.0</a><time datetime="2026-08-01">2026-08-01</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.2.0.html">v0.2.0</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.2.0" aria-label="Release notes for v0.2.0">↗</a><time datetime="2026-08-01">2026-08-01</time></td>
           <td>2026-08-01</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.1.8">v0.1.8</a><time datetime="2026-07-31">2026-07-31</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.1.8.html">v0.1.8</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.1.8" aria-label="Release notes for v0.1.8">↗</a><time datetime="2026-07-31">2026-07-31</time></td>
           <td>2026-07-31</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.1.7">v0.1.7</a><time datetime="2026-07-30">2026-07-30</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.1.7.html">v0.1.7</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.1.7" aria-label="Release notes for v0.1.7">↗</a><time datetime="2026-07-30">2026-07-30</time></td>
           <td>2026-07-30</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.1.4">v0.1.4</a><time datetime="2026-07-30">2026-07-30</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.1.6.html">v0.1.6</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.1.6" aria-label="Release notes for v0.1.6">↗</a><time datetime="2026-07-30">2026-07-30</time></td>
           <td>2026-07-30</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.1.6">v0.1.6</a><time datetime="2026-07-30">2026-07-30</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.1.5.html">v0.1.5</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.1.5" aria-label="Release notes for v0.1.5">↗</a><time datetime="2026-07-30">2026-07-30</time></td>
           <td>2026-07-30</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.1.5">v0.1.5</a><time datetime="2026-07-30">2026-07-30</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.1.4.html">v0.1.4</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.1.4" aria-label="Release notes for v0.1.4">↗</a><time datetime="2026-07-30">2026-07-30</time></td>
           <td>2026-07-30</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.1.3">v0.1.3</a><time datetime="2026-07-29">2026-07-29</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.1.3.html">v0.1.3</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.1.3" aria-label="Release notes for v0.1.3">↗</a><time datetime="2026-07-29">2026-07-29</time></td>
           <td>2026-07-29</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.1.2">v0.1.2</a><time datetime="2026-07-29">2026-07-29</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.1.2.html">v0.1.2</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.1.2" aria-label="Release notes for v0.1.2">↗</a><time datetime="2026-07-29">2026-07-29</time></td>
           <td>2026-07-29</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.1.1">v0.1.1</a><time datetime="2026-07-28">2026-07-28</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.1.1.html">v0.1.1</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.1.1" aria-label="Release notes for v0.1.1">↗</a><time datetime="2026-07-28">2026-07-28</time></td>
           <td>2026-07-28</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.1.0">v0.1.0</a><time datetime="2026-07-28">2026-07-28</time></td>
+          <td><a href="/versions/clay_board_style_system/v0.1.0.html">v0.1.0</a> <a href="https://github.com/puffball1567/clay-board-style-system/releases/tag/v0.1.0" aria-label="Release notes for v0.1.0">↗</a><time datetime="2026-07-28">2026-07-28</time></td>
           <td>2026-07-28</td>
           <td>—</td>
           <td>—</td>
@@ -358,6 +399,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>1</dd><dt>Transitive dependencies</dt><dd>1</dd><dt>Unique dependencies</dt><dd>2</dd><dt>Maximum depth</dt><dd>2</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=clay_board_style_system#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to clay_board_style_system</h3><ul><li><a href="/pkg/uirelays.html">uirelays</a> <small>#gui</small></li><li><a href="/pkg/nigui.html">nigui</a> <small>#gui</small></li><li><a href="/pkg/sdl3.html">sdl3</a> <small>#sdl3</small></li></ul><a href="/compare.html?packages=clay_board_style_system,uirelays,nigui,sdl3">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/nim2d.html">nim2d</a> <small>#sdl3</small></li><li><a href="/pkg/imguin.html">imguin</a> <small>#gui</small></li><li><a href="/pkg/Neel.html">Neel</a> <small>#gui</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/nimx.html">nimx</a> <small>#gui</small></li><li><a href="/pkg/nimtls.html">nimtls</a> <small>#c-abi</small></li><li><a href="/pkg/nimrad.html">nimrad</a> <small>#gui</small></li></ul></section><section><h3>Other projects by this owner</h3><ul><li><a href="/pkg/nifkit.html">nifkit</a></li><li><a href="/pkg/joubako.html">joubako</a></li><li><a href="/pkg/koutendb.html">koutendb</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-clay-board-style-system">Clay Board Style System</h1>
@@ -1063,7 +1109,16 @@ dynamically linked dependency notices are recorded in
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

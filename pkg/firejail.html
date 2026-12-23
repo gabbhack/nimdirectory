@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,36 +59,43 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:firejail"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:firejail"
            data-pagefind-sort="catalog:741" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">firejail</h1>
-      <span class="version">0.5.5</span>
+      <h1 itemprop="name">firejail</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/juancarlospaco/nim-firejail">
+      <span class="version">dev 0.5.5</span>
       
       
     </div>
-    <p>Firejail wrapper for Nim, Isolate your Production App before its too late!</p>
+    <p itemprop="description">Firejail wrapper for Nim, Isolate your Production App before its too late!</p>
+    <div class="package-actions">
+      <button type="button" data-follow="firejail" hidden>☆ Follow</button>
+      <button type="button" data-compare="firejail">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=firejail">firejail</a>
+        <a class="tag" href="/categories/firejail.html">firejail</a>
       
-        <a class="tag" href="/?tag=security">security</a>
+        <a class="tag" href="/categories/security.html">security</a>
       
-        <a class="tag" href="/?tag=linux">linux</a>
+        <a class="tag" href="/categories/linux.html">linux</a>
       
-        <a class="tag" href="/?tag=isolation">isolation</a>
+        <a class="tag" href="/categories/isolation.html">isolation</a>
       
-        <a class="tag" href="/?tag=container">container</a>
+        <a class="tag" href="/categories/container.html">container</a>
       
-        <a class="tag" href="/?tag=infosec">infosec</a>
+        <a class="tag" href="/categories/infosec.html">infosec</a>
       
-        <a class="tag" href="/?tag=hardened">hardened</a>
+        <a class="tag" href="/categories/hardened.html">hardened</a>
       
-        <a class="tag" href="/?tag=sandbox">sandbox</a>
+        <a class="tag" href="/categories/sandbox.html">sandbox</a>
       
-        <a class="tag" href="/?tag=docker">docker</a>
+        <a class="tag" href="/categories/docker.html">docker</a>
       
     </div>
   </section>
@@ -123,14 +139,19 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Juan Carlos</dd>
-          <dt>Owner</dt> <dd>juancarlospaco</dd>
+          <dt>Owner</dt> <dd><a href="/author/juancarlospaco.html">juancarlospaco</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2023-06-06</dd>
           <dt>Stars</dt> <dd>25</dd>
           
           <dt>Forks</dt> <dd>2</dd>
+          <dt>Requires Nim</dt> <dd>&gt; 1.0.0</dd>
+          <dt>Development</dt> <dd>0.5.5</dd>
+          
+          
+          
           
           <dt>Manifest</dt> <dd><a href="https://github.com/juancarlospaco/nim-firejail/blob/HEAD/firejail.nimble">firejail.nimble</a></dd>
           
@@ -139,7 +160,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt; 1.0.0</a></li>
             
@@ -152,12 +173,31 @@
           <ul><li><a href="/pkg/nimwc.html">nimwc</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/firejail.xml">RSS</a> · <a href="/feed/pkg/firejail.atom.xml">Atom</a> · <a href="/api/v1/packages/firejail.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/firejail/version.svg" alt="Nim Directory · dev 0.5.5">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/firejail/version.svg)](https://nimble.eu.org/pkg/firejail.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/firejail/used.svg" alt="used by · 1">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/firejail/used.svg)](https://nimble.eu.org/pkg/firejail.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/firejail/nim.svg" alt="Nim · &gt; 1.0.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/firejail/nim.svg)](https://nimble.eu.org/pkg/firejail.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/firejail/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/firejail/docs.svg)](https://nimble.eu.org/pkg/firejail.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/firejail/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/firejail/coverage.svg)](https://nimble.eu.org/pkg/firejail.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/firejail/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/firejail/dependencies.svg)](https://nimble.eu.org/pkg/firejail.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/firejail/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/firejail/builds.svg)](https://nimble.eu.org/pkg/firejail.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=firejail">Examples <span>1</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           
         
         <a href="https://github.com/juancarlospaco/nim-firejail/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -199,10 +239,16 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2019-01-31.</p><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>1</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>1</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>1</dd></dl>
+    
+    
+    <a href="/compare.html?packages=firejail#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to firejail</h3><ul><li><a href="/pkg/chalk.html">chalk</a> <small>#security</small></li><li><a href="/pkg/dhbp.html">dhbp</a> <small>#docker</small></li><li><a href="/pkg/sandwall.html">sandwall</a> <small>#security</small></li></ul><a href="/compare.html?packages=firejail,chalk,dhbp,sandwall">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/datetime2human.html">datetime2human</a> <small>1 shared consumer</small></li><li><a href="/pkg/packedjson.html">packedjson</a> <small>1 shared consumer</small></li><li><a href="/pkg/bcrypt.html">bcrypt</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/useradd.html">useradd</a> <small>#security</small></li><li><a href="/pkg/constantine.html">constantine</a> <small>#security</small></li><li><a href="/pkg/uing.html">uing</a> <small>#linux</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/nim.html">nim</a> <small>its</small></li><li><a href="/pkg/iconbundler.html">iconbundler</a> <small>#linux</small></li><li><a href="/pkg/stew.html">stew</a> <small>too</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/tinyfiledialogs.html">tinyfiledialogs</a></li><li><a href="/pkg/chonker.html">chonker</a></li><li><a href="/pkg/css_html_minify.html">css_html_minify</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-firejail">Firejail</h1>
@@ -344,7 +390,16 @@ Firejail by default is more strict than Docker.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

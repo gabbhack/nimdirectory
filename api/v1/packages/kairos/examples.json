@@ -1,0 +1,1 @@
+[{"id":"kairos-2feed707bfb20751","package":"kairos","code":"import kairos\n\nproc onRequest(req: Request): Future[void] {.gcsafe, async.} =\n  req.send(Http200, \"Hello from Kairos!\")\n\nrun(onRequest, initSettings(port = Port(8080), numThreads = 4))","imports":["kairos"],"url":"/examples/?example=kairos-2feed707bfb20751"}]

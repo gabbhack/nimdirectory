@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,28 +59,35 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:koichiro"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:koichiro"
            data-pagefind-sort="catalog:1169" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">koichiro</h1>
-      <span class="version">0.5.2</span>
+      <h1 itemprop="name">koichiro</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/puffball1567/koichiro">
+      <span class="version">dev 0.5.2</span>
       
       
     </div>
-    <p>Annotation-driven static memory-safety checker for C and C++.</p>
+    <p itemprop="description">Annotation-driven static memory-safety checker for C and C++.</p>
+    <div class="package-actions">
+      <button type="button" data-follow="koichiro" hidden>☆ Follow</button>
+      <button type="button" data-compare="koichiro">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=static-analysis">static-analysis</a>
+        <a class="tag" href="/categories/static-analysis.html">static-analysis</a>
       
-        <a class="tag" href="/?tag=memory-safety">memory-safety</a>
+        <a class="tag" href="/categories/memory-safety.html">memory-safety</a>
       
-        <a class="tag" href="/?tag=c">c</a>
+        <a class="tag" href="/categories/c.html">c</a>
       
-        <a class="tag" href="/?tag=cpp">cpp</a>
+        <a class="tag" href="/categories/cpp.html">cpp</a>
       
-        <a class="tag" href="/?tag=cli">cli</a>
+        <a class="tag" href="/categories/cli.html">cli</a>
       
     </div>
   </section>
@@ -115,15 +131,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>puffball1567</dd>
-          <dt>Owner</dt> <dd>puffball1567</dd>
+          <dt>Owner</dt> <dd><a href="/author/puffball1567.html">puffball1567</a></dd>
           <dt>License</dt> <dd>Apache-2.0</dd>
           <dt>Last commit</dt> <dd>2026-12-21</dd>
           <dt>Stars</dt> <dd>4</dd>
           <dt>Asset downloads</dt> <dd><a href="#releases">108</a></dd>
           <dt>Forks</dt> <dd>0</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/puffball1567/koichiro/releases/tag/v0.5.2">v0.5.2</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.2.0</dd>
+          <dt>Development</dt> <dd>0.5.2</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/puffball1567/koichiro/releases/tag/v0.5.2">v0.5.2</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v0.5.2</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/puffball1567/koichiro/blob/HEAD/koichiro.nimble">koichiro.nimble</a></dd>
           
         </dl>
@@ -131,7 +152,7 @@
       
         <details class="related">
           <summary>Requirements (2)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.2.0</a></li>
             
@@ -141,12 +162,31 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/koichiro.xml">RSS</a> · <a href="/feed/pkg/koichiro.atom.xml">Atom</a> · <a href="/api/v1/packages/koichiro.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/koichiro/version.svg" alt="Nim Directory · v0.5.2">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/koichiro/version.svg)](https://nimble.eu.org/pkg/koichiro.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/koichiro/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/koichiro/used.svg)](https://nimble.eu.org/pkg/koichiro.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/koichiro/nim.svg" alt="Nim · &gt;= 2.2.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/koichiro/nim.svg)](https://nimble.eu.org/pkg/koichiro.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/koichiro/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/koichiro/docs.svg)](https://nimble.eu.org/pkg/koichiro.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/koichiro/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/koichiro/coverage.svg)](https://nimble.eu.org/pkg/koichiro.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/koichiro/dependencies.svg" alt="dependencies · 1">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/koichiro/dependencies.svg)](https://nimble.eu.org/pkg/koichiro.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/koichiro/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/koichiro/builds.svg)](https://nimble.eu.org/pkg/koichiro.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>18</span></a>
         
         <a href="https://github.com/puffball1567/koichiro/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -163,6 +203,7 @@
     <p><a href="#releases">108 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
   
   
+  <div class="ix"><p>Registered in Nimble on 2026-12-16.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>18</dd></div><div><dt>Median days apart</dt><dd>1</dd></div><div><dt>Days since last</dt><dd>2</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   <p>No historical observations available yet.</p>
 </section>
 
@@ -196,126 +237,126 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/koichiro/releases/tag/v0.5.2">v0.5.2</a><time datetime="2026-12-21">2026-12-21</time></td>
+          <td><a href="/versions/koichiro/v0.5.2.html">v0.5.2</a> <a href="https://github.com/puffball1567/koichiro/releases/tag/v0.5.2" aria-label="Release notes for v0.5.2">↗</a><time datetime="2026-12-21">2026-12-21</time></td>
           <td>2026-12-21</td>
           <td>10</td>
           <td>9.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/koichiro/releases/tag/v0.5.1">v0.5.1</a><time datetime="2026-12-20">2026-12-20</time></td>
+          <td><a href="/versions/koichiro/v0.5.1.html">v0.5.1</a> <a href="https://github.com/puffball1567/koichiro/releases/tag/v0.5.1" aria-label="Release notes for v0.5.1">↗</a><time datetime="2026-12-20">2026-12-20</time></td>
           <td>2026-12-20</td>
           <td>10</td>
           <td>9.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/koichiro/releases/tag/v0.5.0">v0.5.0</a><time datetime="2026-12-20">2026-12-20</time></td>
+          <td><a href="/versions/koichiro/v0.5.0.html">v0.5.0</a> <a href="https://github.com/puffball1567/koichiro/releases/tag/v0.5.0" aria-label="Release notes for v0.5.0">↗</a><time datetime="2026-12-20">2026-12-20</time></td>
           <td>2026-12-20</td>
           <td>10</td>
           <td>9.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/koichiro/releases/tag/v0.4.4">v0.4.4</a><time datetime="2026-12-14">2026-12-14</time></td>
+          <td><a href="/versions/koichiro/v0.4.4.html">v0.4.4</a> <a href="https://github.com/puffball1567/koichiro/releases/tag/v0.4.4" aria-label="Release notes for v0.4.4">↗</a><time datetime="2026-12-14">2026-12-14</time></td>
           <td>2026-12-14</td>
           <td>11</td>
           <td>10.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/koichiro/releases/tag/v0.4.3">v0.4.3</a><time datetime="2026-12-12">2026-12-12</time></td>
+          <td><a href="/versions/koichiro/v0.4.3.html">v0.4.3</a> <a href="https://github.com/puffball1567/koichiro/releases/tag/v0.4.3" aria-label="Release notes for v0.4.3">↗</a><time datetime="2026-12-12">2026-12-12</time></td>
           <td>2026-12-12</td>
           <td>6</td>
           <td>5.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/koichiro/releases/tag/v0.4.2">v0.4.2</a><time datetime="2026-12-11">2026-12-11</time></td>
+          <td><a href="/versions/koichiro/v0.4.2.html">v0.4.2</a> <a href="https://github.com/puffball1567/koichiro/releases/tag/v0.4.2" aria-label="Release notes for v0.4.2">↗</a><time datetime="2026-12-11">2026-12-11</time></td>
           <td>2026-12-11</td>
           <td>6</td>
           <td>5.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/koichiro/releases/tag/v0.4.1">v0.4.1</a><time datetime="2026-12-10">2026-12-10</time></td>
+          <td><a href="/versions/koichiro/v0.4.1.html">v0.4.1</a> <a href="https://github.com/puffball1567/koichiro/releases/tag/v0.4.1" aria-label="Release notes for v0.4.1">↗</a><time datetime="2026-12-10">2026-12-10</time></td>
           <td>2026-12-10</td>
           <td>9</td>
           <td>8.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/koichiro/releases/tag/v0.4.0">v0.4.0</a><time datetime="2026-12-09">2026-12-09</time></td>
+          <td><a href="/versions/koichiro/v0.4.0.html">v0.4.0</a> <a href="https://github.com/puffball1567/koichiro/releases/tag/v0.4.0" aria-label="Release notes for v0.4.0">↗</a><time datetime="2026-12-09">2026-12-09</time></td>
           <td>2026-12-09</td>
           <td>7</td>
           <td>6.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/koichiro/releases/tag/v0.3.4">v0.3.4</a><time datetime="2026-12-09">2026-12-09</time></td>
+          <td><a href="/versions/koichiro/v0.3.4.html">v0.3.4</a> <a href="https://github.com/puffball1567/koichiro/releases/tag/v0.3.4" aria-label="Release notes for v0.3.4">↗</a><time datetime="2026-12-09">2026-12-09</time></td>
           <td>2026-12-09</td>
           <td>6</td>
           <td>5.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/koichiro/releases/tag/v0.3.3">v0.3.3</a><time datetime="2026-12-07">2026-12-07</time></td>
+          <td><a href="/versions/koichiro/v0.3.3.html">v0.3.3</a> <a href="https://github.com/puffball1567/koichiro/releases/tag/v0.3.3" aria-label="Release notes for v0.3.3">↗</a><time datetime="2026-12-07">2026-12-07</time></td>
           <td>2026-12-07</td>
           <td>10</td>
           <td>9.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/koichiro/releases/tag/v0.3.2">v0.3.2</a><time datetime="2026-12-06">2026-12-06</time></td>
+          <td><a href="/versions/koichiro/v0.3.2.html">v0.3.2</a> <a href="https://github.com/puffball1567/koichiro/releases/tag/v0.3.2" aria-label="Release notes for v0.3.2">↗</a><time datetime="2026-12-06">2026-12-06</time></td>
           <td>2026-12-06</td>
           <td>10</td>
           <td>9.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/koichiro/releases/tag/v0.3.1">v0.3.1</a><time datetime="2026-12-05">2026-12-05</time></td>
+          <td><a href="/versions/koichiro/v0.3.1.html">v0.3.1</a> <a href="https://github.com/puffball1567/koichiro/releases/tag/v0.3.1" aria-label="Release notes for v0.3.1">↗</a><time datetime="2026-12-05">2026-12-05</time></td>
           <td>2026-12-05</td>
           <td>13</td>
           <td>12.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/koichiro/releases/tag/v0.3.0">v0.3.0</a><time datetime="2026-12-01">2026-12-01</time></td>
+          <td><a href="/versions/koichiro/v0.3.0.html">v0.3.0</a> <a href="https://github.com/puffball1567/koichiro/releases/tag/v0.3.0" aria-label="Release notes for v0.3.0">↗</a><time datetime="2026-12-01">2026-12-01</time></td>
           <td>2026-12-01</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/koichiro/releases/tag/v0.2.0">v0.2.0</a><time datetime="2026-11-23">2026-11-23</time></td>
+          <td><a href="/versions/koichiro/v0.2.0.html">v0.2.0</a> <a href="https://github.com/puffball1567/koichiro/releases/tag/v0.2.0" aria-label="Release notes for v0.2.0">↗</a><time datetime="2026-11-23">2026-11-23</time></td>
           <td>2026-11-23</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/koichiro/releases/tag/v0.1.3">v0.1.3</a><time datetime="2026-11-17">2026-11-17</time></td>
+          <td><a href="/versions/koichiro/v0.1.3.html">v0.1.3</a> <a href="https://github.com/puffball1567/koichiro/releases/tag/v0.1.3" aria-label="Release notes for v0.1.3">↗</a><time datetime="2026-11-17">2026-11-17</time></td>
           <td>2026-11-17</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/koichiro/releases/tag/v0.1.2">v0.1.2</a><time datetime="2026-11-15">2026-11-15</time></td>
+          <td><a href="/versions/koichiro/v0.1.2.html">v0.1.2</a> <a href="https://github.com/puffball1567/koichiro/releases/tag/v0.1.2" aria-label="Release notes for v0.1.2">↗</a><time datetime="2026-11-15">2026-11-15</time></td>
           <td>2026-11-15</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/koichiro/releases/tag/v0.1.1">v0.1.1</a><time datetime="2026-11-13">2026-11-13</time></td>
+          <td><a href="/versions/koichiro/v0.1.1.html">v0.1.1</a> <a href="https://github.com/puffball1567/koichiro/releases/tag/v0.1.1" aria-label="Release notes for v0.1.1">↗</a><time datetime="2026-11-13">2026-11-13</time></td>
           <td>2026-11-13</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/puffball1567/koichiro/releases/tag/v0.1.0">v0.1.0</a><time datetime="2026-11-12">2026-11-12</time></td>
+          <td><a href="/versions/koichiro/v0.1.0.html">v0.1.0</a> <a href="https://github.com/puffball1567/koichiro/releases/tag/v0.1.0" aria-label="Release notes for v0.1.0">↗</a><time datetime="2026-11-12">2026-11-12</time></td>
           <td>2026-11-12</td>
           <td>—</td>
           <td>—</td>
@@ -327,6 +368,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>1</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>1</dd><dt>Maximum depth</dt><dd>1</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=koichiro#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to koichiro</h3><ul><li><a href="/pkg/ffi.html">ffi</a> <small>#c</small></li><li><a href="/pkg/nimalyzer.html">nimalyzer</a> <small>#cli</small></li><li><a href="/pkg/metacall.html">metacall</a> <small>#c</small></li></ul><a href="/compare.html?packages=koichiro,ffi,nimalyzer,metacall">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/genny.html">genny</a> <small>#c</small></li><li><a href="/pkg/nimony~aoughwl~serve.html">serve</a> <small>aoughwl · Nimony</small> <small>static</small></li><li><a href="/pkg/fragments.html">fragments</a> <small>#cpp</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/c2nim.html">c2nim</a> <small>#c</small></li><li><a href="/pkg/futhark.html">futhark</a> <small>#c</small></li><li><a href="/pkg/hunim.html">hunim</a> <small>#cli</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/koutendb.html">koutendb</a></li><li><a href="/pkg/nifkit.html">nifkit</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-koichiro">koichiro</h1>
@@ -1455,7 +1501,16 @@ other projects, and how it is licensed, is recorded in <a href="https://github.c
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

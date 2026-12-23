@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,26 +59,33 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:sandwall"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:sandwall"
            data-pagefind-sort="catalog:2349" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">sandwall</h1>
-      <span class="version">0.5.41</span>
+      <h1 itemprop="name">sandwall</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/capocasa/sandwall">
+      <span class="version">dev 0.5.41</span>
       
       
     </div>
-    <p>A process-level filesystem sandbox backed by OS-native primitives (Landlock, Seatbelt, Windows ACLs)</p>
+    <p itemprop="description">A process-level filesystem sandbox backed by OS-native primitives (Landlock, Seatbelt, Windows ACLs)</p>
+    <div class="package-actions">
+      <button type="button" data-follow="sandwall" hidden>☆ Follow</button>
+      <button type="button" data-compare="sandwall">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=landlock">landlock</a>
+        <a class="tag" href="/categories/landlock.html">landlock</a>
       
-        <a class="tag" href="/?tag=seatbelt">seatbelt</a>
+        <a class="tag" href="/categories/seatbelt.html">seatbelt</a>
       
-        <a class="tag" href="/?tag=sandbox">sandbox</a>
+        <a class="tag" href="/categories/sandbox.html">sandbox</a>
       
-        <a class="tag" href="/?tag=security">security</a>
+        <a class="tag" href="/categories/security.html">security</a>
       
     </div>
   </section>
@@ -113,15 +129,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Carlo Capocasa</dd>
-          <dt>Owner</dt> <dd>capocasa</dd>
+          <dt>Owner</dt> <dd><a href="/author/capocasa.html">capocasa</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-12-21</dd>
           <dt>Stars</dt> <dd>1</dd>
           <dt>Asset downloads</dt> <dd><a href="#releases">126</a></dd>
           <dt>Forks</dt> <dd>0</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.37">0.5.37</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.0.0</dd>
+          <dt>Development</dt> <dd>0.5.41</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.37">0.5.37</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>0.5.37</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/capocasa/sandwall/blob/HEAD/sandwall.nimble">sandwall.nimble</a></dd>
           
         </dl>
@@ -129,7 +150,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
             
@@ -142,12 +163,31 @@
           <ul><li><a href="/pkg/threecode.html">threecode</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/sandwall.xml">RSS</a> · <a href="/feed/pkg/sandwall.atom.xml">Atom</a> · <a href="/api/v1/packages/sandwall.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/sandwall/version.svg" alt="Nim Directory · 0.5.37">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/sandwall/version.svg)](https://nimble.eu.org/pkg/sandwall.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/sandwall/used.svg" alt="used by · 1">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/sandwall/used.svg)](https://nimble.eu.org/pkg/sandwall.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/sandwall/nim.svg" alt="Nim · &gt;= 2.0.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/sandwall/nim.svg)](https://nimble.eu.org/pkg/sandwall.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/sandwall/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/sandwall/docs.svg)](https://nimble.eu.org/pkg/sandwall.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/sandwall/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/sandwall/coverage.svg)](https://nimble.eu.org/pkg/sandwall.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/sandwall/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/sandwall/dependencies.svg)](https://nimble.eu.org/pkg/sandwall.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/sandwall/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/sandwall/builds.svg)](https://nimble.eu.org/pkg/sandwall.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=sandwall">Examples <span>5</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>37</span></a>
         
         <a href="https://github.com/capocasa/sandwall/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -164,6 +204,7 @@
     <p><a href="#releases">126 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
   
   
+  <div class="ix"><p>Registered in Nimble on 2026-08-07.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>37</dd></div><div><dt>Median days apart</dt><dd>1.5</dd></div><div><dt>Days since last</dt><dd>6</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>1</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>1</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>5</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   <p>No historical observations available yet.</p>
 </section>
 
@@ -197,259 +238,259 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.37">0.5.37</a><time datetime="2026-12-17">2026-12-17</time></td>
+          <td><a href="/versions/sandwall/0.5.37.html">0.5.37</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.37" aria-label="Release notes for 0.5.37">↗</a><time datetime="2026-12-17">2026-12-17</time></td>
           <td>2026-12-17</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.36">0.5.36</a><time datetime="2026-12-17">2026-12-17</time></td>
+          <td><a href="/versions/sandwall/0.5.36.html">0.5.36</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.36" aria-label="Release notes for 0.5.36">↗</a><time datetime="2026-12-17">2026-12-17</time></td>
           <td>2026-12-17</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.35">0.5.35</a><time datetime="2026-12-17">2026-12-17</time></td>
+          <td><a href="/versions/sandwall/0.5.35.html">0.5.35</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.35" aria-label="Release notes for 0.5.35">↗</a><time datetime="2026-12-17">2026-12-17</time></td>
           <td>2026-12-17</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.34">0.5.34</a><time datetime="2026-12-17">2026-12-17</time></td>
+          <td><a href="/versions/sandwall/0.5.34.html">0.5.34</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.34" aria-label="Release notes for 0.5.34">↗</a><time datetime="2026-12-17">2026-12-17</time></td>
           <td>2026-12-17</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.33">0.5.33</a><time datetime="2026-12-17">2026-12-17</time></td>
+          <td><a href="/versions/sandwall/0.5.33.html">0.5.33</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.33" aria-label="Release notes for 0.5.33">↗</a><time datetime="2026-12-17">2026-12-17</time></td>
           <td>2026-12-17</td>
           <td>4</td>
           <td>3.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.32">0.5.32</a><time datetime="2026-12-17">2026-12-17</time></td>
+          <td><a href="/versions/sandwall/0.5.32.html">0.5.32</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.32" aria-label="Release notes for 0.5.32">↗</a><time datetime="2026-12-17">2026-12-17</time></td>
           <td>2026-12-17</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.30">0.5.30</a><time datetime="2026-12-13">2026-12-13</time></td>
+          <td><a href="/versions/sandwall/0.5.30.html">0.5.30</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.30" aria-label="Release notes for 0.5.30">↗</a><time datetime="2026-12-13">2026-12-13</time></td>
           <td>2026-12-13</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.29">0.5.29</a><time datetime="2026-12-13">2026-12-13</time></td>
+          <td><a href="/versions/sandwall/0.5.29.html">0.5.29</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.29" aria-label="Release notes for 0.5.29">↗</a><time datetime="2026-12-13">2026-12-13</time></td>
           <td>2026-12-13</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.28">0.5.28</a><time datetime="2026-12-13">2026-12-13</time></td>
+          <td><a href="/versions/sandwall/0.5.28.html">0.5.28</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.28" aria-label="Release notes for 0.5.28">↗</a><time datetime="2026-12-13">2026-12-13</time></td>
           <td>2026-12-13</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.27">0.5.27</a><time datetime="2026-12-13">2026-12-13</time></td>
+          <td><a href="/versions/sandwall/0.5.27.html">0.5.27</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.27" aria-label="Release notes for 0.5.27">↗</a><time datetime="2026-12-13">2026-12-13</time></td>
           <td>2026-12-13</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.26">0.5.26</a><time datetime="2026-12-13">2026-12-13</time></td>
+          <td><a href="/versions/sandwall/0.5.26.html">0.5.26</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.26" aria-label="Release notes for 0.5.26">↗</a><time datetime="2026-12-13">2026-12-13</time></td>
           <td>2026-12-13</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.25">0.5.25</a><time datetime="2026-12-10">2026-12-10</time></td>
+          <td><a href="/versions/sandwall/0.5.25.html">0.5.25</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.25" aria-label="Release notes for 0.5.25">↗</a><time datetime="2026-12-10">2026-12-10</time></td>
           <td>2026-12-10</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.24">0.5.24</a><time datetime="2026-12-09">2026-12-09</time></td>
+          <td><a href="/versions/sandwall/0.5.24.html">0.5.24</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.24" aria-label="Release notes for 0.5.24">↗</a><time datetime="2026-12-09">2026-12-09</time></td>
           <td>2026-12-09</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.23">0.5.23</a><time datetime="2026-12-08">2026-12-08</time></td>
+          <td><a href="/versions/sandwall/0.5.23.html">0.5.23</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.23" aria-label="Release notes for 0.5.23">↗</a><time datetime="2026-12-08">2026-12-08</time></td>
           <td>2026-12-08</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.22">0.5.22</a><time datetime="2026-12-07">2026-12-07</time></td>
+          <td><a href="/versions/sandwall/0.5.22.html">0.5.22</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.22" aria-label="Release notes for 0.5.22">↗</a><time datetime="2026-12-07">2026-12-07</time></td>
           <td>2026-12-07</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.21">0.5.21</a><time datetime="2026-12-03">2026-12-03</time></td>
+          <td><a href="/versions/sandwall/0.5.21.html">0.5.21</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.21" aria-label="Release notes for 0.5.21">↗</a><time datetime="2026-12-03">2026-12-03</time></td>
           <td>2026-12-03</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.20">0.5.20</a><time datetime="2026-12-01">2026-12-01</time></td>
+          <td><a href="/versions/sandwall/0.5.20.html">0.5.20</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.20" aria-label="Release notes for 0.5.20">↗</a><time datetime="2026-12-01">2026-12-01</time></td>
           <td>2026-12-01</td>
           <td>4</td>
           <td>3.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.19">0.5.19</a><time datetime="2026-11-25">2026-11-25</time></td>
+          <td><a href="/versions/sandwall/0.5.19.html">0.5.19</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.19" aria-label="Release notes for 0.5.19">↗</a><time datetime="2026-11-25">2026-11-25</time></td>
           <td>2026-11-25</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.18">0.5.18</a><time datetime="2026-11-25">2026-11-25</time></td>
+          <td><a href="/versions/sandwall/0.5.18.html">0.5.18</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.18" aria-label="Release notes for 0.5.18">↗</a><time datetime="2026-11-25">2026-11-25</time></td>
           <td>2026-11-25</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.17">0.5.17</a><time datetime="2026-11-25">2026-11-25</time></td>
+          <td><a href="/versions/sandwall/0.5.17.html">0.5.17</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.17" aria-label="Release notes for 0.5.17">↗</a><time datetime="2026-11-25">2026-11-25</time></td>
           <td>2026-11-25</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.15">0.5.15</a><time datetime="2026-11-20">2026-11-20</time></td>
+          <td><a href="/versions/sandwall/0.5.15.html">0.5.15</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.15" aria-label="Release notes for 0.5.15">↗</a><time datetime="2026-11-20">2026-11-20</time></td>
           <td>2026-11-20</td>
           <td>6</td>
           <td>4.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.14">0.5.14</a><time datetime="2026-11-11">2026-11-11</time></td>
+          <td><a href="/versions/sandwall/0.5.14.html">0.5.14</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.14" aria-label="Release notes for 0.5.14">↗</a><time datetime="2026-11-11">2026-11-11</time></td>
           <td>2026-11-11</td>
           <td>4</td>
           <td>3.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.13">0.5.13</a><time datetime="2026-11-09">2026-11-09</time></td>
+          <td><a href="/versions/sandwall/0.5.13.html">0.5.13</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.13" aria-label="Release notes for 0.5.13">↗</a><time datetime="2026-11-09">2026-11-09</time></td>
           <td>2026-11-09</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.12">0.5.12</a><time datetime="2026-10-19">2026-10-19</time></td>
+          <td><a href="/versions/sandwall/0.5.12.html">0.5.12</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.12" aria-label="Release notes for 0.5.12">↗</a><time datetime="2026-10-19">2026-10-19</time></td>
           <td>2026-10-19</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.11">0.5.11</a><time datetime="2026-10-15">2026-10-15</time></td>
+          <td><a href="/versions/sandwall/0.5.11.html">0.5.11</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.11" aria-label="Release notes for 0.5.11">↗</a><time datetime="2026-10-15">2026-10-15</time></td>
           <td>2026-10-15</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.10">0.5.10</a><time datetime="2026-10-14">2026-10-14</time></td>
+          <td><a href="/versions/sandwall/0.5.10.html">0.5.10</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.10" aria-label="Release notes for 0.5.10">↗</a><time datetime="2026-10-14">2026-10-14</time></td>
           <td>2026-10-14</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.9">0.5.9</a><time datetime="2026-10-12">2026-10-12</time></td>
+          <td><a href="/versions/sandwall/0.5.9.html">0.5.9</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.9" aria-label="Release notes for 0.5.9">↗</a><time datetime="2026-10-12">2026-10-12</time></td>
           <td>2026-10-12</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.8">0.5.8</a><time datetime="2026-09-16">2026-09-16</time></td>
+          <td><a href="/versions/sandwall/0.5.8.html">0.5.8</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.8" aria-label="Release notes for 0.5.8">↗</a><time datetime="2026-09-16">2026-09-16</time></td>
           <td>2026-09-16</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.7">0.5.7</a><time datetime="2026-09-11">2026-09-11</time></td>
+          <td><a href="/versions/sandwall/0.5.7.html">0.5.7</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.7" aria-label="Release notes for 0.5.7">↗</a><time datetime="2026-09-11">2026-09-11</time></td>
           <td>2026-09-11</td>
           <td>6</td>
           <td>4.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.6">0.5.6</a><time datetime="2026-09-11">2026-09-11</time></td>
+          <td><a href="/versions/sandwall/0.5.6.html">0.5.6</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.6" aria-label="Release notes for 0.5.6">↗</a><time datetime="2026-09-11">2026-09-11</time></td>
           <td>2026-09-11</td>
           <td>6</td>
           <td>4.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.4">0.5.4</a><time datetime="2026-08-18">2026-08-18</time></td>
+          <td><a href="/versions/sandwall/0.5.4.html">0.5.4</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.4" aria-label="Release notes for 0.5.4">↗</a><time datetime="2026-08-18">2026-08-18</time></td>
           <td>2026-08-18</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.2">0.5.2</a><time datetime="2026-08-16">2026-08-16</time></td>
+          <td><a href="/versions/sandwall/0.5.2.html">0.5.2</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.2" aria-label="Release notes for 0.5.2">↗</a><time datetime="2026-08-16">2026-08-16</time></td>
           <td>2026-08-16</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.1">0.5.1</a><time datetime="2026-08-16">2026-08-16</time></td>
+          <td><a href="/versions/sandwall/0.5.1.html">0.5.1</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.5.1" aria-label="Release notes for 0.5.1">↗</a><time datetime="2026-08-16">2026-08-16</time></td>
           <td>2026-08-16</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.2.7">0.2.7</a><time datetime="2026-08-13">2026-08-13</time></td>
+          <td><a href="/versions/sandwall/0.2.7.html">0.2.7</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.2.7" aria-label="Release notes for 0.2.7">↗</a><time datetime="2026-08-13">2026-08-13</time></td>
           <td>2026-08-13</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.2.6">0.2.6</a><time datetime="2026-08-11">2026-08-11</time></td>
+          <td><a href="/versions/sandwall/0.2.6.html">0.2.6</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.2.6" aria-label="Release notes for 0.2.6">↗</a><time datetime="2026-08-11">2026-08-11</time></td>
           <td>2026-08-11</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.2.5">0.2.5</a><time datetime="2026-08-10">2026-08-10</time></td>
+          <td><a href="/versions/sandwall/0.2.5.html">0.2.5</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.2.5" aria-label="Release notes for 0.2.5">↗</a><time datetime="2026-08-10">2026-08-10</time></td>
           <td>2026-08-10</td>
           <td>3</td>
           <td>2.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.2.4">0.2.4</a><time datetime="2026-08-08">2026-08-08</time></td>
+          <td><a href="/versions/sandwall/0.2.4.html">0.2.4</a> <a href="https://github.com/capocasa/sandwall/releases/tag/0.2.4" aria-label="Release notes for 0.2.4">↗</a><time datetime="2026-08-08">2026-08-08</time></td>
           <td>2026-08-08</td>
           <td>6</td>
           <td>4.8%</td>
@@ -461,6 +502,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>1</dd></dl>
+    
+    
+    <a href="/compare.html?packages=sandwall#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to sandwall</h3><ul><li><a href="/pkg/tnim.html">tnim</a> <small>#sandbox</small></li><li><a href="/pkg/nimsodium.html">nimsodium</a> <small>#security</small></li><li><a href="/pkg/keynub_licdongle.html">keynub_licdongle</a> <small>#security</small></li></ul><a href="/compare.html?packages=sandwall,tnim,nimsodium,keynub_licdongle">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/tinotify.html">tinotify</a> <small>1 shared consumer</small></li><li><a href="/pkg/unicodedb.html">unicodedb</a> <small>1 shared consumer</small></li><li><a href="/pkg/ttty.html">ttty</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/proven.html">proven</a> <small>#security</small></li><li><a href="/pkg/firejail.html">firejail</a> <small>#sandbox</small></li><li><a href="/pkg/uirelays.html">uirelays</a> <small>native</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/nimrm.html">nimrm</a> <small>#security</small></li><li><a href="/pkg/winrm.html">winrm</a> <small>#security</small></li><li><a href="/pkg/constantine.html">constantine</a> <small>#security</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/dmarcmaster.html">dmarcmaster</a></li><li><a href="/pkg/jill.html">jill</a></li><li><a href="/pkg/pharao.html">pharao</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-sandwall">sandwall</h1>
@@ -777,7 +823,16 @@ whitelisting.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

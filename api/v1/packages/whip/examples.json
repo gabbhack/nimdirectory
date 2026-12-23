@@ -1,0 +1,1 @@
+[{"id":"whip-20cda8ec98491aae","package":"whip","code":"import ../whip, sugar, json\n\nlet w = initWhip()\nw.onGet \"/json/{name}\", (w:Wreq) => w.send(%*{ \"name\": w.path(\"name\")})\nw.onGet \"/text/{name}\", (w:Wreq) => w.send(\"hello \" & w.path(\"name\"))\nw.start()","imports":["../whip","sugar","json"],"url":"/examples/?example=whip-20cda8ec98491aae"}]

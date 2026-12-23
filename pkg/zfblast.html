@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,26 +59,33 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:zfblast"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:zfblast"
            data-pagefind-sort="catalog:3035" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">zfblast</h1>
-      <span class="version">0.4.5</span>
+      <h1 itemprop="name">zfblast</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/zendbit/nim_zfblast">
+      <span class="version">dev 0.4.5</span>
       
       
     </div>
-    <p>High performance http server (https://tools.ietf.org/html/rfc2616) with persistent connection for nim language.</p>
+    <p itemprop="description">High performance http server (https://tools.ietf.org/html/rfc2616) with persistent connection for nim language.</p>
+    <div class="package-actions">
+      <button type="button" data-follow="zfblast" hidden>☆ Follow</button>
+      <button type="button" data-compare="zfblast">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=web">web</a>
+        <a class="tag" href="/categories/web.html">web</a>
       
-        <a class="tag" href="/?tag=http">http</a>
+        <a class="tag" href="/categories/http.html">http</a>
       
-        <a class="tag" href="/?tag=server">server</a>
+        <a class="tag" href="/categories/server.html">server</a>
       
-        <a class="tag" href="/?tag=asynchttpserver">asynchttpserver</a>
+        <a class="tag" href="/categories/asynchttpserver.html">asynchttpserver</a>
       
     </div>
   </section>
@@ -113,15 +129,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Amru Rosyada</dd>
-          <dt>Owner</dt> <dd>zendbit</dd>
+          <dt>Owner</dt> <dd><a href="/author/zendbit.html">zendbit</a></dd>
           <dt>License</dt> <dd>BSD</dd>
           <dt>Last commit</dt> <dd>2024-11-12</dd>
           <dt>Stars</dt> <dd>24</dd>
           
           <dt>Forks</dt> <dd>3</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/zendbit/nim_zfblast/releases/tag/abandoned">abandoned</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.0.0</dd>
+          <dt>Development</dt> <dd>0.4.5</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/zendbit/nim_zfblast/releases/tag/abandoned">abandoned</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>abandoned</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/zendbit/nim_zfblast/blob/HEAD/zfblast.nimble">zfblast.nimble</a></dd>
           
         </dl>
@@ -129,7 +150,7 @@
       
         <details class="related">
           <summary>Requirements (3)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
             
@@ -146,12 +167,31 @@
           <ul><li><a href="/pkg/zfcore.html">zfcore</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/zfblast.xml">RSS</a> · <a href="/feed/pkg/zfblast.atom.xml">Atom</a> · <a href="/api/v1/packages/zfblast.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/zfblast/version.svg" alt="Nim Directory · abandoned">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/zfblast/version.svg)](https://nimble.eu.org/pkg/zfblast.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/zfblast/used.svg" alt="used by · 1">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/zfblast/used.svg)](https://nimble.eu.org/pkg/zfblast.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/zfblast/nim.svg" alt="Nim · &gt;= 2.0.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/zfblast/nim.svg)](https://nimble.eu.org/pkg/zfblast.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/zfblast/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/zfblast/docs.svg)](https://nimble.eu.org/pkg/zfblast.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/zfblast/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/zfblast/coverage.svg)](https://nimble.eu.org/pkg/zfblast.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/zfblast/dependencies.svg" alt="dependencies · 2">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/zfblast/dependencies.svg)](https://nimble.eu.org/pkg/zfblast.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/zfblast/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/zfblast/builds.svg)](https://nimble.eu.org/pkg/zfblast.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=zfblast">Examples <span>1</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>31</span></a>
         
         <a href="https://github.com/zendbit/nim_zfblast/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -183,6 +223,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2020-03-12.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>648</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>2</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>1</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -195,217 +236,217 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/abandoned">abandoned</a><time datetime="2025-03-15">2025-03-15</time></td>
+          <td><a href="/versions/zfblast/abandoned.html">abandoned</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/abandoned" aria-label="Release notes for abandoned">↗</a><time datetime="2025-03-15">2025-03-15</time></td>
           <td>2025-03-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.4.5">v0.4.5</a><time datetime="2023-09-05">2023-09-05</time></td>
+          <td><a href="/versions/zfblast/v0.4.5.html">v0.4.5</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.4.5" aria-label="Release notes for v0.4.5">↗</a><time datetime="2023-09-05">2023-09-05</time></td>
           <td>2023-09-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.4.4">v0.4.4</a><time datetime="2023-08-30">2023-08-30</time></td>
+          <td><a href="/versions/zfblast/v0.4.4.html">v0.4.4</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.4.4" aria-label="Release notes for v0.4.4">↗</a><time datetime="2023-08-30">2023-08-30</time></td>
           <td>2023-08-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.4.3">v0.4.3</a><time datetime="2023-08-30">2023-08-30</time></td>
+          <td><a href="/versions/zfblast/v0.4.3.html">v0.4.3</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.4.3" aria-label="Release notes for v0.4.3">↗</a><time datetime="2023-08-30">2023-08-30</time></td>
           <td>2023-08-30</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.4.2">v0.4.2</a><time datetime="2023-07-26">2023-07-26</time></td>
+          <td><a href="/versions/zfblast/v0.4.2.html">v0.4.2</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.4.2" aria-label="Release notes for v0.4.2">↗</a><time datetime="2023-07-26">2023-07-26</time></td>
           <td>2023-07-26</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.4.1">v0.4.1</a><time datetime="2023-07-22">2023-07-22</time></td>
+          <td><a href="/versions/zfblast/v0.4.1.html">v0.4.1</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.4.1" aria-label="Release notes for v0.4.1">↗</a><time datetime="2023-07-22">2023-07-22</time></td>
           <td>2023-07-22</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.4.0">v0.4.0</a><time datetime="2023-07-14">2023-07-14</time></td>
+          <td><a href="/versions/zfblast/v0.4.0.html">v0.4.0</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.4.0" aria-label="Release notes for v0.4.0">↗</a><time datetime="2023-07-14">2023-07-14</time></td>
           <td>2023-07-14</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.3.1">v0.3.1</a><time datetime="2023-02-12">2023-02-12</time></td>
+          <td><a href="/versions/zfblast/v0.3.1.html">v0.3.1</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.3.1" aria-label="Release notes for v0.3.1">↗</a><time datetime="2023-02-12">2023-02-12</time></td>
           <td>2023-02-12</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.3.0">v0.3.0</a><time datetime="2023-02-10">2023-02-10</time></td>
+          <td><a href="/versions/zfblast/v0.3.0.html">v0.3.0</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.3.0" aria-label="Release notes for v0.3.0">↗</a><time datetime="2023-02-10">2023-02-10</time></td>
           <td>2023-02-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.2.8">v0.2.8</a><time datetime="2022-11-11">2022-11-11</time></td>
+          <td><a href="/versions/zfblast/v0.2.8.html">v0.2.8</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.2.8" aria-label="Release notes for v0.2.8">↗</a><time datetime="2022-11-11">2022-11-11</time></td>
           <td>2022-11-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.2.7">v0.2.7</a><time datetime="2022-08-17">2022-08-17</time></td>
+          <td><a href="/versions/zfblast/v0.2.7.html">v0.2.7</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.2.7" aria-label="Release notes for v0.2.7">↗</a><time datetime="2022-08-17">2022-08-17</time></td>
           <td>2022-08-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.2.6">v0.2.6</a><time datetime="2022-08-16">2022-08-16</time></td>
+          <td><a href="/versions/zfblast/v0.2.6.html">v0.2.6</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.2.6" aria-label="Release notes for v0.2.6">↗</a><time datetime="2022-08-16">2022-08-16</time></td>
           <td>2022-08-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.2.5">v0.2.5</a><time datetime="2022-08-12">2022-08-12</time></td>
+          <td><a href="/versions/zfblast/v0.2.5.html">v0.2.5</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.2.5" aria-label="Release notes for v0.2.5">↗</a><time datetime="2022-08-12">2022-08-12</time></td>
           <td>2022-08-12</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.2.4">v0.2.4</a><time datetime="2021-10-04">2021-10-04</time></td>
+          <td><a href="/versions/zfblast/v0.2.4.html">v0.2.4</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.2.4" aria-label="Release notes for v0.2.4">↗</a><time datetime="2021-10-04">2021-10-04</time></td>
           <td>2021-10-04</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.2.2">v0.2.2</a><time datetime="2021-06-05">2021-06-05</time></td>
+          <td><a href="/versions/zfblast/v0.2.2.html">v0.2.2</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.2.2" aria-label="Release notes for v0.2.2">↗</a><time datetime="2021-06-05">2021-06-05</time></td>
           <td>2021-06-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/0.1.19">0.1.19</a><time datetime="2020-10-19">2020-10-19</time></td>
+          <td><a href="/versions/zfblast/0.1.19.html">0.1.19</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/0.1.19" aria-label="Release notes for 0.1.19">↗</a><time datetime="2020-10-19">2020-10-19</time></td>
           <td>2020-10-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.19">v0.1.19</a><time datetime="2020-10-19">2020-10-19</time></td>
+          <td><a href="/versions/zfblast/v0.1.19.html">v0.1.19</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.19" aria-label="Release notes for v0.1.19">↗</a><time datetime="2020-10-19">2020-10-19</time></td>
           <td>2020-10-19</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.17-old">v0.1.17-old</a><time datetime="2020-07-25">2020-07-25</time></td>
+          <td><a href="/versions/zfblast/v0.1.17.html">v0.1.17</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.17" aria-label="Release notes for v0.1.17">↗</a><time datetime="2020-07-25">2020-07-25</time></td>
           <td>2020-07-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.17">v0.1.17</a><time datetime="2020-07-25">2020-07-25</time></td>
+          <td><a href="/versions/zfblast/v0.1.17-old.html">v0.1.17-old</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.17-old" aria-label="Release notes for v0.1.17-old">↗</a><time datetime="2020-07-25">2020-07-25</time></td>
           <td>2020-07-25</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.16">v0.1.16</a><time datetime="2020-07-20">2020-07-20</time></td>
+          <td><a href="/versions/zfblast/v0.1.16.html">v0.1.16</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.16" aria-label="Release notes for v0.1.16">↗</a><time datetime="2020-07-20">2020-07-20</time></td>
           <td>2020-07-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.14">v0.1.14</a><time datetime="2020-07-08">2020-07-08</time></td>
+          <td><a href="/versions/zfblast/v0.1.14.html">v0.1.14</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.14" aria-label="Release notes for v0.1.14">↗</a><time datetime="2020-07-08">2020-07-08</time></td>
           <td>2020-07-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.10">v0.1.10</a><time datetime="2020-07-01">2020-07-01</time></td>
+          <td><a href="/versions/zfblast/v0.1.10.html">v0.1.10</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.10" aria-label="Release notes for v0.1.10">↗</a><time datetime="2020-07-01">2020-07-01</time></td>
           <td>2020-07-01</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.7">v0.1.7</a><time datetime="2020-04-21">2020-04-21</time></td>
+          <td><a href="/versions/zfblast/v0.1.7.html">v0.1.7</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.7" aria-label="Release notes for v0.1.7">↗</a><time datetime="2020-04-21">2020-04-21</time></td>
           <td>2020-04-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.6-stable">v0.1.6-stable</a><time datetime="2020-04-21">2020-04-21</time></td>
+          <td><a href="/versions/zfblast/v0.1.6-stable.html">v0.1.6-stable</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.6-stable" aria-label="Release notes for v0.1.6-stable">↗</a><time datetime="2020-04-21">2020-04-21</time></td>
           <td>2020-04-21</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.6">v0.1.6</a><time datetime="2020-04-20">2020-04-20</time></td>
+          <td><a href="/versions/zfblast/v0.1.6.html">v0.1.6</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.6" aria-label="Release notes for v0.1.6">↗</a><time datetime="2020-04-20">2020-04-20</time></td>
           <td>2020-04-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.5">v0.1.5</a><time datetime="2020-04-11">2020-04-11</time></td>
+          <td><a href="/versions/zfblast/v0.1.5.html">v0.1.5</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.5" aria-label="Release notes for v0.1.5">↗</a><time datetime="2020-04-11">2020-04-11</time></td>
           <td>2020-04-11</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.4">v0.1.4</a><time datetime="2020-03-29">2020-03-29</time></td>
+          <td><a href="/versions/zfblast/v0.1.4.html">v0.1.4</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.4" aria-label="Release notes for v0.1.4">↗</a><time datetime="2020-03-29">2020-03-29</time></td>
           <td>2020-03-29</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.3">v0.1.3</a><time datetime="2020-03-28">2020-03-28</time></td>
+          <td><a href="/versions/zfblast/v0.1.3.html">v0.1.3</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.3" aria-label="Release notes for v0.1.3">↗</a><time datetime="2020-03-28">2020-03-28</time></td>
           <td>2020-03-28</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.2">v0.1.2</a><time datetime="2020-03-13">2020-03-13</time></td>
+          <td><a href="/versions/zfblast/v0.1.2.html">v0.1.2</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.2" aria-label="Release notes for v0.1.2">↗</a><time datetime="2020-03-13">2020-03-13</time></td>
           <td>2020-03-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.1">v0.1.1</a><time datetime="2020-03-13">2020-03-13</time></td>
+          <td><a href="/versions/zfblast/v0.1.1.html">v0.1.1</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.1" aria-label="Release notes for v0.1.1">↗</a><time datetime="2020-03-13">2020-03-13</time></td>
           <td>2020-03-13</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.0">v0.1.0</a><time datetime="2020-03-12">2020-03-12</time></td>
+          <td><a href="/versions/zfblast/v0.1.0.html">v0.1.0</a> <a href="https://github.com/zendbit/nim_zfblast/releases/tag/v0.1.0" aria-label="Release notes for v0.1.0">↗</a><time datetime="2020-03-12">2020-03-12</time></td>
           <td>2020-03-12</td>
           <td>—</td>
           
@@ -417,6 +458,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>2</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>2</dd><dt>Maximum depth</dt><dd>1</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>2</dd></dl>
+    
+    
+    <a href="/compare.html?packages=zfblast#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to zfblast</h3><ul><li><a href="/pkg/mummy.html">mummy</a> <small>#web</small></li><li><a href="/pkg/puppy.html">puppy</a> <small>#web</small></li><li><a href="/pkg/hyperx.html">hyperx</a> <small>#web</small></li></ul><a href="/compare.html?packages=zfblast,mummy,puppy,hyperx">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/checksums.html">checksums</a> <small>1 shared consumer</small></li><li><a href="/pkg/regex.html">regex</a> <small>1 shared consumer</small></li><li><a href="/pkg/zip.html">zip</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/powpow.html">powpow</a> <small>#http</small></li><li><a href="/pkg/grpc.html">grpc</a> <small>#web</small></li><li><a href="/pkg/guildenstern.html">guildenstern</a> <small>#http</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/zfcore.html">zfcore</a> <small>uses uri3</small></li><li><a href="/pkg/kairos.html">kairos</a> <small>#web</small></li><li><a href="/pkg/presto.html">presto</a> <small>#http</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/zfcore.html">zfcore</a></li><li><a href="/pkg/katalis.html">katalis</a></li><li><a href="/pkg/zfplugs.html">zfplugs</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-this-page-is-deprecated-and-merged-to-katalis-framework">This page is deprecated, and merged to <a href="https://github.com/zendbit/katalis">Katalis framework</a></h1>
@@ -582,7 +628,16 @@ waitfor zfb.serve(<span class="hljs-keyword">proc</span> (ctx: <span class="hljs
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

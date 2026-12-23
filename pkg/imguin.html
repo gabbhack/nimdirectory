@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,64 +59,69 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:imguin"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:imguin"
            data-pagefind-sort="catalog:1033" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">imguin</h1>
-      <span class="version">1.92.9.0</span>
+      <h1 itemprop="name">imguin</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/dinau/imguin">
+      <span class="version">dev 1.92.9.0</span>
       
       
     </div>
-    <p>Nim binding for Dear ImGui / CImGui</p>
+    <p itemprop="description">Nim binding for Dear ImGui / CImGui</p>
+    <div class="package-actions">
+      <button type="button" data-follow="imguin" hidden>☆ Follow</button>
+      <button type="button" data-compare="imguin">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=imgui">imgui</a>
+        <a class="tag" href="/categories/imgui.html">imgui</a>
       
-        <a class="tag" href="/?tag=nimgl">nimgl</a>
+        <a class="tag" href="/categories/nimgl.html">nimgl</a>
       
-        <a class="tag" href="/?tag=imgui">imgui</a>
+        <a class="tag" href="/categories/plot.html">plot</a>
       
-        <a class="tag" href="/?tag=plot">plot</a>
+        <a class="tag" href="/categories/imnodes.html">imnodes</a>
       
-        <a class="tag" href="/?tag=imnodes">imnodes</a>
+        <a class="tag" href="/categories/imguizmo.html">imguizmo</a>
       
-        <a class="tag" href="/?tag=imguizmo">imguizmo</a>
+        <a class="tag" href="/categories/imspinner.html">imspinner</a>
       
-        <a class="tag" href="/?tag=imspinner">imspinner</a>
+        <a class="tag" href="/categories/imknobs.html">imknobs</a>
       
-        <a class="tag" href="/?tag=imknobs">imknobs</a>
+        <a class="tag" href="/categories/filedialog.html">filedialog</a>
       
-        <a class="tag" href="/?tag=filedialog">filedialog</a>
+        <a class="tag" href="/categories/imtoggle.html">imtoggle</a>
       
-        <a class="tag" href="/?tag=imtoggle">imtoggle</a>
+        <a class="tag" href="/categories/textedit.html">textedit</a>
       
-        <a class="tag" href="/?tag=textedit">textedit</a>
+        <a class="tag" href="/categories/implot.html">implot</a>
       
-        <a class="tag" href="/?tag=implot">implot</a>
+        <a class="tag" href="/categories/implot3d.html">implot3d</a>
       
-        <a class="tag" href="/?tag=implot3d">implot3d</a>
+        <a class="tag" href="/categories/sdl2.html">sdl2</a>
       
-        <a class="tag" href="/?tag=sdl2">sdl2</a>
+        <a class="tag" href="/categories/sdl3.html">sdl3</a>
       
-        <a class="tag" href="/?tag=sdl3">sdl3</a>
+        <a class="tag" href="/categories/gui.html">gui</a>
       
-        <a class="tag" href="/?tag=gui">gui</a>
+        <a class="tag" href="/categories/graph.html">graph</a>
       
-        <a class="tag" href="/?tag=graph">graph</a>
+        <a class="tag" href="/categories/glfw.html">glfw</a>
       
-        <a class="tag" href="/?tag=glfw">glfw</a>
+        <a class="tag" href="/categories/stb.html">stb</a>
       
-        <a class="tag" href="/?tag=stb">stb</a>
+        <a class="tag" href="/categories/stb_image.html">stb_image</a>
       
-        <a class="tag" href="/?tag=stb_image">stb_image</a>
+        <a class="tag" href="/categories/opengl.html">opengl</a>
       
-        <a class="tag" href="/?tag=opengl">opengl</a>
+        <a class="tag" href="/categories/futhark.html">futhark</a>
       
-        <a class="tag" href="/?tag=futhark">futhark</a>
-      
-        <a class="tag" href="/?tag=cimgui">cimgui</a>
+        <a class="tag" href="/categories/cimgui.html">cimgui</a>
       
     </div>
   </section>
@@ -151,15 +165,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>dinau</dd>
-          <dt>Owner</dt> <dd>dinau</dd>
-          <dt>License</dt> <dd>MIT License</dd>
+          <dt>Owner</dt> <dd><a href="/author/dinau.html">dinau</a></dd>
+          <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-09-22</dd>
           <dt>Stars</dt> <dd>77</dd>
           <dt>Asset downloads</dt> <dd><a href="#releases">15</a></dd>
           <dt>Forks</dt> <dd>9</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/dinau/imguin/releases/tag/v1.89.4">v1.89.4</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.0.16</dd>
+          <dt>Development</dt> <dd>1.92.9.0</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/dinau/imguin/releases/tag/v1.89.4">v1.89.4</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>1.92.9.0</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/dinau/imguin/blob/HEAD/imguin.nimble">imguin.nimble</a></dd>
           
         </dl>
@@ -167,7 +186,7 @@
       
         <details class="related">
           <summary>Requirements (9)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.0.16</a></li>
             
@@ -191,12 +210,31 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/imguin.xml">RSS</a> · <a href="/feed/pkg/imguin.atom.xml">Atom</a> · <a href="/api/v1/packages/imguin.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/imguin/version.svg" alt="Nim Directory · v1.89.4">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/imguin/version.svg)](https://nimble.eu.org/pkg/imguin.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/imguin/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/imguin/used.svg)](https://nimble.eu.org/pkg/imguin.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/imguin/nim.svg" alt="Nim · &gt;= 2.0.16">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/imguin/nim.svg)](https://nimble.eu.org/pkg/imguin.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/imguin/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/imguin/docs.svg)](https://nimble.eu.org/pkg/imguin.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/imguin/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/imguin/coverage.svg)](https://nimble.eu.org/pkg/imguin.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/imguin/dependencies.svg" alt="dependencies · 8">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/imguin/dependencies.svg)](https://nimble.eu.org/pkg/imguin.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/imguin/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/imguin/builds.svg)](https://nimble.eu.org/pkg/imguin.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=imguin">Examples <span>1</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>1</span></a>
         
         <a href="https://github.com/dinau/imguin/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -232,6 +270,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2025-06-19.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>1,375</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>1</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -252,7 +291,7 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/dinau/imguin/releases/tag/v1.89.4">v1.89.4</a><time datetime="2023-03-19">2023-03-19</time></td>
+          <td><a href="/versions/imguin/v1.89.4.html">v1.89.4</a> <a href="https://github.com/dinau/imguin/releases/tag/v1.89.4" aria-label="Release notes for v1.89.4">↗</a><time datetime="2023-03-19">2023-03-19</time></td>
           <td>2023-03-19</td>
           <td>15</td>
           <td>100%</td>
@@ -264,6 +303,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>6</dd><dt>Transitive dependencies</dt><dd>3</dd><dt>Unique dependencies</dt><dd>9</dd><dt>Maximum depth</dt><dd>2</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>2</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=imguin#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to imguin</h3><ul><li><a href="/pkg/implot.html">implot</a> <small>#imgui</small></li><li><a href="/pkg/koi.html">koi</a> <small>#imgui</small></li><li><a href="/pkg/NimbleImGui.html">NimbleImGui</a> <small>#imgui</small></li></ul><a href="/compare.html?packages=imguin,implot,koi,NimbleImGui">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/fidget.html">fidget</a> <small>#glfw</small></li><li><a href="/pkg/sdl3.html">sdl3</a> <small>#sdl3</small></li><li><a href="/pkg/imnotify.html">imnotify</a> <small>#imgui</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/sdl3_nim.html">sdl3_nim</a> <small>#imgui</small></li><li><a href="/pkg/nimgl.html">nimgl</a> <small>#imgui</small></li><li><a href="/pkg/glfw.html">glfw</a> <small>#glfw</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/implot.html">implot</a></li><li><a href="/pkg/sdl3_nim.html">sdl3_nim</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-imguin">ImGuin</h1>
@@ -286,7 +330,7 @@ packages may also be worth checking. See <a href="#readme-related-projects">Rela
 <li><a href="#readme-examples">Examples</a></li>
 <li><a href="#readme-development">Development</a></li>
 <li><a href="#readme-version-compatibility">Version Compatibility</a></li>
-<li><a href="#readme-tool-versions">Tool Versions</a></li>
+<li><a>Tool Versions</a></li>
 <li><a href="#readme-related-projects">Related Projects</a></li>
 <li><a href="#readme-notes">Notes</a></li>
 </ul>
@@ -811,7 +855,16 @@ version.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

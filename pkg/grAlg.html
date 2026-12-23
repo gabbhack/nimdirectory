@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,38 +59,45 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:grAlg"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:grAlg"
            data-pagefind-sort="catalog:897" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">grAlg</h1>
-      <span class="version">0.5.2</span>
+      <h1 itemprop="name">grAlg</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/c-blake/gralg">
+      <span class="version">dev 0.5.2</span>
       
       
     </div>
-    <p>Classical Graph Algos in Nim</p>
+    <p itemprop="description">Classical Graph Algos in Nim</p>
+    <div class="package-actions">
+      <button type="button" data-follow="grAlg" hidden>☆ Follow</button>
+      <button type="button" data-compare="grAlg">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=graph">graph</a>
+        <a class="tag" href="/categories/graph.html">graph</a>
       
-        <a class="tag" href="/?tag=digraph">digraph</a>
+        <a class="tag" href="/categories/digraph.html">digraph</a>
       
-        <a class="tag" href="/?tag=dag">dag</a>
+        <a class="tag" href="/categories/dag.html">dag</a>
       
-        <a class="tag" href="/?tag=algorithm">algorithm</a>
+        <a class="tag" href="/categories/algorithm.html">algorithm</a>
       
-        <a class="tag" href="/?tag=dfs">dfs</a>
+        <a class="tag" href="/categories/dfs.html">dfs</a>
       
-        <a class="tag" href="/?tag=bfs">bfs</a>
+        <a class="tag" href="/categories/bfs.html">bfs</a>
       
-        <a class="tag" href="/?tag=dijkstra">dijkstra</a>
+        <a class="tag" href="/categories/dijkstra.html">dijkstra</a>
       
-        <a class="tag" href="/?tag=topological+sort">topological sort</a>
+        <a class="tag" href="/categories/x~067089555c90c149ab57.html">topological sort</a>
       
-        <a class="tag" href="/?tag=shortest+paths">shortest paths</a>
+        <a class="tag" href="/categories/x~d239a18c3be3a17471c3.html">shortest paths</a>
       
-        <a class="tag" href="/?tag=transitive+closure">transitive closure</a>
+        <a class="tag" href="/categories/x~2fb38e43f37cd1d04a5c.html">transitive closure</a>
       
     </div>
   </section>
@@ -125,15 +141,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Charles Blake</dd>
-          <dt>Owner</dt> <dd>c-blake</dd>
+          <dt>Owner</dt> <dd><a href="/author/c-blake.html">c-blake</a></dd>
           <dt>License</dt> <dd>MIT/ISC</dd>
           <dt>Last commit</dt> <dd>2025-09-09</dd>
           <dt>Stars</dt> <dd>19</dd>
           
           <dt>Forks</dt> <dd>0</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/c-blake/gralg/releases/tag/0.5.2">0.5.2</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.2.0</dd>
+          <dt>Development</dt> <dd>0.5.2</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/c-blake/gralg/releases/tag/0.5.2">0.5.2</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>0.5.2</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/c-blake/gralg/blob/HEAD/grAlg.nimble">grAlg.nimble</a></dd>
           
         </dl>
@@ -141,7 +162,7 @@
       
         <details class="related">
           <summary>Requirements (2)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.2.0</a></li>
             
@@ -156,12 +177,31 @@
           <ul><li><a href="/pkg/thes.html">thes</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/grAlg.xml">RSS</a> · <a href="/feed/pkg/grAlg.atom.xml">Atom</a> · <a href="/api/v1/packages/grAlg.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/grAlg/version.svg" alt="Nim Directory · 0.5.2">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/grAlg/version.svg)](https://nimble.eu.org/pkg/grAlg.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/grAlg/used.svg" alt="used by · 1">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/grAlg/used.svg)](https://nimble.eu.org/pkg/grAlg.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/grAlg/nim.svg" alt="Nim · &gt;= 1.2.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/grAlg/nim.svg)](https://nimble.eu.org/pkg/grAlg.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/grAlg/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/grAlg/docs.svg)](https://nimble.eu.org/pkg/grAlg.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/grAlg/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/grAlg/coverage.svg)](https://nimble.eu.org/pkg/grAlg.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/grAlg/dependencies.svg" alt="dependencies · 1">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/grAlg/dependencies.svg)](https://nimble.eu.org/pkg/grAlg.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/grAlg/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/grAlg/builds.svg)](https://nimble.eu.org/pkg/grAlg.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>12</span></a>
         
         <a href="https://github.com/c-blake/gralg/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -197,6 +237,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2022-08-02.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>470</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>1</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>1</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -209,84 +250,84 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/c-blake/gralg/releases/tag/0.5.2">0.5.2</a><time datetime="2025-09-09">2025-09-09</time></td>
+          <td><a href="/versions/grAlg/0.5.2.html">0.5.2</a> <a href="https://github.com/c-blake/gralg/releases/tag/0.5.2" aria-label="Release notes for 0.5.2">↗</a><time datetime="2025-09-09">2025-09-09</time></td>
           <td>2025-09-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/gralg/releases/tag/0.5.1">0.5.1</a><time datetime="2024-11-16">2024-11-16</time></td>
+          <td><a href="/versions/grAlg/0.5.1.html">0.5.1</a> <a href="https://github.com/c-blake/gralg/releases/tag/0.5.1" aria-label="Release notes for 0.5.1">↗</a><time datetime="2024-11-16">2024-11-16</time></td>
           <td>2024-11-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/gralg/releases/tag/0.5.0">0.5.0</a><time datetime="2024-04-09">2024-04-09</time></td>
+          <td><a href="/versions/grAlg/0.5.0.html">0.5.0</a> <a href="https://github.com/c-blake/gralg/releases/tag/0.5.0" aria-label="Release notes for 0.5.0">↗</a><time datetime="2024-04-09">2024-04-09</time></td>
           <td>2024-04-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/gralg/releases/tag/0.4.4">0.4.4</a><time datetime="2024-01-16">2024-01-16</time></td>
+          <td><a href="/versions/grAlg/0.4.4.html">0.4.4</a> <a href="https://github.com/c-blake/gralg/releases/tag/0.4.4" aria-label="Release notes for 0.4.4">↗</a><time datetime="2024-01-16">2024-01-16</time></td>
           <td>2024-01-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/gralg/releases/tag/0.4.3">0.4.3</a><time datetime="2023-05-12">2023-05-12</time></td>
+          <td><a href="/versions/grAlg/0.4.3.html">0.4.3</a> <a href="https://github.com/c-blake/gralg/releases/tag/0.4.3" aria-label="Release notes for 0.4.3">↗</a><time datetime="2023-05-12">2023-05-12</time></td>
           <td>2023-05-12</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/gralg/releases/tag/0.4.2">0.4.2</a><time datetime="2023-01-15">2023-01-15</time></td>
+          <td><a href="/versions/grAlg/0.4.2.html">0.4.2</a> <a href="https://github.com/c-blake/gralg/releases/tag/0.4.2" aria-label="Release notes for 0.4.2">↗</a><time datetime="2023-01-15">2023-01-15</time></td>
           <td>2023-01-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/gralg/releases/tag/0.4.1">0.4.1</a><time datetime="2023-01-15">2023-01-15</time></td>
+          <td><a href="/versions/grAlg/0.4.1.html">0.4.1</a> <a href="https://github.com/c-blake/gralg/releases/tag/0.4.1" aria-label="Release notes for 0.4.1">↗</a><time datetime="2023-01-15">2023-01-15</time></td>
           <td>2023-01-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/gralg/releases/tag/0.4.0">0.4.0</a><time datetime="2022-12-08">2022-12-08</time></td>
+          <td><a href="/versions/grAlg/0.4.0.html">0.4.0</a> <a href="https://github.com/c-blake/gralg/releases/tag/0.4.0" aria-label="Release notes for 0.4.0">↗</a><time datetime="2022-12-08">2022-12-08</time></td>
           <td>2022-12-08</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/gralg/releases/tag/0.3.0">0.3.0</a><time datetime="2022-08-05">2022-08-05</time></td>
+          <td><a href="/versions/grAlg/0.3.0.html">0.3.0</a> <a href="https://github.com/c-blake/gralg/releases/tag/0.3.0" aria-label="Release notes for 0.3.0">↗</a><time datetime="2022-08-05">2022-08-05</time></td>
           <td>2022-08-05</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/gralg/releases/tag/0.2.1">0.2.1</a><time datetime="2022-08-03">2022-08-03</time></td>
+          <td><a href="/versions/grAlg/0.2.1.html">0.2.1</a> <a href="https://github.com/c-blake/gralg/releases/tag/0.2.1" aria-label="Release notes for 0.2.1">↗</a><time datetime="2022-08-03">2022-08-03</time></td>
           <td>2022-08-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/gralg/releases/tag/0.2">0.2</a><time datetime="2022-08-03">2022-08-03</time></td>
+          <td><a href="/versions/grAlg/0.2.html">0.2</a> <a href="https://github.com/c-blake/gralg/releases/tag/0.2" aria-label="Release notes for 0.2">↗</a><time datetime="2022-08-03">2022-08-03</time></td>
           <td>2022-08-03</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/c-blake/gralg/releases/tag/0.1">0.1</a><time datetime="2022-08-02">2022-08-02</time></td>
+          <td><a href="/versions/grAlg/0.1.html">0.1</a> <a href="https://github.com/c-blake/gralg/releases/tag/0.1" aria-label="Release notes for 0.1">↗</a><time datetime="2022-08-02">2022-08-02</time></td>
           <td>2022-08-02</td>
           <td>—</td>
           
@@ -298,6 +339,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>1</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>1</dd><dt>Maximum depth</dt><dd>1</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>1</dd></dl>
+    
+    
+    <a href="/compare.html?packages=grAlg#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to grAlg</h3><ul><li><a href="/pkg/flowdependency.html">flowdependency</a> <small>#graph</small></li><li><a href="/pkg/nimgraphviz.html">nimgraphviz</a> <small>#graph</small></li><li><a href="/pkg/datpkgr.html">datpkgr</a> <small>#dfs</small></li></ul><a href="/compare.html?packages=grAlg,flowdependency,nimgraphviz,datpkgr">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/cligen.html">cligen</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/imguin.html">imguin</a> <small>#graph</small></li><li><a href="/pkg/libgraph.html">libgraph</a> <small>#graph</small></li><li><a href="/pkg/implot.html">implot</a> <small>#graph</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/ladybug.html">ladybug</a> <small>#graph</small></li><li><a href="/pkg/weightedgraph.html">weightedgraph</a> <small>#graph</small></li><li><a href="/pkg/atem.html">atem</a> <small>uses cligen</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/bu.html">bu</a></li><li><a href="/pkg/nio.html">nio</a></li><li><a href="/pkg/adix.html">adix</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <p>This is a small collection of classical graph algorithms on digraphs in Nim.</p>
@@ -328,7 +374,16 @@ but a quick list is:</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

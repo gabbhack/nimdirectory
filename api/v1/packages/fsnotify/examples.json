@@ -1,0 +1,1 @@
+[{"id":"fsnotify-20d6122d0a1597b6","package":"fsnotify","code":"import std/os\nimport fsnotify\n\n\nproc hello(event: seq[PathEvent]) =\n  echo \"Hello: \"\n  echo event\n\nvar watcher = initWatcher()\nregister(watcher, \"/root/play\", hello)\n\nwhile true:\n  sleep(500)\n  process(watcher)","imports":["std/os","fsnotify"],"url":"/examples/?example=fsnotify-20d6122d0a1597b6"}]

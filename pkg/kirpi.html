@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,32 +59,39 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:kirpi"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:kirpi"
            data-pagefind-sort="catalog:1161" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">kirpi</h1>
-      <span class="version">1.0.7</span>
+      <h1 itemprop="name">kirpi</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/erayzesen/kirpi">
+      <span class="version">dev 1.0.7</span>
       
       
     </div>
-    <p>A lightweight 2D game framework for Nim</p>
+    <p itemprop="description">A lightweight 2D game framework for Nim</p>
+    <div class="package-actions">
+      <button type="button" data-follow="kirpi" hidden>☆ Follow</button>
+      <button type="button" data-compare="kirpi">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=game">game</a>
+        <a class="tag" href="/categories/game.html">game</a>
       
-        <a class="tag" href="/?tag=2d">2d</a>
+        <a class="tag" href="/categories/2d.html">2d</a>
       
-        <a class="tag" href="/?tag=framework">framework</a>
+        <a class="tag" href="/categories/framework.html">framework</a>
       
-        <a class="tag" href="/?tag=graphics">graphics</a>
+        <a class="tag" href="/categories/graphics.html">graphics</a>
       
-        <a class="tag" href="/?tag=develop">develop</a>
+        <a class="tag" href="/categories/develop.html">develop</a>
       
-        <a class="tag" href="/?tag=l%C3%B6ve2d">löve2d</a>
+        <a class="tag" href="/categories/x~9102c5f08e43ae0815b0.html">löve2d</a>
       
-        <a class="tag" href="/?tag=naylib">naylib</a>
+        <a class="tag" href="/categories/naylib.html">naylib</a>
       
     </div>
   </section>
@@ -119,15 +135,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Eray Zesen</dd>
-          <dt>Owner</dt> <dd>erayzesen</dd>
+          <dt>Owner</dt> <dd><a href="/author/erayzesen.html">erayzesen</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-03-09</dd>
           <dt>Stars</dt> <dd>82</dd>
           
           <dt>Forks</dt> <dd>1</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/erayzesen/kirpi/releases/tag/1.0.6">1.0.6</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.2.4</dd>
+          <dt>Development</dt> <dd>1.0.7</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/erayzesen/kirpi/releases/tag/1.0.6">1.0.6</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>1.0.6</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/erayzesen/kirpi/blob/HEAD/kirpi.nimble">kirpi.nimble</a></dd>
           
         </dl>
@@ -135,7 +156,7 @@
       
         <details class="related">
           <summary>Requirements (2)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.2.4</a></li>
             
@@ -145,12 +166,31 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/kirpi.xml">RSS</a> · <a href="/feed/pkg/kirpi.atom.xml">Atom</a> · <a href="/api/v1/packages/kirpi.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/kirpi/version.svg" alt="Nim Directory · 1.0.6">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/kirpi/version.svg)](https://nimble.eu.org/pkg/kirpi.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/kirpi/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/kirpi/used.svg)](https://nimble.eu.org/pkg/kirpi.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/kirpi/nim.svg" alt="Nim · &gt;= 2.2.4">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/kirpi/nim.svg)](https://nimble.eu.org/pkg/kirpi.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/kirpi/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/kirpi/docs.svg)](https://nimble.eu.org/pkg/kirpi.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/kirpi/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/kirpi/coverage.svg)](https://nimble.eu.org/pkg/kirpi.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/kirpi/dependencies.svg" alt="dependencies · 1">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/kirpi/dependencies.svg)](https://nimble.eu.org/pkg/kirpi.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/kirpi/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/kirpi/builds.svg)](https://nimble.eu.org/pkg/kirpi.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=kirpi">Examples <span>2</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>7</span></a>
         
         <a href="https://github.com/erayzesen/kirpi/blob/HEAD/readme.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -180,6 +220,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2025-12-05.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>2</dd></div><div><dt>Median days apart</dt><dd>58</dd></div><div><dt>Days since last</dt><dd>289</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>2</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -192,49 +233,49 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/erayzesen/kirpi/releases/tag/1.0.6">1.0.6</a><time datetime="2026-03-09">2026-03-09</time></td>
+          <td><a href="/versions/kirpi/1.0.6.html">1.0.6</a> <a href="https://github.com/erayzesen/kirpi/releases/tag/1.0.6" aria-label="Release notes for 1.0.6">↗</a><time datetime="2026-03-09">2026-03-09</time></td>
           <td>2026-03-09</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/erayzesen/kirpi/releases/tag/1.0.5">1.0.5</a><time datetime="2026-01-10">2026-01-10</time></td>
+          <td><a href="/versions/kirpi/1.0.5.html">1.0.5</a> <a href="https://github.com/erayzesen/kirpi/releases/tag/1.0.5" aria-label="Release notes for 1.0.5">↗</a><time datetime="2026-01-10">2026-01-10</time></td>
           <td>2026-01-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/erayzesen/kirpi/releases/tag/1.0.4">1.0.4</a><time datetime="2025-12-20">2025-12-20</time></td>
+          <td><a href="/versions/kirpi/1.0.4.html">1.0.4</a> <a href="https://github.com/erayzesen/kirpi/releases/tag/1.0.4" aria-label="Release notes for 1.0.4">↗</a><time datetime="2025-12-20">2025-12-20</time></td>
           <td>2025-12-20</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/erayzesen/kirpi/releases/tag/1.0.3">1.0.3</a><time datetime="2025-12-18">2025-12-18</time></td>
+          <td><a href="/versions/kirpi/1.0.3.html">1.0.3</a> <a href="https://github.com/erayzesen/kirpi/releases/tag/1.0.3" aria-label="Release notes for 1.0.3">↗</a><time datetime="2025-12-18">2025-12-18</time></td>
           <td>2025-12-18</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/erayzesen/kirpi/releases/tag/1.0.2">1.0.2</a><time datetime="2025-12-16">2025-12-16</time></td>
+          <td><a href="/versions/kirpi/1.0.2.html">1.0.2</a> <a href="https://github.com/erayzesen/kirpi/releases/tag/1.0.2" aria-label="Release notes for 1.0.2">↗</a><time datetime="2025-12-16">2025-12-16</time></td>
           <td>2025-12-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/erayzesen/kirpi/releases/tag/1.0.1">1.0.1</a><time datetime="2025-12-15">2025-12-15</time></td>
+          <td><a href="/versions/kirpi/1.0.1.html">1.0.1</a> <a href="https://github.com/erayzesen/kirpi/releases/tag/1.0.1" aria-label="Release notes for 1.0.1">↗</a><time datetime="2025-12-15">2025-12-15</time></td>
           <td>2025-12-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/erayzesen/kirpi/releases/tag/1.0.0">1.0.0</a><time datetime="2025-12-14">2025-12-14</time></td>
+          <td><a href="/versions/kirpi/1.0.0.html">1.0.0</a> <a href="https://github.com/erayzesen/kirpi/releases/tag/1.0.0" aria-label="Release notes for 1.0.0">↗</a><time datetime="2025-12-14">2025-12-14</time></td>
           <td>2025-12-14</td>
           <td>—</td>
           
@@ -246,6 +287,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>1</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>1</dd><dt>Maximum depth</dt><dd>1</dd><dt>Archived dependencies</dt><dd>1</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=kirpi#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to kirpi</h3><ul><li><a href="/pkg/nim2d.html">nim2d</a> <small>#game</small></li><li><a href="/pkg/c4.html">c4</a> <small>#game</small></li><li><a href="/pkg/norx.html">norx</a> <small>#game</small></li></ul><a href="/compare.html?packages=kirpi,nim2d,c4,norx">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/alasgar.html">alasgar</a> <small>#game</small></li><li><a href="/pkg/pixie.html">pixie</a> <small>#2d</small></li><li><a href="/pkg/vmath.html">vmath</a> <small>#2d</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/jester.html">jester</a> <small>#framework</small></li><li><a href="/pkg/owlkettle.html">owlkettle</a> <small>#framework</small></li><li><a href="/pkg/jazzy.html">jazzy</a> <small>#framework</small></li></ul></section><section><h3>Other projects by this owner</h3><ul><li><a href="/pkg/textalot.html">textalot</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <div align="center"><p><img src="https://raw.githubusercontent.com/erayzesen/kirpi/HEAD/media/logo.png" alt="logo" loading="lazy" /> </p>
@@ -589,7 +635,16 @@ createCallback(cb: <span class="hljs-type">JSCallbackVoid</span>; jsEvent: <span
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

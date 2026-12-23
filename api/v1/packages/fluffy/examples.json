@@ -1,0 +1,1 @@
+[{"id":"fluffy-77f9770a0c4318dc","package":"fluffy","code":"import std/[times, os], fluffy/measure\n\nproc doSomething() {.measure.} =\n  sleep(10)\n\nstartTrace()\nfor i in 0 ..< 20:\n  doSomething()\nendTrace()\n\ndumpMeasures(0.0, \"tmp/trace.json\")","imports":["std/times","std/os","fluffy/measure"],"url":"/examples/?example=fluffy-77f9770a0c4318dc"}]

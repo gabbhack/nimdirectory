@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,24 +59,31 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nginwho"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:nginwho"
            data-pagefind-sort="catalog:1535" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">nginwho</h1>
-      <span class="version">3.0.0</span>
+      <h1 itemprop="name">nginwho</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/pouriyajamshidi/nginwho">
+      <span class="version">dev 3.0.0</span>
       
       
     </div>
-    <p>A lightweight and extremely fast nginx log parser that stores the result into a sqlite3 database for further analysis and action</p>
+    <p itemprop="description">A lightweight and extremely fast nginx log parser that stores the result into a sqlite3 database for further analysis and action</p>
+    <div class="package-actions">
+      <button type="button" data-follow="nginwho" hidden>☆ Follow</button>
+      <button type="button" data-compare="nginwho">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=nginx">nginx</a>
+        <a class="tag" href="/categories/nginx.html">nginx</a>
       
-        <a class="tag" href="/?tag=linux">linux</a>
+        <a class="tag" href="/categories/linux.html">linux</a>
       
-        <a class="tag" href="/?tag=nginx+log+parser">nginx log parser</a>
+        <a class="tag" href="/categories/x~e46b1874968ffee0b3bc.html">nginx log parser</a>
       
     </div>
   </section>
@@ -111,15 +127,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Pouriya Jamshidi</dd>
-          <dt>Owner</dt> <dd>pouriyajamshidi</dd>
+          <dt>Owner</dt> <dd><a href="/author/pouriyajamshidi.html">pouriyajamshidi</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-12-22</dd>
           <dt>Stars</dt> <dd>16</dd>
           <dt>Asset downloads</dt> <dd><a href="#releases">84</a></dd>
           <dt>Forks</dt> <dd>0</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/v3.0.0">v3.0.0</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.4.0</dd>
+          <dt>Development</dt> <dd>3.0.0</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/v3.0.0">v3.0.0</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v3.0.0</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/pouriyajamshidi/nginwho/blob/HEAD/nginwho.nimble">nginwho.nimble</a></dd>
           
         </dl>
@@ -127,7 +148,7 @@
       
         <details class="related">
           <summary>Requirements (2)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.4.0</a></li>
             
@@ -137,12 +158,31 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/nginwho.xml">RSS</a> · <a href="/feed/pkg/nginwho.atom.xml">Atom</a> · <a href="/api/v1/packages/nginwho.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/nginwho/version.svg" alt="Nim Directory · v3.0.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/nginwho/version.svg)](https://nimble.eu.org/pkg/nginwho.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nginwho/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/nginwho/used.svg)](https://nimble.eu.org/pkg/nginwho.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nginwho/nim.svg" alt="Nim · &gt;= 2.4.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/nginwho/nim.svg)](https://nimble.eu.org/pkg/nginwho.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nginwho/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/nginwho/docs.svg)](https://nimble.eu.org/pkg/nginwho.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nginwho/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/nginwho/coverage.svg)](https://nimble.eu.org/pkg/nginwho.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nginwho/dependencies.svg" alt="dependencies · 1">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/nginwho/dependencies.svg)](https://nimble.eu.org/pkg/nginwho.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/nginwho/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/nginwho/builds.svg)](https://nimble.eu.org/pkg/nginwho.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
         
-          <a href="#activity">Activity</a>
+        
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>12</span></a>
         
         <a href="https://github.com/pouriyajamshidi/nginwho/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -176,6 +216,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2024-03-11.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>5</dd></div><div><dt>Median days apart</dt><dd>1</dd></div><div><dt>Days since last</dt><dd>1</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>0</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -209,84 +250,84 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/v3.0.0">v3.0.0</a><time datetime="2026-12-22">2026-12-22</time></td>
+          <td><a href="/versions/nginwho/v3.0.0.html">v3.0.0</a> <a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/v3.0.0" aria-label="Release notes for v3.0.0">↗</a><time datetime="2026-12-22">2026-12-22</time></td>
           <td>2026-12-22</td>
           <td>1</td>
           <td>1.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/v2.4.1">v2.4.1</a><time datetime="2026-09-15">2026-09-15</time></td>
+          <td><a href="/versions/nginwho/v2.4.1.html">v2.4.1</a> <a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/v2.4.1" aria-label="Release notes for v2.4.1">↗</a><time datetime="2026-09-15">2026-09-15</time></td>
           <td>2026-09-15</td>
           <td>11</td>
           <td>13.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/v2.4.0">v2.4.0</a><time datetime="2026-09-14">2026-09-14</time></td>
+          <td><a href="/versions/nginwho/v2.4.0.html">v2.4.0</a> <a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/v2.4.0" aria-label="Release notes for v2.4.0">↗</a><time datetime="2026-09-14">2026-09-14</time></td>
           <td>2026-09-14</td>
           <td>3</td>
           <td>3.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/v2.3.1">v2.3.1</a><time datetime="2026-09-13">2026-09-13</time></td>
+          <td><a href="/versions/nginwho/v2.3.1.html">v2.3.1</a> <a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/v2.3.1" aria-label="Release notes for v2.3.1">↗</a><time datetime="2026-09-13">2026-09-13</time></td>
           <td>2026-09-13</td>
           <td>6</td>
           <td>7.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/v2.3.0">v2.3.0</a><time datetime="2026-09-13">2026-09-13</time></td>
+          <td><a href="/versions/nginwho/v2.3.0.html">v2.3.0</a> <a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/v2.3.0" aria-label="Release notes for v2.3.0">↗</a><time datetime="2026-09-13">2026-09-13</time></td>
           <td>2026-09-13</td>
           <td>6</td>
           <td>7.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/v2.2.0">v2.2.0</a><time datetime="2025-07-13">2025-07-13</time></td>
+          <td><a href="/versions/nginwho/v2.2.0.html">v2.2.0</a> <a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/v2.2.0" aria-label="Release notes for v2.2.0">↗</a><time datetime="2025-07-13">2025-07-13</time></td>
           <td>2025-07-13</td>
           <td>11</td>
           <td>13.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/v2.1.0">v2.1.0</a><time datetime="2024-11-17">2024-11-17</time></td>
+          <td><a href="/versions/nginwho/v2.1.0.html">v2.1.0</a> <a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/v2.1.0" aria-label="Release notes for v2.1.0">↗</a><time datetime="2024-11-17">2024-11-17</time></td>
           <td>2024-11-17</td>
           <td>9</td>
           <td>10.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/v1.0.0">v1.0.0</a><time datetime="2024-04-27">2024-04-27</time></td>
+          <td><a href="/versions/nginwho/v1.0.0.html">v1.0.0</a> <a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/v1.0.0" aria-label="Release notes for v1.0.0">↗</a><time datetime="2024-04-27">2024-04-27</time></td>
           <td>2024-04-27</td>
           <td>10</td>
           <td>11.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/v0.7.1">v0.7.1</a><time datetime="2024-04-01">2024-04-01</time></td>
+          <td><a href="/versions/nginwho/v0.7.1.html">v0.7.1</a> <a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/v0.7.1" aria-label="Release notes for v0.7.1">↗</a><time datetime="2024-04-01">2024-04-01</time></td>
           <td>2024-04-01</td>
           <td>5</td>
           <td>6.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/v0.7.0">v0.7.0</a><time datetime="2024-03-17">2024-03-17</time></td>
+          <td><a href="/versions/nginwho/v0.7.0.html">v0.7.0</a> <a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/v0.7.0" aria-label="Release notes for v0.7.0">↗</a><time datetime="2024-03-17">2024-03-17</time></td>
           <td>2024-03-17</td>
           <td>7</td>
           <td>8.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/0.5.0">0.5.0</a><time datetime="2024-03-10">2024-03-10</time></td>
+          <td><a href="/versions/nginwho/0.5.0.html">0.5.0</a> <a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/0.5.0" aria-label="Release notes for 0.5.0">↗</a><time datetime="2024-03-10">2024-03-10</time></td>
           <td>2024-03-10</td>
           <td>8</td>
           <td>9.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/beta">beta</a><time datetime="2024-03-06">2024-03-06</time></td>
+          <td><a href="/versions/nginwho/beta.html">beta</a> <a href="https://github.com/pouriyajamshidi/nginwho/releases/tag/beta" aria-label="Release notes for beta">↗</a><time datetime="2024-03-06">2024-03-06</time></td>
           <td>2024-03-06</td>
           <td>7</td>
           <td>8.3%</td>
@@ -298,6 +339,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>1</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>1</dd><dt>Maximum depth</dt><dd>1</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=nginwho#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to nginwho</h3><ul><li><a href="/pkg/ngxcmod.html">ngxcmod</a> <small>#nginx</small></li><li><a href="/pkg/boogie.html">boogie</a> <small>stores</small></li><li><a href="/pkg/qwatcher.html">qwatcher</a> <small>#linux</small></li></ul><a href="/compare.html?packages=nginwho,ngxcmod,boogie,qwatcher">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/unicodedb.html">unicodedb</a> <small>database</small></li><li><a href="/pkg/bu.html">bu</a> <small>#linux</small></li><li><a href="/pkg/siwin.html">siwin</a> <small>#linux</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/uing.html">uing</a> <small>#linux</small></li><li><a href="/pkg/fidget2.html">fidget2</a> <small>#linux</small></li><li><a href="/pkg/lc.html">lc</a> <small>#linux</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/qwatcher.html">qwatcher</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-nginwho-know-your-visitors-trap-the-bots">nginwho: know your visitors, trap the bots</h1>
@@ -1249,7 +1295,16 @@ curl <span class="hljs-attr">-fLo</span> nginwho-v2 https://github.com/pouriyaja
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

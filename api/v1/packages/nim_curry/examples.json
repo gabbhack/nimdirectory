@@ -1,0 +1,1 @@
+[{"id":"nim_curry-5d5e35747e9ca5e8","package":"nim_curry","code":"import nim_curry\n\nproc f(foo, bar = 100; baz: float): float {.curry.} =\n  return (foo + bar).float * baz\n\necho f(10)(20)(2.5) # => 75.0\necho f()(2)(0.1)    # => 10.2\necho f()()(0.0)     # =>  0.0\n\n","imports":["nim_curry"],"url":"/examples/?example=nim_curry-5d5e35747e9ca5e8"}]

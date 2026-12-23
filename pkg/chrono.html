@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,26 +59,33 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:chrono"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:chrono"
            data-pagefind-sort="catalog:376" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">chrono</h1>
-      <span class="version">0.3.2</span>
+      <h1 itemprop="name">chrono</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/treeform/chrono">
+      <span class="version">dev 0.3.2</span>
       
       
     </div>
-    <p>Calendars, Timestamps and Timezones utilities.</p>
+    <p itemprop="description">Calendars, Timestamps and Timezones utilities.</p>
+    <div class="package-actions">
+      <button type="button" data-follow="chrono" hidden>☆ Follow</button>
+      <button type="button" data-compare="chrono">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=library">library</a>
+        <a class="tag" href="/categories/library.html">library</a>
       
-        <a class="tag" href="/?tag=timestamp">timestamp</a>
+        <a class="tag" href="/categories/timestamp.html">timestamp</a>
       
-        <a class="tag" href="/?tag=calendar">calendar</a>
+        <a class="tag" href="/categories/calendar.html">calendar</a>
       
-        <a class="tag" href="/?tag=timezone">timezone</a>
+        <a class="tag" href="/categories/timezone.html">timezone</a>
       
     </div>
   </section>
@@ -113,15 +129,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Andre von Houck</dd>
-          <dt>Owner</dt> <dd>treeform</dd>
+          <dt>Owner</dt> <dd><a href="/author/treeform.html">treeform</a></dd>
           <dt>License</dt> <dd>MIT</dd>
           <dt>Last commit</dt> <dd>2026-05-25</dd>
           <dt>Stars</dt> <dd>83</dd>
           
           <dt>Forks</dt> <dd>6</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/treeform/chrono/releases/tag/0.3.2">0.3.2</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 1.2.0</dd>
+          <dt>Development</dt> <dd>0.3.2</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/treeform/chrono/releases/tag/0.3.2">0.3.2</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>0.3.2</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/treeform/chrono/blob/HEAD/chrono.nimble">chrono.nimble</a></dd>
           
         </dl>
@@ -129,7 +150,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 1.2.0</a></li>
             
@@ -142,12 +163,31 @@
           <ul><li><a href="/pkg/ansiwave.html">ansiwave</a></li></ul>
         </details>
       
+      <p>Updates · <a href="/feed/pkg/chrono.xml">RSS</a> · <a href="/feed/pkg/chrono.atom.xml">Atom</a> · <a href="/api/v1/packages/chrono.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/chrono/version.svg" alt="Nim Directory · 0.3.2">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/chrono/version.svg)](https://nimble.eu.org/pkg/chrono.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/chrono/used.svg" alt="used by · 1">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/chrono/used.svg)](https://nimble.eu.org/pkg/chrono.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/chrono/nim.svg" alt="Nim · &gt;= 1.2.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/chrono/nim.svg)](https://nimble.eu.org/pkg/chrono.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/chrono/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/chrono/docs.svg)](https://nimble.eu.org/pkg/chrono.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/chrono/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/chrono/coverage.svg)](https://nimble.eu.org/pkg/chrono.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/chrono/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/chrono/dependencies.svg)](https://nimble.eu.org/pkg/chrono.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/chrono/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/chrono/builds.svg)](https://nimble.eu.org/pkg/chrono.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=chrono">Examples <span>5</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>5</span></a>
         
         <a href="https://github.com/treeform/chrono/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -193,6 +233,7 @@
       </details>
     </figure>
   
+  <div class="ix"><p>Registered in Nimble on 2017-11-14.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>0</dd></div><div><dt>Median days apart</dt><dd>—</dd></div><div><dt>Days since last</dt><dd>798</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>1</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>5</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   
 </section>
 
@@ -205,35 +246,35 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/treeform/chrono/releases/tag/0.3.2">0.3.2</a><time datetime="2024-10-16">2024-10-16</time></td>
+          <td><a href="/versions/chrono/0.3.2.html">0.3.2</a> <a href="https://github.com/treeform/chrono/releases/tag/0.3.2" aria-label="Release notes for 0.3.2">↗</a><time datetime="2024-10-16">2024-10-16</time></td>
           <td>2024-10-16</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/chrono/releases/tag/0.3.1">0.3.1</a><time datetime="2022-12-10">2022-12-10</time></td>
+          <td><a href="/versions/chrono/0.3.1.html">0.3.1</a> <a href="https://github.com/treeform/chrono/releases/tag/0.3.1" aria-label="Release notes for 0.3.1">↗</a><time datetime="2022-12-10">2022-12-10</time></td>
           <td>2022-12-10</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/chrono/releases/tag/0.3.0">0.3.0</a><time datetime="2021-11-17">2021-11-17</time></td>
+          <td><a href="/versions/chrono/0.3.0.html">0.3.0</a> <a href="https://github.com/treeform/chrono/releases/tag/0.3.0" aria-label="Release notes for 0.3.0">↗</a><time datetime="2021-11-17">2021-11-17</time></td>
           <td>2021-11-17</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/chrono/releases/tag/0.2.0">0.2.0</a><time datetime="2020-05-15">2020-05-15</time></td>
+          <td><a href="/versions/chrono/0.2.0.html">0.2.0</a> <a href="https://github.com/treeform/chrono/releases/tag/0.2.0" aria-label="Release notes for 0.2.0">↗</a><time datetime="2020-05-15">2020-05-15</time></td>
           <td>2020-05-15</td>
           <td>—</td>
           
         </tr>
       
         <tr>
-          <td><a href="https://github.com/treeform/chrono/releases/tag/0.1.0">0.1.0</a><time datetime="2019-11-05">2019-11-05</time></td>
+          <td><a href="/versions/chrono/0.1.0.html">0.1.0</a> <a href="https://github.com/treeform/chrono/releases/tag/0.1.0" aria-label="Release notes for 0.1.0">↗</a><time datetime="2019-11-05">2019-11-05</time></td>
           <td>2019-11-05</td>
           <td>—</td>
           
@@ -245,6 +286,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>1</dd></dl>
+    
+    
+    <a href="/compare.html?packages=chrono#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to chrono</h3><ul><li><a href="/pkg/timestamp.html">timestamp</a> <small>#timestamp</small></li><li><a href="/pkg/metronome.html">metronome</a> <small>#calendar</small></li><li><a href="/pkg/businessdays.html">businessdays</a> <small>#calendar</small></li></ul><a href="/compare.html?packages=chrono,timestamp,metronome,businessdays">Compare alternatives →</a></section><section><h3>Frequently used together</h3><ul><li><a href="/pkg/zippy.html">zippy</a> <small>1 shared consumer</small></li><li><a href="/pkg/nimwave.html">nimwave</a> <small>1 shared consumer</small></li><li><a href="/pkg/stb_image.html">stb_image</a> <small>1 shared consumer</small></li></ul></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/systimes.html">systimes</a> <small>#timezone</small></li><li><a href="/pkg/rz.html">rz</a> <small>utilities</small></li><li><a href="/pkg/jazzy.html">jazzy</a> <small>ship</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/timezones.html">timezones</a> <small>#timezone</small></li><li><a href="/pkg/stew.html">stew</a> <small>utilities</small></li><li><a href="/pkg/shady.html">shady</a> <small>utilities</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/shady.html">shady</a></li><li><a href="/pkg/bitty.html">bitty</a></li><li><a href="/pkg/guardmons.html">guardmons</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <img src="https://raw.githubusercontent.com/treeform/chrono/HEAD/docs/chronoBanner.png" loading="lazy" /><h1 id="readme-chrono-a-timestamps-calendars-and-timezones-library-for-nim">Chrono a Timestamps, Calendars, and Timezones library for nim.</h1>
@@ -322,7 +368,16 @@ cal.toEndOf(<span class="hljs-type">Month</span>)</code></pre>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>

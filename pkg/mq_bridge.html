@@ -26,8 +26,14 @@
   <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  
+  <link rel="stylesheet" href="/css/insights.css">
   <script src="/js/app.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+  <link rel="stylesheet" href="/css/compare.css">
+  <link rel="stylesheet" href="/css/follow.css">
+  <script type="module" src="/js/follow.js"></script>
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Nim Directory">
+  <link rel="alternate" type="application/atom+xml" href="/feed.atom.xml" title="Nim Directory">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -35,10 +41,13 @@
     <div class="wrap top-inner">
       <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
       <nav aria-label="Main" id="nav">
-        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/">Packages</a>
+        <a href="/docs/">Docs</a>
+        <a href="/examples/">Examples</a>
+        <a href="/compare.html" id="compare-link">Compare</a>
         <a href="/analytics.html" id="analytics-link">Ecosystem</a>
-        <a href="/about.html" id="about-link">About</a>
-        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        <a href="/nimony/" id="nimony-link">Nimony</a>
+        <a href="/following/" id="following-link">☆ Following</a>
       </nav>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
         <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
@@ -50,34 +59,41 @@
     </div>
   </header>
   <main class="wrap" id="main">
+    <noscript><p><a href="/packages/">Browse all packages alphabetically</a> · <a href="/categories/">Explore categories</a> · <a href="/docs/">Documentation</a> · <a href="/nimony/">Nimony</a></p></noscript>
     
   <a class="back" id="back" href="/">← All packages</a>
-  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:mq_bridge"
+  <section class="package-heading" itemscope itemtype="https://schema.org/SoftwareSourceCode" data-pagefind-meta="pid:mq_bridge"
            data-pagefind-sort="catalog:1441" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
     <div class="title-line">
-      <h1 data-pagefind-weight="5">mq_bridge</h1>
-      <span class="version">2.2.0</span>
+      <h1 itemprop="name">mq_bridge</h1>
+      <meta itemprop="programmingLanguage" content="Nim">
+      <link itemprop="codeRepository" href="https://github.com/marcomq/mq-bridge">
+      <span class="version">dev 2.2.0</span>
       
       
     </div>
-    <p>Move messages between brokers, databases, files and HTTP; handler logic in Nim</p>
+    <p itemprop="description">Move messages between brokers, databases, files and HTTP; handler logic in Nim</p>
+    <div class="package-actions">
+      <button type="button" data-follow="mq_bridge" hidden>☆ Follow</button>
+      <button type="button" data-compare="mq_bridge">Compare</button>
+    </div>
     <div class="tags">
       
-        <a class="tag" href="/?tag=messaging">messaging</a>
+        <a class="tag" href="/categories/messaging.html">messaging</a>
       
-        <a class="tag" href="/?tag=etl">etl</a>
+        <a class="tag" href="/categories/etl.html">etl</a>
       
-        <a class="tag" href="/?tag=kafka">kafka</a>
+        <a class="tag" href="/categories/kafka.html">kafka</a>
       
-        <a class="tag" href="/?tag=nats">nats</a>
+        <a class="tag" href="/categories/nats.html">nats</a>
       
-        <a class="tag" href="/?tag=mqtt">mqtt</a>
+        <a class="tag" href="/categories/mqtt.html">mqtt</a>
       
-        <a class="tag" href="/?tag=postgres">postgres</a>
+        <a class="tag" href="/categories/postgres.html">postgres</a>
       
-        <a class="tag" href="/?tag=parquet">parquet</a>
+        <a class="tag" href="/categories/parquet.html">parquet</a>
       
-        <a class="tag" href="/?tag=llm">llm</a>
+        <a class="tag" href="/categories/llm.html">llm</a>
       
     </div>
   </section>
@@ -121,15 +137,20 @@
       </section>
       <details class="metadata" open>
         <summary>Package details</summary>
-        <dl data-pagefind-body>
+        <dl>
           <dt>Author</dt> <dd>Marco Mengelkoch</dd>
-          <dt>Owner</dt> <dd>marcomq</dd>
+          <dt>Owner</dt> <dd><a href="/author/marcomq.html">marcomq</a></dd>
           <dt>License</dt> <dd>MIT OR Apache-2.0</dd>
           <dt>Last commit</dt> <dd>2026-12-23</dd>
           <dt>Stars</dt> <dd>30</dd>
-          <dt>Asset downloads</dt> <dd><a href="#releases">1,085</a></dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">1,076</a></dd>
           <dt>Forks</dt> <dd>1</dd>
-          <dt>Latest release</dt> <dd><a href="https://github.com/marcomq/mq-bridge/releases/tag/v2.2.0">v2.2.0</a></dd>
+          <dt>Requires Nim</dt> <dd>&gt;= 2.0.0</dd>
+          <dt>Development</dt> <dd>2.2.0</dd>
+          <dt>Stable release</dt> <dd><a href="https://github.com/marcomq/mq-bridge/releases/tag/v2.2.0">v2.2.0</a></dd>
+          
+          <dt>Latest Git tag</dt> <dd>v2.2.0</dd>
+          
           <dt>Manifest</dt> <dd><a href="https://github.com/marcomq/mq-bridge/blob/HEAD/bindings/nim/mq_bridge.nimble">mq_bridge.nimble</a></dd>
           
         </dl>
@@ -137,7 +158,7 @@
       
         <details class="related">
           <summary>Requirements (1)</summary>
-          <ul data-pagefind-body>
+          <ul>
             
               <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
             
@@ -145,12 +166,31 @@
         </details>
       
       
+      <p>Updates · <a href="/feed/pkg/mq_bridge.xml">RSS</a> · <a href="/feed/pkg/mq_bridge.atom.xml">Atom</a> · <a href="/api/v1/packages/mq_bridge.json">JSON</a></p>
+      <details class="badges"><summary>README badges</summary><div class="badge-row"><img loading="lazy" src="/badge/mq_bridge/version.svg" alt="Nim Directory · v2.2.0">
+      <input id="badge-version" aria-label="Nim Directory Markdown" value="[![Nim Directory](https://nimble.eu.org/badge/mq_bridge/version.svg)](https://nimble.eu.org/pkg/mq_bridge.html)" readonly>
+      <button type="button" data-copy="badge-version">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/mq_bridge/used.svg" alt="used by · 0">
+      <input id="badge-used" aria-label="used by Markdown" value="[![used by](https://nimble.eu.org/badge/mq_bridge/used.svg)](https://nimble.eu.org/pkg/mq_bridge.html)" readonly>
+      <button type="button" data-copy="badge-used">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/mq_bridge/nim.svg" alt="Nim · &gt;= 2.0.0">
+      <input id="badge-nim" aria-label="Nim Markdown" value="[![Nim](https://nimble.eu.org/badge/mq_bridge/nim.svg)](https://nimble.eu.org/pkg/mq_bridge.html)" readonly>
+      <button type="button" data-copy="badge-nim">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/mq_bridge/docs.svg" alt="docs · unavailable">
+      <input id="badge-docs" aria-label="docs Markdown" value="[![docs](https://nimble.eu.org/badge/mq_bridge/docs.svg)](https://nimble.eu.org/pkg/mq_bridge.html)" readonly>
+      <button type="button" data-copy="badge-docs">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/mq_bridge/coverage.svg" alt="docs coverage · unknown">
+      <input id="badge-coverage" aria-label="docs coverage Markdown" value="[![docs coverage](https://nimble.eu.org/badge/mq_bridge/coverage.svg)](https://nimble.eu.org/pkg/mq_bridge.html)" readonly>
+      <button type="button" data-copy="badge-coverage">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/mq_bridge/dependencies.svg" alt="dependencies · 0">
+      <input id="badge-dependencies" aria-label="dependencies Markdown" value="[![dependencies](https://nimble.eu.org/badge/mq_bridge/dependencies.svg)](https://nimble.eu.org/pkg/mq_bridge.html)" readonly>
+      <button type="button" data-copy="badge-dependencies">Copy</button></div><div class="badge-row"><img loading="lazy" src="/badge/mq_bridge/builds.svg" alt="compiled · unknown">
+      <input id="badge-builds" aria-label="compiled Markdown" value="[![compiled](https://nimble.eu.org/badge/mq_bridge/builds.svg)](https://nimble.eu.org/pkg/mq_bridge.html)" readonly>
+      <button type="button" data-copy="badge-builds">Copy</button></div></details>
     </aside>
     <section class="readme-panel" aria-label="Package information">
       <nav class="package-nav" aria-label="Package sections">
         <a href="#readme">README</a>
+        <a href="#dependencies">Dependencies</a>
+        <a href="/examples/?package=mq_bridge">Examples <span>5</span></a>
         
-          <a href="#activity">Activity</a>
+        <a href="#activity">Activity</a>
+        
           <a href="#releases">Releases <span>73</span></a>
         
         <a href="https://github.com/marcomq/mq-bridge/blob/HEAD/bindings/nim/README.md" class="source-link" aria-label="View README source">Source ↗</a>
@@ -164,9 +204,10 @@
   </dl>
   <p>Repository created 2025-12-13. <a href="/about.html#statistics">How stats are collected</a></p>
   
-    <p><a href="#releases">1,085 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+    <p><a href="#releases">1,076 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
   
   
+  <div class="ix"><p>Registered in Nimble on 2026-11-06.</p><section class="ix-section"><h2>Release cadence</h2><dl class="ix-metrics"><div><dt>Releases · 365d</dt><dd>73</dd></div><div><dt>Median days apart</dt><dd>4</dd></div><div><dt>Days since last</dt><dd>0</dd></div><div><dt>Commits since release</dt><dd>—</dd></div></dl></section><section class="ix-section"><h2>Adoption</h2><dl class="ix-metrics"><div><dt>Active repos · 365d</dt><dd>0</dd></div><div><dt>Other owners</dt><dd>0</dd></div><div><dt>All levels · packages</dt><dd>0</dd></div></dl></section><section class="ix-section"><h2>Documentation</h2><dl class="ix-metrics"><div><dt>Coverage</dt><dd>—</dd></div><div><dt>Documented symbols</dt><dd>—</dd></div><div><dt>Examples</dt><dd>5</dd></div></dl><p>Documentation status · unavailable.</p></section></div>
   <p>No historical observations available yet.</p>
 </section>
 
@@ -175,21 +216,21 @@
       <div class="download-summary">
         <div>
           <h2>Release file downloads</h2>
-          <strong>1,085</strong>
+          <strong>1,076</strong>
           <span>All versions · all time</span>
         </div>
         
           <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="7.096774193548387 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="7.156133828996283 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="6.635944700460829 100" stroke-dashoffset="-7.096774193548387" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="6.691449814126394 100" stroke-dashoffset="-7.156133828996283" transform="rotate(-90 51 51)"/>
             
-              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="86.26728110599079 100" stroke-dashoffset="-13.732718894009217" transform="rotate(-90 51 51)"/>
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="86.15241635687732 100" stroke-dashoffset="-13.847583643122677" transform="rotate(-90 51 51)"/>
             
           </svg>
           <dl class="split-key">
-            <div><dt>v2.0.0</dt><dd>7.1%</dd></div><div><dt>v1.7.0</dt><dd>6.6%</dd></div><div><dt>Other versions</dt><dd>86.3%</dd></div>
+            <div><dt>v2.0.0</dt><dd>7.2%</dd></div><div><dt>v1.7.0</dt><dd>6.7%</dd></div><div><dt>Other versions</dt><dd>86.2%</dd></div>
           </dl>
         
       </div>
@@ -200,511 +241,511 @@
       <tbody>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v2.2.0">v2.2.0</a><time datetime="2026-12-23">2026-12-23</time></td>
+          <td><a href="/versions/mq_bridge/v2.2.0.html">v2.2.0</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v2.2.0" aria-label="Release notes for v2.2.0">↗</a><time datetime="2026-12-23">2026-12-23</time></td>
           <td>2026-12-23</td>
-          <td>10</td>
-          <td>0.9%</td>
+          <td>1</td>
+          <td>&lt;0.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v2.1.0">v2.1.0</a><time datetime="2026-12-17">2026-12-17</time></td>
+          <td><a href="/versions/mq_bridge/v2.1.0.html">v2.1.0</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v2.1.0" aria-label="Release notes for v2.1.0">↗</a><time datetime="2026-12-17">2026-12-17</time></td>
           <td>2026-12-17</td>
           <td>41</td>
           <td>3.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v2.0.0">v2.0.0</a><time datetime="2026-12-11">2026-12-11</time></td>
+          <td><a href="/versions/mq_bridge/v2.0.0.html">v2.0.0</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v2.0.0" aria-label="Release notes for v2.0.0">↗</a><time datetime="2026-12-11">2026-12-11</time></td>
           <td>2026-12-11</td>
           <td>77</td>
-          <td>7.1%</td>
+          <td>7.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.8.0">v1.8.0</a><time datetime="2026-12-11">2026-12-11</time></td>
+          <td><a href="/versions/mq_bridge/v1.8.0.html">v1.8.0</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.8.0" aria-label="Release notes for v1.8.0">↗</a><time datetime="2026-12-11">2026-12-11</time></td>
           <td>2026-12-11</td>
           <td>28</td>
           <td>2.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.7.1">v1.7.1</a><time datetime="2026-12-05">2026-12-05</time></td>
+          <td><a href="/versions/mq_bridge/v1.7.1.html">v1.7.1</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.7.1" aria-label="Release notes for v1.7.1">↗</a><time datetime="2026-12-05">2026-12-05</time></td>
           <td>2026-12-05</td>
           <td>48</td>
-          <td>4.4%</td>
+          <td>4.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.7.0">v1.7.0</a><time datetime="2026-11-27">2026-11-27</time></td>
+          <td><a href="/versions/mq_bridge/v1.7.0.html">v1.7.0</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.7.0" aria-label="Release notes for v1.7.0">↗</a><time datetime="2026-11-27">2026-11-27</time></td>
           <td>2026-11-27</td>
           <td>72</td>
-          <td>6.6%</td>
+          <td>6.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.6.2">v1.6.2</a><time datetime="2026-11-20">2026-11-20</time></td>
+          <td><a href="/versions/mq_bridge/v1.6.2.html">v1.6.2</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.6.2" aria-label="Release notes for v1.6.2">↗</a><time datetime="2026-11-20">2026-11-20</time></td>
           <td>2026-11-20</td>
           <td>54</td>
           <td>5.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.6.1">v1.6.1</a><time datetime="2026-11-16">2026-11-16</time></td>
+          <td><a href="/versions/mq_bridge/v1.6.1.html">v1.6.1</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.6.1" aria-label="Release notes for v1.6.1">↗</a><time datetime="2026-11-16">2026-11-16</time></td>
           <td>2026-11-16</td>
           <td>46</td>
-          <td>4.2%</td>
+          <td>4.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.6.0">v1.6.0</a><time datetime="2026-11-15">2026-11-15</time></td>
+          <td><a href="/versions/mq_bridge/v1.6.0.html">v1.6.0</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.6.0" aria-label="Release notes for v1.6.0">↗</a><time datetime="2026-11-15">2026-11-15</time></td>
           <td>2026-11-15</td>
           <td>42</td>
           <td>3.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.5.0">v1.5.0</a><time datetime="2026-11-10">2026-11-10</time></td>
+          <td><a href="/versions/mq_bridge/v1.5.0.html">v1.5.0</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.5.0" aria-label="Release notes for v1.5.0">↗</a><time datetime="2026-11-10">2026-11-10</time></td>
           <td>2026-11-10</td>
           <td>57</td>
           <td>5.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.4.0">v1.4.0</a><time datetime="2026-11-05">2026-11-05</time></td>
+          <td><a href="/versions/mq_bridge/v1.4.0.html">v1.4.0</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.4.0" aria-label="Release notes for v1.4.0">↗</a><time datetime="2026-11-05">2026-11-05</time></td>
           <td>2026-11-05</td>
           <td>38</td>
           <td>3.5%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.3.0">v1.3.0</a><time datetime="2026-11-01">2026-11-01</time></td>
+          <td><a href="/versions/mq_bridge/v1.3.0.html">v1.3.0</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.3.0" aria-label="Release notes for v1.3.0">↗</a><time datetime="2026-11-01">2026-11-01</time></td>
           <td>2026-11-01</td>
           <td>31</td>
           <td>2.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.2.1">v1.2.1</a><time datetime="2026-10-28">2026-10-28</time></td>
+          <td><a href="/versions/mq_bridge/v1.2.1.html">v1.2.1</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.2.1" aria-label="Release notes for v1.2.1">↗</a><time datetime="2026-10-28">2026-10-28</time></td>
           <td>2026-10-28</td>
           <td>36</td>
           <td>3.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.2.0">v1.2.0</a><time datetime="2026-10-25">2026-10-25</time></td>
+          <td><a href="/versions/mq_bridge/v1.2.0.html">v1.2.0</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.2.0" aria-label="Release notes for v1.2.0">↗</a><time datetime="2026-10-25">2026-10-25</time></td>
           <td>2026-10-25</td>
           <td>58</td>
-          <td>5.3%</td>
+          <td>5.4%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.1.0">v1.1.0</a><time datetime="2026-10-23">2026-10-23</time></td>
+          <td><a href="/versions/mq_bridge/v1.1.0.html">v1.1.0</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.1.0" aria-label="Release notes for v1.1.0">↗</a><time datetime="2026-10-23">2026-10-23</time></td>
           <td>2026-10-23</td>
           <td>20</td>
-          <td>1.8%</td>
+          <td>1.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.0.3">v1.0.3</a><time datetime="2026-10-20">2026-10-20</time></td>
+          <td><a href="/versions/mq_bridge/v1.0.3.html">v1.0.3</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.0.3" aria-label="Release notes for v1.0.3">↗</a><time datetime="2026-10-20">2026-10-20</time></td>
           <td>2026-10-20</td>
           <td>32</td>
-          <td>2.9%</td>
+          <td>3.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.0.2">v1.0.2</a><time datetime="2026-10-20">2026-10-20</time></td>
+          <td><a href="/versions/mq_bridge/v1.0.2.html">v1.0.2</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.0.2" aria-label="Release notes for v1.0.2">↗</a><time datetime="2026-10-20">2026-10-20</time></td>
           <td>2026-10-20</td>
           <td>20</td>
-          <td>1.8%</td>
+          <td>1.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.0.1">v1.0.1</a><time datetime="2026-10-16">2026-10-16</time></td>
+          <td><a href="/versions/mq_bridge/v1.0.1.html">v1.0.1</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.0.1" aria-label="Release notes for v1.0.1">↗</a><time datetime="2026-10-16">2026-10-16</time></td>
           <td>2026-10-16</td>
           <td>40</td>
           <td>3.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.0.0">v1.0.0</a><time datetime="2026-10-12">2026-10-12</time></td>
+          <td><a href="/versions/mq_bridge/v1.0.0.html">v1.0.0</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v1.0.0" aria-label="Release notes for v1.0.0">↗</a><time datetime="2026-10-12">2026-10-12</time></td>
           <td>2026-10-12</td>
           <td>22</td>
           <td>2.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.20">v0.4.20</a><time datetime="2026-10-08">2026-10-08</time></td>
+          <td><a href="/versions/mq_bridge/v0.4.20.html">v0.4.20</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.20" aria-label="Release notes for v0.4.20">↗</a><time datetime="2026-10-08">2026-10-08</time></td>
           <td>2026-10-08</td>
           <td>21</td>
-          <td>1.9%</td>
+          <td>2.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.19">v0.4.19</a><time datetime="2026-10-04">2026-10-04</time></td>
+          <td><a href="/versions/mq_bridge/v0.4.19.html">v0.4.19</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.19" aria-label="Release notes for v0.4.19">↗</a><time datetime="2026-10-04">2026-10-04</time></td>
           <td>2026-10-04</td>
           <td>17</td>
           <td>1.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.18">v0.4.18</a><time datetime="2026-10-03">2026-10-03</time></td>
+          <td><a href="/versions/mq_bridge/v0.4.18.html">v0.4.18</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.18" aria-label="Release notes for v0.4.18">↗</a><time datetime="2026-10-03">2026-10-03</time></td>
           <td>2026-10-03</td>
           <td>55</td>
           <td>5.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.17">v0.4.17</a><time datetime="2026-10-02">2026-10-02</time></td>
+          <td><a href="/versions/mq_bridge/v0.4.17.html">v0.4.17</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.17" aria-label="Release notes for v0.4.17">↗</a><time datetime="2026-10-02">2026-10-02</time></td>
           <td>2026-10-02</td>
           <td>21</td>
-          <td>1.9%</td>
+          <td>2.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.16">v0.4.16</a><time datetime="2026-09-29">2026-09-29</time></td>
+          <td><a href="/versions/mq_bridge/v0.4.16.html">v0.4.16</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.16" aria-label="Release notes for v0.4.16">↗</a><time datetime="2026-09-29">2026-09-29</time></td>
           <td>2026-09-29</td>
           <td>18</td>
           <td>1.7%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.15">v0.4.15</a><time datetime="2026-09-25">2026-09-25</time></td>
+          <td><a href="/versions/mq_bridge/v0.4.15.html">v0.4.15</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.15" aria-label="Release notes for v0.4.15">↗</a><time datetime="2026-09-25">2026-09-25</time></td>
           <td>2026-09-25</td>
           <td>25</td>
           <td>2.3%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.14">v0.4.14</a><time datetime="2026-09-24">2026-09-24</time></td>
+          <td><a href="/versions/mq_bridge/v0.4.14.html">v0.4.14</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.14" aria-label="Release notes for v0.4.14">↗</a><time datetime="2026-09-24">2026-09-24</time></td>
           <td>2026-09-24</td>
           <td>19</td>
           <td>1.8%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.13">v0.4.13</a><time datetime="2026-09-20">2026-09-20</time></td>
+          <td><a href="/versions/mq_bridge/v0.4.13.html">v0.4.13</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.13" aria-label="Release notes for v0.4.13">↗</a><time datetime="2026-09-20">2026-09-20</time></td>
           <td>2026-09-20</td>
           <td>31</td>
           <td>2.9%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.12">v0.4.12</a><time datetime="2026-09-19">2026-09-19</time></td>
+          <td><a href="/versions/mq_bridge/v0.4.12.html">v0.4.12</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.12" aria-label="Release notes for v0.4.12">↗</a><time datetime="2026-09-19">2026-09-19</time></td>
           <td>2026-09-19</td>
           <td>21</td>
-          <td>1.9%</td>
+          <td>2.0%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.11">v0.4.11</a><time datetime="2026-09-04">2026-09-04</time></td>
+          <td><a href="/versions/mq_bridge/v0.4.11.html">v0.4.11</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.11" aria-label="Release notes for v0.4.11">↗</a><time datetime="2026-09-04">2026-09-04</time></td>
           <td>2026-09-04</td>
           <td>44</td>
           <td>4.1%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.10">v0.4.10</a><time datetime="2026-09-03">2026-09-03</time></td>
+          <td><a href="/versions/mq_bridge/v0.4.10.html">v0.4.10</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.10" aria-label="Release notes for v0.4.10">↗</a><time datetime="2026-09-03">2026-09-03</time></td>
           <td>2026-09-03</td>
           <td>17</td>
           <td>1.6%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.9">v0.4.9</a><time datetime="2026-08-30">2026-08-30</time></td>
+          <td><a href="/versions/mq_bridge/v0.4.9.html">v0.4.9</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.9" aria-label="Release notes for v0.4.9">↗</a><time datetime="2026-08-30">2026-08-30</time></td>
           <td>2026-08-30</td>
           <td>24</td>
           <td>2.2%</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.8">v0.4.8</a><time datetime="2026-08-27">2026-08-27</time></td>
+          <td><a href="/versions/mq_bridge/v0.4.8.html">v0.4.8</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.8" aria-label="Release notes for v0.4.8">↗</a><time datetime="2026-08-27">2026-08-27</time></td>
           <td>2026-08-27</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.7">v0.4.7</a><time datetime="2026-08-22">2026-08-22</time></td>
+          <td><a href="/versions/mq_bridge/v0.4.7.html">v0.4.7</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.7" aria-label="Release notes for v0.4.7">↗</a><time datetime="2026-08-22">2026-08-22</time></td>
           <td>2026-08-22</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.6">v0.4.6</a><time datetime="2026-08-21">2026-08-21</time></td>
+          <td><a href="/versions/mq_bridge/v0.4.6.html">v0.4.6</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.6" aria-label="Release notes for v0.4.6">↗</a><time datetime="2026-08-21">2026-08-21</time></td>
           <td>2026-08-21</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.5">v0.4.5</a><time datetime="2026-08-19">2026-08-19</time></td>
+          <td><a href="/versions/mq_bridge/v0.4.5.html">v0.4.5</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.5" aria-label="Release notes for v0.4.5">↗</a><time datetime="2026-08-19">2026-08-19</time></td>
           <td>2026-08-19</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.4">v0.4.4</a><time datetime="2026-08-18">2026-08-18</time></td>
+          <td><a href="/versions/mq_bridge/v0.4.4.html">v0.4.4</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.4" aria-label="Release notes for v0.4.4">↗</a><time datetime="2026-08-18">2026-08-18</time></td>
           <td>2026-08-18</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.3">v0.4.3</a><time datetime="2026-08-18">2026-08-18</time></td>
+          <td><a href="/versions/mq_bridge/v0.4.3.html">v0.4.3</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.3" aria-label="Release notes for v0.4.3">↗</a><time datetime="2026-08-18">2026-08-18</time></td>
           <td>2026-08-18</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.2">v0.4.2</a><time datetime="2026-08-16">2026-08-16</time></td>
+          <td><a href="/versions/mq_bridge/v0.4.2.html">v0.4.2</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.2" aria-label="Release notes for v0.4.2">↗</a><time datetime="2026-08-16">2026-08-16</time></td>
           <td>2026-08-16</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.1">v0.4.1</a><time datetime="2026-08-14">2026-08-14</time></td>
+          <td><a href="/versions/mq_bridge/v0.4.1.html">v0.4.1</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.1" aria-label="Release notes for v0.4.1">↗</a><time datetime="2026-08-14">2026-08-14</time></td>
           <td>2026-08-14</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.0">v0.4.0</a><time datetime="2026-08-14">2026-08-14</time></td>
+          <td><a href="/versions/mq_bridge/v0.4.0.html">v0.4.0</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.4.0" aria-label="Release notes for v0.4.0">↗</a><time datetime="2026-08-14">2026-08-14</time></td>
           <td>2026-08-14</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.3.10">v0.3.10</a><time datetime="2026-08-07">2026-08-07</time></td>
+          <td><a href="/versions/mq_bridge/v0.3.10.html">v0.3.10</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.3.10" aria-label="Release notes for v0.3.10">↗</a><time datetime="2026-08-07">2026-08-07</time></td>
           <td>2026-08-07</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.3.9">v0.3.9</a><time datetime="2026-08-02">2026-08-02</time></td>
+          <td><a href="/versions/mq_bridge/v0.3.9.html">v0.3.9</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.3.9" aria-label="Release notes for v0.3.9">↗</a><time datetime="2026-08-02">2026-08-02</time></td>
           <td>2026-08-02</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.3.8">v0.3.8</a><time datetime="2026-07-30">2026-07-30</time></td>
+          <td><a href="/versions/mq_bridge/v0.3.8.html">v0.3.8</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.3.8" aria-label="Release notes for v0.3.8">↗</a><time datetime="2026-07-30">2026-07-30</time></td>
           <td>2026-07-30</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.3.7">v0.3.7</a><time datetime="2026-07-30">2026-07-30</time></td>
+          <td><a href="/versions/mq_bridge/v0.3.7.html">v0.3.7</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.3.7" aria-label="Release notes for v0.3.7">↗</a><time datetime="2026-07-30">2026-07-30</time></td>
           <td>2026-07-30</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.3.6">v0.3.6</a><time datetime="2026-07-26">2026-07-26</time></td>
+          <td><a href="/versions/mq_bridge/v0.3.6.html">v0.3.6</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.3.6" aria-label="Release notes for v0.3.6">↗</a><time datetime="2026-07-26">2026-07-26</time></td>
           <td>2026-07-26</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.3.5">v0.3.5</a><time datetime="2026-07-17">2026-07-17</time></td>
+          <td><a href="/versions/mq_bridge/v0.3.5.html">v0.3.5</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.3.5" aria-label="Release notes for v0.3.5">↗</a><time datetime="2026-07-17">2026-07-17</time></td>
           <td>2026-07-17</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.3.4">v0.3.4</a><time datetime="2026-07-12">2026-07-12</time></td>
+          <td><a href="/versions/mq_bridge/v0.3.4.html">v0.3.4</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.3.4" aria-label="Release notes for v0.3.4">↗</a><time datetime="2026-07-12">2026-07-12</time></td>
           <td>2026-07-12</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.3.3">v0.3.3</a><time datetime="2026-07-05">2026-07-05</time></td>
+          <td><a href="/versions/mq_bridge/v0.3.3.html">v0.3.3</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.3.3" aria-label="Release notes for v0.3.3">↗</a><time datetime="2026-07-05">2026-07-05</time></td>
           <td>2026-07-05</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.3.2">v0.3.2</a><time datetime="2026-06-30">2026-06-30</time></td>
+          <td><a href="/versions/mq_bridge/v0.3.2.html">v0.3.2</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.3.2" aria-label="Release notes for v0.3.2">↗</a><time datetime="2026-06-30">2026-06-30</time></td>
           <td>2026-06-30</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.3.1">v0.3.1</a><time datetime="2026-06-27">2026-06-27</time></td>
+          <td><a href="/versions/mq_bridge/v0.3.1.html">v0.3.1</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.3.1" aria-label="Release notes for v0.3.1">↗</a><time datetime="2026-06-27">2026-06-27</time></td>
           <td>2026-06-27</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.3.0">v0.3.0</a><time datetime="2026-06-24">2026-06-24</time></td>
+          <td><a href="/versions/mq_bridge/v0.3.0.html">v0.3.0</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.3.0" aria-label="Release notes for v0.3.0">↗</a><time datetime="2026-06-24">2026-06-24</time></td>
           <td>2026-06-24</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.21">v0.2.21</a><time datetime="2026-06-21">2026-06-21</time></td>
+          <td><a href="/versions/mq_bridge/v0.2.21.html">v0.2.21</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.21" aria-label="Release notes for v0.2.21">↗</a><time datetime="2026-06-21">2026-06-21</time></td>
           <td>2026-06-21</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.20">v0.2.20</a><time datetime="2026-06-20">2026-06-20</time></td>
+          <td><a href="/versions/mq_bridge/v0.2.20.html">v0.2.20</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.20" aria-label="Release notes for v0.2.20">↗</a><time datetime="2026-06-20">2026-06-20</time></td>
           <td>2026-06-20</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.19">v0.2.19</a><time datetime="2026-06-16">2026-06-16</time></td>
+          <td><a href="/versions/mq_bridge/v0.2.19.html">v0.2.19</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.19" aria-label="Release notes for v0.2.19">↗</a><time datetime="2026-06-16">2026-06-16</time></td>
           <td>2026-06-16</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.18">v0.2.18</a><time datetime="2026-06-14">2026-06-14</time></td>
+          <td><a href="/versions/mq_bridge/v0.2.18.html">v0.2.18</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.18" aria-label="Release notes for v0.2.18">↗</a><time datetime="2026-06-14">2026-06-14</time></td>
           <td>2026-06-14</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.17">v0.2.17</a><time datetime="2026-06-14">2026-06-14</time></td>
+          <td><a href="/versions/mq_bridge/v0.2.17.html">v0.2.17</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.17" aria-label="Release notes for v0.2.17">↗</a><time datetime="2026-06-14">2026-06-14</time></td>
           <td>2026-06-14</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.16">v0.2.16</a><time datetime="2026-06-13">2026-06-13</time></td>
+          <td><a href="/versions/mq_bridge/v0.2.16.html">v0.2.16</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.16" aria-label="Release notes for v0.2.16">↗</a><time datetime="2026-06-13">2026-06-13</time></td>
           <td>2026-06-13</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.15">v0.2.15</a><time datetime="2026-05-15">2026-05-15</time></td>
+          <td><a href="/versions/mq_bridge/v0.2.15.html">v0.2.15</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.15" aria-label="Release notes for v0.2.15">↗</a><time datetime="2026-05-15">2026-05-15</time></td>
           <td>2026-05-15</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.14">v0.2.14</a><time datetime="2026-05-09">2026-05-09</time></td>
+          <td><a href="/versions/mq_bridge/v0.2.14.html">v0.2.14</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.14" aria-label="Release notes for v0.2.14">↗</a><time datetime="2026-05-09">2026-05-09</time></td>
           <td>2026-05-09</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.13">v0.2.13</a><time datetime="2026-04-26">2026-04-26</time></td>
+          <td><a href="/versions/mq_bridge/v0.2.13.html">v0.2.13</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.13" aria-label="Release notes for v0.2.13">↗</a><time datetime="2026-04-26">2026-04-26</time></td>
           <td>2026-04-26</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.12">v0.2.12</a><time datetime="2026-04-15">2026-04-15</time></td>
+          <td><a href="/versions/mq_bridge/v0.2.12.html">v0.2.12</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.12" aria-label="Release notes for v0.2.12">↗</a><time datetime="2026-04-15">2026-04-15</time></td>
           <td>2026-04-15</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.11">v0.2.11</a><time datetime="2026-04-06">2026-04-06</time></td>
+          <td><a href="/versions/mq_bridge/v0.2.11.html">v0.2.11</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.11" aria-label="Release notes for v0.2.11">↗</a><time datetime="2026-04-06">2026-04-06</time></td>
           <td>2026-04-06</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.10">v0.2.10</a><time datetime="2026-03-27">2026-03-27</time></td>
+          <td><a href="/versions/mq_bridge/v0.2.10.html">v0.2.10</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.10" aria-label="Release notes for v0.2.10">↗</a><time datetime="2026-03-27">2026-03-27</time></td>
           <td>2026-03-27</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.9">v0.2.9</a><time datetime="2026-03-15">2026-03-15</time></td>
+          <td><a href="/versions/mq_bridge/v0.2.9.html">v0.2.9</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.9" aria-label="Release notes for v0.2.9">↗</a><time datetime="2026-03-15">2026-03-15</time></td>
           <td>2026-03-15</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.8">v0.2.8</a><time datetime="2026-03-15">2026-03-15</time></td>
+          <td><a href="/versions/mq_bridge/v0.2.8.html">v0.2.8</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.8" aria-label="Release notes for v0.2.8">↗</a><time datetime="2026-03-15">2026-03-15</time></td>
           <td>2026-03-15</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.4">v0.2.4</a><time datetime="2026-03-01">2026-03-01</time></td>
+          <td><a href="/versions/mq_bridge/v0.2.4.html">v0.2.4</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.4" aria-label="Release notes for v0.2.4">↗</a><time datetime="2026-03-01">2026-03-01</time></td>
           <td>2026-03-01</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.3">v0.2.3</a><time datetime="2026-02-23">2026-02-23</time></td>
+          <td><a href="/versions/mq_bridge/v0.2.3.html">v0.2.3</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.3" aria-label="Release notes for v0.2.3">↗</a><time datetime="2026-02-23">2026-02-23</time></td>
           <td>2026-02-23</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.2">v0.2.2</a><time datetime="2026-02-20">2026-02-20</time></td>
+          <td><a href="/versions/mq_bridge/v0.2.2.html">v0.2.2</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.2" aria-label="Release notes for v0.2.2">↗</a><time datetime="2026-02-20">2026-02-20</time></td>
           <td>2026-02-20</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.1">v0.2.1</a><time datetime="2026-02-05">2026-02-05</time></td>
+          <td><a href="/versions/mq_bridge/v0.2.1.html">v0.2.1</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.1" aria-label="Release notes for v0.2.1">↗</a><time datetime="2026-02-05">2026-02-05</time></td>
           <td>2026-02-05</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.0">v0.2.0</a><time datetime="2026-02-03">2026-02-03</time></td>
+          <td><a href="/versions/mq_bridge/v0.2.0.html">v0.2.0</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.2.0" aria-label="Release notes for v0.2.0">↗</a><time datetime="2026-02-03">2026-02-03</time></td>
           <td>2026-02-03</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v.0.1.7">v.0.1.7</a><time datetime="2026-01-17">2026-01-17</time></td>
+          <td><a href="/versions/mq_bridge/v.0.1.7.html">v.0.1.7</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v.0.1.7" aria-label="Release notes for v.0.1.7">↗</a><time datetime="2026-01-17">2026-01-17</time></td>
           <td>2026-01-17</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.1.6">v0.1.6</a><time datetime="2026-01-12">2026-01-12</time></td>
+          <td><a href="/versions/mq_bridge/v0.1.6.html">v0.1.6</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.1.6" aria-label="Release notes for v0.1.6">↗</a><time datetime="2026-01-12">2026-01-12</time></td>
           <td>2026-01-12</td>
           <td>—</td>
           <td>—</td>
         </tr>
       
         <tr>
-          <td><a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.1.5">v0.1.5</a><time datetime="2026-01-07">2026-01-07</time></td>
+          <td><a href="/versions/mq_bridge/v0.1.5.html">v0.1.5</a> <a href="https://github.com/marcomq/mq-bridge/releases/tag/v0.1.5" aria-label="Release notes for v0.1.5">↗</a><time datetime="2026-01-07">2026-01-07</time></td>
           <td>2026-01-07</td>
           <td>—</td>
           <td>—</td>
@@ -716,6 +757,11 @@
   </section>
 
 
+      <section id="dependencies" class="repo-panel" aria-label="Dependencies and similar packages"><section class="compare-footprint"><h2>Dependency footprint</h2>
+    <dl><dt>Direct dependencies</dt><dd>0</dd><dt>Transitive dependencies</dt><dd>0</dd><dt>Unique dependencies</dt><dd>0</dd><dt>Maximum depth</dt><dd>0</dd><dt>Archived dependencies</dt><dd>0</dd><dt>Unresolved requirements</dt><dd>0</dd><dt>Direct and indirect consumers</dt><dd>0</dd></dl>
+    
+    
+    <a href="/compare.html?packages=mq_bridge#dependencies">Explore dependencies →</a></section><div class="compare-related"><section><h3>Alternatives to mq_bridge</h3><ul><li><a href="/pkg/waservix.html">waservix</a> <small>#messaging</small></li><li><a href="/pkg/waku.html">waku</a> <small>#messaging</small></li><li><a href="/pkg/nio.html">nio</a> <small>#etl</small></li></ul><a href="/compare.html?packages=mq_bridge,waservix,waku,nio">Compare alternatives →</a></section><section><h3>Similar libraries</h3><ul><li><a href="/pkg/nats.html">nats</a> <small>#nats</small></li><li><a href="/pkg/zmq.html">zmq</a> <small>#messaging</small></li><li><a href="/pkg/mqtt.html">mqtt</a> <small>#mqtt</small></li></ul></section><section><h3>Related packages</h3><ul><li><a href="/pkg/metacall.html">metacall</a> <small>between</small></li><li><a href="/pkg/cursorsdk.html">cursorsdk</a> <small>#llm</small></li><li><a href="/pkg/nimarrow.html">nimarrow</a> <small>#parquet</small></li></ul></section><section><h3>Other projects by this author</h3><ul><li><a href="/pkg/batchsend.html">batchsend</a></li><li><a href="/pkg/nimview.html">nimview</a></li></ul></section></div></section>
       <article id="readme" class="readme" data-pagefind-body>
         
           <h1 id="readme-mq-bridge-for-nim">mq-bridge for Nim</h1>
@@ -874,7 +920,16 @@ disagree.</p>
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <span>Index updated 2026-12-23 08:27 UTC</span>
+      <a href="/packages/">All packages</a>
+      <a href="/categories/">Categories</a>
+      <a href="/author/">Owners</a>
+      <a href="/weekly/">Nim Weekly</a>
+      <a href="/years/">State of Nim</a>
+      <a href="/imports/">Find by import</a>
+      <a href="/developers/">API &amp; feeds</a>
+      <a href="/about.html">About</a>
+      <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a>
       <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
       <a href="https://github.com/nim-lang/nimble">Nimble</a>
       <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
