@@ -1,238 +1,996 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>pon2 · Nim Package Directory</title>
+  <meta name="description" content="Puyo Puyo and Nazo Puyo Application">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/pon2.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="pon2 · Nim Package Directory">
+  <meta property="og:description" content="Puyo Puyo and Nazo Puyo Application">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/pon2.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/pon2.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="pon2 · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="pon2 · Nim Package Directory">
+  <meta name="twitter:description" content="Puyo Puyo and Nazo Puyo Application">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/pon2.jpg">
+  <meta name="twitter:image:alt" content="pon2 · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">pon2</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">puyopuyo</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">nazopuyo</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Puyo Puyo and Nazo Puyo Application</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install pon2" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:pon2"
+           data-pagefind-sort="catalog:2160" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">pon2</h1>
+      <span class="version">1.2.1</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Puyo Puyo and Nazo Puyo Application</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=puyopuyo">puyopuyo</a>
+      
+        <a class="tag" href="/?tag=nazopuyo">nazopuyo</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Pon! Tsu</h1>
-<p>Pon! Tsu is an application and library for <a href="https://puyo.sega.jp/">Puyo Puyo</a>
-and <a href="https://vc.sega.jp/3ds/nazopuyo/">Nazo Puyo</a>.</p>
-<p>Features:</p>
-<ul>
-<li>
-<p>Solver: Solves the Nazo Puyo.</p>
-</li>
-<li>
-<p>Generator: Generates the Nazo Puyo.</p>
-</li>
-<li>
-<p>Permuter: Permutes the pairs in the Nazo Puyo to find a unique-solution
-problem.</p>
-</li>
-<li>
-<p><a href="https://24ik.github.io/pon2/?kind=n&amp;mode=e&amp;field=t-&amp;pairs&amp;req-kind=0&amp;req-color=0">IDE</a>: IDE for Puyo Puyo and Nazo Puyo.</p>
-</li>
-<li>
-<p><a href="https://24ik.github.io/pon2/marathon/">Marathon</a>: Search for pairs sequence and play a marathon mode.</p>
-</li>
-</ul>
-<p>Not supported now:</p>
-<ul>
-<li>Wall Puyo, Hard-garbage Puyo, and Iron Puyo</li>
-<li>Dropping garbage puyo</li>
-<li>Puyo Puyo Fever</li>
-</ul>
-<p>Note that now I am working hard on CUI and web-GUI development, and the
-native-GUI application is beta version.</p>
-<h2>Installation</h2>
-<h3>Downloading Built Binary</h3>
-<p>You can get the built binary at the
-<a href="https://github.com/24ik/pon2/releases/latest">latest release</a>.</p>
-<h3>Manual Installation</h3>
-<pre>  <code class="language-shell">nimble install pon2 -p:-d:danger
-</code></pre>
-<p>If you want to specify the instruction set, use the following command:</p>
-<pre>  <code class="language-shell">nimble install pon2 -p:-d:danger -p:-d:pon2.avx2=&lt;bool&gt; -p:-d:pon2.bmi2=&lt;bool&gt;
-</code></pre>
-<h2>Usage</h2>
-<h3>CLI or Native Application</h3>
-<p>Run <code>pon2 -h</code>.</p>
-<h3>Web Application</h3>
-<p>See the documentations:</p>
-<ul>
-<li>  <a href="https://24ik.github.io/pon2/docs/simulator/">Simulator</a></li>
-</ul>
-<h2>For Developers</h2>
-<p>It is necessary to place the <code>assets</code> directory to the one specified by
-<code>-d:pon2.assets.native</code> or <code>-d:pon2.assets.web</code>.</p>
-<h3>Known Issues</h3>
-<ul>
-<li>AVX2 only works on Linux.</li>
-</ul>
-<h3>API Usage</h3>
-<p>See the <a href="https://24ik.github.io/pon2/docs/">API documentation</a>.</p>
-<h3>Running Tests</h3>
-<pre>  <code class="language-shell">nimble test
-</code></pre>
-<h3>Writing Tests</h3>
-<ol>
-<li>Create a new directory directly under the <code>tests</code> directory.</li>
-<li>Create a new file <code>main.nim</code> in the directory.</li>
-<li>Write the entry point of the test as <code>main()</code> procedure in the file.</li>
-</ol>
-<h3>Generating Web Page</h3>
-<p>Run the following command to generate files in the <code>www</code> directory.</p>
-<pre>  <code class="language-shell">nimble web
-</code></pre>
-<h3>Contribution</h3>
-<p>Please work on a new branch and then submit a PR for the <code>main</code> branch.</p>
-<h2>License</h2>
-<p>Apache-2.0</p>
-<p>See <a href="./LICENSE">LICENSE</a> and <a href="./NOTICE">NOTICE</a> for details.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        Apache-2.0
-                    </p>
-                
-
-                
-                    <p> <a href="https://github.com/izumiya-keisuke/pon2">Project website</a> </p>
-                
-
-                
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use pon2">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
             </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install pon2">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/izumiya-keisuke/pon2">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
         </div>
-    </div>
-</div>
-</div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Keisuke Izumiya</dd>
+          <dt>Owner</dt> <dd>izumiya-keisuke</dd>
+          <dt>License</dt> <dd>Apache-2.0</dd>
+          <dt>Last commit</dt> <dd>2026-10-12</dd>
+          <dt>Stars</dt> <dd>2</dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">398</a></dd>
+          <dt>Forks</dt> <dd>0</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/24ik/pon2/releases/tag/v1.2.1">v1.2.1</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/izumiya-keisuke/pon2/blob/HEAD/pon2.nimble">pon2.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (10)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim ^= 2.2.12</a></li>
+            
+              <li><a href="/pkg/chroma.html">chroma ^= 1.0.0</a></li>
+            
+              <li><a href="/pkg/cligen.html">cligen ^= 1.11.0</a></li>
+            
+              <li><a href="/pkg/karax.html">karax ^= 1.5.0</a></li>
+            
+              <li><a href="/pkg/nimsimd.html">nimsimd ^= 1.3.2</a></li>
+            
+              <li><a href="/pkg/parsetoml.html">parsetoml ^= 0.7.2</a></li>
+            
+              <li><a href="/pkg/regex.html">regex ^= 0.27.0</a></li>
+            
+              <li><a href="/pkg/results.html">results ^= 0.5.1</a></li>
+            
+              <li><a href="/pkg/stew.html">stew ^= 0.6.0</a></li>
+            
+              <li><a href="/pkg/unittest2.html">unittest2 ^= 0.3.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>102</span></a>
+        
+        <a href="https://github.com/izumiya-keisuke/pon2/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/izumiya-keisuke/pon2/stargazers">2</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/izumiya-keisuke/pon2/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/izumiya-keisuke/pon2/issues">1</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/izumiya-keisuke/pon2/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2023-06-05. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+    <p><a href="#releases">398 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+  
+  
+  <p>No historical observations available yet.</p>
+</section>
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <div class="download-summary">
+        <div>
+          <h2>Release file downloads</h2>
+          <strong>398</strong>
+          <span>All versions · all time</span>
+        </div>
+        
+          <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="4.271356783919598 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="3.7688442211055277 100" stroke-dashoffset="-4.271356783919598" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="91.95979899497488 100" stroke-dashoffset="-8.040201005025125" transform="rotate(-90 51 51)"/>
+            
+          </svg>
+          <dl class="split-key">
+            <div><dt>v0.4.4</dt><dd>4.3%</dd></div><div><dt>v1.1.4</dt><dd>3.8%</dd></div><div><dt>Other versions</dt><dd>92.0%</dd></div>
+          </dl>
+        
       </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+      <p>GitHub release files only. Excludes automatic source archives and doesn’t measure installs.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th><th>Share</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v1.2.1">v1.2.1</a><time datetime="2026-10-12">2026-10-12</time></td>
+          <td>2026-10-12</td>
+          <td>4</td>
+          <td>1.0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v1.2.0">v1.2.0</a><time datetime="2026-02-03">2026-02-03</time></td>
+          <td>2026-02-03</td>
+          <td>4</td>
+          <td>1.0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v1.1.4">v1.1.4</a><time datetime="2026-01-24">2026-01-24</time></td>
+          <td>2026-01-24</td>
+          <td>15</td>
+          <td>3.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v1.1.3">v1.1.3</a><time datetime="2026-01-21">2026-01-21</time></td>
+          <td>2026-01-21</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v1.1.2">v1.1.2</a><time datetime="2026-01-21">2026-01-21</time></td>
+          <td>2026-01-21</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v1.1.1">v1.1.1</a><time datetime="2026-01-14">2026-01-14</time></td>
+          <td>2026-01-14</td>
+          <td>4</td>
+          <td>1.0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v1.1.0">v1.1.0</a><time datetime="2026-01-11">2026-01-11</time></td>
+          <td>2026-01-11</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v1.0.0">v1.0.0</a><time datetime="2025-12-30">2025-12-30</time></td>
+          <td>2025-12-30</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.28.4">v0.28.4</a><time datetime="2025-12-30">2025-12-30</time></td>
+          <td>2025-12-30</td>
+          <td>4</td>
+          <td>1.0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.28.3">v0.28.3</a><time datetime="2025-12-30">2025-12-30</time></td>
+          <td>2025-12-30</td>
+          <td>4</td>
+          <td>1.0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.28.2">v0.28.2</a><time datetime="2025-12-25">2025-12-25</time></td>
+          <td>2025-12-25</td>
+          <td>9</td>
+          <td>2.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.28.1">v0.28.1</a><time datetime="2025-12-25">2025-12-25</time></td>
+          <td>2025-12-25</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.28.0">v0.28.0</a><time datetime="2025-12-20">2025-12-20</time></td>
+          <td>2025-12-20</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.27.2">v0.27.2</a><time datetime="2025-12-07">2025-12-07</time></td>
+          <td>2025-12-07</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.27.1">v0.27.1</a><time datetime="2025-12-07">2025-12-07</time></td>
+          <td>2025-12-07</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.27.0">v0.27.0</a><time datetime="2025-12-06">2025-12-06</time></td>
+          <td>2025-12-06</td>
+          <td>4</td>
+          <td>1.0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.26.0">v0.26.0</a><time datetime="2025-12-04">2025-12-04</time></td>
+          <td>2025-12-04</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.25.0">v0.25.0</a><time datetime="2025-11-16">2025-11-16</time></td>
+          <td>2025-11-16</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.24.5">v0.24.5</a><time datetime="2025-11-11">2025-11-11</time></td>
+          <td>2025-11-11</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.24.4">v0.24.4</a><time datetime="2025-11-11">2025-11-11</time></td>
+          <td>2025-11-11</td>
+          <td>5</td>
+          <td>1.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.24.3">v0.24.3</a><time datetime="2025-11-11">2025-11-11</time></td>
+          <td>2025-11-11</td>
+          <td>9</td>
+          <td>2.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.24.2">v0.24.2</a><time datetime="2025-11-11">2025-11-11</time></td>
+          <td>2025-11-11</td>
+          <td>9</td>
+          <td>2.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.24.1">v0.24.1</a><time datetime="2025-11-10">2025-11-10</time></td>
+          <td>2025-11-10</td>
+          <td>9</td>
+          <td>2.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.24.0">v0.24.0</a><time datetime="2025-11-08">2025-11-08</time></td>
+          <td>2025-11-08</td>
+          <td>5</td>
+          <td>1.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.23.14">v0.23.14</a><time datetime="2024-11-14">2024-11-14</time></td>
+          <td>2024-11-14</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.23.13">v0.23.13</a><time datetime="2024-11-04">2024-11-04</time></td>
+          <td>2024-11-04</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.23.12">v0.23.12</a><time datetime="2024-11-04">2024-11-04</time></td>
+          <td>2024-11-04</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.23.11">v0.23.11</a><time datetime="2024-11-04">2024-11-04</time></td>
+          <td>2024-11-04</td>
+          <td>4</td>
+          <td>1.0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.23.10">v0.23.10</a><time datetime="2024-10-31">2024-10-31</time></td>
+          <td>2024-10-31</td>
+          <td>6</td>
+          <td>1.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.23.9">v0.23.9</a><time datetime="2024-10-30">2024-10-30</time></td>
+          <td>2024-10-30</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.23.8">v0.23.8</a><time datetime="2024-10-30">2024-10-30</time></td>
+          <td>2024-10-30</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.23.7">v0.23.7</a><time datetime="2024-10-29">2024-10-29</time></td>
+          <td>2024-10-29</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.23.6">v0.23.6</a><time datetime="2024-10-29">2024-10-29</time></td>
+          <td>2024-10-29</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.23.5">v0.23.5</a><time datetime="2024-10-29">2024-10-29</time></td>
+          <td>2024-10-29</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.23.4">v0.23.4</a><time datetime="2024-10-28">2024-10-28</time></td>
+          <td>2024-10-28</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.23.3">v0.23.3</a><time datetime="2024-10-28">2024-10-28</time></td>
+          <td>2024-10-28</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.23.2">v0.23.2</a><time datetime="2024-10-23">2024-10-23</time></td>
+          <td>2024-10-23</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.23.1">v0.23.1</a><time datetime="2024-10-15">2024-10-15</time></td>
+          <td>2024-10-15</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.23.0">v0.23.0</a><time datetime="2024-10-15">2024-10-15</time></td>
+          <td>2024-10-15</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.22.2">v0.22.2</a><time datetime="2024-10-09">2024-10-09</time></td>
+          <td>2024-10-09</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.22.1">v0.22.1</a><time datetime="2024-10-09">2024-10-09</time></td>
+          <td>2024-10-09</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.22.0">v0.22.0</a><time datetime="2024-10-09">2024-10-09</time></td>
+          <td>2024-10-09</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.21.2">v0.21.2</a><time datetime="2024-09-30">2024-09-30</time></td>
+          <td>2024-09-30</td>
+          <td>7</td>
+          <td>1.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.21.1">v0.21.1</a><time datetime="2024-09-30">2024-09-30</time></td>
+          <td>2024-09-30</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.21.0">v0.21.0</a><time datetime="2024-09-30">2024-09-30</time></td>
+          <td>2024-09-30</td>
+          <td>1</td>
+          <td>0.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.20.5">v0.20.5</a><time datetime="2024-09-30">2024-09-30</time></td>
+          <td>2024-09-30</td>
+          <td>1</td>
+          <td>0.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.20.4">v0.20.4</a><time datetime="2024-09-30">2024-09-30</time></td>
+          <td>2024-09-30</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.20.3">v0.20.3</a><time datetime="2024-09-30">2024-09-30</time></td>
+          <td>2024-09-30</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.20.2">v0.20.2</a><time datetime="2024-09-29">2024-09-29</time></td>
+          <td>2024-09-29</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.20.1">v0.20.1</a><time datetime="2024-09-29">2024-09-29</time></td>
+          <td>2024-09-29</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.20.0">v0.20.0</a><time datetime="2024-09-29">2024-09-29</time></td>
+          <td>2024-09-29</td>
+          <td>1</td>
+          <td>0.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.19.0">v0.19.0</a><time datetime="2024-09-29">2024-09-29</time></td>
+          <td>2024-09-29</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.18.1">v0.18.1</a><time datetime="2024-09-29">2024-09-29</time></td>
+          <td>2024-09-29</td>
+          <td>4</td>
+          <td>1.0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.18.0">v0.18.0</a><time datetime="2024-09-29">2024-09-29</time></td>
+          <td>2024-09-29</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.17.3">v0.17.3</a><time datetime="2024-09-27">2024-09-27</time></td>
+          <td>2024-09-27</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.17.2">v0.17.2</a><time datetime="2024-09-25">2024-09-25</time></td>
+          <td>2024-09-25</td>
+          <td>5</td>
+          <td>1.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.17.1">v0.17.1</a><time datetime="2024-09-25">2024-09-25</time></td>
+          <td>2024-09-25</td>
+          <td>0</td>
+          <td>0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.17.0">v0.17.0</a><time datetime="2024-09-25">2024-09-25</time></td>
+          <td>2024-09-25</td>
+          <td>1</td>
+          <td>0.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.16.3">v0.16.3</a><time datetime="2024-05-18">2024-05-18</time></td>
+          <td>2024-05-18</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.16.2">v0.16.2</a><time datetime="2024-05-15">2024-05-15</time></td>
+          <td>2024-05-15</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.16.1">v0.16.1</a><time datetime="2024-05-15">2024-05-15</time></td>
+          <td>2024-05-15</td>
+          <td>2</td>
+          <td>0.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.16.0">v0.16.0</a><time datetime="2024-03-28">2024-03-28</time></td>
+          <td>2024-03-28</td>
+          <td>9</td>
+          <td>2.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.15.1">v0.15.1</a><time datetime="2024-03-28">2024-03-28</time></td>
+          <td>2024-03-28</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.15.0">v0.15.0</a><time datetime="2024-03-27">2024-03-27</time></td>
+          <td>2024-03-27</td>
+          <td>2</td>
+          <td>0.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.14.0">v0.14.0</a><time datetime="2024-03-23">2024-03-23</time></td>
+          <td>2024-03-23</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.13.2">v0.13.2</a><time datetime="2024-03-14">2024-03-14</time></td>
+          <td>2024-03-14</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.13.1">v0.13.1</a><time datetime="2024-03-14">2024-03-14</time></td>
+          <td>2024-03-14</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.13.0">v0.13.0</a><time datetime="2024-03-14">2024-03-14</time></td>
+          <td>2024-03-14</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.12.5">v0.12.5</a><time datetime="2024-03-02">2024-03-02</time></td>
+          <td>2024-03-02</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.12.4">v0.12.4</a><time datetime="2024-03-02">2024-03-02</time></td>
+          <td>2024-03-02</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.12.2">v0.12.2</a><time datetime="2024-03-01">2024-03-01</time></td>
+          <td>2024-03-01</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.12.1">v0.12.1</a><time datetime="2024-03-01">2024-03-01</time></td>
+          <td>2024-03-01</td>
+          <td>2</td>
+          <td>0.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.12.0">v0.12.0</a><time datetime="2024-02-29">2024-02-29</time></td>
+          <td>2024-02-29</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.11.5">v0.11.5</a><time datetime="2024-02-02">2024-02-02</time></td>
+          <td>2024-02-02</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.11.4">v0.11.4</a><time datetime="2024-02-01">2024-02-01</time></td>
+          <td>2024-02-01</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.11.3">v0.11.3</a><time datetime="2024-01-27">2024-01-27</time></td>
+          <td>2024-01-27</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.11.2">v0.11.2</a><time datetime="2024-01-26">2024-01-26</time></td>
+          <td>2024-01-26</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.11.1">v0.11.1</a><time datetime="2024-01-26">2024-01-26</time></td>
+          <td>2024-01-26</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.11.0">v0.11.0</a><time datetime="2024-01-25">2024-01-25</time></td>
+          <td>2024-01-25</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.10.3">v0.10.3</a><time datetime="2024-01-24">2024-01-24</time></td>
+          <td>2024-01-24</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.10.2">v0.10.2</a><time datetime="2024-01-23">2024-01-23</time></td>
+          <td>2024-01-23</td>
+          <td>8</td>
+          <td>2.0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.10.1">v0.10.1</a><time datetime="2024-01-23">2024-01-23</time></td>
+          <td>2024-01-23</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.10.0">v0.10.0</a><time datetime="2024-01-23">2024-01-23</time></td>
+          <td>2024-01-23</td>
+          <td>3</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.9.0">v0.9.0</a><time datetime="2024-01-22">2024-01-22</time></td>
+          <td>2024-01-22</td>
+          <td>2</td>
+          <td>0.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.8.2">v0.8.2</a><time datetime="2024-01-08">2024-01-08</time></td>
+          <td>2024-01-08</td>
+          <td>12</td>
+          <td>3.0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.8.1">v0.8.1</a><time datetime="2024-01-07">2024-01-07</time></td>
+          <td>2024-01-07</td>
+          <td>9</td>
+          <td>2.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.8.0">v0.8.0</a><time datetime="2024-01-07">2024-01-07</time></td>
+          <td>2024-01-07</td>
+          <td>9</td>
+          <td>2.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.7.1">v0.7.1</a><time datetime="2024-01-03">2024-01-03</time></td>
+          <td>2024-01-03</td>
+          <td>9</td>
+          <td>2.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.7.0">v0.7.0</a><time datetime="2023-11-30">2023-11-30</time></td>
+          <td>2023-11-30</td>
+          <td>9</td>
+          <td>2.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.6.3">v0.6.3</a><time datetime="2023-09-16">2023-09-16</time></td>
+          <td>2023-09-16</td>
+          <td>10</td>
+          <td>2.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.6.2">v0.6.2</a><time datetime="2023-09-15">2023-09-15</time></td>
+          <td>2023-09-15</td>
+          <td>10</td>
+          <td>2.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.6.1">v0.6.1</a><time datetime="2023-09-15">2023-09-15</time></td>
+          <td>2023-09-15</td>
+          <td>10</td>
+          <td>2.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.6.0">v0.6.0</a><time datetime="2023-09-15">2023-09-15</time></td>
+          <td>2023-09-15</td>
+          <td>8</td>
+          <td>2.0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.5.4">v0.5.4</a><time datetime="2023-09-15">2023-09-15</time></td>
+          <td>2023-09-15</td>
+          <td>12</td>
+          <td>3.0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.5.3">v0.5.3</a><time datetime="2023-09-08">2023-09-08</time></td>
+          <td>2023-09-08</td>
+          <td>10</td>
+          <td>2.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.5.2">v0.5.2</a><time datetime="2023-09-08">2023-09-08</time></td>
+          <td>2023-09-08</td>
+          <td>10</td>
+          <td>2.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.5.1">v0.5.1</a><time datetime="2023-09-08">2023-09-08</time></td>
+          <td>2023-09-08</td>
+          <td>9</td>
+          <td>2.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.5.0">v0.5.0</a><time datetime="2023-09-08">2023-09-08</time></td>
+          <td>2023-09-08</td>
+          <td>9</td>
+          <td>2.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.4.4">v0.4.4</a><time datetime="2023-07-11">2023-07-11</time></td>
+          <td>2023-07-11</td>
+          <td>17</td>
+          <td>4.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.4.3">v0.4.3</a><time datetime="2023-07-11">2023-07-11</time></td>
+          <td>2023-07-11</td>
+          <td>6</td>
+          <td>1.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.4.1">v0.4.1</a><time datetime="2023-07-11">2023-07-11</time></td>
+          <td>2023-07-11</td>
+          <td>9</td>
+          <td>2.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/24ik/pon2/releases/tag/v0.4.0">v0.4.0</a><time datetime="2023-07-11">2023-07-11</time></td>
+          <td>2023-07-11</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/izumiya-keisuke/pon2/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-pon-tsu">Pon! Tsu</h1>
+<p>Pon! Tsu is an application and library dedicated to <a href="https://puyo.sega.jp/">Puyo Puyo</a>
+and <a href="https://vc.sega.jp/3ds/nazopuyo/">Nazo Puyo</a>.</p>
+<h2 id="readme-features">Features</h2>
+<ul>
+<li><strong>Solve</strong> Nazo Puyo puzzles.</li>
+<li><strong>Generate</strong> new Nazo Puyo puzzles.</li>
+<li><strong>Permute</strong> pairs in Nazo Puyo to find problems with unique solutions.</li>
+<li><strong><a href="https://24ik.github.io/pon2/stable/studio/">Edit Nazo Puyo</a></strong> via the web interface.</li>
+<li><strong><a href="https://24ik.github.io/pon2/stable/marathon/">Play Marathon</a></strong> in your browser.</li>
+<li><strong><a href="https://24ik.github.io/pon2/stable/grimoire/">Nazo Puyo Grimoire</a></strong>.</li>
+</ul>
+<h2 id="readme-installation">Installation</h2>
+<h3 id="readme-download-pre-built-binaries">Download Pre-built Binaries</h3>
+<p>You can download the latest pre-built binaries from the
+<a href="https://github.com/24ik/pon2/releases/latest">Releases page</a>.</p>
+<h3 id="readme-manual-installation">Manual Installation</h3>
+<p>To install via <a href="https://nim-lang.github.io/nimble/">Nimble</a>, run:</p>
+<pre><code>nimble install pon2 -p:-d:danger</code></pre>
+<p>A full list of compilation options is available in the
+<a href="https://24ik.github.io/pon2/stable/docs/api/">API documentation</a>.</p>
+<h2 id="readme-usage">Usage</h2>
+<p>Run <code>pon2</code> in your terminal to see the available commands and usage instructions.</p>
+<h2 id="readme-for-developers">For Developers</h2>
+<h3 id="readme-api-reference">API Reference</h3>
+<p>Detailed documentation is available here:
+<a href="https://24ik.github.io/pon2/stable/docs/api/">API documentation</a>.</p>
+<h3 id="readme-running-tests">Running Tests</h3>
+<p>To run the full test, run:</p>
+<pre><code>nimble test</code></pre>
+<h3 id="readme-benchmarking">Benchmarking</h3>
+<p>To measure performance, run:</p>
+<pre><code>nim c -r benchmarks/main.nim</code></pre>
+<h3 id="readme-generating-web-pages">Generating Web Pages</h3>
+<p>To generate files in the <code>pages</code> directory, run:</p>
+<pre><code>nimble pages</code></pre>
+<h3 id="readme-contributing">Contributing</h3>
+<ol>
+<li>Create a new branch for your feature or bug fix.</li>
+<li>Submit a Pull Request (PR) to the <code>main</code> branch.</li>
+</ol>
+<h2 id="readme-license">License</h2>
+<p>Pon! Tsu is licensed under either of</p>
+<ul>
+<li>Apache License, Version 2.0</li>
+<li>MIT License</li>
+</ul>
+<p>at your option.
+See <a href="https://github.com/izumiya-keisuke/pon2/blob/HEAD/LICENSE-APACHE">LICENSE-APACHE</a>, <a href="https://github.com/izumiya-keisuke/pon2/blob/HEAD/LICENSE-MIT">LICENSE-MIT</a>,
+and <a href="https://github.com/izumiya-keisuke/pon2/blob/HEAD/NOTICE">NOTICE</a> for more details.</p>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

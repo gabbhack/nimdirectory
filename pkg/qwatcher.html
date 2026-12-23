@@ -1,317 +1,657 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>qwatcher · Nim Package Directory</title>
+  <meta name="description" content="Monitor TCP connections and diagnose buffer and connectivity issues on Linux machines related to input and output queues">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/qwatcher.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="qwatcher · Nim Package Directory">
+  <meta property="og:description" content="Monitor TCP connections and diagnose buffer and connectivity issues on Linux machines related to input and output queues">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/qwatcher.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/qwatcher.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="qwatcher · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="qwatcher · Nim Package Directory">
+  <meta name="twitter:description" content="Monitor TCP connections and diagnose buffer and connectivity issues on Linux machines related to input and output queues">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/qwatcher.jpg">
+  <meta name="twitter:image:alt" content="qwatcher · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">qwatcher</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">buffer-monitoring</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">queue</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">linux</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">tcp</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">udp</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">network</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Monitor TCP connections and diagnose buffer and connectivity issues on Linux machines related to input and output queues</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install qwatcher" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:qwatcher"
+           data-pagefind-sort="catalog:2242" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">qwatcher</h1>
+      <span class="version">0.7.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Monitor TCP connections and diagnose buffer and connectivity issues on Linux machines related to input and output queues</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=buffer-monitoring">buffer-monitoring</a>
+      
+        <a class="tag" href="/?tag=queue">queue</a>
+      
+        <a class="tag" href="/?tag=linux">linux</a>
+      
+        <a class="tag" href="/?tag=tcp">tcp</a>
+      
+        <a class="tag" href="/?tag=udp">udp</a>
+      
+        <a class="tag" href="/?tag=network">network</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Queue Watcher</h1>
-<!--  ![qwatcher](artwork/qwatcher.png)  -->
-<!--  &lt;img src=&quot;https://github.com/pouriyajamshidi/qwatcher/blob/master/artwork/qwatcher.png?raw=true&quot; width=&quot;600&quot; /&gt;  -->
-<div align="center" style="width: 100%;">
- <img src="https://github.com/pouriyajamshidi/qwatcher/blob/master/artwork/qwatcher.png?raw=true" style="max-width: 100%;" width="700" alt="qwatcher" />
-</div>
-<hr />
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use qwatcher">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install qwatcher">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/pouriyajamshidi/qwatcher">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Pouriya Jamshidi</dd>
+          <dt>Owner</dt> <dd>pouriyajamshidi</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-09-26</dd>
+          <dt>Stars</dt> <dd>31</dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">86</a></dd>
+          <dt>Forks</dt> <dd>1</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/pouriyajamshidi/qwatcher/releases/tag/v0.7.0">v0.7.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/pouriyajamshidi/qwatcher/blob/HEAD/qwatcher.nimble">qwatcher.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
+            
+              <li><a href="/pkg/db_connector.html">db_connector &gt;= 0.1.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>10</span></a>
+        
+        <a href="https://github.com/pouriyajamshidi/qwatcher/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/pouriyajamshidi/qwatcher/stargazers">31</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/pouriyajamshidi/qwatcher/forks">1</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/pouriyajamshidi/qwatcher/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/pouriyajamshidi/qwatcher/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2022-08-07. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+    <p><a href="#releases">86 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 20</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 40 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 20. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2022: 20</title></rect>
+        
+          <rect x="11" y="90" width="8" height="10"><title>2023: 2</title></rect>
+        
+          <rect x="21" y="90" width="8" height="10"><title>2024: 2</title></rect>
+        
+          <rect x="31" y="85" width="8" height="15"><title>2025: 3</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2022</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2022</dt><dd>20</dd><dt>2023</dt><dd>2</dd><dt>2024</dt><dd>2</dd><dt>2025</dt><dd>3</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <div class="download-summary">
+        <div>
+          <h2>Release file downloads</h2>
+          <strong>86</strong>
+          <span>All versions · all time</span>
+        </div>
+        
+          <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="20.930232558139537 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="19.767441860465116 100" stroke-dashoffset="-20.930232558139537" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="59.30232558139535 100" stroke-dashoffset="-40.69767441860465" transform="rotate(-90 51 51)"/>
+            
+          </svg>
+          <dl class="split-key">
+            <div><dt>v0.1.0</dt><dd>20.9%</dd></div><div><dt>v0.2.0</dt><dd>19.8%</dd></div><div><dt>Other versions</dt><dd>59.3%</dd></div>
+          </dl>
+        
+      </div>
+      <p>GitHub release files only. Excludes automatic source archives and doesn’t measure installs.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th><th>Share</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/pouriyajamshidi/qwatcher/releases/tag/v0.7.0">v0.7.0</a><time datetime="2026-09-14">2026-09-14</time></td>
+          <td>2026-09-14</td>
+          <td>5</td>
+          <td>5.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pouriyajamshidi/qwatcher/releases/tag/v0.6.0">v0.6.0</a><time datetime="2026-09-13">2026-09-13</time></td>
+          <td>2026-09-13</td>
+          <td>3</td>
+          <td>3.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pouriyajamshidi/qwatcher/releases/tag/v0.5.2">v0.5.2</a><time datetime="2026-09-12">2026-09-12</time></td>
+          <td>2026-09-12</td>
+          <td>1</td>
+          <td>1.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pouriyajamshidi/qwatcher/releases/tag/v0.5.1">v0.5.1</a><time datetime="2026-09-12">2026-09-12</time></td>
+          <td>2026-09-12</td>
+          <td>6</td>
+          <td>7.0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pouriyajamshidi/qwatcher/releases/tag/v0.5.0">v0.5.0</a><time datetime="2026-09-12">2026-09-12</time></td>
+          <td>2026-09-12</td>
+          <td>3</td>
+          <td>3.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pouriyajamshidi/qwatcher/releases/tag/v0.4.0">v0.4.0</a><time datetime="2025-11-02">2025-11-02</time></td>
+          <td>2025-11-02</td>
+          <td>9</td>
+          <td>10.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pouriyajamshidi/qwatcher/releases/tag/v0.3.0">v0.3.0</a><time datetime="2024-06-02">2024-06-02</time></td>
+          <td>2024-06-02</td>
+          <td>11</td>
+          <td>12.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pouriyajamshidi/qwatcher/releases/tag/v0.2.1">v0.2.1</a><time datetime="2023-02-05">2023-02-05</time></td>
+          <td>2023-02-05</td>
+          <td>13</td>
+          <td>15.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pouriyajamshidi/qwatcher/releases/tag/v0.2.0">v0.2.0</a><time datetime="2022-09-13">2022-09-13</time></td>
+          <td>2022-09-13</td>
+          <td>17</td>
+          <td>19.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/pouriyajamshidi/qwatcher/releases/tag/v0.1.0">v0.1.0</a><time datetime="2022-08-07">2022-08-07</time></td>
+          <td>2022-08-07</td>
+          <td>18</td>
+          <td>20.9%</td>
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/pouriyajamshidi/qwatcher/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-queue-watcher">Queue Watcher</h1>
+
+<div align="center">
+ <img alt="qwatcher" src="https://github.com/pouriyajamshidi/qwatcher/blob/master/artwork/qwatcher.png?raw=true" width="700" loading="lazy" />
+</div><hr />
 <p><code>qwatcher</code> is designed to help monitor TCP connections and diagnose <strong>buffer</strong> and connectivity issues on Linux machines related to <code>input</code> and <code>output</code> queues.</p>
+<p>It talks to the kernel directly over <code>NETLINK_SOCK_DIAG</code>, the same interface <code>ss</code> uses, so it needs no external tooling, spawns no processes and parses no command output.</p>
 <hr />
-<h2>Table of Contents</h2>
+<h2 id="readme-table-of-contents">Table of Contents</h2>
 <ul>
-<li><a href="#queue-watcher">Queue Watcher</a>
-<ul>
-<li>  <a href="#table-of-contents">Table of Contents</a></li>
-<li>  <a href="#why">Why</a></li>
-<li><a href="#how">How</a>
-<ul>
-<li>  <a href="#usage">Usage</a></li>
-<li>  <a href="#available-flags">Available flags</a></li>
+<li><a href="#readme-queue-watcher">Queue Watcher</a><ul>
+<li><a href="#readme-table-of-contents">Table of Contents</a></li>
+<li><a href="#readme-why">Why</a></li>
+<li><a href="#readme-install">Install</a><ul>
+<li><a href="#readme-from-a-release">From a release</a></li>
+<li><a href="#readme-with-nimble">With Nimble</a></li>
+<li><a href="#readme-from-source">From source</a></li>
+<li><a href="#readme-run-it-as-a-service">Run it as a service</a></li>
 </ul>
 </li>
-<li>  <a href="#what">What</a></li>
-<li>  <a href="#nimble-directory">Nimble Directory</a></li>
-<li>  <a href="#tested-on">Tested on</a></li>
-<li>  <a href="#sponsor-me">Sponsor me</a></li>
-<li>  <a href="#contact-me">Contact me</a></li>
-<li>  <a href="#license">License</a></li>
+<li><a href="#readme-how">How</a><ul>
+<li><a href="#readme-usage">Usage</a></li>
+<li><a href="#readme-available-flags">Available flags</a></li>
+<li><a href="#readme-choosing-a-refresh-interval">Choosing a refresh interval</a></li>
+</ul>
+</li>
+<li><a href="#readme-what">What</a></li>
+<li><a href="#readme-querying-the-database">Querying the database</a></li>
+<li><a href="#readme-changelog">Changelog</a></li>
+<li><a href="#readme-nimble-directory">Nimble Directory</a></li>
+<li><a href="#readme-tested-on">Tested on</a></li>
+<li><a href="#readme-sponsor-me">Sponsor me</a></li>
+<li><a href="#readme-contact-me">Contact me</a></li>
+<li><a href="#readme-license">License</a></li>
 </ul>
 </li>
 </ul>
 <hr />
-<h2>Why</h2>
+<h2 id="readme-why">Why</h2>
 <p>The idea of writing this program came to me after reading a few blog posts discussing how they faced odd connectivity issues and how it ended up being related to the send and receive queues.</p>
 <p>Had they had this tool, they would have been able to find the root cause much faster.</p>
 <hr />
-<h2>How</h2>
+<h2 id="readme-install">Install</h2>
+<p><code>qwatcher</code> is a single binary that talks to the kernel directly. It needs no <code>ss</code>, no
+<code>iproute2</code> and no shell. It links against <code>libc</code> and loads <code>libsqlite3</code> at startup, in
+every mode, so that library must be present even when you are not using <code>--db_path</code>. It
+ships with virtually every distribution; install <code>libsqlite3-0</code> (Debian/Ubuntu) or
+<code>sqlite-libs</code> (RHEL/Fedora/Alpine) if it is missing.</p>
+<p>SQLite is loaded from the system rather than linked in, so <code>qwatcher</code> uses whatever
+version and build the host provides.</p>
+<h3 id="readme-from-a-release">From a release</h3>
+<pre><code>wget https://github.com/pouriyajamshidi/qwatcher/releases/latest/download/qwatcher.tar.gz &amp;&amp; \
+  tar xvf qwatcher.tar.gz &amp;&amp; \
+  <span class="hljs-built_in">sudo</span> install <span class="hljs-attr">-m</span> 755 qwatcher /usr/local/bin/qwatcher &amp;&amp; \
+  qwatcher <span class="hljs-attr">--version</span></code></pre>
+<p>The archive also carries <code>qwatcher.service</code>, so you have everything you need for
+<a href="#readme-run-it-as-a-service">running it as a service</a>.</p>
+<h3 id="readme-with-nimble">With Nimble</h3>
+<pre><code>nimble install qwatcher</code></pre>
+<p>This drops the binary in <code>~/.nimble/bin/qwatcher</code>. Copy it to <code>/usr/local/bin</code> if you
+intend to use the systemd unit, which expects it there.</p>
+<h3 id="readme-from-source">From source</h3>
+<p>Requires Nim <code>&gt;= 2.0.0</code>. Nimble pulls in the only dependency, <code>db_connector</code>.</p>
+<pre><code>git <span class="hljs-built_in">clone</span> https://github.com/pouriyajamshidi/qwatcher.git &amp;&amp; \
+  <span class="hljs-built_in">cd</span> qwatcher &amp;&amp; \
+  nimble build <span class="hljs-attr">-d</span>:release &amp;&amp; \
+  <span class="hljs-built_in">sudo</span> install <span class="hljs-attr">-m</span> 755 qwatcher /usr/local/bin/qwatcher &amp;&amp; \
+  qwatcher <span class="hljs-attr">--version</span></code></pre>
+<p>To produce the same stripped binary and <code>qwatcher.tar.gz</code> that the releases are built
+from, run <code>nimble release</code> instead of <code>nimble build</code>.</p>
+<h3 id="readme-run-it-as-a-service">Run it as a service</h3>
+<p>The <a href="https://github.com/pouriyajamshidi/qwatcher/blob/HEAD/qwatcher.service">accompanying systemd unit</a> keeps <code>qwatcher</code> running in the
+background and across reboots. It runs as <code>root</code>, which is what lets it name the process
+behind each connection, and it is sandboxed (<code>ProtectSystem=strict</code>, <code>PrivateDevices</code>,
+<code>RestrictAddressFamilies=AF_NETLINK</code>, and friends).</p>
+<p><code>qwatcher.service</code> ships in the release archive and in the repository, so from either one:</p>
+<pre><code><span class="hljs-built_in">sudo</span> <span class="hljs-built_in">cp</span> qwatcher.service /etc/systemd/system/qwatcher.service &amp;&amp; \
+  <span class="hljs-built_in">sudo</span> systemctl daemon-reload &amp;&amp; \
+  <span class="hljs-built_in">sudo</span> systemctl <span class="hljs-built_in">enable</span> <span class="hljs-attr">--now</span> qwatcher.service &amp;&amp; \
+  systemctl status qwatcher.service <span class="hljs-attr">--no-pager</span></code></pre>
+<p>If you installed with <code>nimble install</code>, you only got the binary, so fetch the unit first:</p>
+<pre><code><span class="hljs-built_in">sudo</span> curl <span class="hljs-attr">-fsSL</span> <span class="hljs-attr">-o</span> /etc/systemd/system/qwatcher.service \
+  https://raw.githubusercontent.com/pouriyajamshidi/qwatcher/master/qwatcher.service &amp;&amp; \
+  <span class="hljs-built_in">sudo</span> systemctl daemon-reload &amp;&amp; \
+  <span class="hljs-built_in">sudo</span> systemctl <span class="hljs-built_in">enable</span> <span class="hljs-attr">--now</span> qwatcher.service &amp;&amp; \
+  systemctl status qwatcher.service <span class="hljs-attr">--no-pager</span></code></pre>
+<p>It starts with these settings, which you can change at any time:</p>
+<pre><code><span class="hljs-attr">ExecStart</span>=/usr/local/bin/qwatcher --recv_q:<span class="hljs-number">100</span>KB --send_q:<span class="hljs-number">1</span>MB --db_path:/var/log/qwatcher.db</code></pre>
+<p>These are deliberately looser than the 10 kB built-in default so a standing service does
+not fill the database with short spikes and normal bulk transfers.</p>
+<p>To use your own thresholds or output path, edit the unit and reload:</p>
+<pre><code><span class="hljs-built_in">sudo</span> systemctl edit <span class="hljs-attr">--full</span> qwatcher.service &amp;&amp; \
+  <span class="hljs-built_in">sudo</span> systemctl restart qwatcher.service &amp;&amp; \
+  systemctl status qwatcher.service <span class="hljs-attr">--no-pager</span></code></pre>
+<blockquote>
+<p>:warning: The sandbox only grants write access to <code>/var/log</code> via <code>ReadWritePaths=</code>.
+If you point <code>--db_path</code> or <code>--log_path</code> somewhere else, add that directory to
+<code>ReadWritePaths=</code> too. Otherwise the service exits with
+<code>unable to open database file</code> and restart-loops.</p>
+</blockquote>
+<p>Follow it live, or stop it entirely:</p>
+<pre><code>journalctl <span class="hljs-attr">-u</span> qwatcher.service <span class="hljs-attr">-f</span></code></pre>
+<pre><code><span class="hljs-built_in">sudo</span> systemctl <span class="hljs-built_in">disable</span> <span class="hljs-attr">--now</span> qwatcher.service</code></pre>
+<p>A clean stop lets <code>qwatcher</code> close the database properly, so no <code>-wal</code> file is left
+behind.</p>
+<hr />
+<h2 id="readme-how">How</h2>
+<p>There are two modes to run <code>qwatcher</code>.</p>
 <ol>
-<li>
-<p>Download and extract the file from this URL:</p>
-<pre>  <code class="language-bash">wget https://github.com/pouriyajamshidi/qwatcher/releases/latest/download/qwatcher.tar.gz
-tar xvf qwatcher.tar.gz
-</code></pre>
-<p>Optionally, you can use <code>Nimble</code> for installation <a href="https://nimble.directory/pkg/qwatcher">https://nimble.directory/pkg/qwatcher</a> and skip to step 3.</p>
-<pre>  <code class="language-bash">nimble install qwatcher
-</code></pre>
-</li>
-<li>
-<p>Make it executable and if you prefer, move it to your <code>$PATH</code>:</p>
-<pre>  <code class="language-bash">chmod +x qwatcher
-sudo cp qwatcher /usr/local/bin
-</code></pre>
-</li>
-<li>
-<p>Run it. There are two modes to run <code>qwatcher</code>.</p>
-<ol>
-<li><strong>Write mode</strong>. Provides two logging methods:
-<ol>
-<li>Using <code>--db_path</code> to log to a database. Default path: <code>/var/log/qwatcher.db</code></li>
-<li>Using <code>--log_path</code> to log to a text file. Default path: <code>/var/log/qwatcher.log</code></li>
+<li><strong>Write mode</strong>. Provides two logging methods:<ol>
+<li>Using <code>--db_path</code> to log to an SQLite database</li>
+<li>Using <code>--log_path</code> to log to a text file</li>
 </ol>
 </li>
 <li><strong>Monitor mode</strong> (default). Prints the output to the console</li>
 </ol>
-</li>
-</ol>
+<p>Both write modes create their file with <code>0600</code> permissions, since the reports contain the
+addresses and processes of every connection on the host.</p>
+<blockquote>
+<p>:bulb: Run <code>qwatcher</code> as <code>root</code> to see the process behind each connection. Without it,
+only your own processes can be identified, and everything else is reported as <code>No process</code>.</p>
+</blockquote>
 <blockquote>
 <p>:warning: Make sure to not feed a higher number than your current buffer size to the program.</p>
 </blockquote>
 <p>In order to get the current read and write buffer sizes, run the following commands:</p>
-<pre>  <code class="language-bash">cat /proc/sys/net/ipv4/tcp_rmem
-cat /proc/sys/net/ipv4/tcp_wmem
-</code></pre>
+<pre><code><span class="hljs-built_in">cat</span> /proc/sys/net/ipv4/tcp_rmem
+<span class="hljs-built_in">cat</span> /proc/sys/net/ipv4/tcp_wmem</code></pre>
 <hr />
-<h3>Usage</h3>
-<p>Let&apos;s explore all modes:</p>
+<h3 id="readme-usage">Usage</h3>
+<p>Two flags carry units that are easy to mix up:</p>
+<table>
+<thead>
+<tr>
+<th>Flag</th>
+<th>Unit</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>--recv_q</code>, <code>--send_q</code></td>
+<td><strong>size</strong></td>
+<td>How full a queue must be to be worth reporting</td>
+</tr>
+<tr>
+<td><code>--refresh</code></td>
+<td><strong>seconds</strong></td>
+<td>How often to ask the kernel</td>
+</tr>
+</tbody></table>
+<p>A size is plain bytes or a number with a unit: <code>100000</code>, <code>100KB</code>, <code>1.5MB</code>, <code>64KiB</code>
+(<code>KB</code> is 1000 bytes, <code>KiB</code> is 1024). Timing is controlled only by <code>--refresh</code>.</p>
+<p>Both queue thresholds default to <strong>10 kB</strong>. A report is made when <strong>either</strong> queue reaches
+its threshold.</p>
+<blockquote>
+<p>:bulb: A Receive-Q that stays full means the application is not reading, which is
+almost always a problem. A Send-Q of hundreds of kB or more is normal during bulk
+transfers, so a higher send threshold such as <code>1MB</code> keeps the noise down.</p>
+</blockquote>
+<p>Let's explore all modes:</p>
 <ol>
-<li>
-<p>check every <strong>5 seconds</strong> and <strong>log</strong> connections that surpass <strong>100 kilobytes</strong> in <strong>send</strong> or <strong>receive</strong> queues to a <strong>database</strong> located at <code>/var/log/qwatcher.db</code>:</p>
-<pre>  <code class="language-bash">qwatcher --recv_q=100000 --send_q=100000 --refresh=5 --db_path=/var/log/qwatcher.db
-</code></pre>
-<p>Then you can check the database. For instance, connections with <code>receive queue</code> bigger than zero:</p>
+<li><p>check every <strong>5 seconds</strong> and <strong>log</strong> connections whose <strong>receive</strong> queue reaches <strong>100 kB</strong> or whose <strong>send</strong> queue reaches <strong>1 MB</strong> to a <strong>database</strong> located at <code>/var/log/qwatcher.db</code>:</p>
+<pre><code>qwatcher <span class="hljs-attr">--recv_q</span>:100KB <span class="hljs-attr">--send_q</span>:1MB <span class="hljs-attr">--refresh</span>:5 <span class="hljs-attr">--db_path</span>:/var/log/qwatcher.db</code></pre>
+<p>The database is opened in <a href="https://www.sqlite.org/wal.html">WAL</a> mode, so you can
+query it at any time without interrupting the running <code>qwatcher</code>. See
+<a href="#readme-querying-the-database">Querying the database</a>.</p>
+</li>
+<li><p>Should you prefer to log the stats in a <strong>log file</strong> instead of a database as shown in step 1 use <code>--log_path</code>:</p>
+<pre><code>qwatcher <span class="hljs-attr">--recv_q</span>:100KB <span class="hljs-attr">--send_q</span>:1MB <span class="hljs-attr">--refresh</span>:5 <span class="hljs-attr">--log_path</span>:/var/log/qwatcher.log</code></pre>
+<p>Then you can use tail to check the file contents:</p>
+<pre><code><span class="hljs-built_in">tail</span> <span class="hljs-attr">-f</span> /var/log/qwatcher.log</code></pre>
+</li>
+<li><p><strong>Default mode</strong>. If you want the output to be shown on the <strong>console</strong> and not log to disk, use the commands above without <code>--log_path</code> or <code>--db_path</code> options:</p>
+<pre><code><span class="hljs-comment"># no --refresh, so the 5 second default applies</span>
+qwatcher <span class="hljs-attr">--recv_q</span>:100KB <span class="hljs-attr">--send_q</span>:1MB</code></pre>
+</li>
+</ol>
+<p>The sample output can be seen <a href="#readme-what">here</a></p>
+<p>To keep it running in the background, see <a href="#readme-run-it-as-a-service">Run it as a service</a>.</p>
+<h3 id="readme-available-flags">Available flags</h3>
+<pre><code>  --recv_q,   SIZE   : Minimum Receive Queue to trigger a report (default: 10KB)
+  --send_q,   SIZE   : Minimum Send Queue to trigger a report (default: 10KB)
+  --refresh,  INT    : Refresh interval in seconds (default: 5)
+  --db_path,  STRING : Path to an SQLite database to log reports to
+  --log_path, STRING : Path to a log file to write reports to
+  --stdout           : Print reports to the console (default)
+  --report           : Print the reports already stored in --db_path and exit
+  --limit,    INT    : How many reports --report prints, newest last (default: 20)
+  --follow           : Keep printing reports as they are stored, like `tail -f`
+  -h, --help         : Show help
+  -v, --version      : Show version
+
+  For instance:
+
+  qwatcher --recv_q:100KB --send_q:1MB --db_path:/var/log/qwatcher.db
+  qwatcher --recv_q:100KB --send_q:1MB --log_path:/var/log/qwatcher.log
+  qwatcher --recv_q:100KB --send_q:1MB --stdout
+
+  SIZE is bytes, or a number with a unit: 10KB, 1.5MB, 64KiB (KB = 1000, KiB = 1024).
+
+  qwatcher --db_path:/var/log/qwatcher.db --report
+  qwatcher --db_path:/var/log/qwatcher.db --report --limit:100
+  qwatcher --db_path:/var/log/qwatcher.db --follow</code></pre>
+<blockquote>
+<p><code>--recv_q</code> and <code>--send_q</code> are <strong>sizes</strong>; <code>--refresh</code> is in <strong>seconds</strong>. A value like
+<code>100KB</code> is a queue size, never a duration.</p>
+</blockquote>
+<h3 id="readme-choosing-a-refresh-interval">Choosing a refresh interval</h3>
+<blockquote>
+<p>:warning: <strong>Upgrading from 0.4.0 or earlier?</strong> <code>--refresh</code> used to be read as
+milliseconds despite being documented as seconds. A <code>--refresh:10000</code> that used to mean
+"ten seconds" now means 10000 seconds, just under three hours. Divide any existing
+<code>--refresh</code> value by 1000, or drop the flag and take the 5 second default. See the
+<a href="https://github.com/pouriyajamshidi/qwatcher/blob/HEAD/CHANGELOG.md">changelog</a> for the other breaking changes in 0.5.0.</p>
+</blockquote>
+<p>A poll costs about 9 ms on a host with ~100 connections and about 19 ms with ~4000, plus
+roughly 45 ms to name the processes whenever something actually breaches. So even
+<code>--refresh:1</code> costs only a few percent of one core. The real cost of a short interval is
+row volume in the database, not CPU. The 5 second default is a reasonable standing watch;
+drop to <code>--refresh:1</code> while actively chasing a problem.</p>
+<blockquote>
+<p>Please note that <code>--db_path</code>, <code>--log_path</code> and <code>--stdout</code> are mutually exclusive.</p>
+</blockquote>
+<hr />
+<h2 id="readme-what">What</h2>
+<p>Below output depicts the provided information for a connection:</p>
+<pre><code>======================================================================
+Time:           2026-09-12T17:41:12
+State:          ESTAB
+Receive-Q:      0 B
+Send-Q:         7.185 KiB
+Local Address:  192.168.1.20:46412
+Remote Address: 203.0.113.10:443
+Process:        code(pid=340003,fd=25)
+Info:           skmem:(r0,rb131072,t0,tb87040) rto:588 rtt:340.990/42.552 minrtt:303.347 mss:1428 cwnd:5 retrans:0/8
+======================================================================
+======================================================================
+Time:           2026-09-12T17:41:12
+State:          CLOSE-WAIT
+Receive-Q:      437 B
+Send-Q:         0 B
+Local Address:  [2001:db8:85a3::8a2e:370:7334]:43008
+Remote Address: [2001:db8:f00::347]:443
+Process:        gnome-software(pid=3349,fd=39)
+Info:           skmem:(r2880,rb1536115,t0,tb87040) rto:222 rtt:21.915/4.614 minrtt:10.823 mss:1428 cwnd:10 retrans:0/6
+======================================================================</code></pre>
+<p>IPv6 addresses are bracketed so the port stays readable. The same format is used for the
+console, the log file and <code>--report</code>.</p>
+<p>Apart from the send and receive queues, the <code>Info</code> field carries the numbers that matter
+when diagnosing a stuck queue:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>skmem</code></td>
+<td><code>r</code>/<code>rb</code> receive buffer used/limit, <code>t</code>/<code>tb</code> send buffer used/limit</td>
+</tr>
+<tr>
+<td><code>rto</code></td>
+<td>Retransmission timeout in milliseconds</td>
+</tr>
+<tr>
+<td><code>rtt</code></td>
+<td>Round trip time / variance in milliseconds</td>
+</tr>
+<tr>
+<td><code>minrtt</code></td>
+<td>Lowest round trip time observed on the connection</td>
+</tr>
+<tr>
+<td><code>mss</code></td>
+<td>Maximum segment size</td>
+</tr>
+<tr>
+<td><code>cwnd</code></td>
+<td>Congestion window in segments</td>
+</tr>
+<tr>
+<td><code>retrans</code></td>
+<td>Currently outstanding / total retransmits, shown when non-zero</td>
+</tr>
+</tbody></table>
+<h2 id="readme-querying-the-database">Querying the database</h2>
+<p>The quickest way to read a database back is <code>qwatcher</code> itself. No <code>sqlite3</code> is needed, and
+the output is formatted exactly like the log file and the console:</p>
+<pre><code>qwatcher <span class="hljs-attr">--db_path</span>:/var/log/qwatcher.db <span class="hljs-attr">--report</span></code></pre>
+<p>It prints the 20 most recent reports, newest last, the way <code>tail</code> does. Use <code>--limit</code> for
+more:</p>
+<pre><code>qwatcher <span class="hljs-attr">--db_path</span>:/var/log/qwatcher.db <span class="hljs-attr">--report</span> <span class="hljs-attr">--limit</span>:100</code></pre>
+<p><code>--follow</code> is the <code>tail -f</code> equivalent: it prints the recent reports and then keeps
+printing new ones as the running <code>qwatcher</code> stores them, until you interrupt it.</p>
+<pre><code>qwatcher <span class="hljs-attr">--db_path</span>:/var/log/qwatcher.db <span class="hljs-attr">--follow</span></code></pre>
+<p>It checks for new rows every <code>--refresh</code> seconds, so pair it with the interval the writer
+is using. Because the database is in WAL mode, all of this works while <code>qwatcher</code> is
+running and writing to that same file.</p>
+<p>For anything beyond reading reports back (grouping, filtering, aggregating), use <code>sqlite3</code>
+directly.</p>
 <blockquote>
 <p><code>sqlite3</code> needs to be installed.</p>
 </blockquote>
-<pre>  <code class="language-bash"># Open the database file:
+<pre><code><span class="hljs-comment"># Open the database file:</span>
 sqlite3 /var/log/qwatcher.db
-# Beautify sqlite output:
+<span class="hljs-comment"># Beautify sqlite output:</span>
 .mode line
 .headers on
-.separator ROW &quot;\n&quot;
-# Run your query:
-sqlite&gt; SELECT * FROM qwatcher WHERE receiveQ &gt; 0;
-</code></pre>
-</li>
-<li>
-<p>Should you prefer to log the stats in a <strong>log file</strong> instead of a database as shown in step 1 use <code>--log_path</code>:</p>
-<pre>  <code class="language-bash">qwatcher --recv_q=100000 --send_q=100000 --refresh=5 --log_path=/var/log/qwatcher.log
-</code></pre>
-<p>Then you can use tail to check the file contents:</p>
-<pre>  <code class="language-bash">tail -f /var/log/qwatcher.log
-</code></pre>
-</li>
-<li>
-<p><strong>Default mode</strong>. If you want the output to be shown on the <strong>console</strong> and not log to disk, use the commands above without <code>--log_path</code> or <code>--db_path</code> options:</p>
-<pre>  <code class="language-bash">qwatcher --recv_q=100000 --send_q=100000
-</code></pre>
-<blockquote>
-<p>The default refresh interval is 10 seconds.</p>
-</blockquote>
-</li>
-</ol>
-<p>The sample output can be seen <a href="#what">here</a></p>
-<p>Additionally, you can use the <a href="qwatcher.service">accompanying systemd</a> service to run <code>qwatcher</code> in the background and not worry about system restarts:</p>
-<pre>  <code class="language-bash">sudo cp qwatcher.service /etc/systemd/system/qwatcher.service
-sudo systemctl enable qwatcher.service
-sudo systemctl start qwatcher.service
-</code></pre>
-<h3>Available flags</h3>
-<pre>  <code class="language-console"><div class="line"><div class="line-content"><span class="out">-h, --help        : show help</span></div></div><div class="line"><div class="line-content">  <span class="out">--recv_q,         : Minimum receive-Q to trigger alert in bytes (default: 10000)</span></div></div><div class="line"><div class="line-content">  <span class="out">--send_q,         : Minimum send-Q to trigger alert in bytes (default: 10000)</span></div></div><div class="line"><div class="line-content">  <span class="out">--refresh,        : Refresh interval in seconds (default: 10)</span></div></div><div class="line"><div class="line-content">  <span class="out">--db_path,        : Path to SQLite database to log reports (default: /var/log/qwatcher.db)</span></div></div><div class="line"><div class="line-content">  <span class="out">--log_path,       : Path to log file to log reports (default: /var/log/qwatcher.log)</span></div></div><div class="line"><div class="line-content">  <span class="out">-v, --version,    : Show version</span></div></div>  </code></pre>
-<blockquote>
-<p>Please note that you cannot use <code>--db_path</code> and <code>--log_path</code> at the same time.</p>
-</blockquote>
-<hr />
-<h2>What</h2>
-<p>Below output depicts the provided information for a connection:</p>
-<p>  <img src="https://github.com/pouriyajamshidi/qwatcher/raw/master/images/qwatcher.png" style="max-width: 100%;" alt="output" /></p>
-<p>Apart from the send and receive queues, there are additional information that can be useful to diagnose connectivity issues such as <code>congestion window</code>, <code>mss</code>, <code>retransmits</code> and more.</p>
-<h2>Nimble Directory</h2>
+<span class="hljs-comment"># Connections that had anything waiting in the receive queue:</span>
+sqlite&gt; SELECT * FROM qwatcher WHERE receiveQ &gt; 0 ORDER BY receiveQ DESC;
+<span class="hljs-comment"># The worst offenders, grouped by process:</span>
+sqlite&gt; SELECT process, MAX(receiveQ), MAX(sendQ), COUNT(*)
+   ...&gt;   FROM qwatcher GROUP BY process ORDER BY 2 DESC;</code></pre>
+<p>The schema is:</p>
+<pre><code><span class="hljs-keyword">CREATE TABLE</span> qwatcher (
+  id            <span class="hljs-type">INTEGER</span> <span class="hljs-keyword">PRIMARY KEY</span>,
+  <span class="hljs-type">time</span>          TEXT    <span class="hljs-keyword">NOT NULL</span>,  <span class="hljs-comment">-- ISO-8601, sorts chronologically</span>
+  state         TEXT    <span class="hljs-keyword">NOT NULL</span>,
+  receiveQ      <span class="hljs-type">INTEGER</span> <span class="hljs-keyword">NOT NULL</span>,
+  sendQ         <span class="hljs-type">INTEGER</span> <span class="hljs-keyword">NOT NULL</span>,
+  localAddress  TEXT    <span class="hljs-keyword">NOT NULL</span>,
+  localPort     <span class="hljs-type">INTEGER</span> <span class="hljs-keyword">NOT NULL</span>,
+  remoteAddress TEXT    <span class="hljs-keyword">NOT NULL</span>,
+  remotePort    <span class="hljs-type">INTEGER</span> <span class="hljs-keyword">NOT NULL</span>,
+  process       TEXT    <span class="hljs-keyword">NOT NULL</span>,
+  info          TEXT    <span class="hljs-keyword">NOT NULL</span>
+);
+<span class="hljs-keyword">CREATE</span> INDEX qwatcher_time_idx <span class="hljs-keyword">ON</span> qwatcher(<span class="hljs-type">time</span>);</code></pre>
+<h2 id="readme-changelog">Changelog</h2>
+<p>Notable changes are recorded in <a href="https://github.com/pouriyajamshidi/qwatcher/blob/HEAD/CHANGELOG.md">CHANGELOG.md</a>.</p>
+<h2 id="readme-nimble-directory">Nimble Directory</h2>
 <p>This project is also hosted on <a href="https://nimble.directory/pkg/qwatcher">Nimble</a>.</p>
-<h2>Tested on</h2>
-<p>Ubuntu server 22.04.</p>
-<h2>Sponsor me</h2>
-<p><a href="https://www.buymeacoffee.com/pouriyajamshidi">  <img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" style="max-width: 100%;" alt="&quot;Buy Me A Coffee&quot;" /></a><br />
-<a href="https://github.com/sponsors/pouriyajamshidi">  <img src="https://img.shields.io/static/v1?label=Sponsor&amp;message=%E2%9D%A4&amp;logo=GitHub&amp;color=%23fe8e86" style="max-width: 100%;" alt="sponsor" /></a></p>
-<h2>Contact me</h2>
-<p>  <a href="https://www.linkedin.com/in/pouriya-jamshidi/">    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" style="max-width: 100%;" alt="LinkedIn" />  </a></p>
-<h2>License</h2>
-<p>  <a href="https://opensource.org/licenses/MIT">    <img src="https://img.shields.io/badge/License-MIT-yellow.svg" style="max-width: 100%;" alt="License: MIT" />  </a></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<h2 id="readme-tested-on">Tested on</h2>
+<p>Ubuntu server 22.04. Requires Linux 3.3 or newer for the <code>sock_diag</code> interface.</p>
+<h2 id="readme-sponsor-me">Sponsor me</h2>
+<p><a href="https://www.buymeacoffee.com/pouriyajamshidi"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="&quot;Buy Me A Coffee&quot;" loading="lazy" /></a>
+<a href="https://github.com/sponsors/pouriyajamshidi"><img src="https://img.shields.io/static/v1?label=Sponsor&amp;message=%E2%9D%A4&amp;logo=GitHub&amp;color=%23fe8e86" alt="sponsor" loading="lazy" /></a></p>
+<h2 id="readme-contact-me">Contact me</h2>
+<p><a href="https://www.linkedin.com/in/pouriya-jamshidi/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" loading="lazy" /></a></p>
+<h2 id="readme-license">License</h2>
+<p><a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT" loading="lazy" /></a></p>
 
-                
-                    <p> <a href="https://github.com/pouriyajamshidi/qwatcher">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

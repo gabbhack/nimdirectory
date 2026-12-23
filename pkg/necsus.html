@@ -1,151 +1,411 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>necsus · Nim Package Directory</title>
+  <meta name="description" content="Entity Component System">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/necsus.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="necsus · Nim Package Directory">
+  <meta property="og:description" content="Entity Component System">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/necsus.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/necsus.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="necsus · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="necsus · Nim Package Directory">
+  <meta name="twitter:description" content="Entity Component System">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/necsus.jpg">
+  <meta name="twitter:image:alt" content="necsus · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">necsus</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">ecs</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">entity</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">component</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">system</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">games</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Entity Component System</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install necsus" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:necsus"
+           data-pagefind-sort="catalog:1507" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">necsus</h1>
+      <span class="version">0.15.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Entity Component System</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=ecs">ecs</a>
+      
+        <a class="tag" href="/?tag=entity">entity</a>
+      
+        <a class="tag" href="/?tag=component">component</a>
+      
+        <a class="tag" href="/?tag=system">system</a>
+      
+        <a class="tag" href="/?tag=games">games</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Necsus: An ECS for Nim</h1>
-<p><a href="https://github.com/NecsusECS/Necsus/actions/workflows/build.yml">  <img src="https://github.com/NecsusECS/Necsus/actions/workflows/build.yml/badge.svg" style="max-width: 100%;" alt="Build" /></a>
-<a href="https://github.com/NecsusECS/Necsus/blob/main/LICENSE">  <img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg" style="max-width: 100%;" alt="License" /></a></p>
-<p>  <img src="https://github.com/NecsusECS/NecsusParticleDemo/blob/main/demo.gif?raw=true" style="max-width: 100%;" alt="" /></p>
-<p>A &quot;disappearing&quot; ECS (entity component system) library for Nim. Necsus uses Nim macros to generate code for creating
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use necsus">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install necsus">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/NecsusECS/Necsus">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Nycto</dd>
+          <dt>Owner</dt> <dd>NecsusECS</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-10-29</dd>
+          <dt>Stars</dt> <dd>47</dd>
+          
+          <dt>Forks</dt> <dd>0</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/NecsusECS/Necsus/releases/tag/0.15.0">0.15.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/NecsusECS/Necsus/blob/HEAD/necsus.nimble">necsus.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.6.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>14</span></a>
+        
+        <a href="https://github.com/NecsusECS/Necsus/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/NecsusECS/Necsus/stargazers">47</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/NecsusECS/Necsus/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/NecsusECS/Necsus/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/NecsusECS/Necsus/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2022-01-16. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 15</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 40 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 15. Values below.">
+        
+          <rect x="1" y="87" width="8" height="13"><title>2022: 2</title></rect>
+        
+          <rect x="11" y="60" width="8" height="40"><title>2023: 6</title></rect>
+        
+          <rect x="21" y="27" width="8" height="73"><title>2024: 11</title></rect>
+        
+          <rect x="31" y="0" width="8" height="100"><title>2025: 15</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2022</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2022</dt><dd>2</dd><dt>2023</dt><dd>6</dd><dt>2024</dt><dd>11</dd><dt>2025</dt><dd>15</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/NecsusECS/Necsus/releases/tag/0.15.0">0.15.0</a><time datetime="2026-04-07">2026-04-07</time></td>
+          <td>2026-04-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/NecsusECS/Necsus/releases/tag/0.14.1">0.14.1</a><time datetime="2025-10-10">2025-10-10</time></td>
+          <td>2025-10-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/NecsusECS/Necsus/releases/tag/0.14.0">0.14.0</a><time datetime="2025-09-26">2025-09-26</time></td>
+          <td>2025-09-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/NecsusECS/Necsus/releases/tag/0.13.0">0.13.0</a><time datetime="2025-07-08">2025-07-08</time></td>
+          <td>2025-07-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/NecsusECS/Necsus/releases/tag/0.12.0">0.12.0</a><time datetime="2025-01-12">2025-01-12</time></td>
+          <td>2025-01-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/NecsusECS/Necsus/releases/tag/0.11.2">0.11.2</a><time datetime="2024-09-01">2024-09-01</time></td>
+          <td>2024-09-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/NecsusECS/Necsus/releases/tag/0.11.1">0.11.1</a><time datetime="2024-08-31">2024-08-31</time></td>
+          <td>2024-08-31</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/NecsusECS/Necsus/releases/tag/0.11.0">0.11.0</a><time datetime="2024-08-29">2024-08-29</time></td>
+          <td>2024-08-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/NecsusECS/Necsus/releases/tag/0.10.0">0.10.0</a><time datetime="2024-05-29">2024-05-29</time></td>
+          <td>2024-05-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/NecsusECS/Necsus/releases/tag/0.9.1">0.9.1</a><time datetime="2024-04-28">2024-04-28</time></td>
+          <td>2024-04-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/NecsusECS/Necsus/releases/tag/0.9.0">0.9.0</a><time datetime="2024-04-24">2024-04-24</time></td>
+          <td>2024-04-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/NecsusECS/Necsus/releases/tag/0.8.0">0.8.0</a><time datetime="2024-02-16">2024-02-16</time></td>
+          <td>2024-02-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/NecsusECS/Necsus/releases/tag/0.7.0">0.7.0</a><time datetime="2024-02-05">2024-02-05</time></td>
+          <td>2024-02-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/NecsusECS/Necsus/releases/tag/0.6.0">0.6.0</a><time datetime="2023-12-02">2023-12-02</time></td>
+          <td>2023-12-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/NecsusECS/Necsus/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-necsus-an-ecs-for-nim">Necsus: An ECS for Nim</h1>
+<p><a href="https://github.com/NecsusECS/Necsus/actions/workflows/build.yml"><img src="https://github.com/NecsusECS/Necsus/actions/workflows/build.yml/badge.svg" alt="Build" loading="lazy" /></a>
+<a href="https://github.com/NecsusECS/Necsus/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg" alt="License" loading="lazy" /></a></p>
+<p><img src="https://github.com/NecsusECS/NecsusParticleDemo/blob/main/demo.gif?raw=true" alt="" loading="lazy" /></p>
+<p>A "disappearing" ECS (entity component system) library for Nim. Necsus uses Nim macros to generate code for creating
 and executing an ECS-based application. Components are just regular objects, systems are regular procs, and everything
 related to entities is handled for you.</p>
 <p>More details about how ECS architectures work can be found here:</p>
 <ul>
-<li>  <a href="http://gameprogrammingpatterns.com/component.html">Component game programming pattern</a></li>
-<li>  <a href="http://entity-systems.wikidot.com/">What&apos;s an Entity System?</a></li>
-<li>  <a href="https://cowboyprogramming.com/2007/01/05/evolve-your-heirachy/">Evolve your hierarchy</a></li>
-<li>  <a href="https://en.wikipedia.org/wiki/Entity_component_system">ECS on wikipedia</a></li>
+<li><a href="http://gameprogrammingpatterns.com/component.html">Component game programming pattern</a></li>
+<li><a href="http://entity-systems.wikidot.com/">What's an Entity System?</a></li>
+<li><a href="https://cowboyprogramming.com/2007/01/05/evolve-your-heirachy/">Evolve your hierarchy</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Entity_component_system">ECS on wikipedia</a></li>
 </ul>
-<h3>Design</h3>
-<p>Necsus was born out of the idea that Nim&apos;s macros could drastically reduce the boilerplate required for building an ECS
+<h3 id="readme-design">Design</h3>
+<p>Necsus was born out of the idea that Nim's macros could drastically reduce the boilerplate required for building an ECS
 based application, while still being approachable and keeping the cognitive overhead low.</p>
 <ul>
-<li>Entities are managed on your behalf. Under the covers, they&apos;re represented as an <code>int32</code></li>
+<li>Entities are managed on your behalf. Under the covers, they're represented as an <code>int32</code></li>
 <li>Components are regular Nim types. Just about any type can be used as a component.</li>
 <li>Systems are <code>proc</code>s. They get access to the broader application state through arguments with special types; called
 directives</li>
-<li>Systems and components are wired together automatically into a <code>proc</code> called an &quot;app&quot;. Running your app is as simple
+<li>Systems and components are wired together automatically into a <code>proc</code> called an "app". Running your app is as simple
 as calling the generated <code>proc</code>.</li>
 </ul>
-<h3>An example</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span>, <span class="ide">random</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">Position</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">        <span class="ide">x</span><span class="op">*</span>, <span class="ide">y</span><span class="op">*:</span> <span class="ide">float</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">Velocity</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">        <span class="ide">dx</span><span class="op">*</span>, <span class="ide">dy</span><span class="op">*:</span> <span class="ide">float</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">create</span>(<span class="ide">spawn</span>: <span class="ide">Spawn</span>[(<span class="ide">Position</span>, <span class="ide">Velocity</span>)]) {<span class="op">.</span><span class="ide">startupSys</span><span class="op">.</span>}<span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="com">## Creates a handful of entities at random positions with random velocities</span></div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> <span class="ide">_</span> <span class="kwd">in</span> <span class="num">1.</span><span class="op">.</span><span class="num">10</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">spawn</span><span class="op">.</span><span class="ide">with</span>(</div></div><div class="line"><div class="line-content">            <span class="ide">Position</span>(<span class="ide">x</span>: <span class="ide">rand</span>(<span class="num">0.0</span><span class="op">..</span><span class="num">100.0</span>), <span class="ide">y</span>: <span class="ide">rand</span>(<span class="num">0.0</span><span class="op">..</span><span class="num">100.0</span>)),</div></div><div class="line"><div class="line-content">            <span class="ide">Velocity</span>(<span class="ide">dx</span>: <span class="ide">rand</span>(<span class="num">0.0</span><span class="op">..</span><span class="num">10.0</span>), <span class="ide">dy</span>: <span class="ide">rand</span>(<span class="num">0.0</span><span class="op">..</span><span class="num">10.0</span>))</div></div><div class="line"><div class="line-content">        )</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">move</span>(<span class="ide">dt</span>: <span class="ide">TimeDelta</span>, <span class="ide">entities</span>: <span class="ide">Query</span>[(<span class="kwd">ptr</span> <span class="ide">Position</span>, <span class="ide">Velocity</span>)]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="com">## Updates the positions of each component</span></div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> (<span class="ide">position</span>, <span class="ide">velocity</span>) <span class="kwd">in</span> <span class="ide">entities</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">position</span><span class="op">.</span><span class="ide">x</span> <span class="op">+=</span> <span class="ide">dt</span>() <span class="op">*</span> <span class="ide">velocity</span><span class="op">.</span><span class="ide">dx</span></div></div><div class="line"><div class="line-content">        <span class="ide">position</span><span class="op">.</span><span class="ide">y</span> <span class="op">+=</span> <span class="ide">dt</span>() <span class="op">*</span> <span class="ide">velocity</span><span class="op">.</span><span class="ide">dy</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">report</span>(<span class="ide">entities</span>: <span class="ide">FullQuery</span>[(<span class="ide">Position</span>, )]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="com">## Prints the position of each entity</span></div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> <span class="ide">eid</span>, <span class="ide">comp</span> <span class="kwd">in</span> <span class="ide">entities</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">echo</span> <span class="ide">eid</span>, <span class="str">&quot; is at &quot;</span>, <span class="ide">comp</span>[<span class="num">0</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">exiter</span>(<span class="ide">iterations</span>: <span class="ide">Local</span>[<span class="ide">int</span>], <span class="ide">exit</span>: <span class="ide">Shared</span>[<span class="ide">NecsusRun</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="com">## Keeps track of the number of iterations through the system and eventually exits</span></div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> <span class="ide">iterations</span><span class="op">.</span><span class="ide">get</span>(<span class="num">0</span>) <span class="op">&gt;=</span> <span class="num">100</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">exit</span> :<span class="op">=</span> <span class="ide">ExitLoop</span></div></div><div class="line"><div class="line-content">    <span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">iterations</span> :<span class="op">=</span> <span class="ide">iterations</span><span class="op">.</span><span class="ide">get</span>(<span class="num">0</span>) <span class="op">+</span> <span class="num">1</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">app</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">create</span>, <span class="op">~</span><span class="ide">move</span>, <span class="op">~</span><span class="ide">report</span>, <span class="op">~</span><span class="ide">exiter</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div><div class="line"><div class="line-content">    <span class="com">## The skeleton into which the ECS code will be injected</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Run your app</span></div></div><div class="line"><div class="line-content"><span class="ide">app</span>()</div></div>  </code></pre>
-<h3>More Examples</h3>
+<h3 id="readme-an-example">An example</h3>
+<pre><code><span class="hljs-keyword">import</span> necsus, random
+
+<span class="hljs-keyword">type</span>
+    <span class="hljs-type">Position</span> = <span class="hljs-keyword">object</span>
+        x*, y*: <span class="hljs-type">float</span>
+
+    <span class="hljs-type">Velocity</span> = <span class="hljs-keyword">object</span>
+        dx*, dy*: <span class="hljs-type">float</span>
+
+<span class="hljs-keyword">proc</span> create(spawn: <span class="hljs-type">Spawn</span>[(<span class="hljs-type">Position</span>, <span class="hljs-type">Velocity</span>)]) <span class="hljs-meta">{.startupSys.}</span>=
+    <span class="hljs-comment">## Creates a handful of entities at random positions with random velocities</span>
+    <span class="hljs-keyword">for</span> _ <span class="hljs-keyword">in</span> <span class="hljs-number">1</span>..<span class="hljs-number">10</span>:
+        spawn.<span class="hljs-keyword">with</span>(
+            <span class="hljs-type">Position</span>(x: rand(<span class="hljs-number">0</span>.<span class="hljs-number">0</span>..<span class="hljs-number">100</span>.<span class="hljs-number">0</span>), y: rand(<span class="hljs-number">0</span>.<span class="hljs-number">0</span>..<span class="hljs-number">100</span>.<span class="hljs-number">0</span>)),
+            <span class="hljs-type">Velocity</span>(dx: rand(<span class="hljs-number">0</span>.<span class="hljs-number">0</span>..<span class="hljs-number">10</span>.<span class="hljs-number">0</span>), dy: rand(<span class="hljs-number">0</span>.<span class="hljs-number">0</span>..<span class="hljs-number">10</span>.<span class="hljs-number">0</span>))
+        )
+
+<span class="hljs-keyword">proc</span> move(dt: <span class="hljs-type">TimeDelta</span>, entities: <span class="hljs-type">Query</span>[(<span class="hljs-keyword">ptr</span> <span class="hljs-type">Position</span>, <span class="hljs-type">Velocity</span>)]) =
+    <span class="hljs-comment">## Updates the positions of each component</span>
+    <span class="hljs-keyword">for</span> (position, velocity) <span class="hljs-keyword">in</span> entities:
+        position.x += dt() * velocity.dx
+        position.y += dt() * velocity.dy
+
+<span class="hljs-keyword">proc</span> report(entities: <span class="hljs-type">FullQuery</span>[(<span class="hljs-type">Position</span>, )]) =
+    <span class="hljs-comment">## Prints the position of each entity</span>
+    <span class="hljs-keyword">for</span> eid, comp <span class="hljs-keyword">in</span> entities:
+        echo eid, <span class="hljs-string">" is at "</span>, comp[<span class="hljs-number">0</span>]
+
+<span class="hljs-keyword">proc</span> exiter(iterations: <span class="hljs-type">Local</span>[<span class="hljs-type">int</span>], exit: <span class="hljs-type">Shared</span>[<span class="hljs-type">NecsusRun</span>]) =
+    <span class="hljs-comment">## Keeps track of the number of iterations through the system and eventually exits</span>
+    <span class="hljs-keyword">if</span> iterations.get(<span class="hljs-number">0</span>) &gt;= <span class="hljs-number">100</span>:
+        exit := <span class="hljs-type">ExitLoop</span>
+    <span class="hljs-keyword">else</span>:
+        iterations := iterations.get(<span class="hljs-number">0</span>) + <span class="hljs-number">1</span>
+
+<span class="hljs-keyword">proc</span> app() <span class="hljs-meta">{.necsus([~create, ~move, ~report, ~exiter], newNecsusConf()).}</span>
+    <span class="hljs-comment">## The skeleton into which the ECS code will be injected</span>
+
+<span class="hljs-comment"># Run your app</span>
+app()</code></pre>
+<h3 id="readme-more-examples">More Examples</h3>
 <ul>
-<li>  <a href="https://github.com/NecsusECS/NecsusParticleDemo">Particle Demo</a></li>
-<li>  <a href="https://github.com/NecsusECS/NecsusAsteroids">Asteroids</a></li>
+<li><a href="https://github.com/NecsusECS/NecsusParticleDemo">Particle Demo</a></li>
+<li><a href="https://github.com/NecsusECS/NecsusAsteroids">Asteroids</a></li>
 </ul>
-<h2>API Documentation</h2>
+<h3 id="readme-games-built-with-necsus">Games built with Necsus</h3>
+<ul>
+<li><a href="https://elephantstarballoon.itch.io/the-long-arc">The Long Arc</a></li>
+</ul>
+<h2 id="readme-api-documentation">API Documentation</h2>
 <p>API Documentation is available here:</p>
-<p>  <a href="https://necsusecs.github.io/Necsus/necsus.html">https://necsusecs.github.io/Necsus/</a></p>
-<h2>Using Necsus</h2>
+<p><a href="https://necsusecs.github.io/Necsus/necsus.html">https://necsusecs.github.io/Necsus/</a></p>
+<h2 id="readme-using-necsus">Using Necsus</h2>
 <p>To get started with Necsus, you define your app by adding the <code>necsus</code> pragma onto a function declaration:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<p>That&apos;s it. At this point you have a functioning ECS setup, though it won&apos;t do much without systems attached. If you
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([], newNecsusConf()).}</span></code></pre>
+<p>That's it. At this point you have a functioning ECS setup, though it won't do much without systems attached. If you
 were to call <code>myApp</code> it would just loop infinitely.</p>
-<h3>Adding systems</h3>
-<p>To make your application do useful work, you need to wire up systems. Creating a system is easy -- it&apos;s just a <code>proc</code>.
+<h3 id="readme-adding-systems">Adding systems</h3>
+<p>To make your application do useful work, you need to wire up systems. Creating a system is easy -- it's just a <code>proc</code>.
 The name of that <code>proc</code> is then prefixed with a <code>~</code> and passed into the <code>necsus</code> pragma:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">helloWorld</span>() <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;hello world&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">helloWorld</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">proc</span> helloWorld() =
+    echo <span class="hljs-string">"hello world"</span>
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~helloWorld], newNecsusConf()).}</span></code></pre>
 <p>In the above example, if you called <code>myApp</code>, it would print <code>hello world</code> to the console in an infinite loop.</p>
-<p>If you&apos;re curious about the tilde prefix, it&apos;s used to convince the Nim type checker that all the give systems
+<p>If you're curious about the tilde prefix, it's used to convince the Nim type checker that all the give systems
 are compatible, despite being <code>proc</code>s with different arguments.</p>
-<h3>Passing multiple systems</h3>
+<h3 id="readme-passing-multiple-systems">Passing multiple systems</h3>
 <p>When given multiple systems, they will be executed in the same order in which they are passed in:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">first</span>() <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">discard</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">second</span>() <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">discard</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">first</span>, <span class="op">~</span><span class="ide">second</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h3>Types of Systems</h3>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">proc</span> first() =
+    <span class="hljs-keyword">discard</span>
+
+<span class="hljs-keyword">proc</span> second() =
+    <span class="hljs-keyword">discard</span>
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~first, ~second], newNecsusConf()).}</span></code></pre>
+<h3 id="readme-types-of-systems">Types of Systems</h3>
 <p>Within the lifecycle of an app, there are three phases in which a system can be executed:</p>
 <ol>
 <li>Startup: The system is executed once when the app is started. Systems opt-in to this phase by adding the
@@ -157,7 +417,7 @@ explicit by adding the <code>loopSys</code> pragma to them.</li>
 </ol>
 <p>There are also callback systems that are only invoked when a specific situation is engaged:</p>
 <ol>
-<li>Save callback: The system is executed anytime the &apos;Save&apos; directive is invoked. Systems opt into this phase
+<li>Save callback: The system is executed anytime the 'Save' directive is invoked. Systems opt into this phase
 by adding the <code>saveSys</code> pragma. For these systems, the return type of the system is used as the value being
 saved. More on this below.</li>
 <li>Restore callback: The system is executed anytime the <code>Restore</code> directive is invoked. Systems opt-in to this phase
@@ -166,99 +426,332 @@ instead the value being decoded.</li>
 <li>Event callback: The system is executed whenever an event is triggered by another system. The first argument of
 the system represents the type of event it listens to. Systems opt-in to this phase with the <code>eventSys</code> pragma.</li>
 </ol>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">startupSystem</span>() {<span class="op">.</span><span class="ide">startupSys</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">discard</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">loopSystem</span>() {<span class="op">.</span><span class="ide">loopSys</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">discard</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">teardownSystem</span>() {<span class="op">.</span><span class="ide">teardownSys</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">discard</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">savingSystem</span>(): <span class="ide">string</span> {<span class="op">.</span><span class="ide">saveSys</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="str">&quot;Value to save&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">restoringSystem</span>(<span class="ide">value</span>: <span class="ide">string</span>) {<span class="op">.</span><span class="ide">restoreSys</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;Restored value: &quot;</span>, <span class="ide">value</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">eventSystem</span>(<span class="ide">event</span>: <span class="ide">int</span>) {<span class="op">.</span><span class="ide">eventSys</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;Event triggered: &quot;</span>, <span class="ide">event</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>(<span class="ide">input</span>: <span class="ide">string</span>) {<span class="op">.</span><span class="ide">necsus</span>([</div></div><div class="line"><div class="line-content">    <span class="op">~</span><span class="ide">startupSystem</span>,</div></div><div class="line"><div class="line-content">    <span class="op">~</span><span class="ide">loopSystem</span>,</div></div><div class="line"><div class="line-content">    <span class="op">~</span><span class="ide">teardownSystem</span>,</div></div><div class="line"><div class="line-content">    <span class="op">~</span><span class="ide">savingSystem</span>,</div></div><div class="line"><div class="line-content">    <span class="op">~</span><span class="ide">restoringSystem</span>,</div></div><div class="line"><div class="line-content">    <span class="op">~</span><span class="ide">eventSystem</span>,</div></div><div class="line"><div class="line-content">], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h3>Directives</h3>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">proc</span> startupSystem() <span class="hljs-meta">{.startupSys.}</span> =
+    <span class="hljs-keyword">discard</span>
+
+<span class="hljs-keyword">proc</span> loopSystem() <span class="hljs-meta">{.loopSys.}</span> =
+    <span class="hljs-keyword">discard</span>
+
+<span class="hljs-keyword">proc</span> teardownSystem() <span class="hljs-meta">{.teardownSys.}</span> =
+    <span class="hljs-keyword">discard</span>
+
+<span class="hljs-keyword">proc</span> savingSystem(): <span class="hljs-type">string</span> <span class="hljs-meta">{.saveSys.}</span> =
+    <span class="hljs-string">"Value to save"</span>
+
+<span class="hljs-keyword">proc</span> restoringSystem(value: <span class="hljs-type">string</span>) <span class="hljs-meta">{.restoreSys.}</span> =
+    echo <span class="hljs-string">"Restored value: "</span>, value
+
+<span class="hljs-keyword">proc</span> eventSystem(event: <span class="hljs-type">int</span>) <span class="hljs-meta">{.eventSys.}</span> =
+    echo <span class="hljs-string">"Event triggered: "</span>, event
+
+<span class="hljs-keyword">proc</span> myApp(input: <span class="hljs-type">string</span>) <span class="hljs-meta">{.necsus([
+    ~startupSystem,
+    ~loopSystem,
+    ~teardownSystem,
+    ~savingSystem,
+    ~restoringSystem,
+    ~eventSystem,
+], newNecsusConf()).}</span></code></pre>
+<h3 id="readme-directives">Directives</h3>
 <p>Systems interact with the rest of an app using special method arguments, called <code>Directives</code>. These directives are
 just regular types that Necsus knows how to wire up in special ways.</p>
-<p>Systems can&apos;t have any other type of argument. If Necsus doesn&apos;t recognize how to wire up an argument, the compile
+<p>Systems can't have any other type of argument. If Necsus doesn't recognize how to wire up an argument, the compile
 will fail.</p>
-<h4>Spawn</h4>
+<h4 id="readme-spawn">Spawn</h4>
 <p>To create new entities, use a <code>Spawn</code> directive. This takes a single argument, which is the initial set of components
 to attach to the newly minted entity.</p>
 <p>There are two ways to spawn an entity, <code>Spawn</code> and <code>FullSpawn</code>. Under the covers, they do the same thing. The difference
 is that <code>FullSpawn</code> returns the generated <code>EntityId</code>, and <code>Spawn</code> does not. In general, you should use <code>Spawn</code> over
 <code>FullSpawn</code> whenever possible.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">A</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">B</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">spawningSystem</span>(<span class="ide">spawn</span>: <span class="ide">Spawn</span>[(<span class="ide">A</span>, <span class="ide">B</span>)]) {<span class="op">.</span><span class="ide">startupSys</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> <span class="ide">i</span> <span class="kwd">in</span> <span class="num">1.</span><span class="op">.</span><span class="num">10</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">spawn</span><span class="op">.</span><span class="ide">with</span>(<span class="ide">A</span>(), <span class="ide">B</span>())</div></div><div class="line"><div class="line-content">        <span class="ide">echo</span> <span class="str">&quot;Spawned a new entity!&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">spawningSystem</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h5>Why <code>Spawn</code> and <code>FullSpawn</code>?</h5>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span>
+    A = <span class="hljs-keyword">object</span>
+    B = <span class="hljs-keyword">object</span>
+
+<span class="hljs-keyword">proc</span> spawningSystem(spawn: <span class="hljs-type">Spawn</span>[(A, B)]) <span class="hljs-meta">{.startupSys.}</span> =
+    <span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-number">1</span>..<span class="hljs-number">10</span>:
+        spawn.<span class="hljs-keyword">with</span>(A(), B())
+        echo <span class="hljs-string">"Spawned a new entity!"</span>
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~spawningSystem], newNecsusConf()).}</span></code></pre>
+<h5 id="readme-why-spawn-and-fullspawn">Why <code>Spawn</code> and <code>FullSpawn</code>?</h5>
 <p>During a build, Necsus automatically generates a set of all possible archetypes that could exist at
 runtime. It does this by examining systems with <code>FullQuery</code>, <code>FullSpawn</code>, <code>Lookup</code>, and <code>Attach</code> directives then uses
 that to calculate all the combinatorial possibilities. Naively, this is an exponential algorithm. This is important
-because archetypes themselves aren&apos;t free. Each archetype that exists increases build times and slows down queries.</p>
+because archetypes themselves aren't free. Each archetype that exists increases build times and slows down queries.</p>
 <p>Using <code>Spawn</code> instead of <code>FullSpawn</code> allows the underlying algorithm to ignore those directives when calculating the
-final set of archetypes. Because your system doesn&apos;t have access to the <code>EntityId</code>, it can&apos;t use the output of a
-<code>Spawn</code> call as the input to an <code>Attach</code> directive, which means it can&apos;t contribute to the list of archetypes.</p>
-<h4>Query</h4>
+final set of archetypes. Because your system doesn't have access to the <code>EntityId</code>, it can't use the output of a
+<code>Spawn</code> call as the input to an <code>Attach</code> directive, which means it can't contribute to the list of archetypes.</p>
+<h4 id="readme-query">Query</h4>
 <p>Queries allow you to iterate over entities that have a specific set of components attached to them. Queries are the
 primary mechanism for interacting with entities and components.</p>
 <p>There are two kinds of queries, <code>Query</code> and <code>FullQuery</code>. <code>Query</code> gives you access to the components, while <code>FullQuery</code>
 gives you access to the components <em>and</em> the <code>EntityId</code>. You should use <code>Query</code> wherever possible, then only use
 <code>FullQuery</code> when you explicitly need the <code>EntityId</code>. For details about why the two mechanisms exist, see the section
 above about <code>Spawn</code> versus <code>FullSpawn</code>.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">A</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">B</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">reportingSystem</span>(<span class="ide">query</span>: <span class="ide">Query</span>[(<span class="ide">A</span>, <span class="ide">B</span>)]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> <span class="ide">components</span> <span class="kwd">in</span> <span class="ide">query</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">echo</span> <span class="str">&quot;Found entity with &quot;</span>, <span class="ide">components</span>[<span class="num">0</span>], <span class="str">&quot; and &quot;</span>, <span class="ide">components</span>[<span class="num">1</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">reportingSystemWithEntity</span>(<span class="ide">query</span>: <span class="ide">FullQuery</span>[(<span class="ide">A</span>, <span class="ide">B</span>)]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> <span class="ide">eid</span>, <span class="ide">components</span> <span class="kwd">in</span> <span class="ide">query</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">echo</span> <span class="str">&quot;Found entity &quot;</span>, <span class="ide">eid</span>, <span class="str">&quot; with &quot;</span>, <span class="ide">components</span>[<span class="num">0</span>], <span class="str">&quot; and &quot;</span>, <span class="ide">components</span>[<span class="num">1</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">reportingSystem</span>, <span class="op">~</span><span class="ide">reportingSystemWithEntity</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h4>Queries with Pointers</h4>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span>
+    A = <span class="hljs-keyword">object</span>
+    B = <span class="hljs-keyword">object</span>
+
+<span class="hljs-keyword">proc</span> reportingSystem(query: <span class="hljs-type">Query</span>[(A, B)]) =
+    <span class="hljs-keyword">for</span> components <span class="hljs-keyword">in</span> query:
+        echo <span class="hljs-string">"Found entity with "</span>, components[<span class="hljs-number">0</span>], <span class="hljs-string">" and "</span>, components[<span class="hljs-number">1</span>]
+
+<span class="hljs-keyword">proc</span> reportingSystemWithEntity(query: <span class="hljs-type">FullQuery</span>[(A, B)]) =
+    <span class="hljs-keyword">for</span> eid, components <span class="hljs-keyword">in</span> query:
+        echo <span class="hljs-string">"Found entity "</span>, eid, <span class="hljs-string">" with "</span>, components[<span class="hljs-number">0</span>], <span class="hljs-string">" and "</span>, components[<span class="hljs-number">1</span>]
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~reportingSystem, ~reportingSystemWithEntity], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-queries-with-pointers">Queries with Pointers</h4>
 <p>If you want to loop through a set of entities and update the values of their components, the most efficient
 mechanism available is to update those values in place. This is accomplished by requesting pointers when doing a query:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">A</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">        <span class="ide">value</span>: <span class="ide">int</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">inPlaceUpdate</span>(<span class="ide">query</span>: <span class="ide">Query</span>[(<span class="kwd">ptr</span> <span class="ide">A</span>, )]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> (<span class="ide">a</span>) <span class="kwd">in</span> <span class="ide">query</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">a</span><span class="op">.</span><span class="ide">value</span> <span class="op">+=</span> <span class="num">1</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">inPlaceUpdate</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h4>Queries that exclude components</h4>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span>
+    A = <span class="hljs-keyword">object</span>
+        value: <span class="hljs-type">int</span>
+
+<span class="hljs-keyword">proc</span> inPlaceUpdate(query: <span class="hljs-type">Query</span>[(<span class="hljs-keyword">ptr</span> A, )]) =
+    <span class="hljs-keyword">for</span> (a) <span class="hljs-keyword">in</span> query:
+        a.value += <span class="hljs-number">1</span>
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~inPlaceUpdate], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-queries-that-exclude-components">Queries that exclude components</h4>
 <p>There will be times you want to query for entities that <em>exclude</em> a set of
 components. This can be accomplished with the <code>Not</code> type:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">A</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">        <span class="ide">a</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">    <span class="ide">B</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">        <span class="ide">b</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">    <span class="ide">C</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">excludingC</span>(<span class="ide">query</span>: <span class="ide">Query</span>[(<span class="ide">A</span>, <span class="ide">B</span>, <span class="kwd">Not</span>[<span class="ide">C</span>])]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> (<span class="ide">a</span>, <span class="ide">b</span>, <span class="ide">_</span>) <span class="kwd">in</span> <span class="ide">query</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">echo</span> <span class="str">&quot;Found a with &quot;</span>, <span class="ide">a</span><span class="op">.</span><span class="ide">a</span>, <span class="str">&quot; and b with &quot;</span>, <span class="ide">b</span><span class="op">.</span><span class="ide">b</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">excludingC</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h4>Queries with optional components</h4>
-<p>If you would like a query to include a component if it exists, but still return the entity if it doesn&apos;t exist, you
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span>
+    A = <span class="hljs-keyword">object</span>
+        a: <span class="hljs-type">string</span>
+    B = <span class="hljs-keyword">object</span>
+        b: <span class="hljs-type">string</span>
+    C = <span class="hljs-keyword">object</span>
+
+<span class="hljs-keyword">proc</span> excludingC(query: <span class="hljs-type">Query</span>[(A, B, <span class="hljs-type">Not</span>[C])]) =
+    <span class="hljs-keyword">for</span> (a, b, _) <span class="hljs-keyword">in</span> query:
+        echo <span class="hljs-string">"Found a with "</span>, a.a, <span class="hljs-string">" and b with "</span>, b.b
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~excludingC], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-queries-with-optional-components">Queries with optional components</h4>
+<p>If you would like a query to include a component if it exists, but still return the entity if it doesn't exist, you
 can use an optional in the component query:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span>, <span class="ide">options</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">A</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">        <span class="ide">a</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">    <span class="ide">B</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">        <span class="ide">b</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">optionalB</span>(<span class="ide">query</span>: <span class="ide">Query</span>[(<span class="ide">A</span>, <span class="ide">Option</span>[<span class="ide">B</span>])]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> (<span class="ide">a</span>, <span class="ide">b</span>) <span class="kwd">in</span> <span class="ide">query</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">echo</span> <span class="str">&quot;Found a with &quot;</span>, <span class="ide">a</span><span class="op">.</span><span class="ide">a</span></div></div><div class="line"><div class="line-content">        <span class="kwd">if</span> <span class="ide">b</span><span class="op">.</span><span class="ide">isSome</span>: <span class="ide">echo</span> <span class="str">&quot;Component B exists: &quot;</span>, <span class="ide">b</span><span class="op">.</span><span class="ide">get</span>()<span class="op">.</span><span class="ide">b</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">optionalB</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h4>Querying for a single value</h4>
+<pre><code><span class="hljs-keyword">import</span> necsus, options
+
+<span class="hljs-keyword">type</span>
+    A = <span class="hljs-keyword">object</span>
+        a: <span class="hljs-type">string</span>
+    B = <span class="hljs-keyword">object</span>
+        b: <span class="hljs-type">string</span>
+
+<span class="hljs-keyword">proc</span> optionalB(query: <span class="hljs-type">Query</span>[(A, <span class="hljs-type">Option</span>[B])]) =
+    <span class="hljs-keyword">for</span> (a, b) <span class="hljs-keyword">in</span> query:
+        echo <span class="hljs-string">"Found a with "</span>, a.a
+        <span class="hljs-keyword">if</span> b.isSome: echo <span class="hljs-string">"Component B exists: "</span>, b.get().b
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~optionalB], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-querying-for-a-single-value">Querying for a single value</h4>
 <p>For situations where you have a singleton instance, you can use the <code>single</code> method to pull it from a query:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span>, <span class="ide">options</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span> <span class="ide">A</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">oneInstance</span>(<span class="ide">query</span>: <span class="ide">Query</span>[(<span class="ide">A</span>, )]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> (<span class="ide">a</span>) <span class="op">=</span> <span class="ide">query</span><span class="op">.</span><span class="ide">single</span><span class="op">.</span><span class="ide">get</span></div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="ide">a</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">oneInstance</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h4>Delete</h4>
+<pre><code><span class="hljs-keyword">import</span> necsus, options
+
+<span class="hljs-keyword">type</span> A = <span class="hljs-keyword">object</span>
+
+<span class="hljs-keyword">proc</span> oneInstance(query: <span class="hljs-type">Query</span>[(A, )]) =
+    <span class="hljs-keyword">let</span> (a) = query.single.get
+    echo a
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~oneInstance], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-delete">Delete</h4>
 <p>Deleting is the opposite of spawning -- it deletes an entity and all the associated components:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">A</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">B</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">deletingSystem</span>(<span class="ide">query</span>: <span class="ide">FullQuery</span>[(<span class="ide">A</span>, <span class="ide">B</span>)], <span class="ide">delete</span>: <span class="ide">Delete</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> <span class="ide">eid</span>, <span class="ide">_</span> <span class="kwd">in</span> <span class="ide">query</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">delete</span>(<span class="ide">eid</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">deletingSystem</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h4>DeleteAll</h4>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span>
+    A = <span class="hljs-keyword">object</span>
+    B = <span class="hljs-keyword">object</span>
+
+<span class="hljs-keyword">proc</span> deletingSystem(query: <span class="hljs-type">FullQuery</span>[(A, B)], delete: <span class="hljs-type">Delete</span>) =
+    <span class="hljs-keyword">for</span> eid, _ <span class="hljs-keyword">in</span> query:
+        delete(eid)
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~deletingSystem], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-deleteall">DeleteAll</h4>
 <p>The <code>DeleteAll</code> directive is a shortcut for deleting all entities that match a specific component pattern:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">A</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">B</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">deletingSystem</span>(<span class="ide">delete</span>: <span class="ide">DeleteAll</span>[(<span class="ide">A</span>, <span class="kwd">Not</span>[<span class="ide">B</span>])]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">delete</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">deletingSystem</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h4>Lookup</h4>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span>
+    A = <span class="hljs-keyword">object</span>
+    B = <span class="hljs-keyword">object</span>
+
+<span class="hljs-keyword">proc</span> deletingSystem(delete: <span class="hljs-type">DeleteAll</span>[(A, <span class="hljs-type">Not</span>[B])]) =
+    delete()
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~deletingSystem], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-lookup">Lookup</h4>
 <p><code>Lookup</code> allows you to get components for an entity when you already have the entity ID. It returns an <code>Option</code>, which
 will be a <code>Some</code> if the entity has the exact requested components:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span>, <span class="ide">options</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">A</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">B</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">C</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">D</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">lookupSystem</span>(<span class="ide">query</span>: <span class="ide">FullQuery</span>[(<span class="ide">A</span>, <span class="ide">B</span>)], <span class="ide">lookup</span>: <span class="ide">Lookup</span>[(<span class="ide">C</span>, <span class="ide">D</span>)]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> <span class="ide">eid</span>, <span class="ide">_</span> <span class="kwd">in</span> <span class="ide">query</span>:</div></div><div class="line"><div class="line-content">        <span class="kwd">let</span> (<span class="ide">c</span>, <span class="ide">d</span>) <span class="op">=</span> <span class="ide">lookup</span>(<span class="ide">eid</span>)<span class="op">.</span><span class="ide">get</span>()</div></div><div class="line"><div class="line-content">        <span class="ide">echo</span> <span class="str">&quot;Found entity &quot;</span>, <span class="ide">eid</span>, <span class="str">&quot; with &quot;</span>, <span class="ide">c</span>, <span class="str">&quot; and &quot;</span>, <span class="ide">d</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">lookupSystem</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h4>Attach/Detach</h4>
+<pre><code><span class="hljs-keyword">import</span> necsus, options
+
+<span class="hljs-keyword">type</span>
+    A = <span class="hljs-keyword">object</span>
+    B = <span class="hljs-keyword">object</span>
+    C = <span class="hljs-keyword">object</span>
+    D = <span class="hljs-keyword">object</span>
+
+<span class="hljs-keyword">proc</span> lookupSystem(query: <span class="hljs-type">FullQuery</span>[(A, B)], lookup: <span class="hljs-type">Lookup</span>[(C, D)]) =
+    <span class="hljs-keyword">for</span> eid, _ <span class="hljs-keyword">in</span> query:
+        <span class="hljs-keyword">let</span> (c, d) = lookup(eid).get()
+        echo <span class="hljs-string">"Found entity "</span>, eid, <span class="hljs-string">" with "</span>, c, <span class="hljs-string">" and "</span>, d
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~lookupSystem], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-attachdetach">Attach/Detach</h4>
 <p>Attaching and detaching allow you to add new components or remove existing components from an entity:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span>, <span class="ide">options</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">A</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">B</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">C</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">attachDetach</span>(<span class="ide">query</span>: <span class="ide">FullQuery</span>[(<span class="ide">A</span>, )], <span class="ide">attachB</span>: <span class="ide">Attach</span>[(<span class="ide">B</span>, )], <span class="ide">detachC</span>: <span class="ide">Detach</span>[(<span class="ide">C</span>, )]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> <span class="ide">eid</span>, <span class="ide">_</span> <span class="kwd">in</span> <span class="ide">query</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">eid</span><span class="op">.</span><span class="ide">attachB</span>((<span class="ide">B</span>(), ))</div></div><div class="line"><div class="line-content">        <span class="ide">eid</span><span class="op">.</span><span class="ide">detachC</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">attachDetach</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> necsus, options
+
+<span class="hljs-keyword">type</span>
+    A = <span class="hljs-keyword">object</span>
+    B = <span class="hljs-keyword">object</span>
+    C = <span class="hljs-keyword">object</span>
+
+<span class="hljs-keyword">proc</span> attachDetach(query: <span class="hljs-type">FullQuery</span>[(A, )], attachB: <span class="hljs-type">Attach</span>[(B, )], detachC: <span class="hljs-type">Detach</span>[(C, )]) =
+    <span class="hljs-keyword">for</span> eid, _ <span class="hljs-keyword">in</span> query:
+        eid.attachB((B(), ))
+        eid.detachC()
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~attachDetach], newNecsusConf()).}</span></code></pre>
 <p>Note that when detaching, an entity must have <em>all</em> of the listed components for any of them to be detached.</p>
-<h4>Swap</h4>
+<h4 id="readme-swap">Swap</h4>
 <p>If you need to attach a new component at the same time you need to detach other components, you can use the <code>Swap</code>
 directive. It takes two parameters: (1) a set of components to attach, and (2) a set of components to detach.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span>, <span class="ide">options</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">A</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">B</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">C</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">swapComponents</span>(<span class="ide">query</span>: <span class="ide">FullQuery</span>[(<span class="ide">A</span>, )], <span class="ide">replace</span>: <span class="ide">Swap</span>[(<span class="ide">B</span>, ), (<span class="ide">C</span>, )]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> <span class="ide">eid</span>, <span class="ide">_</span> <span class="kwd">in</span> <span class="ide">query</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">eid</span><span class="op">.</span><span class="ide">replace</span>((<span class="ide">B</span>(), ))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">swapComponents</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> necsus, options
+
+<span class="hljs-keyword">type</span>
+    A = <span class="hljs-keyword">object</span>
+    B = <span class="hljs-keyword">object</span>
+    C = <span class="hljs-keyword">object</span>
+
+<span class="hljs-keyword">proc</span> swapComponents(query: <span class="hljs-type">FullQuery</span>[(A, )], replace: <span class="hljs-type">Swap</span>[(B, ), (C, )]) =
+    <span class="hljs-keyword">for</span> eid, _ <span class="hljs-keyword">in</span> query:
+        eid.replace((B(), ))
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~swapComponents], newNecsusConf()).}</span></code></pre>
 <p>One of the benefits of using <code>Swap</code> over combining <code>Detach</code> and <code>Attach</code> is that it allows Necsus to more intelligently
 create the list of archetypes that are needed. This will speed up build as well as runtime execution.</p>
-<h4>TimeDelta</h4>
+<h4 id="readme-timedelta">TimeDelta</h4>
 <p><code>TimeDelta</code> is a <code>proc(): float</code> filled with the amount of time since the last execution of a system</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">showTime</span>(<span class="ide">dt</span>: <span class="ide">TimeDelta</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;Time since last system execution: &quot;</span>, <span class="ide">dt</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">showTime</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h4>TimeElapsed</h4>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">proc</span> showTime(dt: <span class="hljs-type">TimeDelta</span>) =
+    echo <span class="hljs-string">"Time since last system execution: "</span>, dt()
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~showTime], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-timeelapsed">TimeElapsed</h4>
 <p><code>TimeElapsed</code> is a <code>proc(): float</code> that tracks the amount of time spent executing the current application</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">showTime</span>(<span class="ide">elapsed</span>: <span class="ide">TimeElapsed</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;Time spent executing app: &quot;</span>, <span class="ide">elapsed</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">showTime</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h4>Local</h4>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">proc</span> showTime(elapsed: <span class="hljs-type">TimeElapsed</span>) =
+    echo <span class="hljs-string">"Time spent executing app: "</span>, elapsed()
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~showTime], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-local">Local</h4>
 <p>Local variables are a way to manage state that is specific to one system. Local variables will only be visible to the
 system that declares them as arguments.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">localVars</span>(<span class="ide">executionCount</span>: <span class="ide">Local</span>[<span class="ide">int</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;Total executions so far: &quot;</span>, <span class="ide">executionCount</span><span class="op">.</span><span class="ide">get</span>(<span class="num">0</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">executionCount</span> :<span class="op">=</span> <span class="ide">executionCount</span><span class="op">.</span><span class="ide">get</span>(<span class="num">0</span>) <span class="op">+</span> <span class="num">1</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">localVars</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h4>Shared</h4>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">proc</span> localVars(executionCount: <span class="hljs-type">Local</span>[<span class="hljs-type">int</span>]) =
+    echo <span class="hljs-string">"Total executions so far: "</span>, executionCount.get(<span class="hljs-number">0</span>)
+    executionCount := executionCount.get(<span class="hljs-number">0</span>) + <span class="hljs-number">1</span>
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~localVars], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-shared">Shared</h4>
 <p>Shared variables are shared across all systems. Any shared variable with the same type will have access to the same
 underlying value.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">updateCount</span>(<span class="ide">count</span>: <span class="ide">Shared</span>[<span class="ide">int</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">count</span> :<span class="op">=</span> <span class="ide">count</span><span class="op">.</span><span class="ide">get</span>(<span class="num">0</span>) <span class="op">+</span> <span class="num">1</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">printCount</span>(<span class="ide">count</span>: <span class="ide">Shared</span>[<span class="ide">int</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;Total executions so far: &quot;</span>, <span class="ide">count</span><span class="op">.</span><span class="ide">get</span>(<span class="num">0</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">updateCount</span>, <span class="op">~</span><span class="ide">printCount</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h4>Inbox/Outbox (aka Events)</h4>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">proc</span> updateCount(count: <span class="hljs-type">Shared</span>[<span class="hljs-type">int</span>]) =
+    count := count.get(<span class="hljs-number">0</span>) + <span class="hljs-number">1</span>
+
+<span class="hljs-keyword">proc</span> printCount(count: <span class="hljs-type">Shared</span>[<span class="hljs-type">int</span>]) =
+    echo <span class="hljs-string">"Total executions so far: "</span>, count.get(<span class="hljs-number">0</span>)
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~updateCount, ~printCount], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-resource">Resource</h4>
+<p><code>Resources</code> are a way to share values across multiple systems. They differ from <code>Shared</code> and
+<code>Local</code> variables in that they are not optional -- a <code>Resource</code> must be initialized when creating
+the app itself. This cuts down on the amount of boilerplate code needed to use a value.</p>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">proc</span> updateCount(count: <span class="hljs-type">Resource</span>[<span class="hljs-keyword">ref</span> <span class="hljs-type">int</span>]) =
+    count[] = count[] + <span class="hljs-number">1</span>
+
+<span class="hljs-keyword">proc</span> printCount(count: <span class="hljs-type">Resource</span>[<span class="hljs-keyword">ref</span> <span class="hljs-type">int</span>]) =
+    echo <span class="hljs-string">"Total executions so far: "</span>, count[]
+
+<span class="hljs-keyword">proc</span> myApp(
+  count: <span class="hljs-keyword">ref</span> <span class="hljs-type">int</span> = new(<span class="hljs-type">int</span>)
+) <span class="hljs-meta">{.necsus([~updateCount, ~printCount], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-inboxoutbox-aka-events">Inbox/Outbox (aka Events)</h4>
 <p><code>Inbox</code> and <code>Outbox</code> represent the eventing system in Necsus. Events are published using the <code>Outbox</code> and read using
 the <code>Inbox</code>. Any <code>Inbox</code> or <code>Outbox</code> with the same type will share the same underlying mailbox.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span> <span class="ide">SomeEvent</span> <span class="op">=</span> <span class="kwd">distinct</span> <span class="ide">string</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">publish</span>(<span class="ide">sender</span>: <span class="ide">Outbox</span>[<span class="ide">SomeEvent</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">sender</span>(<span class="ide">SomeEvent</span>(<span class="str">&quot;This is a message&quot;</span>))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">receive</span>(<span class="ide">receiver</span>: <span class="ide">Inbox</span>[<span class="ide">SomeEvent</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> <span class="ide">event</span> <span class="kwd">in</span> <span class="ide">receiver</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">echo</span> <span class="ide">event</span><span class="op">.</span><span class="ide">string</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">publish</span>, <span class="op">~</span><span class="ide">receive</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span> <span class="hljs-type">SomeEvent</span> = <span class="hljs-keyword">distinct</span> <span class="hljs-type">string</span>
+
+<span class="hljs-keyword">proc</span> publish(sender: <span class="hljs-type">Outbox</span>[<span class="hljs-type">SomeEvent</span>]) =
+    sender(<span class="hljs-type">SomeEvent</span>(<span class="hljs-string">"This is a message"</span>))
+
+<span class="hljs-keyword">proc</span> receive(receiver: <span class="hljs-type">Inbox</span>[<span class="hljs-type">SomeEvent</span>]) =
+    <span class="hljs-keyword">for</span> event <span class="hljs-keyword">in</span> receiver:
+        echo event.<span class="hljs-type">string</span>
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~publish, ~receive], newNecsusConf()).}</span></code></pre>
 <p>Aside from an <code>Inbox</code>, the other way to listen for events sent to an <code>Outbox</code> is by marking a system with the <code>eventSys</code>
 pragma. Events with this pragma are executed immediately when an <code>Outbox</code> emits a message. The same code above can
 also be represented like this:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span> <span class="ide">SomeEvent</span> <span class="op">=</span> <span class="kwd">distinct</span> <span class="ide">string</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">publish</span>(<span class="ide">sender</span>: <span class="ide">Outbox</span>[<span class="ide">SomeEvent</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">sender</span>(<span class="ide">SomeEvent</span>(<span class="str">&quot;This is a message&quot;</span>))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">receive</span>(<span class="ide">event</span>: <span class="ide">SomeEvent</span>) {<span class="op">.</span><span class="ide">eventSys</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="ide">event</span><span class="op">.</span><span class="ide">string</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">publish</span>, <span class="op">~</span><span class="ide">receive</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<p>It&apos;s worth noting that event systems are executed immediately when an event is triggered. They will be directly invoked
-by the <code>Outbox</code>, within the call stack of the system that triggers the event.</p>
-<h4>Bundles</h4>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span> <span class="hljs-type">SomeEvent</span> = <span class="hljs-keyword">distinct</span> <span class="hljs-type">string</span>
+
+<span class="hljs-keyword">proc</span> publish(sender: <span class="hljs-type">Outbox</span>[<span class="hljs-type">SomeEvent</span>]) =
+    sender(<span class="hljs-type">SomeEvent</span>(<span class="hljs-string">"This is a message"</span>))
+
+<span class="hljs-keyword">proc</span> receive(event: <span class="hljs-type">SomeEvent</span>) <span class="hljs-meta">{.eventSys.}</span> =
+    echo event.<span class="hljs-type">string</span>
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~publish, ~receive], newNecsusConf()).}</span></code></pre>
+<p>A few notes about event systems:</p>
+<ul>
+<li>They executed immediately when an event is triggered. They will be directly invoked by the <code>Outbox</code>, within the call
+stack of the system that triggers the event. The only exception to this is if those event system also have
+<code>Outbox</code> parameters. Because that can trigger infinite loops, Necsus removes the inlining and rewrites them as
+if they were regular systems with an <code>Inbox</code> directive.</li>
+<li>You can use union types for the event type, which allows them to handle multiple kinds of events. For example,
+<code>proc receive(event: Foo or Bar) {.eventSys.}</code></li>
+</ul>
+<h4 id="readme-bundles">Bundles</h4>
 <p><code>Bundle</code>s are a way of grouping multiple directives into a single object to make them easier to pass around. They
 are useful when you want to encapsulate a set of logic that needs to operate on multiple directives.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">A</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">B</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">MyBundle</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">        <span class="ide">spawn</span><span class="op">*:</span> <span class="ide">FullSpawn</span>[(<span class="ide">A</span>, )]</div></div><div class="line"><div class="line-content">        <span class="ide">attach</span><span class="op">*:</span> <span class="ide">Attach</span>[(<span class="ide">B</span>, )]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">useBundle</span>(<span class="ide">bundle</span>: <span class="ide">Bundle</span>[<span class="ide">MyBundle</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> <span class="ide">eid</span> <span class="op">=</span> <span class="ide">bundle</span><span class="op">.</span><span class="ide">spawn</span><span class="op">.</span><span class="ide">with</span>(<span class="ide">A</span>())</div></div><div class="line"><div class="line-content">    <span class="ide">bundle</span><span class="op">.</span><span class="ide">attach</span><span class="op">.</span><span class="ide">exec</span>(<span class="ide">eid</span>, (<span class="ide">B</span>(), ))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">useBundle</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h4>Save</h4>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span>
+    A = <span class="hljs-keyword">object</span>
+
+    B = <span class="hljs-keyword">object</span>
+
+    <span class="hljs-type">MyBundle</span> = <span class="hljs-keyword">object</span>
+        spawn*: <span class="hljs-type">FullSpawn</span>[(A, )]
+        attach*: <span class="hljs-type">Attach</span>[(B, )]
+
+<span class="hljs-keyword">proc</span> useBundle(bundle: <span class="hljs-type">Bundle</span>[<span class="hljs-type">MyBundle</span>]) =
+    <span class="hljs-keyword">let</span> eid = bundle.spawn.<span class="hljs-keyword">with</span>(A())
+    bundle.attach(eid, (B(), ))
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~useBundle], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-save">Save</h4>
 <p>The <code>Save</code> directive is a <code>proc</code> that performs the following actions:</p>
 <ol>
 <li>Invokes all the systems tagged with the <code>saveSys</code> pragma</li>
@@ -266,75 +759,280 @@ are useful when you want to encapsulate a set of logic that needs to operate on 
 from the save systems</li>
 <li>Writes the serialized JSON to a stream</li>
 </ol>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span> <span class="ide">MyStrings</span> <span class="op">=</span> <span class="ide">seq</span>[<span class="ide">string</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">saveValues</span>(): <span class="ide">MyStrings</span> {<span class="op">.</span><span class="ide">saveSys</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="op">@</span>[ <span class="str">&quot;a&quot;</span>, <span class="str">&quot;b&quot;</span>, <span class="str">&quot;c&quot;</span> ]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">doSave</span>(<span class="ide">save</span>: <span class="ide">Save</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="ide">save</span>()</div></div><div class="line"><div class="line-content">    <span class="com"># The above statement prints: { &quot;MyStrings&quot;: [ &quot;a&quot;, &quot;b&quot;, &quot;c&quot; ] }</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">saveValues</span>, <span class="op">~</span><span class="ide">doSave</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span> <span class="hljs-type">MyStrings</span> = <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]
+
+<span class="hljs-keyword">proc</span> saveValues(): <span class="hljs-type">MyStrings</span> <span class="hljs-meta">{.saveSys.}</span> =
+    @[ <span class="hljs-string">"a"</span>, <span class="hljs-string">"b"</span>, <span class="hljs-string">"c"</span> ]
+
+<span class="hljs-keyword">proc</span> doSave(save: <span class="hljs-type">Save</span>) =
+    echo save()
+    <span class="hljs-comment"># The above statement prints: { "MyStrings": [ "a", "b", "c" ] }</span>
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~saveValues, ~doSave], newNecsusConf()).}</span></code></pre>
 <p>The benefit of using the <code>Save</code> pragma is that it lets you separate your logic for <em>what</em> needs to be serialized from
 your logic that defines <em>how</em> to serialize. You can scatter your <code>saveSys</code> systems throughout your project so they
 are co-located with the other systems they are associated with.</p>
-<h4>Restore</h4>
+<h4 id="readme-restore">Restore</h4>
 <p>The <code>Restore</code> directive is the opposite of <code>Save</code>. It accepts a JSON stream, deserializes it, then invokes any systems
 marked with <code>restoreSys</code>. The key names of the JSON are expected to be the type names that get passed into the
 <code>restoreSys</code> systems.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span> <span class="ide">MyStrings</span> <span class="op">=</span> <span class="ide">seq</span>[<span class="ide">string</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">restoreValues</span>(<span class="ide">values</span>: <span class="ide">MyStrings</span>, <span class="ide">spawn</span>: <span class="ide">Spawn</span>[(<span class="ide">string</span>, )]) {<span class="op">.</span><span class="ide">restoreSys</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="com">## Called with decoded values with the `Restore` directive is used</span></div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> <span class="ide">value</span> <span class="kwd">in</span> <span class="ide">values</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">spawn</span><span class="op">.</span><span class="ide">with</span>(<span class="ide">value</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">doRestore</span>(<span class="ide">restore</span>: <span class="ide">Restore</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">restore</span>("""{ "MyStrings": [ "a", "b", "c" ] }""")</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">restoreValues</span>, <span class="op">~</span><span class="ide">doRestore</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h4>TickId</h4>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span> <span class="hljs-type">MyStrings</span> = <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]
+
+<span class="hljs-keyword">proc</span> restoreValues(values: <span class="hljs-type">MyStrings</span>, spawn: <span class="hljs-type">Spawn</span>[(<span class="hljs-type">string</span>, )]) <span class="hljs-meta">{.restoreSys.}</span> =
+    <span class="hljs-comment">## Called with decoded values with the `Restore` directive is used</span>
+    <span class="hljs-keyword">for</span> value <span class="hljs-keyword">in</span> values:
+        spawn.<span class="hljs-keyword">with</span>(value)
+
+<span class="hljs-keyword">proc</span> doRestore(restore: <span class="hljs-type">Restore</span>) =
+    restore(<span class="hljs-string">"""{ "MyStrings": [ "a", "b", "c" ] }"""</span>)
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~restoreValues, ~doRestore], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-tickid">TickId</h4>
 <p><code>TickId</code> gives you an auto-incrementing ID for each time a <code>tick</code> is executed. This is useful, for example, if you need
 to track whether an operation has already been performed for the current tick.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">printTickId</span>(<span class="ide">tickId</span>: <span class="ide">TickId</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;Current tick ID is &quot;</span>, <span class="ide">tickId</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">printTickId</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h4>EntityDebug</h4>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">proc</span> printTickId(tickId: <span class="hljs-type">TickId</span>) =
+    echo <span class="hljs-string">"Current tick ID is "</span>, tickId()
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~printTickId], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-entitydebug">EntityDebug</h4>
 <p>When you find yourself in a position that you need to see the exact state that an entity is in, you can get a string
 dump of that entity by using the <code>EntityDebug</code> directive:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">A</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">debuggingSystem</span>(<span class="ide">query</span>: <span class="ide">FullQuery</span>[(<span class="ide">A</span>, )], <span class="ide">debug</span>: <span class="ide">EntityDebug</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> <span class="ide">eid</span>, <span class="ide">_</span> <span class="kwd">in</span> <span class="ide">query</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">echo</span> <span class="ide">debug</span>(<span class="ide">eid</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">debuggingSystem</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h3>Extended System Usage</h3>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span>
+    A = <span class="hljs-keyword">object</span>
+
+<span class="hljs-keyword">proc</span> debuggingSystem(query: <span class="hljs-type">FullQuery</span>[(A, )], debug: <span class="hljs-type">EntityDebug</span>) =
+    <span class="hljs-keyword">for</span> eid, _ <span class="hljs-keyword">in</span> query:
+        echo debug(eid)
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~debuggingSystem], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-registersystem">RegisterSystem</h4>
+<p><code>RegisterSystem</code> is a directive that allows a startup system to dynamically register
+a closure that will be executed on every loop tick. This is useful when you need to
+capture state during startup and share it between multiple other systems.</p>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">proc</span> testSystem(updater: <span class="hljs-type">RegisterSystem</span>, checker: <span class="hljs-type">RegisterSystem</span>) <span class="hljs-meta">{.startupSys.}</span> =
+    <span class="hljs-keyword">var</span> value = <span class="hljs-number">0</span>
+
+    updater <span class="hljs-keyword">do</span>() -&gt; <span class="hljs-type">void</span>:
+        value += <span class="hljs-number">1</span>
+
+    checker <span class="hljs-keyword">do</span>() -&gt; <span class="hljs-type">void</span>:
+        value += <span class="hljs-number">2</span>
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~testSystem], newNecsusConf()).}</span></code></pre>
+<p>The <code>active()</code> pragma can be applied to control when registered closures execute:</p>
+<ul>
+<li>On the <strong>declaring system</strong>: all closures registered by that system only execute
+when the system is active.</li>
+<li>On <strong>individual arguments</strong>: each <code>RegisterSystem</code> argument can have its own
+<code>active()</code> condition, activating independently.</li>
+</ul>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span> <span class="hljs-type">SystemState</span> = <span class="hljs-keyword">enum</span>
+    <span class="hljs-type">StateA</span>
+    <span class="hljs-type">StateB</span>
+
+<span class="hljs-keyword">proc</span> testSystem(
+    aSys <span class="hljs-meta">{.active(StateA).}</span>: <span class="hljs-type">RegisterSystem</span>,
+    bSys <span class="hljs-meta">{.active(StateB).}</span>: <span class="hljs-type">RegisterSystem</span>,
+) <span class="hljs-meta">{.startupSys.}</span> =
+    aSys <span class="hljs-keyword">do</span>() -&gt; <span class="hljs-type">void</span>:
+        echo <span class="hljs-string">"Running in StateA"</span>
+
+    bSys <span class="hljs-keyword">do</span>() -&gt; <span class="hljs-type">void</span>:
+        echo <span class="hljs-string">"Running in StateB"</span>
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~testSystem], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-registereventsystem">RegisterEventSystem</h4>
+<p><code>RegisterEventSystem[E]</code> is a directive that allows a startup system to dynamically register
+a closure that will be called whenever an event of type <code>E</code> is sent via <code>Outbox[E]</code>. This is
+useful when you need to capture state during startup and respond to events through a closure.</p>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span> <span class="hljs-type">MyEvent</span> = <span class="hljs-keyword">object</span>
+    value: <span class="hljs-type">int</span>
+
+<span class="hljs-keyword">proc</span> startup(register: <span class="hljs-type">RegisterEventSystem</span>[<span class="hljs-type">MyEvent</span>]) <span class="hljs-meta">{.startupSys.}</span> =
+    <span class="hljs-keyword">var</span> count = <span class="hljs-number">0</span>
+    register <span class="hljs-keyword">do</span>(event: <span class="hljs-type">MyEvent</span>) -&gt; <span class="hljs-type">void</span>:
+        count += event.value
+
+<span class="hljs-keyword">proc</span> sender(outbox: <span class="hljs-type">Outbox</span>[<span class="hljs-type">MyEvent</span>]) =
+    outbox(<span class="hljs-type">MyEvent</span>(value: <span class="hljs-number">1</span>))
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~startup, ~sender], newNecsusConf()).}</span></code></pre>
+<p>The registered callback is invoked inline when an event is sent, the same as
+an <code>{.eventSys.}</code> system. The <code>active()</code> pragma can be applied to control when
+callbacks execute:</p>
+<ul>
+<li>On the <strong>declaring system</strong>: all registered callbacks from that system only run
+when the system is active.</li>
+<li>On <strong>individual arguments</strong>: each <code>RegisterEventSystem</code> argument can have its own
+<code>active()</code> condition, activating independently.</li>
+</ul>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span>
+    <span class="hljs-type">MyEvent</span> = <span class="hljs-keyword">object</span>
+        value: <span class="hljs-type">int</span>
+
+    <span class="hljs-type">SystemState</span> = <span class="hljs-keyword">enum</span>
+        <span class="hljs-type">StateA</span>
+        <span class="hljs-type">StateB</span>
+
+<span class="hljs-keyword">proc</span> startup(
+    handlerA <span class="hljs-meta">{.active(StateA).}</span>: <span class="hljs-type">RegisterEventSystem</span>[<span class="hljs-type">MyEvent</span>],
+    handlerB <span class="hljs-meta">{.active(StateB).}</span>: <span class="hljs-type">RegisterEventSystem</span>[<span class="hljs-type">MyEvent</span>],
+) <span class="hljs-meta">{.startupSys.}</span> =
+    handlerA <span class="hljs-keyword">do</span>(event: <span class="hljs-type">MyEvent</span>) -&gt; <span class="hljs-type">void</span>:
+        echo <span class="hljs-string">"Received in StateA: "</span>, event.value
+    handlerB <span class="hljs-keyword">do</span>(event: <span class="hljs-type">MyEvent</span>) -&gt; <span class="hljs-type">void</span>:
+        echo <span class="hljs-string">"Received in StateB: "</span>, event.value
+
+<span class="hljs-keyword">proc</span> sender(outbox: <span class="hljs-type">Outbox</span>[<span class="hljs-type">MyEvent</span>]) =
+    outbox(<span class="hljs-type">MyEvent</span>(value: <span class="hljs-number">42</span>))
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~startup, ~sender], newNecsusConf()).}</span></code></pre>
+<h3 id="readme-extended-system-usage">Extended System Usage</h3>
 <p>Beyond the basics of declaring systems and using directives, there are a few more advanced system use cases
 worth understanding.</p>
-<h4>Dependencies between systems</h4>
+<h4 id="readme-dependencies-between-systems">Dependencies between systems</h4>
 <p>A system may require that another system always be paired with it. This can be accomplished by adding the  <code>depends</code>
 pragma, which declares that relationship:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">runFirst</span>() <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="com">## No-op system, but it gets run first</span></div></div><div class="line"><div class="line-content">    <span class="kwd">discard</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">runSecond</span>() {<span class="op">.</span><span class="ide">depends</span>(<span class="ide">runFirst</span>)<span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="com">## No-op system that gets run second</span></div></div><div class="line"><div class="line-content">    <span class="kwd">discard</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">runSecond</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h4>Instancing systems</h4>
-<p>For systems that need to maintain state, it can be convenient to hold on to an instance between invocations. You&apos;ve
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">proc</span> runFirst() =
+    <span class="hljs-comment">## No-op system, but it gets run first</span>
+    <span class="hljs-keyword">discard</span>
+
+<span class="hljs-keyword">proc</span> runSecond() <span class="hljs-meta">{.depends(runFirst).}</span> =
+    <span class="hljs-comment">## No-op system that gets run second</span>
+    <span class="hljs-keyword">discard</span>
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~runSecond], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-instancing-systems">Instancing systems</h4>
+<p>For systems that need to maintain state, it can be convenient to hold on to an instance between invocations. You've
 got two options:</p>
-<p>  <strong>Option 1: Return a Proc</strong></p>
+<p><strong>Option 1: Return a Proc</strong></p>
 <p>If your system returns a <code>proc</code>, set the return type of your system to <code>SystemInstance</code>. Necsus will invoke your
 parent <code>proc</code> during setup, and then the returned <code>proc</code> will be invoked for every tick. The <code>proc</code> itself that gets
 returned here cannot take any arguments. For example:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">someSystem</span>(<span class="ide">create</span>: <span class="ide">Spawn</span>[(<span class="ide">string</span>, )], <span class="ide">query</span>: <span class="ide">Query</span>[(<span class="ide">string</span>,)]): <span class="ide">SystemInstance</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">create</span><span class="op">.</span><span class="ide">with</span>(<span class="str">&quot;foo&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">return</span> <span class="kwd">proc</span>() <span class="op">=</span></div></div><div class="line"><div class="line-content">        <span class="kwd">for</span> (<span class="ide">str</span>,) <span class="kwd">in</span> <span class="ide">query</span>:</div></div><div class="line"><div class="line-content">            <span class="ide">echo</span> <span class="ide">str</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">someSystem</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">proc</span> someSystem(create: <span class="hljs-type">Spawn</span>[(<span class="hljs-type">string</span>, )], query: <span class="hljs-type">Query</span>[(<span class="hljs-type">string</span>,)]): <span class="hljs-type">SystemInstance</span> =
+    create.<span class="hljs-keyword">with</span>(<span class="hljs-string">"foo"</span>)
+    <span class="hljs-keyword">return</span> <span class="hljs-keyword">proc</span>() =
+        <span class="hljs-keyword">for</span> (str,) <span class="hljs-keyword">in</span> query:
+            echo str
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~someSystem], newNecsusConf()).}</span></code></pre>
 <p>This makes it easier to capture the pragmas from your parent system as closure variables,
 which can then be freely used.</p>
-<p>  <strong>Option 2: Return an Object</strong></p>
+<p><strong>Option 2: Return an Object</strong></p>
 <p>Your other option is to return an object from the parent <code>proc</code>. First, mark your parent <code>proc</code> with the <code>instanced</code>
 pragma. The parent <code>proc</code> will get invoked once during the startup phase, and then a <code>tick</code> proc will get invoked as
 part of the main loop. This also allows you to create a <code>=destroy</code> proc that gets invoked during teardown:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span> <span class="ide">MySystem</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">query</span>: <span class="ide">Query</span>[(<span class="ide">string</span>,)]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">someSystem</span>(<span class="ide">create</span>: <span class="ide">Spawn</span>[(<span class="ide">string</span>, )], <span class="ide">query</span>: <span class="ide">Query</span>[(<span class="ide">string</span>,)]): <span class="ide">MySystem</span> {<span class="op">.</span><span class="ide">instanced</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">create</span><span class="op">.</span><span class="ide">with</span>(<span class="str">&quot;foo&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">result</span><span class="op">.</span><span class="ide">query</span> <span class="op">=</span> <span class="ide">query</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">tick</span>(<span class="ide">system</span>: <span class="kwd">var</span> <span class="ide">MySystem</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> (<span class="ide">str</span>,) <span class="kwd">in</span> <span class="ide">system</span><span class="op">.</span><span class="ide">query</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">echo</span> <span class="ide">str</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> `<span class="op">=</span><span class="ide">destroy</span>`(<span class="ide">system</span>: <span class="kwd">var</span> <span class="ide">MySystem</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;Destroying system&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">someSystem</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h4>Building Re-usable systems</h4>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span> <span class="hljs-type">MySystem</span> = <span class="hljs-keyword">object</span>
+    query: <span class="hljs-type">Query</span>[(<span class="hljs-type">string</span>,)]
+
+<span class="hljs-keyword">proc</span> someSystem(create: <span class="hljs-type">Spawn</span>[(<span class="hljs-type">string</span>, )], query: <span class="hljs-type">Query</span>[(<span class="hljs-type">string</span>,)]): <span class="hljs-type">MySystem</span> <span class="hljs-meta">{.instanced.}</span> =
+    create.<span class="hljs-keyword">with</span>(<span class="hljs-string">"foo"</span>)
+    <span class="hljs-built_in">result</span>.query = query
+
+<span class="hljs-keyword">proc</span> tick(system: <span class="hljs-keyword">var</span> <span class="hljs-type">MySystem</span>) =
+    <span class="hljs-keyword">for</span> (str,) <span class="hljs-keyword">in</span> system.query:
+        echo str
+
+<span class="hljs-keyword">proc</span> `=destroy`(system: <span class="hljs-keyword">var</span> <span class="hljs-type">MySystem</span>) =
+    echo <span class="hljs-string">"Destroying system"</span>
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~someSystem], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-building-re-usable-systems">Building Re-usable systems</h4>
 <p>Reusing code is obviously a fundamental aspect of programming, and using generics is a fundamental aspect of
-that in Nim. Necsus, however, can&apos;t resolve generic parameters by itself. It needs to know exactly what components
+that in Nim. Necsus, however, can't resolve generic parameters by itself. It needs to know exactly what components
 need to be passed to each system at compile time.</p>
 <p>To work around this, you can assign systems to variables, and then pass those variables into your app:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">SomeComponent</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">AnotherComponent</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">genericSpawner</span>[<span class="ide">T</span>](): <span class="ide">auto</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">return</span> <span class="kwd">proc</span> (<span class="ide">create</span>: <span class="ide">Spawn</span>[(<span class="ide">T</span>, )]) <span class="op">=</span></div></div><div class="line"><div class="line-content">        <span class="ide">create</span><span class="op">.</span><span class="ide">with</span>(<span class="ide">T</span>())</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">spawnSomeComponent</span> <span class="op">=</span> <span class="ide">genericSpawner</span>[<span class="ide">SomeComponent</span>]()</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">spawnAnotherComponent</span> <span class="op">=</span> <span class="ide">genericSpawner</span>[<span class="ide">AnotherComponent</span>]()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">spawnSomeComponent</span>, <span class="op">~</span><span class="ide">spawnAnotherComponent</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<p>It&apos;s worth mentioning that if you start using type aliases, Nim&apos;s type system tends to hide those
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span>
+    <span class="hljs-type">SomeComponent</span> = <span class="hljs-keyword">object</span>
+    <span class="hljs-type">AnotherComponent</span> = <span class="hljs-keyword">object</span>
+
+<span class="hljs-keyword">proc</span> genericSpawner[T](): <span class="hljs-type">auto</span> =
+    <span class="hljs-keyword">return</span> <span class="hljs-keyword">proc</span> (create: <span class="hljs-type">Spawn</span>[(T, )]) =
+        create.<span class="hljs-keyword">with</span>(T())
+
+<span class="hljs-keyword">let</span> spawnSomeComponent = genericSpawner[<span class="hljs-type">SomeComponent</span>]()
+<span class="hljs-keyword">let</span> spawnAnotherComponent = genericSpawner[<span class="hljs-type">AnotherComponent</span>]()
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~spawnSomeComponent, ~spawnAnotherComponent], newNecsusConf()).}</span></code></pre>
+<p>It's worth mentioning that if you start using type aliases, Nim's type system tends to hide those
 from the macro system -- they generally get resolved directly down to the type they are aliasing. To work around that,
 you can add explicit type declarations or use templates to define your systems.</p>
-<h4>Game State Management</h4>
+<h4 id="readme-game-state-management">Game State Management</h4>
 <p>Oftentimes, games will have various states they can be in at a high level.  For example, your game may have states to
-represent &quot;loading&quot;, &quot;playing&quot;, &quot;won&quot; or &quot;lost&quot;. For this, you can annotate a system with the <code>active</code> pragma so it
+represent "loading", "playing", "won" or "lost". For this, you can annotate a system with the <code>active</code> pragma so it
 only executes when the game is in a specific state. <code>Shared</code> directives are then used for changing between states.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span> <span class="ide">GameState</span> <span class="op">=</span> <span class="kwd">enum</span> <span class="ide">Loading</span>, <span class="ide">Playing</span>, <span class="ide">Won</span>, <span class="ide">Lost</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">showWon</span>() {<span class="op">.</span><span class="ide">active</span>(<span class="ide">Won</span>)<span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;Game won!&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">switchGameState</span>(<span class="ide">state</span>: <span class="ide">Shared</span>[<span class="ide">GameState</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="com">## System that changes the game state to &quot;won&quot;</span></div></div><div class="line"><div class="line-content">    <span class="ide">state</span> :<span class="op">=</span> <span class="ide">Won</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">showWon</span>, <span class="op">~</span><span class="ide">switchGameState</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h3>App</h3>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span> <span class="hljs-type">GameState</span> = <span class="hljs-keyword">enum</span> <span class="hljs-type">Loading</span>, <span class="hljs-type">Playing</span>, <span class="hljs-type">Won</span>, <span class="hljs-type">Lost</span>
+
+<span class="hljs-keyword">proc</span> showWon() <span class="hljs-meta">{.active(Won).}</span> =
+    echo <span class="hljs-string">"Game won!"</span>
+
+<span class="hljs-keyword">proc</span> switchGameState(state: <span class="hljs-type">Shared</span>[<span class="hljs-type">GameState</span>]) =
+    <span class="hljs-comment">## System that changes the game state to "won"</span>
+    state := <span class="hljs-type">Won</span>
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~showWon, ~switchGameState], newNecsusConf()).}</span></code></pre>
+<h3 id="readme-app">App</h3>
 <p>At an app level, there are a few more features worth discussing.</p>
-<h4>App Arguments</h4>
+<h4 id="readme-app-arguments">App Arguments</h4>
 <p>Any arguments passed into your app will be available as <code>Shared</code> arguments to your systems:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">exampleSystem</span>(<span class="ide">input</span>: <span class="ide">Shared</span>[<span class="ide">string</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="ide">input</span><span class="op">.</span><span class="ide">get</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>(<span class="ide">input</span>: <span class="ide">string</span>) {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">exampleSystem</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h4>App Return Type</h4>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">proc</span> exampleSystem(input: <span class="hljs-type">Shared</span>[<span class="hljs-type">string</span>]) =
+    echo input.get()
+
+<span class="hljs-keyword">proc</span> myApp(input: <span class="hljs-type">string</span>) <span class="hljs-meta">{.necsus([~exampleSystem], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-app-return-type">App Return Type</h4>
 <p>If an app has a return value, it can be set in a system via a <code>Shared</code> argument:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">setAppReturn</span>(<span class="ide">appReturns</span>: <span class="ide">Shared</span>[<span class="ide">string</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">appReturns</span><span class="op">.</span><span class="ide">set</span>(<span class="str">&quot;Return value from app&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>(): <span class="ide">string</span> {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">setAppReturn</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h4>App Configuration</h4>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">proc</span> setAppReturn(appReturns: <span class="hljs-type">Shared</span>[<span class="hljs-type">string</span>]) =
+    appReturns.<span class="hljs-type">set</span>(<span class="hljs-string">"Return value from app"</span>)
+
+<span class="hljs-keyword">proc</span> myApp(): <span class="hljs-type">string</span> <span class="hljs-meta">{.necsus([~setAppReturn], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-app-configuration">App Configuration</h4>
 <p>Runtime configuration for the execution environment can be controlled through the <code>newNecsusConf()</code> call passed to the
 <code>necsus</code> pragma. For example, the number of entities to reserve at startup can be configured as follows:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([], <span class="ide">newNecsusConf</span>(<span class="ide">entitySize</span> <span class="op">=</span> <span class="num">100_000</span>))<span class="op">.</span>}</div></div>  </code></pre>
-<h4>Exiting</h4>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([], newNecsusConf(entitySize = 100_000)).}</span></code></pre>
+<h4 id="readme-exiting">Exiting</h4>
 <p>With the default tick runner, exiting the app is done through a <code>Shared</code> directive:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">immediateExit</span>(<span class="ide">exit</span>: <span class="ide">Shared</span>[<span class="ide">NecsusRun</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="com">## Immediately exit the first time this system is called</span></div></div><div class="line"><div class="line-content">    <span class="ide">exit</span> :<span class="op">=</span> <span class="ide">ExitLoop</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">immediateExit</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">myApp</span>()</div></div>  </code></pre>
-<h4>Accessory Components</h4>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">proc</span> immediateExit(exit: <span class="hljs-type">Shared</span>[<span class="hljs-type">NecsusRun</span>]) =
+    <span class="hljs-comment">## Immediately exit the first time this system is called</span>
+    exit := <span class="hljs-type">ExitLoop</span>
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~immediateExit], newNecsusConf()).}</span>
+
+myApp()</code></pre>
+<h4 id="readme-accessory-components">Accessory Components</h4>
 <p>As the number of archetypes in your app creeps up, it increases the build time of your app and the size of the
 generated binary. One way to combat this is with accessory components. When a component type is marked with the
 <code>{.accessory.}</code> it will no longer trigger the generation of a new archetype. Instead, it is stored as an optional
@@ -343,60 +1041,226 @@ components looks like any other component in the system.</p>
 <p>The downside of accessory components is that they incur a runtime overhead for queries. Instead of being able to blindly
 iterate of the values in an archetype, Necsus now needs to check whether an accessory exists for every row in
 an archetype.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">ItemName</span> <span class="op">=</span> <span class="ide">string</span></div></div><div class="line"><div class="line-content">    <span class="ide">IsEquiped</span> {<span class="op">.</span><span class="ide">accessory</span><span class="op">.</span>} <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">createInventory</span>(<span class="ide">create</span>: <span class="ide">Spawn</span>[(<span class="ide">ItemName</span>, )]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">create</span><span class="op">.</span><span class="ide">with</span>(<span class="str">&quot;Sword&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">equip</span>(<span class="ide">items</span>: <span class="ide">FullQuery</span>[(<span class="ide">ItemName</span>, <span class="kwd">Not</span>[<span class="ide">IsEquiped</span>])], <span class="ide">equip</span>: <span class="ide">Attach</span>[(<span class="ide">IsEquiped</span>, )]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> <span class="ide">eid</span>, <span class="ide">_</span> <span class="kwd">in</span> <span class="ide">items</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">eid</span><span class="op">.</span><span class="ide">equip</span>((<span class="ide">IsEquiped</span>(), ))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">createInventory</span>, <span class="op">~</span><span class="ide">equip</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h4>Marking component capacity</h4>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span>
+    <span class="hljs-type">ItemName</span> = <span class="hljs-type">string</span>
+    <span class="hljs-type">IsEquiped</span> <span class="hljs-meta">{.accessory.}</span> = <span class="hljs-keyword">object</span>
+
+<span class="hljs-keyword">proc</span> createInventory(create: <span class="hljs-type">Spawn</span>[(<span class="hljs-type">ItemName</span>, )]) =
+    create.<span class="hljs-keyword">with</span>(<span class="hljs-string">"Sword"</span>)
+
+<span class="hljs-keyword">proc</span> equip(items: <span class="hljs-type">FullQuery</span>[(<span class="hljs-type">ItemName</span>, <span class="hljs-type">Not</span>[<span class="hljs-type">IsEquiped</span>])], equip: <span class="hljs-type">Attach</span>[(<span class="hljs-type">IsEquiped</span>, )]) =
+    <span class="hljs-keyword">for</span> eid, _ <span class="hljs-keyword">in</span> items:
+        eid.equip((<span class="hljs-type">IsEquiped</span>(), ))
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~createInventory, ~equip], newNecsusConf()).}</span></code></pre>
+<h4 id="readme-marking-component-capacity">Marking component capacity</h4>
 <p>The <code>maxCapacity</code> pragma can be added to a component to limit how much memory Necsus allocates for any
-archetypes that contain that component. It&apos;s a way of telling Necsus that there will never be more than a given
+archetypes that contain that component. It's a way of telling Necsus that there will never be more than a given
 number of entities that have this component attached.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">Enemy</span> {<span class="op">.</span><span class="ide">maxCapacity</span>(<span class="num">50</span>)<span class="op">.</span>} <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">        <span class="com">## Never more than 50 enemies at a time</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">EnemyKind</span> <span class="op">=</span> <span class="kwd">enum</span> <span class="ide">Knight</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">HitPoints</span> <span class="op">=</span> <span class="ide">int</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">createEnemies</span>(</div></div><div class="line"><div class="line-content">    <span class="ide">enemyCount</span>: <span class="ide">Query</span>[(<span class="ide">Enemy</span>, )],</div></div><div class="line"><div class="line-content">    <span class="ide">spawnEnemy</span>: <span class="ide">Spawn</span>[(<span class="ide">Enemy</span>, <span class="ide">EnemyKind</span>, <span class="ide">HitPoints</span>)]</div></div><div class="line"><div class="line-content">) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> <span class="ide">enemyCount</span><span class="op">.</span><span class="ide">len</span> <span class="op">&lt;</span> <span class="num">50</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">spawnEnemy</span><span class="op">.</span><span class="ide">with</span>(<span class="ide">Enemy</span>(), <span class="ide">Knight</span>, <span class="num">50</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">createEnemies</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span>
+    <span class="hljs-type">Enemy</span> <span class="hljs-meta">{.maxCapacity(50).}</span> = <span class="hljs-keyword">object</span>
+        <span class="hljs-comment">## Never more than 50 enemies at a time</span>
+
+    <span class="hljs-type">EnemyKind</span> = <span class="hljs-keyword">enum</span> <span class="hljs-type">Knight</span>
+
+    <span class="hljs-type">HitPoints</span> = <span class="hljs-type">int</span>
+
+<span class="hljs-keyword">proc</span> createEnemies(
+    enemyCount: <span class="hljs-type">Query</span>[(<span class="hljs-type">Enemy</span>, )],
+    spawnEnemy: <span class="hljs-type">Spawn</span>[(<span class="hljs-type">Enemy</span>, <span class="hljs-type">EnemyKind</span>, <span class="hljs-type">HitPoints</span>)]
+) =
+    <span class="hljs-keyword">if</span> enemyCount.len &lt; <span class="hljs-number">50</span>:
+        spawnEnemy.<span class="hljs-keyword">with</span>(<span class="hljs-type">Enemy</span>(), <span class="hljs-type">Knight</span>, <span class="hljs-number">50</span>)
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~createEnemies], newNecsusConf()).}</span></code></pre>
 <p>Note that if two components are both flagged with the <code>maxCapacity</code> pragma, Necsus will use the higher value.</p>
 <p>If you want to enforce that every archetype has an explicit capacity, you can set the <code>-d:requireMaxCapacity</code>
 build flag.</p>
-<h4>Custom runners</h4>
+<h4 id="readme-custom-runners">Custom runners</h4>
 <p>The <code>runner</code> is the function used to execute the primary system loop. The default runner is fairly simple -- it
 executes the loop systems repeatedly until the Shared <code>NecsusRun</code> variable flips over to <code>ExitLoop</code>. If you need more
 control over your game loop, you can pass in your own.</p>
 <p>The last argument for a custom runner must be the <code>tick</code> callback. Any other arguments will be processed in the same
 manner as a system. This allows your runner to access entities, shared values, or events.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">customRunner</span><span class="op">*</span>(<span class="ide">count</span>: <span class="ide">Shared</span>[<span class="ide">int</span>], <span class="ide">tick</span>: <span class="kwd">proc</span>(): <span class="ide">void</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="com"># Loop until 1000 iterations completed</span></div></div><div class="line"><div class="line-content">    <span class="kwd">while</span> <span class="ide">count</span><span class="op">.</span><span class="ide">get</span>(<span class="num">0</span>) <span class="op">&lt;</span> <span class="num">1_000</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">tick</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">incrementer</span>(<span class="ide">count</span>: <span class="ide">Shared</span>[<span class="ide">int</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">count</span><span class="op">.</span><span class="ide">set</span>(<span class="ide">count</span><span class="op">.</span><span class="ide">get</span>(<span class="num">0</span>) <span class="op">+</span> <span class="num">1</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>(<span class="ide">customRunner</span>, [<span class="op">~</span><span class="ide">incrementer</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">myApp</span>()</div></div>  </code></pre>
-<h4>Don&apos;t call me, I&apos;ll call you</h4>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">proc</span> customRunner*(count: <span class="hljs-type">Shared</span>[<span class="hljs-type">int</span>], tick: <span class="hljs-keyword">proc</span>(): <span class="hljs-type">void</span>) =
+    <span class="hljs-comment"># Loop until 1000 iterations completed</span>
+    <span class="hljs-keyword">while</span> count.get(<span class="hljs-number">0</span>) &lt; <span class="hljs-number">1_000</span>:
+        tick()
+
+<span class="hljs-keyword">proc</span> incrementer(count: <span class="hljs-type">Shared</span>[<span class="hljs-type">int</span>]) =
+    count.<span class="hljs-type">set</span>(count.get(<span class="hljs-number">0</span>) + <span class="hljs-number">1</span>)
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus(customRunner, [~incrementer], newNecsusConf()).}</span>
+
+myApp()</code></pre>
+<h4 id="readme-dont-call-me-ill-call-you">Don't call me, I'll call you</h4>
 <p>There are situations where you may not want Necsus to be in charge of executing the loop. For example, if you are
 integrating with an SDK that uses a callback mechanism for controlling the main game loop. In those situations,
 you can manually initialize your app and invoke the <code>tick</code> function that Necsus generates:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myExampleSystem</span>() <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">discard</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">myExampleSystem</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Initialize the app and execute the main loop 3 times</span></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">app</span>: <span class="ide">myAppState</span></div></div><div class="line"><div class="line-content"><span class="ide">app</span><span class="op">.</span><span class="ide">initMyApp</span>()</div></div><div class="line"><div class="line-content"><span class="ide">app</span><span class="op">.</span><span class="ide">tick</span>()</div></div><div class="line"><div class="line-content"><span class="ide">app</span><span class="op">.</span><span class="ide">tick</span>()</div></div><div class="line"><div class="line-content"><span class="ide">app</span><span class="op">.</span><span class="ide">tick</span>()</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">proc</span> myExampleSystem() =
+    <span class="hljs-keyword">discard</span>
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~myExampleSystem], newNecsusConf()).}</span>
+
+<span class="hljs-comment"># Initialize the app and execute the main loop 3 times</span>
+<span class="hljs-keyword">let</span> app = initMyApp()
+app.tick()
+app.tick()
+app.tick()</code></pre>
 <p>When using Necsus in this setup, you can send data and events in from the outside world either through the
 initialization arguments, or using an inbox:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">MyData</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">        <span class="ide">value</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">MyEvent</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">        <span class="ide">value</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">printData</span>(<span class="ide">data</span>: <span class="ide">Shared</span>[<span class="ide">MyData</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="ide">data</span><span class="op">.</span><span class="ide">get</span><span class="op">.</span><span class="ide">value</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">printEvent</span>(<span class="ide">events</span>: <span class="ide">Inbox</span>[<span class="ide">MyEvent</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> <span class="ide">event</span> <span class="kwd">in</span> <span class="ide">events</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">echo</span> <span class="ide">event</span><span class="op">.</span><span class="ide">value</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>(<span class="ide">data</span>: <span class="ide">MyData</span>) {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">printData</span>, <span class="op">~</span><span class="ide">printEvent</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">app</span>: <span class="ide">myAppState</span></div></div><div class="line"><div class="line-content"><span class="ide">app</span><span class="op">.</span><span class="ide">initMyApp</span>(<span class="ide">MyData</span>(<span class="ide">value</span>: <span class="str">&quot;some data&quot;</span>))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">app</span><span class="op">.</span><span class="ide">sendMyEvent</span>(<span class="ide">MyEvent</span>(<span class="ide">value</span>: <span class="str">&quot;some event&quot;</span>))</div></div><div class="line"><div class="line-content"><span class="ide">app</span><span class="op">.</span><span class="ide">sendMyEvent</span>(<span class="ide">MyEvent</span>(<span class="ide">value</span>: <span class="str">&quot;another event&quot;</span>))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">app</span><span class="op">.</span><span class="ide">tick</span>()</div></div>  </code></pre>
-<h2>Patterns</h2>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span>
+    <span class="hljs-type">MyData</span> = <span class="hljs-keyword">object</span>
+        value: <span class="hljs-type">string</span>
+
+    <span class="hljs-type">MyEvent</span> = <span class="hljs-keyword">object</span>
+        value: <span class="hljs-type">string</span>
+
+<span class="hljs-keyword">proc</span> printData(data: <span class="hljs-type">Shared</span>[<span class="hljs-type">MyData</span>]) =
+    echo data.get.value
+
+<span class="hljs-keyword">proc</span> printEvent(events: <span class="hljs-type">Inbox</span>[<span class="hljs-type">MyEvent</span>]) =
+    <span class="hljs-keyword">for</span> event <span class="hljs-keyword">in</span> events:
+        echo event.value
+
+<span class="hljs-keyword">proc</span> myApp(data: <span class="hljs-type">MyData</span>) <span class="hljs-meta">{.necsus([~printData, ~printEvent], newNecsusConf()).}</span>
+
+<span class="hljs-keyword">let</span> app = initMyApp(<span class="hljs-type">MyData</span>(value: <span class="hljs-string">"some data"</span>))
+
+app.sendMyEvent(<span class="hljs-type">MyEvent</span>(value: <span class="hljs-string">"some event"</span>))
+app.sendMyEvent(<span class="hljs-type">MyEvent</span>(value: <span class="hljs-string">"another event"</span>))
+
+app.tick()</code></pre>
+<h2 id="readme-patterns">Patterns</h2>
 <p>There are a few useful design patterns that are useful when using Necsus</p>
-<h3>Extending Tuples</h3>
+<h3 id="readme-extending-tuples">Extending Tuples</h3>
 <p>There will be times when you want to create similar entities, but with slightly different overall
 sets of components. You could use generics for this purpose, but Necsus has rules around the sort
-order of entities, so this doesn&apos;t always work. Instead, you can use the <code>extend</code> macro to combine
+order of entities, so this doesn't always work. Instead, you can use the <code>extend</code> macro to combine
 two tuples into one. You can also use the <code>join</code> macro to create actual instances of a tuple that
 was defined using <code>extend</code>:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">EnemyState</span> <span class="op">=</span> <span class="kwd">enum</span> <span class="ide">Alive</span>, <span class="ide">Dead</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">Health</span> <span class="op">=</span> <span class="ide">int</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">GroundUnit</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">SkyUnit</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">BaseEnemyComponents</span> <span class="op">=</span> (<span class="ide">EnemyState</span>, <span class="ide">Health</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">base</span>(<span class="ide">health</span>: <span class="ide">int</span>): <span class="ide">BaseEnemyComponents</span> <span class="op">=</span> (<span class="ide">Alive</span>, <span class="ide">health</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">createEnemies</span><span class="op">*</span>(</div></div><div class="line"><div class="line-content">    <span class="ide">createGround</span>: <span class="ide">Spawn</span>[<span class="ide">extend</span>(<span class="ide">BaseEnemyComponents</span>, (<span class="ide">GroundUnit</span>, ))],</div></div><div class="line"><div class="line-content">    <span class="ide">createSky</span>: <span class="ide">Spawn</span>[<span class="ide">extend</span>(<span class="ide">BaseEnemyComponents</span>, (<span class="ide">SkyUnit</span>, ))],</div></div><div class="line"><div class="line-content">) {<span class="op">.</span><span class="ide">startupSys</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">createGround</span><span class="op">.</span><span class="ide">set</span>(<span class="ide">join</span>(<span class="ide">base</span>(<span class="num">200</span>) <span class="kwd">as</span> <span class="ide">BaseEnemyComponents</span>, (<span class="ide">GroundUnit</span>(), ) <span class="kwd">as</span> (<span class="ide">GroundUnit</span>, )))</div></div><div class="line"><div class="line-content">    <span class="ide">createSky</span><span class="op">.</span><span class="ide">set</span>(<span class="ide">join</span>(<span class="ide">base</span>(<span class="num">100</span>) <span class="kwd">as</span> <span class="ide">BaseEnemyComponents</span>, (<span class="ide">SkyUnit</span>(), ) <span class="kwd">as</span> (<span class="ide">SkyUnit</span>, )))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myApp</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">createEnemies</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h3>Encapsulation using Bundles</h3>
+<pre><code><span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span>
+    <span class="hljs-type">EnemyState</span> = <span class="hljs-keyword">enum</span> <span class="hljs-type">Alive</span>, <span class="hljs-type">Dead</span>
+
+    <span class="hljs-type">Health</span> = <span class="hljs-type">int</span>
+
+    <span class="hljs-type">GroundUnit</span> = <span class="hljs-keyword">object</span>
+
+    <span class="hljs-type">SkyUnit</span> = <span class="hljs-keyword">object</span>
+
+    <span class="hljs-type">BaseEnemyComponents</span> = (<span class="hljs-type">EnemyState</span>, <span class="hljs-type">Health</span>)
+
+<span class="hljs-keyword">proc</span> base(health: <span class="hljs-type">int</span>): <span class="hljs-type">BaseEnemyComponents</span> = (<span class="hljs-type">Alive</span>, health)
+
+<span class="hljs-keyword">proc</span> createEnemies*(
+    createGround: <span class="hljs-type">Spawn</span>[extend(<span class="hljs-type">BaseEnemyComponents</span>, (<span class="hljs-type">GroundUnit</span>, ))],
+    createSky: <span class="hljs-type">Spawn</span>[extend(<span class="hljs-type">BaseEnemyComponents</span>, (<span class="hljs-type">SkyUnit</span>, ))],
+) <span class="hljs-meta">{.startupSys.}</span> =
+    createGround.<span class="hljs-type">set</span>(join(base(<span class="hljs-number">200</span>) <span class="hljs-keyword">as</span> <span class="hljs-type">BaseEnemyComponents</span>, (<span class="hljs-type">GroundUnit</span>(), ) <span class="hljs-keyword">as</span> (<span class="hljs-type">GroundUnit</span>, )))
+    createSky.<span class="hljs-type">set</span>(join(base(<span class="hljs-number">100</span>) <span class="hljs-keyword">as</span> <span class="hljs-type">BaseEnemyComponents</span>, (<span class="hljs-type">SkyUnit</span>(), ) <span class="hljs-keyword">as</span> (<span class="hljs-type">SkyUnit</span>, )))
+
+<span class="hljs-keyword">proc</span> myApp() <span class="hljs-meta">{.necsus([~createEnemies], newNecsusConf()).}</span></code></pre>
+<h3 id="readme-encapsulation-using-bundles">Encapsulation using Bundles</h3>
 <p>Bundles provide a way to put all your entity state logic in one place, then call it from other places. For example,
 you might have a state machine for an enemy that can change in various ways. You can put that logic in a single
 file:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span>, <span class="ide">options</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">EnemyState</span> <span class="op">=</span> <span class="kwd">enum</span> <span class="ide">Alive</span>, <span class="ide">Attacking</span>, <span class="ide">KnockedBack</span>, <span class="ide">Dead</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">EnemyData</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">        <span class="ide">state</span>: <span class="ide">EnemyState</span></div></div><div class="line"><div class="line-content">        <span class="ide">hitPoints</span>: <span class="ide">int</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">EnemyControl</span><span class="op">*</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">        <span class="ide">createEnemy</span>: <span class="ide">Spawn</span>[(<span class="ide">EnemyData</span>, )]</div></div><div class="line"><div class="line-content">        <span class="ide">findEnemy</span>: <span class="ide">Lookup</span>[(<span class="kwd">ptr</span> <span class="ide">EnemyData</span>, )]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">createEnemy</span><span class="op">*</span>(<span class="ide">control</span>: <span class="ide">Bundle</span>[<span class="ide">EnemyControl</span>], <span class="ide">hitPoints</span>: <span class="ide">int</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">control</span><span class="op">.</span><span class="ide">createEnemy</span><span class="op">.</span><span class="ide">with</span>(<span class="ide">EnemyData</span>(<span class="ide">state</span>: <span class="ide">Alive</span>, <span class="ide">hitPoints</span>: <span class="ide">hitPoints</span>))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">damage</span><span class="op">*</span>(<span class="ide">control</span>: <span class="ide">Bundle</span>[<span class="ide">EnemyControl</span>], <span class="ide">enemy</span>: <span class="ide">EntityId</span>, <span class="ide">damage</span>: <span class="ide">int</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">control</span><span class="op">.</span><span class="ide">findEnemy</span>(<span class="ide">enemy</span>)<span class="op">.</span><span class="ide">map</span> <span class="kwd">do</span> (<span class="ide">data</span>: <span class="ide">auto</span>) <span class="op">-&gt;</span> <span class="ide">void</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">data</span>[<span class="num">0</span>]<span class="op">.</span><span class="ide">hitPoints</span> <span class="op">-=</span> <span class="ide">damage</span></div></div><div class="line"><div class="line-content">        <span class="kwd">if</span> <span class="ide">data</span>[<span class="num">0</span>]<span class="op">.</span><span class="ide">hitPoints</span> <span class="op">&lt;=</span> <span class="num">0</span>:</div></div><div class="line"><div class="line-content">            <span class="ide">data</span>[<span class="num">0</span>]<span class="op">.</span><span class="ide">state</span> <span class="op">=</span> <span class="ide">Dead</span></div></div><div class="line"><div class="line-content">        <span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">            <span class="ide">data</span>[<span class="num">0</span>]<span class="op">.</span><span class="ide">state</span> <span class="op">=</span> <span class="ide">KnockedBack</span></div></div>  </code></pre>
-<h3>Listening to state changes</h3>
+<pre><code><span class="hljs-keyword">import</span> necsus, options
+
+<span class="hljs-keyword">type</span>
+    <span class="hljs-type">EnemyState</span> = <span class="hljs-keyword">enum</span> <span class="hljs-type">Alive</span>, <span class="hljs-type">Attacking</span>, <span class="hljs-type">KnockedBack</span>, <span class="hljs-type">Dead</span>
+
+    <span class="hljs-type">EnemyData</span> = <span class="hljs-keyword">object</span>
+        state: <span class="hljs-type">EnemyState</span>
+        hitPoints: <span class="hljs-type">int</span>
+
+    <span class="hljs-type">EnemyControl</span>* = <span class="hljs-keyword">object</span>
+        createEnemy: <span class="hljs-type">Spawn</span>[(<span class="hljs-type">EnemyData</span>, )]
+        findEnemy: <span class="hljs-type">Lookup</span>[(<span class="hljs-keyword">ptr</span> <span class="hljs-type">EnemyData</span>, )]
+
+<span class="hljs-keyword">proc</span> createEnemy*(control: <span class="hljs-type">Bundle</span>[<span class="hljs-type">EnemyControl</span>], hitPoints: <span class="hljs-type">int</span>) =
+    control.createEnemy.<span class="hljs-keyword">with</span>(<span class="hljs-type">EnemyData</span>(state: <span class="hljs-type">Alive</span>, hitPoints: hitPoints))
+
+<span class="hljs-keyword">proc</span> damage*(control: <span class="hljs-type">Bundle</span>[<span class="hljs-type">EnemyControl</span>], enemy: <span class="hljs-type">EntityId</span>, damage: <span class="hljs-type">int</span>) =
+    control.findEnemy(enemy).map <span class="hljs-keyword">do</span> (data: <span class="hljs-type">auto</span>) -&gt; <span class="hljs-type">void</span>:
+        data[<span class="hljs-number">0</span>].hitPoints -= damage
+        <span class="hljs-keyword">if</span> data[<span class="hljs-number">0</span>].hitPoints &lt;= <span class="hljs-number">0</span>:
+            data[<span class="hljs-number">0</span>].state = <span class="hljs-type">Dead</span>
+        <span class="hljs-keyword">else</span>:
+            data[<span class="hljs-number">0</span>].state = <span class="hljs-type">KnockedBack</span></code></pre>
+<h3 id="readme-listening-to-state-changes">Listening to state changes</h3>
 <p>When you have an action that needs to be executed once when a state changes, you can encapsulate your state changes
 into a <code>Bundle</code>, then publish an event into an <code>Outbox</code>. For example, imagine a project laid out in a few files
 like this:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com">##</span></div></div><div class="line"><div class="line-content"><span class="com">## gameState.nim</span></div></div><div class="line"><div class="line-content"><span class="com">##</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">    <span class="ide">GameState</span><span class="op">*</span> <span class="op">=</span> <span class="kwd">enum</span> <span class="ide">Loading</span>, <span class="ide">Playing</span>, <span class="ide">Won</span>, <span class="ide">Lost</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">StateManager</span><span class="op">*</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">        <span class="ide">state</span>: <span class="ide">Shared</span>[<span class="ide">GameState</span>]</div></div><div class="line"><div class="line-content">        <span class="ide">stateChange</span>: <span class="ide">Outbox</span>[<span class="ide">GameState</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">change</span><span class="op">*</span>(<span class="ide">manager</span>: <span class="ide">Bundle</span>[<span class="ide">StateManager</span>], <span class="ide">newState</span>: <span class="ide">GameState</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="com">## Central entry point when the game state needs to be changed</span></div></div><div class="line"><div class="line-content">    <span class="ide">manager</span><span class="op">.</span><span class="ide">state</span> :<span class="op">=</span> <span class="ide">newState</span></div></div><div class="line"><div class="line-content">    <span class="ide">manager</span><span class="op">.</span><span class="ide">stateChange</span>(<span class="ide">newState</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com">##</span></div></div><div class="line"><div class="line-content"><span class="com">## customSystem.nim</span></div></div><div class="line"><div class="line-content"><span class="com">##</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">customSystem</span><span class="op">*</span>(<span class="ide">stateChanges</span>: <span class="ide">Inbox</span>[<span class="ide">GameState</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> <span class="ide">newState</span> <span class="kwd">in</span> <span class="ide">stateChanges</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">echo</span> <span class="str">&quot;State changed to &quot;</span>, <span class="ide">newState</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com">##</span></div></div><div class="line"><div class="line-content"><span class="com">## changeStateSystem.nim</span></div></div><div class="line"><div class="line-content"><span class="com">##</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">changeStateSystem</span>(<span class="ide">manager</span>: <span class="ide">Bundle</span>[<span class="ide">StateManager</span>], <span class="ide">winConditionMet</span>: <span class="ide">Shared</span>[<span class="ide">bool</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> <span class="ide">winConditionMet</span><span class="op">.</span><span class="ide">get</span>(<span class="ide">false</span>):</div></div><div class="line"><div class="line-content">        <span class="ide">manager</span><span class="op">.</span><span class="ide">change</span>(<span class="ide">Won</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com">##</span></div></div><div class="line"><div class="line-content"><span class="com">## app.nim</span></div></div><div class="line"><div class="line-content"><span class="com">##</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">app</span>() {<span class="op">.</span><span class="ide">necsus</span>([<span class="op">~</span><span class="ide">customSystem</span>, <span class="op">~</span><span class="ide">changeStateSystem</span>], <span class="ide">newNecsusConf</span>())<span class="op">.</span>}</div></div>  </code></pre>
-<h2>Testing Systems</h2>
+<pre><code><span class="hljs-comment">##</span>
+<span class="hljs-comment">## gameState.nim</span>
+<span class="hljs-comment">##</span>
+
+<span class="hljs-keyword">import</span> necsus
+
+<span class="hljs-keyword">type</span>
+    <span class="hljs-type">GameState</span>* = <span class="hljs-keyword">enum</span> <span class="hljs-type">Loading</span>, <span class="hljs-type">Playing</span>, <span class="hljs-type">Won</span>, <span class="hljs-type">Lost</span>
+
+    <span class="hljs-type">StateManager</span>* = <span class="hljs-keyword">object</span>
+        state: <span class="hljs-type">Shared</span>[<span class="hljs-type">GameState</span>]
+        stateChange: <span class="hljs-type">Outbox</span>[<span class="hljs-type">GameState</span>]
+
+<span class="hljs-keyword">proc</span> change*(manager: <span class="hljs-type">Bundle</span>[<span class="hljs-type">StateManager</span>], newState: <span class="hljs-type">GameState</span>) =
+    <span class="hljs-comment">## Central entry point when the game state needs to be changed</span>
+    manager.state := newState
+    manager.stateChange(newState)
+
+<span class="hljs-comment">##</span>
+<span class="hljs-comment">## customSystem.nim</span>
+<span class="hljs-comment">##</span>
+
+<span class="hljs-keyword">proc</span> customSystem*(stateChanges: <span class="hljs-type">Inbox</span>[<span class="hljs-type">GameState</span>]) =
+    <span class="hljs-keyword">for</span> newState <span class="hljs-keyword">in</span> stateChanges:
+        echo <span class="hljs-string">"State changed to "</span>, newState
+
+<span class="hljs-comment">##</span>
+<span class="hljs-comment">## changeStateSystem.nim</span>
+<span class="hljs-comment">##</span>
+
+<span class="hljs-keyword">proc</span> changeStateSystem(manager: <span class="hljs-type">Bundle</span>[<span class="hljs-type">StateManager</span>], winConditionMet: <span class="hljs-type">Shared</span>[<span class="hljs-type">bool</span>]) =
+    <span class="hljs-keyword">if</span> winConditionMet.get(<span class="hljs-literal">false</span>):
+        manager.change(<span class="hljs-type">Won</span>)
+
+<span class="hljs-comment">##</span>
+<span class="hljs-comment">## app.nim</span>
+<span class="hljs-comment">##</span>
+
+<span class="hljs-keyword">proc</span> app() <span class="hljs-meta">{.necsus([~customSystem, ~changeStateSystem], newNecsusConf()).}</span></code></pre>
+<h2 id="readme-testing-systems">Testing Systems</h2>
 <p>To test a system, you can use the <code>runSystemOnce</code> macro. It accepts a single lambda as an
 argument and will invoke that lambda as if it were a system. You can then pass those
 directives to other systems, or interact with them directly.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">unittest</span>, <span class="ide">necsus</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">myExampleSystem</span>(<span class="ide">str</span>: <span class="ide">Shared</span>[<span class="ide">string</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">str</span> :<span class="op">=</span> <span class="str">&quot;foo&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">runSystemOnce</span> <span class="kwd">do</span> (<span class="ide">str</span>: <span class="ide">Shared</span>[<span class="ide">string</span>]) <span class="op">-&gt;</span> <span class="ide">void</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">test</span> <span class="str">&quot;Execute myExampleSystem&quot;</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">myExampleSystem</span>(<span class="ide">str</span>)</div></div><div class="line"><div class="line-content">        <span class="ide">check</span>(<span class="ide">str</span><span class="op">.</span><span class="ide">get</span> <span class="op">==</span> <span class="str">&quot;foo&quot;</span>)</div></div>  </code></pre>
-<h2>Debugging</h2>
-<h3>Profiling systems</h3>
+<pre><code><span class="hljs-keyword">import</span> unittest, necsus
+
+<span class="hljs-keyword">proc</span> myExampleSystem(str: <span class="hljs-type">Shared</span>[<span class="hljs-type">string</span>]) =
+    str := <span class="hljs-string">"foo"</span>
+
+runSystemOnce <span class="hljs-keyword">do</span> (str: <span class="hljs-type">Shared</span>[<span class="hljs-type">string</span>]) -&gt; <span class="hljs-type">void</span>:
+    test <span class="hljs-string">"Execute myExampleSystem"</span>:
+        myExampleSystem(str)
+        check(str.get == <span class="hljs-string">"foo"</span>)</code></pre>
+<h2 id="readme-debugging">Debugging</h2>
+<h3 id="readme-profiling-systems">Profiling systems</h3>
 <p>To get a quick and dirty idea of how your app is performing, you can compile with the <code>-d:profile</code> flag set. This
 will cause Necsus to add profiling code that will report how long each system is taking. It takes measurements,
 and then outputs the timings to the console.</p>
-<h3>Tracing</h3>
+<h3 id="readme-tracing">Tracing</h3>
 <p>To understand what is happening in various systems over time, various flags can be enabled
 to emit trace-level logs. They are:</p>
 <ul>
@@ -406,92 +1270,31 @@ to emit trace-level logs. They are:</p>
 <li><code>-d:necsusQueryTrace</code>: Logs when a query is executed</li>
 <li><code>-d:necsusSaveTrace</code>: Logs whenever save or restore is triggered</li>
 </ul>
-<h3>Dumping Generated Code</h3>
-<p>If Necsus isn&apos;t behaving as you would expect, the best tool you&apos;ve got in your toolbox is the ability to dump the code
+<h3 id="readme-dumping-generated-code">Dumping Generated Code</h3>
+<p>If Necsus isn't behaving as you would expect, the best tool you've got in your toolbox is the ability to dump the code
 that it generates. This allows you to walk through what is happening, or even substitute the generated code into your
 app and execute it. This can be enabled by compiling with the <code>-d:dump</code> flag set.</p>
-<h3>Dumping Archetypes</h3>
-<p>If you find that builds are slowing down, it&apos;s often caused by archetypes being created that are never used. You can
+<h3 id="readme-dumping-archetypes">Dumping Archetypes</h3>
+<p>If you find that builds are slowing down, it's often caused by archetypes being created that are never used. You can
 set the <code>-d:archetypes</code> flag as part of your build to do a dump of all the archetypes that exist. This gives you
 a jumping-off point to see which archetypes are never actually used, then update your project so they are never
 created in the first place. For example, with targeted usage of <code>Query</code> versus <code>FullQuery</code> or <code>Spawn</code> vs <code>FullSpawn</code>.</p>
-<h1>License</h1>
+<h1 id="readme-license">License</h1>
 <p>Code released under the <a href="https://github.com/NecsusECS/Necsus/blob/main/LICENSE">Apache 2.0 license</a></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/NecsusECS/Necsus">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

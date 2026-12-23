@@ -1,252 +1,784 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>hyperx · Nim Package Directory</title>
+  <meta name="description" content="Pure Nim http2 client and server">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/hyperx.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="hyperx · Nim Package Directory">
+  <meta property="og:description" content="Pure Nim http2 client and server">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/hyperx.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/hyperx.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="hyperx · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="hyperx · Nim Package Directory">
+  <meta name="twitter:description" content="Pure Nim http2 client and server">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/hyperx.jpg">
+  <meta name="twitter:image:alt" content="hyperx · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">hyperx</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">http</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">http2</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">web</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">web-server</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">web-client</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">server</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">client</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">client-server</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Pure Nim http2 client and server</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install hyperx" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:hyperx"
+           data-pagefind-sort="catalog:1009" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">hyperx</h1>
+      <span class="version">0.1.60</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Pure Nim http2 client and server</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=http">http</a>
+      
+        <a class="tag" href="/?tag=http2">http2</a>
+      
+        <a class="tag" href="/?tag=web">web</a>
+      
+        <a class="tag" href="/?tag=web-server">web-server</a>
+      
+        <a class="tag" href="/?tag=web-client">web-client</a>
+      
+        <a class="tag" href="/?tag=server">server</a>
+      
+        <a class="tag" href="/?tag=client">client</a>
+      
+        <a class="tag" href="/?tag=client-server">client-server</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>HyperX</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use hyperx">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install hyperx">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/nitely/nim-hyperx">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Esteban Castro Borsani (@nitely)</dd>
+          <dt>Owner</dt> <dd>nitely</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-10-04</dd>
+          <dt>Stars</dt> <dd>40</dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">710</a></dd>
+          <dt>Forks</dt> <dd>2</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.60">v0.1.60</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/nitely/nim-hyperx/blob/HEAD/hyperx.nimble">hyperx.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.14</a></li>
+            
+              <li><a href="/pkg/hpack.html">hpack &gt;= 0.6.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (2)</summary>
+          <ul><li><a href="/pkg/grpc.html">grpc</a></li><li><a href="/pkg/hyps.html">hyps</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>61</span></a>
+        
+        <a href="https://github.com/nitely/nim-hyperx/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/nitely/nim-hyperx/stargazers">40</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/nitely/nim-hyperx/forks">2</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/nitely/nim-hyperx/issues">4</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/nitely/nim-hyperx/pulls">3</a></dd></div>
+  </dl>
+  <p>Repository created 2023-08-31. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+    <p><a href="#releases">710 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 27</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 30 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 27. Values below.">
+        
+          <rect x="1" y="93" width="8" height="7"><title>2023: 2</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2024: 27</title></rect>
+        
+          <rect x="21" y="78" width="8" height="22"><title>2025: 6</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2023</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2023</dt><dd>2</dd><dt>2024</dt><dd>27</dd><dt>2025</dt><dd>6</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <div class="download-summary">
+        <div>
+          <h2>Release file downloads</h2>
+          <strong>710</strong>
+          <span>All versions · all time</span>
+        </div>
+        
+      </div>
+      <p>GitHub release files only. Excludes automatic source archives and doesn’t measure installs.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th><th>Share</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.60">v0.1.60</a><time datetime="2026-10-04">2026-10-04</time></td>
+          <td>2026-10-04</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.59">v0.1.59</a><time datetime="2026-09-27">2026-09-27</time></td>
+          <td>2026-09-27</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.58">v0.1.58</a><time datetime="2026-07-26">2026-07-26</time></td>
+          <td>2026-07-26</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.57">v0.1.57</a><time datetime="2025-07-01">2025-07-01</time></td>
+          <td>2025-07-01</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.56">v0.1.56</a><time datetime="2025-05-20">2025-05-20</time></td>
+          <td>2025-05-20</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.55">v0.1.55</a><time datetime="2025-05-13">2025-05-13</time></td>
+          <td>2025-05-13</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.54">v0.1.54</a><time datetime="2025-05-10">2025-05-10</time></td>
+          <td>2025-05-10</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.53">v0.1.53</a><time datetime="2025-05-05">2025-05-05</time></td>
+          <td>2025-05-05</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.52">v0.1.52</a><time datetime="2025-04-28">2025-04-28</time></td>
+          <td>2025-04-28</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.51">v0.1.51</a><time datetime="2025-03-23">2025-03-23</time></td>
+          <td>2025-03-23</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.50">v0.1.50</a><time datetime="2025-03-11">2025-03-11</time></td>
+          <td>2025-03-11</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.49">v0.1.49</a><time datetime="2025-03-11">2025-03-11</time></td>
+          <td>2025-03-11</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.48">v0.1.48</a><time datetime="2025-03-08">2025-03-08</time></td>
+          <td>2025-03-08</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.47">v0.1.47</a><time datetime="2025-03-04">2025-03-04</time></td>
+          <td>2025-03-04</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.46">v0.1.46</a><time datetime="2025-02-13">2025-02-13</time></td>
+          <td>2025-02-13</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.45">v0.1.45</a><time datetime="2025-02-03">2025-02-03</time></td>
+          <td>2025-02-03</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.44">v0.1.44</a><time datetime="2025-01-30">2025-01-30</time></td>
+          <td>2025-01-30</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.43">v0.1.43</a><time datetime="2025-01-26">2025-01-26</time></td>
+          <td>2025-01-26</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.42">v0.1.42</a><time datetime="2025-01-11">2025-01-11</time></td>
+          <td>2025-01-11</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.41">v0.1.41</a><time datetime="2024-12-30">2024-12-30</time></td>
+          <td>2024-12-30</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.40">v0.1.40</a><time datetime="2024-12-18">2024-12-18</time></td>
+          <td>2024-12-18</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.39">v0.1.39</a><time datetime="2024-12-15">2024-12-15</time></td>
+          <td>2024-12-15</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.38">v0.1.38</a><time datetime="2024-11-13">2024-11-13</time></td>
+          <td>2024-11-13</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.37">v0.1.37</a><time datetime="2024-11-10">2024-11-10</time></td>
+          <td>2024-11-10</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.36">v0.1.36</a><time datetime="2024-11-05">2024-11-05</time></td>
+          <td>2024-11-05</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.35">v0.1.35</a><time datetime="2024-10-21">2024-10-21</time></td>
+          <td>2024-10-21</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.34">v0.1.34</a><time datetime="2024-10-18">2024-10-18</time></td>
+          <td>2024-10-18</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.33">v0.1.33</a><time datetime="2024-09-17">2024-09-17</time></td>
+          <td>2024-09-17</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.32">v0.1.32</a><time datetime="2024-09-08">2024-09-08</time></td>
+          <td>2024-09-08</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.31">v0.1.31</a><time datetime="2024-09-02">2024-09-02</time></td>
+          <td>2024-09-02</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.30">v0.1.30</a><time datetime="2024-08-26">2024-08-26</time></td>
+          <td>2024-08-26</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.29">v0.1.29</a><time datetime="2024-08-20">2024-08-20</time></td>
+          <td>2024-08-20</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.28">v0.1.28</a><time datetime="2024-08-08">2024-08-08</time></td>
+          <td>2024-08-08</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.27">v0.1.27</a><time datetime="2024-08-02">2024-08-02</time></td>
+          <td>2024-08-02</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.26">v0.1.26</a><time datetime="2024-07-31">2024-07-31</time></td>
+          <td>2024-07-31</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.25">v0.1.25</a><time datetime="2024-07-31">2024-07-31</time></td>
+          <td>2024-07-31</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.24">v0.1.24</a><time datetime="2024-07-23">2024-07-23</time></td>
+          <td>2024-07-23</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.23">v0.1.23</a><time datetime="2024-07-19">2024-07-19</time></td>
+          <td>2024-07-19</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.22">v0.1.22</a><time datetime="2024-07-17">2024-07-17</time></td>
+          <td>2024-07-17</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.21">v0.1.21</a><time datetime="2024-07-16">2024-07-16</time></td>
+          <td>2024-07-16</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.20">v0.1.20</a><time datetime="2024-07-14">2024-07-14</time></td>
+          <td>2024-07-14</td>
+          <td>710</td>
+          <td>100%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.19">v0.1.19</a><time datetime="2024-07-10">2024-07-10</time></td>
+          <td>2024-07-10</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.18">v0.1.18</a><time datetime="2024-06-27">2024-06-27</time></td>
+          <td>2024-06-27</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.17">v0.1.17</a><time datetime="2024-06-14">2024-06-14</time></td>
+          <td>2024-06-14</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.16">v0.1.16</a><time datetime="2024-06-11">2024-06-11</time></td>
+          <td>2024-06-11</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.15">v0.1.15</a><time datetime="2024-05-25">2024-05-25</time></td>
+          <td>2024-05-25</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.14">v0.1.14</a><time datetime="2024-05-22">2024-05-22</time></td>
+          <td>2024-05-22</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.13">v0.1.13</a><time datetime="2024-05-13">2024-05-13</time></td>
+          <td>2024-05-13</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.12">v0.1.12</a><time datetime="2024-05-12">2024-05-12</time></td>
+          <td>2024-05-12</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.11">v0.1.11</a><time datetime="2024-05-08">2024-05-08</time></td>
+          <td>2024-05-08</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.10">v0.1.10</a><time datetime="2024-05-07">2024-05-07</time></td>
+          <td>2024-05-07</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.9">v0.1.9</a><time datetime="2024-05-04">2024-05-04</time></td>
+          <td>2024-05-04</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.8">v0.1.8</a><time datetime="2024-05-03">2024-05-03</time></td>
+          <td>2024-05-03</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.7">v0.1.7</a><time datetime="2024-05-01">2024-05-01</time></td>
+          <td>2024-05-01</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.6">v0.1.6</a><time datetime="2024-05-01">2024-05-01</time></td>
+          <td>2024-05-01</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.5">v0.1.5</a><time datetime="2024-04-29">2024-04-29</time></td>
+          <td>2024-04-29</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.4">v0.1.4</a><time datetime="2024-04-27">2024-04-27</time></td>
+          <td>2024-04-27</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.3">v0.1.3</a><time datetime="2024-04-26">2024-04-26</time></td>
+          <td>2024-04-26</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.2">v0.1.2</a><time datetime="2024-04-21">2024-04-21</time></td>
+          <td>2024-04-21</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.1">v0.1.1</a><time datetime="2024-04-12">2024-04-12</time></td>
+          <td>2024-04-12</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-hyperx/releases/tag/v0.1.0">v0.1.0</a><time datetime="2024-03-29">2024-03-29</time></td>
+          <td>2024-03-29</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/nitely/nim-hyperx/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-hyperx">HyperX</h1>
 <p>Pure Nim Http2 client/server implementation. Tested with <a href="https://github.com/summerwind/h2spec">h2spec</a>, and <a href="https://nghttp2.org/documentation/h2load-howto.html">h2load</a>.</p>
 <blockquote>
 <p>[!NOTE]
 This library supports HTTP/2 only. Not HTTP/1, nor HTTP/3.</p>
 </blockquote>
-<h2>Install</h2>
-<pre>  <code>nimble install hyperx
+<h2 id="readme-install">Install</h2>
+<pre><code>nimble install hyperx
 </code></pre>
-<h2>Compatibility</h2>
+<h2 id="readme-compatibility">Compatibility</h2>
 <blockquote>
 <p>Nim +2.0</p>
 </blockquote>
-<h2>Requirements</h2>
+<h2 id="readme-requirements">Requirements</h2>
 <ul>
 <li>OpenSSL</li>
 </ul>
-<h2>Client</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com"># this define needs to be in the main nim file</span></div></div><div class="line"><div class="line-content"><span class="com"># or pass it as a compiler parameter `-d:ssl`</span></div></div><div class="line"><div class="line-content"><span class="com"># or define it in the nim.cfg file</span></div></div><div class="line"><div class="line-content">{<span class="op">.</span><span class="ide">define</span>: <span class="ide">ssl</span><span class="op">.</span>}</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">std</span><span class="op">/</span><span class="ide">asyncdispatch</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">pkg</span><span class="op">/</span><span class="ide">hyperx</span><span class="op">/</span><span class="ide">client</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">main</span> {<span class="op">.</span><span class="ide">async</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">client</span> <span class="op">=</span> <span class="ide">newClient</span>(<span class="str">&quot;www.google.com&quot;</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">with</span> <span class="ide">client</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> <span class="ide">queries</span> <span class="op">=</span> [<span class="str">&quot;john+wick&quot;</span>, <span class="str">&quot;winston&quot;</span>, <span class="str">&quot;ms+perkins&quot;</span>]</div></div><div class="line"><div class="line-content">    <span class="kwd">var</span> <span class="ide">tasks</span> <span class="op">=</span> <span class="ide">newSeq</span>[<span class="ide">Future</span>[<span class="ide">Response</span>]]()</div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> <span class="ide">q</span> <span class="kwd">in</span> <span class="ide">queries</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">tasks</span><span class="op">.</span><span class="ide">add</span> <span class="ide">client</span><span class="op">.</span><span class="ide">get</span>(<span class="str">&quot;/search?q=&quot;</span> <span class="op">&amp;</span> <span class="ide">q</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> <span class="ide">responses</span> <span class="op">=</span> <span class="ide">await</span> <span class="ide">all</span>(<span class="ide">tasks</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> <span class="ide">r</span> <span class="kwd">in</span> <span class="ide">responses</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">doAssert</span> <span class="str">&quot;:status: 200&quot;</span> <span class="kwd">in</span> <span class="ide">r</span><span class="op">.</span><span class="ide">headers</span></div></div><div class="line"><div class="line-content">      <span class="ide">doAssert</span> <span class="str">&quot;doctype&quot;</span> <span class="kwd">in</span> <span class="ide">r</span><span class="op">.</span><span class="ide">text</span></div></div><div class="line"><div class="line-content"><span class="ide">waitFor</span> <span class="ide">main</span>()</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;ok&quot;</span></div></div>  </code></pre>
-<h2>Server</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content">{<span class="op">.</span><span class="ide">define</span>: <span class="ide">ssl</span><span class="op">.</span>}</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">std</span><span class="op">/</span><span class="ide">asyncdispatch</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">pkg</span><span class="op">/</span><span class="ide">hyperx</span><span class="op">/</span><span class="ide">server</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">const</span></div></div><div class="line"><div class="line-content">  <span class="ide">localHost</span> <span class="op">=</span> <span class="str">&quot;127.0.0.1&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">localPort</span> <span class="op">=</span> <span class="ide">Port</span> <span class="num">8888</span></div></div><div class="line"><div class="line-content">  <span class="ide">certFile</span> <span class="op">=</span> <span class="str">&quot;/usr/src/app/example.com+5.pem&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">keyFile</span> <span class="op">=</span> <span class="str">&quot;/usr/src/app/example.com+5-key.pem&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">processStream</span>(<span class="ide">strm</span>: <span class="ide">ClientStream</span>) {<span class="op">.</span><span class="ide">async</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="com">## Consume the stream and send hello world!.</span></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">data</span> <span class="op">=</span> <span class="ide">new</span> <span class="ide">string</span></div></div><div class="line"><div class="line-content">  <span class="ide">await</span> <span class="ide">strm</span><span class="op">.</span><span class="ide">recvHeaders</span>(<span class="ide">data</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">while</span> <span class="kwd">not</span> <span class="ide">strm</span><span class="op">.</span><span class="ide">recvEnded</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">data</span>[]<span class="op">.</span><span class="ide">setLen</span> <span class="num">0</span></div></div><div class="line"><div class="line-content">    <span class="ide">await</span> <span class="ide">strm</span><span class="op">.</span><span class="ide">recvBody</span>(<span class="ide">data</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">await</span> <span class="ide">strm</span><span class="op">.</span><span class="ide">sendHeaders</span>(</div></div><div class="line"><div class="line-content">    <span class="op">@</span>[(<span class="str">&quot;:status&quot;</span>, <span class="str">&quot;200&quot;</span>)], <span class="ide">finish</span> <span class="op">=</span> <span class="ide">false</span></div></div><div class="line"><div class="line-content">  )</div></div><div class="line"><div class="line-content">  <span class="ide">data</span>[] <span class="op">=</span> <span class="str">&quot;Hello world!&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">await</span> <span class="ide">strm</span><span class="op">.</span><span class="ide">sendBody</span>(<span class="ide">data</span>, <span class="ide">finish</span> <span class="op">=</span> <span class="ide">true</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">main</span> {<span class="op">.</span><span class="ide">async</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;Serving forever&quot;</span></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">server</span> <span class="op">=</span> <span class="ide">newServer</span>(</div></div><div class="line"><div class="line-content">    <span class="ide">localHost</span>, <span class="ide">localPort</span>, <span class="ide">certFile</span>, <span class="ide">keyFile</span></div></div><div class="line"><div class="line-content">  )</div></div><div class="line"><div class="line-content">  <span class="ide">await</span> <span class="ide">server</span><span class="op">.</span><span class="ide">serve</span>(<span class="ide">processStream</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">waitFor</span> <span class="ide">main</span>()</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;ok&quot;</span></div></div>  </code></pre>
-<p>Beware HTTP/2 requires TLS, so if you want to test the server locally you&apos;ll need a local cert. I used <a href="https://github.com/FiloSottile/mkcert">mkcert</a> to generate mine.</p>
+<h2 id="readme-client">Client</h2>
+<pre><code>
+<span class="hljs-comment"># this define needs to be in the main nim file</span>
+<span class="hljs-comment"># or pass it as a compiler parameter `-d:ssl`</span>
+<span class="hljs-comment"># or define it in the nim.cfg file</span>
+<span class="hljs-meta">{.define: ssl.}</span>
+
+<span class="hljs-keyword">import</span> std/asyncdispatch
+<span class="hljs-keyword">import</span> pkg/hyperx/client
+
+<span class="hljs-keyword">proc</span> main <span class="hljs-meta">{.async.}</span> =
+  <span class="hljs-keyword">let</span> client = newClient(<span class="hljs-string">"www.google.com"</span>)
+  <span class="hljs-keyword">with</span> client:
+    <span class="hljs-keyword">let</span> queries = [<span class="hljs-string">"john+wick"</span>, <span class="hljs-string">"winston"</span>, <span class="hljs-string">"ms+perkins"</span>]
+    <span class="hljs-keyword">var</span> tasks = newSeq[<span class="hljs-type">Future</span>[<span class="hljs-type">Response</span>]]()
+    <span class="hljs-keyword">for</span> q <span class="hljs-keyword">in</span> queries:
+      tasks.add client.get(<span class="hljs-string">"/search?q="</span> &amp; q)
+    <span class="hljs-keyword">let</span> responses = await all(tasks)
+    <span class="hljs-keyword">for</span> r <span class="hljs-keyword">in</span> responses:
+      doAssert <span class="hljs-string">":status: 200"</span> <span class="hljs-keyword">in</span> r.headers
+      doAssert <span class="hljs-string">"doctype"</span> <span class="hljs-keyword">in</span> r.text
+waitFor main()
+echo <span class="hljs-string">"ok"</span></code></pre>
+<h2 id="readme-server">Server</h2>
+<pre><code><span class="hljs-meta">{.define: ssl.}</span>
+
+<span class="hljs-keyword">import</span> std/asyncdispatch
+<span class="hljs-keyword">import</span> pkg/hyperx/server
+
+<span class="hljs-keyword">const</span>
+  localHost = <span class="hljs-string">"127.0.0.1"</span>
+  localPort = <span class="hljs-type">Port</span> <span class="hljs-number">8888</span>
+  certFile = <span class="hljs-string">"/usr/src/app/example.com+5.pem"</span>
+  keyFile = <span class="hljs-string">"/usr/src/app/example.com+5-key.pem"</span>
+
+<span class="hljs-keyword">proc</span> processStream(strm: <span class="hljs-type">ClientStream</span>) <span class="hljs-meta">{.async.}</span> =
+  <span class="hljs-comment">## Consume the stream and send hello world!.</span>
+  <span class="hljs-keyword">let</span> data = new <span class="hljs-type">string</span>
+  await strm.recvHeaders(data)
+  <span class="hljs-keyword">while</span> <span class="hljs-keyword">not</span> strm.recvEnded:
+    data[].setLen <span class="hljs-number">0</span>
+    await strm.recvBody(data)
+  await strm.sendHeaders(
+    @[(<span class="hljs-string">":status"</span>, <span class="hljs-string">"200"</span>)], finish = <span class="hljs-literal">false</span>
+  )
+  data[] = <span class="hljs-string">"Hello world!"</span>
+  await strm.sendBody(data, finish = <span class="hljs-literal">true</span>)
+
+<span class="hljs-keyword">proc</span> main <span class="hljs-meta">{.async.}</span> =
+  echo <span class="hljs-string">"Serving forever"</span>
+  <span class="hljs-keyword">let</span> server = newServer(
+    localHost, localPort, certFile, keyFile
+  )
+  await server.serve(processStream)
+
+waitFor main()
+echo <span class="hljs-string">"ok"</span></code></pre>
+<p>Beware HTTP/2 requires TLS, so if you want to test the server locally you'll need a local cert. I used <a href="https://github.com/FiloSottile/mkcert">mkcert</a> to generate mine.</p>
 <p>You may disable SSL by passing <code>ssl = false</code> to <code>newServer/newClient</code> for local testing.</p>
-<h2>Usage</h2>
+<p>On POSIX systems, cleartext HTTP/2 may use a Unix domain socket:</p>
+<pre><code><span class="hljs-keyword">import</span> std/net
+<span class="hljs-keyword">import</span> pkg/hyperx/client
+<span class="hljs-keyword">import</span> pkg/hyperx/server
+
+<span class="hljs-keyword">let</span> server = newServerUnix(<span class="hljs-string">"/var/run/hyperx.sock"</span>)
+<span class="hljs-keyword">let</span> client = newClientUnix(<span class="hljs-string">"/var/run/hyperx.sock"</span>)</code></pre>
+<p>The server unlinks any existing path immediately before binding. IPv6 clients
+and servers may pass <code>domain = Domain.AF_INET6</code> to <code>newClient</code> and <code>newServer</code>.</p>
+<h2 id="readme-usage">Usage</h2>
 <p>Read the <a href="https://github.com/nitely/nim-hyperx/blob/master/examples/">examples</a>.</p>
-<h2>Debugging</h2>
+<h2 id="readme-debugging">Debugging</h2>
 <p>This will print received frames, and some other debugging messages</p>
-<pre>  <code>nim c -r -d:hyperxDebug client.nim
+<pre><code>nim c -r -d:hyperxDebug client.nim
 </code></pre>
-<h2>Notes</h2>
-<h3>Why?</h3>
+<h2 id="readme-notes">Notes</h2>
+<h3 id="readme-why">Why?</h3>
 <p>Http/2 supports high concurrency over a single connection through stream multiplexing.</p>
 <p>Http/1 can only compete by enabling <a href="https://en.wikipedia.org/wiki/HTTP_pipelining">pipelining</a>, which is what most http/1 benchmarks do. But web-browsers do not enable it, and you may not want to enable it for good reasons. It produces <a href="https://en.wikipedia.org/wiki/Head-of-line_blocking">head of line blocking</a> at the application level.</p>
-<h3>Serving http/1 and http/3 traffic</h3>
+<h3 id="readme-serving-http1-and-http3-traffic">Serving http/1 and http/3 traffic</h3>
 <p>You may use a reverse proxy such as <a href="https://github.com/caddyserver/caddy">Caddy</a> or a cloud offering such as AWS ALB for this. Look for a service that can receive http/1, 2, 3 traffic and forward it as http/2 to hyperx.</p>
-<h3>Data streaming</h3>
-<p>Both server and client support data streaming. The <a href="https://github.com/nitely/nim-hyperx/blob/master/examples/dataStream.nim">data stream example</a> shows how to transfer 1GB of total data with minimal memory usage. Increasing the data size won&apos;t increase the memory usage.</p>
-<h3>Backpressure</h3>
-<p>Backpressure is based on the http2 spec flow-control. The amount of data a connection can process at a time is bounded by the flow-control window size. The initial window size is set to 256KB. Not calling recv in time will buffer up to window size of data.</p>
-<p>The window size can be set using the <code>hyperxWindowSize</code> define. For example <code>-d:hyperxWindowSize:65536</code> will set the size to the http/2 spec default of 64KB. Setting a window smaller than 64KB is not well supported.</p>
-<p>There is built-in backpressure based on bounded queues for the rest of non-data frames.</p>
-<h3>Using http/2 in place of WebSockets</h3>
-<p>Http/2 allows full-duplex data communication over a single stream. If you plan to only ever use this client and server, you won&apos;t need websockets.</p>
-<p>However, web-browsers do not support full-duplex streaming. So http/2 cannot be used in place of websockets there.</p>
-<h3>Benchmarks</h3>
-<p>The CI runs h2load on it, but it only starts a single server instance. Proper benchmarking would start a server per CPU, and run a few combinations of load. See <a href="https://github.com/nitely/nim-hyperx/issues/5#issuecomment-2480527542">issue #5</a>.</p>
-<p>Also try:</p>
+<h3 id="readme-data-streaming">Data streaming</h3>
+<p>Both server and client support data streaming. The <a href="https://github.com/nitely/nim-hyperx/blob/master/examples/dataStream.nim">data stream example</a> shows how to transfer 1GB of total data with minimal memory usage. Increasing the data size won't increase the memory usage.</p>
+<h3 id="readme-backpressure">Backpressure</h3>
+<p>Backpressure is based on the http2 spec flow-control. The amount of data a connection can process at a time is bounded by the flow-control window size. Not calling recv in time will buffer up to window size of data. Setting a window smaller than 64KB is not well supported.</p>
+<h3 id="readme-using-http2-in-place-of-websockets">Using http/2 in place of WebSockets</h3>
+<p>Http/2 allows full-duplex data communication over a single stream. If you plan to only ever use this client and server, you won't need websockets.</p>
+<p>However, web-browsers do not support full-duplex streaming. So http/2 cannot be used in place of websockets there. If you only need unidirectional communication from server to client, consider using SSE (server-sent events) instead.</p>
+<h3 id="readme-benchmarks">Benchmarks</h3>
+<p>A multi-thread server (same as localHost but using the <code>run</code> proc), compiled with orc, 16 threads, ssl disabled is able to process +2M requests/s on a Ryzen 9.</p>
+<pre><code>$ h2load -n3000000 -c32 -m100 -ph2c -t4 http://127.0.0.1:8783
+finished in 1.43s, 2103304.50 req/s, 62.18MB/s</code></pre>
+<h3 id="readme-orc">ORC</h3>
+<p>Hyperx works better in Nim +2.2.12 (or devel) under ORC. Older Nim versions leak memory.</p>
+<h3 id="readme-ssl">SSL</h3>
+<p>Do not use SSL until <a href="https://github.com/nim-lang/Nim/pull/24896">this</a> gets merged and released. Also, Nim 2.2.2 and older may raise a SIGSEGV because of <a href="https://github.com/nim-lang/Nim/pull/24795">this</a> (ex: if there is a protocol error, or under some other condition hyperx may close the connection while in use), this one has been fixed in Nim +2.2.4.</p>
+<h3 id="readme-related-libs">Related libs</h3>
 <ul>
-<li>release: <code>-d:release</code> always compile in release mode.</li>
-<li>refc: <code>--mm:refc</code> use refc GC instead of ORC.</li>
-<li>h2c: disable TLS <code>newServer(..., ssl = false)</code> and use h2load <code>-ph2c</code> parameter</li>
-<li>localServer.nim: it will respond &quot;hello world&quot; or any data it receives. You may want to tweak it to not send any data.</li>
-<li>start a server instance per CPU and use <code>taskset</code> to set the process CPU affinity.</li>
-<li>make sure the bench tool is hitting all server instances, not just one.</li>
-<li>using <a href="https://github.com/yglukhov/yasync">yasync</a> shows higher throughput and lower latency.</li>
+<li><a href="https://github.com/nitely/nim-grpc">nim-grpc</a></li>
 </ul>
-<h3>ORC</h3>
-<p>Nim&apos;s stdlib async creates cycles, and the ORC cycle collector does not run often enough. If you want to use orc, you&apos;ll need to call <code>GC_runOrc()</code> at some point, for example on client close or stream close. Related <a href="https://github.com/nim-lang/Nim/issues/21631">nim issue</a>. <code>--mm:refc</code> does not have this issue.</p>
-<p>This has been fixed in devel, and next Nim 2.2.1 release.</p>
-<h3>Related libs</h3>
-<ul>
-<li>  <a href="https://github.com/nitely/nim-grpc">nim-grpc</a></li>
-</ul>
-<h2>LICENSE</h2>
+<h2 id="readme-license">LICENSE</h2>
 <p>MIT</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/nitely/nim-hyperx">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

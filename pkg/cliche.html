@@ -1,116 +1,535 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>cliche · Nim Package Directory</title>
+  <meta name="description" content="AutoMagic CLI argument parsing is Cliche">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/cliche.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="cliche · Nim Package Directory">
+  <meta property="og:description" content="AutoMagic CLI argument parsing is Cliche">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/cliche.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/cliche.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="cliche · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="cliche · Nim Package Directory">
+  <meta name="twitter:description" content="AutoMagic CLI argument parsing is Cliche">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/cliche.jpg">
+  <meta name="twitter:image:alt" content="cliche · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">cliche</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">cli</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">AutoMagic CLI argument parsing is Cliche</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install cliche" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:cliche"
+           data-pagefind-sort="catalog:401" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">cliche</h1>
+      <span class="version">1.0.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>AutoMagic CLI argument parsing is Cliche</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=cli">cli</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>CLIche</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use cliche">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install cliche">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/juancarlospaco/cliche">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Juan_Carlos.nim</dd>
+          <dt>Owner</dt> <dd>juancarlospaco</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-09-18</dd>
+          <dt>Stars</dt> <dd>86</dd>
+          
+          <dt>Forks</dt> <dd>1</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/juancarlospaco/cliche/blob/HEAD/cliche.nimble">cliche.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.6.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/juancarlospaco/cliche/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/juancarlospaco/cliche/stargazers">86</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/juancarlospaco/cliche/forks">1</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/juancarlospaco/cliche/issues">2</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/juancarlospaco/cliche/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2021-08-02. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 56</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 50 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 56. Values below.">
+        
+          <rect x="1" y="52" width="8" height="48"><title>2021: 27</title></rect>
+        
+          <rect x="11" y="66" width="8" height="34"><title>2022: 19</title></rect>
+        
+          <rect x="21" y="0" width="8" height="100"><title>2023: 56</title></rect>
+        
+          <rect x="31" y="80" width="8" height="20"><title>2024: 11</title></rect>
+        
+          <rect x="41" y="95" width="8" height="5"><title>2025: 3</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2021</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2021</dt><dd>27</dd><dt>2022</dt><dd>19</dd><dt>2023</dt><dd>56</dd><dt>2024</dt><dd>11</dd><dt>2025</dt><dd>3</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-cliche">CLIche</h1>
 <ul>
 <li>AutoMagic CLI argument parsing is so Cliché.</li>
 </ul>
-<p>  <img src="https://raw.githubusercontent.com/juancarlospaco/cliche/nim/cliche.jpg" style="max-width: 100%;" alt="" title="Image is so Cliché" /></p>
-<h1>Examples</h1>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">cliche</span></div></div><div class="line"><div class="line-content"><span class="com"># Use https://nim-lang.github.io/Nim/os.html#commandLineParams</span></div></div><div class="line"><div class="line-content"><span class="com"># let real = commandLineParams()</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">fake</span> <span class="op">=</span> <span class="op">@</span>[<span class="str">&quot;--a=1&quot;</span>, <span class="str">&quot;--v_1=9.9&quot;</span>, <span class="str">&quot;--v2=1&quot;</span>, <span class="str">&quot;--v3=2&quot;</span>, <span class="str">&quot;--v4=X&quot;</span>, <span class="str">&quot;--v5=t&quot;</span>, <span class="str">&quot;--v6=z&quot;</span>, <span class="str">&quot;--help&quot;</span>]</div></div><div class="line"><div class="line-content"><span class="ide">fake</span><span class="op">.</span><span class="ide">getOpt</span> (<span class="ide">a</span>: <span class="ide">int</span><span class="op">.</span><span class="ide">high</span>, <span class="ide">v_1</span>: <span class="num">3.14</span>, <span class="ide">v2</span>: <span class="num">9&apos;</span><span class="ide">u64</span>, <span class="ide">v3</span>: <span class="op">-</span><span class="num">9&apos;i64</span>, <span class="ide">v4</span>: <span class="str">&quot;a&quot;</span>, <span class="ide">v5</span>: '4', <span class="ide">v6</span>: cstring"b", <span class="ide">missing</span>: <span class="num">42</span>)</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">a</span> <span class="op">==</span> <span class="num">1</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">v_1</span> <span class="op">==</span> <span class="num">9.9</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">v2</span> <span class="op">==</span> <span class="num">1&apos;</span><span class="ide">u64</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">v3</span> <span class="op">==</span> <span class="num">2&apos;i64</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">v4</span> <span class="op">==</span> <span class="str">&quot;X&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">v5</span> <span class="op">==</span> 't'</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">v6</span> <span class="op">==</span> cstring"z"</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">missing</span> <span class="op">==</span> <span class="num">42</span>  <span class="com">## missing is not in fake, fallback to default value 42.</span></div></div>  </code></pre>
+<p><img src="https://raw.githubusercontent.com/juancarlospaco/cliche/nim/cliche.jpg" alt="" title="Image is so Cliché" loading="lazy" /></p>
+<h1 id="readme-examples">Examples</h1>
+<pre><code><span class="hljs-keyword">import</span> cliche
+<span class="hljs-comment"># Use https://nim-lang.github.io/Nim/os.html#commandLineParams</span>
+<span class="hljs-comment"># let real = commandLineParams()</span>
+<span class="hljs-keyword">let</span> fake = @[<span class="hljs-string">"--a=1"</span>, <span class="hljs-string">"--v_1=9.9"</span>, <span class="hljs-string">"--v2=1"</span>, <span class="hljs-string">"--v3=2"</span>, <span class="hljs-string">"--v4=X"</span>, <span class="hljs-string">"--v5=t"</span>, <span class="hljs-string">"--v6=z"</span>, <span class="hljs-string">"--help"</span>]
+fake.getOpt (a: <span class="hljs-type">int</span>.high, v_1: <span class="hljs-number">3</span>.<span class="hljs-number">14</span>, v2: <span class="hljs-number">9'u64</span>, v3: -<span class="hljs-number">9'i64</span>, v4: <span class="hljs-string">"a"</span>, v5: '<span class="hljs-number">4</span>', v6: <span class="hljs-string">cstring"b"</span>, missing: <span class="hljs-number">42</span>)
+doAssert a == <span class="hljs-number">1</span>
+doAssert v_1 == <span class="hljs-number">9</span>.<span class="hljs-number">9</span>
+doAssert v2 == <span class="hljs-number">1'u64</span>
+doAssert v3 == <span class="hljs-number">2'i64</span>
+doAssert v4 == <span class="hljs-string">"X"</span>
+doAssert v5 == 't'
+doAssert v6 == <span class="hljs-string">cstring"z"</span>
+doAssert missing == <span class="hljs-number">42</span>  <span class="hljs-comment">## missing is not in fake, fallback to default value 42.</span></code></pre>
 <ul>
 <li>Auto-Generated <code>--help</code> (Can be parsed as TSV)</li>
 </ul>
-<pre>  <code class="language-console"><div class="line"><div class="line-content">$ <span class="kwd">example</span> --help</div></div><div class="line"><div class="line-content"> <span class="out">key     type    default</span></div></div><div class="line"><div class="line-content"> <span class="out">--a=    int     int.high</span></div></div><div class="line"><div class="line-content"> <span class="out">--v_1=  float   3.14</span></div></div><div class="line"><div class="line-content"> <span class="out">--v2=   uint    9&apos;u64</span></div></div><div class="line"><div class="line-content"> <span class="out">--v3=   int     -9&apos;i64</span></div></div><div class="line"><div class="line-content"> <span class="out">--v4=   string  &quot;a&quot;</span></div></div><div class="line"><div class="line-content"> <span class="out">--v5=   char    &apos;4&apos;</span></div></div><div class="line"><div class="line-content"> <span class="out">--v6=   string  cstring&quot;b&quot;</span></div></div><div class="line"><div class="line-content"> <span class="out">--missing=      int     42</span></div></div><div class="line"><div class="line-content"> <span class="out">--help  ?       Some Help Message Here!</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="out">$</span></div></div>  </code></pre>
-<h1>Cligen Vs Cliche</h1>
-<p>Imagine you just need <code>foo</code> to be <code>&apos;z&apos;</code>, with default to <code>&apos;x&apos;</code>.</p>
+<pre><code><span class="hljs-meta">$ </span><span>example <span class="hljs-attr">--help</span></span>
+ key     type    default
+ --a=    int     int.high
+ --v_1=  float   3.14
+ --v2=   uint    9'u64
+ --v3=   int     -9'i64
+ --v4=   string  "a"
+ --v5=   char    '4'
+ --v6=   string  cstring"b"
+ --missing=      int     42
+ --help  ?       Some Help Message Here!
+<span class="hljs-meta">
+$</span></code></pre>
+<h1 id="readme-cligen-vs-cliche">Cligen Vs Cliche</h1>
+<p>Imagine you just need <code>foo</code> to be <code>'z'</code>, with default to <code>'x'</code>.</p>
 <p>Lets use Cligen (I dont really need a <code>func</code> but Cligen API needs it):</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">std</span><span class="op">/</span><span class="ide">macros</span>, <span class="ide">cligen</span></div></div><div class="line"><div class="line-content"><span class="kwd">func</span> <span class="ide">x</span>(<span class="ide">foo</span> <span class="op">=</span> 'x') <span class="op">=</span> <span class="ide">doAssert</span> <span class="ide">foo</span> <span class="op">==</span> 'z'</div></div><div class="line"><div class="line-content"><span class="ide">expandMacros</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">dispatch</span> <span class="ide">x</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> std/macros, cligen
+<span class="hljs-keyword">func</span> x(foo = 'x') = doAssert foo == 'z'
+expandMacros:
+  dispatch x</code></pre>
 <p>Expands to:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">cligenScope</span>(<span class="ide">cf</span>`<span class="ide">gensym2</span>: <span class="ide">ClCfg</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">case</span> <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">sigPIPE</span></div></div><div class="line"><div class="line-content">  <span class="kwd">of</span> <span class="ide">spRaise</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">discard</span></div></div><div class="line"><div class="line-content">  <span class="kwd">of</span> <span class="ide">spPass</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">SIGPIPE_pass</span>()</div></div><div class="line"><div class="line-content">  <span class="kwd">of</span> <span class="ide">spIsOk</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">SIGPIPE_isOk</span>()</div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">    <span class="kwd">not</span> (<span class="kwd">cast</span>[<span class="ide">pointer</span>](<span class="ide">cgVarSeqStrNil</span>) <span class="op">==</span> <span class="ide">cgVarSeqStrNil</span>)):</div></div><div class="line"><div class="line-content">  <span class="kwd">proc</span> <span class="ide">dispatchx</span>(<span class="ide">cmdline</span>: <span class="ide">seq</span>[<span class="ide">string</span>] <span class="op">=</span> <span class="ide">mergeParams</span>(<span class="op">@</span>[<span class="str">&quot;x&quot;</span>]); <span class="ide">usage</span> <span class="op">=</span> <span class="ide">clUse</span>;</div></div><div class="line"><div class="line-content">                 <span class="ide">prefix</span> <span class="op">=</span> <span class="str">&quot;&quot;</span>; <span class="ide">parseOnly</span> <span class="op">=</span> <span class="ide">false</span>; <span class="ide">skipHelp</span> <span class="op">=</span> <span class="ide">false</span>; <span class="ide">noHdr</span> <span class="op">=</span> <span class="ide">false</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    {<span class="op">.</span><span class="ide">push</span>, <span class="ide">hint</span>[<span class="ide">XDeclaredButNotUsed</span>]: <span class="ide">false</span><span class="op">.</span>}</div></div><div class="line"><div class="line-content">    <span class="kwd">var</span> <span class="ide">ap</span>: <span class="ide">ArgcvtParams</span></div></div><div class="line"><div class="line-content">    <span class="ide">ap</span><span class="op">.</span><span class="ide">val4req</span> <span class="op">=</span> <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">hTabVal4req</span></div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> <span class="ide">shortH</span>`<span class="ide">gensym4</span> <span class="op">=</span> <span class="str">&quot;h&quot;</span></div></div><div class="line"><div class="line-content">    <span class="kwd">var</span> <span class="ide">allParams</span>: <span class="ide">seq</span>[<span class="ide">string</span>] <span class="op">=</span> <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">      <span class="num">0</span> <span class="op">&lt;</span> <span class="ide">len</span>(<span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">helpSyntax</span>)): <span class="op">@</span>[<span class="str">&quot;help&quot;</span>, <span class="str">&quot;help-syntax&quot;</span>] <span class="kwd">else</span>: <span class="op">@</span>[<span class="str">&quot;help&quot;</span>]</div></div><div class="line"><div class="line-content">    <span class="kwd">var</span> <span class="ide">crbt</span>: <span class="ide">CritBitTree</span>[<span class="ide">string</span>]</div></div><div class="line"><div class="line-content">    <span class="ide">incl</span>(<span class="ide">crbt</span>, <span class="ide">optionNormalize</span>(<span class="str">&quot;help&quot;</span>, <span class="str">&quot;_-&quot;</span>), <span class="str">&quot;help&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">      <span class="num">0</span> <span class="op">&lt;</span> <span class="ide">len</span>(<span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">helpSyntax</span>)):</div></div><div class="line"><div class="line-content">      <span class="ide">incl</span>(<span class="ide">crbt</span>, <span class="ide">optionNormalize</span>(<span class="str">&quot;help-syntax&quot;</span>, <span class="str">&quot;_-&quot;</span>), <span class="str">&quot;help-syntax&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">var</span> <span class="ide">mand</span>: <span class="ide">seq</span>[<span class="ide">string</span>]</div></div><div class="line"><div class="line-content">    <span class="kwd">var</span> <span class="ide">tab</span>: <span class="ide">TextTab</span> <span class="op">=</span> <span class="op">@</span>[]</div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> <span class="ide">helpHelpRow</span>`<span class="ide">gensym4</span> <span class="op">=</span> <span class="op">@</span>[<span class="str">&quot;-&quot;</span> <span class="op">&amp;</span> <span class="ide">shortH</span>`<span class="ide">gensym4</span> <span class="op">&amp;</span> <span class="str">&quot;, --help&quot;</span>, <span class="str">&quot;&quot;</span>, <span class="str">&quot;&quot;</span>,</div></div><div class="line"><div class="line-content">                                (<span class="str">&quot;help&quot;</span>, <span class="str">&quot;print this cligen-erated help&quot;</span>)[<span class="num">1</span>]]</div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> <span class="ide">skipHelp</span>:</div></div><div class="line"><div class="line-content">      <span class="kwd">if</span></div></div><div class="line"><div class="line-content">        <span class="kwd">not</span> (<span class="ide">shortH</span>`<span class="ide">gensym4</span> <span class="op">==</span> <span class="str">&quot;h&quot;</span>) <span class="kwd">and</span></div></div><div class="line"><div class="line-content">        <span class="kwd">not</span> ((<span class="str">&quot;help&quot;</span>, <span class="str">&quot;print this cligen-erated help&quot;</span>)[<span class="num">1</span>] <span class="op">==</span></div></div><div class="line"><div class="line-content">            <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">hTabSuppress</span>):</div></div><div class="line"><div class="line-content">        <span class="ide">add</span>(<span class="ide">tab</span>, <span class="ide">helpHelpRow</span>`<span class="ide">gensym4</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">elif</span></div></div><div class="line"><div class="line-content">      <span class="kwd">not</span> ((<span class="str">&quot;help&quot;</span>, <span class="str">&quot;print this cligen-erated help&quot;</span>)[<span class="num">1</span>] <span class="op">==</span></div></div><div class="line"><div class="line-content">          <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">hTabSuppress</span>):</div></div><div class="line"><div class="line-content">      <span class="ide">add</span>(<span class="ide">tab</span>, <span class="ide">helpHelpRow</span>`<span class="ide">gensym4</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">if</span></div></div><div class="line"><div class="line-content">      <span class="num">0</span> <span class="op">&lt;</span> <span class="ide">len</span>(<span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">helpSyntax</span>) <span class="kwd">and</span></div></div><div class="line"><div class="line-content">      <span class="kwd">not</span> ((<span class="str">&quot;help-syntax&quot;</span>, <span class="str">&quot;advanced: prepend,plurals,..&quot;</span>)[<span class="num">1</span>] <span class="op">==</span></div></div><div class="line"><div class="line-content">          <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">hTabSuppress</span>) <span class="kwd">and</span></div></div><div class="line"><div class="line-content">        <span class="kwd">not</span> <span class="ide">skipHelp</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">add</span>(<span class="ide">tab</span>, <span class="op">@</span>[<span class="str">&quot;--help-syntax&quot;</span>, <span class="str">&quot;&quot;</span>, <span class="str">&quot;&quot;</span>,</div></div><div class="line"><div class="line-content">                 (<span class="str">&quot;help-syntax&quot;</span>, <span class="str">&quot;advanced: prepend,plurals,..&quot;</span>)[<span class="num">1</span>]])</div></div><div class="line"><div class="line-content">    <span class="ide">ap</span><span class="op">.</span><span class="ide">shortNoVal</span> <span class="op">=</span> {<span class="ide">shortH</span>`<span class="ide">gensym4</span>[<span class="num">0</span>]}</div></div><div class="line"><div class="line-content">    <span class="ide">ap</span><span class="op">.</span><span class="ide">longNoVal</span> <span class="op">=</span> <span class="op">@</span>[<span class="str">&quot;help&quot;</span>, <span class="str">&quot;help-syntax&quot;</span>]</div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> <span class="ide">setByP</span>: <span class="kwd">ptr</span> <span class="ide">seq</span>[<span class="ide">ClParse</span>] <span class="op">=</span> <span class="ide">cgSetByParseNil</span></div></div><div class="line"><div class="line-content">    <span class="kwd">proc</span> <span class="ide">mayRend</span>(<span class="ide">x</span>`<span class="ide">gensym4</span>: <span class="ide">string</span>): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">      <span class="ide">result</span> <span class="op">=</span> <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">        <span class="kwd">not</span> (<span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">render</span> <span class="op">==</span> <span class="kwd">nil</span>)): <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">render</span>(<span class="ide">x</span>`<span class="ide">gensym4</span>)</div></div><div class="line"><div class="line-content">      <span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">x</span>`<span class="ide">gensym4</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">      <span class="num">0</span> <span class="op">&lt;</span> <span class="ide">len</span>(<span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">version</span>)):</div></div><div class="line"><div class="line-content">      <span class="ide">add</span>(<span class="ide">allParams</span>, <span class="str">&quot;version&quot;</span>)</div></div><div class="line"><div class="line-content">      <span class="ide">incl</span>(<span class="ide">crbt</span>, <span class="ide">optionNormalize</span>(<span class="str">&quot;version&quot;</span>, <span class="str">&quot;_-&quot;</span>), <span class="str">&quot;version&quot;</span>)</div></div><div class="line"><div class="line-content">      <span class="ide">ap</span><span class="op">.</span><span class="ide">parNm</span> <span class="op">=</span> <span class="str">&quot;version&quot;</span></div></div><div class="line"><div class="line-content">      <span class="ide">ap</span><span class="op">.</span><span class="ide">parSh</span> <span class="op">=</span> <span class="str">&quot;</span>\x00<span class="str">&quot;</span></div></div><div class="line"><div class="line-content">      <span class="ide">ap</span><span class="op">.</span><span class="ide">parReq</span> <span class="op">=</span> <span class="num">0</span></div></div><div class="line"><div class="line-content">      <span class="ide">ap</span><span class="op">.</span><span class="ide">parRend</span> <span class="op">=</span> (<span class="str">&quot;version&quot;</span>, <span class="str">&quot;print version&quot;</span>)[<span class="num">0</span>]</div></div><div class="line"><div class="line-content">      <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">        <span class="kwd">not</span> ((<span class="str">&quot;version&quot;</span>, <span class="str">&quot;print version&quot;</span>)[<span class="num">1</span>] <span class="op">==</span> <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">hTabSuppress</span>)):</div></div><div class="line"><div class="line-content">        <span class="ide">add</span>(<span class="ide">tab</span>, <span class="ide">argHelp</span>(<span class="ide">false</span>, <span class="ide">ap</span>) <span class="op">&amp;</span> (<span class="str">&quot;version&quot;</span>, <span class="str">&quot;print version&quot;</span>)[<span class="num">1</span>])</div></div><div class="line"><div class="line-content">    <span class="kwd">var</span> <span class="ide">fooParamDispatch</span> <span class="op">=</span> 'x'</div></div><div class="line"><div class="line-content">    <span class="kwd">var</span> <span class="ide">fooParamDefault</span> <span class="op">=</span> <span class="ide">fooParamDispatch</span></div></div><div class="line"><div class="line-content">    <span class="ide">ap</span><span class="op">.</span><span class="ide">parNm</span> <span class="op">=</span> <span class="str">&quot;foo&quot;</span></div></div><div class="line"><div class="line-content">    <span class="ide">ap</span><span class="op">.</span><span class="ide">parSh</span> <span class="op">=</span> <span class="str">&quot;f&quot;</span></div></div><div class="line"><div class="line-content">    <span class="ide">ap</span><span class="op">.</span><span class="ide">parReq</span> <span class="op">=</span> <span class="num">0</span></div></div><div class="line"><div class="line-content">    <span class="ide">ap</span><span class="op">.</span><span class="ide">parRend</span> <span class="op">=</span> <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">      <span class="ide">false</span>): <span class="str">&quot;&quot;</span> <span class="kwd">else</span>: <span class="ide">helpCase</span>(<span class="str">&quot;foo&quot;</span>, <span class="ide">clLongOpt</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> <span class="ide">descr</span>`<span class="ide">gensym6</span> <span class="op">=</span> <span class="ide">getDescription</span>(<span class="ide">fooParamDispatch</span>, <span class="str">&quot;foo&quot;</span>, <span class="str">&quot;&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">      <span class="kwd">not</span> (<span class="ide">descr</span>`<span class="ide">gensym6</span> <span class="op">==</span> <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">hTabSuppress</span>)):</div></div><div class="line"><div class="line-content">      <span class="ide">add</span>(<span class="ide">tab</span>, <span class="ide">argHelp</span>(<span class="ide">fooParamDispatch</span>, <span class="ide">ap</span>) <span class="op">&amp;</span> <span class="ide">mayRend</span>(<span class="ide">descr</span>`<span class="ide">gensym6</span>))</div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">      <span class="kwd">not</span> (<span class="ide">ap</span><span class="op">.</span><span class="ide">parReq</span> <span class="op">==</span> <span class="num">0</span>)):</div></div><div class="line"><div class="line-content">      <span class="ide">tab</span>[<span class="ide">BackwardsIndex</span>(<span class="num">1</span>)][<span class="num">2</span>] <span class="op">=</span> <span class="ide">ap</span><span class="op">.</span><span class="ide">val4req</span></div></div><div class="line"><div class="line-content">    <span class="ide">incl</span>(<span class="ide">crbt</span>, <span class="ide">optionNormalize</span>(<span class="str">&quot;foo&quot;</span>, <span class="str">&quot;_-&quot;</span>), <span class="ide">move</span>(<span class="ide">ap</span><span class="op">.</span><span class="ide">parRend</span>))</div></div><div class="line"><div class="line-content">    <span class="ide">add</span>(<span class="ide">allParams</span>, <span class="ide">helpCase</span>(<span class="str">&quot;foo&quot;</span>, <span class="ide">clLongOpt</span>))</div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> <span class="ide">ww</span>`<span class="ide">gensym7</span> <span class="op">=</span> <span class="ide">wrapWidth</span>(<span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">widthEnv</span>, <span class="ide">ttyWidth</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> <span class="ide">indentDoc</span>`<span class="ide">gensym7</span> <span class="op">=</span> <span class="ide">addPrefix</span>(<span class="ide">prefix</span>, <span class="ide">wrap</span>(<span class="ide">mayRend</span>(<span class="str">&quot;&quot;</span>), <span class="ide">ww</span>`<span class="ide">gensym7</span>, <span class="num">3</span>,</div></div><div class="line"><div class="line-content">        <span class="ide">len</span>(<span class="ide">prefix</span>)))</div></div><div class="line"><div class="line-content">    <span class="kwd">proc</span> <span class="ide">hl</span>(<span class="ide">tag</span>`<span class="ide">gensym7</span>, <span class="ide">val</span>`<span class="ide">gensym7</span>: <span class="ide">string</span>): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">      <span class="ide">result</span> <span class="op">=</span> <span class="ide">getOrDefault</span>(<span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">helpAttr</span>, <span class="ide">tag</span>`<span class="ide">gensym7</span>, <span class="str">&quot;&quot;</span>) <span class="op">&amp;</span> <span class="ide">val</span>`<span class="ide">gensym7</span> <span class="op">&amp;</span></div></div><div class="line"><div class="line-content">          <span class="ide">getOrDefault</span>(<span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">helpAttrOff</span>, <span class="ide">tag</span>`<span class="ide">gensym7</span>, <span class="str">&quot;&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> <span class="ide">use</span>`<span class="ide">gensym7</span> <span class="op">=</span> <span class="kwd">if</span> <span class="ide">noHdr</span>: <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">      <span class="num">0</span> <span class="op">&lt;</span> <span class="ide">len</span>(<span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">use</span>)): <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">use</span></div></div><div class="line"><div class="line-content">    <span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">usage</span></div></div><div class="line"><div class="line-content">     <span class="kwd">else</span>: <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">      <span class="num">0</span> <span class="op">&lt;</span> <span class="ide">len</span>(<span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">useHdr</span>)): <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">useHdr</span> <span class="kwd">else</span>: <span class="ide">clUseHdr</span> <span class="op">&amp;</span></div></div><div class="line"><div class="line-content">        <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">      <span class="num">0</span> <span class="op">&lt;</span> <span class="ide">len</span>(<span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">use</span>)): <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">use</span> <span class="kwd">else</span>: <span class="ide">usage</span></div></div><div class="line"><div class="line-content">    <span class="ide">ap</span><span class="op">.</span><span class="ide">help</span> <span class="op">=</span> <span class="ide">use</span>`<span class="ide">gensym7</span> <span class="op">%</span></div></div><div class="line"><div class="line-content">        [<span class="str">&quot;doc&quot;</span>, <span class="ide">hl</span>(<span class="str">&quot;doc&quot;</span>, <span class="ide">indentDoc</span>`<span class="ide">gensym7</span>), <span class="str">&quot;command&quot;</span>, <span class="ide">hl</span>(<span class="str">&quot;cmd&quot;</span>, <span class="str">&quot;x&quot;</span>), <span class="str">&quot;args&quot;</span>,</div></div><div class="line"><div class="line-content">         <span class="ide">hl</span>(<span class="str">&quot;args&quot;</span>, <span class="str">&quot;[optional-params] &quot;</span>), <span class="str">&quot;options&quot;</span>, <span class="ide">addPrefix</span>(<span class="ide">prefix</span> <span class="op">&amp;</span> <span class="str">&quot;  &quot;</span>, <span class="ide">alignTable</span>(</div></div><div class="line"><div class="line-content">        <span class="ide">tab</span>, <span class="num">2</span> <span class="op">*</span> <span class="ide">len</span>(<span class="ide">prefix</span>) <span class="op">+</span> <span class="num">2</span>, <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">hTabColGap</span>, <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">hTabMinLast</span>,</div></div><div class="line"><div class="line-content">        <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">hTabRowSep</span>, <span class="ide">toInts</span>(<span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">hTabCols</span>), <span class="ide">onCols</span>(<span class="ide">cf</span>`<span class="ide">gensym2</span>),</div></div><div class="line"><div class="line-content">        <span class="ide">offCols</span>(<span class="ide">cf</span>`<span class="ide">gensym2</span>), <span class="str">&quot;&quot;</span>, <span class="ide">ww</span>`<span class="ide">gensym7</span>, <span class="ide">printedLen</span>))]</div></div><div class="line"><div class="line-content">    <span class="kwd">if</span></div></div><div class="line"><div class="line-content">      <span class="num">0</span> <span class="op">&lt;</span> <span class="ide">len</span>(<span class="ide">ap</span><span class="op">.</span><span class="ide">help</span>) <span class="kwd">and</span></div></div><div class="line"><div class="line-content">      <span class="kwd">not</span> (<span class="ide">ap</span><span class="op">.</span><span class="ide">help</span>[<span class="ide">BackwardsIndex</span>(<span class="num">1</span>)] <span class="op">==</span> '\n'):</div></div><div class="line"><div class="line-content">      <span class="ide">ap</span><span class="op">.</span><span class="ide">help</span> <span class="op">&amp;=</span> <span class="str">&quot;</span>\n<span class="str">&quot;</span></div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">      <span class="num">0</span> <span class="op">&lt;</span> <span class="ide">len</span>(<span class="ide">prefix</span>)):</div></div><div class="line"><div class="line-content">      <span class="ide">ap</span><span class="op">.</span><span class="ide">help</span> <span class="op">=</span> <span class="ide">addPrefix</span>(<span class="ide">prefix</span>, <span class="ide">ap</span><span class="op">.</span><span class="ide">help</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">var</span> <span class="ide">keyCount</span> <span class="op">=</span> <span class="ide">initCountTable</span>(<span class="num">32</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">proc</span> <span class="ide">parser</span>(<span class="ide">args</span>`<span class="ide">gensym17</span> <span class="op">=</span> <span class="ide">cmdline</span>; <span class="ide">provideDflAlias</span> <span class="op">=</span> <span class="ide">true</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">      <span class="kwd">var</span> <span class="ide">posNo</span> <span class="op">=</span> <span class="num">0</span></div></div><div class="line"><div class="line-content">      <span class="kwd">var</span> <span class="ide">p</span> <span class="op">=</span> <span class="ide">initOptParser</span>(<span class="ide">args</span>`<span class="ide">gensym17</span>, <span class="ide">ap</span><span class="op">.</span><span class="ide">shortNoVal</span>, <span class="ide">ap</span><span class="op">.</span><span class="ide">longNoVal</span>,</div></div><div class="line"><div class="line-content">                            <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">reqSep</span>, <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">sepChars</span>,</div></div><div class="line"><div class="line-content">                            <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">opChars</span>, <span class="op">@</span>[], <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">longPfxOk</span>,</div></div><div class="line"><div class="line-content">                            <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">stopPfxOk</span>)</div></div><div class="line"><div class="line-content">      <span class="kwd">while</span> <span class="ide">true</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">next</span>(<span class="ide">p</span>)</div></div><div class="line"><div class="line-content">        <span class="kwd">if</span> <span class="ide">p</span><span class="op">.</span><span class="ide">kind</span> <span class="op">==</span> <span class="ide">cmdEnd</span>:</div></div><div class="line"><div class="line-content">          <span class="kwd">break</span></div></div><div class="line"><div class="line-content">        <span class="kwd">if</span> <span class="ide">p</span><span class="op">.</span><span class="ide">kind</span> <span class="op">==</span> <span class="ide">cmdError</span>:</div></div><div class="line"><div class="line-content">          <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">            <span class="kwd">not</span> (<span class="kwd">cast</span>[<span class="ide">pointer</span>](<span class="ide">setByP</span>) <span class="op">==</span> <span class="ide">cgSetByParseNil</span>)):</div></div><div class="line"><div class="line-content">            <span class="ide">add</span>(<span class="ide">setByP</span>[], (<span class="str">&quot;&quot;</span>, <span class="str">&quot;&quot;</span>, <span class="ide">move</span>(<span class="ide">p</span><span class="op">.</span><span class="ide">message</span>), <span class="ide">clParseOptErr</span>))</div></div><div class="line"><div class="line-content">          <span class="kwd">if</span> <span class="kwd">not</span> <span class="ide">parseOnly</span>:</div></div><div class="line"><div class="line-content">            <span class="ide">write</span>(<span class="ide">stderr</span>, [<span class="ide">p</span><span class="op">.</span><span class="ide">message</span>, <span class="str">&quot;</span>\n<span class="str">&quot;</span>])</div></div><div class="line"><div class="line-content">          <span class="kwd">break</span></div></div><div class="line"><div class="line-content">        <span class="kwd">case</span> <span class="ide">p</span><span class="op">.</span><span class="ide">kind</span></div></div><div class="line"><div class="line-content">        <span class="kwd">of</span> <span class="ide">cmdLongOption</span>, <span class="ide">cmdShortOption</span>:</div></div><div class="line"><div class="line-content">          <span class="kwd">case</span> <span class="kwd">if</span> <span class="ide">p</span><span class="op">.</span><span class="ide">kind</span> <span class="op">==</span> <span class="ide">cmdLongOption</span>: <span class="ide">lengthen</span>(<span class="ide">crbt</span>, <span class="ide">p</span><span class="op">.</span><span class="ide">key</span>,</div></div><div class="line"><div class="line-content">              <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">longPfxOk</span>)</div></div><div class="line"><div class="line-content">          <span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">            <span class="ide">p</span><span class="op">.</span><span class="ide">key</span></div></div><div class="line"><div class="line-content">          <span class="kwd">of</span> <span class="str">&quot;help&quot;</span>, <span class="str">&quot;h&quot;</span>:</div></div><div class="line"><div class="line-content">            <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">              <span class="kwd">not</span> (<span class="kwd">cast</span>[<span class="ide">pointer</span>](<span class="ide">setByP</span>) <span class="op">==</span> <span class="ide">cgSetByParseNil</span>)):</div></div><div class="line"><div class="line-content">              <span class="ide">add</span>(<span class="ide">setByP</span>[], (<span class="str">&quot;help&quot;</span>, <span class="str">&quot;&quot;</span>, <span class="ide">ap</span><span class="op">.</span><span class="ide">help</span>, <span class="ide">clHelpOnly</span>))</div></div><div class="line"><div class="line-content">            <span class="kwd">if</span> <span class="kwd">not</span> <span class="ide">parseOnly</span>:</div></div><div class="line"><div class="line-content">              <span class="ide">write</span>(<span class="ide">stdout</span>, <span class="ide">ap</span><span class="op">.</span><span class="ide">help</span>)</div></div><div class="line"><div class="line-content">              <span class="kwd">raise</span></div></div><div class="line"><div class="line-content">                (<span class="kwd">ref</span> <span class="ide">HelpOnly</span>)(<span class="ide">msg</span>: <span class="str">&quot;&quot;</span>, <span class="ide">parent</span>: <span class="kwd">nil</span>)</div></div><div class="line"><div class="line-content">          <span class="kwd">of</span> <span class="str">&quot;helpsyntax&quot;</span>:</div></div><div class="line"><div class="line-content">            <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">              <span class="kwd">not</span> (<span class="kwd">cast</span>[<span class="ide">pointer</span>](<span class="ide">setByP</span>) <span class="op">==</span> <span class="ide">cgSetByParseNil</span>)):</div></div><div class="line"><div class="line-content">              <span class="ide">add</span>(<span class="ide">setByP</span>[],</div></div><div class="line"><div class="line-content">                  (<span class="str">&quot;helpsyntax&quot;</span>, <span class="str">&quot;&quot;</span>, <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">helpSyntax</span>, <span class="ide">clHelpOnly</span>))</div></div><div class="line"><div class="line-content">            <span class="kwd">if</span> <span class="kwd">not</span> <span class="ide">parseOnly</span>:</div></div><div class="line"><div class="line-content">              <span class="ide">write</span>(<span class="ide">stdout</span>, <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">helpSyntax</span>)</div></div><div class="line"><div class="line-content">              <span class="kwd">raise</span></div></div><div class="line"><div class="line-content">                (<span class="kwd">ref</span> <span class="ide">HelpOnly</span>)(<span class="ide">msg</span>: <span class="str">&quot;&quot;</span>, <span class="ide">parent</span>: <span class="kwd">nil</span>)</div></div><div class="line"><div class="line-content">          <span class="kwd">of</span> <span class="str">&quot;version&quot;</span>, <span class="str">&quot;</span>\x00<span class="str">&quot;</span>:</div></div><div class="line"><div class="line-content">            <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">              <span class="kwd">not</span> (<span class="kwd">cast</span>[<span class="ide">pointer</span>](<span class="ide">setByP</span>) <span class="op">==</span> <span class="ide">cgSetByParseNil</span>)):</div></div><div class="line"><div class="line-content">              <span class="ide">add</span>(<span class="ide">setByP</span>[], (<span class="str">&quot;version&quot;</span>, <span class="str">&quot;&quot;</span>, <span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">version</span>, <span class="ide">clVersionOnly</span>))</div></div><div class="line"><div class="line-content">            <span class="kwd">if</span> <span class="kwd">not</span> <span class="ide">parseOnly</span>:</div></div><div class="line"><div class="line-content">              <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">                <span class="num">0</span> <span class="op">&lt;</span> <span class="ide">len</span>(<span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">version</span>)):</div></div><div class="line"><div class="line-content">                <span class="ide">write</span>(<span class="ide">stdout</span>, [<span class="ide">cf</span>`<span class="ide">gensym2</span><span class="op">.</span><span class="ide">version</span>, <span class="str">&quot;</span>\n<span class="str">&quot;</span>])</div></div><div class="line"><div class="line-content">                <span class="kwd">raise</span></div></div><div class="line"><div class="line-content">                  (<span class="kwd">ref</span> <span class="ide">VersionOnly</span>)(<span class="ide">msg</span>: <span class="str">&quot;&quot;</span>, <span class="ide">parent</span>: <span class="kwd">nil</span>)</div></div><div class="line"><div class="line-content">              <span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">                <span class="ide">write</span>(<span class="ide">stdout</span>, <span class="str">&quot;Unknown version</span>\n<span class="str">&quot;</span>)</div></div><div class="line"><div class="line-content">                <span class="kwd">raise</span></div></div><div class="line"><div class="line-content">                  (<span class="kwd">ref</span> <span class="ide">VersionOnly</span>)(<span class="ide">msg</span>: <span class="str">&quot;&quot;</span>, <span class="ide">parent</span>: <span class="kwd">nil</span>)</div></div><div class="line"><div class="line-content">          <span class="kwd">of</span> <span class="str">&quot;foo&quot;</span>, <span class="str">&quot;f&quot;</span>:</div></div><div class="line"><div class="line-content">            <span class="ide">ap</span><span class="op">.</span><span class="ide">key</span> <span class="op">=</span> <span class="ide">p</span><span class="op">.</span><span class="ide">key</span></div></div><div class="line"><div class="line-content">            <span class="ide">ap</span><span class="op">.</span><span class="ide">val</span> <span class="op">=</span> <span class="ide">p</span><span class="op">.</span><span class="ide">val</span></div></div><div class="line"><div class="line-content">            <span class="ide">ap</span><span class="op">.</span><span class="ide">sep</span> <span class="op">=</span> <span class="ide">p</span><span class="op">.</span><span class="ide">sep</span></div></div><div class="line"><div class="line-content">            <span class="ide">ap</span><span class="op">.</span><span class="ide">parNm</span> <span class="op">=</span> <span class="str">&quot;foo&quot;</span></div></div><div class="line"><div class="line-content">            <span class="ide">ap</span><span class="op">.</span><span class="ide">parRend</span> <span class="op">=</span> <span class="ide">helpCase</span>(<span class="str">&quot;foo&quot;</span>, <span class="ide">clLongOpt</span>)</div></div><div class="line"><div class="line-content">            <span class="ide">inc</span>(<span class="ide">keyCount</span>, <span class="str">&quot;foo&quot;</span>, <span class="num">1</span>)</div></div><div class="line"><div class="line-content">            <span class="ide">ap</span><span class="op">.</span><span class="ide">parCount</span> <span class="op">=</span> <span class="ide">keyCount</span>[<span class="str">&quot;foo&quot;</span>]</div></div><div class="line"><div class="line-content">            <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">              <span class="kwd">not</span> (<span class="kwd">cast</span>[<span class="ide">pointer</span>](<span class="ide">setByP</span>) <span class="op">==</span> <span class="ide">cgSetByParseNil</span>)):</div></div><div class="line"><div class="line-content">              <span class="kwd">if</span> <span class="ide">argParse</span>(<span class="ide">fooParamDispatch</span>, <span class="ide">fooParamDefault</span>, <span class="ide">ap</span>):</div></div><div class="line"><div class="line-content">                <span class="ide">add</span>(<span class="ide">setByP</span>[], (<span class="str">&quot;foo&quot;</span>, <span class="ide">move</span>(<span class="ide">p</span><span class="op">.</span><span class="ide">val</span>), <span class="str">&quot;&quot;</span>, <span class="ide">clOk</span>))</div></div><div class="line"><div class="line-content">              <span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">                <span class="ide">add</span>(<span class="ide">setByP</span>[], (<span class="str">&quot;foo&quot;</span>, <span class="ide">move</span>(<span class="ide">p</span><span class="op">.</span><span class="ide">val</span>),</div></div><div class="line"><div class="line-content">                               <span class="str">&quot;Cannot parse arg to &quot;</span> <span class="op">&amp;</span> <span class="ide">ap</span><span class="op">.</span><span class="ide">key</span>, <span class="ide">clBadVal</span>))</div></div><div class="line"><div class="line-content">            <span class="kwd">if</span> <span class="kwd">not</span> <span class="ide">parseOnly</span>:</div></div><div class="line"><div class="line-content">              <span class="kwd">if</span> <span class="kwd">not</span> <span class="ide">argParse</span>(<span class="ide">fooParamDispatch</span>, <span class="ide">fooParamDefault</span>, <span class="ide">ap</span>):</div></div><div class="line"><div class="line-content">                <span class="ide">write</span>(<span class="ide">stderr</span>, <span class="ide">ap</span><span class="op">.</span><span class="ide">msg</span>)</div></div><div class="line"><div class="line-content">                <span class="kwd">raise</span></div></div><div class="line"><div class="line-content">                  (<span class="kwd">ref</span> <span class="ide">ParseError</span>)(<span class="ide">msg</span>: <span class="str">&quot;Cannot parse arg to &quot;</span> <span class="op">&amp;</span> <span class="ide">ap</span><span class="op">.</span><span class="ide">key</span>,</div></div><div class="line"><div class="line-content">                                   <span class="ide">parent</span>: <span class="kwd">nil</span>)</div></div><div class="line"><div class="line-content">            <span class="kwd">discard</span> <span class="ide">delItem</span>(<span class="ide">mand</span>, <span class="str">&quot;foo&quot;</span>)</div></div><div class="line"><div class="line-content">          <span class="kwd">of</span> <span class="str">&quot;&quot;</span>:</div></div><div class="line"><div class="line-content">            <span class="kwd">let</span> <span class="ide">ks</span>`<span class="ide">gensym13</span> <span class="op">=</span> <span class="ide">valsWithPfx</span>(<span class="ide">crbt</span>, <span class="ide">p</span><span class="op">.</span><span class="ide">key</span>)</div></div><div class="line"><div class="line-content">            <span class="kwd">let</span> <span class="ide">msg</span>`<span class="ide">gensym13</span> <span class="op">=</span> <span class="str">&quot;Ambiguous long option prefix </span>\"<span class="str">$1</span>\"<span class="str"> matches:</span>\n<span class="str">  $2 &quot;</span> <span class="op">%</span></div></div><div class="line"><div class="line-content">                [<span class="ide">p</span><span class="op">.</span><span class="ide">key</span>, <span class="ide">join</span>(<span class="ide">ks</span>`<span class="ide">gensym13</span>, <span class="str">&quot;</span>\n<span class="str">  &quot;</span>)] <span class="op">&amp;</span></div></div><div class="line"><div class="line-content">                <span class="str">&quot;</span>\n<span class="str">Run with --help for more details.</span>\n<span class="str">&quot;</span></div></div><div class="line"><div class="line-content">            <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">              <span class="kwd">not</span> (<span class="kwd">cast</span>[<span class="ide">pointer</span>](<span class="ide">setByP</span>) <span class="op">==</span> <span class="ide">cgSetByParseNil</span>)):</div></div><div class="line"><div class="line-content">              <span class="ide">add</span>(<span class="ide">setByP</span>[], (<span class="ide">move</span>(<span class="ide">p</span><span class="op">.</span><span class="ide">key</span>), <span class="ide">move</span>(<span class="ide">p</span><span class="op">.</span><span class="ide">val</span>), <span class="ide">msg</span>`<span class="ide">gensym13</span>, <span class="ide">clBadKey</span>))</div></div><div class="line"><div class="line-content">            <span class="kwd">if</span> <span class="kwd">not</span> <span class="ide">parseOnly</span>:</div></div><div class="line"><div class="line-content">              <span class="ide">write</span>(<span class="ide">stderr</span>, <span class="ide">msg</span>`<span class="ide">gensym13</span>)</div></div><div class="line"><div class="line-content">              <span class="kwd">raise</span></div></div><div class="line"><div class="line-content">                (<span class="kwd">ref</span> <span class="ide">ParseError</span>)(<span class="ide">msg</span>: <span class="str">&quot;Unknown option&quot;</span>, <span class="ide">parent</span>: <span class="kwd">nil</span>)</div></div><div class="line"><div class="line-content">          <span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">            <span class="kwd">var</span></div></div><div class="line"><div class="line-content">              <span class="ide">mb</span>`<span class="ide">gensym14</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">              <span class="ide">k</span>`<span class="ide">gensym14</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">            <span class="ide">k</span>`<span class="ide">gensym14</span> <span class="op">=</span> <span class="str">&quot;short&quot;</span></div></div><div class="line"><div class="line-content">            <span class="kwd">if</span> <span class="ide">p</span><span class="op">.</span><span class="ide">kind</span> <span class="op">==</span> <span class="ide">cmdLongOption</span>:</div></div><div class="line"><div class="line-content">              <span class="ide">k</span>`<span class="ide">gensym14</span> <span class="op">=</span> <span class="str">&quot;long&quot;</span></div></div><div class="line"><div class="line-content">              <span class="kwd">var</span> <span class="ide">idNorm</span>`<span class="ide">gensym14</span>: <span class="ide">seq</span>[<span class="ide">string</span>]</div></div><div class="line"><div class="line-content">              <span class="kwd">for</span> <span class="ide">id</span>`<span class="ide">gensym14</span> <span class="kwd">in</span> <span class="ide">items</span>(<span class="ide">allParams</span>):</div></div><div class="line"><div class="line-content">                <span class="ide">add</span>(<span class="ide">idNorm</span>`<span class="ide">gensym14</span>, <span class="ide">optionNormalize</span>(<span class="ide">id</span>`<span class="ide">gensym14</span>, <span class="str">&quot;_-&quot;</span>))</div></div><div class="line"><div class="line-content">              <span class="kwd">let</span> <span class="ide">sugg</span>`<span class="ide">gensym14</span> <span class="op">=</span> <span class="ide">suggestions</span>(<span class="ide">optionNormalize</span>(<span class="ide">p</span><span class="op">.</span><span class="ide">key</span>, <span class="str">&quot;_-&quot;</span>),</div></div><div class="line"><div class="line-content">                  <span class="ide">idNorm</span>`<span class="ide">gensym14</span>, <span class="ide">allParams</span>, <span class="num">3</span>, <span class="ide">C</span>(<span class="num">4</span>))</div></div><div class="line"><div class="line-content">              <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">                <span class="num">0</span> <span class="op">&lt;</span> <span class="ide">len</span>(<span class="ide">sugg</span>`<span class="ide">gensym14</span>)):</div></div><div class="line"><div class="line-content">                <span class="ide">mb</span>`<span class="ide">gensym14</span> <span class="op">&amp;=</span></div></div><div class="line"><div class="line-content">                    <span class="str">&quot;Maybe you meant one of:</span>\n\t<span class="str">&quot;</span> <span class="op">&amp;</span> <span class="ide">join</span>(<span class="ide">sugg</span>`<span class="ide">gensym14</span>, <span class="str">&quot; &quot;</span>) <span class="op">&amp;</span></div></div><div class="line"><div class="line-content">                    <span class="str">&quot;</span>\n\n<span class="str">&quot;</span></div></div><div class="line"><div class="line-content">            <span class="kwd">let</span> <span class="ide">msg</span>`<span class="ide">gensym14</span> <span class="op">=</span> <span class="str">&quot;Unknown &quot;</span> <span class="op">&amp;</span> <span class="ide">k</span>`<span class="ide">gensym14</span> <span class="op">&amp;</span> <span class="str">&quot; option: </span>\"<span class="str">&quot;</span> <span class="op">&amp;</span> <span class="ide">p</span><span class="op">.</span><span class="ide">key</span> <span class="op">&amp;</span></div></div><div class="line"><div class="line-content">                <span class="str">&quot;</span>\"\n\n<span class="str">&quot;</span> <span class="op">&amp;</span></div></div><div class="line"><div class="line-content">                <span class="ide">mb</span>`<span class="ide">gensym14</span> <span class="op">&amp;</span></div></div><div class="line"><div class="line-content">                <span class="str">&quot;Run with --help for full usage.</span>\n<span class="str">&quot;</span></div></div><div class="line"><div class="line-content">            <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">              <span class="kwd">not</span> (<span class="kwd">cast</span>[<span class="ide">pointer</span>](<span class="ide">setByP</span>) <span class="op">==</span> <span class="ide">cgSetByParseNil</span>)):</div></div><div class="line"><div class="line-content">              <span class="ide">add</span>(<span class="ide">setByP</span>[], (<span class="ide">move</span>(<span class="ide">p</span><span class="op">.</span><span class="ide">key</span>), <span class="ide">move</span>(<span class="ide">p</span><span class="op">.</span><span class="ide">val</span>), <span class="ide">msg</span>`<span class="ide">gensym14</span>, <span class="ide">clBadKey</span>))</div></div><div class="line"><div class="line-content">            <span class="kwd">if</span> <span class="kwd">not</span> <span class="ide">parseOnly</span>:</div></div><div class="line"><div class="line-content">              <span class="ide">write</span>(<span class="ide">stderr</span>, <span class="ide">msg</span>`<span class="ide">gensym14</span>)</div></div><div class="line"><div class="line-content">              <span class="kwd">raise</span></div></div><div class="line"><div class="line-content">                (<span class="kwd">ref</span> <span class="ide">ParseError</span>)(<span class="ide">msg</span>: <span class="str">&quot;Unknown option&quot;</span>, <span class="ide">parent</span>: <span class="kwd">nil</span>)</div></div><div class="line"><div class="line-content">        <span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">          <span class="kwd">let</span> <span class="ide">msg</span>`<span class="ide">gensym15</span> <span class="op">=</span> <span class="str">&quot;Unexpected non-option &quot;</span> <span class="op">&amp;</span> <span class="op">$</span><span class="ide">p</span><span class="op">.</span><span class="ide">key</span></div></div><div class="line"><div class="line-content">          <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">            <span class="kwd">not</span> (<span class="kwd">cast</span>[<span class="ide">pointer</span>](<span class="ide">setByP</span>) <span class="op">==</span> <span class="ide">cgSetByParseNil</span>)):</div></div><div class="line"><div class="line-content">            <span class="ide">add</span>(<span class="ide">setByP</span>[],</div></div><div class="line"><div class="line-content">                (<span class="ide">move</span>(<span class="ide">ap</span><span class="op">.</span><span class="ide">key</span>), <span class="ide">move</span>(<span class="ide">p</span><span class="op">.</span><span class="ide">val</span>), <span class="ide">msg</span>`<span class="ide">gensym15</span>, <span class="ide">clNonOption</span>))</div></div><div class="line"><div class="line-content">          <span class="kwd">if</span> <span class="kwd">not</span> <span class="ide">parseOnly</span>:</div></div><div class="line"><div class="line-content">            <span class="ide">write</span>(<span class="ide">stderr</span>, <span class="str">&quot;x does not expect non-option arguments at </span>\"<span class="str">&quot;</span> <span class="op">&amp;</span></div></div><div class="line"><div class="line-content">                <span class="op">$</span><span class="ide">p</span><span class="op">.</span><span class="ide">key</span> <span class="op">&amp;</span></div></div><div class="line"><div class="line-content">                <span class="str">&quot;</span>\"<span class="str">.</span>\n<span class="str">Run with --help for full usage.</span>\n<span class="str">&quot;</span>)</div></div><div class="line"><div class="line-content">            <span class="kwd">raise</span></div></div><div class="line"><div class="line-content">              (<span class="kwd">ref</span> <span class="ide">ParseError</span>)(<span class="ide">msg</span>: <span class="ide">msg</span>`<span class="ide">gensym15</span>, <span class="ide">parent</span>: <span class="kwd">nil</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    {<span class="op">.</span><span class="ide">pop</span><span class="op">.</span>}</div></div><div class="line"><div class="line-content">    <span class="ide">parser</span>(<span class="ide">cmdline</span>, <span class="ide">true</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">      <span class="num">0</span> <span class="op">&lt;</span> <span class="ide">len</span>(<span class="ide">mand</span>)):</div></div><div class="line"><div class="line-content">      <span class="kwd">if</span> (</div></div><div class="line"><div class="line-content">        <span class="kwd">not</span> (<span class="kwd">cast</span>[<span class="ide">pointer</span>](<span class="ide">setByP</span>) <span class="op">==</span> <span class="ide">cgSetByParseNil</span>)):</div></div><div class="line"><div class="line-content">        <span class="kwd">for</span> <span class="ide">m</span>`<span class="ide">gensym17</span> <span class="kwd">in</span> <span class="ide">items</span>(<span class="ide">mand</span>):</div></div><div class="line"><div class="line-content">          <span class="ide">add</span>(<span class="ide">setByP</span>[], (<span class="ide">m</span>`<span class="ide">gensym17</span>, <span class="str">&quot;&quot;</span>, <span class="str">&quot;Missing &quot;</span> <span class="op">&amp;</span> <span class="ide">m</span>`<span class="ide">gensym17</span>, <span class="ide">clMissing</span>))</div></div><div class="line"><div class="line-content">      <span class="kwd">if</span> <span class="kwd">not</span> <span class="ide">parseOnly</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">write</span>(<span class="ide">stderr</span>, <span class="str">&quot;Missing these required parameters:</span>\n<span class="str">&quot;</span>)</div></div><div class="line"><div class="line-content">        <span class="kwd">for</span> <span class="ide">m</span>`<span class="ide">gensym17</span> <span class="kwd">in</span> <span class="ide">items</span>(<span class="ide">mand</span>):</div></div><div class="line"><div class="line-content">          <span class="ide">write</span>(<span class="ide">stderr</span>, [<span class="str">&quot;  &quot;</span>, <span class="ide">m</span>`<span class="ide">gensym17</span>, <span class="str">&quot;</span>\n<span class="str">&quot;</span>])</div></div><div class="line"><div class="line-content">        <span class="ide">write</span>(<span class="ide">stderr</span>, <span class="str">&quot;Run command with --help for more details.</span>\n<span class="str">&quot;</span>)</div></div><div class="line"><div class="line-content">        <span class="kwd">raise</span></div></div><div class="line"><div class="line-content">          (<span class="kwd">ref</span> <span class="ide">ParseError</span>)(<span class="ide">msg</span>: <span class="str">&quot;Missing one/some mandatory args&quot;</span>, <span class="ide">parent</span>: <span class="kwd">nil</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> <span class="ide">parseOnly</span> <span class="kwd">or</span></div></div><div class="line"><div class="line-content">      <span class="kwd">not</span> (<span class="kwd">cast</span>[<span class="ide">pointer</span>](<span class="ide">setByP</span>) <span class="op">==</span> <span class="ide">cgSetByParseNil</span>) <span class="kwd">and</span></div></div><div class="line"><div class="line-content">      <span class="num">0</span> <span class="op">&lt;</span> <span class="ide">numOfStatus</span>(<span class="ide">setByP</span>[], <span class="ide">ClNoCall</span>):</div></div><div class="line"><div class="line-content">      <span class="kwd">return</span></div></div><div class="line"><div class="line-content">    <span class="ide">x</span>(<span class="ide">fooParamDispatch</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="kwd">try</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">dispatchx</span>(<span class="ide">mergeParams</span>([<span class="str">&quot;&quot;</span>], <span class="ide">commandLineParams</span>()), <span class="ide">clUse</span>, <span class="str">&quot;&quot;</span>, <span class="ide">false</span>, <span class="ide">false</span>,</div></div><div class="line"><div class="line-content">              <span class="ide">false</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">quit</span>(<span class="num">0</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">except</span> <span class="ide">HelpOnly</span>, <span class="ide">VersionOnly</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">quit</span>(<span class="num">0</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">except</span> <span class="ide">ParseError</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">quit</span>(<span class="ide">cgParseErrorExitCode</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">cligenScope</span>(<span class="ide">clCfg</span>)</div></div>  </code></pre>
+<pre><code>
+<span class="hljs-keyword">proc</span> cligenScope(cf`gensym2: <span class="hljs-type">ClCfg</span>) =
+  <span class="hljs-keyword">case</span> cf`gensym2.sigPIPE
+  <span class="hljs-keyword">of</span> spRaise:
+    <span class="hljs-keyword">discard</span>
+  <span class="hljs-keyword">of</span> spPass:
+    <span class="hljs-type">SIGPIPE_pass</span>()
+  <span class="hljs-keyword">of</span> spIsOk:
+    <span class="hljs-type">SIGPIPE_isOk</span>()
+  <span class="hljs-keyword">if</span> (
+    <span class="hljs-keyword">not</span> (<span class="hljs-keyword">cast</span>[<span class="hljs-type">pointer</span>](cgVarSeqStrNil) == cgVarSeqStrNil)):
+  <span class="hljs-keyword">proc</span> dispatchx(cmdline: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] = mergeParams(@[<span class="hljs-string">"x"</span>]); usage = clUse;
+                 prefix = <span class="hljs-string">""</span>; parseOnly = <span class="hljs-literal">false</span>; skipHelp = <span class="hljs-literal">false</span>; noHdr = <span class="hljs-literal">false</span>) =
+    <span class="hljs-meta">{.push, hint[XDeclaredButNotUsed]: false.}</span>
+    <span class="hljs-keyword">var</span> ap: <span class="hljs-type">ArgcvtParams</span>
+    ap.val4req = cf`gensym2.hTabVal4req
+    <span class="hljs-keyword">let</span> shortH`gensym4 = <span class="hljs-string">"h"</span>
+    <span class="hljs-keyword">var</span> allParams: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] = <span class="hljs-keyword">if</span> (
+      <span class="hljs-number">0</span> &lt; len(cf`gensym2.helpSyntax)): @[<span class="hljs-string">"help"</span>, <span class="hljs-string">"help-syntax"</span>] <span class="hljs-keyword">else</span>: @[<span class="hljs-string">"help"</span>]
+    <span class="hljs-keyword">var</span> crbt: <span class="hljs-type">CritBitTree</span>[<span class="hljs-type">string</span>]
+    incl(crbt, optionNormalize(<span class="hljs-string">"help"</span>, <span class="hljs-string">"_-"</span>), <span class="hljs-string">"help"</span>)
+    <span class="hljs-keyword">if</span> (
+      <span class="hljs-number">0</span> &lt; len(cf`gensym2.helpSyntax)):
+      incl(crbt, optionNormalize(<span class="hljs-string">"help-syntax"</span>, <span class="hljs-string">"_-"</span>), <span class="hljs-string">"help-syntax"</span>)
+    <span class="hljs-keyword">var</span> mand: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]
+    <span class="hljs-keyword">var</span> tab: <span class="hljs-type">TextTab</span> = @[]
+    <span class="hljs-keyword">let</span> helpHelpRow`gensym4 = @[<span class="hljs-string">"-"</span> &amp; shortH`gensym4 &amp; <span class="hljs-string">", --help"</span>, <span class="hljs-string">""</span>, <span class="hljs-string">""</span>,
+                                (<span class="hljs-string">"help"</span>, <span class="hljs-string">"print this cligen-erated help"</span>)[<span class="hljs-number">1</span>]]
+    <span class="hljs-keyword">if</span> skipHelp:
+      <span class="hljs-keyword">if</span>
+        <span class="hljs-keyword">not</span> (shortH`gensym4 == <span class="hljs-string">"h"</span>) <span class="hljs-keyword">and</span>
+        <span class="hljs-keyword">not</span> ((<span class="hljs-string">"help"</span>, <span class="hljs-string">"print this cligen-erated help"</span>)[<span class="hljs-number">1</span>] ==
+            cf`gensym2.hTabSuppress):
+        add(tab, helpHelpRow`gensym4)
+    <span class="hljs-keyword">elif</span>
+      <span class="hljs-keyword">not</span> ((<span class="hljs-string">"help"</span>, <span class="hljs-string">"print this cligen-erated help"</span>)[<span class="hljs-number">1</span>] ==
+          cf`gensym2.hTabSuppress):
+      add(tab, helpHelpRow`gensym4)
+    <span class="hljs-keyword">if</span>
+      <span class="hljs-number">0</span> &lt; len(cf`gensym2.helpSyntax) <span class="hljs-keyword">and</span>
+      <span class="hljs-keyword">not</span> ((<span class="hljs-string">"help-syntax"</span>, <span class="hljs-string">"advanced: prepend,plurals,.."</span>)[<span class="hljs-number">1</span>] ==
+          cf`gensym2.hTabSuppress) <span class="hljs-keyword">and</span>
+        <span class="hljs-keyword">not</span> skipHelp:
+      add(tab, @[<span class="hljs-string">"--help-syntax"</span>, <span class="hljs-string">""</span>, <span class="hljs-string">""</span>,
+                 (<span class="hljs-string">"help-syntax"</span>, <span class="hljs-string">"advanced: prepend,plurals,.."</span>)[<span class="hljs-number">1</span>]])
+    ap.shortNoVal = {shortH`gensym4[<span class="hljs-number">0</span>]}
+    ap.longNoVal = @[<span class="hljs-string">"help"</span>, <span class="hljs-string">"help-syntax"</span>]
+    <span class="hljs-keyword">let</span> setByP: <span class="hljs-keyword">ptr</span> <span class="hljs-type">seq</span>[<span class="hljs-type">ClParse</span>] = cgSetByParseNil
+    <span class="hljs-keyword">proc</span> mayRend(x`gensym4: <span class="hljs-type">string</span>): <span class="hljs-type">string</span> =
+      <span class="hljs-built_in">result</span> = <span class="hljs-keyword">if</span> (
+        <span class="hljs-keyword">not</span> (cf`gensym2.render == <span class="hljs-keyword">nil</span>)): cf`gensym2.render(x`gensym4)
+      <span class="hljs-keyword">else</span>:
+        x`gensym4
+
+    <span class="hljs-keyword">if</span> (
+      <span class="hljs-number">0</span> &lt; len(cf`gensym2.version)):
+      add(allParams, <span class="hljs-string">"version"</span>)
+      incl(crbt, optionNormalize(<span class="hljs-string">"version"</span>, <span class="hljs-string">"_-"</span>), <span class="hljs-string">"version"</span>)
+      ap.parNm = <span class="hljs-string">"version"</span>
+      ap.parSh = <span class="hljs-string">"\x00"</span>
+      ap.parReq = <span class="hljs-number">0</span>
+      ap.parRend = (<span class="hljs-string">"version"</span>, <span class="hljs-string">"print version"</span>)[<span class="hljs-number">0</span>]
+      <span class="hljs-keyword">if</span> (
+        <span class="hljs-keyword">not</span> ((<span class="hljs-string">"version"</span>, <span class="hljs-string">"print version"</span>)[<span class="hljs-number">1</span>] == cf`gensym2.hTabSuppress)):
+        add(tab, argHelp(<span class="hljs-literal">false</span>, ap) &amp; (<span class="hljs-string">"version"</span>, <span class="hljs-string">"print version"</span>)[<span class="hljs-number">1</span>])
+    <span class="hljs-keyword">var</span> fooParamDispatch = 'x'
+    <span class="hljs-keyword">var</span> fooParamDefault = fooParamDispatch
+    ap.parNm = <span class="hljs-string">"foo"</span>
+    ap.parSh = <span class="hljs-string">"f"</span>
+    ap.parReq = <span class="hljs-number">0</span>
+    ap.parRend = <span class="hljs-keyword">if</span> (
+      <span class="hljs-literal">false</span>): <span class="hljs-string">""</span> <span class="hljs-keyword">else</span>: helpCase(<span class="hljs-string">"foo"</span>, clLongOpt)
+    <span class="hljs-keyword">let</span> descr`gensym6 = getDescription(fooParamDispatch, <span class="hljs-string">"foo"</span>, <span class="hljs-string">""</span>)
+    <span class="hljs-keyword">if</span> (
+      <span class="hljs-keyword">not</span> (descr`gensym6 == cf`gensym2.hTabSuppress)):
+      add(tab, argHelp(fooParamDispatch, ap) &amp; mayRend(descr`gensym6))
+    <span class="hljs-keyword">if</span> (
+      <span class="hljs-keyword">not</span> (ap.parReq == <span class="hljs-number">0</span>)):
+      tab[<span class="hljs-type">BackwardsIndex</span>(<span class="hljs-number">1</span>)][<span class="hljs-number">2</span>] = ap.val4req
+    incl(crbt, optionNormalize(<span class="hljs-string">"foo"</span>, <span class="hljs-string">"_-"</span>), move(ap.parRend))
+    add(allParams, helpCase(<span class="hljs-string">"foo"</span>, clLongOpt))
+    <span class="hljs-keyword">let</span> ww`gensym7 = wrapWidth(cf`gensym2.widthEnv, ttyWidth)
+    <span class="hljs-keyword">let</span> indentDoc`gensym7 = addPrefix(prefix, wrap(mayRend(<span class="hljs-string">""</span>), ww`gensym7, <span class="hljs-number">3</span>,
+        len(prefix)))
+    <span class="hljs-keyword">proc</span> hl(tag`gensym7, val`gensym7: <span class="hljs-type">string</span>): <span class="hljs-type">string</span> =
+      <span class="hljs-built_in">result</span> = getOrDefault(cf`gensym2.helpAttr, tag`gensym7, <span class="hljs-string">""</span>) &amp; val`gensym7 &amp;
+          getOrDefault(cf`gensym2.helpAttrOff, tag`gensym7, <span class="hljs-string">""</span>)
+
+    <span class="hljs-keyword">let</span> use`gensym7 = <span class="hljs-keyword">if</span> noHdr: <span class="hljs-keyword">if</span> (
+      <span class="hljs-number">0</span> &lt; len(cf`gensym2.use)): cf`gensym2.use
+    <span class="hljs-keyword">else</span>:
+      usage
+     <span class="hljs-keyword">else</span>: <span class="hljs-keyword">if</span> (
+      <span class="hljs-number">0</span> &lt; len(cf`gensym2.useHdr)): cf`gensym2.useHdr <span class="hljs-keyword">else</span>: clUseHdr &amp;
+        <span class="hljs-keyword">if</span> (
+      <span class="hljs-number">0</span> &lt; len(cf`gensym2.use)): cf`gensym2.use <span class="hljs-keyword">else</span>: usage
+    ap.help = use`gensym7 %
+        [<span class="hljs-string">"doc"</span>, hl(<span class="hljs-string">"doc"</span>, indentDoc`gensym7), <span class="hljs-string">"command"</span>, hl(<span class="hljs-string">"cmd"</span>, <span class="hljs-string">"x"</span>), <span class="hljs-string">"args"</span>,
+         hl(<span class="hljs-string">"args"</span>, <span class="hljs-string">"[optional-params] "</span>), <span class="hljs-string">"options"</span>, addPrefix(prefix &amp; <span class="hljs-string">"  "</span>, alignTable(
+        tab, <span class="hljs-number">2</span> * len(prefix) + <span class="hljs-number">2</span>, cf`gensym2.hTabColGap, cf`gensym2.hTabMinLast,
+        cf`gensym2.hTabRowSep, toInts(cf`gensym2.hTabCols), onCols(cf`gensym2),
+        offCols(cf`gensym2), <span class="hljs-string">""</span>, ww`gensym7, printedLen))]
+    <span class="hljs-keyword">if</span>
+      <span class="hljs-number">0</span> &lt; len(ap.help) <span class="hljs-keyword">and</span>
+      <span class="hljs-keyword">not</span> (ap.help[<span class="hljs-type">BackwardsIndex</span>(<span class="hljs-number">1</span>)] == '\n'):
+      ap.help &amp;= <span class="hljs-string">"\n"</span>
+    <span class="hljs-keyword">if</span> (
+      <span class="hljs-number">0</span> &lt; len(prefix)):
+      ap.help = addPrefix(prefix, ap.help)
+    <span class="hljs-keyword">var</span> keyCount = initCountTable(<span class="hljs-number">32</span>)
+    <span class="hljs-keyword">proc</span> parser(args`gensym17 = cmdline; provideDflAlias = <span class="hljs-literal">true</span>) =
+      <span class="hljs-keyword">var</span> posNo = <span class="hljs-number">0</span>
+      <span class="hljs-keyword">var</span> p = initOptParser(args`gensym17, ap.shortNoVal, ap.longNoVal,
+                            cf`gensym2.reqSep, cf`gensym2.sepChars,
+                            cf`gensym2.opChars, @[], cf`gensym2.longPfxOk,
+                            cf`gensym2.stopPfxOk)
+      <span class="hljs-keyword">while</span> <span class="hljs-literal">true</span>:
+        next(p)
+        <span class="hljs-keyword">if</span> p.kind == cmdEnd:
+          <span class="hljs-keyword">break</span>
+        <span class="hljs-keyword">if</span> p.kind == cmdError:
+          <span class="hljs-keyword">if</span> (
+            <span class="hljs-keyword">not</span> (<span class="hljs-keyword">cast</span>[<span class="hljs-type">pointer</span>](setByP) == cgSetByParseNil)):
+            add(setByP[], (<span class="hljs-string">""</span>, <span class="hljs-string">""</span>, move(p.message), clParseOptErr))
+          <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> parseOnly:
+            write(<span class="hljs-built_in">stderr</span>, [p.message, <span class="hljs-string">"\n"</span>])
+          <span class="hljs-keyword">break</span>
+        <span class="hljs-keyword">case</span> p.kind
+        <span class="hljs-keyword">of</span> cmdLongOption, cmdShortOption:
+          <span class="hljs-keyword">case</span> <span class="hljs-keyword">if</span> p.kind == cmdLongOption: lengthen(crbt, p.key,
+              cf`gensym2.longPfxOk)
+          <span class="hljs-keyword">else</span>:
+            p.key
+          <span class="hljs-keyword">of</span> <span class="hljs-string">"help"</span>, <span class="hljs-string">"h"</span>:
+            <span class="hljs-keyword">if</span> (
+              <span class="hljs-keyword">not</span> (<span class="hljs-keyword">cast</span>[<span class="hljs-type">pointer</span>](setByP) == cgSetByParseNil)):
+              add(setByP[], (<span class="hljs-string">"help"</span>, <span class="hljs-string">""</span>, ap.help, clHelpOnly))
+            <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> parseOnly:
+              write(<span class="hljs-built_in">stdout</span>, ap.help)
+              <span class="hljs-keyword">raise</span>
+                (<span class="hljs-keyword">ref</span> <span class="hljs-type">HelpOnly</span>)(msg: <span class="hljs-string">""</span>, parent: <span class="hljs-keyword">nil</span>)
+          <span class="hljs-keyword">of</span> <span class="hljs-string">"helpsyntax"</span>:
+            <span class="hljs-keyword">if</span> (
+              <span class="hljs-keyword">not</span> (<span class="hljs-keyword">cast</span>[<span class="hljs-type">pointer</span>](setByP) == cgSetByParseNil)):
+              add(setByP[],
+                  (<span class="hljs-string">"helpsyntax"</span>, <span class="hljs-string">""</span>, cf`gensym2.helpSyntax, clHelpOnly))
+            <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> parseOnly:
+              write(<span class="hljs-built_in">stdout</span>, cf`gensym2.helpSyntax)
+              <span class="hljs-keyword">raise</span>
+                (<span class="hljs-keyword">ref</span> <span class="hljs-type">HelpOnly</span>)(msg: <span class="hljs-string">""</span>, parent: <span class="hljs-keyword">nil</span>)
+          <span class="hljs-keyword">of</span> <span class="hljs-string">"version"</span>, <span class="hljs-string">"\x00"</span>:
+            <span class="hljs-keyword">if</span> (
+              <span class="hljs-keyword">not</span> (<span class="hljs-keyword">cast</span>[<span class="hljs-type">pointer</span>](setByP) == cgSetByParseNil)):
+              add(setByP[], (<span class="hljs-string">"version"</span>, <span class="hljs-string">""</span>, cf`gensym2.version, clVersionOnly))
+            <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> parseOnly:
+              <span class="hljs-keyword">if</span> (
+                <span class="hljs-number">0</span> &lt; len(cf`gensym2.version)):
+                write(<span class="hljs-built_in">stdout</span>, [cf`gensym2.version, <span class="hljs-string">"\n"</span>])
+                <span class="hljs-keyword">raise</span>
+                  (<span class="hljs-keyword">ref</span> <span class="hljs-type">VersionOnly</span>)(msg: <span class="hljs-string">""</span>, parent: <span class="hljs-keyword">nil</span>)
+              <span class="hljs-keyword">else</span>:
+                write(<span class="hljs-built_in">stdout</span>, <span class="hljs-string">"Unknown version\n"</span>)
+                <span class="hljs-keyword">raise</span>
+                  (<span class="hljs-keyword">ref</span> <span class="hljs-type">VersionOnly</span>)(msg: <span class="hljs-string">""</span>, parent: <span class="hljs-keyword">nil</span>)
+          <span class="hljs-keyword">of</span> <span class="hljs-string">"foo"</span>, <span class="hljs-string">"f"</span>:
+            ap.key = p.key
+            ap.val = p.val
+            ap.sep = p.sep
+            ap.parNm = <span class="hljs-string">"foo"</span>
+            ap.parRend = helpCase(<span class="hljs-string">"foo"</span>, clLongOpt)
+            inc(keyCount, <span class="hljs-string">"foo"</span>, <span class="hljs-number">1</span>)
+            ap.parCount = keyCount[<span class="hljs-string">"foo"</span>]
+            <span class="hljs-keyword">if</span> (
+              <span class="hljs-keyword">not</span> (<span class="hljs-keyword">cast</span>[<span class="hljs-type">pointer</span>](setByP) == cgSetByParseNil)):
+              <span class="hljs-keyword">if</span> argParse(fooParamDispatch, fooParamDefault, ap):
+                add(setByP[], (<span class="hljs-string">"foo"</span>, move(p.val), <span class="hljs-string">""</span>, clOk))
+              <span class="hljs-keyword">else</span>:
+                add(setByP[], (<span class="hljs-string">"foo"</span>, move(p.val),
+                               <span class="hljs-string">"Cannot parse arg to "</span> &amp; ap.key, clBadVal))
+            <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> parseOnly:
+              <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> argParse(fooParamDispatch, fooParamDefault, ap):
+                write(<span class="hljs-built_in">stderr</span>, ap.msg)
+                <span class="hljs-keyword">raise</span>
+                  (<span class="hljs-keyword">ref</span> <span class="hljs-type">ParseError</span>)(msg: <span class="hljs-string">"Cannot parse arg to "</span> &amp; ap.key,
+                                   parent: <span class="hljs-keyword">nil</span>)
+            <span class="hljs-keyword">discard</span> delItem(mand, <span class="hljs-string">"foo"</span>)
+          <span class="hljs-keyword">of</span> <span class="hljs-string">""</span>:
+            <span class="hljs-keyword">let</span> ks`gensym13 = valsWithPfx(crbt, p.key)
+            <span class="hljs-keyword">let</span> msg`gensym13 = <span class="hljs-string">"Ambiguous long option prefix \"$1\" matches:\n  $2 "</span> %
+                [p.key, join(ks`gensym13, <span class="hljs-string">"\n  "</span>)] &amp;
+                <span class="hljs-string">"\nRun with --help for more details.\n"</span>
+            <span class="hljs-keyword">if</span> (
+              <span class="hljs-keyword">not</span> (<span class="hljs-keyword">cast</span>[<span class="hljs-type">pointer</span>](setByP) == cgSetByParseNil)):
+              add(setByP[], (move(p.key), move(p.val), msg`gensym13, clBadKey))
+            <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> parseOnly:
+              write(<span class="hljs-built_in">stderr</span>, msg`gensym13)
+              <span class="hljs-keyword">raise</span>
+                (<span class="hljs-keyword">ref</span> <span class="hljs-type">ParseError</span>)(msg: <span class="hljs-string">"Unknown option"</span>, parent: <span class="hljs-keyword">nil</span>)
+          <span class="hljs-keyword">else</span>:
+            <span class="hljs-keyword">var</span>
+              mb`gensym14: <span class="hljs-type">string</span>
+              k`gensym14: <span class="hljs-type">string</span>
+            k`gensym14 = <span class="hljs-string">"short"</span>
+            <span class="hljs-keyword">if</span> p.kind == cmdLongOption:
+              k`gensym14 = <span class="hljs-string">"long"</span>
+              <span class="hljs-keyword">var</span> idNorm`gensym14: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]
+              <span class="hljs-keyword">for</span> id`gensym14 <span class="hljs-keyword">in</span> items(allParams):
+                add(idNorm`gensym14, optionNormalize(id`gensym14, <span class="hljs-string">"_-"</span>))
+              <span class="hljs-keyword">let</span> sugg`gensym14 = suggestions(optionNormalize(p.key, <span class="hljs-string">"_-"</span>),
+                  idNorm`gensym14, allParams, <span class="hljs-number">3</span>, C(<span class="hljs-number">4</span>))
+              <span class="hljs-keyword">if</span> (
+                <span class="hljs-number">0</span> &lt; len(sugg`gensym14)):
+                mb`gensym14 &amp;=
+                    <span class="hljs-string">"Maybe you meant one of:\n\t"</span> &amp; join(sugg`gensym14, <span class="hljs-string">" "</span>) &amp;
+                    <span class="hljs-string">"\n\n"</span>
+            <span class="hljs-keyword">let</span> msg`gensym14 = <span class="hljs-string">"Unknown "</span> &amp; k`gensym14 &amp; <span class="hljs-string">" option: \""</span> &amp; p.key &amp;
+                <span class="hljs-string">"\"\n\n"</span> &amp;
+                mb`gensym14 &amp;
+                <span class="hljs-string">"Run with --help for full usage.\n"</span>
+            <span class="hljs-keyword">if</span> (
+              <span class="hljs-keyword">not</span> (<span class="hljs-keyword">cast</span>[<span class="hljs-type">pointer</span>](setByP) == cgSetByParseNil)):
+              add(setByP[], (move(p.key), move(p.val), msg`gensym14, clBadKey))
+            <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> parseOnly:
+              write(<span class="hljs-built_in">stderr</span>, msg`gensym14)
+              <span class="hljs-keyword">raise</span>
+                (<span class="hljs-keyword">ref</span> <span class="hljs-type">ParseError</span>)(msg: <span class="hljs-string">"Unknown option"</span>, parent: <span class="hljs-keyword">nil</span>)
+        <span class="hljs-keyword">else</span>:
+          <span class="hljs-keyword">let</span> msg`gensym15 = <span class="hljs-string">"Unexpected non-option "</span> &amp; $p.key
+          <span class="hljs-keyword">if</span> (
+            <span class="hljs-keyword">not</span> (<span class="hljs-keyword">cast</span>[<span class="hljs-type">pointer</span>](setByP) == cgSetByParseNil)):
+            add(setByP[],
+                (move(ap.key), move(p.val), msg`gensym15, clNonOption))
+          <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> parseOnly:
+            write(<span class="hljs-built_in">stderr</span>, <span class="hljs-string">"x does not expect non-option arguments at \""</span> &amp;
+                $p.key &amp;
+                <span class="hljs-string">"\".\nRun with --help for full usage.\n"</span>)
+            <span class="hljs-keyword">raise</span>
+              (<span class="hljs-keyword">ref</span> <span class="hljs-type">ParseError</span>)(msg: msg`gensym15, parent: <span class="hljs-keyword">nil</span>)
+
+    <span class="hljs-meta">{.pop.}</span>
+    parser(cmdline, <span class="hljs-literal">true</span>)
+    <span class="hljs-keyword">if</span> (
+      <span class="hljs-number">0</span> &lt; len(mand)):
+      <span class="hljs-keyword">if</span> (
+        <span class="hljs-keyword">not</span> (<span class="hljs-keyword">cast</span>[<span class="hljs-type">pointer</span>](setByP) == cgSetByParseNil)):
+        <span class="hljs-keyword">for</span> m`gensym17 <span class="hljs-keyword">in</span> items(mand):
+          add(setByP[], (m`gensym17, <span class="hljs-string">""</span>, <span class="hljs-string">"Missing "</span> &amp; m`gensym17, clMissing))
+      <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> parseOnly:
+        write(<span class="hljs-built_in">stderr</span>, <span class="hljs-string">"Missing these required parameters:\n"</span>)
+        <span class="hljs-keyword">for</span> m`gensym17 <span class="hljs-keyword">in</span> items(mand):
+          write(<span class="hljs-built_in">stderr</span>, [<span class="hljs-string">"  "</span>, m`gensym17, <span class="hljs-string">"\n"</span>])
+        write(<span class="hljs-built_in">stderr</span>, <span class="hljs-string">"Run command with --help for more details.\n"</span>)
+        <span class="hljs-keyword">raise</span>
+          (<span class="hljs-keyword">ref</span> <span class="hljs-type">ParseError</span>)(msg: <span class="hljs-string">"Missing one/some mandatory args"</span>, parent: <span class="hljs-keyword">nil</span>)
+    <span class="hljs-keyword">if</span> parseOnly <span class="hljs-keyword">or</span>
+      <span class="hljs-keyword">not</span> (<span class="hljs-keyword">cast</span>[<span class="hljs-type">pointer</span>](setByP) == cgSetByParseNil) <span class="hljs-keyword">and</span>
+      <span class="hljs-number">0</span> &lt; numOfStatus(setByP[], <span class="hljs-type">ClNoCall</span>):
+      <span class="hljs-keyword">return</span>
+    x(fooParamDispatch)
+
+  <span class="hljs-keyword">try</span>:
+    dispatchx(mergeParams([<span class="hljs-string">""</span>], commandLineParams()), clUse, <span class="hljs-string">""</span>, <span class="hljs-literal">false</span>, <span class="hljs-literal">false</span>,
+              <span class="hljs-literal">false</span>)
+    quit(<span class="hljs-number">0</span>)
+  <span class="hljs-keyword">except</span> <span class="hljs-type">HelpOnly</span>, <span class="hljs-type">VersionOnly</span>:
+    quit(<span class="hljs-number">0</span>)
+  <span class="hljs-keyword">except</span> <span class="hljs-type">ParseError</span>:
+    quit(cgParseErrorExitCode)
+
+
+cligenScope(clCfg)
+
+</code></pre>
 <ul>
 <li>Cligen can not compile for JavaScript targets.</li>
 <li>Uses <code>cast</code>, <code>ref</code>, <code>nil</code>, <code>addr</code>, unsafe code, etc.</li>
 <li>Run-time string concatenations <code>&amp;</code>.</li>
 <li>Several <code>for</code> loops.</li>
 <li>Several <code>import</code> and <code>export</code> from stdlib, several public symbols.</li>
-<li>  <a href="https://github.com/juancarlospaco/cliche/blob/nim/examples/example_cligen_err.nim">Wont work with   <code>template</code>,   <code>macro</code>, anonimous   <code>func</code>.</a></li>
+<li><a href="https://github.com/juancarlospaco/cliche/blob/nim/examples/example_cligen_err.nim">Wont work with <code>template</code>, <code>macro</code>, anonimous <code>func</code>.</a></li>
 <li>Abbreviated CLI arguments (<code>--bar</code> is duplicated as <code>-b</code> too?).</li>
-<li>  <a href="https://github.com/juancarlospaco/cliche/blob/nim/examples/cligen_compilation.md#c-compilation-warnings-in-cligen">C Compilation warnings.</a></li>
+<li><a href="https://github.com/juancarlospaco/cliche/blob/nim/examples/cligen_compilation.md#c-compilation-warnings-in-cligen">C Compilation warnings.</a></li>
 <li>API enforces to use <code>proc</code>.</li>
 </ul>
 <p>Lets use Cliche:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">std</span><span class="op">/</span>[<span class="ide">macros</span>, <span class="ide">os</span>, <span class="ide">strutils</span>], <span class="ide">cliche</span></div></div><div class="line"><div class="line-content"><span class="ide">expandMacros</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">commandLineParams</span>()<span class="op">.</span><span class="ide">getOpt</span> (<span class="ide">foo</span>: 'x')</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">foo</span> <span class="op">==</span> 'z'</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> std/[macros, os, strutils], cliche
+expandMacros:
+  commandLineParams().getOpt (foo: 'x')
+doAssert foo == 'z'</code></pre>
 <p>Expands to:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">foo</span> <span class="op">=</span> 'x'</div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">v</span> <span class="kwd">in</span> <span class="ide">commandLineParams</span>():</div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">sepPos</span>: <span class="ide">int</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">k</span>, <span class="ide">b</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> <span class="kwd">not</span>(<span class="ide">v</span><span class="op">.</span><span class="ide">len</span> <span class="op">&gt;</span> <span class="num">3</span>) <span class="kwd">or</span> <span class="ide">v</span>[<span class="num">0</span>] <span class="op">!=</span> '-'  <span class="kwd">or</span> <span class="ide">v</span>[<span class="num">1</span>] <span class="op">!=</span> '-': <span class="kwd">continue</span></div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> <span class="ide">v</span><span class="op">.</span><span class="ide">len</span> <span class="op">==</span> <span class="num">6</span> <span class="kwd">and</span> <span class="ide">v</span>[<span class="num">0</span>] <span class="op">==</span> 'h' <span class="kwd">and</span> <span class="ide">v</span>[<span class="num">1</span>] <span class="op">==</span> 'e' <span class="kwd">and</span> <span class="ide">v</span>[<span class="num">2</span>] <span class="op">==</span> 'l' <span class="kwd">and</span> <span class="ide">v</span>[<span class="num">3</span>] <span class="op">==</span> 'p':</div></div><div class="line"><div class="line-content">    <span class="ide">quit</span>(<span class="ide">apiExplained</span>, <span class="num">0</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> <span class="ide">len</span>(<span class="ide">v</span>) <span class="op">==</span> <span class="num">8</span> <span class="kwd">and</span> <span class="ide">v</span>[<span class="num">2</span>] <span class="op">==</span> 'x' <span class="kwd">and</span> <span class="ide">v</span>[<span class="num">3</span>] <span class="op">==</span> 'd' <span class="kwd">and</span> <span class="ide">v</span>[<span class="num">4</span>] <span class="op">==</span> 'e' <span class="kwd">and</span> <span class="ide">v</span>[<span class="num">5</span>] <span class="op">==</span> 'b' <span class="kwd">and</span> <span class="ide">v</span>[<span class="num">6</span>] <span class="op">==</span> 'u' <span class="kwd">and</span> <span class="ide">v</span>[<span class="num">7</span>] <span class="op">==</span> 'g':</div></div><div class="line"><div class="line-content">    <span class="ide">quit</span>(<span class="ide">debuginfos</span>, <span class="num">0</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">for</span> <span class="ide">x</span> <span class="kwd">in</span> <span class="num">2</span> <span class="op">..</span> <span class="ide">v</span><span class="op">.</span><span class="ide">len</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> <span class="ide">v</span>[<span class="ide">x</span>] <span class="op">==</span> '=':</div></div><div class="line"><div class="line-content">      <span class="ide">sepPos</span> <span class="op">=</span> <span class="ide">x</span></div></div><div class="line"><div class="line-content">      <span class="kwd">break</span></div></div><div class="line"><div class="line-content">  <span class="ide">k</span> <span class="op">=</span> <span class="ide">v</span>[<span class="num">2</span> <span class="op">..&lt;</span> <span class="ide">sepPos</span>]</div></div><div class="line"><div class="line-content">  <span class="ide">b</span> <span class="op">=</span> <span class="ide">v</span>[<span class="ide">sepPos</span> <span class="op">..</span> <span class="op">^</span><span class="num">1</span>]</div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> <span class="ide">k</span><span class="op">.</span><span class="ide">len</span> <span class="op">==</span> <span class="num">3</span> <span class="kwd">and</span> <span class="ide">k</span>[<span class="num">0</span>] <span class="op">==</span> 'f' <span class="kwd">and</span> <span class="ide">k</span>[<span class="num">1</span>] <span class="op">==</span> 'o' <span class="kwd">and</span> <span class="ide">k</span>[<span class="num">2</span>] <span class="op">==</span> 'o':</div></div><div class="line"><div class="line-content">    <span class="ide">foo</span> <span class="op">=</span> <span class="ide">char</span>(<span class="ide">b</span>[<span class="num">0</span>])</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">var</span> foo = 'x'
+<span class="hljs-keyword">for</span> v <span class="hljs-keyword">in</span> commandLineParams():
+  <span class="hljs-keyword">var</span> sepPos: <span class="hljs-type">int</span>
+  <span class="hljs-keyword">var</span> k, b: <span class="hljs-type">string</span>
+  <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span>(v.len &gt; <span class="hljs-number">3</span>) <span class="hljs-keyword">or</span> v[<span class="hljs-number">0</span>] != '-'  <span class="hljs-keyword">or</span> v[<span class="hljs-number">1</span>] != '-': <span class="hljs-keyword">continue</span>
+  <span class="hljs-keyword">if</span> v.len == <span class="hljs-number">6</span> <span class="hljs-keyword">and</span> v[<span class="hljs-number">0</span>] == 'h' <span class="hljs-keyword">and</span> v[<span class="hljs-number">1</span>] == 'e' <span class="hljs-keyword">and</span> v[<span class="hljs-number">2</span>] == 'l' <span class="hljs-keyword">and</span> v[<span class="hljs-number">3</span>] == 'p':
+    quit(apiExplained, <span class="hljs-number">0</span>)
+  <span class="hljs-keyword">if</span> len(v) == <span class="hljs-number">8</span> <span class="hljs-keyword">and</span> v[<span class="hljs-number">2</span>] == 'x' <span class="hljs-keyword">and</span> v[<span class="hljs-number">3</span>] == 'd' <span class="hljs-keyword">and</span> v[<span class="hljs-number">4</span>] == 'e' <span class="hljs-keyword">and</span> v[<span class="hljs-number">5</span>] == 'b' <span class="hljs-keyword">and</span> v[<span class="hljs-number">6</span>] == 'u' <span class="hljs-keyword">and</span> v[<span class="hljs-number">7</span>] == 'g':
+    quit(debuginfos, <span class="hljs-number">0</span>)
+  <span class="hljs-keyword">for</span> x <span class="hljs-keyword">in</span> <span class="hljs-number">2</span> .. v.len:
+    <span class="hljs-keyword">if</span> v[x] == '=':
+      sepPos = x
+      <span class="hljs-keyword">break</span>
+  k = v[<span class="hljs-number">2</span> ..&lt; sepPos]
+  b = v[sepPos .. ^<span class="hljs-number">1</span>]
+  <span class="hljs-keyword">if</span> k.len == <span class="hljs-number">3</span> <span class="hljs-keyword">and</span> k[<span class="hljs-number">0</span>] == 'f' <span class="hljs-keyword">and</span> k[<span class="hljs-number">1</span>] == 'o' <span class="hljs-keyword">and</span> k[<span class="hljs-number">2</span>] == 'o':
+    foo = <span class="hljs-type">char</span>(b[<span class="hljs-number">0</span>])</code></pre>
 <ul>
 <li>Cliche works for JavaScript targets <a href="https://github.com/juancarlospaco/nodejs#alternative-stdlib-for-nim-for-nodejsjavascript-targets">(Use with nodejs package)</a>.</li>
 <li>No <code>cast</code>, no <code>ref</code>, no <code>nil</code>, no <code>addr</code>, no unsafe code.</li>
@@ -123,8 +542,9 @@
 <li>Supports <code>enum</code>, <code>Positive</code>, <code>Natural</code>, <code>BiggestUInt</code>, <code>BiggestInt</code>, <code>BiggestFloat</code>, <code>byte</code>, <code>cint</code>, <code>cfloat</code>.</li>
 <li>Fallbacks for values: static default :arrow_right: env var :arrow_right: command line</li>
 </ul>
-<h1>Stars</h1>
-<p><img src="https://starchart.cc/juancarlospaco/cliche.svg" style="max-width: 100%;" alt="" />:star: <a href="https://github.com/juancarlospaco" title="2022-02-16">@juancarlospaco</a>
+<h1 id="readme-stars">Stars</h1>
+<p><img src="https://starchart.cc/juancarlospaco/cliche.svg" alt="" loading="lazy" />
+:star: <a href="https://github.com/juancarlospaco" title="2022-02-16">@juancarlospaco</a>
 :star: <a href="https://github.com/nikitavoloboev" title="2022-02-16">@nikitavoloboev</a>
 :star: <a href="https://github.com/zargot" title="2022-02-22">@zargot</a>
 :star: <a href="https://github.com/artemklevtsov" title="2022-02-23">@artemklevtsov</a>
@@ -214,82 +634,28 @@
 :star: <a href="https://github.com/am-zed" title="2024-07-23">@am-zed</a>	
 :star: <a href="https://github.com/g5becks" title="2024-09-04">@g5becks</a>	
 :star: <a href="https://github.com/suryan" title="2024-10-04">@suryan</a>	
-:star: <a href="https://github.com/zaits07" title="2025-01-11">@zaits07</a></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+:star: <a href="https://github.com/zaits07" title="2025-01-11">@zaits07</a>	
+:star: <a href="https://github.com/titanomachy" title="2025-02-25">@titanomachy</a>	
+:star: <a href="https://github.com/nimelias" title="2025-03-26">@nimelias</a>	
+:star: <a href="https://github.com/aocoronel" title="2025-08-31">@aocoronel</a>	
+:star: <a href="https://github.com/emansije" title="2026-01-18">@emansije</a>	
+:star: <a href="https://github.com/buffmomoeveryday" title="2026-04-19">@buffmomoeveryday</a>	
+:star: <a href="https://github.com/Ignatz-CastroR" title="2026-09-07">@Ignatz-CastroR</a>	
+:star: <a href="https://github.com/CacinieP" title="2026-09-18">@CacinieP</a>	</p>
 
-                
-                    <p> <a href="https://github.com/juancarlospaco/cliche">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

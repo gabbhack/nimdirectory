@@ -1,259 +1,322 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>madam · Nim Package Directory</title>
+  <meta name="description" content="Local webserver for Design Prototyping and Front-end Development">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/madam.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="madam · Nim Package Directory">
+  <meta property="og:description" content="Local webserver for Design Prototyping and Front-end Development">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/madam.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/madam.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="madam · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="madam · Nim Package Directory">
+  <meta name="twitter:description" content="Local webserver for Design Prototyping and Front-end Development">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/madam.jpg">
+  <meta name="twitter:image:alt" content="madam · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">madam</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">frontend</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">webserver</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">httpbeast</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">prototyping</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">frontend-development</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Local webserver for Design Prototyping and Front-end Development</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install madam" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:madam"
+           data-pagefind-sort="catalog:1323" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">madam</h1>
+      <span class="version">0.1.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Local webserver for Design Prototyping and Front-end Development</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=frontend">frontend</a>
+      
+        <a class="tag" href="/?tag=webserver">webserver</a>
+      
+        <a class="tag" href="/?tag=httpbeast">httpbeast</a>
+      
+        <a class="tag" href="/?tag=prototyping">prototyping</a>
+      
+        <a class="tag" href="/?tag=frontend-development">frontend-development</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><p align="center">
-    <img src="https://github.com/openpeeps/madam/raw/main/.github/madam.png" style="max-width: 100%;" width="140px" /><br /><strong>Madam 💋 A lightweight local web server for Design Prototyping • Front-end Development 🌈</strong><br />Pew pew pew! ZWIFF! Boom!<br />
-    <img src="https://github.com/openpeeps/madam/raw/main/.github/carbon.png" style="max-width: 100%;" width="603px" />
-</p>
-<details>
-    <summary align="center">👋 Madam Welcome Screen is sooo POP! 🙀</summary>
-    <img src="https://github.com/openpeeps/madam/raw/main/.github/welcomescreen.png" style="max-width: 100%;" width="1200px" alt="Madam - Welcome screen" />
-</details>
-<h2>😍 Key Features</h2>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use madam">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install madam">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/openpeeps/madam">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>George Lemon</dd>
+          <dt>Owner</dt> <dd>openpeeps</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2023-06-03</dd>
+          <dt>Stars</dt> <dd>30</dd>
+          
+          <dt>Forks</dt> <dd>1</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/openpeeps/madam/blob/HEAD/madam.nimble">madam.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (5)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.6.0</a></li>
+            
+              <li><a href="/pkg/nyml.html">nyml</a></li>
+            
+              <li><a href="/pkg/tim.html">tim</a></li>
+            
+              <li><a href="/pkg/httpx.html">httpx</a></li>
+            
+              <li><a href="/pkg/kapsis.html">kapsis</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/openpeeps/madam/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/openpeeps/madam/stargazers">30</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/openpeeps/madam/forks">1</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/openpeeps/madam/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/openpeeps/madam/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2022-02-01. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 4</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 30 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 4. Values below.">
+        
+          <rect x="1" y="75" width="8" height="25"><title>2023: 1</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2024: 4</title></rect>
+        
+          <rect x="21" y="75" width="8" height="25"><title>2025: 1</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2023</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2023</dt><dd>1</dd><dt>2024</dt><dd>4</dd><dt>2025</dt><dd>1</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <p align="center">
+    <img src="https://github.com/openpeeps/madam/raw/main/.github/madam.png" width="140px" loading="lazy" /><br /><strong>Madam 💋 A lightweight local web server for Design Prototyping • Front-end Development 🌈</strong><br />Pew pew pew! ZWIFF! Boom!<br />
+    <img src="https://github.com/openpeeps/madam/raw/main/.github/carbon.png" width="603px" loading="lazy" />
+</p><details>
+    <summary>👋 Madam Welcome Screen is sooo POP! 🙀</summary>
+    <img src="https://github.com/openpeeps/madam/raw/main/.github/welcomescreen.png" width="1200px" alt="Madam - Welcome screen" loading="lazy" />
+</details><h2 id="readme--key-features">😍 Key Features</h2>
 <ul>
-<li>[x] Compiled, Fast, Low memory foot-print 🍃</li>
-<li>[x] &lt; 1MB file size binary app</li>
-<li>[x] &lt; 3MB RAM usage in Welcome Screen 🥳</li>
-<li>[x] Install once, run anytime, as many servers you need 👌</li>
-<li>[x] No code required</li>
-<li>[x] Serve Static Assets 📦</li>
-<li>[x] Configuration via <code>madam.yml</code></li>
-<li>[ ] Static HTML Website Generator</li>
-<li>[x] Routes Management via <code>madam.routes.yml</code></li>
-<li>[ ] Supports all HTTP verbs, <code>GET</code>, <code>POST</code>, <code>HEAD</code>, etc.</li>
-<li>[ ] Madam Skins / <a href="https://github.com/openpeeps/tim">Template Engine via Tim</a> for <code>layout</code>, <code>view</code>, <code>partials</code></li>
-<li>[x] Made for <strong>Design Prototyping</strong> and <strong>Front-end Development</strong></li>
-<li>[x] Works on <strong>Linux</strong> and <strong>OS X</strong></li>
-<li>[x] Open Source under <code>MIT</code> license</li>
-<li>[x] Pew pew pew! ZWIFF! 💋</li>
+<li><input checked disabled="disabled" type="checkbox" /> Compiled, Fast, Low memory foot-print 🍃</li>
+<li><input checked disabled="disabled" type="checkbox" /> &lt; 1MB file size binary app</li>
+<li><input checked disabled="disabled" type="checkbox" /> &lt; 3MB RAM usage in Welcome Screen 🥳</li>
+<li><input checked disabled="disabled" type="checkbox" /> Install once, run anytime, as many servers you need 👌</li>
+<li><input checked disabled="disabled" type="checkbox" /> No code required</li>
+<li><input checked disabled="disabled" type="checkbox" /> Serve Static Assets 📦</li>
+<li><input checked disabled="disabled" type="checkbox" /> Configuration via <code>madam.yml</code></li>
+<li><input disabled="disabled" type="checkbox" /> Static HTML Website Generator</li>
+<li><input checked disabled="disabled" type="checkbox" /> Routes Management via <code>madam.routes.yml</code></li>
+<li><input disabled="disabled" type="checkbox" /> Supports all HTTP verbs, <code>GET</code>, <code>POST</code>, <code>HEAD</code>, etc.</li>
+<li><input disabled="disabled" type="checkbox" /> Madam Skins / <a href="https://github.com/openpeeps/tim">Template Engine via Tim</a> for <code>layout</code>, <code>view</code>, <code>partials</code></li>
+<li><input checked disabled="disabled" type="checkbox" /> Made for <strong>Design Prototyping</strong> and <strong>Front-end Development</strong></li>
+<li><input checked disabled="disabled" type="checkbox" /> Works on <strong>Linux</strong> and <strong>OS X</strong></li>
+<li><input checked disabled="disabled" type="checkbox" /> Open Source under <code>MIT</code> license</li>
+<li><input checked disabled="disabled" type="checkbox" /> Pew pew pew! ZWIFF! 💋</li>
 </ul>
-<h2>Why ?</h2>
+<h2 id="readme-why-">Why ?</h2>
 <p>Because NodeJS environment sucks and there are no other lightweight / easy to setup alternatives.</p>
-<h2>🥳 Best for</h2>
+<h2 id="readme--best-for">🥳 Best for</h2>
 <p>Prototyping. Showcase. JavaScript, HTML, CSS projects, libraries or packages. Also best for testers and designers. Pew pew again!</p>
-<h2>💅 Installing</h2>
+<h2 id="readme--installing">💅 Installing</h2>
 <p>Madam is currently available for <strong>OS X</strong> and <strong>Linux distributions</strong> only. You can compile Madam by yourself, or get the latest version from <a href="https://github.com/openpeeps/madam/releases">GitHub releases</a>.</p>
 <p>Setup Madam to your <code>PATH</code> and do the do 🤓 Better said, do the blue! 😎</p>
-<pre>  <code class="language-zsh">ln -s ~/path/to/your/madam /usr/local/bin
-</code></pre>
-<h2>✨ Madam Commands</h2>
-<pre>  <code class="language-zsh">Madam 💋 A Lightweight &amp; Fast Local Web Server for
+<pre><code><span class="hljs-built_in">ln</span> <span class="hljs-attr">-s</span> ~/path/to/your/madam /usr/local/bin</code></pre>
+<h2 id="readme--madam-commands">✨ Madam Commands</h2>
+<pre><code>Madam 💋 A Lightweight &amp; Fast Local Web Server <span class="hljs-keyword">for</span>
 Design Prototyping 🎨 and Front-end Development 🌈
 👉 Info, updates and bugs: https://github.com/openpeeps/madam
 
 Usage:
    init                           Create a new Madam configuration file from CLI
-   run [--verbose]                Run local server. Use verbose flag for tracking requests
+   run [--verbose]                Run <span class="hljs-built_in">local</span> server. Use verbose flag <span class="hljs-keyword">for</span> tracking requests
    build                          Build current project to Static HTML Website
 
 Options:
-  -h --help                       Show this screen.
-  -v --version                    Show Madam version.
-</code></pre>
-<h2>Developing with Madam</h2>
+  <span class="hljs-attr">-h</span> <span class="hljs-attr">--help</span>                       Show this screen.
+  <span class="hljs-attr">-v</span> <span class="hljs-attr">--version</span>                    Show Madam version.</code></pre>
+<h2 id="readme-developing-with-madam">Developing with Madam</h2>
 <p>Run <code>madam init</code> in your project directory and setup your <code>madam.yml</code> via command line wizard.</p>
 <p>Here you can find a beautiful <code>madam.yml</code> configuration that covers all Madam features.</p>
-<pre>  <code class="language-yaml"><div class="line"><div class="line-content"><span class="str">name</span>: <span class="str">&quot;</span><span class="str">Awesome Madam&quot;</span></div></div><div class="line"><div class="line-content"><span class="str">path</span>: <span class="str">&quot;</span><span class="str">./example&quot;</span>                   <span class="com"># path to your root HTML project</span></div></div><div class="line"><div class="line-content"><span class="str">port</span>: <span class="str">1230                          # optional | default 1010</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Paths for layouts, views or partials</span></div></div><div class="line"><div class="line-content"><span class="com"># These paths are prepended with project path provided above</span></div></div><div class="line"><div class="line-content"><span class="com"># For example, layouts will point to &quot;./example/layouts&quot;</span></div></div><div class="line"><div class="line-content"><span class="str">templates</span>:</div></div><div class="line"><div class="line-content">    <span class="str">layouts</span>: <span class="str">&quot;</span><span class="str">layouts&quot;</span>              <span class="com"># directory path for layouts</span></div></div><div class="line"><div class="line-content">    <span class="str">views</span>: <span class="str">&quot;</span><span class="str">views&quot;</span>                  <span class="com"># directory path for views</span></div></div><div class="line"><div class="line-content">    <span class="str">partials</span>: <span class="str">&quot;</span><span class="str">partials&quot;</span>            <span class="com"># directory path for partials</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="str">routes</span>:</div></div><div class="line"><div class="line-content">    <span class="str">get</span>:</div></div><div class="line"><div class="line-content">        <span class="str">about</span>: <span class="str">&quot;</span><span class="str">about.html&quot;</span></div></div><div class="line"><div class="line-content">        <span class="str">products/my-product</span>: <span class="str">&quot;</span><span class="str">product.html&quot;</span></div></div><div class="line"><div class="line-content">        <span class="str">publish</span>: <span class="str">&quot;</span><span class="str">publish.html&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Define your custom Middlewares</span></div></div><div class="line"><div class="line-content"><span class="str">middlewares</span>:</div></div><div class="line"><div class="line-content">    <span class="str">auth</span>: <span class="str">&quot;</span><span class="str">@login.session&quot;</span>      <span class="com"># a fake auth middleware</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Setup Static Assets to serve any kind of static files via Madam</span></div></div><div class="line"><div class="line-content"><span class="str">assets</span>:</div></div><div class="line"><div class="line-content">    <span class="str">source</span>: <span class="str">&quot;</span><span class="str">./dist/assets/*&quot;</span>        <span class="com"># Path on disk for indexing the static assets</span></div></div><div class="line"><div class="line-content">    <span class="str">public</span>: <span class="str">&quot;</span><span class="str">/assets&quot;</span>                <span class="com"># Public route for accessing the static assets</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Customize console output</span></div></div><div class="line"><div class="line-content"><span class="str">console</span>:</div></div><div class="line"><div class="line-content">    <span class="str">logger</span>: <span class="str">true                    # Enable http request logger</span></div></div><div class="line"><div class="line-content">    <span class="str">clear</span>: <span class="str">true                     # Clear previous console output on request</span></div></div>  </code></pre>
-<h2>Madam Skins</h2>
+<pre><code><span class="hljs-attr">name:</span> <span class="hljs-string">"Awesome Madam"</span>
+<span class="hljs-attr">path:</span> <span class="hljs-string">"./example"</span>                   <span class="hljs-comment"># path to your root HTML project</span>
+<span class="hljs-attr">port:</span> <span class="hljs-number">1230</span>                          <span class="hljs-comment"># optional | default 1010</span>
+
+<span class="hljs-comment"># Paths for layouts, views or partials</span>
+<span class="hljs-comment"># These paths are prepended with project path provided above</span>
+<span class="hljs-comment"># For example, layouts will point to "./example/layouts"</span>
+<span class="hljs-attr">templates:</span>
+    <span class="hljs-attr">layouts:</span> <span class="hljs-string">"layouts"</span>              <span class="hljs-comment"># directory path for layouts</span>
+    <span class="hljs-attr">views:</span> <span class="hljs-string">"views"</span>                  <span class="hljs-comment"># directory path for views</span>
+    <span class="hljs-attr">partials:</span> <span class="hljs-string">"partials"</span>            <span class="hljs-comment"># directory path for partials</span>
+
+
+<span class="hljs-attr">routes:</span>
+    <span class="hljs-attr">get:</span>
+        <span class="hljs-attr">about:</span> <span class="hljs-string">"about.html"</span>
+        <span class="hljs-attr">products/my-product:</span> <span class="hljs-string">"product.html"</span>
+        <span class="hljs-attr">publish:</span> <span class="hljs-string">"publish.html"</span>
+
+<span class="hljs-comment"># Define your custom Middlewares</span>
+<span class="hljs-attr">middlewares:</span>
+    <span class="hljs-attr">auth:</span> <span class="hljs-string">"@login.session"</span>      <span class="hljs-comment"># a fake auth middleware</span>
+
+<span class="hljs-comment"># Setup Static Assets to serve any kind of static files via Madam</span>
+<span class="hljs-attr">assets:</span>
+    <span class="hljs-attr">source:</span> <span class="hljs-string">"./dist/assets/*"</span>        <span class="hljs-comment"># Path on disk for indexing the static assets</span>
+    <span class="hljs-attr">public:</span> <span class="hljs-string">"/assets"</span>                <span class="hljs-comment"># Public route for accessing the static assets</span>
+
+<span class="hljs-comment"># Customize console output</span>
+<span class="hljs-attr">console:</span>
+    <span class="hljs-attr">logger:</span> <span class="hljs-literal">true</span>                    <span class="hljs-comment"># Enable http request logger</span>
+    <span class="hljs-attr">clear:</span> <span class="hljs-literal">true</span>                     <span class="hljs-comment"># Clear previous console output on request</span></code></pre>
+<h2 id="readme-madam-skins">Madam Skins</h2>
 <p>The way you can stay <strong>DRY</strong>. Madam brings <code>layouts</code>, <code>views</code> and <code>partials</code> logic to your project.</p>
 <p>On hold, Madam depends on 👉 <a href="https://github.com/openpeeps/tim">Tim Template Engine</a> (WIP)</p>
-<h3>Create the first page</h3>
-<p>  <em>todo</em></p>
-<h2>Roadmap</h2>
-<h4>0.1.0</h4>
+<h3 id="readme-create-the-first-page">Create the first page</h3>
+<p><em>todo</em></p>
+<h2 id="readme-roadmap">Roadmap</h2>
+<h4 id="readme-010">0.1.0</h4>
 <ul>
-<li>[x] Create logo</li>
-<li>[x] Embedding Httpbeast</li>
-<li>[x] Routes Handler</li>
-<li>[x] Static Assets Handler</li>
-<li>[x] <code>init</code> command</li>
-<li>[x] <code>run</code> command with <code>--verbose</code> flag</li>
-<li>[ ] <code>build</code> command</li>
-<li>[ ] Multi-threading while generating project to Static HTML</li>
-<li>[ ] Templating via <a href="https://github.com/openpeeps/tim">Tim Engine</a> supporting <code>layouts</code>, <code>views</code>, <code>partials</code></li>
-<li>[ ] GitHub Workflow Action for <a href="https://github.com/nim-lang/Nim/wiki/BuildServices#8-cross-compilation-and-release">Cross Compilation and Release</a></li>
-<li>[ ] Talk about it on ycombinator / stackoverflow / producthunt</li>
+<li><input checked disabled="disabled" type="checkbox" /> Create logo</li>
+<li><input checked disabled="disabled" type="checkbox" /> Embedding Httpbeast</li>
+<li><input checked disabled="disabled" type="checkbox" /> Routes Handler</li>
+<li><input checked disabled="disabled" type="checkbox" /> Static Assets Handler</li>
+<li><input checked disabled="disabled" type="checkbox" /> <code>init</code> command</li>
+<li><input checked disabled="disabled" type="checkbox" /> <code>run</code> command with <code>--verbose</code> flag</li>
+<li><input disabled="disabled" type="checkbox" /> <code>build</code> command</li>
+<li><input disabled="disabled" type="checkbox" /> Multi-threading while generating project to Static HTML</li>
+<li><input disabled="disabled" type="checkbox" /> Templating via <a href="https://github.com/openpeeps/tim">Tim Engine</a> supporting <code>layouts</code>, <code>views</code>, <code>partials</code></li>
+<li><input disabled="disabled" type="checkbox" /> GitHub Workflow Action for <a href="https://github.com/nim-lang/Nim/wiki/BuildServices#8-cross-compilation-and-release">Cross Compilation and Release</a></li>
+<li><input disabled="disabled" type="checkbox" /> Talk about it on ycombinator / stackoverflow / producthunt</li>
 </ul>
-<h4>0.2.0</h4>
+<h4 id="readme-020">0.2.0</h4>
 <ul>
-<li>[ ] Fake content generator based on <a href="https://github.com/jiro4989/faker">Faker Nim library</a></li>
+<li><input disabled="disabled" type="checkbox" /> Fake content generator based on <a href="https://github.com/jiro4989/faker">Faker Nim library</a></li>
 </ul>
-<h3>0.3.0</h3>
+<h3 id="readme-030">0.3.0</h3>
 <ul>
-<li>[ ] Madam GUI</li>
+<li><input disabled="disabled" type="checkbox" /> Madam GUI</li>
 </ul>
-<h3>🎩 License</h3>
+<h3 id="readme--license">🎩 License</h3>
 <p>Madam | <code>MIT</code> license. <a href="https://github.com/openpeeps">Made by Humans from OpenPeeps</a>.<br />
 Copyright © 2023 OpenPeeps &amp; Contributors — All rights reserved.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/openpeeps/madam">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

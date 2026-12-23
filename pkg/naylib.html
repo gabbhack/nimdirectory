@@ -1,108 +1,386 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>naylib · Nim Package Directory</title>
+  <meta name="description" content="Yet another raylib Nim wrapper">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/naylib.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="naylib · Nim Package Directory">
+  <meta property="og:description" content="Yet another raylib Nim wrapper">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/naylib.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/naylib.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="naylib · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="naylib · Nim Package Directory">
+  <meta name="twitter:description" content="Yet another raylib Nim wrapper">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/naylib.jpg">
+  <meta name="twitter:image:alt" content="naylib · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">naylib</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">wrapper</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">raylib</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">gamedev</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Yet another raylib Nim wrapper</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install naylib" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:naylib"
+           data-pagefind-sort="catalog:1492" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">naylib</h1>
+      <span class="version">26.08.0</span>
+      
+      <span class="badge">Archived</span>
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Yet another raylib Nim wrapper</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=wrapper">wrapper</a>
+      
+        <a class="tag" href="/?tag=raylib">raylib</a>
+      
+        <a class="tag" href="/?tag=gamedev">gamedev</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Naylib</h1>
-<img src="assets/naylib.png" style="max-width: 100%;" width="15%" alt="Naylib logo" />
-<p>Welcome to this repository! Here you&apos;ll find a Nim wrapper for raylib, a library for
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use naylib">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install naylib">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/planetis-m/naylib">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Antonis Geralis</dd>
+          <dt>Owner</dt> <dd>planetis-m</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-08-07</dd>
+          <dt>Stars</dt> <dd>363</dd>
+          
+          <dt>Forks</dt> <dd>23</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/planetis-m/naylib/releases/tag/release-20260217133352">release-20260217133352</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/planetis-m/naylib/blob/HEAD/naylib.nimble">naylib.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (2)</summary>
+          <ul><li><a href="/pkg/vier.html">vier</a></li><li><a href="/pkg/kirpi.html">kirpi</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>24</span></a>
+        
+        <a href="https://github.com/planetis-m/naylib/blob/HEAD/readme.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/planetis-m/naylib/stargazers">363</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/planetis-m/naylib/forks">23</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/planetis-m/naylib/issues">19</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/planetis-m/naylib/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2021-11-19. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 118</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 40 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 118. Values below.">
+        
+          <rect x="1" y="75" width="8" height="25"><title>2022: 29</title></rect>
+        
+          <rect x="11" y="15" width="8" height="85"><title>2023: 100</title></rect>
+        
+          <rect x="21" y="0" width="8" height="100"><title>2024: 118</title></rect>
+        
+          <rect x="31" y="42" width="8" height="58"><title>2025: 68</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2022</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2022</dt><dd>29</dd><dt>2023</dt><dd>100</dd><dt>2024</dt><dd>118</dd><dt>2025</dt><dd>68</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/release-20260217133352">release-20260217133352</a><time datetime="2026-02-17">2026-02-17</time></td>
+          <td>2026-02-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/release-20260114190740">release-20260114190740</a><time datetime="2026-01-14">2026-01-14</time></td>
+          <td>2026-01-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/release-20251218153407">release-20251218153407</a><time datetime="2025-12-18">2025-12-18</time></td>
+          <td>2025-12-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/release-20251215104712">release-20251215104712</a><time datetime="2025-12-15">2025-12-15</time></td>
+          <td>2025-12-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/release-20251018105842">release-20251018105842</a><time datetime="2025-10-18">2025-10-18</time></td>
+          <td>2025-10-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/release-20250912170209">release-20250912170209</a><time datetime="2025-09-12">2025-09-12</time></td>
+          <td>2025-09-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/release-20250831191604">release-20250831191604</a><time datetime="2025-08-31">2025-08-31</time></td>
+          <td>2025-08-31</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/release-20250814194408">release-20250814194408</a><time datetime="2025-08-14">2025-08-14</time></td>
+          <td>2025-08-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/release-20250716104135">release-20250716104135</a><time datetime="2025-07-16">2025-07-16</time></td>
+          <td>2025-07-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/release-20250620211126">release-20250620211126</a><time datetime="2025-06-20">2025-06-20</time></td>
+          <td>2025-06-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/release-20250325163759">release-20250325163759</a><time datetime="2025-03-25">2025-03-25</time></td>
+          <td>2025-03-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/release-20250122081646">release-20250122081646</a><time datetime="2025-01-22">2025-01-22</time></td>
+          <td>2025-01-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/release-20241225204313">release-20241225204313</a><time datetime="2024-12-25">2024-12-25</time></td>
+          <td>2024-12-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/release-20241203113825">release-20241203113825</a><time datetime="2024-12-03">2024-12-03</time></td>
+          <td>2024-12-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/release-20241125075139">release-20241125075139</a><time datetime="2024-11-25">2024-11-25</time></td>
+          <td>2024-11-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/release-20241123122747">release-20241123122747</a><time datetime="2024-11-23">2024-11-23</time></td>
+          <td>2024-11-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/release-20241119221305">release-20241119221305</a><time datetime="2024-11-19">2024-11-19</time></td>
+          <td>2024-11-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/release-20241118133942">release-20241118133942</a><time datetime="2024-11-18">2024-11-18</time></td>
+          <td>2024-11-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/release-20241031185637">release-20241031185637</a><time datetime="2024-10-31">2024-10-31</time></td>
+          <td>2024-10-31</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/release-20241026153207">release-20241026153207</a><time datetime="2024-10-26">2024-10-26</time></td>
+          <td>2024-10-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/release-20241013140410">release-20241013140410</a><time datetime="2024-10-13">2024-10-13</time></td>
+          <td>2024-10-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/v24.40">v24.40</a><time datetime="2024-10-04">2024-10-04</time></td>
+          <td>2024-10-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/release-20240825202841">release-20240825202841</a><time datetime="2024-08-25">2024-08-25</time></td>
+          <td>2024-08-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/planetis-m/naylib/releases/tag/20240726230832">20240726230832</a><time datetime="2024-07-26">2024-07-26</time></td>
+          <td>2024-07-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/planetis-m/naylib/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-naylib">Naylib</h1>
+<img src="https://raw.githubusercontent.com/planetis-m/naylib/HEAD/assets/naylib.png" alt="Naylib logo" width="15%" loading="lazy" /><p>Welcome to this repository! Here you'll find a Nim wrapper for raylib, a library for
 creating 2D and 3D games. The Nim API is designed to be user-friendly and easy to use.</p>
-<h2>Features</h2>
+<h2 id="readme-features">Features</h2>
 <ul>
 <li><strong>Easy-to-use API</strong>: Simplified Nim interface for raylib functions</li>
 <li><strong>Cross-platform support</strong>: Develop for multiple platforms including Windows, Linux, macOS, Web and Android</li>
 <li><strong>Comprehensive documentation</strong>: Detailed guides and API references</li>
 <li><strong>Active community</strong>: Get support and share your creations</li>
 </ul>
-<h2>Documentation</h2>
+<h2 id="readme-documentation">Documentation</h2>
 <p>To learn more about how to use this wrapper, you can check out the documentation:</p>
 <ul>
 <li><a href="https://planetis-m.github.io/naylib/raylib.html">raylib</a> - Core library for videogame programming</li>
@@ -111,35 +389,53 @@ creating 2D and 3D games. The Nim API is designed to be user-friendly and easy t
 <li><a href="https://planetis-m.github.io/naylib/reasings.html">reasings</a> - Smooth animation transitions</li>
 <li><a href="https://planetis-m.github.io/naylib/rmem.html">rmem</a> - Memory pool and objects pool allocators</li>
 <li><a href="https://planetis-m.github.io/naylib/rcamera.html">rcamera</a> - Basic camera system</li>
+<li>raygui - Offered as a separate package: <a href="https://github.com/planetis-m/naygui">naygui</a></li>
 </ul>
-<p>If you&apos;re familiar with the C version of raylib, you may find the
-<a href="https://www.raylib.com/cheatsheet/cheatsheet.html">cheatsheet</a> useful.</p>
-<h2>Installation</h2>
+<p>If you're familiar with the C version of raylib, you may find the
+<a href="https://www.raylib.com/cheatsheet/cheatsheet.html">cheatsheet</a> useful. When porting C code to Nim, also refer to the <a href="https://github.com/planetis-m/raylib-examples/blob/main/raylib_translation_guide.md">raylib translation guide</a></p>
+<h2 id="readme-installation">Installation</h2>
 <p>Install naylib easily with <code>nimble install naylib</code>.</p>
 <p>For Linux users only: Ensure you have the <a href="https://github.com/raysan5/raylib/wiki/Working-on-GNU-Linux">required</a>
-dependencies installed using your distribution&apos;s native package manager.</p>
-<h2>Examples</h2>
-<p>We&apos;ve also provided some example code to help you get started. You can find it in the
+dependencies installed using your distribution's native package manager.</p>
+<h2 id="readme-examples">Examples</h2>
+<p>We've also provided some example code to help you get started. You can find it in the
 accompanying <a href="https://github.com/planetis-m/raylib-examples">example repository</a>.
 To compile and run an example: <code>nim c -r -d:release example.nim</code></p>
-<h2>Changes from Raylib to Naylib</h2>
+<h2 id="readme-changes-from-raylib-to-naylib">Changes from Raylib to Naylib</h2>
 <p>Naylib introduces several improvements and changes compared to the original Raylib.
 For a comprehensive overview of these changes, including memory management, naming
 conventions, and API improvements, please refer to our
-<a href="manual/changes_overview.md">Changes Overview</a> document.</p>
-<h2>Advanced Usage</h2>
-<p>For detailed instructions on advanced topics, please refer to our
-<a href="manual/advanced_usage.md">Advanced Usage Guide</a>.</p>
-<p>Here are quick links to some important sections:</p>
+<a href="https://github.com/planetis-m/naylib/blob/HEAD/manual/changes_overview.md">Changes Overview</a> document.</p>
+<h2 id="readme-usage-guides">Usage Guides</h2>
+<h3 id="readme-advanced-usage-guide">Advanced Usage Guide</h3>
 <ul>
-<li><a href="manual/advanced_usage.md#changing-raylib-settings-with-nim-defines">Customize raylib settings</a> - Learn how to customize raylib settings with Nim defines</li>
-<li><a href="manual/advanced_usage.md#important-usage-tips">Important Usage Tips</a> - Learn how to properly call <code>closeWindow</code> and other crucial tips</li>
-<li><a href="manual/advanced_usage.md#building-for-the-web-webassembly">Building for the Web (WebAssembly)</a> - Instructions for compiling your project for web browsers</li>
-<li><a href="manual/advanced_usage.md#building-for-android">Building for Android</a> - Step-by-step guide for Android development</li>
-<li><a href="manual/alternatives_table.rst">Raylib Functions to Nim Alternatives</a> - Find Nim equivalents for raylib functions</li>
+<li><a href="https://github.com/planetis-m/naylib/blob/HEAD/manual/advanced_usage.md">Advanced Usage Guide</a>
+<strong>What's inside:</strong></li>
+<li><strong>RAII &amp; Destructors:</strong> Understanding how Naylib automates <code>Unload*</code> functions using Nim’s memory model.</li>
+<li><strong>Ownership Rules:</strong> How to handle textures, meshes, and models without accidental double-frees or leaks.</li>
+<li><strong>Window Lifecycle:</strong> Proper usage of <code>initWindow</code> and <code>closeWindow</code> with <code>defer</code> or owning objects.</li>
+<li><strong>Optimization:</strong> Using "Weak Views" for embedded resources and custom pixel formats for external data.</li>
+<li><strong>Math Integration:</strong> How to bridge Naylib with external math libraries like <code>vmath</code> or <code>glm</code>.</li>
 </ul>
-<p>Check out the wrapper&apos;s <a href="manual/config_guide.md">Configuration Guide</a> for detailed information on how to use and contribute to naylib-wrapper.</p>
-<h2>Platform Support</h2>
+<h3 id="readme-build--platform-configuration-guide">Build &amp; Platform Configuration Guide</h3>
+<p>Covers compilation flags, platform targets, graphics backends, and deployment.</p>
+<ul>
+<li><a href="https://github.com/planetis-m/naylib/blob/HEAD/manual/build_platform_configuration.md">Build &amp; Platform Configuration Guide</a></li>
+<li><a href="https://github.com/planetis-m/naylib/blob/HEAD/manual/build_platform_configuration.md#changing-raylib-settings-with-nim-defines">Changing raylib settings with Nim defines</a></li>
+<li><a href="https://github.com/planetis-m/naylib/blob/HEAD/manual/build_platform_configuration.md#building-for-the-web-webassembly">Building for the Web (WebAssembly)</a></li>
+<li><a href="https://github.com/planetis-m/naylib/blob/HEAD/manual/build_platform_configuration.md#building-for-android">Building for Android</a></li>
+<li><a href="https://github.com/planetis-m/naylib/blob/HEAD/manual/build_platform_configuration.md#choosing-the-opengl-graphics-backend-version">Choosing the OpenGL graphics backend</a></li>
+</ul>
+<h3 id="readme-development-guides">Development Guides</h3>
+<p>For contributors and maintainers:</p>
+<ul>
+<li><a href="https://github.com/planetis-m/naylib/blob/HEAD/manual/update_guide.md">Update Guide</a> - Step-by-step process for updating the raylib version and regenerating wrappers</li>
+<li><a href="https://github.com/planetis-m/naylib/blob/HEAD/manual/config_guide.md">Configuration Guide</a> - Detailed information on configuration options for the wrapper generator</li>
+<li><a href="https://github.com/planetis-m/naylib/blob/HEAD/manual/review_guide.md">Review Guide</a> - How to identify and implement configuration changes when updating raylib</li>
+</ul>
+<p>For an AI-generated overview of the project:</p>
+<p><a href="https://deepwiki.com/planetis-m/naylib"><img src="https://deepwiki.com/badge.svg" alt="Ask DeepWiki" loading="lazy" /></a></p>
+<h2 id="readme-platform-support">Platform Support</h2>
 <table>
 <thead>
 <tr>
@@ -149,8 +445,7 @@ conventions, and API improvements, please refer to our
 <th>macOS</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>Native</td>
 <td>Supported, Tested</td>
 <td>Supported, Tested</td>
@@ -164,9 +459,9 @@ conventions, and API improvements, please refer to our
 </tr>
 <tr>
 <td>DRM</td>
-<td>Untested</td>
+<td>N/A</td>
 <td>Supported</td>
-<td>Untested</td>
+<td>N/A</td>
 </tr>
 <tr>
 <td>Android</td>
@@ -177,120 +472,61 @@ conventions, and API improvements, please refer to our
 <tr>
 <td>Windows (Cross)</td>
 <td>N/A</td>
-<td>Known Issues</td>
+<td>Supported, Tested</td>
 <td>Untested</td>
-</tr></tbody></table>
-<h3>Development Status</h3>
+</tr>
+</tbody></table>
+<h3 id="readme-development-status">Development Status</h3>
 <ul>
 <li>Our CI pipeline ensures quality across Windows, Linux, and macOS for both native and WebAssembly builds.</li>
 <li>We also maintain a separate CI for Android cross-compilation from Windows and Linux hosts.</li>
 </ul>
-<h3>CI Status</h3>
-<p>  <a href="https://github.com/planetis-m/naylib/actions/workflows/ci.yml">    <img src="https://img.shields.io/github/actions/workflow/status/planetis-m/naylib/ci.yml?branch=main&amp;label=Native%20%26%20WebAssembly%20CI" style="max-width: 100%;" alt="Native &amp; WebAssembly CI" />  </a></p>
-<p>  <a href="https://github.com/planetis-m/naylib-game-template/actions/workflows/ci.yml">    <img src="https://img.shields.io/github/actions/workflow/status/planetis-m/naylib-game-template/ci.yml?branch=master&amp;label=Android%20CI" style="max-width: 100%;" alt="Android CI" />  </a></p>
-<p>  <a href="https://github.com/planetis-m/raylib-examples/actions/workflows/ci.yml">    <img src="https://img.shields.io/github/actions/workflow/status/planetis-m/raylib-examples/ci.yml?branch=main&amp;label=Examples%20CI" style="max-width: 100%;" alt="Examples CI" />  </a></p>
-<h2>Alternative Game Development Libraries</h2>
+<h3 id="readme-ci-status">CI Status</h3>
+<p><a href="https://github.com/planetis-m/naylib/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/planetis-m/naylib/ci.yml?branch=main&amp;label=Native%20%26%20WebAssembly%20CI" alt="Native &amp; WebAssembly CI" loading="lazy" /></a></p>
+<p><a href="https://github.com/planetis-m/naylib-game-template/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/planetis-m/naylib-game-template/ci.yml?branch=master&amp;label=Android%20CI" alt="Android CI" loading="lazy" /></a></p>
+<p><a href="https://github.com/planetis-m/raylib-examples/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/planetis-m/raylib-examples/ci.yml?branch=main&amp;label=Examples%20CI" alt="Examples CI" loading="lazy" /></a></p>
+<h2 id="readme-alternative-game-development-libraries">Alternative Game Development Libraries</h2>
 <p>While we believe that Naylib provides a great option for game development with Nim, we understand
 that it may not be the perfect fit for everyone. Here are some noteworthy alternatives:</p>
 <ul>
 <li><a href="https://github.com/jmgomez/NimForUE">NimForUE</a>: Plugin for Unreal Engine 5</li>
-<li><a href="https://github.com/amnr/nsdl3">nsdl3</a>: High level SDL 3 wrapper</li>
+<li><a href="https://github.com/dinau/sdl3_nim">nim-sdl3</a>: Nim wrapper for SDL3.x</li>
 <li><a href="https://github.com/floooh/sokol-nim">sokol-nim</a>: Auto-generated bindings for sokol headers</li>
-<li><a href="https://github.com/godot-nim/gdextcore">gdextcore</a>: Godot 4.x bindings</li>
+<li><a href="https://github.com/godot-nim/gdext-nim">gdextcore</a>: Godot 4.x bindings</li>
+<li><a href="https://github.com/tankfeud/norx">norx</a>: Nim wrapper for the ORX 2.5D game engine</li>
 <li><a href="https://github.com/pragmagic/godot-nim">godot-nim</a>: Godot 3 bindings</li>
 <li><a href="https://github.com/ftsf/nico">nico</a>: Pico-8 inspired game framework</li>
 <li><a href="https://github.com/pietroppeter/p5nim">p5nim</a>: Processing library</li>
 </ul>
 <p>For a comprehensive list of game development resources in Nim,
 visit <a href="https://github.com/ringabout/awesome-nim#game-development">awesome-nim</a>.</p>
-<h2>Contributing</h2>
-<p>We welcome contributions! Whether it&apos;s bug reports, feature requests, or code contributions,
+<h2 id="readme-contributing">Contributing</h2>
+<p>We welcome contributions! Whether it's bug reports, feature requests, or code contributions,
 please feel free to engage with our project.</p>
-<h2>License</h2>
-<p>Naylib is open-source software licensed under the <a href="LICENSE">MIT</a> License.</p>
-<p>Please note that the raylib <a href="src/raylib">source</a> code included in this distribution is licensed under
-the <a href="LICENSE-RAYLIB">zlib</a> license.</p>
-<h2>Contact</h2>
+<h2 id="readme-license">License</h2>
+<p>Naylib is open-source software licensed under the <a href="https://github.com/planetis-m/naylib/blob/HEAD/LICENSE">MIT</a> License.</p>
+<p>Please note that the raylib <a href="https://github.com/planetis-m/naylib/blob/HEAD/src/raylib">source</a> code included in this distribution is licensed under
+the <a href="https://github.com/planetis-m/naylib/blob/HEAD/LICENSE-RAYLIB">zlib</a> license.</p>
+<h2 id="readme-contact">Contact</h2>
 <p>For support and discussions, join us on Discord:</p>
 <ul>
 <li>Nim server (#gamedev): <a href="https://discord.gg/nim">discord.gg/nim</a></li>
 <li>Raylib server (#raylib-nim): <a href="https://discord.gg/raylib">discord.gg/raylib</a></li>
 </ul>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/planetis-m/naylib">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

@@ -1,337 +1,705 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>adix · Nim Package Directory</title>
+  <meta name="description" content="An Adaptive Index Library For Nim">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/adix.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="adix · Nim Package Directory">
+  <meta property="og:description" content="An Adaptive Index Library For Nim">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/adix.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/adix.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="adix · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="adix · Nim Package Directory">
+  <meta name="twitter:description" content="An Adaptive Index Library For Nim">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/adix.jpg">
+  <meta name="twitter:image:alt" content="adix · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">adix</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">dictionary</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">hash tables</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">data structures</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">algorithms</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">hash</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">hashes</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">compact</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">Fenwick Tree</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">BIST</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">binary trees</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">sketch</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">sketches</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">B-Tree</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">An Adaptive Index Library For Nim</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install adix" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:adix"
+           data-pagefind-sort="catalog:66" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">adix</h1>
+      <span class="version">0.7.9</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>An Adaptive Index Library For Nim</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=dictionary">dictionary</a>
+      
+        <a class="tag" href="/?tag=hash+tables">hash tables</a>
+      
+        <a class="tag" href="/?tag=data+structures">data structures</a>
+      
+        <a class="tag" href="/?tag=algorithms">algorithms</a>
+      
+        <a class="tag" href="/?tag=hash">hash</a>
+      
+        <a class="tag" href="/?tag=hashes">hashes</a>
+      
+        <a class="tag" href="/?tag=compact">compact</a>
+      
+        <a class="tag" href="/?tag=Fenwick+Tree">Fenwick Tree</a>
+      
+        <a class="tag" href="/?tag=BIST">BIST</a>
+      
+        <a class="tag" href="/?tag=binary+trees">binary trees</a>
+      
+        <a class="tag" href="/?tag=sketch">sketch</a>
+      
+        <a class="tag" href="/?tag=sketches">sketches</a>
+      
+        <a class="tag" href="/?tag=B-Tree">B-Tree</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><p>While this began just as a kind of adaptive index/hash table library, it has
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use adix">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install adix">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/c-blake/adix">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Charles Blake</dd>
+          <dt>Owner</dt> <dd>c-blake</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-12-03</dd>
+          <dt>Stars</dt> <dd>41</dd>
+          
+          <dt>Forks</dt> <dd>3</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/c-blake/adix/releases/tag/0.7.9">0.7.9</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/c-blake/adix/blob/HEAD/adix.nimble">adix.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
+            
+              <li><a href="/pkg/cligen.html">cligen &gt;= 1.12.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/hldiff.html">hldiff</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>46</span></a>
+        
+        <a href="https://github.com/c-blake/adix/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/c-blake/adix/stargazers">41</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/c-blake/adix/forks">3</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/c-blake/adix/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/c-blake/adix/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2020-03-16. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 15</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 60 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 15. Values below.">
+        
+          <rect x="1" y="13" width="8" height="87"><title>2020: 13</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2021: 15</title></rect>
+        
+          <rect x="21" y="87" width="8" height="13"><title>2022: 2</title></rect>
+        
+          <rect x="31" y="47" width="8" height="53"><title>2023: 8</title></rect>
+        
+          <rect x="41" y="73" width="8" height="27"><title>2024: 4</title></rect>
+        
+          <rect x="51" y="80" width="8" height="20"><title>2025: 3</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2020</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2020</dt><dd>13</dd><dt>2021</dt><dd>15</dd><dt>2022</dt><dd>2</dd><dt>2023</dt><dd>8</dd><dt>2024</dt><dd>4</dd><dt>2025</dt><dd>3</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.7.9">0.7.9</a><time datetime="2026-12-03">2026-12-03</time></td>
+          <td>2026-12-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.7.8">0.7.8</a><time datetime="2026-06-18">2026-06-18</time></td>
+          <td>2026-06-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.7.7">0.7.7</a><time datetime="2026-01-19">2026-01-19</time></td>
+          <td>2026-01-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.7.6">0.7.6</a><time datetime="2025-11-04">2025-11-04</time></td>
+          <td>2025-11-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.7.5">0.7.5</a><time datetime="2025-11-01">2025-11-01</time></td>
+          <td>2025-11-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.7.4">0.7.4</a><time datetime="2025-10-03">2025-10-03</time></td>
+          <td>2025-10-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.7.3">0.7.3</a><time datetime="2025-09-24">2025-09-24</time></td>
+          <td>2025-09-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.7.2">0.7.2</a><time datetime="2025-09-18">2025-09-18</time></td>
+          <td>2025-09-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.7.1">0.7.1</a><time datetime="2025-08-20">2025-08-20</time></td>
+          <td>2025-08-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.7.0">0.7.0</a><time datetime="2025-08-07">2025-08-07</time></td>
+          <td>2025-08-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.6.6">0.6.6</a><time datetime="2025-06-22">2025-06-22</time></td>
+          <td>2025-06-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.6.5">0.6.5</a><time datetime="2025-05-02">2025-05-02</time></td>
+          <td>2025-05-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.6.4">0.6.4</a><time datetime="2025-02-20">2025-02-20</time></td>
+          <td>2025-02-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.6.3">0.6.3</a><time datetime="2024-10-22">2024-10-22</time></td>
+          <td>2024-10-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.6.2">0.6.2</a><time datetime="2024-09-27">2024-09-27</time></td>
+          <td>2024-09-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.6.1">0.6.1</a><time datetime="2024-09-07">2024-09-07</time></td>
+          <td>2024-09-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.6.0">0.6.0</a><time datetime="2024-07-30">2024-07-30</time></td>
+          <td>2024-07-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.18">0.5.18</a><time datetime="2024-07-25">2024-07-25</time></td>
+          <td>2024-07-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.17">0.5.17</a><time datetime="2024-06-23">2024-06-23</time></td>
+          <td>2024-06-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.16">0.5.16</a><time datetime="2024-06-05">2024-06-05</time></td>
+          <td>2024-06-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.15">0.5.15</a><time datetime="2024-05-06">2024-05-06</time></td>
+          <td>2024-05-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.14">0.5.14</a><time datetime="2024-04-23">2024-04-23</time></td>
+          <td>2024-04-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.13">0.5.13</a><time datetime="2024-04-22">2024-04-22</time></td>
+          <td>2024-04-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.12">0.5.12</a><time datetime="2024-04-09">2024-04-09</time></td>
+          <td>2024-04-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.11">0.5.11</a><time datetime="2024-02-22">2024-02-22</time></td>
+          <td>2024-02-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.10">0.5.10</a><time datetime="2024-01-16">2024-01-16</time></td>
+          <td>2024-01-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.9">0.5.9</a><time datetime="2023-10-10">2023-10-10</time></td>
+          <td>2023-10-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.8">0.5.8</a><time datetime="2023-08-23">2023-08-23</time></td>
+          <td>2023-08-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.7">0.5.7</a><time datetime="2023-07-10">2023-07-10</time></td>
+          <td>2023-07-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.6">0.5.6</a><time datetime="2023-06-28">2023-06-28</time></td>
+          <td>2023-06-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.5">0.5.5</a><time datetime="2023-06-02">2023-06-02</time></td>
+          <td>2023-06-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.4">0.5.4</a><time datetime="2023-05-12">2023-05-12</time></td>
+          <td>2023-05-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.3">0.5.3</a><time datetime="2023-03-31">2023-03-31</time></td>
+          <td>2023-03-31</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.2">0.5.2</a><time datetime="2023-03-29">2023-03-29</time></td>
+          <td>2023-03-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.1">0.5.1</a><time datetime="2023-03-29">2023-03-29</time></td>
+          <td>2023-03-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.5.0">0.5.0</a><time datetime="2023-03-19">2023-03-19</time></td>
+          <td>2023-03-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/v0.4.8">v0.4.8</a><time datetime="2023-03-12">2023-03-12</time></td>
+          <td>2023-03-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/v0.4.7">v0.4.7</a><time datetime="2023-01-24">2023-01-24</time></td>
+          <td>2023-01-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/v0.4.6">v0.4.6</a><time datetime="2023-01-14">2023-01-14</time></td>
+          <td>2023-01-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/v0.4.5">v0.4.5</a><time datetime="2022-12-23">2022-12-23</time></td>
+          <td>2022-12-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/v0.4.4">v0.4.4</a><time datetime="2022-12-08">2022-12-08</time></td>
+          <td>2022-12-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/v0.4.1">v0.4.1</a><time datetime="2022-10-14">2022-10-14</time></td>
+          <td>2022-10-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.4.0">0.4.0</a><time datetime="2022-06-17">2022-06-17</time></td>
+          <td>2022-06-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/v0.3.0">v0.3.0</a><time datetime="2021-12-15">2021-12-15</time></td>
+          <td>2021-12-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.2.1">0.2.1</a><time datetime="2021-08-31">2021-08-31</time></td>
+          <td>2021-08-31</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/adix/releases/tag/0.2.0">0.2.0</a><time datetime="2021-08-27">2021-08-27</time></td>
+          <td>2021-08-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/c-blake/adix/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <p>While this began just as a kind of adaptive index/hash table library, it has
 grown into more a collection in the theme of database/big-data related data
-structures &amp; algorithms.  { Let&apos;s say the &quot;ad&quot; in &quot;adix&quot; now stands for
-&quot;ADvanced&quot; | &quot;AscenDant&quot; as well as &quot;adaptive&quot; ;-) }  Most of these are <em>à la
+structures &amp; algorithms.  { Let's say the "ad" in "adix" now stands for
+"ADvanced" | "AscenDant" as well as "adaptive" ;-) }  Most of these are <em>à la
 carte</em> and I hope you find them useful.  I try to keep the source code short &amp;
 to the point.  In particular, as an overview/index, here be:</p>
 <ul>
-<li>
-<p>The original associative lookup modules:</p>
+<li><p>The original associative lookup modules:</p>
 <ul>
-<li>
-<p><a href="https://c-blake.github.io/adix/adix/ditab.html">ditab</a>: direct-indexed
-table for small universe keys</p>
-</li>
-<li>
-<p><a href="https://c-blake.github.io/adix/adix/lptabz.html">lptabz</a>: a hash table
-that should be safe for untrusted key sets</p>
-</li>
-<li>
-<p><a href="https://c-blake.github.io/adix/adix/metab.html">metab</a>: an instantiation/
-table portability helper for lptabz</p>
-</li>
-<li>
-<p><a href="https://c-blake.github.io/adix/adix/btree.html">btree</a>: a B-Tree with
-various optional features (histogram, ranks, bulk loading, etc.)</p>
-</li>
+<li><a href="https://c-blake.github.io/adix/adix/ditab.html">ditab</a>: direct-indexed
+table for small universe keys</li>
+<li><a href="https://c-blake.github.io/adix/adix/lptabz.html">lptabz</a>: a hash table
+that should be safe for untrusted key sets</li>
+<li><a href="https://c-blake.github.io/adix/adix/metab.html">metab</a>: an instantiation/
+table portability helper for lptabz</li>
+<li><a href="https://c-blake.github.io/adix/adix/btree.html">btree</a>: a B-Tree with
+various optional features (histogram, ranks, bulk loading, etc.)</li>
 </ul>
 </li>
-<li>
-<p>Basic Sorting: <a href="https://c-blake.github.io/adix/adix/nsort.html">nsort</a>
-Radix sort only by NEEDED BITS; Often 5-10X faster than <code>algorithm.sort</code> if
-you sort a lot of meso-scale data (merge sorts <em>always</em> win for HUGE data;
-Very few have it). (Could buffer writes to ensure full cache-line pokes.)</p>
+<li><p>Basic Sorting: <a href="https://c-blake.github.io/adix/adix/nsort.html">nsort</a>
+  Radix sort only by NEEDED BITS; Often 5-10X faster than <code>algorithm.sort</code> if
+  you sort a lot of meso-scale data (merge sorts <em>always</em> win for HUGE data;
+  Very few have it). (Could buffer writes to ensure full cache-line pokes.)</p>
 </li>
-<li>
-<p>Basic Sketches (abbreviated/approximate stores; aka &quot;Digests&quot;) for:</p>
+<li><p>Basic Sketches (abbreviated/approximate stores; aka "Digests") for:</p>
 <ul>
-<li>Membership: <a href="https://c-blake.github.io/adix/adix/bltab.html">bltab</a> (bit-
-level table; Like more successfully marketed Bloom|Cuckoo filters, but lower</li>
-</ul>
-<p>latency &amp; slightly bigger)</p>
-<ul>
-<li>
-<p>Count Distinct: <a href="https://c-blake.github.io/adix/adix/uniqce.html">uniqce</a>
+<li><p>Membership: <a href="https://c-blake.github.io/adix/adix/bltab.html">bltab</a>
+(bit-level table; Like more successfully marketed Bloom|Cuckoo filters,
+but lower latency[^1] &amp; ~2X bigger)</p>
+</li>
+<li><p>Count Distinct: <a href="https://c-blake.github.io/adix/adix/uniqce.html">uniqce</a>
 aka count unique or cardinality estimation</p>
 </li>
-<li>
-<p>Approx Most Often: <a href="https://c-blake.github.io/adix/adix/amoft.html">amoft</a>
+<li><p>Approx Most Often: <a href="https://c-blake.github.io/adix/adix/amoft.html">amoft</a>
 (aka approximate top-K most frequent | heavy-hitters)</p>
 </li>
-<li>
-<p>Quantiles: <a href="https://c-blake.github.io/adix/adix/lghisto.html">lghisto</a> or
-<a href="https://c-blake.github.io/adix/adix/tdigest.html">tdigest</a> (for slower more</p>
-</li>
-</ul>
-<p>accurate tail quantiles)</p>
+<li><p>Distributions/Quantiles:</p>
 <ul>
-<li>An amalgam: <a href="https://c-blake.github.io/adix/adix/mvstat.html">  <code>mvstat</code></a>
-that works like <code>std/stats</code> but supports <code>del</code>, i.e. sliding/moving windows</li>
+<li><a href="https://c-blake.github.io/adix/adix/tdigest.html">tdigest</a> (for slower,
+more accurate in-tail-only quantiles (medians generalized).</li>
+<li>for a more complete &amp; adaptive picture, you want accuracy-everywhere /
+full histograms able to realize fast moving quantile transforms backed
+by <a href="https://c-blake.github.io/adix/adix/bist.html">Fenwick/BIST trees</a>
+with time kernels that are flat,
+<a href="https://c-blake.github.io/adix/adix/lmbist.html">linear</a> or
+<a href="https://c-blake.github.io/adix/adix/embist.html">exponential</a> or <a href="https://c-blake.github.io/adix/adix/hist.html">simple
+histograms</a>.</li>
+<li>Optional discretizing for binning via logs/sqrt/whatever values gives
+<a href="https://c-blake.github.io/adix/adix/lghisto.html">lghisto</a>, a high
+dynamic range (HDR) module that handles that one-stop shopping style or
+<a href="https://c-blake.github.io/adix/adix/xhist1.html">xhist1</a>, its
+generalization to any transform|backing histogram/time kernel.  Quantile
+queries are a headliner thing, but many derived stats of interest
+possible - IQRs, alpha-beta trimmed/Winsorized moments, empirical
+weighted CDFs, etc.  (Not all are implemented presently.)</li>
 </ul>
-<p>over data streams (like a moving average) as well as moving or running
+</li>
+<li><p>An amalgam: <a href="https://c-blake.github.io/adix/adix/mvstat.html"><code>mvstat</code></a>
+that works like <code>std/stats</code> but supports <code>del</code>, i.e. sliding/moving/rolling
+windows over data streams (like moving averages) as well as running/dynamic
 quantiles via <code>lghisto</code>.  Also includes bulk array stats that in some compile
 modes get fully SIMD vectorized inner loops.</p>
 </li>
 </ul>
-<p>And some utility modules:</p>
-<ul>
-<li>
-<p><a href="https://c-blake.github.io/adix/adix/althash.html">althash</a>: salt-able
-alternate hash functions for lptabz</p>
-</li>
-<li>
-<p><a href="https://c-blake.github.io/adix/adix/xlang.html">xlang</a>: Definitions for C
-refugees for bist</p>
-</li>
-<li>
-<p><a href="https://c-blake.github.io/adix/adix/sequint.html">sequint</a>: a fixed stride
-&quot;bit matrix&quot; using &quot;batch&quot;/number ops.</p>
-</li>
-<li>
-<p><a href="https://c-blake.github.io/adix/adix/memutil.html">memutil</a>: memory shifting
-utilities</p>
-</li>
-<li>
-<p><a href="https://c-blake.github.io/adix/adix/cumsum.html">cumsum</a>: parallel prefix
-sum using Intel SIMD for nsort</p>
-</li>
-<li>
-<p><a href="https://c-blake.github.io/adix/adix/bitop.html">bitop</a>: re-impl std/bitops
-things to be more CT friendly</p>
-</li>
-<li>
-<p><a href="https://c-blake.github.io/adix/adix/topk.html">topk</a>: spends 2X the (small)
-space of <code>std/heapqueue</code>-based top-k stream algo to scale O(lg k) better.</p>
 </li>
 </ul>
-<h1>A Word Of Caution</h1>
+<p>And some utility modules:</p>
+<ul>
+<li><a href="https://c-blake.github.io/adix/adix/althash.html">althash</a>: salt-able
+  alternate hash functions for lptabz</li>
+<li><a href="https://c-blake.github.io/adix/adix/sequint.html">sequint</a>: a fixed stride
+  "bit matrix" using "batch"/number ops.</li>
+<li><a href="https://c-blake.github.io/adix/adix/memutil.html">memutil</a>: memory shifting
+  utilities</li>
+<li><a href="https://c-blake.github.io/adix/adix/cumsum.html">cumsum</a>: parallel prefix
+  sum using Intel SIMD for nsort</li>
+<li><a href="https://c-blake.github.io/adix/adix/bitop.html">bitop</a>: re-impl std/bitops
+  things to be more CT friendly / provide bitwise updating operators</li>
+<li><a href="https://c-blake.github.io/adix/adix/topk.html">topk</a>: spends 2X the (small)
+  space of <code>std/heapqueue</code>-based top-k stream algo to scale O(lg k) better via
+  what one might call "buffered quickselect".</li>
+<li><a href="https://c-blake.github.io/adix/adix/lna.html">lna</a>: natural log(abs(x))
+  approximation more tunable with regard to speed-precision trade-offs with
+  5-levels of work (3..11 series terms)/precision (11..24 bits).  It's not
+  always faster, but is more reliably fast and more tunable than libc using 2
+  simple ideas: IEEE exponent to narrow problem &amp; two series for the remaining
+  near-unity interval.</li>
+<li><a href="https://c-blake.github.io/adix/adix/ways.html">ways</a>: Various algos.
+  Presently, scalable, k-way ordered merge.</li>
+</ul>
+<h1 id="readme-a-wordparagraph-of-caution">A Word/Paragraph Of Caution</h1>
 <p>While sketches are popular, like merge sort (vs. radix sort), they often need
-huge data to pay off.  Essentially, probabilistic analysis (&quot;Oh wow, I can do
-that?!&quot;) distracts from space-time trade-offs.  This distraction is worsened by
-there being space-time-accuracy &quot;trade-off pyramids&quot;.</p>
-<p>So, I can say here &quot;spending a bit more space can yield major speed-ups&quot;, and it
-sounds blatantly obvious to even the most casual observer.  Yet, I&apos;ve also seen
-it neglected in this context countless times.  The academic literature does not
-help, often being &quot;blood sport&quot; for more compressed data | accuracy with no
-regard to speed.</p>
+huge data to pay off.  Essentially, probabilistic analysis ("Oh wow, I can do
+that?!") distracts from more practical space-time trade-offs.  This distraction
+is worsened by there being space-time-accuracy "trade-off pyramids".  This
+results in an odd state of affairs where I can say here "spending <em>a bit</em> more
+space can yield major speed-ups", and it sounds blatantly obvious to even the
+most casual observer.  <em>Yet</em> such is also neglected in context countless times.
+The academic literature does not help, often being "blood sport" for more
+compressed data | accuracy with no regard to speed.[^2]</p>
 <p>So, e.g., on my primary 32 GiB RAM dev box with <code>bu/zipf</code>, I cannot make exact
 <code>lfreq</code> slower than Approximately Most Often sketches(<code>bu/oft</code>).  <code>tests/bl.nim</code>
 shows another example (also written up
 <a href="https://blog.cloudflare.com/when-bloom-filters-dont-bloom/">here</a> in a Bloom
 filter / membership approximation context where spending 2-4X what a Bloom takes
-space-wise can buy a 7-10X latency shrink.  (Histograms &amp; UCE are both pretty
+space-wise can buy a 7-10X latency shrink.[^1] (Histograms &amp; UCE are both pretty
 good deals, though, if errors are acceptable, and <code>adix/bltab</code> with fingerprint
-keys is arguably just &quot;a better &apos;sketch&apos; &quot;).</p>
-<h1>A little more on LPTabz &amp; friends</h1>
-<p>As a brief guide I would start with <code>NOTES.md</code> and then look at the top part of
-<code>lptabz.nim</code>.  <code>TODO.md</code> also has a lot of notes in it.  My overarching vision
-is to allow &quot;the fast way&quot; most of the time, especially for developers that know
-how to provide a good <code>hash</code>, but to also have auto fall backs to &quot;safer ways&quot;
-with optional messages to let devs know they may need to intervene by changing
-some defaults at table construction time (or else let users/sysadmins know that
-some input may be violating the assumptions of some code sensitive to inputs).
-Commercial database systems may have done this for decades, but hasn&apos;t really
+keys is arguably just "a better 'sketch' ").</p>
+<h1 id="readme-a-little-more-on-lptabz--friends">A little more on LPTabz &amp; friends</h1>
+<p>As a brief guide I would start with <a href="https://github.com/c-blake/adix/blob/HEAD/NOTES.md"><code>NOTES.md</code></a> and then look at the
+top part of the <a href="https://c-blake.github.io/adix/adix/lptabz.html"><code>lptabz</code> doc</a>.
+<a href="https://github.com/c-blake/adix/blob/HEAD/TODO.md"><code>TODO.md</code></a> also has a lot of notes in it.  My overarching vision is to
+allow "the fast way" most of the time, especially for developers that know how
+to provide a good <code>hash</code>, but to also have auto fall backs to "safer ways" with
+optional messages to let devs know they may need to intervene by changing some
+defaults at table construction time (or else let users/sysadmins know that some
+input may be violating the assumptions of some code sensitive to inputs).
+Commercial database systems may have done this for decades, but hasn't really
 percolated into commonly available runtime libs.  (Depth-based growth trigger is
 likely the simplest example of Profile-Guided Optimization for data structures.
 A.Dain Samples 1993 PhD thesis has some more.)</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<p>[^1]: Note that hardware memory systems got more sophisticated about speculative
+workahead execution and parallel fetch which can mask most or all of the extra
+latency in a hot loop benchmark, but this is still "more work/mem bandwidth"
+competing with other work you <em>might</em> want a CPU to be doing instead and The
+Memory Wall has been around for like 30 years now.  Also, the bonus Robin-Hood
+Linear Probing adds over Cuckoo is graceful degradation with weak hashes - a
+real risk whenever you let users pick <code>hash</code> -- which you kind of <em>must</em>.</p>
+<p>[^2]: The basic issue seems to be a need for apparent novelty over practicality
+to interest peer reviewers.  Besides weak motivation, "expert" committees only
+have whatever narrow exposure they have to various domains of ideas/assumption
+frameworks.  With human psychology &amp; incentives this leads to research fads/gobs
+of work &amp; "many new names for old ideas" to sift through in deep dives.  One
+hoped search engines/LLMs might have eased such sifting, but it seems harder,
+perhaps because <a href="https://github.com/c-blake/thes">synonym density</a> is simply too
+great and more folks are at work.</p>
 
-                
-                    <p> <a href="https://github.com/c-blake/adix">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

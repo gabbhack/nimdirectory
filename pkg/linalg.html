@@ -1,104 +1,199 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>linalg · Nim Package Directory</title>
+  <meta name="description" content="Linear algebra for Nim">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/linalg.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="linalg · Nim Package Directory">
+  <meta property="og:description" content="Linear algebra for Nim">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/linalg.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/linalg.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="linalg · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="linalg · Nim Package Directory">
+  <meta name="twitter:description" content="Linear algebra for Nim">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/linalg.jpg">
+  <meta name="twitter:image:alt" content="linalg · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">linalg</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">vector</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">matrix</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">linear-algebra</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">BLAS</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">LAPACK</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Linear algebra for Nim</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install linalg" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:linalg"
+           data-pagefind-sort="catalog:1261" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">linalg</h1>
+      <span class="version">0.6.6</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Linear algebra for Nim</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=vector">vector</a>
+      
+        <a class="tag" href="/?tag=matrix">matrix</a>
+      
+        <a class="tag" href="/?tag=linear-algebra">linear-algebra</a>
+      
+        <a class="tag" href="/?tag=BLAS">BLAS</a>
+      
+        <a class="tag" href="/?tag=LAPACK">LAPACK</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><p>#Linear Algebra for Nim</p>
-<p>  <a href="https://github.com/yglukhov/nimble-tag">    <img src="https://raw.githubusercontent.com/yglukhov/nimble-tag/master/nimble.png" style="max-width: 100%;" alt="nimble" />  </a></p>
-<p>  <strong>This library is not mantained anymore. It still works fine, but new
-development happens on   <a href="https://andreaferretti.github.io/neo/">Neo</a>. The main
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use linalg">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install linalg">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/andreaferretti/linear-algebra">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Andrea Ferretti</dd>
+          <dt>Owner</dt> <dd>andreaferretti</dd>
+          <dt>License</dt> <dd>Apache License 2.0</dd>
+          <dt>Last commit</dt> <dd>2021-01-21</dd>
+          <dt>Stars</dt> <dd>138</dd>
+          
+          <dt>Forks</dt> <dd>13</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/andreaferretti/linear-algebra/blob/HEAD/linalg.nimble">linalg.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 0.13.1</a></li>
+            
+              <li><a href="/pkg/nimblas.html">nimblas &gt;= 0.1.3</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/andreaferretti/linear-algebra/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/andreaferretti/linear-algebra/stargazers">138</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/andreaferretti/linear-algebra/forks">13</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/andreaferretti/linear-algebra/issues">5</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/andreaferretti/linear-algebra/pulls">1</a></dd></div>
+  </dl>
+  <p>Repository created 2015-05-28. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 7</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 50 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 7. Values below.">
+        
+          <rect x="1" y="29" width="8" height="71"><title>2021: 5</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2022: 7</title></rect>
+        
+          <rect x="21" y="71" width="8" height="29"><title>2023: 2</title></rect>
+        
+          <rect x="31" y="57" width="8" height="43"><title>2024: 3</title></rect>
+        
+          <rect x="41" y="86" width="8" height="14"><title>2025: 1</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2021</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2021</dt><dd>5</dd><dt>2022</dt><dd>7</dd><dt>2023</dt><dd>2</dd><dt>2024</dt><dd>3</dd><dt>2025</dt><dd>1</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <p>#Linear Algebra for Nim</p>
+<p><a href="https://github.com/yglukhov/nimble-tag"><img src="https://raw.githubusercontent.com/yglukhov/nimble-tag/master/nimble.png" alt="nimble" loading="lazy" /></a></p>
+<p><strong>This library is not mantained anymore. It still works fine, but new
+development happens on <a href="https://andreaferretti.github.io/neo/">Neo</a>. The main
 difference between the two libraries is that Neo only focuses in what we call
 here dynamic vectors and matrices. Using static types to encode dimensions
 was a nice experiment, but it turned out to be one more dimension to support
@@ -113,29 +208,27 @@ GPU support has been tested using NVIDIA CUDA 7.0 and 7.5.</p>
 to 0.13 use version 0.4.2 of linalg.</p>
 <p>API documentation is <a href="http://andreaferretti.github.io/linear-algebra/api.html">here</a></p>
 <p>A lot of examples are available in the tests.</p>
-<h2>Table of contents</h2>
-<!--  TOC depthFrom:2 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0  -->
+<h2 id="readme-table-of-contents">Table of contents</h2>
 <ul>
-<li>  <a href="#introduction">Introduction</a></li>
-<li>  <a href="#initialization">Initialization</a></li>
-<li>  <a href="#working-with-32-bit">Working with 32-bit</a></li>
-<li>  <a href="#accessors">Accessors</a></li>
-<li>  <a href="#iterators">Iterators</a></li>
-<li>  <a href="#equality">Equality</a></li>
-<li>  <a href="#pretty-print">Pretty-print</a></li>
-<li>  <a href="#operations">Operations</a></li>
-<li>  <a href="#trivial-operations">Trivial operations</a></li>
-<li>  <a href="#universal-functions">Universal functions</a></li>
-<li>  <a href="#linear-algebra-functions">Linear Algebra functions</a></li>
-<li>  <a href="#rewrite-rules">Rewrite rules</a></li>
-<li>  <a href="#type-safety-guarantees">Type safety guarantees</a></li>
-<li>  <a href="#linking-blas-implementations">Linking BLAS implementations</a></li>
-<li>  <a href="#gpu-support">GPU support</a></li>
-<li>  <a href="#todo">TODO</a></li>
-<li>  <a href="#contributing">Contributing</a></li>
+<li><a href="#readme-introduction">Introduction</a></li>
+<li><a href="#readme-initialization">Initialization</a></li>
+<li><a href="#readme-working-with-32-bit">Working with 32-bit</a></li>
+<li><a href="#readme-accessors">Accessors</a></li>
+<li><a href="#readme-iterators">Iterators</a></li>
+<li><a href="#readme-equality">Equality</a></li>
+<li><a href="#readme-pretty-print">Pretty-print</a></li>
+<li><a href="#readme-operations">Operations</a></li>
+<li><a href="#readme-trivial-operations">Trivial operations</a></li>
+<li><a href="#readme-universal-functions">Universal functions</a></li>
+<li><a href="#readme-linear-algebra-functions">Linear Algebra functions</a></li>
+<li><a href="#readme-rewrite-rules">Rewrite rules</a></li>
+<li><a href="#readme-type-safety-guarantees">Type safety guarantees</a></li>
+<li><a href="#readme-linking-blas-implementations">Linking BLAS implementations</a></li>
+<li><a href="#readme-gpu-support">GPU support</a></li>
+<li><a href="#readme-todo">TODO</a></li>
+<li><a href="#readme-contributing">Contributing</a></li>
 </ul>
-<!--  /TOC  -->
-<h2>Introduction</h2>
+<h2 id="readme-introduction">Introduction</h2>
 <p>The library revolves around operations on vectors and matrices of floating
 point numbers. It allows to compute operations either on the CPU or on the
 GPU offering identical APIs. Also, whenever possible, the dimension of vectors
@@ -151,8 +244,8 @@ so-called <em>dynamic</em> vectors and matrices, whose types are <code>DVector64
 <code>DMatrix64</code> (resp. <code>DVector32</code> and <code>DMatrix32</code>). Note that <code>DVector64</code> is just
 and alias for <code>seq[float64]</code> (and similarly for 32-bit), which allows to
 perform linear algebra operations on standard Nim sequences.</p>
-<p>  <strong>In all examples, types are inferred, and are shown just for explanatory purposes.</strong></p>
-<h2>Initialization</h2>
+<p><strong>In all examples, types are inferred, and are shown just for explanatory purposes.</strong></p>
+<h2 id="readme-initialization">Initialization</h2>
 <p>Here we show a few ways to create matrices and vectors. All matrices methods
 accept a parameter to define whether to store the matrix in row-major (that is,
 data are laid out in memory row by row) or column-major order (that is, data
@@ -162,105 +255,288 @@ column-major.</p>
 parameters. When this is not possible, there is an optional parameter <code>float32</code>
 that can be passed to specify the precision (the default is 64 bit).</p>
 <p>Static matrices and vectors can be created like this:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">linalg</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">v1</span>: <span class="ide">Vector64</span>[<span class="num">5</span>] <span class="op">=</span> <span class="ide">makeVector</span>(<span class="num">5</span>, <span class="kwd">proc</span>(<span class="ide">i</span>: <span class="ide">int</span>): <span class="ide">float64</span> <span class="op">=</span> (<span class="ide">i</span> <span class="op">*</span> <span class="ide">i</span>)<span class="op">.</span><span class="ide">float64</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">v2</span>: <span class="ide">Vector64</span>[<span class="num">7</span>] <span class="op">=</span> <span class="ide">randomVector</span>(<span class="num">7</span>, <span class="ide">max</span> <span class="op">=</span> <span class="num">3.0</span>) <span class="com"># max is optional, default 1</span></div></div><div class="line"><div class="line-content">  <span class="ide">v3</span>: <span class="ide">Vector64</span>[<span class="num">5</span>] <span class="op">=</span> <span class="ide">constantVector</span>(<span class="num">5</span>, <span class="num">3.5</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">v4</span>: <span class="ide">Vector64</span>[<span class="num">8</span>] <span class="op">=</span> <span class="ide">zeros</span>(<span class="num">8</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">v5</span>: <span class="ide">Vector64</span>[<span class="num">9</span>] <span class="op">=</span> <span class="ide">ones</span>(<span class="num">9</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">v6</span>: <span class="ide">Vector64</span>[<span class="num">5</span>] <span class="op">=</span> <span class="ide">vector</span>([<span class="num">1.0</span>, <span class="num">2.0</span>, <span class="num">3.0</span>, <span class="num">4.0</span>, <span class="num">5.0</span>]) <span class="com"># initialize from an array...</span></div></div><div class="line"><div class="line-content">  <span class="ide">m1</span>: <span class="ide">Matrix64</span>[<span class="num">6</span>, <span class="num">3</span>] <span class="op">=</span> <span class="ide">makeMatrix</span>(<span class="num">6</span>, <span class="num">3</span>, <span class="kwd">proc</span>(<span class="ide">i</span>, <span class="ide">j</span>: <span class="ide">int</span>): <span class="ide">float64</span> <span class="op">=</span> (<span class="ide">i</span> <span class="op">+</span> <span class="ide">j</span>)<span class="op">.</span><span class="ide">float64</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m2</span>: <span class="ide">Matrix64</span>[<span class="num">2</span>, <span class="num">8</span>] <span class="op">=</span> <span class="ide">randomMatrix</span>(<span class="num">2</span>, <span class="num">8</span>, <span class="ide">max</span> <span class="op">=</span> <span class="num">1.6</span>) <span class="com"># max is optional, default 1</span></div></div><div class="line"><div class="line-content">  <span class="ide">m3</span>: <span class="ide">Matrix64</span>[<span class="num">3</span>, <span class="num">5</span>] <span class="op">=</span> <span class="ide">constantMatrix</span>(<span class="num">3</span>, <span class="num">5</span>, <span class="num">1.8</span>, <span class="ide">order</span> <span class="op">=</span> <span class="ide">rowMajor</span>) <span class="com"># order is optional, default colMajor</span></div></div><div class="line"><div class="line-content">  <span class="ide">m4</span>: <span class="ide">Matrix64</span>[<span class="num">3</span>, <span class="num">6</span>] <span class="op">=</span> <span class="ide">ones</span>(<span class="num">3</span>, <span class="num">6</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m5</span>: <span class="ide">Matrix64</span>[<span class="num">5</span>, <span class="num">2</span>] <span class="op">=</span> <span class="ide">zeros</span>(<span class="num">5</span>, <span class="num">2</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m6</span>: <span class="ide">Matrix64</span>[<span class="num">7</span>, <span class="num">7</span>] <span class="op">=</span> <span class="ide">eye</span>(<span class="num">7</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m7</span>: <span class="ide">Matrix64</span>[<span class="num">2</span>, <span class="num">3</span>] <span class="op">=</span> <span class="ide">matrix</span>([</div></div><div class="line"><div class="line-content">    [<span class="num">1.2</span>, <span class="num">3.5</span>, <span class="num">4.3</span>],</div></div><div class="line"><div class="line-content">    [<span class="num">1.1</span>, <span class="num">4.2</span>, <span class="num">1.7</span>]</div></div><div class="line"><div class="line-content">  ])</div></div><div class="line"><div class="line-content">  <span class="ide">m8</span>: <span class="ide">Matrix64</span>[<span class="num">2</span>, <span class="num">3</span>] <span class="op">=</span> <span class="ide">matrix</span>(<span class="op">@</span>[</div></div><div class="line"><div class="line-content">    <span class="op">@</span>[<span class="num">1.2</span>, <span class="num">3.5</span>, <span class="num">4.3</span>],</div></div><div class="line"><div class="line-content">    <span class="op">@</span>[<span class="num">1.1</span>, <span class="num">4.2</span>, <span class="num">1.7</span>]</div></div><div class="line"><div class="line-content">  ], <span class="num">2</span>, <span class="num">3</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> linalg
+
+<span class="hljs-keyword">let</span>
+  v1: <span class="hljs-type">Vector64</span>[<span class="hljs-number">5</span>] = makeVector(<span class="hljs-number">5</span>, <span class="hljs-keyword">proc</span>(i: <span class="hljs-type">int</span>): <span class="hljs-type">float64</span> = (i * i).<span class="hljs-type">float64</span>)
+  v2: <span class="hljs-type">Vector64</span>[<span class="hljs-number">7</span>] = randomVector(<span class="hljs-number">7</span>, max = <span class="hljs-number">3</span>.<span class="hljs-number">0</span>) <span class="hljs-comment"># max is optional, default 1</span>
+  v3: <span class="hljs-type">Vector64</span>[<span class="hljs-number">5</span>] = constantVector(<span class="hljs-number">5</span>, <span class="hljs-number">3</span>.<span class="hljs-number">5</span>)
+  v4: <span class="hljs-type">Vector64</span>[<span class="hljs-number">8</span>] = zeros(<span class="hljs-number">8</span>)
+  v5: <span class="hljs-type">Vector64</span>[<span class="hljs-number">9</span>] = ones(<span class="hljs-number">9</span>)
+  v6: <span class="hljs-type">Vector64</span>[<span class="hljs-number">5</span>] = vector([<span class="hljs-number">1</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">3</span>.<span class="hljs-number">0</span>, <span class="hljs-number">4</span>.<span class="hljs-number">0</span>, <span class="hljs-number">5</span>.<span class="hljs-number">0</span>]) <span class="hljs-comment"># initialize from an array...</span>
+  m1: <span class="hljs-type">Matrix64</span>[<span class="hljs-number">6</span>, <span class="hljs-number">3</span>] = makeMatrix(<span class="hljs-number">6</span>, <span class="hljs-number">3</span>, <span class="hljs-keyword">proc</span>(i, j: <span class="hljs-type">int</span>): <span class="hljs-type">float64</span> = (i + j).<span class="hljs-type">float64</span>)
+  m2: <span class="hljs-type">Matrix64</span>[<span class="hljs-number">2</span>, <span class="hljs-number">8</span>] = randomMatrix(<span class="hljs-number">2</span>, <span class="hljs-number">8</span>, max = <span class="hljs-number">1</span>.<span class="hljs-number">6</span>) <span class="hljs-comment"># max is optional, default 1</span>
+  m3: <span class="hljs-type">Matrix64</span>[<span class="hljs-number">3</span>, <span class="hljs-number">5</span>] = constantMatrix(<span class="hljs-number">3</span>, <span class="hljs-number">5</span>, <span class="hljs-number">1</span>.<span class="hljs-number">8</span>, order = rowMajor) <span class="hljs-comment"># order is optional, default colMajor</span>
+  m4: <span class="hljs-type">Matrix64</span>[<span class="hljs-number">3</span>, <span class="hljs-number">6</span>] = ones(<span class="hljs-number">3</span>, <span class="hljs-number">6</span>)
+  m5: <span class="hljs-type">Matrix64</span>[<span class="hljs-number">5</span>, <span class="hljs-number">2</span>] = zeros(<span class="hljs-number">5</span>, <span class="hljs-number">2</span>)
+  m6: <span class="hljs-type">Matrix64</span>[<span class="hljs-number">7</span>, <span class="hljs-number">7</span>] = eye(<span class="hljs-number">7</span>)
+  m7: <span class="hljs-type">Matrix64</span>[<span class="hljs-number">2</span>, <span class="hljs-number">3</span>] = matrix([
+    [<span class="hljs-number">1</span>.<span class="hljs-number">2</span>, <span class="hljs-number">3</span>.<span class="hljs-number">5</span>, <span class="hljs-number">4</span>.<span class="hljs-number">3</span>],
+    [<span class="hljs-number">1</span>.<span class="hljs-number">1</span>, <span class="hljs-number">4</span>.<span class="hljs-number">2</span>, <span class="hljs-number">1</span>.<span class="hljs-number">7</span>]
+  ])
+  m8: <span class="hljs-type">Matrix64</span>[<span class="hljs-number">2</span>, <span class="hljs-number">3</span>] = matrix(@[
+    @[<span class="hljs-number">1</span>.<span class="hljs-number">2</span>, <span class="hljs-number">3</span>.<span class="hljs-number">5</span>, <span class="hljs-number">4</span>.<span class="hljs-number">3</span>],
+    @[<span class="hljs-number">1</span>.<span class="hljs-number">1</span>, <span class="hljs-number">4</span>.<span class="hljs-number">2</span>, <span class="hljs-number">1</span>.<span class="hljs-number">7</span>]
+  ], <span class="hljs-number">2</span>, <span class="hljs-number">3</span>)</code></pre>
 <p>The last <code>matrix</code> constructor takes a <code>seq</code> of <code>seq</code>s, but also requires
 statically passing the dimensions to be used. The following are equivalent
 when <code>xs</code> is a <code>seq[seq[float64]]</code> and <code>M</code>, <code>N</code> are integers known at compile
 time:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">m1</span> <span class="op">=</span> <span class="ide">matrix</span>(<span class="ide">xs</span>)<span class="op">.</span><span class="ide">toStatic</span>(<span class="ide">M</span>, <span class="ide">N</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m2</span> <span class="op">=</span> <span class="ide">matrix</span>(<span class="ide">xs</span>, <span class="ide">M</span>, <span class="ide">N</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span>
+  m1 = matrix(xs).toStatic(M, N)
+  m2 = matrix(xs, M, N)</code></pre>
 <p>but the latter form avoids the construction of an intermediate matrix.</p>
 <p>All constructors that take as input an existing array or seq perform a copy of
 the data for memory safety.</p>
 <p>Dynamic matrices and vectors have similar constructors - the difference is that
 the dimension parameter are not known at compile time:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">linalg</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">M</span> <span class="op">=</span> <span class="num">5</span></div></div><div class="line"><div class="line-content">  <span class="ide">N</span> <span class="op">=</span> <span class="num">7</span></div></div><div class="line"><div class="line-content">  <span class="ide">v1</span>: <span class="ide">DVector64</span> <span class="op">=</span> <span class="ide">makeVector</span>(<span class="ide">M</span>, <span class="kwd">proc</span>(<span class="ide">i</span>: <span class="ide">int</span>): <span class="ide">float64</span> <span class="op">=</span> (<span class="ide">i</span> <span class="op">*</span> <span class="ide">i</span>)<span class="op">.</span><span class="ide">float64</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">v2</span>: <span class="ide">DVector64</span> <span class="op">=</span> <span class="ide">randomVector</span>(<span class="ide">N</span>, <span class="ide">max</span> <span class="op">=</span> <span class="num">3.0</span>) <span class="com"># max is optional, default 1</span></div></div><div class="line"><div class="line-content">  <span class="ide">v3</span>: <span class="ide">DVector64</span> <span class="op">=</span> <span class="ide">constantVector</span>(<span class="ide">M</span>, <span class="num">3.5</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">v4</span>: <span class="ide">DVector64</span> <span class="op">=</span> <span class="ide">zeros</span>(<span class="ide">M</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">v5</span>: <span class="ide">DVector64</span> <span class="op">=</span> <span class="ide">ones</span>(<span class="ide">N</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">v6</span>: <span class="ide">DVector64</span> <span class="op">=</span> <span class="op">@</span>[<span class="num">1.0</span>, <span class="num">2.0</span>, <span class="num">3.0</span>, <span class="num">4.0</span>, <span class="num">5.0</span>] <span class="com"># DVectors are just seqs...</span></div></div><div class="line"><div class="line-content">  <span class="ide">m1</span>: <span class="ide">DMatrix64</span> <span class="op">=</span> <span class="ide">makeMatrix</span>(<span class="ide">M</span>, <span class="ide">N</span>, <span class="kwd">proc</span>(<span class="ide">i</span>, <span class="ide">j</span>: <span class="ide">int</span>): <span class="ide">float64</span> <span class="op">=</span> (<span class="ide">i</span> <span class="op">+</span> <span class="ide">j</span>)<span class="op">.</span><span class="ide">float64</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m2</span>: <span class="ide">DMatrix64</span> <span class="op">=</span> <span class="ide">randomMatrix</span>(<span class="ide">M</span>, <span class="ide">N</span>, <span class="ide">max</span> <span class="op">=</span> <span class="num">1.6</span>) <span class="com"># max is optional, default 1</span></div></div><div class="line"><div class="line-content">  <span class="ide">m3</span>: <span class="ide">DMatrix64</span> <span class="op">=</span> <span class="ide">constantMatrix</span>(<span class="ide">M</span>, <span class="ide">N</span>, <span class="num">1.8</span>, <span class="ide">order</span> <span class="op">=</span> <span class="ide">rowMajor</span>) <span class="com"># order is optional, default colMajor</span></div></div><div class="line"><div class="line-content">  <span class="ide">m4</span>: <span class="ide">DMatrix64</span> <span class="op">=</span> <span class="ide">ones</span>(<span class="ide">M</span>, <span class="ide">N</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m5</span>: <span class="ide">DMatrix64</span> <span class="op">=</span> <span class="ide">zeros</span>(<span class="ide">M</span>, <span class="ide">N</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m6</span>: <span class="ide">DMatrix64</span> <span class="op">=</span> <span class="ide">eye</span>(<span class="ide">M</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m7</span>: <span class="ide">DMatrix64</span> <span class="op">=</span> <span class="ide">matrix</span>(<span class="op">@</span>[</div></div><div class="line"><div class="line-content">    <span class="op">@</span>[<span class="num">1.2</span>, <span class="num">3.5</span>, <span class="num">4.3</span>],</div></div><div class="line"><div class="line-content">    <span class="op">@</span>[<span class="num">1.1</span>, <span class="num">4.2</span>, <span class="num">1.7</span>]</div></div><div class="line"><div class="line-content">  ])</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> linalg
+
+<span class="hljs-keyword">let</span>
+  M = <span class="hljs-number">5</span>
+  N = <span class="hljs-number">7</span>
+  v1: <span class="hljs-type">DVector64</span> = makeVector(M, <span class="hljs-keyword">proc</span>(i: <span class="hljs-type">int</span>): <span class="hljs-type">float64</span> = (i * i).<span class="hljs-type">float64</span>)
+  v2: <span class="hljs-type">DVector64</span> = randomVector(N, max = <span class="hljs-number">3</span>.<span class="hljs-number">0</span>) <span class="hljs-comment"># max is optional, default 1</span>
+  v3: <span class="hljs-type">DVector64</span> = constantVector(M, <span class="hljs-number">3</span>.<span class="hljs-number">5</span>)
+  v4: <span class="hljs-type">DVector64</span> = zeros(M)
+  v5: <span class="hljs-type">DVector64</span> = ones(N)
+  v6: <span class="hljs-type">DVector64</span> = @[<span class="hljs-number">1</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">3</span>.<span class="hljs-number">0</span>, <span class="hljs-number">4</span>.<span class="hljs-number">0</span>, <span class="hljs-number">5</span>.<span class="hljs-number">0</span>] <span class="hljs-comment"># DVectors are just seqs...</span>
+  m1: <span class="hljs-type">DMatrix64</span> = makeMatrix(M, N, <span class="hljs-keyword">proc</span>(i, j: <span class="hljs-type">int</span>): <span class="hljs-type">float64</span> = (i + j).<span class="hljs-type">float64</span>)
+  m2: <span class="hljs-type">DMatrix64</span> = randomMatrix(M, N, max = <span class="hljs-number">1</span>.<span class="hljs-number">6</span>) <span class="hljs-comment"># max is optional, default 1</span>
+  m3: <span class="hljs-type">DMatrix64</span> = constantMatrix(M, N, <span class="hljs-number">1</span>.<span class="hljs-number">8</span>, order = rowMajor) <span class="hljs-comment"># order is optional, default colMajor</span>
+  m4: <span class="hljs-type">DMatrix64</span> = ones(M, N)
+  m5: <span class="hljs-type">DMatrix64</span> = zeros(M, N)
+  m6: <span class="hljs-type">DMatrix64</span> = eye(M)
+  m7: <span class="hljs-type">DMatrix64</span> = matrix(@[
+    @[<span class="hljs-number">1</span>.<span class="hljs-number">2</span>, <span class="hljs-number">3</span>.<span class="hljs-number">5</span>, <span class="hljs-number">4</span>.<span class="hljs-number">3</span>],
+    @[<span class="hljs-number">1</span>.<span class="hljs-number">1</span>, <span class="hljs-number">4</span>.<span class="hljs-number">2</span>, <span class="hljs-number">1</span>.<span class="hljs-number">7</span>]
+  ])</code></pre>
 <p>If for some reason you want to create a dynamic vector of matrix, but you want
 to write literal dimensions, you can either assign these numbers to variables
 or use the <code>toDynamic</code> proc to convert the static instances to dynamic ones:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">linalg</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">M</span> <span class="op">=</span> <span class="num">5</span></div></div><div class="line"><div class="line-content">  <span class="ide">v1</span> <span class="op">=</span> <span class="ide">makeVector</span>(<span class="ide">M</span>, <span class="kwd">proc</span>(<span class="ide">i</span>: <span class="ide">int</span>): <span class="ide">float64</span> <span class="op">=</span> (<span class="ide">i</span> <span class="op">*</span> <span class="ide">i</span>)<span class="op">.</span><span class="ide">float64</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">v2</span> <span class="op">=</span> <span class="ide">makeVector</span>(<span class="num">5</span>, <span class="kwd">proc</span>(<span class="ide">i</span>: <span class="ide">int</span>): <span class="ide">float64</span> <span class="op">=</span> (<span class="ide">i</span> <span class="op">*</span> <span class="ide">i</span>)<span class="op">.</span><span class="ide">float64</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">assert</span> <span class="ide">v1</span><span class="op">.</span><span class="ide">toStatic</span>(<span class="num">5</span>) <span class="op">==</span> <span class="ide">v2</span></div></div><div class="line"><div class="line-content"><span class="ide">assert</span> <span class="ide">v2</span><span class="op">.</span><span class="ide">toDynamic</span> <span class="op">==</span> <span class="ide">v1</span></div></div>  </code></pre>
-<h2>Working with 32-bit</h2>
+<pre><code><span class="hljs-keyword">import</span> linalg
+
+<span class="hljs-keyword">let</span>
+  M = <span class="hljs-number">5</span>
+  v1 = makeVector(M, <span class="hljs-keyword">proc</span>(i: <span class="hljs-type">int</span>): <span class="hljs-type">float64</span> = (i * i).<span class="hljs-type">float64</span>)
+  v2 = makeVector(<span class="hljs-number">5</span>, <span class="hljs-keyword">proc</span>(i: <span class="hljs-type">int</span>): <span class="hljs-type">float64</span> = (i * i).<span class="hljs-type">float64</span>)
+
+assert v1.toStatic(<span class="hljs-number">5</span>) == v2
+assert v2.toDynamic == v1</code></pre>
+<h2 id="readme-working-with-32-bit">Working with 32-bit</h2>
 <p>One can also instantiate 32-bit matrices and vectors. Whenever possible, the
 API is identical. In cases that would be ambiguous (such as <code>zeros</code>), one can
 explicitly specify the <code>float32</code> parameter.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">linalg</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">v1</span>: <span class="ide">Vector32</span>[<span class="num">5</span>] <span class="op">=</span> <span class="ide">makeVector</span>(<span class="num">5</span>, <span class="kwd">proc</span>(<span class="ide">i</span>: <span class="ide">int</span>): <span class="ide">float32</span> <span class="op">=</span> (<span class="ide">i</span> <span class="op">*</span> <span class="ide">i</span>)<span class="op">.</span><span class="ide">float32</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">v2</span>: <span class="ide">Vector32</span>[<span class="num">7</span>] <span class="op">=</span> <span class="ide">randomVector</span>(<span class="num">7</span>, <span class="ide">max</span> <span class="op">=</span> <span class="num">3&apos;f32</span>) <span class="com"># max is no longer optional, to distinguish 32/64 bit</span></div></div><div class="line"><div class="line-content">  <span class="ide">v3</span>: <span class="ide">Vector32</span>[<span class="num">5</span>] <span class="op">=</span> <span class="ide">constantVector</span>(<span class="num">5</span>, <span class="num">3.5&apos;f32</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">v4</span>: <span class="ide">Vector32</span>[<span class="num">8</span>] <span class="op">=</span> <span class="ide">zeros</span>(<span class="num">8</span>, <span class="ide">float32</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">v5</span>: <span class="ide">Vector32</span>[<span class="num">9</span>] <span class="op">=</span> <span class="ide">ones</span>(<span class="num">9</span>, <span class="ide">float32</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">v6</span>: <span class="ide">Vector32</span>[<span class="num">5</span>] <span class="op">=</span> <span class="ide">vector</span>([<span class="num">1&apos;f32</span>, <span class="num">2&apos;f32</span>, <span class="num">3&apos;f32</span>, <span class="num">4&apos;f32</span>, <span class="num">5&apos;f32</span>])</div></div><div class="line"><div class="line-content">  <span class="ide">m1</span>: <span class="ide">Matrix32</span>[<span class="num">6</span>, <span class="num">3</span>] <span class="op">=</span> <span class="ide">makeMatrix</span>(<span class="num">6</span>, <span class="num">3</span>, <span class="kwd">proc</span>(<span class="ide">i</span>, <span class="ide">j</span>: <span class="ide">int</span>): <span class="ide">float32</span> <span class="op">=</span> (<span class="ide">i</span> <span class="op">+</span> <span class="ide">j</span>)<span class="op">.</span><span class="ide">float32</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m2</span>: <span class="ide">Matrix32</span>[<span class="num">2</span>, <span class="num">8</span>] <span class="op">=</span> <span class="ide">randomMatrix</span>(<span class="num">2</span>, <span class="num">8</span>, <span class="ide">max</span> <span class="op">=</span> <span class="num">1.6&apos;f32</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m3</span>: <span class="ide">Matrix32</span>[<span class="num">3</span>, <span class="num">5</span>] <span class="op">=</span> <span class="ide">constantMatrix</span>(<span class="num">3</span>, <span class="num">5</span>, <span class="num">1.8&apos;f32</span>, <span class="ide">order</span> <span class="op">=</span> <span class="ide">rowMajor</span>) <span class="com"># order is optional, default colMajor</span></div></div><div class="line"><div class="line-content">  <span class="ide">m4</span>: <span class="ide">Matrix32</span>[<span class="num">3</span>, <span class="num">6</span>] <span class="op">=</span> <span class="ide">ones</span>(<span class="num">3</span>, <span class="num">6</span>, <span class="ide">float32</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m5</span>: <span class="ide">Matrix32</span>[<span class="num">5</span>, <span class="num">2</span>] <span class="op">=</span> <span class="ide">zeros</span>(<span class="num">5</span>, <span class="num">2</span>, <span class="ide">float32</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m6</span>: <span class="ide">Matrix32</span>[<span class="num">7</span>, <span class="num">7</span>] <span class="op">=</span> <span class="ide">eye</span>(<span class="num">7</span>, <span class="ide">float32</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m7</span>: <span class="ide">Matrix32</span>[<span class="num">2</span>, <span class="num">3</span>] <span class="op">=</span> <span class="ide">matrix</span>([</div></div><div class="line"><div class="line-content">    [<span class="num">1.2&apos;f32</span>, <span class="num">3.5&apos;f32</span>, <span class="num">4.3&apos;f32</span>],</div></div><div class="line"><div class="line-content">    [<span class="num">1.1&apos;f32</span>, <span class="num">4.2&apos;f32</span>, <span class="num">1.7&apos;f32</span>]</div></div><div class="line"><div class="line-content">  ])</div></div><div class="line"><div class="line-content">  <span class="ide">m8</span>: <span class="ide">Matrix32</span>[<span class="num">2</span>, <span class="num">3</span>] <span class="op">=</span> <span class="ide">matrix</span>(<span class="op">@</span>[</div></div><div class="line"><div class="line-content">    <span class="op">@</span>[<span class="num">1.2&apos;f32</span>, <span class="num">3.5&apos;f32</span>, <span class="num">4.3&apos;f32</span>],</div></div><div class="line"><div class="line-content">    <span class="op">@</span>[<span class="num">1.1&apos;f32</span>, <span class="num">4.2&apos;f32</span>, <span class="num">1.7&apos;f32</span>]</div></div><div class="line"><div class="line-content">  ], <span class="num">2</span>, <span class="num">3</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> linalg
+
+<span class="hljs-keyword">let</span>
+  v1: <span class="hljs-type">Vector32</span>[<span class="hljs-number">5</span>] = makeVector(<span class="hljs-number">5</span>, <span class="hljs-keyword">proc</span>(i: <span class="hljs-type">int</span>): <span class="hljs-type">float32</span> = (i * i).<span class="hljs-type">float32</span>)
+  v2: <span class="hljs-type">Vector32</span>[<span class="hljs-number">7</span>] = randomVector(<span class="hljs-number">7</span>, max = <span class="hljs-number">3'f32</span>) <span class="hljs-comment"># max is no longer optional, to distinguish 32/64 bit</span>
+  v3: <span class="hljs-type">Vector32</span>[<span class="hljs-number">5</span>] = constantVector(<span class="hljs-number">5</span>, <span class="hljs-number">3</span>.<span class="hljs-number">5'f32</span>)
+  v4: <span class="hljs-type">Vector32</span>[<span class="hljs-number">8</span>] = zeros(<span class="hljs-number">8</span>, <span class="hljs-type">float32</span>)
+  v5: <span class="hljs-type">Vector32</span>[<span class="hljs-number">9</span>] = ones(<span class="hljs-number">9</span>, <span class="hljs-type">float32</span>)
+  v6: <span class="hljs-type">Vector32</span>[<span class="hljs-number">5</span>] = vector([<span class="hljs-number">1'f32</span>, <span class="hljs-number">2'f32</span>, <span class="hljs-number">3'f32</span>, <span class="hljs-number">4'f32</span>, <span class="hljs-number">5'f32</span>])
+  m1: <span class="hljs-type">Matrix32</span>[<span class="hljs-number">6</span>, <span class="hljs-number">3</span>] = makeMatrix(<span class="hljs-number">6</span>, <span class="hljs-number">3</span>, <span class="hljs-keyword">proc</span>(i, j: <span class="hljs-type">int</span>): <span class="hljs-type">float32</span> = (i + j).<span class="hljs-type">float32</span>)
+  m2: <span class="hljs-type">Matrix32</span>[<span class="hljs-number">2</span>, <span class="hljs-number">8</span>] = randomMatrix(<span class="hljs-number">2</span>, <span class="hljs-number">8</span>, max = <span class="hljs-number">1</span>.<span class="hljs-number">6'f32</span>)
+  m3: <span class="hljs-type">Matrix32</span>[<span class="hljs-number">3</span>, <span class="hljs-number">5</span>] = constantMatrix(<span class="hljs-number">3</span>, <span class="hljs-number">5</span>, <span class="hljs-number">1</span>.<span class="hljs-number">8'f32</span>, order = rowMajor) <span class="hljs-comment"># order is optional, default colMajor</span>
+  m4: <span class="hljs-type">Matrix32</span>[<span class="hljs-number">3</span>, <span class="hljs-number">6</span>] = ones(<span class="hljs-number">3</span>, <span class="hljs-number">6</span>, <span class="hljs-type">float32</span>)
+  m5: <span class="hljs-type">Matrix32</span>[<span class="hljs-number">5</span>, <span class="hljs-number">2</span>] = zeros(<span class="hljs-number">5</span>, <span class="hljs-number">2</span>, <span class="hljs-type">float32</span>)
+  m6: <span class="hljs-type">Matrix32</span>[<span class="hljs-number">7</span>, <span class="hljs-number">7</span>] = eye(<span class="hljs-number">7</span>, <span class="hljs-type">float32</span>)
+  m7: <span class="hljs-type">Matrix32</span>[<span class="hljs-number">2</span>, <span class="hljs-number">3</span>] = matrix([
+    [<span class="hljs-number">1</span>.<span class="hljs-number">2'f32</span>, <span class="hljs-number">3</span>.<span class="hljs-number">5'f32</span>, <span class="hljs-number">4</span>.<span class="hljs-number">3'f32</span>],
+    [<span class="hljs-number">1</span>.<span class="hljs-number">1'f32</span>, <span class="hljs-number">4</span>.<span class="hljs-number">2'f32</span>, <span class="hljs-number">1</span>.<span class="hljs-number">7'f32</span>]
+  ])
+  m8: <span class="hljs-type">Matrix32</span>[<span class="hljs-number">2</span>, <span class="hljs-number">3</span>] = matrix(@[
+    @[<span class="hljs-number">1</span>.<span class="hljs-number">2'f32</span>, <span class="hljs-number">3</span>.<span class="hljs-number">5'f32</span>, <span class="hljs-number">4</span>.<span class="hljs-number">3'f32</span>],
+    @[<span class="hljs-number">1</span>.<span class="hljs-number">1'f32</span>, <span class="hljs-number">4</span>.<span class="hljs-number">2'f32</span>, <span class="hljs-number">1</span>.<span class="hljs-number">7'f32</span>]
+  ], <span class="hljs-number">2</span>, <span class="hljs-number">3</span>)</code></pre>
 <p>Similarly,</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">linalg</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">M</span> <span class="op">=</span> <span class="num">5</span></div></div><div class="line"><div class="line-content">  <span class="ide">N</span> <span class="op">=</span> <span class="num">7</span></div></div><div class="line"><div class="line-content">  <span class="ide">v1</span>: <span class="ide">DVector32</span> <span class="op">=</span> <span class="ide">makeVector</span>(<span class="ide">M</span>, <span class="kwd">proc</span>(<span class="ide">i</span>: <span class="ide">int</span>): <span class="ide">float32</span> <span class="op">=</span> (<span class="ide">i</span> <span class="op">*</span> <span class="ide">i</span>)<span class="op">.</span><span class="ide">float32</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">v2</span>: <span class="ide">DVector32</span> <span class="op">=</span> <span class="ide">randomVector</span>(<span class="ide">N</span>, <span class="ide">max</span> <span class="op">=</span> <span class="num">3&apos;f32</span>) <span class="com"># max is not optional</span></div></div><div class="line"><div class="line-content">  <span class="ide">v3</span>: <span class="ide">DVector32</span> <span class="op">=</span> <span class="ide">constantVector</span>(<span class="ide">M</span>, <span class="num">3.5&apos;f32</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">v4</span>: <span class="ide">DVector32</span> <span class="op">=</span> <span class="ide">zeros</span>(<span class="ide">M</span>, <span class="ide">float32</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">v5</span>: <span class="ide">DVector32</span> <span class="op">=</span> <span class="ide">ones</span>(<span class="ide">N</span>, <span class="ide">float32</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">v6</span>: <span class="ide">DVector32</span> <span class="op">=</span> <span class="op">@</span>[<span class="num">1&apos;f32</span>, <span class="num">2&apos;f32</span>, <span class="num">3&apos;f32</span>, <span class="num">4&apos;f32</span>, <span class="num">5&apos;f32</span>] <span class="com"># DVectors are just seqs...</span></div></div><div class="line"><div class="line-content">  <span class="ide">m1</span>: <span class="ide">DMatrix32</span> <span class="op">=</span> <span class="ide">makeMatrix</span>(<span class="ide">M</span>, <span class="ide">N</span>, <span class="kwd">proc</span>(<span class="ide">i</span>, <span class="ide">j</span>: <span class="ide">int</span>): <span class="ide">float32</span> <span class="op">=</span> (<span class="ide">i</span> <span class="op">+</span> <span class="ide">j</span>)<span class="op">.</span><span class="ide">float32</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m2</span>: <span class="ide">DMatrix32</span> <span class="op">=</span> <span class="ide">randomMatrix</span>(<span class="ide">M</span>, <span class="ide">N</span>, <span class="ide">max</span> <span class="op">=</span> <span class="num">1.6&apos;f32</span>) <span class="com"># max is not optional</span></div></div><div class="line"><div class="line-content">  <span class="ide">m3</span>: <span class="ide">DMatrix32</span> <span class="op">=</span> <span class="ide">constantMatrix</span>(<span class="ide">M</span>, <span class="ide">N</span>, <span class="num">1.8&apos;f32</span>, <span class="ide">order</span> <span class="op">=</span> <span class="ide">rowMajor</span>) <span class="com"># order is optional, default colMajor</span></div></div><div class="line"><div class="line-content">  <span class="ide">m4</span>: <span class="ide">DMatrix32</span> <span class="op">=</span> <span class="ide">ones</span>(<span class="ide">M</span>, <span class="ide">N</span>, <span class="ide">float32</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m5</span>: <span class="ide">DMatrix32</span> <span class="op">=</span> <span class="ide">zeros</span>(<span class="ide">M</span>, <span class="ide">N</span>, <span class="ide">float32</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m6</span>: <span class="ide">DMatrix32</span> <span class="op">=</span> <span class="ide">eye</span>(<span class="ide">M</span>, <span class="ide">float32</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m7</span>: <span class="ide">DMatrix32</span> <span class="op">=</span> <span class="ide">matrix</span>(<span class="op">@</span>[</div></div><div class="line"><div class="line-content">    <span class="op">@</span>[<span class="num">1.2&apos;f32</span>, <span class="num">3.5&apos;f32</span>, <span class="num">4.3&apos;f32</span>],</div></div><div class="line"><div class="line-content">    <span class="op">@</span>[<span class="num">1.1&apos;f32</span>, <span class="num">4.2&apos;f32</span>, <span class="num">1.7&apos;f32</span>]</div></div><div class="line"><div class="line-content">  ])</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> linalg
+
+<span class="hljs-keyword">let</span>
+  M = <span class="hljs-number">5</span>
+  N = <span class="hljs-number">7</span>
+  v1: <span class="hljs-type">DVector32</span> = makeVector(M, <span class="hljs-keyword">proc</span>(i: <span class="hljs-type">int</span>): <span class="hljs-type">float32</span> = (i * i).<span class="hljs-type">float32</span>)
+  v2: <span class="hljs-type">DVector32</span> = randomVector(N, max = <span class="hljs-number">3'f32</span>) <span class="hljs-comment"># max is not optional</span>
+  v3: <span class="hljs-type">DVector32</span> = constantVector(M, <span class="hljs-number">3</span>.<span class="hljs-number">5'f32</span>)
+  v4: <span class="hljs-type">DVector32</span> = zeros(M, <span class="hljs-type">float32</span>)
+  v5: <span class="hljs-type">DVector32</span> = ones(N, <span class="hljs-type">float32</span>)
+  v6: <span class="hljs-type">DVector32</span> = @[<span class="hljs-number">1'f32</span>, <span class="hljs-number">2'f32</span>, <span class="hljs-number">3'f32</span>, <span class="hljs-number">4'f32</span>, <span class="hljs-number">5'f32</span>] <span class="hljs-comment"># DVectors are just seqs...</span>
+  m1: <span class="hljs-type">DMatrix32</span> = makeMatrix(M, N, <span class="hljs-keyword">proc</span>(i, j: <span class="hljs-type">int</span>): <span class="hljs-type">float32</span> = (i + j).<span class="hljs-type">float32</span>)
+  m2: <span class="hljs-type">DMatrix32</span> = randomMatrix(M, N, max = <span class="hljs-number">1</span>.<span class="hljs-number">6'f32</span>) <span class="hljs-comment"># max is not optional</span>
+  m3: <span class="hljs-type">DMatrix32</span> = constantMatrix(M, N, <span class="hljs-number">1</span>.<span class="hljs-number">8'f32</span>, order = rowMajor) <span class="hljs-comment"># order is optional, default colMajor</span>
+  m4: <span class="hljs-type">DMatrix32</span> = ones(M, N, <span class="hljs-type">float32</span>)
+  m5: <span class="hljs-type">DMatrix32</span> = zeros(M, N, <span class="hljs-type">float32</span>)
+  m6: <span class="hljs-type">DMatrix32</span> = eye(M, <span class="hljs-type">float32</span>)
+  m7: <span class="hljs-type">DMatrix32</span> = matrix(@[
+    @[<span class="hljs-number">1</span>.<span class="hljs-number">2'f32</span>, <span class="hljs-number">3</span>.<span class="hljs-number">5'f32</span>, <span class="hljs-number">4</span>.<span class="hljs-number">3'f32</span>],
+    @[<span class="hljs-number">1</span>.<span class="hljs-number">1'f32</span>, <span class="hljs-number">4</span>.<span class="hljs-number">2'f32</span>, <span class="hljs-number">1</span>.<span class="hljs-number">7'f32</span>]
+  ])</code></pre>
 <p>One can convert precision with <code>to32</code> or <code>to64</code>:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">v64</span>: <span class="ide">Vector64</span>[<span class="num">10</span>] <span class="op">=</span> <span class="ide">randomVector</span>(<span class="num">10</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">v32</span>: <span class="ide">Vector32</span>[<span class="num">10</span>] <span class="op">=</span> <span class="ide">v64</span><span class="op">.</span><span class="ide">to32</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">m32</span>: <span class="ide">Matrix32</span>[<span class="num">3</span>, <span class="num">8</span>] <span class="op">=</span> <span class="ide">randomMatrix</span>(<span class="num">3</span>, <span class="num">8</span>, <span class="ide">max</span> <span class="op">=</span> <span class="num">1&apos;f32</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m64</span>: <span class="ide">Matrix64</span>[<span class="num">3</span>, <span class="num">8</span>] <span class="op">=</span> <span class="ide">m32</span><span class="op">.</span><span class="ide">to64</span>()</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span>
+  v64: <span class="hljs-type">Vector64</span>[<span class="hljs-number">10</span>] = randomVector(<span class="hljs-number">10</span>)
+  v32: <span class="hljs-type">Vector32</span>[<span class="hljs-number">10</span>] = v64.to32()
+  m32: <span class="hljs-type">Matrix32</span>[<span class="hljs-number">3</span>, <span class="hljs-number">8</span>] = randomMatrix(<span class="hljs-number">3</span>, <span class="hljs-number">8</span>, max = <span class="hljs-number">1'f32</span>)
+  m64: <span class="hljs-type">Matrix64</span>[<span class="hljs-number">3</span>, <span class="hljs-number">8</span>] = m32.to64()</code></pre>
 <p>Once vectors and matrices are created, everything is inferred, so there are no
 differences in working with 32-bit or 64-bit. All examples that follow are for
 64-bit, but they would work as well for 32-bit.</p>
-<h2>Accessors</h2>
+<h2 id="readme-accessors">Accessors</h2>
 <p>Vectors can be accessed as expected:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">v</span> <span class="op">=</span> <span class="ide">randomVector</span>(<span class="num">6</span>)</div></div><div class="line"><div class="line-content"><span class="ide">v</span>[<span class="num">4</span>] <span class="op">=</span> <span class="num">1.2</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">v</span>[<span class="num">3</span>]</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">var</span> v = randomVector(<span class="hljs-number">6</span>)
+v[<span class="hljs-number">4</span>] = <span class="hljs-number">1</span>.<span class="hljs-number">2</span>
+echo v[<span class="hljs-number">3</span>]</code></pre>
 <p>Same for matrices, where <code>m[i, j]</code> denotes the item on row <code>i</code> and column <code>j</code>,
 regardless of the matrix order:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">m</span> <span class="op">=</span> <span class="ide">randomMatrix</span>(<span class="num">3</span>, <span class="num">7</span>)</div></div><div class="line"><div class="line-content"><span class="ide">m</span>[<span class="num">1</span>, <span class="num">3</span>] <span class="op">=</span> <span class="num">0.8</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">m</span>[<span class="num">2</span>, <span class="num">2</span>]</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">var</span> m = randomMatrix(<span class="hljs-number">3</span>, <span class="hljs-number">7</span>)
+m[<span class="hljs-number">1</span>, <span class="hljs-number">3</span>] = <span class="hljs-number">0</span>.<span class="hljs-number">8</span>
+echo m[<span class="hljs-number">2</span>, <span class="hljs-number">2</span>]</code></pre>
 <p>Also one can see rows and columns as vectors</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">r2</span>: <span class="ide">Vector64</span>[<span class="num">7</span>] <span class="op">=</span> <span class="ide">m</span><span class="op">.</span><span class="ide">row</span>(<span class="num">2</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">c5</span>: <span class="ide">Vector64</span>[<span class="num">3</span>] <span class="op">=</span> <span class="ide">m</span><span class="op">.</span><span class="ide">column</span>(<span class="num">5</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span>
+  r2: <span class="hljs-type">Vector64</span>[<span class="hljs-number">7</span>] = m.row(<span class="hljs-number">2</span>)
+  c5: <span class="hljs-type">Vector64</span>[<span class="hljs-number">3</span>] = m.column(<span class="hljs-number">5</span>)</code></pre>
 <p>For memory safety, this performs a <strong>copy</strong> of the row or column values, at
 least for now. One can also map vectors and matrices via a proc:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">v1</span> <span class="op">=</span> <span class="ide">v</span><span class="op">.</span><span class="ide">map</span>(<span class="kwd">proc</span>(<span class="ide">x</span>: <span class="ide">float64</span>): <span class="ide">float64</span> <span class="op">=</span> <span class="num">2</span> <span class="op">-</span> <span class="num">3</span> <span class="op">*</span> <span class="ide">x</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m1</span> <span class="op">=</span> <span class="ide">m</span><span class="op">.</span><span class="ide">map</span>(<span class="kwd">proc</span>(<span class="ide">x</span>: <span class="ide">float64</span>): <span class="ide">float64</span> <span class="op">=</span> <span class="num">1</span> <span class="op">/</span> <span class="ide">x</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span>
+  v1 = v.map(<span class="hljs-keyword">proc</span>(x: <span class="hljs-type">float64</span>): <span class="hljs-type">float64</span> = <span class="hljs-number">2</span> - <span class="hljs-number">3</span> * x)
+  m1 = m.map(<span class="hljs-keyword">proc</span>(x: <span class="hljs-type">float64</span>): <span class="hljs-type">float64</span> = <span class="hljs-number">1</span> / x)</code></pre>
 <p>Similar operations are available for dynamic matrices and vectors as well.</p>
-<h2>Iterators</h2>
+<h2 id="readme-iterators">Iterators</h2>
 <p>One can iterate over vector or matrix elements, as well as over rows and columns</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">v</span> <span class="op">=</span> <span class="ide">randomVector</span>(<span class="num">6</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m</span> <span class="op">=</span> <span class="ide">randomMatrix</span>(<span class="num">3</span>, <span class="num">5</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">x</span> <span class="kwd">in</span> <span class="ide">v</span>: <span class="ide">echo</span> <span class="ide">x</span></div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">i</span>, <span class="ide">x</span> <span class="kwd">in</span> <span class="ide">v</span>: <span class="ide">echo</span> <span class="ide">i</span>, <span class="ide">x</span></div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">x</span> <span class="kwd">in</span> <span class="ide">m</span>: <span class="ide">echo</span> <span class="ide">x</span></div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">t</span>, <span class="ide">x</span> <span class="kwd">in</span> <span class="ide">m</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> (<span class="ide">i</span>, <span class="ide">j</span>) <span class="op">=</span> <span class="ide">t</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">i</span>, <span class="ide">j</span>, <span class="ide">x</span></div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">row</span> <span class="kwd">in</span> <span class="ide">m</span><span class="op">.</span><span class="ide">rows</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">row</span>[<span class="num">0</span>]</div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">column</span> <span class="kwd">in</span> <span class="ide">m</span><span class="op">.</span><span class="ide">columns</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">column</span>[<span class="num">1</span>]</div></div>  </code></pre>
-<h2>Equality</h2>
+<pre><code><span class="hljs-keyword">let</span>
+  v = randomVector(<span class="hljs-number">6</span>)
+  m = randomMatrix(<span class="hljs-number">3</span>, <span class="hljs-number">5</span>)
+<span class="hljs-keyword">for</span> x <span class="hljs-keyword">in</span> v: echo x
+<span class="hljs-keyword">for</span> i, x <span class="hljs-keyword">in</span> v: echo i, x
+<span class="hljs-keyword">for</span> x <span class="hljs-keyword">in</span> m: echo x
+<span class="hljs-keyword">for</span> t, x <span class="hljs-keyword">in</span> m:
+  <span class="hljs-keyword">let</span> (i, j) = t
+  echo i, j, x
+<span class="hljs-keyword">for</span> row <span class="hljs-keyword">in</span> m.rows:
+  echo row[<span class="hljs-number">0</span>]
+<span class="hljs-keyword">for</span> column <span class="hljs-keyword">in</span> m.columns:
+  echo column[<span class="hljs-number">1</span>]</code></pre>
+<h2 id="readme-equality">Equality</h2>
 <p>There are two kinds of equality. The usual <code>==</code> operator will compare the
 contents of vector and matrices exactly</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">u</span> <span class="op">=</span> <span class="ide">vector</span>([<span class="num">1.0</span>, <span class="num">2.0</span>, <span class="num">3.0</span>, <span class="num">4.0</span>])</div></div><div class="line"><div class="line-content">  <span class="ide">v</span> <span class="op">=</span> <span class="ide">vector</span>([<span class="num">1.0</span>, <span class="num">2.0</span>, <span class="num">3.0</span>, <span class="num">4.0</span>])</div></div><div class="line"><div class="line-content">  <span class="ide">w</span> <span class="op">=</span> <span class="ide">vector</span>([<span class="num">1.0</span>, <span class="num">3.0</span>, <span class="num">3.0</span>, <span class="num">4.0</span>])</div></div><div class="line"><div class="line-content"><span class="ide">u</span> <span class="op">==</span> <span class="ide">v</span> <span class="com"># true</span></div></div><div class="line"><div class="line-content"><span class="ide">u</span> <span class="op">==</span> <span class="ide">w</span> <span class="com"># false</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span>
+  u = vector([<span class="hljs-number">1</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">3</span>.<span class="hljs-number">0</span>, <span class="hljs-number">4</span>.<span class="hljs-number">0</span>])
+  v = vector([<span class="hljs-number">1</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">3</span>.<span class="hljs-number">0</span>, <span class="hljs-number">4</span>.<span class="hljs-number">0</span>])
+  w = vector([<span class="hljs-number">1</span>.<span class="hljs-number">0</span>, <span class="hljs-number">3</span>.<span class="hljs-number">0</span>, <span class="hljs-number">3</span>.<span class="hljs-number">0</span>, <span class="hljs-number">4</span>.<span class="hljs-number">0</span>])
+u == v <span class="hljs-comment"># true</span>
+u == w <span class="hljs-comment"># false</span></code></pre>
 <p>Usually, though, one wants to take into account the errors introduced by
 floating point operations. To do this, use the <code>=~</code> operator, or its
 negation <code>!=~</code>:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">u</span> <span class="op">=</span> <span class="ide">vector</span>([<span class="num">1.0</span>, <span class="num">2.0</span>, <span class="num">3.0</span>, <span class="num">4.0</span>])</div></div><div class="line"><div class="line-content">  <span class="ide">v</span> <span class="op">=</span> <span class="ide">vector</span>([<span class="num">1.0</span>, <span class="num">2.000000001</span>, <span class="num">2.99999999</span>, <span class="num">4.0</span>])</div></div><div class="line"><div class="line-content"><span class="ide">u</span> <span class="op">==</span> <span class="ide">v</span> <span class="com"># false</span></div></div><div class="line"><div class="line-content"><span class="ide">u</span> <span class="op">=~</span> <span class="ide">v</span> <span class="com"># true</span></div></div>  </code></pre>
-<h2>Pretty-print</h2>
+<pre><code><span class="hljs-keyword">let</span>
+  u = vector([<span class="hljs-number">1</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">3</span>.<span class="hljs-number">0</span>, <span class="hljs-number">4</span>.<span class="hljs-number">0</span>])
+  v = vector([<span class="hljs-number">1</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">000000001</span>, <span class="hljs-number">2</span>.<span class="hljs-number">99999999</span>, <span class="hljs-number">4</span>.<span class="hljs-number">0</span>])
+u == v <span class="hljs-comment"># false</span>
+u =~ v <span class="hljs-comment"># true</span></code></pre>
+<h2 id="readme-pretty-print">Pretty-print</h2>
 <p>Both vectors and matrix have a pretty-print operation, so one can do</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">m</span> <span class="op">=</span> <span class="ide">randomMatrix</span>(<span class="num">3</span>, <span class="num">7</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">m8</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span> m = randomMatrix(<span class="hljs-number">3</span>, <span class="hljs-number">7</span>)
+echo m8</code></pre>
 <p>and get something like</p>
-<pre>  <code>[ [ 0.5024584865674662  0.0798945419892334  0.7512423051567048  0.9119041361916302  0.5868388894943912  0.3600554448403415  0.4419034543022882 ]
+<pre><code>[ [ 0.5024584865674662  0.0798945419892334  0.7512423051567048  0.9119041361916302  0.5868388894943912  0.3600554448403415  0.4419034543022882 ]
   [ 0.8225964245706265  0.01608615513584155 0.1442007939324697  0.7623388321096165  0.8419745686508193  0.08792951865247645 0.2902529012579151 ]
   [ 0.8488187232786935  0.422866666087792 0.1057975175658363  0.07968277822379832 0.7526946339452074  0.7698915909784674  0.02831893268471575 ] ]
 </code></pre>
-<h2>Operations</h2>
+<h2 id="readme-operations">Operations</h2>
 <p>A few linear algebra operations are available, wrapping BLAS libraries:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">v1</span> <span class="op">=</span> <span class="ide">randomVector</span>(<span class="num">7</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">v2</span> <span class="op">=</span> <span class="ide">randomVector</span>(<span class="num">7</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m1</span> <span class="op">=</span> <span class="ide">randomMatrix</span>(<span class="num">6</span>, <span class="num">9</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m2</span> <span class="op">=</span> <span class="ide">randomMatrix</span>(<span class="num">9</span>, <span class="num">7</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="num">3.5</span> <span class="op">*</span> <span class="ide">v1</span></div></div><div class="line"><div class="line-content"><span class="ide">v1</span> <span class="op">*=</span> <span class="num">2.3</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">v1</span> <span class="op">+</span> <span class="ide">v2</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">v1</span> <span class="op">-</span> <span class="ide">v2</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">v1</span> <span class="op">*</span> <span class="ide">v2</span> <span class="com"># dot product</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">v1</span> <span class="op">|*|</span> <span class="ide">v2</span> <span class="com"># Hadamard (component-wise) product</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">l_1</span>(<span class="ide">v1</span>) <span class="com"># l_1 norm</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">l_2</span>(<span class="ide">v1</span>) <span class="com"># l_2 norm</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">m2</span> <span class="op">*</span> <span class="ide">v1</span> <span class="com"># matrix-vector product</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">m1</span> <span class="op">*</span> <span class="ide">m2</span> <span class="com"># matrix-matrix product</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">m1</span> <span class="op">|*|</span> <span class="ide">m2</span> <span class="com"># Hadamard (component-wise) product</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">max</span>(<span class="ide">m1</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">min</span>(<span class="ide">v2</span>)</div></div>  </code></pre>
-<h2>Trivial operations</h2>
+<pre><code><span class="hljs-keyword">var</span> v1 = randomVector(<span class="hljs-number">7</span>)
+<span class="hljs-keyword">let</span>
+  v2 = randomVector(<span class="hljs-number">7</span>)
+  m1 = randomMatrix(<span class="hljs-number">6</span>, <span class="hljs-number">9</span>)
+  m2 = randomMatrix(<span class="hljs-number">9</span>, <span class="hljs-number">7</span>)
+echo <span class="hljs-number">3</span>.<span class="hljs-number">5</span> * v1
+v1 *= <span class="hljs-number">2</span>.<span class="hljs-number">3</span>
+echo v1 + v2
+echo v1 - v2
+echo v1 * v2 <span class="hljs-comment"># dot product</span>
+echo v1 |*| v2 <span class="hljs-comment"># Hadamard (component-wise) product</span>
+echo l_1(v1) <span class="hljs-comment"># l_1 norm</span>
+echo l_2(v1) <span class="hljs-comment"># l_2 norm</span>
+echo m2 * v1 <span class="hljs-comment"># matrix-vector product</span>
+echo m1 * m2 <span class="hljs-comment"># matrix-matrix product</span>
+echo m1 |*| m2 <span class="hljs-comment"># Hadamard (component-wise) product</span>
+echo max(m1)
+echo min(v2)</code></pre>
+<h2 id="readme-trivial-operations">Trivial operations</h2>
 <p>The following operations do not change the underlying memory layout of matrices
 and vectors. This means they run in very little time even on big matrices, but
 you have to pay attention when mutating matrices and vectors produced in this
 way, since the underlying data is shared.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">m1</span> <span class="op">=</span> <span class="ide">randomMatrix</span>(<span class="num">6</span>, <span class="num">9</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">m2</span> <span class="op">=</span> <span class="ide">randomMatrix</span>(<span class="num">9</span>, <span class="num">6</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">v1</span> <span class="op">=</span> <span class="ide">randomVector</span>(<span class="num">9</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">m1</span><span class="op">.</span><span class="ide">t</span> <span class="com"># transpose, done in constant time without copying</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">m1</span> <span class="op">+</span> <span class="ide">m2</span><span class="op">.</span><span class="ide">t</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">m3</span>: <span class="ide">Matrix64</span>[<span class="num">9</span>, <span class="num">6</span>] <span class="op">=</span> <span class="ide">m1</span><span class="op">.</span><span class="ide">reshape</span>(<span class="num">9</span>, <span class="num">6</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">m4</span>: <span class="ide">Matrix64</span>[<span class="num">3</span>, <span class="num">3</span>] <span class="op">=</span> <span class="ide">v1</span><span class="op">.</span><span class="ide">asMatrix</span>(<span class="num">3</span>, <span class="num">3</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">v2</span>: <span class="ide">Vector64</span>[<span class="num">54</span>] <span class="op">=</span> <span class="ide">m2</span><span class="op">.</span><span class="ide">asVector</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span>
+  m1 = randomMatrix(<span class="hljs-number">6</span>, <span class="hljs-number">9</span>)
+  m2 = randomMatrix(<span class="hljs-number">9</span>, <span class="hljs-number">6</span>)
+  v1 = randomVector(<span class="hljs-number">9</span>)
+echo m1.t <span class="hljs-comment"># transpose, done in constant time without copying</span>
+echo m1 + m2.t
+<span class="hljs-keyword">let</span> m3: <span class="hljs-type">Matrix64</span>[<span class="hljs-number">9</span>, <span class="hljs-number">6</span>] = m1.reshape(<span class="hljs-number">9</span>, <span class="hljs-number">6</span>)
+<span class="hljs-keyword">let</span> m4: <span class="hljs-type">Matrix64</span>[<span class="hljs-number">3</span>, <span class="hljs-number">3</span>] = v1.asMatrix(<span class="hljs-number">3</span>, <span class="hljs-number">3</span>)
+<span class="hljs-keyword">let</span> v2: <span class="hljs-type">Vector64</span>[<span class="hljs-number">54</span>] = m2.asVector</code></pre>
 <p>In case you need to allocate a copy of the original data, say in order to
 transpose a matrix and then mutate the transpose without altering the original
 matrix, a <code>clone</code> operation is available:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">m5</span> <span class="op">=</span> <span class="ide">m1</span><span class="op">.</span><span class="ide">clone</span></div></div>  </code></pre>
-<h2>Universal functions</h2>
+<pre><code><span class="hljs-keyword">let</span> m5 = m1.clone</code></pre>
+<h2 id="readme-universal-functions">Universal functions</h2>
 <p>Universal functions are real-valued functions that are extended to vectors
 and matrices by working element-wise. There are many common functions that are
 implemented as universal functions:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">sqrt</span></div></div><div class="line"><div class="line-content"><span class="ide">cbrt</span></div></div><div class="line"><div class="line-content"><span class="ide">log10</span></div></div><div class="line"><div class="line-content"><span class="ide">log2</span></div></div><div class="line"><div class="line-content"><span class="ide">log</span></div></div><div class="line"><div class="line-content"><span class="ide">exp</span></div></div><div class="line"><div class="line-content"><span class="ide">arccos</span></div></div><div class="line"><div class="line-content"><span class="ide">arcsin</span></div></div><div class="line"><div class="line-content"><span class="ide">arctan</span></div></div><div class="line"><div class="line-content"><span class="ide">cos</span></div></div><div class="line"><div class="line-content"><span class="ide">cosh</span></div></div><div class="line"><div class="line-content"><span class="ide">sin</span></div></div><div class="line"><div class="line-content"><span class="ide">sinh</span></div></div><div class="line"><div class="line-content"><span class="ide">tan</span></div></div><div class="line"><div class="line-content"><span class="ide">tanh</span></div></div><div class="line"><div class="line-content"><span class="ide">erf</span></div></div><div class="line"><div class="line-content"><span class="ide">erfc</span></div></div><div class="line"><div class="line-content"><span class="ide">lgamma</span></div></div><div class="line"><div class="line-content"><span class="ide">tgamma</span></div></div><div class="line"><div class="line-content"><span class="ide">trunc</span></div></div><div class="line"><div class="line-content"><span class="ide">floor</span></div></div><div class="line"><div class="line-content"><span class="ide">ceil</span></div></div><div class="line"><div class="line-content"><span class="ide">degToRad</span></div></div><div class="line"><div class="line-content"><span class="ide">radToDeg</span></div></div>  </code></pre>
+<pre><code>sqrt
+cbrt
+log10
+log2
+log
+exp
+arccos
+arcsin
+arctan
+cos
+cosh
+sin
+sinh
+tan
+tanh
+erf
+erfc
+lgamma
+tgamma
+trunc
+floor
+ceil
+degToRad
+radToDeg</code></pre>
 <p>This means that, for instance, the following check passes:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">    <span class="ide">v1</span> <span class="op">=</span> <span class="ide">vector</span>([<span class="num">1.0</span>, <span class="num">2.3</span>, <span class="num">4.5</span>, <span class="num">3.2</span>, <span class="num">5.4</span>])</div></div><div class="line"><div class="line-content">    <span class="ide">v2</span> <span class="op">=</span> <span class="ide">log</span>(<span class="ide">v1</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">v3</span> <span class="op">=</span> <span class="ide">v1</span><span class="op">.</span><span class="ide">map</span>(<span class="ide">log</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">assert</span> <span class="ide">v2</span> <span class="op">==</span> <span class="ide">v3</span></div></div>  </code></pre>
+<pre><code>  <span class="hljs-keyword">let</span>
+    v1 = vector([<span class="hljs-number">1</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">3</span>, <span class="hljs-number">4</span>.<span class="hljs-number">5</span>, <span class="hljs-number">3</span>.<span class="hljs-number">2</span>, <span class="hljs-number">5</span>.<span class="hljs-number">4</span>])
+    v2 = log(v1)
+    v3 = v1.map(log)
+
+  assert v2 == v3</code></pre>
 <p>Universal functions work both on 32 and 64 bit precision, on vectors and
 matrices, both static and dynamic.</p>
 <p>If you have a function <code>f</code> of type <code>proc(x: float64): float64</code> you can use</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">makeUniversal</span>(<span class="ide">f</span>)</div></div>  </code></pre>
+<pre><code>makeUniversal(f)</code></pre>
 <p>to turn <code>f</code> into a (public) universal function. If you do not want to export
 <code>f</code>, there is the equivalent template <code>makeUniversalLocal</code>.</p>
-<h2>Linear Algebra functions</h2>
+<h2 id="readme-linear-algebra-functions">Linear Algebra functions</h2>
 <p>Some linear algebraic functions are included, currently for solving systems of
 linear equations of the form Ax = b, for square matrices A. Functions to invert
 square invertible matrices are also provided. These throw floating-point errors
 in the case of non-invertible matrices.</p>
 <p>At the moment, only static matrices are supported for system solution and
 matrix inversion.</p>
-<h2>Rewrite rules</h2>
+<h2 id="readme-rewrite-rules">Rewrite rules</h2>
 <p>A few rewrite rules allow to optimize a chain of linear algebra operations
 into a single BLAS call. For instance, if you try</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">linalg</span><span class="op">/</span><span class="ide">rewrites</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">v1</span> <span class="op">+</span> <span class="num">5.3</span> <span class="op">*</span> <span class="ide">v2</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> linalg/rewrites
+
+echo v1 + <span class="hljs-number">5</span>.<span class="hljs-number">3</span> * v2</code></pre>
 <p>this is not implemented as a scalar multiplication followed by a sum, but it
 is turned into a single function call.</p>
-<h2>Type safety guarantees</h2>
+<h2 id="readme-type-safety-guarantees">Type safety guarantees</h2>
 <p>The library is designed with the use case of having dimensions known at compile
 time, and leverages the compiles to ensure that dimensions match when performing
 the appropriate operations - for instance in matrix multiplication.</p>
@@ -269,12 +545,12 @@ inside <code>tests/compilation</code> (yes, in Nim one can actually test that so
 operations do not compile!).</p>
 <p>Also, operations that mutate a vector of matrix in place are only available if
 that vector of matrix is defined via <code>var</code> instead of <code>let</code>.</p>
-<h2>Linking BLAS implementations</h2>
+<h2 id="readme-linking-blas-implementations">Linking BLAS implementations</h2>
 <p>The library requires to link some BLAS implementation to perform the actual
 linear algebra operations. By default, it tries to link whatever is the default
 system-wide BLAS implementation.</p>
 <p>A few compile flags are available to link specific BLAS implementations</p>
-<pre>  <code>-d:atlas
+<pre><code>-d:atlas
 -d:openblas
 -d:mkl
 -d:mkl -d:threaded
@@ -285,26 +561,31 @@ from <a href="https://github.com/Homebrew/homebrew-science">Homebrew Science</a>
 as <code>brew install homebrew/science/openblas</code>.</p>
 <p>You may also need to add suitable paths for the includes and library dirs.
 On OSX, this should do the trick</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">switch</span>(<span class="str">&quot;clibdir&quot;</span>, <span class="str">&quot;/usr/local/opt/openblas/lib&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">switch</span>(<span class="str">&quot;cincludes&quot;</span>, <span class="str">&quot;/usr/local/opt/openblas/include&quot;</span>)</div></div>  </code></pre>
+<pre><code>switch(<span class="hljs-string">"clibdir"</span>, <span class="hljs-string">"/usr/local/opt/openblas/lib"</span>)
+switch(<span class="hljs-string">"cincludes"</span>, <span class="hljs-string">"/usr/local/opt/openblas/include"</span>)</code></pre>
 <p>If you have problems with MKL, you may want to link it statically. Just pass
 the options</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="op">--</span><span class="ide">dynlibOverride</span>:<span class="ide">mkl_intel_lp64</span></div></div><div class="line"><div class="line-content"><span class="op">--</span><span class="ide">passL</span>:<span class="op">$</span>{<span class="ide">PATH_TO_MKL</span>}<span class="op">/</span><span class="ide">libmkl_intel_lp64</span><span class="op">.</span><span class="ide">a</span></div></div>  </code></pre>
+<pre><code>--dynlibOverride:mkl_intel_lp64
+--passL:${<span class="hljs-type">PATH_TO_MKL</span>}/libmkl_intel_lp64.a</code></pre>
 <p>to enable static linking.</p>
-<h2>GPU support</h2>
+<h2 id="readme-gpu-support">GPU support</h2>
 <p>It is possible to delegate work to the GPU using CUDA. The library has been
 tested to work with NVIDIA CUDA 7.0 and 7.5, but it is possible that earlier
 versions will work as well. In order to compile and link against CUDA, you
 should make the appropriate headers and libraries available. If they are not
 globally set, you can pass suitable options to the Nim compiler, such as</p>
-<pre>  <code>--cincludes:&quot;/usr/local/cuda/targets/x86_64-linux/include&quot; \
---clibdir:&quot;/usr/local/cuda/targets/x86_64-linux/lib&quot;
+<pre><code>--cincludes:"/usr/local/cuda/targets/x86_64-linux/include" \
+--clibdir:"/usr/local/cuda/targets/x86_64-linux/lib"
 </code></pre>
 <p>You will also need to explicitly add <code>linalg</code> support for CUDA with the flag</p>
-<pre>  <code>-d:cublas
+<pre><code>-d:cublas
 </code></pre>
 <p>If you have a matrix or vector, you can move it on the GPU, and back
 like this:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">v</span>: <span class="ide">Vector32</span>[<span class="num">12</span>] <span class="op">=</span> <span class="ide">randomVector</span>(<span class="num">12</span>, <span class="ide">max</span><span class="op">=</span><span class="num">1&apos;f32</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">vOnTheGpu</span>: <span class="ide">CudaVector</span>[<span class="num">12</span>] <span class="op">=</span> <span class="ide">v</span><span class="op">.</span><span class="ide">gpu</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">vBackOnTheCpu</span>: <span class="ide">Vector32</span>[<span class="num">12</span>] <span class="op">=</span> <span class="ide">vOnTheGpu</span><span class="op">.</span><span class="ide">cpu</span>()</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span>
+  v: <span class="hljs-type">Vector32</span>[<span class="hljs-number">12</span>] = randomVector(<span class="hljs-number">12</span>, max=<span class="hljs-number">1'f32</span>)
+  vOnTheGpu: <span class="hljs-type">CudaVector</span>[<span class="hljs-number">12</span>] = v.gpu()
+  vBackOnTheCpu: <span class="hljs-type">Vector32</span>[<span class="hljs-number">12</span>] = vOnTheGpu.cpu()</code></pre>
 <p>Vectors and matrices on the GPU support linear-algebraic operations via cuBLAS,
 exactly like their CPU counterparts. A few operation - such as reading a single
 element - are not supported, as it does not make much sense to copy a single
@@ -313,9 +594,14 @@ and matrices to the GPU, make as many computations as possible there, and
 finally move the result back to the CPU.</p>
 <p>The following are all valid operations, assuming <code>v</code> and <code>w</code> are vectors on the
 GPU, <code>m</code> and <code>n</code> are matrices on the GPU and the dimensions are compatible:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">v</span> <span class="op">*</span> <span class="num">3&apos;f32</span></div></div><div class="line"><div class="line-content"><span class="ide">v</span> <span class="op">+</span> <span class="ide">w</span></div></div><div class="line"><div class="line-content"><span class="ide">v</span> <span class="op">-=</span> <span class="ide">w</span></div></div><div class="line"><div class="line-content"><span class="ide">m</span> <span class="op">*</span> <span class="ide">v</span></div></div><div class="line"><div class="line-content"><span class="ide">m</span> <span class="op">-</span> <span class="ide">n</span></div></div><div class="line"><div class="line-content"><span class="ide">m</span> <span class="op">*</span> <span class="ide">n</span></div></div>  </code></pre>
+<pre><code>v * <span class="hljs-number">3'f32</span>
+v + w
+v -= w
+m * v
+m - n
+m * n</code></pre>
 <p>For more information, look at the tests in <code>tests/cuda</code>.</p>
-<h2>TODO</h2>
+<h2 id="readme-todo">TODO</h2>
 <ul>
 <li>Add support for matrices and vector on the stack</li>
 <li>Add more functional interfaces (foldl, scanl)</li>
@@ -332,7 +618,7 @@ GPU, <code>m</code> and <code>n</code> are matrices on the GPU and the dimension
 <li>Improve documentation</li>
 <li>Better pretty-print</li>
 </ul>
-<h2>Contributing</h2>
+<h2 id="readme-contributing">Contributing</h2>
 <p>Every contribution is very much appreciated! This can range from:</p>
 <ul>
 <li>using the library and reporting any issues and any configuration on which
@@ -352,81 +638,20 @@ types differ in various axes:</p>
 <p>In order to avoid a combinatorial explosion of operations, a judicious use of
 templates and union types helps to limit the actual implementations that have
 to be written.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        Apache License 2.0
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/andreaferretti/linear-algebra">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

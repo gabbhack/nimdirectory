@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>undo · Nim Package Directory</title>
+  <meta name="description" content="A persistent undo/redo history manager with snapshot, diff, and JSON support">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/undo.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="undo · Nim Package Directory">
+  <meta property="og:description" content="A persistent undo/redo history manager with snapshot, diff, and JSON support">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/undo.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/undo.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="undo · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="undo · Nim Package Directory">
+  <meta name="twitter:description" content="A persistent undo/redo history manager with snapshot, diff, and JSON support">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/undo.jpg">
+  <meta name="twitter:image:alt" content="undo · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  
+  <script src="/js/app.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:undo"
+           data-pagefind-sort="catalog:2818" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">undo</h1>
+      <span class="version">0.1.0</span>
+      
+      
+    </div>
+    <p>A persistent undo/redo history manager with snapshot, diff, and JSON support</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=history">history</a>
+      
+        <a class="tag" href="/?tag=log">log</a>
+      
+        <a class="tag" href="/?tag=redo">redo</a>
+      
+        <a class="tag" href="/?tag=undo">undo</a>
+      
+        <a class="tag" href="/?tag=log">log</a>
+      
+        <a class="tag" href="/?tag=state">state</a>
+      
+        <a class="tag" href="/?tag=wal">wal</a>
+      
+        <a class="tag" href="/?tag=commit">commit</a>
+      
+        <a class="tag" href="/?tag=snapshot">snapshot</a>
+      
+        <a class="tag" href="/?tag=text">text</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
+            
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use undo">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install undo">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/openpeeps/undo">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>George Lemon</dd>
+          <dt>Owner</dt> <dd>openpeeps</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-09-29</dd>
+          <dt>Stars</dt> <dd>2</dd>
+          
+          <dt>Forks</dt> <dd>0</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/openpeeps/undo/blob/HEAD/undo.nimble">undo.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (3)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.2.10</a></li>
+            
+              <li><a href="/pkg/boogie.html">boogie &gt;= 0.1.3</a></li>
+            
+              <li><a href="/pkg/openparser.html">openparser &gt;= 0.2.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/openpeeps/undo/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/openpeeps/undo/stargazers">2</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/openpeeps/undo/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/openpeeps/undo/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/openpeeps/undo/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2026-08-24. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+  <p>No historical observations available yet.</p>
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <p align="center">
+  Undo/Redo History Manager in Nim
+</p><p align="center">
+  <code>nimble install undo</code>
+</p><p align="center">
+  <a href="https://openpeeps.github.io/undo">API reference</a><br />
+  <img src="https://github.com/openpeeps/undo/workflows/test/badge.svg" alt="Github Actions" loading="lazy" />  <img src="https://github.com/openpeeps/undo/workflows/docs/badge.svg" alt="Github Actions" loading="lazy" />
+</p><h2 id="readme-about">About</h2>
+<p><code>undo</code> is a persistent history manager for Nim applications. It records changes to text documents or structured (JSON) documents and lets higher level apps, such as text editors, UI design tools, or any stateful application, walk back and forth through their change history with <code>undo()</code> and <code>redo()</code>.</p>
+<p>Every entry is appended to a durable log powered by <a href="https://github.com/openpeeps/boogie">boogie</a>'s <code>LogStore</code> (write-ahead log with group commits and crash recovery). Entries are serialized with Fast Binary Encoding (<a href="https://github.com/openpeeps/openparser">openparser/fbe</a>), so histories survive application restarts.</p>
+<p>Three kinds of entries are supported:</p>
+<table>
+<thead>
+<tr>
+<th>Entry kind</th>
+<th>What it stores</th>
+<th>Typical use</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Snapshot</td>
+<td>Full document content</td>
+<td>Small documents, checkpoints</td>
+</tr>
+<tr>
+<td>Diff</td>
+<td>Offset, deleted length, inserted text</td>
+<td>Large documents, keystroke-level tracking</td>
+</tr>
+<tr>
+<td>JSON</td>
+<td>Full serialized JSON state</td>
+<td>UI design tools, structured editors</td>
+</tr>
+</tbody></table>
+<p>Multiple operations can be batched into a single undoable step with <code>beginGroup</code> / <code>endGroup</code>, which is handy for coalescing bursts of typing or multi-object edits into one history step.</p>
+<h2 id="readme--key-features">😍 Key Features</h2>
+<ul>
+<li>Four entry kinds: snapshots, text diffs, JSON states, and JSON Patch deltas</li>
+<li>Persistent by default (WAL-backed), with an in-memory mode for testing</li>
+<li>Operation grouping, manual or automatic (idle-time coalescing), into single undoable steps</li>
+<li>Linear cursor model: <code>canUndo</code> / <code>canRedo</code> / <code>undo</code> / <code>redo</code></li>
+<li>Typed convenience accessors: <code>undoText</code> and <code>undoJson</code></li>
+<li>Standard editor semantics: pushing after an undo discards the undone future</li>
+<li>Optional history depth cap (<code>maxVersions</code>) with amortized pruning</li>
+<li><code>compact()</code> rebuilds the log file keeping only live entries</li>
+<li>Non-destructive previews via <code>peekUndo</code> / <code>peekRedo</code></li>
+<li>Selective cursor jumps with <code>restoreTo</code></li>
+<li>Per-entry Unix timestamps exposed on returned content</li>
+</ul>
+<h2 id="readme-examples">Examples</h2>
+<p>Every example below assumes:</p>
+<pre><code><span class="hljs-keyword">import</span> std/[json, options]
+<span class="hljs-keyword">import</span> undo</code></pre>
+<h3 id="readme-snapshots">Snapshots</h3>
+<p>Record the full content of a document at each step:</p>
+<pre><code><span class="hljs-keyword">var</span> h = newHistoryManager(<span class="hljs-string">"data/history"</span>, <span class="hljs-string">"mydoc"</span>)
+
+h.pushSnapshot(<span class="hljs-string">"hello"</span>)
+h.pushSnapshot(<span class="hljs-string">"hello world"</span>)
+
+<span class="hljs-keyword">let</span> prev = h.undo()          <span class="hljs-comment"># some(HistoryContent)</span>
+echo prev.get().text         <span class="hljs-comment"># "hello"</span>
+
+<span class="hljs-keyword">let</span> next = h.redo()          <span class="hljs-comment"># some(HistoryContent)</span>
+echo next.get().text         <span class="hljs-comment"># "hello world"</span>
+
+doAssert h.canUndo()
+doAssert <span class="hljs-keyword">not</span> h.canRedo()</code></pre>
+<h3 id="readme-diffs">Diffs</h3>
+<p>For large documents, record only what changed. The caller supplies the offset, the number of deleted characters, and the inserted text:</p>
+<pre><code>h.pushDiff(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-string">"hello"</span>)        <span class="hljs-comment"># insert "hello" at 0</span>
+h.pushDiff(<span class="hljs-number">5</span>, <span class="hljs-number">0</span>, <span class="hljs-string">" world"</span>)       <span class="hljs-comment"># insert " world" at 5</span>
+
+<span class="hljs-keyword">let</span> c = h.undo()
+echo c.get().diffInserted        <span class="hljs-comment"># "hello"</span></code></pre>
+<h3 id="readme-json-documents">JSON documents</h3>
+<p>For structured apps (UI design tools, diagram tools), record full JSON states:</p>
+<pre><code>h.pushJson(%*{<span class="hljs-string">"type"</span>: <span class="hljs-string">"rect"</span>, <span class="hljs-string">"x"</span>: <span class="hljs-number">10</span>, <span class="hljs-string">"y"</span>: <span class="hljs-number">20</span>})
+h.pushJson(%*{<span class="hljs-string">"type"</span>: <span class="hljs-string">"rect"</span>, <span class="hljs-string">"x"</span>: <span class="hljs-number">50</span>, <span class="hljs-string">"y"</span>: <span class="hljs-number">60</span>})
+
+<span class="hljs-keyword">let</span> c = h.undo()
+echo c.get().jsonData[<span class="hljs-string">"x"</span>].getInt()   <span class="hljs-comment"># 10</span></code></pre>
+<p>Mixed histories are fine: snapshots, diffs, and JSON entries can coexist in one history. Use the unified <code>HistoryContent</code> variant returned by <code>undo</code> / <code>redo</code> and dispatch on its <code>kind</code>.</p>
+<h3 id="readme-grouping-operations">Grouping operations</h3>
+<p>Batch several pushes into a single undoable step. <code>undo</code> jumps across the whole group at once, and <code>redo</code> replays it entirely, just like a real editor:</p>
+<pre><code>h.pushSnapshot(<span class="hljs-string">"before"</span>)
+h.beginGroup()
+h.pushDiff(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-string">"a"</span>)
+h.pushDiff(<span class="hljs-number">1</span>, <span class="hljs-number">0</span>, <span class="hljs-string">"b"</span>)
+h.pushDiff(<span class="hljs-number">2</span>, <span class="hljs-number">0</span>, <span class="hljs-string">"c"</span>)
+h.endGroup()
+
+<span class="hljs-keyword">let</span> c = h.undo()
+echo c.get().text        <span class="hljs-comment"># "before" (the whole group left in one step)</span>
+<span class="hljs-keyword">let</span> r = h.redo()
+echo r.get().diffInserted   <span class="hljs-comment"># "c" (redo lands on the group's last entry)</span></code></pre>
+<h3 id="readme-auto-grouping">Auto-grouping</h3>
+<p>Real editors coalesce bursts of typing into one undo step automatically. Pass <code>autoGroupMs</code> to enable the same behavior: pushes arriving within the idle window join the current step; a pause longer than the window starts a new one:</p>
+<pre><code><span class="hljs-comment"># keystrokes within 700ms of each other become one undo step</span>
+<span class="hljs-keyword">var</span> h = newHistoryManager(<span class="hljs-string">"data/history"</span>, <span class="hljs-string">"mydoc"</span>, autoGroupMs = <span class="hljs-number">700</span>)
+
+h.pushDiff(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-string">"H"</span>)
+h.pushDiff(<span class="hljs-number">1</span>, <span class="hljs-number">0</span>, <span class="hljs-string">"i"</span>)     <span class="hljs-comment"># joins the same step</span>
+<span class="hljs-keyword">discard</span> h.undo()          <span class="hljs-comment"># removes "Hi" in one jump</span></code></pre>
+<p>Tuning knobs:</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>autoGroupMs</code></td>
+<td><code>0</code> (off)</td>
+<td>Idle window in milliseconds; pushes closer than this coalesce</td>
+</tr>
+<tr>
+<td><code>autoGroupMax</code></td>
+<td><code>64</code></td>
+<td>Hard cap on entries queued per window; exceeding it splits the step</td>
+</tr>
+</tbody></table>
+<p>Pending entries commit when the window expires or when any read (<code>undo</code>, <code>peek*</code>, ...), <code>beginGroup</code>, <code>close</code>, or <code>compact</code> runs, so half-formed steps are never observable through the API.</p>
+<h3 id="readme-json-patch-deltas">JSON Patch deltas</h3>
+<p>For structured documents, record deltas instead of full states with <code>pushJsonDiff</code>. It computes RFC 6902-style forward and inverse operation sets (JSON Pointer paths), so undo stays self-contained without storing snapshots. The practical pattern keeps the previous state alongside your working document:</p>
+<pre><code><span class="hljs-keyword">var</span> prev = %*{<span class="hljs-string">"widgets"</span>: [{<span class="hljs-string">"type"</span>: <span class="hljs-string">"rect"</span>, <span class="hljs-string">"x"</span>: <span class="hljs-number">10</span>}]}
+h.pushJson(prev)                  <span class="hljs-comment"># baseline state</span>
+
+<span class="hljs-comment"># on every change:</span>
+<span class="hljs-keyword">var</span> next = prev.copy()
+next[<span class="hljs-string">"widgets"</span>][<span class="hljs-number">0</span>][<span class="hljs-string">"x"</span>] = %<span class="hljs-number">50</span>     <span class="hljs-comment"># ...apply your real edit here</span>
+h.pushJsonDiff(prev, next)
+prev = next</code></pre>
+<p>Walking history returns whichever entry the step transition touched. When leaving or entering a patch entry you get its operations; apply the direction matching the way you stepped:</p>
+<pre><code><span class="hljs-keyword">let</span> c = h.undo()                  <span class="hljs-comment"># left a patch step: it hands back that patch</span>
+<span class="hljs-keyword">if</span> c.get().kind == ekJsonPatch:
+  doc = applyOps(doc, c.get().patchBackward)
+<span class="hljs-keyword">elif</span> c.get().kind == ekJson:
+  doc = c.get().jsonData          <span class="hljs-comment"># landed on a recorded JSON state</span>
+
+<span class="hljs-keyword">let</span> r = h.redo()
+<span class="hljs-keyword">if</span> r.get().kind == ekJsonPatch:
+  doc = applyOps(doc, r.get().patchForward)</code></pre>
+<p>Operations are plain data, so you can supply your own instead of diffing:</p>
+<pre><code>h.pushJsonPatch(
+  @[<span class="hljs-type">JsonOp</span>(op: jpoReplace, path: <span class="hljs-string">"/title"</span>, value: %<span class="hljs-string">"new"</span>)],
+  @[<span class="hljs-type">JsonOp</span>(op: jpoReplace, path: <span class="hljs-string">"/title"</span>, value: %<span class="hljs-string">"old"</span>)]
+)</code></pre>
+<p>Supported v1 scope: <code>add</code>, <code>remove</code>, and <code>replace</code> over JSON Pointer paths, array indexing including <code>-</code> append, plus <code>~</code>/<code>/</code> key escaping. Arrays themselves diff atomically (whole-array replace); <code>move</code>, <code>copy</code>, <code>test</code>, and LCS-based array diffing are future work.</p>
+<h3 id="readme-restoring-to-a-position">Restoring to a position</h3>
+<p>Jump the cursor anywhere in one call. Everything newer is discarded exactly as if you had pressed undo that many times:</p>
+<pre><code><span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-number">1</span> .. <span class="hljs-number">10</span>:
+  h.pushSnapshot(<span class="hljs-string">"v"</span> &amp; $i)
+
+h.restoreTo(<span class="hljs-number">4</span>)            <span class="hljs-comment"># keep the first four entries</span>
+doAssert <span class="hljs-keyword">not</span> h.canRedo()
+
+h.restoreTo(<span class="hljs-number">0</span>)            <span class="hljs-comment"># pristine state, nothing applied</span>
+doAssert <span class="hljs-keyword">not</span> h.canUndo()</code></pre>
+<h3 id="readme-truncation-after-undo">Truncation after undo</h3>
+<p>Pushing while the cursor sits behind the tail discards the undone future, exactly like a text editor. The discarded entries can never be reached again by <code>undo</code> or <code>redo</code>:</p>
+<pre><code>h.pushSnapshot(<span class="hljs-string">"a"</span>)
+h.pushSnapshot(<span class="hljs-string">"b"</span>)
+h.pushSnapshot(<span class="hljs-string">"c"</span>)
+
+<span class="hljs-keyword">discard</span> h.undo()
+<span class="hljs-keyword">discard</span> h.undo()        <span class="hljs-comment"># cursor at "a"</span>
+
+h.pushSnapshot(<span class="hljs-string">"d"</span>)     <span class="hljs-comment"># "b" and "c" are gone for good</span>
+doAssert <span class="hljs-keyword">not</span> h.canRedo()   <span class="hljs-comment"># d is now the newest state</span>
+
+<span class="hljs-keyword">let</span> c = h.undo()
+echo c.get().text       <span class="hljs-comment"># "a", not "b"</span></code></pre>
+<p>Under the hood this rotates the history to a fresh generation stream holding only live entries, so logical positions stay equal to physical sequence numbers and orphaned data stays unreachable.</p>
+<h3 id="readme-capping-history-depth">Capping history depth</h3>
+<p>Pass <code>maxVersions</code> to keep only recent history. The cap is soft: pruning triggers once the stream grows past twice the cap and keeps the newest <code>maxVersions</code> entries, which amortizes the cost to O(1) per push instead of copying on every keystroke:</p>
+<pre><code><span class="hljs-keyword">var</span> h = newHistoryManager(<span class="hljs-string">"data/history"</span>, <span class="hljs-string">"mydoc"</span>, maxVersions = <span class="hljs-number">500</span>)
+<span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-number">1</span> .. <span class="hljs-number">10_000</span>:
+  h.pushSnapshot(<span class="hljs-string">"edit "</span> &amp; $i)
+
+<span class="hljs-comment"># only roughly the last 500..1000 entries remain reachable</span>
+<span class="hljs-keyword">while</span> h.canUndo():
+  <span class="hljs-keyword">discard</span> h.undoText()</code></pre>
+<h3 id="readme-peeking-without-moving">Peeking without moving</h3>
+<p><code>peekUndo</code> and <code>peekRedo</code> report what the next step would return without touching the cursor. Useful for enabling menu items with labels like "Undo typing":</p>
+<pre><code><span class="hljs-keyword">let</span> upcoming = h.peekUndo()
+<span class="hljs-keyword">if</span> upcoming.isSome:
+  echo upcoming.get().text    <span class="hljs-comment"># what undo() would land on</span>
+doAssert h.canUndo()
+
+<span class="hljs-keyword">let</span> again = h.peekUndo()       <span class="hljs-comment"># same answer; cursor never moved</span>
+doAssert again.get().text == upcoming.get().text</code></pre>
+<h3 id="readme-entry-timestamps">Entry timestamps</h3>
+<p>Every record is stamped when it is pushed, and <code>undo</code>, <code>redo</code>, and both peeks return that stamp on <code>HistoryContent.tsUnix</code> (seconds since epoch):</p>
+<pre><code>h.pushSnapshot(<span class="hljs-string">"stamped"</span>)
+<span class="hljs-keyword">let</span> c = h.undo()
+echo c.get().tsUnix            <span class="hljs-comment"># e.g. 1787559084</span></code></pre>
+<h3 id="readme-compaction">Compaction</h3>
+<p>Histories are append-only, so old generations and pruned entries linger in the WAL file until compaction. <code>compact()</code> rewrites the log keeping exactly the live entries (timestamps preserved) and reopens it. It is a safe no-op for in-memory histories:</p>
+<pre><code>h.compact()</code></pre>
+<h3 id="readme-persistence-and-recovery">Persistence and recovery</h3>
+<p>Histories are durable across restarts. Reopening the same path restores the cursor position:</p>
+<pre><code><span class="hljs-keyword">block</span>:
+  <span class="hljs-keyword">var</span> h = newHistoryManager(<span class="hljs-string">"data/history"</span>, <span class="hljs-string">"mydoc"</span>)
+  h.pushSnapshot(<span class="hljs-string">"first"</span>)
+  h.pushSnapshot(<span class="hljs-string">"second"</span>)
+  h.pushSnapshot(<span class="hljs-string">"third"</span>)
+  <span class="hljs-keyword">discard</span> h.undo()
+  h.close()
+
+<span class="hljs-keyword">block</span>:
+  <span class="hljs-keyword">var</span> h = newHistoryManager(<span class="hljs-string">"data/history"</span>, <span class="hljs-string">"mydoc"</span>)
+  doAssert h.canUndo()
+  doAssert h.canRedo()
+  <span class="hljs-keyword">let</span> c = h.undo()
+  echo c.get().text    <span class="hljs-comment"># "first"</span></code></pre>
+<h3 id="readme-in-memory-mode">In-memory mode</h3>
+<p>For tests or ephemeral use, skip the disk entirely:</p>
+<pre><code><span class="hljs-keyword">var</span> h = newInMemoryHistoryManager(<span class="hljs-string">"session"</span>)
+h.pushSnapshot(<span class="hljs-string">"temporary"</span>)</code></pre>
+<h2 id="readme-api-overview">API overview</h2>
+<table>
+<thead>
+<tr>
+<th>Proc</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>newHistoryManager(path, historyId, maxVersions = 0, autoGroupMs = 0)</code></td>
+<td>Opens or creates a disk-backed history; <code>maxVersions</code> softly caps depth, <code>autoGroupMs</code> enables idle-window coalescing</td>
+</tr>
+<tr>
+<td><code>newInMemoryHistoryManager(historyId)</code></td>
+<td>Creates an ephemeral in-memory history</td>
+</tr>
+<tr>
+<td><code>pushSnapshot(content)</code></td>
+<td>Records a full text snapshot</td>
+</tr>
+<tr>
+<td><code>pushDiff(offset, deletedLen, inserted)</code></td>
+<td>Records a text diff</td>
+</tr>
+<tr>
+<td><code>pushJson(data)</code></td>
+<td>Records a full JSON state</td>
+</tr>
+<tr>
+<td><code>pushJsonDiff(prevState, newState)</code></td>
+<td>Diffs two JSON states and records forward + inverse patch ops</td>
+</tr>
+<tr>
+<td><code>pushJsonPatch(ops, inverse)</code></td>
+<td>Records caller-supplied patch operations</td>
+</tr>
+<tr>
+<td><code>beginGroup</code> / <code>endGroup</code></td>
+<td>Batches pushes into one undoable step</td>
+</tr>
+<tr>
+<td><code>undo(): Option[HistoryContent]</code></td>
+<td>Steps back one undoable step; surfaces the exited patch or the landed state</td>
+</tr>
+<tr>
+<td><code>redo(): Option[HistoryContent]</code></td>
+<td>Steps forward one redoable step; surfaces the entered patch or the landed state</td>
+</tr>
+<tr>
+<td><code>peekUndo(): Option[HistoryContent]</code></td>
+<td>Previews the next undo without moving the cursor</td>
+</tr>
+<tr>
+<td><code>peekRedo(): Option[HistoryContent]</code></td>
+<td>Previews the next redo without moving the cursor</td>
+</tr>
+<tr>
+<td><code>undoText(): Option[string]</code></td>
+<td>Undo typed as a snapshot string</td>
+</tr>
+<tr>
+<td><code>undoJson(): Option[JsonNode]</code></td>
+<td>Undo typed as a JSON node</td>
+</tr>
+<tr>
+<td><code>restoreTo(pos)</code></td>
+<td>Jumps the cursor to an absolute position, discarding newer entries</td>
+</tr>
+<tr>
+<td><code>canUndo(): bool</code> / <code>canRedo(): bool</code></td>
+<td>Cursor availability checks</td>
+</tr>
+<tr>
+<td><code>applyOps(doc, ops): JsonNode</code></td>
+<td>Applies RFC 6902-style operations to a JSON document</td>
+</tr>
+<tr>
+<td><code>jsonDiff(prev, next): (fwd, bwd)</code></td>
+<td>Computes forward + inverse operation sets between two JSON states</td>
+</tr>
+<tr>
+<td><code>compact()</code></td>
+<td>Rewrites the log file keeping only live entries</td>
+</tr>
+<tr>
+<td><code>close()</code></td>
+<td>Flushes pending entries and closes the underlying store</td>
+</tr>
+</tbody></table>
+<p>Every returned <code>HistoryContent</code> carries <code>tsUnix</code>, the Unix timestamp (seconds) stamped when the entry was recorded.</p>
+<blockquote>
+<p>[!NOTE]
+<code>undo</code> is built on <a href="https://github.com/openpeeps/boogie">boogie</a>, which is experimental. Expect breaking changes. Steps are tagged, so grouped or auto-coalesced entries are traversed as a unit. <code>undo()</code> and <code>redo()</code> return the state at the new cursor position, except that JSON Patch steps surface their operations (backward on undo, forward on redo) so callers can transform their working document directly. Stepping before the first recorded entry moves the cursor onto the pristine state and returns <code>none</code>.</p>
+</blockquote>
+<h2 id="readme-benchmarks">Benchmarks</h2>
+<p>Release-mode numbers on the author's machine with small payloads (<code>clue build tests/t_benchmarks.nim --release:true</code>):</p>
+<table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>Throughput</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>push snapshot (in-memory)</td>
+<td>~830 K ops/s</td>
+</tr>
+<tr>
+<td>push diff (in-memory)</td>
+<td>~770 K ops/s</td>
+</tr>
+<tr>
+<td>push json state (in-memory)</td>
+<td>~550 K ops/s</td>
+</tr>
+<tr>
+<td>push jsonDiff delta (in-memory)</td>
+<td>~300 K ops/s</td>
+</tr>
+<tr>
+<td>push snapshot (disk + WAL)</td>
+<td>~140 K ops/s</td>
+</tr>
+<tr>
+<td>undo step (in-memory)</td>
+<td>~780 K steps/s</td>
+</tr>
+<tr>
+<td>redo step (in-memory)</td>
+<td>~840 K steps/s</td>
+</tr>
+<tr>
+<td>divergent push after undo (5K-entry rotation)</td>
+<td>~370 ops/s</td>
+</tr>
+<tr>
+<td>compact() of a 10K-entry history</td>
+<td>~27/s</td>
+</tr>
+</tbody></table>
+<p>The divergent-push figure reflects generation rotation copying the live prefix (O(history) per divergence). It is the cost of correct truncation semantics on an append-only store; keep bursts long and undos shallow for editor-like workloads.</p>
+<h2 id="readme-roadmap">Roadmap</h2>
+<ul>
+<li><strong>JSON Patch extensions</strong>: <code>move</code>, <code>copy</code>, <code>test</code> operations and LCS-based array diffing</li>
+<li><strong>Branching history</strong>: tree-shaped futures instead of a single linear chain</li>
+<li><strong>Multi-document stores</strong>: several histories sharing one WAL file</li>
+<li><strong>Thread-safe mode</strong>: concurrent readers/writers once boogie's LogStore gains concurrency</li>
+</ul>
+<h3 id="readme--contributions--support">❤ Contributions &amp; Support</h3>
+<ul>
+<li>🐛 Found a bug? <a href="https://github.com/openpeeps/undo/issues">Create a new Issue</a></li>
+<li>👋 Wanna help? <a href="https://github.com/openpeeps/undo/fork">Fork it!</a></li>
+</ul>
+<h3 id="readme--license">🎩 License</h3>
+<p>MIT license. <a href="https://github.com/openpeeps">Made by Humans from OpenPeeps</a>.<br />
+Copyright OpenPeeps &amp; Contributors — All rights reserved.</p>
+
+        
+      </article>
+    </section>
+  </div>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

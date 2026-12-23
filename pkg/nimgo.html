@@ -1,139 +1,355 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>nimgo · Nim Package Directory</title>
+  <meta name="description" content="Asynchronous Library Inspired by Go&#39;s goroutines, for Nim">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/nimgo.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="nimgo · Nim Package Directory">
+  <meta property="og:description" content="Asynchronous Library Inspired by Go&#39;s goroutines, for Nim">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/nimgo.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nimgo.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="nimgo · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="nimgo · Nim Package Directory">
+  <meta name="twitter:description" content="Asynchronous Library Inspired by Go&#39;s goroutines, for Nim">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nimgo.jpg">
+  <meta name="twitter:image:alt" content="nimgo · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">nimgo</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">coroutines</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">async</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">mincoro</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">asyncfile</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">asyncsocket</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">asyncstreams</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">asyncproc</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">eventloop</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Asynchronous Library Inspired by Go's goroutines, for Nim</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install nimgo" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nimgo"
+           data-pagefind-sort="catalog:1691" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">nimgo</h1>
+      <span class="version">0.0.7</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Asynchronous Library Inspired by Go&#39;s goroutines, for Nim</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=coroutines">coroutines</a>
+      
+        <a class="tag" href="/?tag=async">async</a>
+      
+        <a class="tag" href="/?tag=mincoro">mincoro</a>
+      
+        <a class="tag" href="/?tag=asyncfile">asyncfile</a>
+      
+        <a class="tag" href="/?tag=asyncsocket">asyncsocket</a>
+      
+        <a class="tag" href="/?tag=asyncstreams">asyncstreams</a>
+      
+        <a class="tag" href="/?tag=asyncproc">asyncproc</a>
+      
+        <a class="tag" href="/?tag=eventloop">eventloop</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>NimGo</h1>
-<p>  <em>NimGo: Asynchronous Library Inspired by Go&apos;s Asyncio. Or for Purists: Stackful Coroutines library associated with an I/O Event Loop and Dispatcher</em></p>
-<p>This repository is currently an alpha release. Breaking change and API redesign won&apos;t be avoided.</p>
-<h2>Goal</h2>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use nimgo">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install nimgo">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/Alogani/NimGo">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>alogani</dd>
+          <dt>Owner</dt> <dd>Alogani</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2025-09-14</dd>
+          <dt>Stars</dt> <dd>39</dd>
+          
+          <dt>Forks</dt> <dd>3</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/Alogani/NimGo/releases/tag/v0.0.8">v0.0.8</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/Alogani/NimGo/blob/HEAD/nimgo.nimble">nimgo.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.2</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>8</span></a>
+        
+        <a href="https://github.com/Alogani/NimGo/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/Alogani/NimGo/stargazers">39</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/Alogani/NimGo/forks">3</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/Alogani/NimGo/issues">6</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/Alogani/NimGo/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2024-05-27. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 41</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 20 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 41. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2024: 41</title></rect>
+        
+          <rect x="11" y="95" width="8" height="5"><title>2025: 2</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2024</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2024</dt><dd>41</dd><dt>2025</dt><dd>2</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/Alogani/NimGo/releases/tag/v0.0.8">v0.0.8</a><time datetime="2024-06-14">2024-06-14</time></td>
+          <td>2024-06-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Alogani/NimGo/releases/tag/v0.0.7">v0.0.7</a><time datetime="2024-06-13">2024-06-13</time></td>
+          <td>2024-06-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Alogani/NimGo/releases/tag/v0.0.6">v0.0.6</a><time datetime="2024-06-11">2024-06-11</time></td>
+          <td>2024-06-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Alogani/NimGo/releases/tag/v0.0.5">v0.0.5</a><time datetime="2024-06-10">2024-06-10</time></td>
+          <td>2024-06-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Alogani/NimGo/releases/tag/v0.0.4">v0.0.4</a><time datetime="2024-06-09">2024-06-09</time></td>
+          <td>2024-06-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Alogani/NimGo/releases/tag/v0.0.3">v0.0.3</a><time datetime="2024-06-08">2024-06-08</time></td>
+          <td>2024-06-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Alogani/NimGo/releases/tag/v0.0.2">v0.0.2</a><time datetime="2024-06-06">2024-06-06</time></td>
+          <td>2024-06-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Alogani/NimGo/releases/tag/v0.0.1">v0.0.1</a><time datetime="2024-06-06">2024-06-06</time></td>
+          <td>2024-06-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/Alogani/NimGo/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-nimgo">NimGo</h1>
+<p><em>NimGo: Asynchronous Library Inspired by Go's Asyncio. Or for Purists: Stackful Coroutines library associated with an I/O Event Loop and Dispatcher</em></p>
+<p><strong>This repository is not anymore under active development.</strong></p>
+<p>This repository is currently an alpha release. Breaking change and API redesign won't be avoided.
+All working features can be found <a href="https://github.com/Alogani/NimGo/discussions/26">here</a>.</p>
+<h2 id="readme-goal">Goal</h2>
 <p>Provide a simple, concise and efficient library for I/O.</p>
 <p>No async/await, no pragma, no Future[T] everywhere !</p>
 <p>Only one word to remember : <strong>goAsync</strong> (and optionaly <strong>wait</strong>, but seriously who needs that ?)</p>
-<h2>Current state</h2>
-<p>All working features can be found <a href="https://github.com/Alogani/NimGo/discussions/26">here</a>.</p>
-<p>For now, NimGo is a single-threaded library. On Araq&apos;s advice (and maybe it&apos;s help), NimGo will be transformed towards a multi-threaded library (like Golang). This specific transformation has its own roadmap that can be found <a href="https://github.com/Alogani/NimGo/discussions/17">here</a>.</p>
-<h2>Documentation</h2>
+<h2 id="readme-documentation">Documentation</h2>
 <p>Full documentation can be browsered <a href="https://htmlpreview.github.io/?https://github.com/Alogani/NimGo/blob/main/htmldocs/nimgo.html">here</a>. The documentation is still under construction.</p>
-<h2>Contributions</h2>
+<h2 id="readme-contributions">Contributions</h2>
 <p>They are welcomed and any help is valuable. A code of contribution can be found <a href="https://github.com/Alogani/NimGo/blob/main/CONTRIBUTING.md">here</a>.</p>
-<h2>Example</h2>
+<h2 id="readme-example">Example</h2>
 <p>The following working example will give you an idea of how NimGo works and how to use it.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com"># Depending on your OS, the following example might not yet work</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nimgo</span>, <span class="ide">nimgo</span><span class="op">/</span><span class="ide">gofile</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">MyFilePath</span> <span class="op">=</span> <span class="ide">currentSourcePath</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com">## # Basic I/O</span></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">readAndPrint</span>(<span class="ide">file</span>: <span class="ide">GoFile</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="com"># readAndPrint will be suspended until file.readLine return</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;MYLINE=&quot;</span>, <span class="ide">file</span><span class="op">.</span><span class="ide">readLine</span>()</div></div><div class="line"><div class="line-content">  <span class="com"># file.readAll will be registered in dispatcher. readAndPrint can continue its execution</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">readTask</span>: <span class="ide">GoTask</span>[<span class="ide">string</span>] <span class="op">=</span> <span class="ide">goAsync</span> <span class="ide">file</span><span class="op">.</span><span class="ide">readAll</span>()</div></div><div class="line"><div class="line-content">  <span class="com"># we decide finally to get its data</span></div></div><div class="line"><div class="line-content">  <span class="com"># readAndPrint will be suspended until readTask is finished</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;UNREADLENGTH=&quot;</span>, (<span class="ide">wait</span> <span class="ide">readTask</span>)<span class="op">.</span><span class="ide">len</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">withEventLoop</span>():</div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">myFile</span> <span class="op">=</span> <span class="ide">openGoFile</span>(<span class="ide">MyFilePath</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">goAndWait</span> <span class="ide">readAndPrint</span>(<span class="ide">myFile</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;I&apos;m not waiting for readAndPrint to finish !&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;But `withEventLoop` ensures all registered tasks are executed&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">myFile</span><span class="op">.</span><span class="ide">close</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com">## # Coroutines communication</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com">## ## Returning a value:</span></div></div><div class="line"><div class="line-content"><span class="kwd">block</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">proc</span> <span class="ide">getFirstLine</span>(<span class="ide">f</span>: <span class="ide">GoFile</span>): <span class="ide">string</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">f</span><span class="op">.</span><span class="ide">readLine</span>()</div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">myFile</span> <span class="op">=</span> <span class="ide">openGoFile</span>(<span class="ide">MyFilePath</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;MYLINE=&quot;</span>, <span class="ide">goAndWait</span> <span class="ide">getFirstLine</span>(<span class="ide">myFile</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">myFile</span><span class="op">.</span><span class="ide">close</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com">## ## With closures:</span></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">main</span>() <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="com"># Any GC value can be shared between coroutines</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">sharedData</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">  <span class="com">## We have to use wait, otherwise sharedData will not be updated yet</span></div></div><div class="line"><div class="line-content">  <span class="ide">goAndWait</span> <span class="kwd">proc</span>() <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">sharedData</span> <span class="op">=</span> <span class="str">&quot;Inside the coroutine&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">sharedData</span></div></div><div class="line"><div class="line-content"><span class="ide">main</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com">## # Unordered execution</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">printInDesorder</span>(<span class="ide">sleepTimeMs</span>: <span class="ide">int</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">sleepAsync</span>(<span class="ide">sleepTimeMs</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;&gt; I woke up after &quot;</span>, <span class="ide">sleepTimeMs</span>, <span class="str">&quot;ms&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">withEventLoop</span>():</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;Batch 1&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">goAsync</span> <span class="ide">printInDesorder</span>(<span class="num">200</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">goAsync</span> <span class="ide">printInDesorder</span>(<span class="num">100</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">goAsync</span> <span class="ide">printInDesorder</span>(<span class="num">50</span>)</div></div><div class="line"><div class="line-content"><span class="com"># Or using waitAll</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;Batch 2&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">waitAll</span> <span class="op">@</span>[</div></div><div class="line"><div class="line-content">  <span class="ide">goAsync</span> <span class="ide">printInDesorder</span>(<span class="num">110</span>),</div></div><div class="line"><div class="line-content">  <span class="ide">goAsync</span> <span class="ide">printInDesorder</span>(<span class="num">220</span>),</div></div><div class="line"><div class="line-content">  <span class="ide">goAsync</span> <span class="ide">printInDesorder</span>(<span class="num">60</span>),</div></div><div class="line"><div class="line-content">]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com">## Timeout</span></div></div><div class="line"><div class="line-content"><span class="ide">goAndWait</span> <span class="kwd">proc</span>() <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;Please input from stdin: &quot;</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">data</span> <span class="op">=</span> <span class="ide">goStdin</span><span class="op">.</span><span class="ide">readChunk</span>(<span class="ide">timeoutMs</span> <span class="op">=</span> <span class="num">500</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> <span class="ide">data</span><span class="op">.</span><span class="ide">len</span>() <span class="op">==</span> <span class="num">0</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;&gt; Too late&quot;</span></div></div><div class="line"><div class="line-content">  <span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;&gt; So fast, you have succesfully written: &quot;</span>, <span class="ide">data</span></div></div>  </code></pre>
+<pre><code><span class="hljs-comment"># Depending on your OS, the following example might not yet work</span>
+<span class="hljs-keyword">import</span> nimgo, nimgo/gofile
+
+<span class="hljs-keyword">let</span> <span class="hljs-type">MyFilePath</span> = currentSourcePath()
+
+<span class="hljs-comment">## # Basic I/O</span>
+<span class="hljs-keyword">proc</span> readAndPrint(file: <span class="hljs-type">GoFile</span>) =
+  <span class="hljs-comment"># readAndPrint will be suspended until file.readLine return</span>
+  echo <span class="hljs-string">"MYLINE="</span>, file.readLine()
+  <span class="hljs-comment"># file.readAll will be registered in dispatcher. readAndPrint can continue its execution</span>
+  <span class="hljs-keyword">var</span> readTask: <span class="hljs-type">GoTask</span>[<span class="hljs-type">string</span>] = goAsync file.readAll()
+  <span class="hljs-comment"># we decide finally to get its data</span>
+  <span class="hljs-comment"># readAndPrint will be suspended until readTask is finished</span>
+  echo <span class="hljs-string">"UNREADLENGTH="</span>, (wait readTask).len()
+
+withEventLoop():
+  <span class="hljs-keyword">var</span> myFile = openGoFile(<span class="hljs-type">MyFilePath</span>)
+  goAndWait readAndPrint(myFile)
+  echo <span class="hljs-string">"I'm not waiting for readAndPrint to finish !"</span>
+  echo <span class="hljs-string">"But `withEventLoop` ensures all registered tasks are executed"</span>
+  myFile.close()
+
+<span class="hljs-comment">## # Coroutines communication</span>
+
+<span class="hljs-comment">## ## Returning a value:</span>
+<span class="hljs-keyword">block</span>:
+  <span class="hljs-keyword">proc</span> getFirstLine(f: <span class="hljs-type">GoFile</span>): <span class="hljs-type">string</span> =
+    f.readLine()
+  <span class="hljs-keyword">var</span> myFile = openGoFile(<span class="hljs-type">MyFilePath</span>)
+  echo <span class="hljs-string">"MYLINE="</span>, goAndWait getFirstLine(myFile)
+  myFile.close()
+
+<span class="hljs-comment">## ## With closures:</span>
+<span class="hljs-keyword">proc</span> main() =
+  <span class="hljs-comment"># Any GC value can be shared between coroutines</span>
+  <span class="hljs-keyword">var</span> sharedData: <span class="hljs-type">string</span>
+  <span class="hljs-comment">## We have to use wait, otherwise sharedData will not be updated yet</span>
+  goAndWait <span class="hljs-keyword">proc</span>() =
+    sharedData = <span class="hljs-string">"Inside the coroutine"</span>
+  echo sharedData
+main()
+
+
+<span class="hljs-comment">## # Unordered execution</span>
+
+<span class="hljs-keyword">proc</span> printInDesorder(sleepTimeMs: <span class="hljs-type">int</span>) =
+  sleepAsync(sleepTimeMs)
+  echo <span class="hljs-string">"&gt; I woke up after "</span>, sleepTimeMs, <span class="hljs-string">"ms"</span>
+
+withEventLoop():
+  echo <span class="hljs-string">"Batch 1"</span>
+  goAsync printInDesorder(<span class="hljs-number">200</span>)
+  goAsync printInDesorder(<span class="hljs-number">100</span>)
+  goAsync printInDesorder(<span class="hljs-number">50</span>)
+<span class="hljs-comment"># Or using waitAll</span>
+echo <span class="hljs-string">"Batch 2"</span>
+waitAll @[
+  goAsync printInDesorder(<span class="hljs-number">110</span>),
+  goAsync printInDesorder(<span class="hljs-number">220</span>),
+  goAsync printInDesorder(<span class="hljs-number">60</span>),
+]
+
+<span class="hljs-comment">## Timeout</span>
+goAndWait <span class="hljs-keyword">proc</span>() =
+  echo <span class="hljs-string">"Please input from stdin: "</span>
+  <span class="hljs-keyword">var</span> data = goStdin.readChunk(timeoutMs = <span class="hljs-number">500</span>)
+  <span class="hljs-keyword">if</span> data.len() == <span class="hljs-number">0</span>:
+    echo <span class="hljs-string">"&gt; Too late"</span>
+  <span class="hljs-keyword">else</span>:
+    echo <span class="hljs-string">"&gt; So fast, you have succesfully written: "</span>, data</code></pre>
 <p>Here are the place wher eyou can find more examples:</p>
 <ul>
 <li><a href="https://github.com/Alogani/NimGo/tree/main/tests">tests</a> folder</li>
 <li><a href="https://github.com/Alogani/NimGo/tree/main/benchmarks">benchmarks</a> folder</li>
 </ul>
-<h2>Quicktour of the modules</h2>
+<h2 id="readme-quicktour-of-the-modules">Quicktour of the modules</h2>
 <p>Certainly! The NimGo library consists of the following key modules:</p>
 <ul>
 <li>nimgo: This module provides the necessary tools to create and manage the flow of execution.</li>
@@ -146,96 +362,35 @@
 <li>nimgo/public/gotasks: This module is already imported with the nimgo package and provides the <code>GoTask</code> abstraction for manipulating the flow of execution and return values.</li>
 </ul>
 <p>Most users will primarily interact with the higher-level modules like nimgo, nimgo/gofile, nimgo/gonet, and nimgo/public/gotasks, while the lower-level modules (nimgo/coroutines and nimgo/eventdispatcher) are intended for more advanced use cases.</p>
-<h2>Miscelleanous</h2>
-<h3>What do Araq thinks of it ?</h3>
-<p>&quot;Looks nice and has good ideas. But what&apos;s the benefit of this over just using threads? Coorperative scheduling is bug-prone much like multi-threading is IMHO without its performance benefits.&quot; from <a href="https://forum.nim-lang.org/t/11720">Araq, creator of Nim language and its main developper, 07/06/2024</a></p>
-<h3>How does it work ?</h3>
+<h2 id="readme-miscelleanous">Miscelleanous</h2>
+<h3 id="readme-what-do-araq-thinks-of-it-">What do Araq thinks of it ?</h3>
+<p>"Looks nice and has good ideas. But what's the benefit of this over just using threads? Coorperative scheduling is bug-prone much like multi-threading is IMHO without its performance benefits." from <a href="https://forum.nim-lang.org/t/11720">Araq, creator of Nim language and its main developper, 07/06/2024</a></p>
+<h3 id="readme-how-does-it-work-">How does it work ?</h3>
 <p>If you are interested to know more about NimGo and Coroutines, you can check the wiki !</p>
-<h3>NimGo seems to have a high memory usage ?</h3>
+<h3 id="readme-nimgo-seems-to-have-a-high-memory-usage-">NimGo seems to have a high memory usage ?</h3>
 <p>NimGo coroutines use a lot of virtual memory, but not much actual physical memory (RAM).</p>
-<p>Here&apos;s why:</p>
+<p>Here's why:</p>
 <ul>
 <li>NimGo gives each coroutine a large amount of virtual memory, just in case they need it.</li>
 <li>But coroutines only use the physical memory they actually need.</li>
 <li>The operating system only allocates physical memory pages as the coroutines use them.</li>
-<li>So the high virtual memory usage doesn&apos;t mean high RAM usage. It&apos;s just a way to let the coroutines grow if they need to.</li>
+<li>So the high virtual memory usage doesn't mean high RAM usage. It's just a way to let the coroutines grow if they need to.</li>
 </ul>
-<p>The virtual memory usage may look high, but the actual RAM usage is much lower. This design doesn&apos;t prevent other programs from running. You can see the real memory usage by NimGo by looking at RESIDENT (RES) memory in the top command.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<p>The virtual memory usage may look high, but the actual RAM usage is much lower. This design doesn't prevent other programs from running. You can see the real memory usage by NimGo by looking at RESIDENT (RES) memory in the top command.</p>
 
-                
-                    <p> <a href="https://github.com/Alogani/NimGo">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

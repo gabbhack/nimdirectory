@@ -1,191 +1,632 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>libunicorn · Nim Package Directory</title>
+  <meta name="description" content="Futhark generated wrapper around unicorn-engine">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/libunicorn.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="libunicorn · Nim Package Directory">
+  <meta property="og:description" content="Futhark generated wrapper around unicorn-engine">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/libunicorn.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/libunicorn.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="libunicorn · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="libunicorn · Nim Package Directory">
+  <meta name="twitter:description" content="Futhark generated wrapper around unicorn-engine">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/libunicorn.jpg">
+  <meta name="twitter:image:alt" content="libunicorn · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">libunicorn</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">unicorn</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">unicorn-engine</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">enumlation</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">cpu-emulator</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">security</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">futhark</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">wrapper</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Futhark generated wrapper around unicorn-engine</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install libunicorn" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:libunicorn"
+           data-pagefind-sort="catalog:1251" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">libunicorn</h1>
+      <span class="version">0.2.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Futhark generated wrapper around unicorn-engine</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=unicorn">unicorn</a>
+      
+        <a class="tag" href="/?tag=unicorn-engine">unicorn-engine</a>
+      
+        <a class="tag" href="/?tag=enumlation">enumlation</a>
+      
+        <a class="tag" href="/?tag=cpu-emulator">cpu-emulator</a>
+      
+        <a class="tag" href="/?tag=security">security</a>
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=futhark">futhark</a>
+      
+        <a class="tag" href="/?tag=wrapper">wrapper</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>libunicorn-nim</h1>
-<p>Futhark generated wrapper around unicorn-engine</p>
-<h3>Installation</h3>
-<p>Follow the installation located at <a href="https://github.com/unicorn-engine/unicorn/tree/master">unicorn-engine</a></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
-
-                
-                    <p> <a href="https://github.com/m4ul3r/libunicorn-nim">Project website</a> </p>
-                
-
-                
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use libunicorn">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
             </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install libunicorn">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/m4ul3r/libunicorn-nim">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
         </div>
-    </div>
-</div>
-</div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>m4ul3r</dd>
+          <dt>Owner</dt> <dd>m4ul3r</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-11-22</dd>
+          <dt>Stars</dt> <dd>0</dd>
+          
+          <dt>Forks</dt> <dd>0</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/m4ul3r/libunicorn-nim/blob/HEAD/libunicorn.nimble">libunicorn.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/m4ul3r/libunicorn-nim/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/m4ul3r/libunicorn-nim/stargazers">0</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/m4ul3r/libunicorn-nim/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/m4ul3r/libunicorn-nim/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/m4ul3r/libunicorn-nim/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2024-06-12. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+  <p>No historical observations available yet.</p>
+</section>
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-libunicorn-nim">libunicorn-nim</h1>
+<p>Nim bindings for the <a href="https://www.unicorn-engine.org/">Unicorn</a> CPU emulator, versions 2.0.x and 2.1.x:</p>
+<ul>
+<li>the C API under its C names, generated with <a href="https://github.com/PMunch/futhark">Futhark</a>;</li>
+<li>a small Nim API on top: an emulator object that closes itself, memory through Nim buffers, registers by value with their size checked, hooks as closures, exceptions instead of error codes.</li>
+</ul>
+<pre><code><span class="hljs-keyword">import</span> std/strutils
+<span class="hljs-keyword">import</span> libunicorn
+
+<span class="hljs-keyword">let</span> uc = initUnicorn(<span class="hljs-type">UC_ARCH_X86</span>, <span class="hljs-type">UC_MODE_64</span>)
+uc.memMap(<span class="hljs-number">0x1000</span>, <span class="hljs-number">0x1000</span>)
+uc.memWrite(<span class="hljs-number">0x1000</span>, <span class="hljs-string">"\x48\xff\xc0\x48\x01\xc3"</span>)    <span class="hljs-comment"># inc rax; add rbx, rax</span>
+uc.regWrite(<span class="hljs-type">UC_X86_REG_RAX</span>, <span class="hljs-number">41</span>)
+
+<span class="hljs-keyword">discard</span> uc.onCode <span class="hljs-keyword">do</span> (uc: <span class="hljs-type">Unicorn</span>; address: <span class="hljs-type">uint64</span>; size: <span class="hljs-type">int</span>):
+  echo <span class="hljs-string">"at 0x"</span>, address.toHex(<span class="hljs-number">4</span>), <span class="hljs-string">": rax = "</span>, uc.regRead(<span class="hljs-type">UC_X86_REG_RAX</span>)   <span class="hljs-comment"># at 0x1000: rax = 41</span>
+                                                                          <span class="hljs-comment"># at 0x1003: rax = 42</span>
+uc.start(<span class="hljs-number">0x1000</span>, <span class="hljs-number">0x1006</span>)
+echo <span class="hljs-string">"rbx = "</span>, uc.regRead(<span class="hljs-type">UC_X86_REG_RBX</span>)                                  <span class="hljs-comment"># rbx = 42</span></code></pre>
+<h2 id="readme-install">Install</h2>
+<p>Unicorn itself comes from the system:</p>
+<table>
+<thead>
+<tr>
+<th>System</th>
+<th>Package</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Debian, Ubuntu</td>
+<td><code>libunicorn-dev</code></td>
+</tr>
+<tr>
+<td>Fedora</td>
+<td><code>unicorn-devel</code></td>
+</tr>
+<tr>
+<td>Alpine</td>
+<td><code>unicorn-dev</code></td>
+</tr>
+<tr>
+<td>Arch, Homebrew</td>
+<td><code>unicorn</code></td>
+</tr>
+<tr>
+<td>MSYS2</td>
+<td><code>mingw-w64-x86_64-unicorn</code></td>
+</tr>
+</tbody></table>
+<p>Then <code>nimble install libunicorn</code>. The build finds Unicorn through <code>pkg-config</code>; see <a href="#readme-build-options">Build options</a> for the other cases.</p>
+<p>Needs Nim 2.0 or later. Tested on Linux x86-64 with Nim 2.0.16, 2.2.10 and 2.4.2 against Unicorn 2.0.1 (the package of Ubuntu 24.04) and 2.1.4, and with Nim 2.4.2 against every other release from 2.0.0 to 2.1.3; on 32-bit x86 Linux against 2.0.1 and 2.1.4; and cross-compiled with MinGW to 64-bit and 32-bit Windows against 2.1.4, run under Wine. macOS, native Windows and hosts other than x86 are untested. On Windows use Unicorn 2.1.0 or later (see <a href="#readme-supported-unicorn-versions">Supported Unicorn versions</a>).</p>
+<h2 id="readme-the-nim-api">The Nim API</h2>
+<p>Needs <code>--mm:orc</code> or <code>--mm:arc</code>, the defaults. <code>nimble docs</code> builds the full reference. <code>examples/basic.nim</code> runs a few instructions on fourteen architectures and modes, <code>examples/hooks.nim</code> traces a program that prints through emulated Linux system calls, with hooks for instructions, memory accesses, missing memory and system calls, and <code>examples/trace.nim</code> single-steps code and disassembles it with the sibling package <a href="https://github.com/m4ul3r/libcapstone-nim">libcapstone</a>:</p>
+<pre><code>$ nim c -r -p:src examples/hooks.nim
+</code></pre>
+<pre><code><span class="hljs-keyword">import</span> std/times
+<span class="hljs-keyword">import</span> libunicorn
+
+<span class="hljs-keyword">const</span> code = <span class="hljs-string">"\x48\xff\xc0\x48\x89\x03\x0f\x05\xeb\xfe"</span>   <span class="hljs-comment"># inc rax; mov [rbx], rax; syscall; jmp $</span>
+
+<span class="hljs-keyword">let</span> uc = initUnicorn(<span class="hljs-type">UC_ARCH_X86</span>, <span class="hljs-type">UC_MODE_64</span>)
+
+<span class="hljs-comment"># Memory. Addresses and sizes of mappings are multiples of `uc.pageSize`.</span>
+uc.memMap(<span class="hljs-number">0x1000</span>, <span class="hljs-number">0x1000</span>, <span class="hljs-type">UC_PROT_READ</span> <span class="hljs-keyword">or</span> <span class="hljs-type">UC_PROT_EXEC</span>)
+uc.memWrite(<span class="hljs-number">0x1000</span>, code)                  <span class="hljs-comment"># a string or an openArray[byte]</span>
+echo uc.memRead(<span class="hljs-number">0x1000</span>, <span class="hljs-number">3</span>)                 <span class="hljs-comment"># @[72, 255, 192]</span>
+<span class="hljs-keyword">for</span> region <span class="hljs-keyword">in</span> uc.memRegions: echo region   <span class="hljs-comment"># (first: 4096, last: 8191, perms: 0x00000005)</span>
+
+<span class="hljs-comment"># Registers go in and out by value.</span>
+uc.regWrite(<span class="hljs-type">UC_X86_REG_RAX</span>, <span class="hljs-number">41</span>)
+uc.regWrite(<span class="hljs-type">UC_X86_REG_RBX</span>, <span class="hljs-number">0x200000</span>)
+echo uc.regRead(<span class="hljs-type">UC_X86_REG_RAX</span>)                         <span class="hljs-comment"># 41</span>
+echo uc.regRead(<span class="hljs-type">UC_X86_REG_XMM0</span>, <span class="hljs-type">array</span>[<span class="hljs-number">16</span>, byte])[<span class="hljs-number">0</span>]    <span class="hljs-comment"># 0</span>
+echo uc.msrRead(<span class="hljs-number">0xC0000080'u32</span>)                         <span class="hljs-comment"># 1280</span>
+uc.pc = <span class="hljs-number">0x1000</span>
+
+<span class="hljs-comment"># Hooks are closures. The callback comes last, and its first parameter is the engine.</span>
+<span class="hljs-keyword">var</span> trace: <span class="hljs-type">seq</span>[<span class="hljs-type">uint64</span>]
+<span class="hljs-keyword">let</span> tracing = uc.onCode(<span class="hljs-number">0x1000'u64</span> .. <span class="hljs-number">0x1fff'u64</span>) <span class="hljs-keyword">do</span> (uc: <span class="hljs-type">Unicorn</span>; address: <span class="hljs-type">uint64</span>; size: <span class="hljs-type">int</span>):
+  trace.add address
+
+<span class="hljs-keyword">discard</span> uc.onMemFault(<span class="hljs-type">UC_HOOK_MEM_UNMAPPED</span>) <span class="hljs-keyword">do</span> (
+    uc: <span class="hljs-type">Unicorn</span>; kind: uc_mem_type; address: <span class="hljs-type">uint64</span>; size: <span class="hljs-type">int</span>; value: <span class="hljs-type">int64</span>) -&gt; <span class="hljs-type">bool</span>:
+  echo kind, <span class="hljs-string">" at "</span>, address               <span class="hljs-comment"># UC_MEM_WRITE_UNMAPPED at 2097152</span>
+  uc.memMap(address <span class="hljs-keyword">and</span> <span class="hljs-keyword">not</span> <span class="hljs-number">0xfff'u64</span>, <span class="hljs-number">0x1000</span>)
+  <span class="hljs-literal">true</span>                                     <span class="hljs-comment"># repaired: the access is tried again</span>
+
+<span class="hljs-keyword">discard</span> uc.onSyscall <span class="hljs-keyword">do</span> (uc: <span class="hljs-type">Unicorn</span>):
+  uc.stop()
+
+<span class="hljs-comment"># Running. Without an end address the run lasts until something stops it.</span>
+<span class="hljs-keyword">let</span> saved = uc.saveContext()               <span class="hljs-comment"># the registers as they are now</span>
+uc.start(uc.pc, <span class="hljs-number">0</span>)
+echo trace                                 <span class="hljs-comment"># @[4096, 4099, 4102]</span>
+echo uc.pc, <span class="hljs-string">" "</span>, uc.memRead(<span class="hljs-number">0x200000</span>, <span class="hljs-number">1</span>)   <span class="hljs-comment"># 4104 @[42]</span>
+
+uc.removeHook(tracing)
+uc.start(uc.pc, <span class="hljs-number">0</span>, initDuration(milliseconds = <span class="hljs-number">20</span>))     <span class="hljs-comment"># `jmp $` never ends by itself</span>
+echo uc.timedOut                           <span class="hljs-comment"># true</span>
+
+uc.restore(saved)
+echo uc.regRead(<span class="hljs-type">UC_X86_REG_RAX</span>)            <span class="hljs-comment"># 41</span>
+
+<span class="hljs-comment"># Errors are exceptions that carry Unicorn's code.</span>
+<span class="hljs-keyword">try</span>:
+  uc.memMap(<span class="hljs-number">0x1000</span>, <span class="hljs-number">0x1000</span>)
+<span class="hljs-keyword">except</span> <span class="hljs-type">UnicornError</span> <span class="hljs-keyword">as</span> e:
+  echo e.code, <span class="hljs-string">": "</span>, e.msg                 <span class="hljs-comment"># UC_ERR_MAP: Invalid memory mapping (UC_ERR_MAP)</span>
+
+<span class="hljs-comment"># Modes combine with `or`. The CPU model is chosen before anything else is done.</span>
+<span class="hljs-keyword">let</span> mips = initUnicorn(<span class="hljs-type">UC_ARCH_MIPS</span>, <span class="hljs-type">UC_MODE_MIPS32</span> <span class="hljs-keyword">or</span> <span class="hljs-type">UC_MODE_BIG_ENDIAN</span>)
+<span class="hljs-keyword">let</span> arm = initUnicorn(<span class="hljs-type">UC_ARCH_ARM</span>, <span class="hljs-type">UC_MODE_THUMB</span>)
+arm.cpuModel = <span class="hljs-type">UC_CPU_ARM_CORTEX_M4</span>
+echo mips.mode, <span class="hljs-string">" "</span>, arm.cpuModel(uc_cpu_arm)           <span class="hljs-comment"># 0x40000004 UC_CPU_ARM_CORTEX_M4</span></code></pre>
+<ul>
+<li><strong>Lifetime.</strong> A <code>Unicorn</code> closes its engine when it goes out of scope. It cannot be copied, only moved: it can be returned from a proc or kept in a <code>seq</code>, and its hooks go with it. A <code>Context</code> behaves the same way. An engine that loses its last owner inside one of its own hooks is closed when the call that ran the hook returns.</li>
+<li><strong>Hooks.</strong> A hook is a callback that Unicorn calls when the emulated code does something: runs an instruction (<code>onCode</code>), enters a basic block (<code>onBlock</code>), accesses memory (<code>onMem</code>), accesses memory that is not there or is protected (<code>onMemFault</code>), raises an interrupt (<code>onInterrupt</code>), executes <code>syscall</code> (<code>onSyscall</code>), and so on; the reference lists them all. An address range is a <code>Slice[uint64]</code> with both ends included; an empty one raises. Each <code>on...</code> proc returns a <code>HookId</code> for <code>removeHook</code>, and a hook may remove itself or others while it runs. A hook added after code has run is called for that code too; one added inside a hook, from the next <code>start</code> on. The engine keeps the closure alive. Inside the closure use its first parameter, not the engine variable from outside: a closure that captures its own engine forms a cycle, and the engine is then closed whenever ORC collects cycles, and never under <code>--mm:arc</code>.</li>
+<li><strong>Exceptions in hooks.</strong> An exception raised in a hook, a <code>Defect</code> such as an index error included, stops the emulation and is raised again by the <code>start</code> that ran the hook. The engine stays usable. After a code hook no further instruction runs; after other kinds Unicorn may finish the current basic block. Hooks also run outside <code>start</code>: <code>memRead</code> and <code>memWrite</code> call the closures of <code>mmioMap</code>, and loading an x86 segment register reads the descriptor table through the memory hooks. The exception then comes out of that call. With <code>--panics:on</code> a <code>Defect</code> ends the program, in a hook as anywhere else.</li>
+<li><strong>Registers.</strong> <code>regRead(reg)</code> gives a <code>uint64</code>; narrower registers are zero-extended. <code>regWrite(reg, value)</code> takes any integer; a signed one is sign-extended. Registers that are not a number of up to 64 bits are read as a type of their size, which must be plain data without pointers: <code>uc.regRead(UC_X86_REG_XMM0, array[16, byte])</code>, <code>array[10, byte]</code> for the x87 registers, <code>uc_x86_mmr</code> for <code>UC_X86_REG_GDTR</code>. The variable is never overrun, which the C function cannot promise: reading a wider register into something smaller raises <code>UnicornError</code> with <code>UC_ERR_OVERFLOW</code> in a program built against Unicorn 2.1, and gives the low bytes with Unicorn 2.0. Wherever a register enum is taken, so is the number of the register as a <code>cint</code>, for ids computed at run time: <code>uc.regRead(cint(ord(UC_X86_REG_RAX)))</code>. <code>msrRead</code> and <code>msrWrite</code> access the x86 model-specific registers by number, <code>regRead(reg, value)</code> with a <code>uc_arm_cp_reg</code> or <code>uc_arm64_cp_reg</code> the ARM coprocessor registers, <code>regReadBatch</code> and <code>regWriteBatch</code> several registers at once. <code>uc.pc</code> is the program counter of every architecture.</li>
+<li><strong>Errors.</strong> <code>UnicornError</code> carries Unicorn's error code in <code>code</code> and its description as the message. It is also raised for what would make Unicorn crash or hang instead of failing: <code>flushTb</code> inside a hook (<code>removeCache</code> works there), a page size for <code>pageSize=</code> that is not a power of two from 1024 bytes to 64 MB, <code>requestCache</code> for an address outside mapped executable memory, mode bits that are no mode written to the CPSR of an ARM CPU in user mode.</li>
+<li><strong>Running.</strong> <code>start(begin, until, timeout, count)</code> ends at the address <code>until</code>, after <code>timeout</code> (microseconds as a number, or a <code>Duration</code> of <code>std/times</code>) or after <code>count</code> instructions; 0 is no limit. <code>uc.timedOut</code> tells whether the last run ended by its timeout. <code>uc.exits = [0x1004'u64, 0x1010]</code> sets several end addresses in place of <code>until</code>. A hook may call <code>start</code> itself, up to 63 runs inside one another, but not together with <code>count</code>: a <code>start</code> inside a hook raises when it has a count or a run around it has one.</li>
+<li><strong>Contexts.</strong> A context is a saved CPU state. <code>uc.saveContext()</code> returns one, <code>uc.restore(ctx)</code> puts it back, <code>ctx.regRead</code> and <code>ctx.regWrite</code> look into it and change it, by enum or by number. It can only be restored into the engine it was saved from, and it may outlive that engine. Some registers Unicorn cannot reach in a context without the engine; those raise <code>UnicornError</code> instead of touching memory that is not the context's: model-specific and coprocessor registers, the RISC-V CSRs, the SPARC window registers, and for writing also the x86 control and segment registers and a few floating-point control registers. With <code>uc.contextMode = {UC_CTL_CONTEXT_CPU, UC_CTL_CONTEXT_MEMORY}</code> (Unicorn 2.1) a context holds the memory as well. A context is then restored under the mode it was saved with, and contexts with memory form a stack: restoring one ends those saved after it, and restoring one of them raises. Unicorn 2.1.2 cannot restore memory, so with that release loaded <code>contextMode=</code> raises for <code>UC_CTL_CONTEXT_MEMORY</code>.</li>
+<li><strong>Threads.</strong> One engine belongs to one thread at a time. The exception is <code>stop</code>, which Unicorn allows from another thread while <code>start</code> runs; no test here covers that.</li>
+<li><strong>Mixing in the C API.</strong> <code>uc.handle</code> gives the C handle and <code>ctx.handle</code> the C context; do not close or free them. What is done through the handle is not known to the object: hooks added with <code>uc_hook_add</code>, a context mode set with <code>uc_ctl_context_mode</code>. The object's hooks do run during a <code>uc_emu_start</code> called directly. An exception one of them raises stops that emulation and is raised by the next call that goes through the object; a hook must not call <code>start</code> when that <code>uc_emu_start</code> has an instruction count; and an engine that loses its last owner inside such a hook is never closed. An <code>onTcgOpcode</code> or <code>onSys</code> hook removed inside a hook during such a run stays in the translated code until the next call through the object: make one (for example <code>uc.pc</code>) before calling <code>uc_emu_start</code> again, or Unicorn runs code that refers to its freed record of the hook.</li>
+<li><strong>Crashes in Unicorn that are not guarded.</strong> Unicorn 2.1.4 crashes when <code>UC_SPARC_REG_PSR</code> of a 32-bit SPARC engine is read before the engine has computed condition codes or the register was written. Unicorn 2.0 crashes when an x86 segment register is loaded and the descriptor table is not in mapped memory. <code>requestCache</code> for a block that runs off the end of its mapping gives numbers without meaning and crashes Unicorn 2.0.1.</li>
+<li><strong>Unicorn 2.1.</strong> <code>onTlbFill</code>, <code>tlbMode=</code>, <code>flushTlb</code>, <code>contextMode=</code> and <code>tcgBufferSize</code> exist only in a build against Unicorn 2.1.0 or later; see <a href="#readme-supported-unicorn-versions">Supported Unicorn versions</a>.</li>
+</ul>
+<h2 id="readme-the-c-api">The C API</h2>
+<p><code>import libunicorn</code> (or only <code>import libunicorn/raw</code>) gives Unicorn's own names and signatures, so C code and the Unicorn documentation carry over. <code>examples/raw_api.nim</code> is a complete program: Unicorn's x86-64 and ARM64 samples, call for call; a part whose architecture the library was built without is skipped. It works with every memory manager.</p>
+<pre><code><span class="hljs-keyword">import</span> libunicorn/raw
+
+<span class="hljs-keyword">proc</span> onCode(uc: <span class="hljs-keyword">ptr</span> uc_engine; address: <span class="hljs-type">uint64</span>; size: <span class="hljs-type">uint32</span>; user_data: <span class="hljs-type">pointer</span>) <span class="hljs-meta">{.cdecl.}</span> =
+  inc <span class="hljs-keyword">cast</span>[<span class="hljs-keyword">ptr</span> <span class="hljs-type">int</span>](user_data)[]
+
+<span class="hljs-keyword">var</span>
+  uc: <span class="hljs-keyword">ptr</span> uc_engine
+  hook: uc_hook
+  count = <span class="hljs-number">0</span>
+  rax = <span class="hljs-number">41'u64</span>
+doAssert uc_open(<span class="hljs-type">UC_ARCH_X86</span>, <span class="hljs-type">UC_MODE_64</span>, <span class="hljs-keyword">addr</span> uc) == <span class="hljs-type">UC_ERR_OK</span>
+doAssert uc_mem_map(uc, <span class="hljs-number">0x1000</span>, <span class="hljs-number">0x1000</span>, <span class="hljs-type">UC_PROT_READ</span> <span class="hljs-keyword">or</span> <span class="hljs-type">UC_PROT_EXEC</span>) == <span class="hljs-type">UC_ERR_OK</span>
+doAssert uc_mem_write(uc, <span class="hljs-number">0x1000</span>, [<span class="hljs-number">0x48'u8</span>, <span class="hljs-number">0xff</span>, <span class="hljs-number">0xc0</span>, <span class="hljs-number">0x48</span>, <span class="hljs-number">0x01</span>, <span class="hljs-number">0xc3</span>]) == <span class="hljs-type">UC_ERR_OK</span>
+doAssert uc_reg_write(uc, <span class="hljs-type">UC_X86_REG_RAX</span>, <span class="hljs-keyword">addr</span> rax) == <span class="hljs-type">UC_ERR_OK</span>
+doAssert uc_hook_add(uc, <span class="hljs-keyword">addr</span> hook, <span class="hljs-type">UC_HOOK_CODE</span>, onCode, <span class="hljs-keyword">addr</span> count, <span class="hljs-number">1</span>, <span class="hljs-number">0</span>) == <span class="hljs-type">UC_ERR_OK</span>
+
+<span class="hljs-keyword">let</span> err = uc_emu_start(uc, <span class="hljs-number">0x1000</span>, <span class="hljs-number">0x1006</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>)
+echo err, <span class="hljs-string">": "</span>, uc_strerror(err)                <span class="hljs-comment"># UC_ERR_OK: OK (UC_ERR_OK)</span>
+doAssert uc_reg_read(uc, <span class="hljs-type">UC_X86_REG_RAX</span>, <span class="hljs-keyword">addr</span> rax) == <span class="hljs-type">UC_ERR_OK</span>
+echo rax, <span class="hljs-string">" after "</span>, count, <span class="hljs-string">" instructions"</span>     <span class="hljs-comment"># 42 after 2 instructions</span>
+doAssert uc_close(uc) == <span class="hljs-type">UC_ERR_OK</span></code></pre>
+<p>Where it differs from C:</p>
+<table>
+<thead>
+<tr>
+<th>C</th>
+<th>Here</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>uc_open</code></td>
+<td>returns <code>UC_ERR_VERSION</code> if the loaded library cannot be used by this build: another major version, older than the one the program was built against, or, on 32-bit targets, on the other side of Unicorn 2.1.4</td>
+<td>such a library lacks functions the build assumed, or takes other arguments; see below</td>
+</tr>
+<tr>
+<td><code>uc_mode</code>, <code>uc_prot</code>, <code>uc_hook_type</code> enums</td>
+<td><code>distinct uint32</code>; combine with <code>or</code>, test with <code>in</code></td>
+<td>a Nim enum cannot hold <code>UC_PROT_READ | UC_PROT_EXEC</code></td>
+</tr>
+<tr>
+<td><code>uc_hook_add(uc, &amp;hh, type, void *callback, user_data, begin, end, ...)</code></td>
+<td>one overload per callback type; the instruction id of <code>UC_HOOK_INSN</code> and the opcode and flags of <code>UC_HOOK_TCG_OPCODE</code> are parameters; a hook type the callback does not belong to is <code>UC_ERR_HOOK</code></td>
+<td>C checks neither the callback nor the variadic arguments</td>
+</tr>
+<tr>
+<td>one memory callback for every <code>UC_HOOK_MEM_*</code> type</td>
+<td>the callback that returns <code>bool</code> (<code>uc_cb_eventmem_t</code>) is accepted for all of them, the one without a result (<code>uc_cb_hookmem_t</code>) only for accesses that succeed</td>
+<td>for an access that fails Unicorn asks the callback whether to go on</td>
+</tr>
+<tr>
+<td>callback typedefs</td>
+<td>declared <code>{.cdecl, raises: [].}</code>, with the parameter names of the header</td>
+<td>an exception cannot pass through Unicorn's frames, so a callback that could raise does not compile</td>
+</tr>
+<tr>
+<td><code>uc_ctl(uc, UC_CTL_READ(...), ...)</code> and the <code>uc_ctl_*</code> macros</td>
+<td>one proc per macro: <code>uc_ctl_get_page_size(uc, addr size)</code></td>
+<td>the generator cannot translate macros, and C reads the arguments with <code>va_arg</code>, which needs their exact types</td>
+</tr>
+<tr>
+<td><code>size_t size</code> of <code>uc_mem_map</code>, <code>uc_mem_map_ptr</code>, <code>uc_mmio_map</code>, <code>uc_mem_unmap</code>, <code>uc_mem_protect</code>, <code>uc_mem_read</code>, <code>uc_mem_write</code></td>
+<td><code>uc_size</code></td>
+<td>Unicorn 2.1.4 made these <code>uint64_t</code>, which is another type on 32-bit targets</td>
+</tr>
+<tr>
+<td>field <code>end</code> of <code>uc_mem_region</code></td>
+<td><code>last</code></td>
+<td><code>end</code> is a keyword in Nim, and the address is that of the last byte</td>
+</tr>
+<tr>
+<td>parameters <code>type</code>, <code>end</code>, <code>ptr</code></td>
+<td><code>kind</code>, <code>last</code>, <code>host</code>; the <code>end</code> of <code>uc_ctl_remove_cache</code> is <code>until</code></td>
+<td>keywords in Nim. A range of <code>uc_hook_add</code> includes its last address; that of <code>uc_ctl_remove_cache</code> ends before <code>until</code></td>
+</tr>
+<tr>
+<td>an ignored return value</td>
+<td>does not compile without <code>discard</code></td>
+<td>an error code is a value that must be used</td>
+</tr>
+<tr>
+<td>functions added after Unicorn 2.0.0</td>
+<td>exist only in a build against a Unicorn that has them</td>
+<td>otherwise the linker or the loader would report it; see below</td>
+</tr>
+<tr>
+<td><code>uc_ctl_flush_tlb</code></td>
+<td>empties the TLB (the cache of address translations), as in the 2.1 headers; <code>uc_ctl_flush_tb</code> drops the translated code with every Unicorn 2</td>
+<td>the 2.0 headers use the first name for the second thing</td>
+</tr>
+<tr>
+<td><code>UC_MAKE_VERSION</code></td>
+<td>the definition of the 2.1 headers</td>
+<td>the one of the 2.0 headers does not give what <code>uc_version</code> returns</td>
+</tr>
+<tr>
+<td>the <code>MSC_VER_*</code> constants of <code>platform.h</code></td>
+<td>not exported</td>
+<td>compiler plumbing, not part of the API</td>
+</tr>
+</tbody></table>
+<p>Three things are as in C and easy to get wrong:</p>
+<ul>
+<li><code>uc_reg_read</code> and <code>uc_reg_write</code> do not know how large the variable is: the library reads or writes as many bytes as the register is wide, 16 for <code>UC_X86_REG_XMM0</code>. The <code>uc_reg_read2</code> family of Unicorn 2.1 takes the size.</li>
+<li><code>uc_mmio_map</code> with a nil callback maps a region without that permission: reading it ends the emulation with <code>UC_ERR_READ_PROT</code>, writing it with <code>UC_ERR_WRITE_PROT</code>.</li>
+<li>Addresses and sizes of mappings are multiples of the page size, which is 4 KiB on most architectures, 1 KiB on ARM and ARM64 and 16 KiB on TriCore; <code>uc_ctl_get_page_size</code> tells.</li>
+</ul>
+<p>Added on top, because C takes plain integers and pointers:</p>
+<ul>
+<li><code>uc_mem_write(uc, address, data)</code> and <code>uc_mem_read(uc, address, buffer)</code> take an <code>openArray[byte]</code>, also an empty one; the forms with pointer and length accept an <code>int</code> length.</li>
+<li><code>uc_mem_map</code>, <code>uc_mem_map_ptr</code> and <code>uc_mem_protect</code> take <code>uc_prot</code> flags as well as a number.</li>
+<li><code>for region in regions(first, count)</code> iterates what <code>uc_mem_regions</code> returned.</li>
+<li>Every function that takes a register id accepts the register enums: <code>uc_reg_read(uc, UC_ARM_REG_R0, addr value)</code>, likewise the <code>uc_context_reg_*</code> functions and their <code>*2</code> variants. The batch functions take an <code>openArray</code> of registers and one of pointers.</li>
+<li><code>uc_query(uc, UC_QUERY_PAGE_SIZE, value)</code> answers into an <code>int</code>.</li>
+<li><code>uc_version()</code> returns the version of the loaded library as a tuple <code>(major, minor, patch, extra)</code>; <code>libVersion</code> is the version the program was built against, <code>bindingsVersion</code> the one the declarations were generated from.</li>
+<li><code>$</code> gives C names: <code>UC_ERR_OK</code>, <code>UC_X86_REG_RAX</code>. An error code the bindings do not know prints as <code>uc_err(&lt;number&gt;)</code>, flags print their bits in hex.</li>
+<li>The macros the generator cannot translate are written by hand: <code>UC_HOOK_MEM_UNMAPPED</code> and its six siblings, <code>UC_CTL_IO_READ_WRITE</code>, <code>UC_MAKE_VERSION</code>, <code>UC_CTL</code> and its four variants, and the <code>uc_ctl_*</code> family, with overloads for Nim types such as <code>uc_ctl_set_exits(uc, [0x1004'u64])</code> and <code>uc_ctl_set_cpu_model(uc, UC_CPU_X86_HASWELL)</code>.</li>
+<li><code>uc_hook_add_unchecked</code> is the C <code>uc_hook_add</code> as it is, and <code>uc_ctl</code> the C function, for what the overloads and procs do not cover.</li>
+</ul>
+<h2 id="readme-supported-unicorn-versions">Supported Unicorn versions</h2>
+<table>
+<thead>
+<tr>
+<th>Unicorn</th>
+<th>Status</th>
+<th>Shipped by (late 2026)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2.0.0, 2.0.1</td>
+<td>supported</td>
+<td>Ubuntu 24.04, Debian 12, Fedora 39 to 41 (2.0.1.post1)</td>
+</tr>
+<tr>
+<td>2.1.0 to 2.1.4</td>
+<td>supported</td>
+<td>2.1.1: Debian 13, Ubuntu 25.04 and 25.10, Fedora 42. 2.1.4: Arch, Alpine 3.24, Fedora 43 and later, Ubuntu 26.04 and later, Debian 14, Homebrew, MacPorts, MSYS2, vcpkg, FreeBSD</td>
+</tr>
+<tr>
+<td>a later 2.x</td>
+<td>builds with a hint; what it added is not available</td>
+<td>none</td>
+</tr>
+<tr>
+<td>1.0.x</td>
+<td>refused</td>
+<td>Void Linux</td>
+</tr>
+<tr>
+<td>3.x</td>
+<td>refused</td>
+<td>none</td>
+</tr>
+</tbody></table>
+<p>One set of declarations, generated from the 2.1.4 headers, serves every Unicorn 2: from 2.0.0 to 2.1.4 the API only grows. No enum member changes its value, apart from the <code>*_ENDING</code> markers that follow the last register of each architecture, and no struct changes; the one signature that changes is the size of seven memory functions (<code>uc_size</code> in the table above). The test suite passes against every release from 2.0.0 to 2.1.4.</p>
+<p>Two releases, 2.0.1 and 2.1.2, install a pkg-config file that is one patch level behind their header: it says 2.0.0 and 2.1.1. The build accepts exactly these two pairs, and <code>libVersion</code> is then one patch level behind the library, which changes nothing in what is available. Ubuntu's 2.0.1.post1 reports 2.0.1.</p>
+<p>On Windows use Unicorn 2.1.0 or later. Unicorn 2.0.x frees memory there with another allocator than it took it from, and a program that closes an engine and goes on can crash later; the 32-bit test programs built against 2.0.1.post1 do so under Wine.</p>
+<p>What was added:</p>
+<table>
+<thead>
+<tr>
+<th>Unicorn</th>
+<th>Added</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2.0.1</td>
+<td><code>UC_ARM64_REG_FPCR</code>, <code>UC_ARM64_REG_FPSR</code></td>
+</tr>
+<tr>
+<td>2.1.0</td>
+<td><code>uc_reg_read2</code>, <code>uc_reg_write2</code>, their batch and context variants (eight functions); <code>UC_ERR_OVERFLOW</code>; <code>UC_HOOK_TLB_FILL</code> and <code>uc_tlb_entry</code>; <code>uc_ctl_flush_tlb</code>, <code>uc_ctl_tlb_mode</code>, <code>uc_ctl_get_tcg_buffer_size</code>, <code>uc_ctl_set_tcg_buffer_size</code>, <code>uc_ctl_context_mode</code></td>
+</tr>
+<tr>
+<td>2.1.2, 2.1.3</td>
+<td>one RISC-V and two MIPS registers</td>
+</tr>
+<tr>
+<td>2.1.4</td>
+<td><code>uc_vmem_read</code>, <code>uc_vmem_write</code>, <code>uc_vmem_translate</code>; 66 registers</td>
+</tr>
+</tbody></table>
+<p>A function that the Unicorn of the build is too old for is a compile-time error:</p>
+<pre><code>Error: uc_reg_read2 needs Unicorn 2.1.0 or later; this build is against Unicorn 2.0.1.
+</code></pre>
+<p>Code that wants such a function where it exists tests the version, not <code>declared(...)</code>:</p>
+<pre><code><span class="hljs-keyword">import</span> libunicorn
+
+<span class="hljs-keyword">let</span> uc = initUnicorn(<span class="hljs-type">UC_ARCH_X86</span>, <span class="hljs-type">UC_MODE_64</span>)
+<span class="hljs-keyword">when</span> libVersion &gt;= (<span class="hljs-number">2</span>, <span class="hljs-number">1</span>, <span class="hljs-number">0</span>):          <span class="hljs-comment"># the Unicorn this program is built against</span>
+  uc.tlbMode = <span class="hljs-type">UC_TLB_VIRTUAL</span>
+<span class="hljs-keyword">let</span> v = uc_version()                   <span class="hljs-comment"># the Unicorn library in this process</span>
+echo (v.major, v.minor, v.patch) &gt;= libVersion      <span class="hljs-comment"># true</span></code></pre>
+<p>Constants and enum members are always declared, also those newer than the library. What an older library does with one differs: a control it does not know is <code>UC_ERR_ARG</code>; <code>UC_HOOK_TLB_FILL</code> is refused by the typed <code>uc_hook_add</code> with <code>UC_ERR_HOOK</code>, because Unicorn 2.0 would accept the hook and never call it; a register is not refused at all, see the list below.</p>
+<p>Behaviour that differs between versions:</p>
+<ul>
+<li>The default x86 CPU model is <code>UC_CPU_X86_QEMU64</code> up to 2.1.2 and <code>UC_CPU_X86_HASWELL</code> from 2.1.3 on.</li>
+<li>Unicorn 2.0.0 refuses <code>uc_ctl_set_cpu_model</code> for the first member of each model enum, such as <code>UC_CPU_X86_QEMU64</code>, with <code>UC_ERR_ARG</code>.</li>
+<li>Reading or writing a register the library does not know, or the architecture does not have, returns <code>UC_ERR_OK</code> and leaves the variable alone in 2.0.x, returns <code>UC_ERR_ARG</code> in 2.1.0 and 2.1.1, and returns <code>UC_ERR_OK</code> with a warning on standard error from 2.1.2 on. That includes registers newer than the library, such as <code>UC_ARM_REG_ESR</code> (2.1.4) and the ZMM registers (2.1.2).</li>
+<li>After a <code>UC_HOOK_INSN_INVALID</code> callback that returns true, Unicorn 2.1.2 and later go on; older versions end the run, 2.0.x without an error and 2.1.0 and 2.1.1 with <code>UC_ERR_EXCEPTION</code>.</li>
+<li>A <code>UC_HOOK_MEM_FETCH</code> hook is accepted and never called, in every version. Before 2.1.2 a <code>UC_HOOK_MEM_READ_AFTER</code> hook without a <code>UC_HOOK_MEM_READ</code> hook next to it is called only for the first access to a page: a read that follows another read or a write there is missed.</li>
+<li>Unicorn 2.1.2 cannot restore a context that holds memory (<code>UC_CTL_CONTEXT_MEMORY</code>): <code>uc_context_restore</code> reads memory it has just freed, and restoring one such context after another ends the process. 2.1.0, 2.1.1 and 2.1.3 on do not have this fault. The Nim API refuses that mode with 2.1.2; the C API passes it through.</li>
+<li>64-bit MIPS stops with a CPU exception at the first instruction before 2.1.3.</li>
+<li>A Unicorn can be built with only some architectures; <code>uc_arch_supported(arch)</code> tells, and <code>initUnicorn</code> raises <code>UC_ERR_ARCH</code> for the others.</li>
+</ul>
+<p>Bindings used with a library they do not fit call functions that are not there, so this package checks three times:</p>
+<ol>
+<li><strong>Build time, pkg-config.</strong> The reported version decides which functions exist; a major version other than 2 stops the build.</li>
+<li><strong>Build time, headers.</strong> A small C file compares <code>unicorn.h</code> with pkg-config's version and with the bindings (struct sizes, enum numbering). Headers that declare more than the bindings know, as those of a later 2.x do, pass.</li>
+<li><strong>Run time.</strong> All of Unicorn 2 has the same library name, <code>libunicorn.so.2</code>, so a program can meet another version than it was built against. <code>uc_open</code> and <code>initUnicorn</code> fail with <code>UC_ERR_VERSION</code> when the loaded library is of another major version or older than the one of the build; <code>libraryMatchesBindings()</code> tells without opening anything. A newer library is accepted, with one exception on 32-bit targets: Unicorn 2.1.4 changed the type of seven size parameters there, so a program built against an older Unicorn is refused by 2.1.4 and later. A program that uses a function the older library lacks may not get as far as <code>uc_open</code>: where programs are linked with immediate binding, as on Ubuntu, the dynamic loader stops it at start (<code>undefined symbol: uc_reg_read2</code>). The Nim API built against Unicorn 2.1 is such a program.</li>
+</ol>
+<h2 id="readme-build-options">Build options</h2>
+<table>
+<thead>
+<tr>
+<th>Define</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>-d:unicornStatic</code></td>
+<td>link <code>libunicorn.a</code> from pkg-config's library directory, with the libraries it needs, instead of the shared library</td>
+</tr>
+<tr>
+<td><code>-d:unicornLibs="..."</code></td>
+<td>linker flags to use, as they are; pkg-config is not consulted at all, also not for <code>unicornStatic</code></td>
+</tr>
+<tr>
+<td><code>-d:unicornVersion=2.1.4</code></td>
+<td>version of that library; required with <code>unicornLibs</code>. On its own it states the version pkg-config is expected to report, and the build stops when it reports another</td>
+</tr>
+<tr>
+<td><code>-d:unicornCflags="..."</code></td>
+<td>where the headers are. With <code>unicornLibs</code> and without this, the header check is skipped; on its own it replaces pkg-config's C flags</td>
+</tr>
+<tr>
+<td><code>-d:unicornNoHeaderCheck</code></td>
+<td>skip the header check</td>
+</tr>
+</tbody></table>
+<p>Static linking adds about 20 MB to a binary, and it makes Unicorn's license apply to that binary; see <a href="#readme-license">License</a>. It needs the distribution to ship <code>libunicorn.a</code>; Ubuntu's <code>libunicorn-dev</code> does.</p>
+<p>Cross-compiling uses <code>unicornLibs</code>, <code>unicornVersion</code> and <code>unicornCflags</code>, because pkg-config describes the host. For Windows from Linux, with a Unicorn built by MinGW in <code>$UC</code>:</p>
+<pre><code>nim c -d:mingw --cpu:amd64 \
+  -d:unicornLibs="$UC/lib/libunicorn.a" -d:unicornVersion=2.1.4 \
+  -d:unicornCflags="-I$UC/include" app.nim
+</code></pre>
+<p><code>nim check</code> and nimsuggest cannot run pkg-config; there the code is checked against Unicorn 2.1.4, the version of the bindings, unless <code>-d:unicornVersion</code> says otherwise.</p>
+<h2 id="readme-development">Development</h2>
+<pre><code>nimble test        # needs pkg-config and a C compiler; the layout test also uses clang
+nimble examples
+nimble trace       # the example with libcapstone; installs that package and needs Capstone
+nimble docs        # into htmldocs/
+</code></pre>
+<p>To test against another Unicorn than the system one:</p>
+<pre><code>PKG_CONFIG_PATH=&lt;prefix&gt;/lib/pkgconfig LD_LIBRARY_PATH=&lt;prefix&gt;/lib nimble test
+</code></pre>
+<p>Run the tests against Unicorn 2.0.1 and 2.1.4 before a release: several of them take another path with each.</p>
+<p>Layout:</p>
+<table>
+<thead>
+<tr>
+<th>Path</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>src/libunicorn.nim</code></td>
+<td>the Nim API; re-exports the C API</td>
+</tr>
+<tr>
+<td><code>src/libunicorn/raw.nim</code></td>
+<td>the C API: version checks, corrections and overloads</td>
+</tr>
+<tr>
+<td><code>src/libunicorn/gen_v2.nim</code></td>
+<td>generated bindings; do not edit</td>
+</tr>
+<tr>
+<td><code>src/libunicorn/cmacros.nim</code></td>
+<td>hand-written C macros</td>
+</tr>
+<tr>
+<td><code>src/libunicorn/private/</code></td>
+<td>build configuration, header check</td>
+</tr>
+<tr>
+<td><code>tools/gen.nim</code></td>
+<td>the generator</td>
+</tr>
+<tr>
+<td><code>tests/</code></td>
+<td><code>traw</code>, <code>tmacros</code>, <code>tlayout</code> (the C API and the declarations), <code>tapi</code>, <code>thooks</code>, <code>tarch</code> (the Nim API), <code>tguards</code> (the version checks)</td>
+</tr>
+<tr>
+<td><code>examples/</code></td>
+<td><code>basic</code>, <code>hooks</code>, <code>trace</code> (the Nim API), <code>raw_api</code> (the C API)</td>
+</tr>
+</tbody></table>
+<h3 id="readme-regenerating-the-bindings">Regenerating the bindings</h3>
+<p><code>nimble regen</code> rewrites <code>src/libunicorn/gen_v2.nim</code> from the headers pkg-config points at, which must be those of Unicorn 2.1.4 or later; set <code>PKG_CONFIG_PATH</code> to generate from another Unicorn than the system one. It takes about ten seconds and its output is reproducible. Do it when a new Unicorn is released, then add the functions it brought to the version guards in <code>raw.nim</code> and its macros to <code>cmacros.nim</code>. Run the tests afterwards: <code>tests/tlayout.nim</code> compares every struct and every enum member with the installed headers, <code>tests/tmacros.nim</code> reports macros that have no counterpart.</p>
+<p><code>tools/gen.nim</code> hands <code>unicorn.h</code> to Futhark and adjusts what comes back: the three flag enums become constants of distinct types, the names Nim cannot spell (<code>end</code>, <code>type</code>, <code>ptr</code>) are replaced, the contents of <code>platform.h</code> are dropped, and the paths recorded in the output are made independent of where the headers are installed.</p>
+<p>It needs:</p>
+<ul>
+<li>Nim 2.4 or later (the generated file itself builds with Nim 2.0);</li>
+<li>Futhark 0.16.1 (the nimble task pins it) with its <code>opir</code> helper on the <code>PATH</code>;</li>
+<li>a <code>clang</code> on the <code>PATH</code> whose major version matches the libclang <code>opir</code> was linked against.</li>
+</ul>
+<p>Installing Futhark needs an unversioned <code>libclang.so</code>. On Debian and Ubuntu that comes with <code>libclang-dev</code>; without it:</p>
+<pre><code>ln -s /usr/lib/llvm-18/lib/libclang.so.1 &lt;dir&gt;/libclang.so
+nimble install --passL:"-L&lt;dir&gt;" futhark@0.16.1
+</code></pre>
+<h2 id="readme-license">License</h2>
+<p>MIT, see <code>LICENSE</code>. That covers the bindings only. Unicorn itself is licensed under the GNU General Public License, version 2, and a program that links it, statically or as a shared library, has to respect that license when it is distributed.</p>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

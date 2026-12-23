@@ -1,297 +1,552 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>numericalnim · Nim Package Directory</title>
+  <meta name="description" content="A collection of numerical methods written in Nim">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/numericalnim.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="numericalnim · Nim Package Directory">
+  <meta property="og:description" content="A collection of numerical methods written in Nim">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/numericalnim.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/numericalnim.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="numericalnim · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="numericalnim · Nim Package Directory">
+  <meta name="twitter:description" content="A collection of numerical methods written in Nim">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/numericalnim.jpg">
+  <meta name="twitter:image:alt" content="numericalnim · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">numericalnim</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">numerical</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">ode</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">integration</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">scientific</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">interpolation</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">A collection of numerical methods written in Nim</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install numericalnim" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:numericalnim"
+           data-pagefind-sort="catalog:1965" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">numericalnim</h1>
+      <span class="version">0.8.10</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>A collection of numerical methods written in Nim</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=numerical">numerical</a>
+      
+        <a class="tag" href="/?tag=ode">ode</a>
+      
+        <a class="tag" href="/?tag=integration">integration</a>
+      
+        <a class="tag" href="/?tag=scientific">scientific</a>
+      
+        <a class="tag" href="/?tag=interpolation">interpolation</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>NumericalNim</h1>
-<p><img src="https://github.com/SciNim/numericalnim/actions/workflows/ci.yml/badge.svg?event=schedule" style="max-width: 100%;" alt="Monthly Test" /><a href="https://matrix.to/#/#nim-science:envs.net">
-<img src="https://img.shields.io/static/v1?message=join%20chat&amp;color=blue&amp;label=nim-science&amp;logo=matrix&amp;logoColor=gold&amp;style=flat-square&amp;.svg" style="max-width: 100%;" />/&gt;
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use numericalnim">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install numericalnim">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/SciNim/numericalnim">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Hugo Granström</dd>
+          <dt>Owner</dt> <dd>SciNim</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2024-09-16</dd>
+          <dt>Stars</dt> <dd>91</dd>
+          
+          <dt>Forks</dt> <dd>9</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.8.9">v0.8.9</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/SciNim/numericalnim/blob/HEAD/numericalnim.nimble">numericalnim.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (3)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.0</a></li>
+            
+              <li><a href="/pkg/arraymancer.html">arraymancer &gt;= 0.5.0</a></li>
+            
+              <li>https://github.com/HugoGranstrom/cdt#head</li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/xrayAttenuation.html">xrayAttenuation</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>22</span></a>
+        
+        <a href="https://github.com/SciNim/numericalnim/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/SciNim/numericalnim/stargazers">91</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/SciNim/numericalnim/forks">9</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/SciNim/numericalnim/issues">4</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/SciNim/numericalnim/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2019-05-31. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 17</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 50 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 17. Values below.">
+        
+          <rect x="1" y="82" width="8" height="18"><title>2021: 3</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2022: 17</title></rect>
+        
+          <rect x="21" y="29" width="8" height="71"><title>2023: 12</title></rect>
+        
+          <rect x="31" y="59" width="8" height="41"><title>2024: 7</title></rect>
+        
+          <rect x="41" y="88" width="8" height="12"><title>2025: 2</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2021</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2021</dt><dd>3</dd><dt>2022</dt><dd>17</dd><dt>2023</dt><dd>12</dd><dt>2024</dt><dd>7</dd><dt>2025</dt><dd>2</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.8.9">v0.8.9</a><time datetime="2024-03-29">2024-03-29</time></td>
+          <td>2024-03-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.8.8">v0.8.8</a><time datetime="2023-07-07">2023-07-07</time></td>
+          <td>2023-07-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.8.6">v0.8.6</a><time datetime="2023-01-05">2023-01-05</time></td>
+          <td>2023-01-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.8.5">v0.8.5</a><time datetime="2023-01-01">2023-01-01</time></td>
+          <td>2023-01-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.8.4">v0.8.4</a><time datetime="2022-12-30">2022-12-30</time></td>
+          <td>2022-12-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.8.3">v0.8.3</a><time datetime="2022-11-21">2022-11-21</time></td>
+          <td>2022-11-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.8.2">v0.8.2</a><time datetime="2022-10-07">2022-10-07</time></td>
+          <td>2022-10-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.8.1">v0.8.1</a><time datetime="2022-09-29">2022-09-29</time></td>
+          <td>2022-09-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.8.0">v0.8.0</a><time datetime="2022-05-09">2022-05-09</time></td>
+          <td>2022-05-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.7.1">v0.7.1</a><time datetime="2022-01-25">2022-01-25</time></td>
+          <td>2022-01-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.6.2">v0.6.2</a><time datetime="2021-08-02">2021-08-02</time></td>
+          <td>2021-08-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.6.1">v0.6.1</a><time datetime="2021-01-07">2021-01-07</time></td>
+          <td>2021-01-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.6.0.1">v0.6.0.1</a><time datetime="2020-09-29">2020-09-29</time></td>
+          <td>2020-09-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.6.0">v0.6.0</a><time datetime="2020-09-22">2020-09-22</time></td>
+          <td>2020-09-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.5.2">v0.5.2</a><time datetime="2020-06-21">2020-06-21</time></td>
+          <td>2020-06-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.5.1">v0.5.1</a><time datetime="2020-03-28">2020-03-28</time></td>
+          <td>2020-03-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.5.0.1">v0.5.0.1</a><time datetime="2019-10-29">2019-10-29</time></td>
+          <td>2019-10-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.4.0">v0.4.0</a><time datetime="2019-09-11">2019-09-11</time></td>
+          <td>2019-09-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.3.0">v0.3.0</a><time datetime="2019-08-25">2019-08-25</time></td>
+          <td>2019-08-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.2.1">v0.2.1</a><time datetime="2019-08-23">2019-08-23</time></td>
+          <td>2019-08-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.2">v0.2</a><time datetime="2019-08-22">2019-08-22</time></td>
+          <td>2019-08-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/SciNim/numericalnim/releases/tag/v0.1">v0.1</a><time datetime="2019-06-29">2019-06-29</time></td>
+          <td>2019-06-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/SciNim/numericalnim/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-numericalnim">NumericalNim</h1>
+<p><img src="https://github.com/SciNim/numericalnim/actions/workflows/ci.yml/badge.svg?event=schedule" alt="Monthly Test" loading="lazy" />
+<a href="https://matrix.to/#/#nim-science:envs.net">
+<img src="https://img.shields.io/static/v1?message=join%20chat&amp;color=blue&amp;label=nim-science&amp;logo=matrix&amp;logoColor=gold&amp;style=flat-square&amp;.svg" loading="lazy" />
 </a>
 <a href="https://discord.gg/f5hA9UK3dY">
-<img src="https://img.shields.io/discord/371759389889003530?color=blue&amp;label=nim-science&amp;logo=discord&amp;logoColor=gold&amp;style=flat-square&amp;.svg" style="max-width: 100%;" />/&gt;
+<img src="https://img.shields.io/discord/371759389889003530?color=blue&amp;label=nim-science&amp;logo=discord&amp;logoColor=gold&amp;style=flat-square&amp;.svg" loading="lazy" />
 </a></p>
 <p>NumericalNim is a collection of numerical methods written in Nim. Currently it has support for integration, optimization, curve-fitting, interpolation and ODEs. It can operate on floats and custom structures, such as vectors and tensors (if they support a set of operators).</p>
-<h1>Table of contents</h1>
-<!--  TOC  -->
+<h1 id="readme-table-of-contents">Table of contents</h1>
 <ul>
-<li>  <a href="#documentation--tutorials">Documentation &amp; Tutorials</a></li>
-<li>  <a href="#installation">Installation</a></li>
-<li><a href="#ode">ODE</a>
-<ul>
-<li>  <a href="#tutorials">Tutorials</a></li>
-<li>  <a href="#the-integrators">The integrators</a></li>
+<li><a href="#readme-documentation--tutorials">Documentation &amp; Tutorials</a></li>
+<li><a href="#readme-installation">Installation</a></li>
+<li><a href="#readme-ode">ODE</a><ul>
+<li><a href="#readme-tutorials">Tutorials</a></li>
+<li><a href="#readme-the-integrators">The integrators</a></li>
 </ul>
 </li>
-<li><a href="#integration">Integration</a>
-<ul>
-<li>  <a href="#tutorials">Tutorials</a></li>
-<li>  <a href="#the-methods">The methods</a></li>
+<li><a href="#readme-integration">Integration</a><ul>
+<li><a href="#readme-tutorials">Tutorials</a></li>
+<li><a href="#readme-the-methods">The methods</a></li>
 </ul>
 </li>
-<li><a href="#optimization">Optimization</a>
-<ul>
-<li>  <a href="#tutorials">Tutorials:</a></li>
-<li>  <a href="#one-dimensional-optimization-methods">One Dimensional optimization methods</a></li>
-<li>  <a href="#multidimensional-optimization-methods">Multidimensional optimization methods</a></li>
+<li><a href="#readme-optimization">Optimization</a><ul>
+<li><a href="#readme-tutorials">Tutorials:</a></li>
+<li><a href="#readme-one-dimensional-optimization-methods">One Dimensional optimization methods</a></li>
+<li><a href="#readme-multidimensional-optimization-methods">Multidimensional optimization methods</a></li>
 </ul>
 </li>
-<li><a href="#curve-fitting">Curve fitting</a>
-<ul>
-<li>  <a href="#tutorials">Tutorials</a></li>
-<li>  <a href="#levenberg-marquardt">Levenberg-Marquardt</a></li>
+<li><a href="#readme-curve-fitting">Curve fitting</a><ul>
+<li><a href="#readme-tutorials">Tutorials</a></li>
+<li><a href="#readme-levenberg-marquardt">Levenberg-Marquardt</a></li>
 </ul>
 </li>
-<li><a href="#interpolation">Interpolation</a>
-<ul>
-<li>  <a href="#tutorials">Tutorials</a></li>
-<li>  <a href="#natural-cubic-splines">Natural Cubic Splines</a></li>
-<li>  <a href="#cubic-hermite-splines">Cubic Hermite Splines</a></li>
-<li>  <a href="#radial-basis-function-interpolation">Radial basis function interpolation</a></li>
+<li><a href="#readme-interpolation">Interpolation</a><ul>
+<li><a href="#readme-tutorials">Tutorials</a></li>
+<li><a href="#readme-natural-cubic-splines">Natural Cubic Splines</a></li>
+<li><a href="#readme-cubic-hermite-splines">Cubic Hermite Splines</a></li>
+<li><a href="#readme-radial-basis-function-interpolation">Radial basis function interpolation</a></li>
 </ul>
 </li>
-<li><a href="#utils">Utils</a>
-<ul>
-<li>  <a href="#documentation">Documentation</a></li>
-<li>  <a href="#linspace">linspace</a></li>
-<li>  <a href="#arange">arange</a></li>
-<li>  <a href="#meshgrid">meshgrid</a></li>
-<li>  <a href="#chi2">chi2</a></li>
+<li><a href="#readme-utils">Utils</a><ul>
+<li><a href="#readme-documentation">Documentation</a></li>
+<li><a href="#readme-linspace">linspace</a></li>
+<li><a href="#readme-arange">arange</a></li>
+<li><a href="#readme-meshgrid">meshgrid</a></li>
+<li><a href="#readme-chi2">chi2</a></li>
 </ul>
 </li>
-<li><a href="#tips-and-tricks">Tips and tricks</a>
-<ul>
-<li>  <a href="#suggested-compilation-flags">Suggested compilation flags</a></li>
-<li>  <a href="#using-enums-as-keys-for-numcontext">Using enums as keys for NumContext</a></li>
+<li><a href="#readme-tips-and-tricks">Tips and tricks</a><ul>
+<li><a href="#readme-suggested-compilation-flags">Suggested compilation flags</a></li>
+<li><a href="#readme-using-enums-as-keys-for-numcontext">Using enums as keys for NumContext</a></li>
 </ul>
 </li>
-<li>  <a href="#status">Status</a></li>
+<li><a href="#readme-status">Status</a></li>
 </ul>
-<!--  /TOC  -->
-<h1>Documentation &amp; Tutorials</h1>
+<h1 id="readme-documentation--tutorials">Documentation &amp; Tutorials</h1>
 <ul>
-<li>NumericalNim&apos;s <a href="https://scinim.github.io/numericalnim/">documentation</a></li>
-<li>SciNim&apos;s <a href="https://scinim.github.io/getting-started/">getting-started</a> site has a bunch of tutorials. Specific tutorial are linked below in their respective sections.</li>
+<li>NumericalNim's <a href="https://scinim.github.io/numericalnim/">documentation</a></li>
+<li>SciNim's <a href="https://scinim.github.io/getting-started/">getting-started</a> site has a bunch of tutorials. Specific tutorial are linked below in their respective sections.</li>
 </ul>
-<h1>Installation</h1>
+<h1 id="readme-installation">Installation</h1>
 <p>Install NumericalNim using Nimble:</p>
-<p>  <code>nimble install numericalnim</code></p>
-<h1>ODE</h1>
-<h2>Tutorials</h2>
+<p><code>nimble install numericalnim</code></p>
+<h1 id="readme-ode">ODE</h1>
+<h2 id="readme-tutorials">Tutorials</h2>
 <ul>
-<li>ODE tutorial in SciNim getting-started: https://scinim.github.io/getting-started/numerical_methods/ode.html</li>
-<li>  <a href="https://scinim.github.io/numericalnim/numericalnim/ode.html">Documentation</a></li>
+<li>ODE tutorial in SciNim getting-started: <a href="https://scinim.github.io/getting-started/numerical_methods/ode.html">https://scinim.github.io/getting-started/numerical_methods/ode.html</a></li>
+<li><a href="https://scinim.github.io/numericalnim/numericalnim/ode.html">Documentation</a></li>
 </ul>
-<h2>The integrators</h2>
+<h2 id="readme-the-integrators">The integrators</h2>
 <p>These are the implemented ODE integrators:</p>
 <ul>
-<li><code>rk21</code> - Heun&apos;s Adaptive 2nd order method.</li>
+<li><code>rk21</code> - Heun's Adaptive 2nd order method.</li>
 <li><code>BS32</code> - Bogacki–Shampine 3rd order adaptive method.</li>
-<li><code>DOPRI54</code> - Dormand &amp; Prince&apos;s adaptive 5th order method.</li>
-<li><code>Heun2</code> - Heun&apos;s 2nd order fixed timestep method.</li>
-<li><code>Ralston2</code> - Ralston&apos;s 2nd order fixed timestep method.</li>
-<li><code>Kutta3</code> - Kutta&apos;s 3rd order fixed timestep method.</li>
-<li><code>Heun3</code> - Heuns&apos;s 3rd order fixed timestep method.</li>
-<li><code>Ralston3</code> - Ralston&apos;s 3rd order fixed timestep method.</li>
+<li><code>DOPRI54</code> - Dormand &amp; Prince's adaptive 5th order method.</li>
+<li><code>Heun2</code> - Heun's 2nd order fixed timestep method.</li>
+<li><code>Ralston2</code> - Ralston's 2nd order fixed timestep method.</li>
+<li><code>Kutta3</code> - Kutta's 3rd order fixed timestep method.</li>
+<li><code>Heun3</code> - Heuns's 3rd order fixed timestep method.</li>
+<li><code>Ralston3</code> - Ralston's 3rd order fixed timestep method.</li>
 <li><code>SSPRK3</code> - Strong Stability Preserving Runge-Kutta 3rd order fixed timestep method.</li>
-<li><code>Ralston4</code> - Ralston&apos;s 4th order fixed timestep method.</li>
-<li><code>Kutta4</code> - Kutta&apos;s 4th order fixed timestep method.</li>
+<li><code>Ralston4</code> - Ralston's 4th order fixed timestep method.</li>
+<li><code>Kutta4</code> - Kutta's 4th order fixed timestep method.</li>
 <li><code>RK4</code> - The standard 4th order, fixed timestep method we all know and love.</li>
 <li><code>Tsit54</code> - Tsitouras adaptive 5th order method.</li>
-<li><code>Vern65</code> - Verner&apos;s &quot;most efficient&quot; 6th order adaptive timestep method. (https://www.sfu.ca/~jverner/)</li>
+<li><code>Vern65</code> - Verner's "most efficient" 6th order adaptive timestep method. (<a href="https://www.sfu.ca/~jverner/">https://www.sfu.ca/~jverner/</a>)</li>
 </ul>
-<h3>Dense Output</h3>
+<h3 id="readme-dense-output">Dense Output</h3>
 <p>All integrators support dense output using a 3rd order Hermite interpolant. Method specific interpolants may be added in the future.</p>
-<h1>Integration</h1>
-<h2>Tutorials</h2>
+<h1 id="readme-integration">Integration</h1>
+<h2 id="readme-tutorials-1">Tutorials</h2>
 <ul>
-<li>Integration tutorial in SciNim getting-started: https://scinim.github.io/getting-started/numerical_methods/integration1d.html</li>
-<li>  <a href="https://scinim.github.io/numericalnim/numericalnim/integrate.html">Documentation</a></li>
+<li>Integration tutorial in SciNim getting-started: <a href="https://scinim.github.io/getting-started/numerical_methods/integration1d.html">https://scinim.github.io/getting-started/numerical_methods/integration1d.html</a></li>
+<li><a href="https://scinim.github.io/numericalnim/numericalnim/integrate.html">Documentation</a></li>
 </ul>
-<h2>The methods</h2>
+<h2 id="readme-the-methods">The methods</h2>
 <ul>
 <li><code>adaptiveGauss</code> - Uses Gauss-Kronrod Quadrature to adaptivly integrate function. This is the recommended proc to use! Typically this is both the fastest and most accurate of the methods. This is the only one of the methods that supports using <code>Inf</code> and <code>-Inf</code> as integration limits.</li>
 <li><code>gaussQuad</code> - Uses Gauss-Legendre Quadrature to integrate functions. Choose between 20 different accuracies by setting how many function evaluations should be made on each subinterval with the <code>nPoints</code> parameter (1 - 20 is valid options).</li>
 <li><code>trapz</code> - Uses the trapezoidal rule to integrate both functions and discrete points. 2nd order method.</li>
-<li><code>simpson</code> - Uses Simpson&apos;s rule to integrate both functions and discrete points. 4th order method.</li>
-<li><code>adaptiveSimpson</code> - Uses a adaptive Simpson&apos;s rule to subdivide the integration interval in finer pieces where the integrand is changing a lot and wider pieces in intervals where it doesn&apos;t change much. This allows it to perform the integral efficiently and still have accuracy. The error is approximated using Richardson extrapolation. So technically the values it outputs are actually not Simpson&apos;s, but Booles&apos; method.</li>
+<li><code>simpson</code> - Uses Simpson's rule to integrate both functions and discrete points. 4th order method.</li>
+<li><code>adaptiveSimpson</code> - Uses a adaptive Simpson's rule to subdivide the integration interval in finer pieces where the integrand is changing a lot and wider pieces in intervals where it doesn't change much. This allows it to perform the integral efficiently and still have accuracy. The error is approximated using Richardson extrapolation. So technically the values it outputs are actually not Simpson's, but Booles' method.</li>
 <li><code>romberg</code> - Uses Romberg integration to integrate both functions and discrete points. <strong>Note:</strong> If discrete points are provided they must be equally spaced and the number of points must be of the form 2^k + 1 ie 3, 5, 9, 17, 33, 65, 129 etc.</li>
-<li><code>cumtrapz</code> - Uses the trapezoidal rule to integrate both functions and discrete points but it outputs a seq of the integral values at provided x-values.</li>
-<li><code>cumsimpson</code> - Uses Simpson&apos;s rule to integrate both functions and discrete points but it outputs a seq of the integral values at provided x-values.</li>
+<li><code>cumtrapz</code> - Uses the trapezoidal rule to integrate both functions and discrete points but it outputs a seq of the integral values at provided x-values. </li>
+<li><code>cumsimpson</code> - Uses Simpson's rule to integrate both functions and discrete points but it outputs a seq of the integral values at provided x-values.</li>
 </ul>
-<h1>Optimization</h1>
-<h2>Tutorials:</h2>
+<h1 id="readme-optimization">Optimization</h1>
+<h2 id="readme-tutorials-2">Tutorials:</h2>
 <ul>
-<li>Optimization tutorial in SciNim getting-started: https://scinim.github.io/getting-started/numerical_methods/optimization.html</li>
-<li>  <a href="https://scinim.github.io/numericalnim/numericalnim/optimize.html">Documentation</a></li>
+<li>Optimization tutorial in SciNim getting-started: <a href="https://scinim.github.io/getting-started/numerical_methods/optimization.html">https://scinim.github.io/getting-started/numerical_methods/optimization.html</a></li>
+<li><a href="https://scinim.github.io/numericalnim/numericalnim/optimize.html">Documentation</a></li>
 </ul>
-<h2>One Dimensional optimization methods</h2>
+<h2 id="readme-one-dimensional-optimization-methods">One Dimensional optimization methods</h2>
 <ul>
 <li><code>steepest_descent</code> - Basic method for local minimum finding.</li>
 <li><code>conjugate_gradient</code> - iterative implementation of solving Ax = b</li>
 <li><code>newtons</code> - Newton-Raphson implementation for 1D functions.</li>
 <li><code>secant</code> - The secant method for 1D functions.</li>
 </ul>
-<h2>Multidimensional optimization methods</h2>
+<h2 id="readme-multidimensional-optimization-methods">Multidimensional optimization methods</h2>
 <ul>
-<li>
-<p><code>lbfgs</code>: Limited-memory BFGS, a lighter version of BFGS. This is the recommended method
-for larger problems.</p>
-</li>
-<li>
-<p><code>bfgs</code>: Broyden–Fletcher–Goldfarb–Shanno algorithm for optimization. Quasi-Newton method.</p>
-</li>
-<li>
-<p><code>newton</code>: The classic Newton method. Fast for small problems but struggles with bigger ones.</p>
-</li>
-<li>
-<p><code>steepestDescent</code>: The basic gradient descent method. Only use this if you have specific reasons to, as it is slower than the others for almost all problems.</p>
-</li>
+<li><code>lbfgs</code>: Limited-memory BFGS, a lighter version of BFGS. This is the recommended method
+for larger problems.</li>
+<li><code>bfgs</code>: Broyden–Fletcher–Goldfarb–Shanno algorithm for optimization. Quasi-Newton method.</li>
+<li><code>newton</code>: The classic Newton method. Fast for small problems but struggles with bigger ones.</li>
+<li><code>steepestDescent</code>: The basic gradient descent method. Only use this if you have specific reasons to, as it is slower than the others for almost all problems.</li>
 </ul>
-<h1>Curve fitting</h1>
-<h2>Tutorials</h2>
+<h1 id="readme-curve-fitting">Curve fitting</h1>
+<h2 id="readme-tutorials-3">Tutorials</h2>
 <ul>
-<li>Curve-fitting tutorial in SciNim getting-started: https://scinim.github.io/getting-started/numerical_methods/curve_fitting.html</li>
-<li>  <a href="https://scinim.github.io/numericalnim/numericalnim/optimize.html">Documentation</a></li>
+<li>Curve-fitting tutorial in SciNim getting-started: <a href="https://scinim.github.io/getting-started/numerical_methods/curve_fitting.html">https://scinim.github.io/getting-started/numerical_methods/curve_fitting.html</a></li>
+<li><a href="https://scinim.github.io/numericalnim/numericalnim/optimize.html">Documentation</a></li>
 </ul>
-<h2>Levenberg-Marquardt</h2>
+<h2 id="readme-levenberg-marquardt">Levenberg-Marquardt</h2>
 <p>Levenberg-Marquardt (<code>levmarq</code>) is an algorithm for solving non-linear least squares problems,
 like curve fitting. You provide the data points (x- &amp; y-values), and optionally the errors in your data, along with a function describing the curve you want to fit
 and a starting guess of the parameters.
 <code>levmarq</code> will then find a (locally) optimal solution that minimizes the squared error
-(or the χ² if you provided errors). The uncertainties of the parameters can be approximated using <code>paramUncertainties</code>.</p>
-<h1>Interpolation</h1>
-<h2>Tutorials</h2>
+(or the χ² if you provided errors). The uncertainties of the parameters can be approximated using <code>paramUncertainties</code>. </p>
+<h1 id="readme-interpolation">Interpolation</h1>
+<h2 id="readme-tutorials-4">Tutorials</h2>
 <ul>
-<li>Interpolation tutorial in SciNim getting-started: https://scinim.github.io/getting-started/numerical_methods/interpolation.html</li>
-<li>  <a href="https://scinim.github.io/numericalnim/numericalnim/interpolate.html">Interpolation Documentation</a></li>
-<li>  <a href="https://scinim.github.io/numericalnim/numericalnim/rbf.html">RBF Documentation</a></li>
+<li>Interpolation tutorial in SciNim getting-started: <a href="https://scinim.github.io/getting-started/numerical_methods/interpolation.html">https://scinim.github.io/getting-started/numerical_methods/interpolation.html</a></li>
+<li><a href="https://scinim.github.io/numericalnim/numericalnim/interpolate.html">Interpolation Documentation</a></li>
+<li><a href="https://scinim.github.io/numericalnim/numericalnim/rbf.html">RBF Documentation</a></li>
 </ul>
-<h2>Natural Cubic Splines</h2>
-<p>Cubic splines are piecewise polynomials of degree 3 ie. it is defined differently on different intervals. It passes through all the supplied points and has a continuos derivative. To find which interval a certain x-value is in we use a binary search algorithm to find it instead of looping over all intervals one after another.</p>
-<h2>Cubic Hermite Splines</h2>
-<p>Cubic Hermite Splines are piecewise polynomials of degree 3, the same as Natural Cubic Splines. The difference is that we can pass the the derivative at each point as well as the function value. If the derivatives are not passed, a three-point finite difference will be used instead but this will not give as accurate results compared to with derivatives. It may be better to use Natural Cubic Splines then instead. The advantage Hermite Splines have over Natural Cubic Splines in NumericalNim is that it can handle other types of y-values than floats. For example if you want to interpolate data (dependent on one variable) in Arraymancer <code>Tensor</code>s you can do it by passing those as a <code>seq[Tensor]</code>. Hermite Splines&apos; main mission in NumericalNim is to interpolate data points you get from solving ODEs as both the function value and the derivative is known at every point in time.</p>
-<h2>Radial basis function interpolation</h2>
+<h2 id="readme-natural-cubic-splines">Natural Cubic Splines</h2>
+<p>Cubic splines are piecewise polynomials of degree 3 ie. it is defined differently on different intervals. It passes through all the supplied points and has a continuos derivative. To find which interval a certain x-value is in we use a binary search algorithm to find it instead of looping over all intervals one after another.  </p>
+<h2 id="readme-cubic-hermite-splines">Cubic Hermite Splines</h2>
+<p>Cubic Hermite Splines are piecewise polynomials of degree 3, the same as Natural Cubic Splines. The difference is that we can pass the the derivative at each point as well as the function value. If the derivatives are not passed, a three-point finite difference will be used instead but this will not give as accurate results compared to with derivatives. It may be better to use Natural Cubic Splines then instead. The advantage Hermite Splines have over Natural Cubic Splines in NumericalNim is that it can handle other types of y-values than floats. For example if you want to interpolate data (dependent on one variable) in Arraymancer <code>Tensor</code>s you can do it by passing those as a <code>seq[Tensor]</code>. Hermite Splines' main mission in NumericalNim is to interpolate data points you get from solving ODEs as both the function value and the derivative is known at every point in time. </p>
+<h2 id="readme-radial-basis-function-interpolation">Radial basis function interpolation</h2>
 <p>Radial basis function interpolation conceptually works by placing a Gaussian at every data point in the dataset and
-scale them all such that the linear combination of them interpolates the values in each point. This means that this
-method don&apos;t have to construct a mesh. It also means the interpolant will be smooth as it simply is a sum of smooth Gaussians.
+scale them all such that the linear combination of them interpolates the values in each point. This means that this 
+method don't have to construct a mesh. It also means the interpolant will be smooth as it simply is a sum of smooth Gaussians.
 Internally a <em>partition of unity</em> method is employed though to improve performance and numerical stability. Simply put,
-the domain is divided into patches and only points in neighboring patches affect each other.</p>
-<h1>Utils</h1>
+the domain is divided into patches and only points in neighboring patches affect each other. </p>
+<h1 id="readme-utils">Utils</h1>
 <p>I have included a few handy tools in <code>numericalnim/utils</code>.</p>
-<h2>Documentation</h2>
+<h2 id="readme-documentation">Documentation</h2>
 <ul>
-<li>  <a href="https://scinim.github.io/numericalnim/numericalnim/utils.html">Documentation</a></li>
+<li><a href="https://scinim.github.io/numericalnim/numericalnim/utils.html">Documentation</a></li>
 </ul>
-<h2>linspace</h2>
-<p><code>linspace</code> creates a seq of N evenly spaced points between two numbers x1 and x2.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">linspace</span>(<span class="num">0.0</span>, <span class="num">10.0</span>, <span class="num">11</span>)</div></div>  </code></pre>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="op">@</span>[<span class="num">0.0</span>, <span class="num">1.0</span>, <span class="num">2.0</span>, <span class="num">3.0</span>, <span class="num">4.0</span>, <span class="num">5.0</span>, <span class="num">6.0</span>, <span class="num">7.0</span>, <span class="num">8.0</span>, <span class="num">9.0</span>, <span class="num">10.0</span>]</div></div>  </code></pre>
-<h2>arange</h2>
+<h2 id="readme-linspace">linspace</h2>
+<p><code>linspace</code> creates a seq of N evenly spaced points between two numbers x1 and x2. </p>
+<pre><code>echo linspace(<span class="hljs-number">0</span>.<span class="hljs-number">0</span>, <span class="hljs-number">10</span>.<span class="hljs-number">0</span>, <span class="hljs-number">11</span>)</code></pre>
+<pre><code>@[<span class="hljs-number">0</span>.<span class="hljs-number">0</span>, <span class="hljs-number">1</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">3</span>.<span class="hljs-number">0</span>, <span class="hljs-number">4</span>.<span class="hljs-number">0</span>, <span class="hljs-number">5</span>.<span class="hljs-number">0</span>, <span class="hljs-number">6</span>.<span class="hljs-number">0</span>, <span class="hljs-number">7</span>.<span class="hljs-number">0</span>, <span class="hljs-number">8</span>.<span class="hljs-number">0</span>, <span class="hljs-number">9</span>.<span class="hljs-number">0</span>, <span class="hljs-number">10</span>.<span class="hljs-number">0</span>]</code></pre>
+<h2 id="readme-arange">arange</h2>
 <p><code>arange</code> creates a seq of float between x1 and x2 separated by dx. You can choose to include or exclude the start- and endpoint (unless the steps goes exactly to x2).</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">arange</span>(<span class="num">0.0</span>, <span class="num">5.0</span>, <span class="num">0.5</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">arange</span>(<span class="num">0.0</span>, <span class="num">4.9</span>, <span class="num">0.5</span>)</div></div>  </code></pre>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="op">@</span>[<span class="num">0.0</span>, <span class="num">0.5</span>, <span class="num">1.0</span>, <span class="num">1.5</span>, <span class="num">2.0</span>, <span class="num">2.5</span>, <span class="num">3.0</span>, <span class="num">3.5</span>, <span class="num">4.0</span>, <span class="num">4.5</span>, <span class="num">5.0</span>]</div></div><div class="line"><div class="line-content"><span class="op">@</span>[<span class="num">0.0</span>, <span class="num">0.5</span>, <span class="num">1.0</span>, <span class="num">1.5</span>, <span class="num">2.0</span>, <span class="num">2.5</span>, <span class="num">3.0</span>, <span class="num">3.5</span>, <span class="num">4.0</span>, <span class="num">4.5</span>]</div></div>  </code></pre>
-<h2>meshgrid</h2>
+<pre><code>echo arange(<span class="hljs-number">0</span>.<span class="hljs-number">0</span>, <span class="hljs-number">5</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">5</span>)
+echo arange(<span class="hljs-number">0</span>.<span class="hljs-number">0</span>, <span class="hljs-number">4</span>.<span class="hljs-number">9</span>, <span class="hljs-number">0</span>.<span class="hljs-number">5</span>)</code></pre>
+<pre><code>@[<span class="hljs-number">0</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">5</span>, <span class="hljs-number">1</span>.<span class="hljs-number">0</span>, <span class="hljs-number">1</span>.<span class="hljs-number">5</span>, <span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">5</span>, <span class="hljs-number">3</span>.<span class="hljs-number">0</span>, <span class="hljs-number">3</span>.<span class="hljs-number">5</span>, <span class="hljs-number">4</span>.<span class="hljs-number">0</span>, <span class="hljs-number">4</span>.<span class="hljs-number">5</span>, <span class="hljs-number">5</span>.<span class="hljs-number">0</span>]
+@[<span class="hljs-number">0</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">5</span>, <span class="hljs-number">1</span>.<span class="hljs-number">0</span>, <span class="hljs-number">1</span>.<span class="hljs-number">5</span>, <span class="hljs-number">2</span>.<span class="hljs-number">0</span>, <span class="hljs-number">2</span>.<span class="hljs-number">5</span>, <span class="hljs-number">3</span>.<span class="hljs-number">0</span>, <span class="hljs-number">3</span>.<span class="hljs-number">5</span>, <span class="hljs-number">4</span>.<span class="hljs-number">0</span>, <span class="hljs-number">4</span>.<span class="hljs-number">5</span>]</code></pre>
+<h2 id="readme-meshgrid">meshgrid</h2>
 <p>Meshgrid allows you to create a Tensor containing the points in an N-dimensional grid.</p>
-<h2>chi2</h2>
+<h2 id="readme-chi2">chi2</h2>
 <p>Calculates the fit of a curve to data points.</p>
-<h1>Tips and tricks</h1>
-<h2>Suggested compilation flags</h2>
-<p>There are many optimizations the C/C++ compiler can do but doesn&apos;t do by default.
+<h1 id="readme-tips-and-tricks">Tips and tricks</h1>
+<h2 id="readme-suggested-compilation-flags">Suggested compilation flags</h2>
+<p>There are many optimizations the C/C++ compiler can do but doesn't do by default.
 These can be activated by passing flags to the underlying compiler with <code>-t:&lt;flag&gt;</code>.
 These can be both of the <a href="https://en.wikipedia.org/wiki/SIMD">SIMD</a> variety where
-multiple operations are done at the same time, or fast-math which breaks the standards of floating point arithmetics to exchange a small bit of accuracy for performance.</p>
+multiple operations are done at the same time, or fast-math which breaks the standards of floating point arithmetics to exchange a small bit of accuracy for performance. </p>
 <p>To enable these, nim has to pass some flags to the C compiler.
 Below is a small table, listing the flags to add when compiling with <code>nim c</code> for some widely used compilers:</p>
 <table>
@@ -301,103 +556,49 @@ Below is a small table, listing the flags to add when compiling with <code>nim c
 <th>Flags</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>clang</td>
-<td>  <code>-t:-march=native -t:-ffast-math</code></td>
+<td><code>-t:-march=native -t:-ffast-math</code></td>
 </tr>
 <tr>
 <td>gcc</td>
-<td>  <code>-t:-march=native -t:-ffast-math</code></td>
+<td><code>-t:-march=native -t:-ffast-math</code></td>
 </tr>
 <tr>
 <td>icc</td>
-<td>  <code>-t:-march=core-avx2 -t:-fast</code></td>
+<td><code>-t:-march=core-avx2 -t:-fast</code></td>
 </tr>
 <tr>
 <td>msvc</td>
-<td>  <code>-t:arch:AVX2 -t:fp:fast</code></td>
-</tr></tbody></table>
-<h2>Using enums as keys for <code>NumContext</code></h2>
+<td><code>-t:arch:AVX2 -t:fp:fast</code></td>
+</tr>
+</tbody></table>
+<h2 id="readme-using-enums-as-keys-for-numcontext">Using enums as keys for <code>NumContext</code></h2>
 <p>If you want to avoid KeyErrors regarding mistyped keys, you can use enums for the keys instead. The enum value will be converted to a string internally so there is no constraint that all keys must be from the same enum. Here is one example of how to use it:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">  <span class="ide">MyKeys</span> <span class="op">=</span> <span class="kwd">enum</span></div></div><div class="line"><div class="line-content">    <span class="ide">key1</span></div></div><div class="line"><div class="line-content">    <span class="ide">key2</span></div></div><div class="line"><div class="line-content">    <span class="ide">key3</span></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">ctx</span> <span class="op">=</span> <span class="ide">newNumContext</span>[<span class="ide">float</span>]()</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span>[<span class="ide">key1</span>] <span class="op">=</span> <span class="num">3.14</span></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span>[<span class="ide">key2</span>] <span class="op">=</span> <span class="num">6.28</span></div></div>  </code></pre>
-<h1>Status</h1>
-<p>This is a hobby project of mine, so please keep that in mind. I have tried to cover most of the use-cases in the tests but there&apos;s always the risk that I have missed something. If you spot a bug (or something worse) please open an Issue. If you want to help improve this project I would very much appreciate it.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<pre><code><span class="hljs-keyword">type</span>
+  <span class="hljs-type">MyKeys</span> = <span class="hljs-keyword">enum</span>
+    key1
+    key2
+    key3
+<span class="hljs-keyword">var</span> ctx = newNumContext[<span class="hljs-type">float</span>]()
+ctx[key1] = <span class="hljs-number">3</span>.<span class="hljs-number">14</span>
+ctx[key2] = <span class="hljs-number">6</span>.<span class="hljs-number">28</span></code></pre>
+<h1 id="readme-status">Status</h1>
+<p>This is a hobby project of mine, so please keep that in mind. I have tried to cover most of the use-cases in the tests but there's always the risk that I have missed something. If you spot a bug (or something worse) please open an Issue. If you want to help improve this project I would very much appreciate it.</p>
 
-                
-                    <p> <a href="https://github.com/SciNim/numericalnim/">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

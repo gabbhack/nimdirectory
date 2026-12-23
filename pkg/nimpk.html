@@ -1,104 +1,199 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>nimpk · Nim Package Directory</title>
+  <meta name="description" content="PocketLang binding for Nim">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/nimpk.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="nimpk · Nim Package Directory">
+  <meta property="og:description" content="PocketLang binding for Nim">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/nimpk.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nimpk.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="nimpk · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="nimpk · Nim Package Directory">
+  <meta name="twitter:description" content="PocketLang binding for Nim">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nimpk.jpg">
+  <meta name="twitter:image:alt" content="nimpk · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">nimpk</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">pocketlang</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">script</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">scripting</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">programming</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">language</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">PocketLang binding for Nim</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install nimpk" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nimpk"
+           data-pagefind-sort="catalog:1803" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">nimpk</h1>
+      <span class="version">1.0.2</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>PocketLang binding for Nim</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=pocketlang">pocketlang</a>
+      
+        <a class="tag" href="/?tag=script">script</a>
+      
+        <a class="tag" href="/?tag=scripting">scripting</a>
+      
+        <a class="tag" href="/?tag=programming">programming</a>
+      
+        <a class="tag" href="/?tag=language">language</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><p>  <a href="https://paypal.me/khchen0915?country.x=TW&amp;locale.x=zh_TW">    <img src="https://img.shields.io/badge/Donate-PayPal-green.svg" style="max-width: 100%;" alt="Donate" />  </a></p>
-<h1>NimPK</h1>
-<p><a href="https://thakeenathees.github.io/pocketlang/" title="**PocketLang**">  <strong>PocketLang</strong></a> is a lightweight, fast embeddable scripting language. And <strong>NimPK</strong> is a powerful PocketLang binding for Nim.</p>
-<h2>Features of NimPK</h2>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use nimpk">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install nimpk">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/khchen/nimpk">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Ward</dd>
+          <dt>Owner</dt> <dd>khchen</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2024-07-19</dd>
+          <dt>Stars</dt> <dd>21</dd>
+          
+          <dt>Forks</dt> <dd>0</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/khchen/nimpk/blob/HEAD/nimpk.nimble">nimpk.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (3)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.6.0</a></li>
+            
+              <li><a href="/pkg/zippy.html">zippy &gt;= 0.10.5</a></li>
+            
+              <li><a href="/pkg/bigints.html">bigints &gt;= 1.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/khchen/nimpk/blob/HEAD/readme.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/khchen/nimpk/stargazers">21</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/khchen/nimpk/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/khchen/nimpk/issues">1</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/khchen/nimpk/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2022-09-15. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 14</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 40 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 14. Values below.">
+        
+          <rect x="1" y="50" width="8" height="50"><title>2022: 7</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2023: 14</title></rect>
+        
+          <rect x="21" y="86" width="8" height="14"><title>2024: 2</title></rect>
+        
+          <rect x="31" y="79" width="8" height="21"><title>2025: 3</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2022</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2022</dt><dd>7</dd><dt>2023</dt><dd>14</dd><dt>2024</dt><dd>2</dd><dt>2025</dt><dd>3</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <p><a href="https://paypal.me/khchen0915?country.x=TW&amp;locale.x=zh_TW"><img src="https://img.shields.io/badge/Donate-PayPal-green.svg" alt="Donate" loading="lazy" /></a></p>
+<h1 id="readme-nimpk">NimPK</h1>
+<p><a href="https://thakeenathees.github.io/pocketlang/" title="**PocketLang**"><strong>PocketLang</strong></a> is a lightweight, fast embeddable scripting language. And <strong>NimPK</strong> is a powerful PocketLang binding for Nim.</p>
+<h2 id="readme-features-of-nimpk">Features of NimPK</h2>
 <ul>
 <li>Deep integration. Nim code can access everything in VM (modules, classes, closure, variables, etc).</li>
 <li>Easy-to-use macro to create native modules and classes.</li>
@@ -107,7 +202,7 @@
 <li>Automatic type conversion plus custom type conversion can convert any type between Nim value and script variable.</li>
 <li>Well error handling, catching script error in Nim, or catching Nim exception in script.</li>
 </ul>
-<h2>Features of PocketLang NimPK Version</h2>
+<h2 id="readme-features-of-pocketlang-nimpk-version">Features of PocketLang NimPK Version</h2>
 <p>NimPK use an <a href="https://github.com/khchen/pocketlang" title="enhanced version of PocketLang">enhanced version of PocketLang</a>. Enhancements compare to original version:</p>
 <ul>
 <li>String format via modulo operator.</li>
@@ -121,8 +216,8 @@
 <li>Metaprogramming.</li>
 <li>And more...</li>
 </ul>
-<p>Demostartion: https://github.com/khchen/pocketlang/blob/devel/tests/devel/demo.pk</p>
-<h2>Features of PocketLang CLI</h2>
+<p>Demostartion: <a href="https://github.com/khchen/pocketlang/blob/devel/tests/devel/demo.pk">https://github.com/khchen/pocketlang/blob/devel/tests/devel/demo.pk</a></p>
+<h2 id="readme-features-of-pocketlang-cli">Features of PocketLang CLI</h2>
 <p>NimPK provide an enhanced version of CLI program wrote in Nim.</p>
 <ul>
 <li>Script modules can be imported from a zip archive attached to the main executable, instead of from path (powered by <a href="https://github.com/guzba/zippy" title="zippy">zippy</a>).</li>
@@ -130,34 +225,62 @@
 <li>Builtin <code>zip</code> module.</li>
 <li>Additional builtin functions: <code>echo</code>, <code>args</code>, <code>load</code>.</li>
 </ul>
-<h2>Examples</h2>
+<h2 id="readme-examples">Examples</h2>
 <p>Run a piece of script.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">vm</span><span class="op">.</span><span class="ide">run</span> """
+<pre><code>vm.run <span class="hljs-string">"""
   print "Hello, world! (0)"
-"""</div></div>  </code></pre>
+"""</span></code></pre>
 <p>Run the script and get the return value in nim.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">ret</span> <span class="op">=</span> <span class="ide">vm</span><span class="op">.</span><span class="ide">run</span> """
+<pre><code><span class="hljs-keyword">var</span> ret = vm.run <span class="hljs-string">"""
   return "Hello, world! (1)"
-"""</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">ret</span></div></div>  </code></pre>
+"""</span>
+echo ret</code></pre>
 <p>Run the script, and then run the returned closure in nim using <code>()</code>.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">closure</span> <span class="op">=</span> <span class="ide">vm</span><span class="op">.</span><span class="ide">run</span> """
+<pre><code><span class="hljs-keyword">var</span> closure = vm.run <span class="hljs-string">"""
   return fn (n)
     return "Hello, world! (${n})"
   end
-"""</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">closure</span>(<span class="num">2</span>)</div></div>  </code></pre>
+"""</span>
+echo closure(<span class="hljs-number">2</span>)</code></pre>
 <p>Bind nim code as a closure so that we can run it and get the return value in the script. Start the code binding by using the <code>vm.def</code> macro.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">vm</span><span class="op">.</span><span class="ide">def</span>:</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># There are many ways to bind nim code, here we use a named code block.</span></div></div><div class="line"><div class="line-content">  <span class="ide">hello3</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">return</span> <span class="str">&quot;Hello, world! (3)&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># Here we use an anonymous procedure (lambda).</span></div></div><div class="line"><div class="line-content">  <span class="ide">hello4</span> <span class="kwd">do</span> (<span class="ide">n</span>: <span class="ide">int</span>) <span class="op">-&gt;</span> <span class="ide">string</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">return</span> fmt"Hello, world! ({n})"</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">vm</span><span class="op">.</span><span class="ide">run</span> """
+<pre><code>vm.def:
+
+  <span class="hljs-comment"># There are many ways to bind nim code, here we use a named code block.</span>
+  hello3:
+    <span class="hljs-keyword">return</span> <span class="hljs-string">"Hello, world! (3)"</span>
+
+  <span class="hljs-comment"># Here we use an anonymous procedure (lambda).</span>
+  hello4 <span class="hljs-keyword">do</span> (n: <span class="hljs-type">int</span>) -&gt; <span class="hljs-type">string</span>:
+    <span class="hljs-keyword">return</span> <span class="hljs-string">fmt"Hello, world! ({n})"</span>
+
+vm.run <span class="hljs-string">"""
   print hello3()
   print hello4(4)
-"""</div></div>  </code></pre>
+"""</span></code></pre>
 <p>Create a module in nim and use it in the script. In vm.def, use <code>[]</code> to create a module, and a named code block or a lambda to create module functions.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">vm</span><span class="op">.</span><span class="ide">def</span>:</div></div><div class="line"><div class="line-content">  [<span class="ide">Module</span>]:</div></div><div class="line"><div class="line-content">    <span class="ide">hello5</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">echo</span> <span class="str">&quot;Hello, world! (5)&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">hello6</span> <span class="kwd">do</span> (<span class="ide">n</span>: <span class="ide">int</span>) <span class="op">-&gt;</span> <span class="ide">string</span>:</div></div><div class="line"><div class="line-content">      <span class="kwd">return</span> fmt"Hello, world! ({n})"</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">vm</span><span class="op">.</span><span class="ide">run</span> """
+<pre><code>vm.def:
+  [<span class="hljs-type">Module</span>]:
+    hello5:
+      echo <span class="hljs-string">"Hello, world! (5)"</span>
+
+    hello6 <span class="hljs-keyword">do</span> (n: <span class="hljs-type">int</span>) -&gt; <span class="hljs-type">string</span>:
+      <span class="hljs-keyword">return</span> <span class="hljs-string">fmt"Hello, world! ({n})"</span>
+
+vm.run <span class="hljs-string">"""
   import Module
   Module.hello5()
   print Module.hello6(6)
-"""</div></div>  </code></pre>
+"""</span></code></pre>
 <p>Create a class in the script and use it in nim. Method 1: Access the class object via vm.main.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">vm</span><span class="op">.</span><span class="ide">def</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">testMe</span>:</div></div><div class="line"><div class="line-content">    <span class="com"># `args` is injected symbol</span></div></div><div class="line"><div class="line-content">    <span class="com"># `vm.main.Foo` (NpClass) is callable; call it to create an instance.</span></div></div><div class="line"><div class="line-content">    <span class="ide">assert</span> <span class="ide">vm</span><span class="op">.</span><span class="ide">main</span><span class="op">.</span><span class="ide">Foo</span> <span class="kwd">of</span> <span class="ide">NpClass</span></div></div><div class="line"><div class="line-content">    <span class="kwd">var</span> <span class="ide">foo</span> <span class="op">=</span> <span class="ide">vm</span><span class="op">.</span><span class="ide">main</span><span class="op">.</span><span class="ide">Foo</span>(<span class="ide">args</span>[<span class="num">0</span>])</div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="ide">foo</span><span class="op">.</span><span class="ide">hello</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">vm</span><span class="op">.</span><span class="ide">run</span> """
+<pre><code>vm.def:
+  testMe:
+    <span class="hljs-comment"># `args` is injected symbol</span>
+    <span class="hljs-comment"># `vm.main.Foo` (NpClass) is callable; call it to create an instance.</span>
+    assert vm.main.<span class="hljs-type">Foo</span> <span class="hljs-keyword">of</span> <span class="hljs-type">NpClass</span>
+    <span class="hljs-keyword">var</span> foo = vm.main.<span class="hljs-type">Foo</span>(args[<span class="hljs-number">0</span>])
+    echo foo.hello()
+
+vm.run <span class="hljs-string">"""
   class Foo
     def _init(n)
       self.n = n
@@ -173,9 +296,9 @@
 
   # Test the class in nim code.
   testMe(8)
-"""</div></div>  </code></pre>
+"""</span></code></pre>
 <p>Method 2: Define a class and return it as class object (NpClass).</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">fooCls</span> <span class="op">=</span> <span class="ide">vm</span><span class="op">.</span><span class="ide">run</span> """
+<pre><code><span class="hljs-keyword">var</span> fooCls = vm.run <span class="hljs-string">"""
   class Foo
     def _init(n)
       self.n = n
@@ -185,100 +308,63 @@
     end
   end
   return Foo
-"""</div></div><div class="line"><div class="line-content"><span class="ide">assert</span> <span class="ide">fooCls</span> <span class="kwd">of</span> <span class="ide">NpClass</span></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">foo</span> <span class="op">=</span> <span class="ide">fooCls</span>(<span class="num">9</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">foo</span><span class="op">.</span><span class="ide">hello</span>()</div></div>  </code></pre>
+"""</span>
+assert fooCls <span class="hljs-keyword">of</span> <span class="hljs-type">NpClass</span>
+<span class="hljs-keyword">var</span> foo = fooCls(<span class="hljs-number">9</span>)
+echo foo.hello()</code></pre>
 <p>Create a class in nim and use it in the script. In the module definition of vm.def, use [] to create a class. Use a lambda to create class methods (the first parameter must be self). Note that the name of a lambda can be an identifier, a string, or a symbol.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">symbol</span> <span class="op">=</span> <span class="str">&quot;helloNext&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">vm</span><span class="op">.</span><span class="ide">def</span>:</div></div><div class="line"><div class="line-content">  [<span class="ide">Module</span>]:</div></div><div class="line"><div class="line-content">    [<span class="ide">Foo</span>]:</div></div><div class="line"><div class="line-content">      <span class="str">&quot;_init&quot;</span> <span class="kwd">do</span> (<span class="ide">self</span>: <span class="ide">NpVar</span>, <span class="ide">n</span>: <span class="ide">int</span>):</div></div><div class="line"><div class="line-content">        <span class="ide">self</span><span class="op">.</span><span class="ide">n</span> <span class="op">=</span> <span class="ide">n</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">      <span class="ide">hello</span> <span class="kwd">do</span> (<span class="ide">self</span>: <span class="ide">NpVar</span>) <span class="op">-&gt;</span> <span class="ide">string</span>:</div></div><div class="line"><div class="line-content">        <span class="kwd">return</span> fmt"Hello, world! ({self.n})"</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">      `<span class="ide">symbol</span>` <span class="kwd">do</span> (<span class="ide">self</span>: <span class="ide">NpVar</span>) <span class="op">-&gt;</span> <span class="ide">string</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">self</span><span class="op">.</span><span class="ide">n</span> <span class="op">=</span> <span class="ide">self</span><span class="op">.</span><span class="ide">n</span> <span class="op">+</span> <span class="num">1</span></div></div><div class="line"><div class="line-content">        <span class="kwd">return</span> fmt"Hello, world! ({self.n})"</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Test the class in nim code first.</span></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">module</span> <span class="op">=</span> <span class="ide">vm</span><span class="op">.</span><span class="kwd">import</span>(<span class="str">&quot;Module&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">foo</span> <span class="op">=</span> <span class="ide">module</span><span class="op">.</span><span class="ide">Foo</span>(<span class="num">10</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">foo</span><span class="op">.</span><span class="ide">hello</span>()</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">foo</span><span class="op">.</span><span class="ide">helloNext</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Test the class in the script.</span></div></div><div class="line"><div class="line-content"><span class="ide">vm</span><span class="op">.</span><span class="ide">run</span> """
+<pre><code><span class="hljs-keyword">var</span> symbol = <span class="hljs-string">"helloNext"</span>
+vm.def:
+  [<span class="hljs-type">Module</span>]:
+    [<span class="hljs-type">Foo</span>]:
+      <span class="hljs-string">"_init"</span> <span class="hljs-keyword">do</span> (self: <span class="hljs-type">NpVar</span>, n: <span class="hljs-type">int</span>):
+        self.n = n
+
+      hello <span class="hljs-keyword">do</span> (self: <span class="hljs-type">NpVar</span>) -&gt; <span class="hljs-type">string</span>:
+        <span class="hljs-keyword">return</span> <span class="hljs-string">fmt"Hello, world! ({self.n})"</span>
+
+      `symbol` <span class="hljs-keyword">do</span> (self: <span class="hljs-type">NpVar</span>) -&gt; <span class="hljs-type">string</span>:
+        self.n = self.n + <span class="hljs-number">1</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-string">fmt"Hello, world! ({self.n})"</span>
+
+<span class="hljs-comment"># Test the class in nim code first.</span>
+<span class="hljs-keyword">var</span> module = vm.<span class="hljs-keyword">import</span>(<span class="hljs-string">"Module"</span>)
+foo = module.<span class="hljs-type">Foo</span>(<span class="hljs-number">10</span>)
+echo foo.hello()
+echo foo.helloNext()
+
+<span class="hljs-comment"># Test the class in the script.</span>
+vm.run <span class="hljs-string">"""
   import Module
   foo = Module.Foo(12)
   print foo.hello()
   print foo.helloNext()
-"""</div></div>  </code></pre>
-<p>More examples and tutorials: https://github.com/khchen/nimpk/tree/main/examples.</p>
-<h2>Docs</h2>
+"""</span></code></pre>
+<p>More examples and tutorials: <a href="https://github.com/khchen/nimpk/tree/main/examples">https://github.com/khchen/nimpk/tree/main/examples</a>.</p>
+<h2 id="readme-docs">Docs</h2>
 <ul>
-<li>https://khchen.github.io/nimpk</li>
+<li><a href="https://khchen.github.io/nimpk">https://khchen.github.io/nimpk</a></li>
 </ul>
-<h2>License</h2>
+<h2 id="readme-license">License</h2>
 <p>Read license.txt for more details.</p>
 <p>Copyright (c) Chen Kai-Hung, Ward. All rights reserved.</p>
-<h2>Donate</h2>
+<h2 id="readme-donate">Donate</h2>
 <p>If this project help you reduce time to develop, you can give me a cup of coffee :)</p>
-<p>  <a href="https://paypal.me/khchen0915?country.x=TW&amp;locale.x=zh_TW">    <img src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" style="max-width: 100%;" alt="paypal" />  </a></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<p><a href="https://paypal.me/khchen0915?country.x=TW&amp;locale.x=zh_TW"><img src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" alt="paypal" loading="lazy" /></a></p>
 
-                
-                    <p> <a href="https://github.com/khchen/nimpk">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

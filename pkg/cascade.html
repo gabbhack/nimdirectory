@@ -1,287 +1,318 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>cascade · Nim Package Directory</title>
+  <meta name="description" content="Method &amp; assignment cascades for Nim, inspired by Smalltalk &amp; Dart.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/cascade.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="cascade · Nim Package Directory">
+  <meta property="og:description" content="Method &amp; assignment cascades for Nim, inspired by Smalltalk &amp; Dart.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/cascade.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/cascade.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="cascade · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="cascade · Nim Package Directory">
+  <meta name="twitter:description" content="Method &amp; assignment cascades for Nim, inspired by Smalltalk &amp; Dart.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/cascade.jpg">
+  <meta name="twitter:image:alt" content="cascade · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">cascade</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">macro</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">cascade</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">operator</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">dart</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">with</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Method & assignment cascades for Nim, inspired by Smalltalk & Dart.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install cascade" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:cascade"
+           data-pagefind-sort="catalog:331" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">cascade</h1>
+      <span class="version">1.0.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Method &amp; assignment cascades for Nim, inspired by Smalltalk &amp; Dart.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=macro">macro</a>
+      
+        <a class="tag" href="/?tag=cascade">cascade</a>
+      
+        <a class="tag" href="/?tag=operator">operator</a>
+      
+        <a class="tag" href="/?tag=dart">dart</a>
+      
+        <a class="tag" href="/?tag=with">with</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>cascade · <a href="https://nimble.directory/pkg/cascade">  <img src="https://flat.badgen.net/badge/available%20on/nimble/yellow" style="max-width: 100%;" alt="nimble" /></a> <img src="https://flat.badgen.net/github/license/haltcase/cascade" style="max-width: 100%;" alt="license" /></h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use cascade">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install cascade">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/haltcase/cascade">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>citycide</dd>
+          <dt>Owner</dt> <dd>haltcase</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2024-05-13</dd>
+          <dt>Stars</dt> <dd>106</dd>
+          
+          <dt>Forks</dt> <dd>5</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/haltcase/cascade/blob/HEAD/cascade.nimble">cascade.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/haltcase/cascade/blob/HEAD/readme.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/haltcase/cascade/stargazers">106</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/haltcase/cascade/forks">5</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/haltcase/cascade/issues">2</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/haltcase/cascade/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2017-11-11. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 12</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 40 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 12. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2022: 12</title></rect>
+        
+          <rect x="11" y="17" width="8" height="83"><title>2023: 10</title></rect>
+        
+          <rect x="21" y="17" width="8" height="83"><title>2024: 10</title></rect>
+        
+          <rect x="31" y="83" width="8" height="17"><title>2025: 2</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2022</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2022</dt><dd>12</dd><dt>2023</dt><dd>10</dd><dt>2024</dt><dd>10</dd><dt>2025</dt><dd>2</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-cascade---">cascade · <a href="https://nimble.directory/pkg/cascade"><img src="https://flat.badgen.net/badge/available%20on/nimble/yellow" alt="nimble" loading="lazy" /></a> <img src="https://flat.badgen.net/github/license/haltcase/cascade" alt="license" loading="lazy" /></h1>
 <blockquote>
 <p>Method &amp; assignment cascades for Nim, inspired by Smalltalk &amp; Dart.</p>
 </blockquote>
 <p>cascade is a macro for Nim that implements <em>method cascades</em>, a feature
-originally from Smalltalk that&apos;s made its way into modern languages like
+originally from Smalltalk that's made its way into modern languages like
 <a href="https://dart.dev/language/operators#cascade-notation">Dart</a> and <a href="https://kotlinlang.org/docs/scope-functions.html#apply">Kotlin</a>.</p>
-<p>It allows you to avoid repeating an object&apos;s name for each method call
+<p>It allows you to avoid repeating an object's name for each method call
 or assignment. A common case is something like a button:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com"># before</span></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">res</span> <span class="op">=</span> <span class="ide">Button</span>()</div></div><div class="line"><div class="line-content"><span class="ide">res</span><span class="op">.</span><span class="ide">text</span> <span class="op">=</span> <span class="str">&quot;ok&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">res</span><span class="op">.</span><span class="ide">width</span> <span class="op">=</span> <span class="num">30</span></div></div><div class="line"><div class="line-content"><span class="ide">res</span><span class="op">.</span><span class="ide">color</span> <span class="op">=</span> <span class="str">&quot;#13a89e&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">res</span><span class="op">.</span><span class="ide">enable</span>()</div></div>  </code></pre>
-<p>With cascade, you don&apos;t need to repeat yourself:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com"># after</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">btn</span> <span class="op">=</span> <span class="ide">cascade</span> <span class="ide">Button</span>():</div></div><div class="line"><div class="line-content">  <span class="ide">text</span> <span class="op">=</span> <span class="str">&quot;ok&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">width</span> <span class="op">=</span> <span class="num">30</span></div></div><div class="line"><div class="line-content">  <span class="ide">color</span> <span class="op">=</span> <span class="str">&quot;#13a89e&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">enable</span>()</div></div>  </code></pre>
-<p>Also notice you can avoid declaring a <code>var</code> if you don&apos;t need to modify
+<pre><code><span class="hljs-comment"># before</span>
+<span class="hljs-keyword">var</span> res = <span class="hljs-type">Button</span>()
+res.text = <span class="hljs-string">"ok"</span>
+res.width = <span class="hljs-number">30</span>
+res.color = <span class="hljs-string">"#13a89e"</span>
+res.enable()</code></pre>
+<p>With cascade, you don't need to repeat yourself:</p>
+<pre><code><span class="hljs-comment"># after</span>
+<span class="hljs-keyword">let</span> btn = cascade <span class="hljs-type">Button</span>():
+  text = <span class="hljs-string">"ok"</span>
+  width = <span class="hljs-number">30</span>
+  color = <span class="hljs-string">"#13a89e"</span>
+  enable()</code></pre>
+<p>Also notice you can avoid declaring a <code>var</code> if you don't need to modify
 the target object after the fact — the object is mutable within the
 cascade block but becomes a <code>let</code> binding outside of that block.</p>
-<h2>installation &amp; usage</h2>
+<h2 id="readme-installation--usage">installation &amp; usage</h2>
 <p>Install using <a href="https://github.com/nim-lang/nimble">Nimble</a>:</p>
-<pre>  <code class="language-shell">nimble install cascade
-</code></pre>
+<pre><code>nimble install cascade</code></pre>
 <p>Then <code>import</code> and use:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">cascade</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">x</span> <span class="op">=</span> <span class="ide">cascade</span> <span class="ide">y</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">z</span> <span class="op">=</span> <span class="num">10</span></div></div><div class="line"><div class="line-content">  <span class="ide">f</span>()</div></div>  </code></pre>
-<h2>supported constructs</h2>
+<pre><code><span class="hljs-keyword">import</span> cascade
+
+<span class="hljs-keyword">let</span> x = cascade y:
+  z = <span class="hljs-number">10</span>
+  f()</code></pre>
+<h2 id="readme-supported-constructs">supported constructs</h2>
 <ul>
-<li>
-<p>field assignment</p>
-<pre>  <code class="language-nim">let foo = cascade Foo():
-  bar = 100
+<li><p>field assignment</p>
+<pre><code><span class="hljs-keyword">let</span> foo = cascade <span class="hljs-type">Foo</span>():
+  bar = <span class="hljs-number">100</span>
 
-# ↑ equivalent ↓
+<span class="hljs-comment"># ↑ equivalent ↓</span>
 
-var foo = Foo()
-foo.bar = 100
-</code></pre>
+<span class="hljs-keyword">var</span> foo = <span class="hljs-type">Foo</span>()
+foo.bar = <span class="hljs-number">100</span></code></pre>
 </li>
-<li>
-<p>nested field assignment</p>
-<pre>  <code class="language-nim">let foo = cascade Foo():
-  bar.baz.qux = &quot;awesome&quot;
+<li><p>nested field assignment</p>
+<pre><code><span class="hljs-keyword">let</span> foo = cascade <span class="hljs-type">Foo</span>():
+  bar.baz.qux = <span class="hljs-string">"awesome"</span>
 
-# ↑ equivalent ↓
+<span class="hljs-comment"># ↑ equivalent ↓</span>
 
-var foo = Foo()
-foo.bar.baz.qux = &quot;awesome&quot;
-</code></pre>
+<span class="hljs-keyword">var</span> foo = <span class="hljs-type">Foo</span>()
+foo.bar.baz.qux = <span class="hljs-string">"awesome"</span></code></pre>
 </li>
-<li>
-<p>proc/template/method calls</p>
-<pre>  <code class="language-nim">let foo = cascade Foo():
-  fn(&quot;hello&quot;, &quot;world&quot;)
+<li><p>proc/template/method calls</p>
+<pre><code><span class="hljs-keyword">let</span> foo = cascade <span class="hljs-type">Foo</span>():
+  fn(<span class="hljs-string">"hello"</span>, <span class="hljs-string">"world"</span>)
 
-# ↑ equivalent ↓
+<span class="hljs-comment"># ↑ equivalent ↓</span>
 
-var foo = Foo()
-foo.fn(&quot;hello&quot;, &quot;world&quot;)
-</code></pre>
+<span class="hljs-keyword">var</span> foo = <span class="hljs-type">Foo</span>()
+foo.fn(<span class="hljs-string">"hello"</span>, <span class="hljs-string">"world"</span>)</code></pre>
 </li>
-<li>
-<p>nested calls on fields</p>
-<pre>  <code class="language-nim">let foo = cascade Foo():
-  bar.baz.seqOfStrings.add &quot;more awesome&quot;
+<li><p>nested calls on fields</p>
+<pre><code><span class="hljs-keyword">let</span> foo = cascade <span class="hljs-type">Foo</span>():
+  bar.baz.seqOfStrings.add <span class="hljs-string">"more awesome"</span>
 
-# ↑ equivalent ↓
+<span class="hljs-comment"># ↑ equivalent ↓</span>
 
-var foo = Foo()
-foo.bar.baz.seqOfStrings.add &quot;more awesome&quot;
-</code></pre>
+<span class="hljs-keyword">var</span> foo = <span class="hljs-type">Foo</span>()
+foo.bar.baz.seqOfStrings.add <span class="hljs-string">"more awesome"</span></code></pre>
 </li>
-<li>
-<p><code>if</code> and <code>when</code> conditionals</p>
-<pre>  <code class="language-nim">let foo = cascade Foo():
-  if someCondition: bar.baz = 2
+<li><p><code>if</code> and <code>when</code> conditionals</p>
+<pre><code><span class="hljs-keyword">let</span> foo = cascade <span class="hljs-type">Foo</span>():
+  <span class="hljs-keyword">if</span> someCondition: bar.baz = <span class="hljs-number">2</span>
 
-# ↑ equivalent ↓
+<span class="hljs-comment"># ↑ equivalent ↓</span>
 
-var foo = Foo()
-if someCondition: foo.bar.baz = 2
-</code></pre>
+<span class="hljs-keyword">var</span> foo = <span class="hljs-type">Foo</span>()
+<span class="hljs-keyword">if</span> someCondition: foo.bar.baz = <span class="hljs-number">2</span></code></pre>
 </li>
-<li>
-<p><code>cascade</code>s can be nested within each other</p>
-<pre>  <code class="language-nim">let foo = cascade Foo():
-  bar = cascade Bar():
-    baz = cascade Baz():
-      str = &quot;we&apos;re down here now!&quot;
+<li><p><code>cascade</code>s can be nested within each other</p>
+<pre><code><span class="hljs-keyword">let</span> foo = cascade <span class="hljs-type">Foo</span>():
+  bar = cascade <span class="hljs-type">Bar</span>():
+    baz = cascade <span class="hljs-type">Baz</span>():
+      str = <span class="hljs-string">"we're down here now!"</span>
 
-# ↑ equivalent ↓
+<span class="hljs-comment"># ↑ equivalent ↓</span>
 
-var foo = Foo()
-foo.bar = Bar()
-foo.bar.baz = Baz(str: &quot;we&apos;re down here now!&quot;)
-</code></pre>
+<span class="hljs-keyword">var</span> foo = <span class="hljs-type">Foo</span>()
+foo.bar = <span class="hljs-type">Bar</span>()
+foo.bar.baz = <span class="hljs-type">Baz</span>(str: <span class="hljs-string">"we're down here now!"</span>)</code></pre>
 </li>
 </ul>
 <blockquote>
 <p>Is something missing? Check the open <a href="https://github.com/haltcase/cascade/issues">issues</a> first or open a new
 one. Pull requests are appreciated!</p>
 </blockquote>
-<h2>building</h2>
-<p>To build cascade from source you&apos;ll need to have <a href="https://github.com/nim-lang/nim">Nim</a> installed,
-and should also have <a href="https://github.com/nim-lang/nimble">Nimble</a>, Nim&apos;s package manager.</p>
+<h2 id="readme-building">building</h2>
+<p>To build cascade from source you'll need to have <a href="https://github.com/nim-lang/nim">Nim</a> installed,
+and should also have <a href="https://github.com/nim-lang/nimble">Nimble</a>, Nim's package manager.</p>
 <ol>
 <li>Clone the repo: <code>git clone https://github.com/haltcase/cascade.git</code></li>
 <li>Move into the newly cloned directory: <code>cd cascade</code></li>
 <li>Make your changes: <code>cascade.nim</code>, <code>tests/tests.nim</code></li>
 <li>Run tests: <code>nimble test</code></li>
 </ol>
-<h2>contributing</h2>
+<h2 id="readme-contributing">contributing</h2>
 <p>You can check the <a href="https://github.com/haltcase/cascade/issues">issues</a> for anything unresolved, search for a
-problem you&apos;re encountering, or open a new one. Pull requests for improvements
+problem you're encountering, or open a new one. Pull requests for improvements
 are also welcome.</p>
-<h2>license</h2>
+<h2 id="readme-license">license</h2>
 <p>MIT © <a href="https://github.com/haltcase">Bo Lingen / haltcase</a></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/haltcase/cascade">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

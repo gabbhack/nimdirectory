@@ -1,127 +1,342 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>clim · Nim Package Directory</title>
+  <meta name="description" content="Yet another CLI option parser generator for Nim.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/clim.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="clim · Nim Package Directory">
+  <meta property="og:description" content="Yet another CLI option parser generator for Nim.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/clim.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/clim.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="clim · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="clim · Nim Package Directory">
+  <meta name="twitter:description" content="Yet another CLI option parser generator for Nim.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/clim.jpg">
+  <meta name="twitter:image:alt" content="clim · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">clim</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">cli</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">macros</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Yet another CLI option parser generator for Nim.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install clim" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:clim"
+           data-pagefind-sort="catalog:404" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">clim</h1>
+      <span class="version">0.1.3</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Yet another CLI option parser generator for Nim.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=cli">cli</a>
+      
+        <a class="tag" href="/?tag=macros">macros</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Clim</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use clim">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install clim">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/xjzh123/clim">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>xjzh123</dd>
+          <dt>Owner</dt> <dd>xjzh123</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2023-10-22</dd>
+          <dt>Stars</dt> <dd>6</dd>
+          
+          <dt>Forks</dt> <dd>0</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/xjzh123/clim/blob/HEAD/clim.nimble">clim.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/xjzh123/clim/blob/HEAD/readme.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/xjzh123/clim/stargazers">6</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/xjzh123/clim/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/xjzh123/clim/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/xjzh123/clim/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2023-10-21. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+  <p>No historical observations available yet.</p>
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-clim">Clim</h1>
 <p>Yet another CLI option parser generator for Nim.</p>
 <p>Clim has a very simple usage, a feature set enough for (very?) simple CLI tools, and gracefully handles some problems for you.</p>
-<h2>Getting started</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">os</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">opt</span>(<span class="ide">path</span>, <span class="ide">string</span>, [<span class="str">&quot;--path&quot;</span>, <span class="str">&quot;-p&quot;</span>], <span class="str">&quot;.&quot;</span>) <span class="com"># Default value is &quot;.&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">opt</span>(<span class="ide">help</span>, <span class="ide">bool</span>, [<span class="str">&quot;--help&quot;</span>, <span class="str">&quot;-h&quot;</span>])</div></div><div class="line"><div class="line-content"><span class="ide">opt</span>(<span class="ide">name</span>, <span class="ide">string</span>, [<span class="str">&quot;--name&quot;</span>])</div></div><div class="line"><div class="line-content"><span class="ide">opt</span>(<span class="ide">level</span>, <span class="ide">int</span>, [<span class="str">&quot;--level&quot;</span>])</div></div><div class="line"><div class="line-content"><span class="ide">opt</span>(<span class="ide">definitions</span>, <span class="ide">seq</span>[<span class="ide">string</span>], [<span class="str">&quot;--define&quot;</span>, <span class="str">&quot;-d&quot;</span>])</div></div><div class="line"><div class="line-content"><span class="ide">opt</span>(<span class="ide">config</span>, <span class="ide">JsonNode</span>, [<span class="str">&quot;--config&quot;</span>], <span class="op">%*</span>{}) <span class="com"># Must provide default for JsonNode</span></div></div><div class="line"><div class="line-content"><span class="ide">opt</span>(<span class="ide">output</span>, <span class="ide">Option</span>[<span class="ide">string</span>], [<span class="str">&quot;--output&quot;</span>, <span class="str">&quot;-o&quot;</span>])</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">getOpt</span>(<span class="ide">commandLineParams</span>())</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="op">&amp;</span><span class="str">&quot;{path=}, {help=}, {name=}, {level=}, {definitions=}, {config=}, {output=}&quot;</span></div></div>  </code></pre>
+<h2 id="readme-getting-started">Getting started</h2>
+<pre><code><span class="hljs-keyword">import</span> os
+
+opt(path, <span class="hljs-type">string</span>, [<span class="hljs-string">"--path"</span>, <span class="hljs-string">"-p"</span>], <span class="hljs-string">"."</span>) <span class="hljs-comment"># Default value is "."</span>
+opt(help, <span class="hljs-type">bool</span>, [<span class="hljs-string">"--help"</span>, <span class="hljs-string">"-h"</span>])
+opt(name, <span class="hljs-type">string</span>, [<span class="hljs-string">"--name"</span>])
+opt(level, <span class="hljs-type">int</span>, [<span class="hljs-string">"--level"</span>])
+opt(definitions, <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>], [<span class="hljs-string">"--define"</span>, <span class="hljs-string">"-d"</span>])
+opt(config, <span class="hljs-type">JsonNode</span>, [<span class="hljs-string">"--config"</span>], %*{}) <span class="hljs-comment"># Must provide default for JsonNode</span>
+opt(output, <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>], [<span class="hljs-string">"--output"</span>, <span class="hljs-string">"-o"</span>])
+
+getOpt(commandLineParams())
+
+echo &amp;<span class="hljs-string">"{path=}, {help=}, {name=}, {level=}, {definitions=}, {config=}, {output=}"</span></code></pre>
 <p>Expands roughly to:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">static</span> :</div></div><div class="line"><div class="line-content">  <span class="kwd">when</span> <span class="ide">string</span> <span class="kwd">isnot</span> <span class="ide">CommandParamTypes</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">error</span>(<span class="str">&quot;Unsupported option type: &quot;</span> <span class="op">&amp;</span> <span class="op">$</span><span class="ide">string</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">when</span> <span class="ide">bool</span> <span class="kwd">isnot</span> <span class="ide">CommandParamTypes</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">error</span>(<span class="str">&quot;Unsupported option type: &quot;</span> <span class="op">&amp;</span> <span class="op">$</span><span class="ide">bool</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">when</span> <span class="ide">string</span> <span class="kwd">isnot</span> <span class="ide">CommandParamTypes</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">error</span>(<span class="str">&quot;Unsupported option type: &quot;</span> <span class="op">&amp;</span> <span class="op">$</span><span class="ide">string</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">when</span> <span class="ide">int</span> <span class="kwd">isnot</span> <span class="ide">CommandParamTypes</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">error</span>(<span class="str">&quot;Unsupported option type: &quot;</span> <span class="op">&amp;</span> <span class="op">$</span><span class="ide">int</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">when</span> <span class="ide">seq</span>[<span class="ide">string</span>] <span class="kwd">isnot</span> <span class="ide">CommandParamTypes</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">error</span>(<span class="str">&quot;Unsupported option type: &quot;</span> <span class="op">&amp;</span> <span class="op">$</span><span class="ide">seq</span>[<span class="ide">string</span>])</div></div><div class="line"><div class="line-content">  <span class="kwd">when</span> <span class="ide">JsonNode</span> <span class="kwd">isnot</span> <span class="ide">CommandParamTypes</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">error</span>(<span class="str">&quot;Unsupported option type: &quot;</span> <span class="op">&amp;</span> <span class="op">$</span><span class="ide">JsonNode</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">when</span> <span class="ide">Option</span>[<span class="ide">string</span>] <span class="kwd">isnot</span> <span class="ide">CommandParamTypes</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">error</span>(<span class="str">&quot;Unsupported option type: &quot;</span> <span class="op">&amp;</span> <span class="op">$</span><span class="ide">Option</span>[<span class="ide">string</span>])</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">identNamesThatIsSet</span>: <span class="ide">seq</span>[<span class="ide">string</span>]</div></div><div class="line"><div class="line-content"><span class="kwd">var</span></div></div><div class="line"><div class="line-content">  <span class="ide">path</span>: <span class="ide">string</span> <span class="op">=</span> <span class="str">&quot;.&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">help</span>: <span class="ide">bool</span></div></div><div class="line"><div class="line-content">  <span class="ide">name</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">  <span class="ide">level</span>: <span class="ide">int</span></div></div><div class="line"><div class="line-content">  <span class="ide">definitions</span>: <span class="ide">seq</span>[<span class="ide">string</span>]</div></div><div class="line"><div class="line-content">  <span class="ide">config</span>: <span class="ide">JsonNode</span> <span class="op">=</span> <span class="ide">newJObject</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">output</span>: <span class="ide">Option</span>[<span class="ide">string</span>]</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">src</span>: <span class="ide">seq</span>[<span class="ide">string</span>] <span class="op">=</span> <span class="ide">commandLineParams</span>()</div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">part</span> <span class="kwd">in</span> <span class="ide">src</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> (<span class="ide">prefix</span>, <span class="ide">name</span>, <span class="ide">value</span>) <span class="op">=</span> <span class="ide">getParam</span>(<span class="ide">part</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">case</span> <span class="ide">prefix</span></div></div><div class="line"><div class="line-content">  <span class="kwd">of</span> <span class="str">&quot;--path&quot;</span>, <span class="str">&quot;-p&quot;</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">try</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">path</span> <span class="op">=</span> <span class="ide">value</span></div></div><div class="line"><div class="line-content">      <span class="ide">add</span>(<span class="ide">identNamesThatIsSet</span>, <span class="str">&quot;path&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">except</span> <span class="ide">ValueError</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">echo</span> [<span class="str">&quot;Warning: Option </span>\"<span class="str">&quot;</span>, <span class="str">&quot;path&quot;</span>, <span class="str">&quot;</span>\"<span class="str"> is set to </span>\"<span class="str">&quot;</span>, <span class="ide">value</span>,</div></div><div class="line"><div class="line-content">            <span class="str">&quot;</span>\"<span class="str"> but can not be parsed to </span>\"<span class="str">&quot;</span>, <span class="str">&quot;string&quot;</span>, <span class="str">&quot;</span>\"<span class="str">.&quot;</span>]</div></div><div class="line"><div class="line-content">  <span class="kwd">of</span> <span class="str">&quot;--help&quot;</span>, <span class="str">&quot;-h&quot;</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">try</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">help</span> <span class="op">=</span> <span class="ide">parseBool</span>(<span class="ide">value</span>)</div></div><div class="line"><div class="line-content">      <span class="ide">add</span>(<span class="ide">identNamesThatIsSet</span>, <span class="str">&quot;help&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">except</span> <span class="ide">ValueError</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">echo</span> [<span class="str">&quot;Warning: Option </span>\"<span class="str">&quot;</span>, <span class="str">&quot;help&quot;</span>, <span class="str">&quot;</span>\"<span class="str"> is set to </span>\"<span class="str">&quot;</span>, <span class="ide">value</span>,</div></div><div class="line"><div class="line-content">            <span class="str">&quot;</span>\"<span class="str"> but can not be parsed to </span>\"<span class="str">&quot;</span>, <span class="str">&quot;bool&quot;</span>, <span class="str">&quot;</span>\"<span class="str">.&quot;</span>]</div></div><div class="line"><div class="line-content">  <span class="kwd">of</span> <span class="str">&quot;--name&quot;</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">try</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">name</span> <span class="op">=</span> <span class="ide">value</span></div></div><div class="line"><div class="line-content">      <span class="ide">add</span>(<span class="ide">identNamesThatIsSet</span>, <span class="str">&quot;name&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">except</span> <span class="ide">ValueError</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">echo</span> [<span class="str">&quot;Warning: Option </span>\"<span class="str">&quot;</span>, <span class="str">&quot;name&quot;</span>, <span class="str">&quot;</span>\"<span class="str"> is set to </span>\"<span class="str">&quot;</span>, <span class="ide">value</span>,</div></div><div class="line"><div class="line-content">            <span class="str">&quot;</span>\"<span class="str"> but can not be parsed to </span>\"<span class="str">&quot;</span>, <span class="str">&quot;string&quot;</span>, <span class="str">&quot;</span>\"<span class="str">.&quot;</span>]</div></div><div class="line"><div class="line-content">  <span class="kwd">of</span> <span class="str">&quot;--level&quot;</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">try</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">level</span> <span class="op">=</span> <span class="ide">int</span>(<span class="ide">parseInt</span>(<span class="ide">value</span>))</div></div><div class="line"><div class="line-content">      <span class="ide">add</span>(<span class="ide">identNamesThatIsSet</span>, <span class="str">&quot;level&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">except</span> <span class="ide">ValueError</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">echo</span> [<span class="str">&quot;Warning: Option </span>\"<span class="str">&quot;</span>, <span class="str">&quot;level&quot;</span>, <span class="str">&quot;</span>\"<span class="str"> is set to </span>\"<span class="str">&quot;</span>, <span class="ide">value</span>,</div></div><div class="line"><div class="line-content">            <span class="str">&quot;</span>\"<span class="str"> but can not be parsed to </span>\"<span class="str">&quot;</span>, <span class="str">&quot;int&quot;</span>, <span class="str">&quot;</span>\"<span class="str">.&quot;</span>]</div></div><div class="line"><div class="line-content">  <span class="kwd">of</span> <span class="str">&quot;--define&quot;</span>, <span class="str">&quot;-d&quot;</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">try</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">definitions</span><span class="op">.</span><span class="ide">add</span>(<span class="ide">value</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">except</span> <span class="ide">ValueError</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">echo</span> [<span class="str">&quot;Warning: Option </span>\"<span class="str">&quot;</span>, <span class="str">&quot;definitions&quot;</span>, <span class="str">&quot;</span>\"<span class="str"> is set to </span>\"<span class="str">&quot;</span>, <span class="ide">value</span>,</div></div><div class="line"><div class="line-content">            <span class="str">&quot;</span>\"<span class="str"> but can not be parsed to </span>\"<span class="str">&quot;</span>, <span class="str">&quot;string&quot;</span>, <span class="str">&quot;</span>\"<span class="str">.&quot;</span>]</div></div><div class="line"><div class="line-content">  <span class="kwd">of</span> <span class="str">&quot;--config&quot;</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">try</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">config</span> <span class="op">=</span> <span class="ide">parseJson</span>(<span class="ide">value</span>)</div></div><div class="line"><div class="line-content">      <span class="ide">add</span>(<span class="ide">identNamesThatIsSet</span>, <span class="str">&quot;config&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">except</span> <span class="ide">ValueError</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">echo</span> [<span class="str">&quot;Warning: Option </span>\"<span class="str">&quot;</span>, <span class="str">&quot;config&quot;</span>, <span class="str">&quot;</span>\"<span class="str"> is set to </span>\"<span class="str">&quot;</span>, <span class="ide">value</span>,</div></div><div class="line"><div class="line-content">            <span class="str">&quot;</span>\"<span class="str"> but can not be parsed to </span>\"<span class="str">&quot;</span>, <span class="str">&quot;JsonNode&quot;</span>, <span class="str">&quot;</span>\"<span class="str">.&quot;</span>]</div></div><div class="line"><div class="line-content">  <span class="kwd">of</span> <span class="str">&quot;--output&quot;</span>, <span class="str">&quot;-o&quot;</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">try</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">output</span> <span class="op">=</span> <span class="ide">some</span>(<span class="ide">value</span>)</div></div><div class="line"><div class="line-content">      <span class="ide">add</span>(<span class="ide">identNamesThatIsSet</span>, <span class="str">&quot;output&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">except</span> <span class="ide">ValueError</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">echo</span> [<span class="str">&quot;Warning: Option </span>\"<span class="str">&quot;</span>, <span class="str">&quot;output&quot;</span>, <span class="str">&quot;</span>\"<span class="str"> is set to </span>\"<span class="str">&quot;</span>, <span class="ide">value</span>,</div></div><div class="line"><div class="line-content">            <span class="str">&quot;</span>\"<span class="str"> but can not be parsed to </span>\"<span class="str">&quot;</span>, <span class="str">&quot;string&quot;</span>, <span class="str">&quot;</span>\"<span class="str">.&quot;</span>]</div></div><div class="line"><div class="line-content">  <span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> [<span class="str">&quot;Warning: Option </span>\"<span class="str">&quot;</span>, <span class="ide">name</span>, <span class="str">&quot;</span>\"<span class="str"> is not defined, </span>\"<span class="str">&quot;</span>, <span class="ide">part</span>,</div></div><div class="line"><div class="line-content">          <span class="str">&quot;</span>\"<span class="str"> is ignored.&quot;</span>]</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">deduplicated</span> <span class="op">=</span> <span class="ide">deduplicate</span>(<span class="ide">identNamesThatIsSet</span>, <span class="ide">false</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">if</span> <span class="ide">len</span>(<span class="ide">identNamesThatIsSet</span>) <span class="op">!=</span> <span class="ide">len</span>(<span class="ide">deduplicated</span>):</div></div><div class="line"><div class="line-content">  <span class="kwd">for</span> <span class="ide">ident</span> <span class="kwd">in</span> <span class="ide">deduplicated</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">identNamesThatIsSet</span><span class="op">.</span><span class="ide">del</span> <span class="ide">binarySearch</span>(<span class="ide">identNamesThatIsSet</span>, <span class="ide">ident</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> <span class="ide">ident</span> <span class="kwd">in</span> <span class="ide">identNamesThatIsSet</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">echo</span> [<span class="str">&quot;Warning: Option </span>\"<span class="str">&quot;</span>, <span class="ide">ident</span>,</div></div><div class="line"><div class="line-content">            <span class="str">&quot;</span>\"<span class="str"> is set for multiple times. Only the last one will be used.&quot;</span>]</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">static</span> :
+  <span class="hljs-keyword">when</span> <span class="hljs-type">string</span> <span class="hljs-keyword">isnot</span> <span class="hljs-type">CommandParamTypes</span>:
+    error(<span class="hljs-string">"Unsupported option type: "</span> &amp; $<span class="hljs-type">string</span>)
+  <span class="hljs-keyword">when</span> <span class="hljs-type">bool</span> <span class="hljs-keyword">isnot</span> <span class="hljs-type">CommandParamTypes</span>:
+    error(<span class="hljs-string">"Unsupported option type: "</span> &amp; $<span class="hljs-type">bool</span>)
+  <span class="hljs-keyword">when</span> <span class="hljs-type">string</span> <span class="hljs-keyword">isnot</span> <span class="hljs-type">CommandParamTypes</span>:
+    error(<span class="hljs-string">"Unsupported option type: "</span> &amp; $<span class="hljs-type">string</span>)
+  <span class="hljs-keyword">when</span> <span class="hljs-type">int</span> <span class="hljs-keyword">isnot</span> <span class="hljs-type">CommandParamTypes</span>:
+    error(<span class="hljs-string">"Unsupported option type: "</span> &amp; $<span class="hljs-type">int</span>)
+  <span class="hljs-keyword">when</span> <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] <span class="hljs-keyword">isnot</span> <span class="hljs-type">CommandParamTypes</span>:
+    error(<span class="hljs-string">"Unsupported option type: "</span> &amp; $<span class="hljs-type">seq</span>[<span class="hljs-type">string</span>])
+  <span class="hljs-keyword">when</span> <span class="hljs-type">JsonNode</span> <span class="hljs-keyword">isnot</span> <span class="hljs-type">CommandParamTypes</span>:
+    error(<span class="hljs-string">"Unsupported option type: "</span> &amp; $<span class="hljs-type">JsonNode</span>)
+  <span class="hljs-keyword">when</span> <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>] <span class="hljs-keyword">isnot</span> <span class="hljs-type">CommandParamTypes</span>:
+    error(<span class="hljs-string">"Unsupported option type: "</span> &amp; $<span class="hljs-type">Option</span>[<span class="hljs-type">string</span>])
+
+<span class="hljs-keyword">var</span> identNamesThatIsSet: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]
+<span class="hljs-keyword">var</span>
+  path: <span class="hljs-type">string</span> = <span class="hljs-string">"."</span>
+  help: <span class="hljs-type">bool</span>
+  name: <span class="hljs-type">string</span>
+  level: <span class="hljs-type">int</span>
+  definitions: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]
+  config: <span class="hljs-type">JsonNode</span> = newJObject()
+  output: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]
+<span class="hljs-keyword">let</span> src: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] = commandLineParams()
+<span class="hljs-keyword">for</span> part <span class="hljs-keyword">in</span> src:
+  <span class="hljs-keyword">let</span> (prefix, name, value) = getParam(part)
+  <span class="hljs-keyword">case</span> prefix
+  <span class="hljs-keyword">of</span> <span class="hljs-string">"--path"</span>, <span class="hljs-string">"-p"</span>:
+    <span class="hljs-keyword">try</span>:
+      path = value
+      add(identNamesThatIsSet, <span class="hljs-string">"path"</span>)
+    <span class="hljs-keyword">except</span> <span class="hljs-type">ValueError</span>:
+      echo [<span class="hljs-string">"Warning: Option \""</span>, <span class="hljs-string">"path"</span>, <span class="hljs-string">"\" is set to \""</span>, value,
+            <span class="hljs-string">"\" but can not be parsed to \""</span>, <span class="hljs-string">"string"</span>, <span class="hljs-string">"\"."</span>]
+  <span class="hljs-keyword">of</span> <span class="hljs-string">"--help"</span>, <span class="hljs-string">"-h"</span>:
+    <span class="hljs-keyword">try</span>:
+      help = parseBool(value)
+      add(identNamesThatIsSet, <span class="hljs-string">"help"</span>)
+    <span class="hljs-keyword">except</span> <span class="hljs-type">ValueError</span>:
+      echo [<span class="hljs-string">"Warning: Option \""</span>, <span class="hljs-string">"help"</span>, <span class="hljs-string">"\" is set to \""</span>, value,
+            <span class="hljs-string">"\" but can not be parsed to \""</span>, <span class="hljs-string">"bool"</span>, <span class="hljs-string">"\"."</span>]
+  <span class="hljs-keyword">of</span> <span class="hljs-string">"--name"</span>:
+    <span class="hljs-keyword">try</span>:
+      name = value
+      add(identNamesThatIsSet, <span class="hljs-string">"name"</span>)
+    <span class="hljs-keyword">except</span> <span class="hljs-type">ValueError</span>:
+      echo [<span class="hljs-string">"Warning: Option \""</span>, <span class="hljs-string">"name"</span>, <span class="hljs-string">"\" is set to \""</span>, value,
+            <span class="hljs-string">"\" but can not be parsed to \""</span>, <span class="hljs-string">"string"</span>, <span class="hljs-string">"\"."</span>]
+  <span class="hljs-keyword">of</span> <span class="hljs-string">"--level"</span>:
+    <span class="hljs-keyword">try</span>:
+      level = <span class="hljs-type">int</span>(parseInt(value))
+      add(identNamesThatIsSet, <span class="hljs-string">"level"</span>)
+    <span class="hljs-keyword">except</span> <span class="hljs-type">ValueError</span>:
+      echo [<span class="hljs-string">"Warning: Option \""</span>, <span class="hljs-string">"level"</span>, <span class="hljs-string">"\" is set to \""</span>, value,
+            <span class="hljs-string">"\" but can not be parsed to \""</span>, <span class="hljs-string">"int"</span>, <span class="hljs-string">"\"."</span>]
+  <span class="hljs-keyword">of</span> <span class="hljs-string">"--define"</span>, <span class="hljs-string">"-d"</span>:
+    <span class="hljs-keyword">try</span>:
+      definitions.add(value)
+    <span class="hljs-keyword">except</span> <span class="hljs-type">ValueError</span>:
+      echo [<span class="hljs-string">"Warning: Option \""</span>, <span class="hljs-string">"definitions"</span>, <span class="hljs-string">"\" is set to \""</span>, value,
+            <span class="hljs-string">"\" but can not be parsed to \""</span>, <span class="hljs-string">"string"</span>, <span class="hljs-string">"\"."</span>]
+  <span class="hljs-keyword">of</span> <span class="hljs-string">"--config"</span>:
+    <span class="hljs-keyword">try</span>:
+      config = parseJson(value)
+      add(identNamesThatIsSet, <span class="hljs-string">"config"</span>)
+    <span class="hljs-keyword">except</span> <span class="hljs-type">ValueError</span>:
+      echo [<span class="hljs-string">"Warning: Option \""</span>, <span class="hljs-string">"config"</span>, <span class="hljs-string">"\" is set to \""</span>, value,
+            <span class="hljs-string">"\" but can not be parsed to \""</span>, <span class="hljs-string">"JsonNode"</span>, <span class="hljs-string">"\"."</span>]
+  <span class="hljs-keyword">of</span> <span class="hljs-string">"--output"</span>, <span class="hljs-string">"-o"</span>:
+    <span class="hljs-keyword">try</span>:
+      output = some(value)
+      add(identNamesThatIsSet, <span class="hljs-string">"output"</span>)
+    <span class="hljs-keyword">except</span> <span class="hljs-type">ValueError</span>:
+      echo [<span class="hljs-string">"Warning: Option \""</span>, <span class="hljs-string">"output"</span>, <span class="hljs-string">"\" is set to \""</span>, value,
+            <span class="hljs-string">"\" but can not be parsed to \""</span>, <span class="hljs-string">"string"</span>, <span class="hljs-string">"\"."</span>]
+  <span class="hljs-keyword">else</span>:
+    echo [<span class="hljs-string">"Warning: Option \""</span>, name, <span class="hljs-string">"\" is not defined, \""</span>, part,
+          <span class="hljs-string">"\" is ignored."</span>]
+<span class="hljs-keyword">let</span> deduplicated = deduplicate(identNamesThatIsSet, <span class="hljs-literal">false</span>)
+<span class="hljs-keyword">if</span> len(identNamesThatIsSet) != len(deduplicated):
+  <span class="hljs-keyword">for</span> ident <span class="hljs-keyword">in</span> deduplicated:
+    identNamesThatIsSet.del binarySearch(identNamesThatIsSet, ident)
+    <span class="hljs-keyword">if</span> ident <span class="hljs-keyword">in</span> identNamesThatIsSet:
+      echo [<span class="hljs-string">"Warning: Option \""</span>, ident,
+            <span class="hljs-string">"\" is set for multiple times. Only the last one will be used."</span>]</code></pre>
 <p>Yes! As you can see, the generated code is <em>very</em> clear and simple. And it handles parse error, duplicated options and undefined options for you.</p>
-<p><code>opt</code> registers a variable that is bound to some command parameters. <code>getOpt</code> parses the given <code>seq[string]</code> and assigns option values to the varaibles. So, in one program you can only have one set of parameters. You <strong>can&apos;t</strong> do so:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">block</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">opt</span>(<span class="ide">foo</span>, <span class="ide">string</span>, [<span class="str">&quot;--foo&quot;</span>])</div></div><div class="line"><div class="line-content">  <span class="ide">getOpt</span>(<span class="op">@</span>[<span class="str">&quot;--foo:foo&quot;</span>])</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">block</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">opt</span>(<span class="ide">foo</span>, <span class="ide">int</span>, [<span class="str">&quot;--foo&quot;</span>])</div></div><div class="line"><div class="line-content">  <span class="ide">getOpt</span>(<span class="op">@</span>[<span class="str">&quot;--foo:1&quot;</span>])</div></div>  </code></pre>
-<p>Although Clim supports very simple CLI features, there is support for containers of options: <code>seq[ParseAble]</code>. This allows you to implement things like Nim compiler&apos;s <code>--define</code> option. In the example above, <code>./test -d:foo -d:bar</code> will let <code>definitions</code> to be <code>@[&quot;foo&quot;, &quot;bar&quot;]</code>.</p>
-<h2>Hooks</h2>
+<p><code>opt</code> registers a variable that is bound to some command parameters. <code>getOpt</code> parses the given <code>seq[string]</code> and assigns option values to the varaibles. So, in one program you can only have one set of parameters. You <strong>can't</strong> do so:</p>
+<pre><code><span class="hljs-keyword">block</span>:
+  opt(foo, <span class="hljs-type">string</span>, [<span class="hljs-string">"--foo"</span>])
+  getOpt(@[<span class="hljs-string">"--foo:foo"</span>])
+
+<span class="hljs-keyword">block</span>:
+  opt(foo, <span class="hljs-type">int</span>, [<span class="hljs-string">"--foo"</span>])
+  getOpt(@[<span class="hljs-string">"--foo:1"</span>])</code></pre>
+<p>Although Clim supports very simple CLI features, there is support for containers of options: <code>seq[ParseAble]</code>. This allows you to implement things like Nim compiler's <code>--define</code> option. In the example above, <code>./test -d:foo -d:bar</code> will let <code>definitions</code> to be <code>@["foo", "bar"]</code>.</p>
+<h2 id="readme-hooks">Hooks</h2>
 <p>You can define template/macro/procedure <code>undefinedOptionHook</code>, <code>parseErrorHook</code>, <code>duplicateOptionHook</code> to customize how the generated code handles parse error, duplicated options and undefined options. If you want to make a CLI tool in another language than English, it can be helpful to rewrite such warning texts.</p>
 <p>Example:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">os</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">macros</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">strformat</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">clim</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">commandLineParams</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">undefinedOptionHook</span>(<span class="ide">name</span>, <span class="ide">part</span>: <span class="ide">string</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">discard</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">template</span> <span class="ide">parseErrorHook</span>(<span class="ide">name</span>, <span class="ide">value</span>: <span class="ide">string</span>, <span class="ide">typ</span>: <span class="ide">typedesc</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">discard</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">macro</span> <span class="ide">duplicateOptionHook</span>(<span class="ide">name</span>: <span class="ide">string</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">discard</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">expandMacros</span>:</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">opt</span>(<span class="ide">path</span>, <span class="ide">string</span>, [<span class="str">&quot;--path&quot;</span>, <span class="str">&quot;-p&quot;</span>], <span class="str">&quot;.&quot;</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">opt</span>(<span class="ide">help</span>, <span class="ide">bool</span>, [<span class="str">&quot;--help&quot;</span>, <span class="str">&quot;-h&quot;</span>])</div></div><div class="line"><div class="line-content">  <span class="ide">opt</span>(<span class="ide">name</span>, <span class="ide">string</span>, [<span class="str">&quot;--name&quot;</span>])</div></div><div class="line"><div class="line-content">  <span class="ide">opt</span>(<span class="ide">level</span>, <span class="ide">int</span>, [<span class="str">&quot;--level&quot;</span>])</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">getOpt</span>(<span class="ide">commandLineParams</span>())</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="op">&amp;</span><span class="str">&quot;{path=}, {help=}, {name=}, {level=}&quot;</span></div></div>  </code></pre>
-<p><strong>Note:</strong> Due to implemention of strformat, you can&apos;t use strformat to format template parameters here.</p>
-<h2>Types for options</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">type</span> <span class="ide">ParseAble</span> <span class="op">=</span> <span class="ide">string</span> <span class="op">|</span> <span class="ide">cstring</span> <span class="op">|</span> <span class="ide">bool</span> <span class="op">|</span> <span class="ide">SomeInteger</span> <span class="op">|</span> <span class="ide">SomeFloat</span> <span class="op">|</span> <span class="kwd">enum</span> <span class="op">|</span> <span class="ide">JsonNode</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span> <span class="ide">CommandParamTypes</span> <span class="op">=</span> <span class="ide">ParseAble</span> <span class="op">|</span> <span class="ide">seq</span>[<span class="ide">ParseAble</span>] <span class="op">|</span> <span class="ide">Option</span>[<span class="ide">ParseAble</span>]</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> os
+<span class="hljs-keyword">import</span> macros
+<span class="hljs-keyword">import</span> strformat
+
+<span class="hljs-keyword">import</span> clim
+
+echo commandLineParams()
+
+<span class="hljs-keyword">proc</span> undefinedOptionHook(name, part: <span class="hljs-type">string</span>) =
+  <span class="hljs-keyword">discard</span>
+
+
+<span class="hljs-keyword">template</span> parseErrorHook(name, value: <span class="hljs-type">string</span>, typ: typedesc) =
+  <span class="hljs-keyword">discard</span>
+
+
+<span class="hljs-keyword">macro</span> duplicateOptionHook(name: <span class="hljs-type">string</span>) =
+  <span class="hljs-keyword">discard</span>
+
+expandMacros:
+
+  opt(path, <span class="hljs-type">string</span>, [<span class="hljs-string">"--path"</span>, <span class="hljs-string">"-p"</span>], <span class="hljs-string">"."</span>)
+  opt(help, <span class="hljs-type">bool</span>, [<span class="hljs-string">"--help"</span>, <span class="hljs-string">"-h"</span>])
+  opt(name, <span class="hljs-type">string</span>, [<span class="hljs-string">"--name"</span>])
+  opt(level, <span class="hljs-type">int</span>, [<span class="hljs-string">"--level"</span>])
+
+  getOpt(commandLineParams())
+
+echo &amp;<span class="hljs-string">"{path=}, {help=}, {name=}, {level=}"</span></code></pre>
+<p><strong>Note:</strong> Due to implemention of strformat, you can't use strformat to format template parameters here.</p>
+<h2 id="readme-types-for-options">Types for options</h2>
+<pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">ParseAble</span> = <span class="hljs-type">string</span> | <span class="hljs-type">cstring</span> | <span class="hljs-type">bool</span> | <span class="hljs-type">SomeInteger</span> | <span class="hljs-type">SomeFloat</span> | <span class="hljs-keyword">enum</span> | <span class="hljs-type">JsonNode</span>
+
+<span class="hljs-keyword">type</span> <span class="hljs-type">CommandParamTypes</span> = <span class="hljs-type">ParseAble</span> | <span class="hljs-type">seq</span>[<span class="hljs-type">ParseAble</span>] | <span class="hljs-type">Option</span>[<span class="hljs-type">ParseAble</span>]</code></pre>
 <p>Clim provides a rather small set of types that can be parsed from CLI options, because it is reasonable and natural to write code yourself to parse special types in your own way. This also works for files or paths.</p>
 <p>For example, you can do:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">paths</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">opt</span>(<span class="ide">pathString</span>, <span class="ide">string</span>, [<span class="str">&quot;--path&quot;</span>, <span class="str">&quot;-p&quot;</span>], <span class="str">&quot;.&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">getOpt</span>(<span class="ide">commandLineParams</span>())</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">path</span> <span class="op">=</span> <span class="ide">Path</span>(<span class="ide">pathString</span>)</div></div>  </code></pre>
-<p>Clim supports JSON options, but it is not very sweet to write them in commands, you need to write like <code>--config:&quot;{\&quot;key\&quot;: \&quot;value\&quot;}&quot;</code> or <code>--config:&quot;{&quot;&quot;key&quot;&quot;: &quot;&quot;value&quot;&quot;}&quot;</code> to escape quotation marks.</p>
+<pre><code><span class="hljs-keyword">import</span> paths
+
+opt(pathString, <span class="hljs-type">string</span>, [<span class="hljs-string">"--path"</span>, <span class="hljs-string">"-p"</span>], <span class="hljs-string">"."</span>)
+
+getOpt(commandLineParams())
+
+<span class="hljs-keyword">var</span> path = <span class="hljs-type">Path</span>(pathString)</code></pre>
+<p>Clim supports JSON options, but it is not very sweet to write them in commands, you need to write like <code>--config:"{\"key\": \"value\"}"</code> or <code>--config:"{""key"": ""value""}"</code> to escape quotation marks.</p>
 <p>Clim supports option types: <code>Option[ParseAble]</code>.</p>
-<h2>Internal</h2>
-<p>Clim uses procedure <code>getparam</code> to parse parameters. It works very naturally, returns <code>(string, string, string)</code>. <code>--name:value</code> will return <code>(&quot;--name&quot;, &quot;name&quot;, &quot;value&quot;)</code>. <code>--name</code> will return <code>(&quot;--name&quot;, &quot;name&quot;, &quot;true&quot;)</code>.</p>
-<p>Clim generates human readable code with very simple logic. If Clim can&apos;t fulfill your needs but you can implement them by editing clim itself (e.g. Customize parsing), and you don&apos;t want to learn another option parser library, you can use <code>expandMacros</code> to see the generated code and start from it to write your own code. With good helper functions, you mat not need a option parser library.</p>
-<h2>Comparison</h2>
+<h2 id="readme-internal">Internal</h2>
+<p>Clim uses procedure <code>getparam</code> to parse parameters. It works very naturally, returns <code>(string, string, string)</code>. <code>--name:value</code> will return <code>("--name", "name", "value")</code>. <code>--name</code> will return <code>("--name", "name", "true")</code>.</p>
+<p>Clim generates human readable code with very simple logic. If Clim can't fulfill your needs but you can implement them by editing clim itself (e.g. Customize parsing), and you don't want to learn another option parser library, you can use <code>expandMacros</code> to see the generated code and start from it to write your own code. With good helper functions, you mat not need a option parser library.</p>
+<h2 id="readme-comparison">Comparison</h2>
 <table>
 <thead>
 <tr>
-<th />
+<th></th>
 <th>Clim</th>
 <th>Cliche</th>
 <th>Cligen</th>
 <th>Docopt</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>Directly assign to variables</td>
 <td>T</td>
 <td>T</td>
@@ -143,7 +358,7 @@
 <td>++</td>
 </tr>
 <tr>
-<td>Custom Param name<a href="For">^1</a></td>
+<td>Custom Param name[^1]</td>
 <td>T</td>
 <td>F</td>
 <td>/</td>
@@ -169,97 +384,56 @@
 <td>F</td>
 <td>T</td>
 <td>T</td>
-</tr></tbody></table>
+</tr>
+</tbody></table>
 <p>Clim is inspired by <a href="https://github.com/juancarlospaco/cliche">cliche</a>, and created in order to remove its drawbacks, but keep its easy to use.</p>
 <p>With cliche, you are not allowed to get from mutiple param names for one option, or allow <code>--name:value</code> and <code>--name=value</code> at the same time. You are also not allowed to get from a param name that is different from the variable name.</p>
-<p>Cliche uses <code>--name=value</code> for default, which is different from what is used in Nim official documents! (Cliche doesn&apos;t support multiple delimiters. However, for the time being custom delimiters are not supported by Clim, only the default value <code>{&apos;:&apos;, &apos;=&apos;}</code>.)</p>
+<p>Cliche uses <code>--name=value</code> for default, which is different from what is used in Nim official documents! (Cliche doesn't support multiple delimiters. However, for the time being custom delimiters are not supported by Clim, only the default value <code>{':', '='}</code>.)</p>
 <p>Cliche uses no procedures to help its work, it generates what is used, and even compares strings in a low-level way:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">std</span><span class="op">/</span>[<span class="ide">macros</span>, <span class="ide">os</span>, <span class="ide">strutils</span>], <span class="ide">cliche</span></div></div><div class="line"><div class="line-content"><span class="ide">expandMacros</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">commandLineParams</span>()<span class="op">.</span><span class="ide">getOpt</span> (<span class="ide">foo</span>: 'x')</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">foo</span> <span class="op">==</span> 'z'</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> std/[macros, os, strutils], cliche
+expandMacros:
+  commandLineParams().getOpt (foo: 'x')
+doAssert foo == 'z'</code></pre>
 <p>Expands to:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">foo</span> <span class="op">=</span> 'x'</div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">v</span> <span class="kwd">in</span> <span class="ide">commandLineParams</span>():</div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">sepPos</span>: <span class="ide">int</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">k</span>, <span class="ide">b</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> <span class="kwd">not</span>(<span class="ide">v</span><span class="op">.</span><span class="ide">len</span> <span class="op">&gt;</span> <span class="num">3</span>) <span class="kwd">or</span> <span class="ide">v</span>[<span class="num">0</span>] <span class="op">!=</span> '-'  <span class="kwd">or</span> <span class="ide">v</span>[<span class="num">1</span>] <span class="op">!=</span> '-': <span class="kwd">continue</span></div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> <span class="ide">v</span><span class="op">.</span><span class="ide">len</span> <span class="op">==</span> <span class="num">6</span> <span class="kwd">and</span> <span class="ide">v</span>[<span class="num">0</span>] <span class="op">==</span> 'h' <span class="kwd">and</span> <span class="ide">v</span>[<span class="num">1</span>] <span class="op">==</span> 'e' <span class="kwd">and</span> <span class="ide">v</span>[<span class="num">2</span>] <span class="op">==</span> 'l' <span class="kwd">and</span> <span class="ide">v</span>[<span class="num">3</span>] <span class="op">==</span> 'p':</div></div><div class="line"><div class="line-content">    <span class="ide">quit</span>(<span class="ide">apiExplained</span>, <span class="num">0</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> <span class="ide">len</span>(<span class="ide">v</span>) <span class="op">==</span> <span class="num">8</span> <span class="kwd">and</span> <span class="ide">v</span>[<span class="num">2</span>] <span class="op">==</span> 'x' <span class="kwd">and</span> <span class="ide">v</span>[<span class="num">3</span>] <span class="op">==</span> 'd' <span class="kwd">and</span> <span class="ide">v</span>[<span class="num">4</span>] <span class="op">==</span> 'e' <span class="kwd">and</span> <span class="ide">v</span>[<span class="num">5</span>] <span class="op">==</span> 'b' <span class="kwd">and</span> <span class="ide">v</span>[<span class="num">6</span>] <span class="op">==</span> 'u' <span class="kwd">and</span> <span class="ide">v</span>[<span class="num">7</span>] <span class="op">==</span> 'g':</div></div><div class="line"><div class="line-content">    <span class="ide">quit</span>(<span class="ide">debuginfos</span>, <span class="num">0</span>)</div></div><div class="line"><div class="line-content">  <span class="kwd">for</span> <span class="ide">x</span> <span class="kwd">in</span> <span class="num">2</span> <span class="op">..</span> <span class="ide">v</span><span class="op">.</span><span class="ide">len</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> <span class="ide">v</span>[<span class="ide">x</span>] <span class="op">==</span> '=':</div></div><div class="line"><div class="line-content">      <span class="ide">sepPos</span> <span class="op">=</span> <span class="ide">x</span></div></div><div class="line"><div class="line-content">      <span class="kwd">break</span></div></div><div class="line"><div class="line-content">  <span class="ide">k</span> <span class="op">=</span> <span class="ide">v</span>[<span class="num">2</span> <span class="op">..&lt;</span> <span class="ide">sepPos</span>]</div></div><div class="line"><div class="line-content">  <span class="ide">b</span> <span class="op">=</span> <span class="ide">v</span>[<span class="ide">sepPos</span> <span class="op">..</span> <span class="op">^</span><span class="num">1</span>]</div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> <span class="ide">k</span><span class="op">.</span><span class="ide">len</span> <span class="op">==</span> <span class="num">3</span> <span class="kwd">and</span> <span class="ide">k</span>[<span class="num">0</span>] <span class="op">==</span> 'f' <span class="kwd">and</span> <span class="ide">k</span>[<span class="num">1</span>] <span class="op">==</span> 'o' <span class="kwd">and</span> <span class="ide">k</span>[<span class="num">2</span>] <span class="op">==</span> 'o':</div></div><div class="line"><div class="line-content">    <span class="ide">foo</span> <span class="op">=</span> <span class="ide">char</span>(<span class="ide">b</span>[<span class="num">0</span>])</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">var</span> foo = 'x'
+<span class="hljs-keyword">for</span> v <span class="hljs-keyword">in</span> commandLineParams():
+  <span class="hljs-keyword">var</span> sepPos: <span class="hljs-type">int</span>
+  <span class="hljs-keyword">var</span> k, b: <span class="hljs-type">string</span>
+  <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span>(v.len &gt; <span class="hljs-number">3</span>) <span class="hljs-keyword">or</span> v[<span class="hljs-number">0</span>] != '-'  <span class="hljs-keyword">or</span> v[<span class="hljs-number">1</span>] != '-': <span class="hljs-keyword">continue</span>
+  <span class="hljs-keyword">if</span> v.len == <span class="hljs-number">6</span> <span class="hljs-keyword">and</span> v[<span class="hljs-number">0</span>] == 'h' <span class="hljs-keyword">and</span> v[<span class="hljs-number">1</span>] == 'e' <span class="hljs-keyword">and</span> v[<span class="hljs-number">2</span>] == 'l' <span class="hljs-keyword">and</span> v[<span class="hljs-number">3</span>] == 'p':
+    quit(apiExplained, <span class="hljs-number">0</span>)
+  <span class="hljs-keyword">if</span> len(v) == <span class="hljs-number">8</span> <span class="hljs-keyword">and</span> v[<span class="hljs-number">2</span>] == 'x' <span class="hljs-keyword">and</span> v[<span class="hljs-number">3</span>] == 'd' <span class="hljs-keyword">and</span> v[<span class="hljs-number">4</span>] == 'e' <span class="hljs-keyword">and</span> v[<span class="hljs-number">5</span>] == 'b' <span class="hljs-keyword">and</span> v[<span class="hljs-number">6</span>] == 'u' <span class="hljs-keyword">and</span> v[<span class="hljs-number">7</span>] == 'g':
+    quit(debuginfos, <span class="hljs-number">0</span>)
+  <span class="hljs-keyword">for</span> x <span class="hljs-keyword">in</span> <span class="hljs-number">2</span> .. v.len:
+    <span class="hljs-keyword">if</span> v[x] == '=':
+      sepPos = x
+      <span class="hljs-keyword">break</span>
+  k = v[<span class="hljs-number">2</span> ..&lt; sepPos]
+  b = v[sepPos .. ^<span class="hljs-number">1</span>]
+  <span class="hljs-keyword">if</span> k.len == <span class="hljs-number">3</span> <span class="hljs-keyword">and</span> k[<span class="hljs-number">0</span>] == 'f' <span class="hljs-keyword">and</span> k[<span class="hljs-number">1</span>] == 'o' <span class="hljs-keyword">and</span> k[<span class="hljs-number">2</span>] == 'o':
+    foo = <span class="hljs-type">char</span>(b[<span class="hljs-number">0</span>])</code></pre>
 <p>(From cliche repo)</p>
 <p>By contrast, Clim generates graceful, human-readable code, and handles edge cases for you.</p>
-<p>example, when you want <code>-O</code> to equal to <code>--optimize</code>, or <code>-x</code> to equal to <code>--checks</code>.
+<p>[^1]: For example, when you want <code>-O</code> to equal to <code>--optimize</code>, or <code>-x</code> to equal to <code>--checks</code>.
 [^2]: Arguments, subcommand, etc.</p>
-<h2>Todo</h2>
+<h2 id="readme-todo">Todo</h2>
 <ul>
-<li>[ ] Now, flags are implemented by parsing <code>--name</code> as <code>--name:true</code>. Should warn when <code>name</code> is not <code>bool</code>.</li>
+<li><input disabled="disabled" type="checkbox" /> Now, flags are implemented by parsing <code>--name</code> as <code>--name:true</code>. Should warn when <code>name</code> is not <code>bool</code>.</li>
 </ul>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/xjzh123/clim">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

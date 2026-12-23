@@ -1,277 +1,840 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>waku · Nim Package Directory</title>
+  <meta name="description" content="Implementation of the Waku protocol">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/waku.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="waku · Nim Package Directory">
+  <meta property="og:description" content="Implementation of the Waku protocol">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/waku.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/waku.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="waku · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="waku · Nim Package Directory">
+  <meta name="twitter:description" content="Implementation of the Waku protocol">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/waku.jpg">
+  <meta name="twitter:image:alt" content="waku · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">waku</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">peet-to-peer</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">communication</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">messaging</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">networking</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">cryptography</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">protocols</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Implementation of the Waku protocol</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install waku" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:waku"
+           data-pagefind-sort="catalog:2910" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">waku</h1>
+      <span class="version">0.42.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Implementation of the Waku protocol</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=peet-to-peer">peet-to-peer</a>
+      
+        <a class="tag" href="/?tag=communication">communication</a>
+      
+        <a class="tag" href="/?tag=messaging">messaging</a>
+      
+        <a class="tag" href="/?tag=networking">networking</a>
+      
+        <a class="tag" href="/?tag=cryptography">cryptography</a>
+      
+        <a class="tag" href="/?tag=protocols">protocols</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Nwaku</h1>
-<h2>Introduction</h2>
-<p>The nwaku repository implements Waku, and provides tools related to it.</p>
-<ul>
-<li>A Nim implementation of the <a href="https://specs.vac.dev/specs/waku/v2/waku-v2.html">Waku (v2) protocol</a>.</li>
-<li>CLI application <code>wakunode2</code> that allows you to run a Waku node.</li>
-<li>Examples of Waku usage.</li>
-<li>Various tests of above.</li>
-</ul>
-<p>For more details see the <a href="waku/README.md">source code</a></p>
-<h2>How to Build &amp; Run ( Linux, MacOS &amp; WSL )</h2>
-<p>These instructions are generic. For more detailed instructions, see the Waku source code above.</p>
-<h3>Prerequisites</h3>
-<p>The standard developer tools, including a C compiler, GNU Make, Bash, and Git. More information on these installations can be found <a href="https://docs.waku.org/guides/nwaku/build-source#install-dependencies">here</a>.</p>
-<h3>Wakunode</h3>
-<pre>  <code class="language-bash"># The first `make` invocation will update all Git submodules.
-# You&apos;ll run `make update` after each `git pull` in the future to keep those submodules updated.
-make wakunode2
-
-# Build with custom compilation flags. Do not use NIM_PARAMS unless you know what you are doing.
-# Replace with your own flags
-make wakunode2 NIMFLAGS=&quot;-d:chronicles_colors:none -d:disableMarchNative&quot;
-
-# Run with DNS bootstrapping
-./build/wakunode2 --dns-discovery --dns-discovery-url=DNS_BOOTSTRAP_NODE_URL
-
-# See available command line options
-./build/wakunode2 --help
-</code></pre>
-<p>To join the network, you need to know the address of at least one bootstrap node.
-Please refer to the <a href="https://github.com/waku-org/nwaku/blob/master/waku/README.md">Waku README</a> for more information.</p>
-<p>For more on how to run <code>wakunode2</code>, refer to:</p>
-<ul>
-<li>  <a href="https://docs.waku.org/guides/nwaku/build-source">Run using binaries</a></li>
-<li>  <a href="https://docs.waku.org/guides/nwaku/run-docker">Run using docker</a></li>
-<li>  <a href="https://docs.waku.org/guides/nwaku/run-docker-compose">Run using docker-compose</a></li>
-</ul>
-<h4>Issues</h4>
-<h5>WSL</h5>
-<p>If you encounter difficulties building the project on WSL, consider placing the project within WSL&apos;s filesystem, avoiding the <code>/mnt/</code> directory.</p>
-<h3>How to Build &amp; Run ( Windows )</h3>
-<p>Note: This is a work in progress. The current setup procedure is as follows:
-Goal: Get rid of windows specific procedures and make the build process the same as linux/macos.</p>
-<p>The current setup procedure is as follows:</p>
-<ol>
-<li>Clone the repository and checkout master branch</li>
-<li>Ensure prerequisites are installed (Make, GCC, MSYS2/MinGW)</li>
-<li>Run scripts/windows_setup.sh</li>
-</ol>
-<h3>Developing</h3>
-<h4>Nim Runtime</h4>
-<p>This repository is bundled with a Nim runtime that includes the necessary dependencies for the project.</p>
-<p>Before you can utilize the runtime you&apos;ll need to build the project, as detailed in a previous section.
-This will generate a <code>vendor</code> directory containing various dependencies, including the <code>nimbus-build-system</code> which has the bundled nim runtime.</p>
-<p>After successfully building the project, you may bring the bundled runtime into scope by running:</p>
-<pre>  <code class="language-bash">source env.sh
-</code></pre>
-<p>If everything went well, you should see your prompt suffixed with <code>[Nimbus env]$</code>. Now you can run <code>nim</code> commands as usual.</p>
-<h3>Waku Protocol Test Suite</h3>
-<pre>  <code class="language-bash"># Run all the Waku tests
-make test
-</code></pre>
-<h3>Building single test files</h3>
-<p>During development it is helpful to build and run a single test file.
-To support this make has a specific target:</p>
-<p>targets:</p>
-<ul>
-<li>  <code>build/&lt;relative path to your test file.nim&gt;</code></li>
-<li>  <code>test/&lt;relative path to your test file.nim&gt;</code></li>
-</ul>
-<p>Binary will be created as <code>&lt;path to your test file.nim&gt;.bin</code> under the <code>build</code> directory .</p>
-<pre>  <code class="language-bash"># Build and run your test file separately
-make test/tests/common/test_enr_builder.nim
-</code></pre>
-<h2>Formatting</h2>
-<p>Nim files are expected to be formatted using the <a href="https://github.com/arnetheduck/nph">  <code>nph</code></a> version present in <code>vendor/nph</code>.</p>
-<p>You can easily format file with the <code>make nph/&lt;relative path to nim&gt; file</code> command.
-For example:</p>
-<pre>  <code>make nph/waku/waku_core.nim
-</code></pre>
-<p>A convenient git hook is provided to automatically format file at commit time.
-Run the following command to install it:</p>
-<pre>  <code class="language-shell">make install-nph
-</code></pre>
-<h3>Examples</h3>
-<p>Examples can be found in the examples folder.
-This includes a fully featured chat example.</p>
-<h3>Tools</h3>
-<p>Different tools and their corresponding how-to guides can be found in the <code>tools</code> folder.</p>
-<h3>Bugs, Questions &amp; Features</h3>
-<p>For an inquiry, or if you would like to propose new features, feel free to <a href="https://github.com/waku-org/nwaku/issues/new">open a general issue</a>.</p>
-<p>For bug reports, please <a href="https://github.com/waku-org/nwaku/issues/new">tag your issue with the <code>bug</code> label</a>.</p>
-<p>If you believe the reported issue requires critical attention, please <a href="https://github.com/waku-org/nwaku/issues/new?labels=critical,bug">use the <code>critical</code> label</a> to assist with triaging.</p>
-<p>To get help, or participate in the conversation, join the <a href="https://discord.waku.org/">Waku Discord</a> server.</p>
-<h3>Docs</h3>
-<ul>
-<li>  <a href="https://waku-org.github.io/waku-rest-api/">REST API Documentation</a></li>
-</ul>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        Apache License 2.0
-                    </p>
-                
-
-                
-                    <p> <a href="https://github.com/waku-org/nwaku">Project website</a> </p>
-                
-
-                
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use waku">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
             </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install waku">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/waku-org/nwaku">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
         </div>
-    </div>
-</div>
-</div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Status Research &amp; Development GmbH</dd>
+          <dt>Owner</dt> <dd>waku-org</dd>
+          <dt>License</dt> <dd>Apache License 2.0</dd>
+          <dt>Last commit</dt> <dd>2026-12-23</dd>
+          <dt>Stars</dt> <dd>249</dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">22,606</a></dd>
+          <dt>Forks</dt> <dd>94</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.42.0">v0.42.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/waku-org/nwaku/blob/HEAD/logos_delivery.nimble">logos_delivery.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (5)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.2.12</a></li>
+            
+              <li><a href="/pkg/ffi.html">https://github.com/logos-messaging/nim-ffi#d98f77141de9c95c0c543d191a79aee18e7536a4</a></li>
+            
+              <li><a href="/pkg/brokers.html">https://github.com/NagyZoltanPeter/nim-brokers.git#02d6f4bb26c94a44a80383f8827fd59b4e32e97f</a></li>
+            
+              <li>https://github.com/logos-co/nim-libp2p-mix#ed6a72a990143cfc6b667223c7d0c38e408b348e</li>
+            
+              <li>https://github.com/logos-co/mix-rln-spam-protection-plugin#39014a0ae679f125a8eeea4aa3928c3c67ec59ce</li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>68</span></a>
+        
+        <a href="https://github.com/waku-org/nwaku/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/waku-org/nwaku/stargazers">249</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/waku-org/nwaku/forks">94</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/waku-org/nwaku/issues">69</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/waku-org/nwaku/pulls">35</a></dd></div>
+  </dl>
+  <p>Repository created 2020-04-28. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+    <p><a href="#releases">22,606 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+  
+  
+  <p>No historical observations available yet.</p>
+</section>
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <div class="download-summary">
+        <div>
+          <h2>Release file downloads</h2>
+          <strong>22,606</strong>
+          <span>All versions · all time</span>
+        </div>
+        
+          <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="19.02149871715474 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="5.573741484561621 100" stroke-dashoffset="-19.02149871715474" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="75.40475979828364 100" stroke-dashoffset="-24.595240201716358" transform="rotate(-90 51 51)"/>
+            
+          </svg>
+          <dl class="split-key">
+            <div><dt>v0.41.1</dt><dd>19.0%</dd></div><div><dt>v0.39.2</dt><dd>5.6%</dd></div><div><dt>Other versions</dt><dd>75.4%</dd></div>
+          </dl>
+        
       </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+      <p>GitHub release files only. Excludes automatic source archives and doesn’t measure installs.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th><th>Share</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/nightly">nightly</a> <small>Pre-release</small><time datetime="2026-12-23">2026-12-23</time></td>
+          <td>2026-12-23</td>
+          <td>7</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.42.0">v0.42.0</a><time datetime="2026-12-18">2026-12-18</time></td>
+          <td>2026-12-18</td>
+          <td>634</td>
+          <td>2.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.42.0-rc.1">v0.42.0-rc.1</a> <small>Pre-release</small><time datetime="2026-12-18">2026-12-18</time></td>
+          <td>2026-12-18</td>
+          <td>12</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.42.0-rc.0">v0.42.0-rc.0</a> <small>Pre-release</small><time datetime="2026-12-15">2026-12-15</time></td>
+          <td>2026-12-15</td>
+          <td>20</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.41.1">v0.41.1</a><time datetime="2026-11-30">2026-11-30</time></td>
+          <td>2026-11-30</td>
+          <td>4,300</td>
+          <td>19.0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.41.0">v0.41.0</a><time datetime="2026-11-27">2026-11-27</time></td>
+          <td>2026-11-27</td>
+          <td>23</td>
+          <td>0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.41.0-rc.2">v0.41.0-rc.2</a> <small>Pre-release</small><time datetime="2026-11-24">2026-11-24</time></td>
+          <td>2026-11-24</td>
+          <td>24</td>
+          <td>0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.41.0-rc.1">v0.41.0-rc.1</a> <small>Pre-release</small><time datetime="2026-11-24">2026-11-24</time></td>
+          <td>2026-11-24</td>
+          <td>24</td>
+          <td>0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.41.0-rc.0">v0.41.0-rc.0</a> <small>Pre-release</small><time datetime="2026-11-23">2026-11-23</time></td>
+          <td>2026-11-23</td>
+          <td>25</td>
+          <td>0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.40.0">v0.40.0</a><time datetime="2026-11-13">2026-11-13</time></td>
+          <td>2026-11-13</td>
+          <td>36</td>
+          <td>0.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.40.0-rc.3">v0.40.0-rc.3</a> <small>Pre-release</small><time datetime="2026-11-12">2026-11-12</time></td>
+          <td>2026-11-12</td>
+          <td>31</td>
+          <td>0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.40.0-rc.2">v0.40.0-rc.2</a> <small>Pre-release</small><time datetime="2026-11-10">2026-11-10</time></td>
+          <td>2026-11-10</td>
+          <td>36</td>
+          <td>0.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.40.0-rc.1">v0.40.0-rc.1</a> <small>Pre-release</small><time datetime="2026-11-04">2026-11-04</time></td>
+          <td>2026-11-04</td>
+          <td>43</td>
+          <td>0.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.40.0-rc.0">v0.40.0-rc.0</a> <small>Pre-release</small><time datetime="2026-10-27">2026-10-27</time></td>
+          <td>2026-10-27</td>
+          <td>67</td>
+          <td>0.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.39.2">v0.39.2</a><time datetime="2026-10-13">2026-10-13</time></td>
+          <td>2026-10-13</td>
+          <td>1,260</td>
+          <td>5.6%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.39.2-rc.1">v0.39.2-rc.1</a> <small>Pre-release</small><time datetime="2026-10-13">2026-10-13</time></td>
+          <td>2026-10-13</td>
+          <td>55</td>
+          <td>0.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.39.1">v0.39.1</a><time datetime="2026-10-06">2026-10-06</time></td>
+          <td>2026-10-06</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.39.0">v0.39.0</a><time datetime="2026-09-30">2026-09-30</time></td>
+          <td>2026-09-30</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.38.1">v0.38.1</a><time datetime="2026-05-11">2026-05-11</time></td>
+          <td>2026-05-11</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.38.0">v0.38.0</a><time datetime="2026-04-10">2026-04-10</time></td>
+          <td>2026-04-10</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.37.4">v0.37.4</a><time datetime="2026-04-07">2026-04-07</time></td>
+          <td>2026-04-07</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.37.3">v0.37.3</a><time datetime="2026-03-26">2026-03-26</time></td>
+          <td>2026-03-26</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.37.2">v0.37.2</a><time datetime="2026-03-20">2026-03-20</time></td>
+          <td>2026-03-20</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.37.1">v0.37.1</a><time datetime="2026-03-12">2026-03-12</time></td>
+          <td>2026-03-12</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.37.0-beta">v0.37.0-beta</a><time datetime="2025-11-19">2025-11-19</time></td>
+          <td>2025-11-19</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.36.0">v0.36.0</a><time datetime="2025-07-15">2025-07-15</time></td>
+          <td>2025-07-15</td>
+          <td>221</td>
+          <td>1.0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.35.1">v0.35.1</a><time datetime="2025-04-08">2025-04-08</time></td>
+          <td>2025-04-08</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.35.0">v0.35.0</a><time datetime="2025-03-11">2025-03-11</time></td>
+          <td>2025-03-11</td>
+          <td>298</td>
+          <td>1.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.34.0">v0.34.0</a><time datetime="2024-12-09">2024-12-09</time></td>
+          <td>2024-12-09</td>
+          <td>297</td>
+          <td>1.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.33.1">v0.33.1</a><time datetime="2024-10-03">2024-10-03</time></td>
+          <td>2024-10-03</td>
+          <td>275</td>
+          <td>1.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.33.0">v0.33.0</a><time datetime="2024-09-30">2024-09-30</time></td>
+          <td>2024-09-30</td>
+          <td>277</td>
+          <td>1.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.32.0">v0.32.0</a><time datetime="2024-08-30">2024-08-30</time></td>
+          <td>2024-08-30</td>
+          <td>308</td>
+          <td>1.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.31.1">v0.31.1</a><time datetime="2024-08-19">2024-08-19</time></td>
+          <td>2024-08-19</td>
+          <td>517</td>
+          <td>2.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.31.0">v0.31.0</a><time datetime="2024-07-30">2024-07-30</time></td>
+          <td>2024-07-30</td>
+          <td>290</td>
+          <td>1.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.30.2">v0.30.2</a><time datetime="2024-07-08">2024-07-08</time></td>
+          <td>2024-07-08</td>
+          <td>513</td>
+          <td>2.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.30.1">v0.30.1</a><time datetime="2024-07-02">2024-07-02</time></td>
+          <td>2024-07-02</td>
+          <td>500</td>
+          <td>2.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.29.0">v0.29.0</a><time datetime="2024-06-19">2024-06-19</time></td>
+          <td>2024-06-19</td>
+          <td>472</td>
+          <td>2.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.28.0">v0.28.0</a><time datetime="2024-05-22">2024-05-22</time></td>
+          <td>2024-05-22</td>
+          <td>531</td>
+          <td>2.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.27.0">v0.27.0</a><time datetime="2024-04-19">2024-04-19</time></td>
+          <td>2024-04-19</td>
+          <td>488</td>
+          <td>2.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.26.0">v0.26.0</a><time datetime="2024-03-11">2024-03-11</time></td>
+          <td>2024-03-11</td>
+          <td>518</td>
+          <td>2.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.25.0">v0.25.0</a><time datetime="2024-02-14">2024-02-14</time></td>
+          <td>2024-02-14</td>
+          <td>525</td>
+          <td>2.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.24.0">v0.24.0</a><time datetime="2024-01-23">2024-01-23</time></td>
+          <td>2024-01-23</td>
+          <td>540</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.23.0">v0.23.0</a><time datetime="2023-12-20">2023-12-20</time></td>
+          <td>2023-12-20</td>
+          <td>488</td>
+          <td>2.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.22.0">v0.22.0</a><time datetime="2023-11-15">2023-11-15</time></td>
+          <td>2023-11-15</td>
+          <td>262</td>
+          <td>1.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.21.3">v0.21.3</a><time datetime="2023-11-09">2023-11-09</time></td>
+          <td>2023-11-09</td>
+          <td>258</td>
+          <td>1.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.21.2">v0.21.2</a><time datetime="2023-11-07">2023-11-07</time></td>
+          <td>2023-11-07</td>
+          <td>255</td>
+          <td>1.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.21.1">v0.21.1</a><time datetime="2023-10-26">2023-10-26</time></td>
+          <td>2023-10-26</td>
+          <td>262</td>
+          <td>1.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.21.0">v0.21.0</a><time datetime="2023-10-18">2023-10-18</time></td>
+          <td>2023-10-18</td>
+          <td>262</td>
+          <td>1.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.20.0">v0.20.0</a><time datetime="2023-09-14">2023-09-14</time></td>
+          <td>2023-09-14</td>
+          <td>271</td>
+          <td>1.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.19.0">v0.19.0</a><time datetime="2023-08-16">2023-08-16</time></td>
+          <td>2023-08-16</td>
+          <td>269</td>
+          <td>1.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.18.0">v0.18.0</a><time datetime="2023-06-13">2023-06-13</time></td>
+          <td>2023-06-13</td>
+          <td>546</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.17.0">v0.17.0</a><time datetime="2023-05-17">2023-05-17</time></td>
+          <td>2023-05-17</td>
+          <td>172</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.16.0">v0.16.0</a><time datetime="2023-03-15">2023-03-15</time></td>
+          <td>2023-03-15</td>
+          <td>344</td>
+          <td>1.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.15.0">v0.15.0</a><time datetime="2023-02-14">2023-02-14</time></td>
+          <td>2023-02-14</td>
+          <td>584</td>
+          <td>2.6%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.14.0">v0.14.0</a><time datetime="2023-01-16">2023-01-16</time></td>
+          <td>2023-01-16</td>
+          <td>176</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.13.0">v0.13.0</a><time datetime="2022-11-15">2022-11-15</time></td>
+          <td>2022-11-15</td>
+          <td>1,000</td>
+          <td>4.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.12.0">v0.12.0</a><time datetime="2022-10-06">2022-10-06</time></td>
+          <td>2022-10-06</td>
+          <td>98</td>
+          <td>0.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.11">v0.11</a><time datetime="2022-08-15">2022-08-15</time></td>
+          <td>2022-08-15</td>
+          <td>789</td>
+          <td>3.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.10">v0.10</a><time datetime="2022-06-14">2022-06-14</time></td>
+          <td>2022-06-14</td>
+          <td>178</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.9">v0.9</a><time datetime="2022-03-31">2022-03-31</time></td>
+          <td>2022-03-31</td>
+          <td>1,114</td>
+          <td>4.9%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.8">v0.8</a><time datetime="2022-03-03">2022-03-03</time></td>
+          <td>2022-03-03</td>
+          <td>183</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.7">v0.7</a> <small>Pre-release</small><time datetime="2022-01-18">2022-01-18</time></td>
+          <td>2022-01-18</td>
+          <td>1,258</td>
+          <td>5.6%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.6">v0.6</a> <small>Pre-release</small><time datetime="2021-11-04">2021-11-04</time></td>
+          <td>2021-11-04</td>
+          <td>295</td>
+          <td>1.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.5">v0.5</a> <small>Pre-release</small><time datetime="2021-07-23">2021-07-23</time></td>
+          <td>2021-07-23</td>
+          <td>184</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.4">v0.4</a> <small>Pre-release</small><time datetime="2021-06-10">2021-06-10</time></td>
+          <td>2021-06-10</td>
+          <td>191</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.3">v0.3</a> <small>Pre-release</small><time datetime="2021-05-12">2021-05-12</time></td>
+          <td>2021-05-12</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.2">v0.2</a> <small>Pre-release</small><time datetime="2021-01-06">2021-01-06</time></td>
+          <td>2021-01-06</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/logos-messaging/logos-delivery/releases/tag/v0.1">v0.1</a> <small>Pre-release</small><time datetime="2020-11-30">2020-11-30</time></td>
+          <td>2020-11-30</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/waku-org/nwaku/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-logos-delivery">Logos Delivery</h1>
+<p><a href="https://github.com/logos-messaging/logos-delivery/actions/workflows/ci.yml?query=branch%3Amaster+event%3Apush"><img src="https://github.com/logos-messaging/logos-delivery/actions/workflows/ci.yml/badge.svg?branch=master&amp;event=push" alt="ci" loading="lazy" /></a>
+<a href="https://github.com/logos-messaging/logos-delivery/actions/workflows/ci-daily.yml?query=event%3Aschedule"><img src="https://github.com/logos-messaging/logos-delivery/actions/workflows/ci-daily.yml/badge.svg?event=schedule" alt="Daily CI" loading="lazy" /></a>
+<a href="https://github.com/logos-messaging/logos-delivery/actions/workflows/pre-release.yml?query=event%3Aschedule"><img src="https://github.com/logos-messaging/logos-delivery/actions/workflows/pre-release.yml/badge.svg?event=schedule" alt="Nightly pre-release" loading="lazy" /></a></p>
+<h2 id="readme-introduction">Introduction</h2>
+<p>This implements a set of libp2p protocols aimed at
+private communication.</p>
+<ul>
+<li>Nim implementation of <a href="https://github.com/logos-co/logos-lips/tree/master/docs/messaging">these specs</a>.</li>
+<li>C library that exposes the implemented protocols.</li>
+<li>CLI application that allows you to run a logos-delivery node.</li>
+<li>Examples.</li>
+<li>Tests for all of the above.</li>
+</ul>
+<p>For more details see the <a href="https://github.com/waku-org/nwaku/blob/HEAD/logos_delivery/waku/README.md">source code</a></p>
+<h2 id="readme-how-to-build--run--linux-macos--wsl-">How to Build &amp; Run ( Linux, MacOS &amp; WSL )</h2>
+<p>These instructions are generic. For more detailed instructions, see the source code above.</p>
+<p>Recommended and tested toolchain versions (these are installed when you follow the build instructions below):</p>
+<ul>
+<li>Nim 2.2.12: installed by Nimble from the <code>nim</code> entry in <code>nimble.lock</code>. The package accepts newer Nim releases, and CI also tests the release that <code>.github/actions/nim-config</code> sets for the <code>nim-latest</code> configs.</li>
+<li>Nimble: <code>make nimble</code> installs the pin from <code>logos_delivery.nimble</code>. Check it with <code>nimble --version</code>.</li>
+</ul>
+<p><code>make</code> runs the pinned Nimble itself. To use it in a shell:</p>
+<pre><code><span class="hljs-built_in">export</span> PATH=<span class="hljs-string">"<span class="hljs-subst">$(make print-nimble-path)</span>:<span class="hljs-variable">$PATH</span>"</span></code></pre>
+<h3 id="readme-prerequisites">Prerequisites</h3>
+<ul>
+<li>The standard developer tools: a C/C++ compiler, GNU Make, Bash and Git.</li>
+<li>CMake.</li>
+<li>Rust (<code>rustc</code> and <code>cargo</code>).</li>
+</ul>
+<blockquote>
+<p>Some distributions (Fedora, for example) don't ship the <code>which</code> utility by default. The Makefile relies on it, so install it separately.</p>
+</blockquote>
+<h3 id="readme-node">Node</h3>
+<pre><code><span class="hljs-comment"># The first `make` invocation will initialize the local dependency state.</span>
+make logosdeliverynode
+
+<span class="hljs-comment"># Build with custom compilation flags. Do not use NIM_PARAMS unless you know what you are doing.</span>
+<span class="hljs-comment"># Replace with your own flags</span>
+make logosdeliverynode NIMFLAGS=<span class="hljs-string">"-d:chronicles_colors:none -d:disableMarchNative"</span>
+
+<span class="hljs-comment"># Run with DNS bootstrapping</span>
+./build/logosdeliverynode <span class="hljs-attr">--dns-discovery-url</span>=DNS_BOOTSTRAP_NODE_URL
+
+<span class="hljs-comment"># See available command line options</span>
+./build/logosdeliverynode <span class="hljs-attr">--help</span></code></pre>
+<p>To join the network, you need to know the address of at least one bootstrap node.
+Please refer to the <a href="https://github.com/logos-messaging/logos-delivery/blob/master/logos_delivery/waku/README.md">Waku README</a> for more information.</p>
+<p>For more on running a node, refer to the guides below. They were written for nwaku and still use the old <code>wakunode2</code> binary name:</p>
+<ul>
+<li><a href="https://docs.waku.org/run-node/build-source">Run using binaries</a></li>
+<li><a href="https://docs.waku.org/run-node/run-docker">Run using docker</a></li>
+<li><a href="https://docs.waku.org/run-node/run-docker-compose">Run using docker-compose</a></li>
+</ul>
+<h4 id="readme-issues">Issues</h4>
+<h5 id="readme-wsl">WSL</h5>
+<p>If you encounter difficulties building the project on WSL, consider placing the project within WSL's filesystem, avoiding the <code>/mnt/</code> directory.</p>
+<h2 id="readme-how-to-build--run--windows-">How to Build &amp; Run ( Windows )</h2>
+<h4 id="readme-1-install-required-tools">1. Install Required Tools</h4>
+<ul>
+<li><strong>Git Bash Terminal</strong>: Download and install from <a href="https://git-scm.com/download/win">https://git-scm.com/download/win</a>  </li>
+<li><strong>MSYS2</strong>:<br />a. Download installer from <a href="https://www.msys2.org/">https://www.msys2.org</a><br />b. Install at "C:" (default location). Remove/rename the msys folder in case of previous installation.
+c. Use the mingw64 terminal from msys64 directory for package installation.</li>
+</ul>
+<h4 id="readme-2-install-dependencies">2. Install Dependencies</h4>
+<p>Open MSYS2 mingw64 terminal and run the following one-by-one :</p>
+<pre><code>pacman <span class="hljs-attr">-Syu</span> <span class="hljs-attr">--noconfirm</span>  
+pacman <span class="hljs-attr">-S</span> <span class="hljs-attr">--noconfirm</span> <span class="hljs-attr">--needed</span> mingw-w64-x86_64-toolchain  
+pacman <span class="hljs-attr">-S</span> <span class="hljs-attr">--noconfirm</span> <span class="hljs-attr">--needed</span> base-devel make cmake  
+pacman <span class="hljs-attr">-S</span> <span class="hljs-attr">--noconfirm</span> <span class="hljs-attr">--needed</span> mingw-w64-x86_64-cmake  
+pacman <span class="hljs-attr">-S</span> <span class="hljs-attr">--noconfirm</span> <span class="hljs-attr">--needed</span> mingw-w64-x86_64-rust  
+pacman <span class="hljs-attr">-S</span> <span class="hljs-attr">--noconfirm</span> <span class="hljs-attr">--needed</span> mingw-w64-x86_64-zlib  
+pacman <span class="hljs-attr">-S</span> <span class="hljs-attr">--noconfirm</span> <span class="hljs-attr">--needed</span> mingw-w64-x86_64-openssl  
+pacman <span class="hljs-attr">-S</span> <span class="hljs-attr">--noconfirm</span> <span class="hljs-attr">--needed</span> mingw-w64-x86_64-python
+pacman <span class="hljs-attr">-S</span> <span class="hljs-attr">--noconfirm</span> <span class="hljs-attr">--needed</span> mingw-w64-x86_64-nasm</code></pre>
+<p>On Windows, <code>make</code> installs the pinned Nimble from its prebuilt release and lets Nimble install Nim during dependency setup, so no Nim needs to be on PATH.</p>
+<p>Verify before building:</p>
+<pre><code><span class="hljs-built_in">which</span> gcc g++ make cmake cargo rustc python nasm</code></pre>
+<h4 id="readme-3-build-logosdeliverynode">3. Build logosdeliverynode</h4>
+<ul>
+<li>Open Git Bash as administrator  </li>
+<li>clone the repository and cd into it</li>
+<li>Execute: <code>./scripts/build_windows.sh</code></li>
+<li>Pass a target to build only one, for example <code>./scripts/build_windows.sh liblogosdelivery</code>. CI runs this same script.</li>
+</ul>
+<h4 id="readme-4-troubleshooting">4. Troubleshooting</h4>
+<p>If <code>logosdeliverynode.exe</code> or <code>liblogosdelivery</code> isn't generated:  </p>
+<ul>
+<li><strong>Missing Dependencies</strong>: Verify with:<br /><code>which make cmake gcc g++ rustc cargo python nasm</code><br />If missing, revisit Step 2 or ensure MSYS2 is at <code>C:\</code>  </li>
+<li><strong>Installation Conflicts</strong>: Remove existing MinGW/MSYS2/Git Bash installations and perform fresh install</li>
+</ul>
+<h2 id="readme-developing">Developing</h2>
+<h3 id="readme-nim-and-dependencies">Nim and dependencies</h3>
+<p>The first <code>make</code> run installs Nim into <code>~/.nim/nim-&lt;version&gt;</code> (linked from <code>~/.nimble/bin</code>) unless the right version is already on PATH, and installs the project dependencies into <code>nimbledeps/pkgs2</code>.</p>
+<h3 id="readme-test-suite">Test Suite</h3>
+<pre><code><span class="hljs-comment"># Run all the tests</span>
+make <span class="hljs-built_in">test</span>
+
+<span class="hljs-comment"># Run a specific test file</span>
+make <span class="hljs-built_in">test</span> &lt;test_file_path&gt;
+<span class="hljs-comment"># e.g. : make test tests/app/test_all.nim</span>
+
+<span class="hljs-comment"># Run a specific test name from a specific test file</span>
+make <span class="hljs-built_in">test</span> &lt;test_file_path&gt; &lt;test_name&gt;
+<span class="hljs-comment"># e.g. : make test tests/app/test_all.nim "node setup is successful with default configuration"</span></code></pre>
+<h3 id="readme-building-single-test-files">Building single test files</h3>
+<p><code>make test &lt;file&gt;</code> builds the file to <code>build/&lt;file&gt;.bin</code> and runs it. To re-run it without rebuilding, run the binary directly:</p>
+<pre><code>make <span class="hljs-built_in">test</span> tests/common/test_enr_builder.nim
+./build/tests/common/test_enr_builder.nim.bin</code></pre>
+<h3 id="readme-testing-against-js-waku">Testing against <code>js-waku</code></h3>
+<p>Refer to <a href="https://github.com/logos-messaging/logos-delivery-js/tree/master/packages/tests">logos-delivery-js repo</a> for instructions.</p>
+<h2 id="readme-formatting">Formatting</h2>
+<p>Nim files are expected to be formatted using <a href="https://github.com/arnetheduck/nph"><code>nph</code></a>. <code>make build-nph</code> installs one if it is not already on your PATH.</p>
+<p>To format a single file, run <code>make nph/&lt;path to the .nim file&gt;</code>.
+For example:</p>
+<pre><code>make nph/logos_delivery/waku/waku_core.nim
+</code></pre>
+<p>A pre-commit hook is provided to format staged files at commit time.
+Run the following command to install it:</p>
+<pre><code>make install-nph</code></pre>
+<h2 id="readme-examples">Examples</h2>
+<p>Examples can be found in the <code>examples</code> folder.
+The chat apps (<code>chat2</code>, <code>chat2mix</code>, <code>chat2bridge</code>) live in <code>apps</code>.</p>
+<h2 id="readme-tools">Tools</h2>
+<p>Tools such as <code>wakucanary</code>, <code>networkmonitor</code> and <code>liteprotocoltester</code> live in the <code>apps</code> folder, each with its own README. <code>tools/rln_keystore_generator</code> holds the RLN keystore generator.</p>
+<h2 id="readme-bugs-questions--features">Bugs, Questions &amp; Features</h2>
+<p>For an inquiry, or if you would like to propose new features, feel free to <a href="https://github.com/logos-messaging/logos-delivery/issues/new">open a general issue</a>.</p>
+<p>For bug reports, please <a href="https://github.com/logos-messaging/logos-delivery/issues/new?labels=bug">tag your issue with the <code>bug</code> label</a>.</p>
+<p>If you believe the reported issue requires critical attention, please <a href="https://github.com/logos-messaging/logos-delivery/issues/new?labels=critical,bug">use the <code>critical</code> label</a> to assist with triaging.</p>
+<p>To get help, or participate in the conversation, join the <a href="https://discord.gg/logosnetwork">Logos Discord</a> server.</p>
+<h2 id="readme-docs">Docs</h2>
+<ul>
+<li><a href="https://logos-messaging.github.io/logos-delivery-rest-api/">REST API Documentation</a></li>
+</ul>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

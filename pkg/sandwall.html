@@ -1,0 +1,787 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>sandwall · Nim Package Directory</title>
+  <meta name="description" content="A process-level filesystem sandbox backed by OS-native primitives (Landlock, Seatbelt, Windows ACLs)">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/sandwall.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="sandwall · Nim Package Directory">
+  <meta property="og:description" content="A process-level filesystem sandbox backed by OS-native primitives (Landlock, Seatbelt, Windows ACLs)">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/sandwall.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/sandwall.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="sandwall · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="sandwall · Nim Package Directory">
+  <meta name="twitter:description" content="A process-level filesystem sandbox backed by OS-native primitives (Landlock, Seatbelt, Windows ACLs)">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/sandwall.jpg">
+  <meta name="twitter:image:alt" content="sandwall · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  
+  <script src="/js/app.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:sandwall"
+           data-pagefind-sort="catalog:2349" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">sandwall</h1>
+      <span class="version">0.5.41</span>
+      
+      
+    </div>
+    <p>A process-level filesystem sandbox backed by OS-native primitives (Landlock, Seatbelt, Windows ACLs)</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=landlock">landlock</a>
+      
+        <a class="tag" href="/?tag=seatbelt">seatbelt</a>
+      
+        <a class="tag" href="/?tag=sandbox">sandbox</a>
+      
+        <a class="tag" href="/?tag=security">security</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
+            
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use sandwall">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install sandwall">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/capocasa/sandwall">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Carlo Capocasa</dd>
+          <dt>Owner</dt> <dd>capocasa</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-12-21</dd>
+          <dt>Stars</dt> <dd>1</dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">126</a></dd>
+          <dt>Forks</dt> <dd>0</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.37">0.5.37</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/capocasa/sandwall/blob/HEAD/sandwall.nimble">sandwall.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/threecode.html">threecode</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>37</span></a>
+        
+        <a href="https://github.com/capocasa/sandwall/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/capocasa/sandwall/stargazers">1</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/capocasa/sandwall/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/capocasa/sandwall/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/capocasa/sandwall/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2026-07-29. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+    <p><a href="#releases">126 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+  
+  
+  <p>No historical observations available yet.</p>
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <div class="download-summary">
+        <div>
+          <h2>Release file downloads</h2>
+          <strong>126</strong>
+          <span>All versions · all time</span>
+        </div>
+        
+          <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="4.761904761904762 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="4.761904761904762 100" stroke-dashoffset="-4.761904761904762" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="90.47619047619048 100" stroke-dashoffset="-9.523809523809524" transform="rotate(-90 51 51)"/>
+            
+          </svg>
+          <dl class="split-key">
+            <div><dt>0.5.15</dt><dd>4.8%</dd></div><div><dt>0.5.7</dt><dd>4.8%</dd></div><div><dt>Other versions</dt><dd>90.5%</dd></div>
+          </dl>
+        
+      </div>
+      <p>GitHub release files only. Excludes automatic source archives and doesn’t measure installs.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th><th>Share</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.37">0.5.37</a><time datetime="2026-12-17">2026-12-17</time></td>
+          <td>2026-12-17</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.36">0.5.36</a><time datetime="2026-12-17">2026-12-17</time></td>
+          <td>2026-12-17</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.35">0.5.35</a><time datetime="2026-12-17">2026-12-17</time></td>
+          <td>2026-12-17</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.34">0.5.34</a><time datetime="2026-12-17">2026-12-17</time></td>
+          <td>2026-12-17</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.33">0.5.33</a><time datetime="2026-12-17">2026-12-17</time></td>
+          <td>2026-12-17</td>
+          <td>4</td>
+          <td>3.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.32">0.5.32</a><time datetime="2026-12-17">2026-12-17</time></td>
+          <td>2026-12-17</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.30">0.5.30</a><time datetime="2026-12-13">2026-12-13</time></td>
+          <td>2026-12-13</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.29">0.5.29</a><time datetime="2026-12-13">2026-12-13</time></td>
+          <td>2026-12-13</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.28">0.5.28</a><time datetime="2026-12-13">2026-12-13</time></td>
+          <td>2026-12-13</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.27">0.5.27</a><time datetime="2026-12-13">2026-12-13</time></td>
+          <td>2026-12-13</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.26">0.5.26</a><time datetime="2026-12-13">2026-12-13</time></td>
+          <td>2026-12-13</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.25">0.5.25</a><time datetime="2026-12-10">2026-12-10</time></td>
+          <td>2026-12-10</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.24">0.5.24</a><time datetime="2026-12-09">2026-12-09</time></td>
+          <td>2026-12-09</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.23">0.5.23</a><time datetime="2026-12-08">2026-12-08</time></td>
+          <td>2026-12-08</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.22">0.5.22</a><time datetime="2026-12-07">2026-12-07</time></td>
+          <td>2026-12-07</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.21">0.5.21</a><time datetime="2026-12-03">2026-12-03</time></td>
+          <td>2026-12-03</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.20">0.5.20</a><time datetime="2026-12-01">2026-12-01</time></td>
+          <td>2026-12-01</td>
+          <td>4</td>
+          <td>3.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.19">0.5.19</a><time datetime="2026-11-25">2026-11-25</time></td>
+          <td>2026-11-25</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.18">0.5.18</a><time datetime="2026-11-25">2026-11-25</time></td>
+          <td>2026-11-25</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.17">0.5.17</a><time datetime="2026-11-25">2026-11-25</time></td>
+          <td>2026-11-25</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.15">0.5.15</a><time datetime="2026-11-20">2026-11-20</time></td>
+          <td>2026-11-20</td>
+          <td>6</td>
+          <td>4.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.14">0.5.14</a><time datetime="2026-11-11">2026-11-11</time></td>
+          <td>2026-11-11</td>
+          <td>4</td>
+          <td>3.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.13">0.5.13</a><time datetime="2026-11-09">2026-11-09</time></td>
+          <td>2026-11-09</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.12">0.5.12</a><time datetime="2026-10-19">2026-10-19</time></td>
+          <td>2026-10-19</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.11">0.5.11</a><time datetime="2026-10-15">2026-10-15</time></td>
+          <td>2026-10-15</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.10">0.5.10</a><time datetime="2026-10-14">2026-10-14</time></td>
+          <td>2026-10-14</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.9">0.5.9</a><time datetime="2026-10-12">2026-10-12</time></td>
+          <td>2026-10-12</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.8">0.5.8</a><time datetime="2026-09-16">2026-09-16</time></td>
+          <td>2026-09-16</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.7">0.5.7</a><time datetime="2026-09-11">2026-09-11</time></td>
+          <td>2026-09-11</td>
+          <td>6</td>
+          <td>4.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.6">0.5.6</a><time datetime="2026-09-11">2026-09-11</time></td>
+          <td>2026-09-11</td>
+          <td>6</td>
+          <td>4.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.4">0.5.4</a><time datetime="2026-08-18">2026-08-18</time></td>
+          <td>2026-08-18</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.2">0.5.2</a><time datetime="2026-08-16">2026-08-16</time></td>
+          <td>2026-08-16</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.5.1">0.5.1</a><time datetime="2026-08-16">2026-08-16</time></td>
+          <td>2026-08-16</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.2.7">0.2.7</a><time datetime="2026-08-13">2026-08-13</time></td>
+          <td>2026-08-13</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.2.6">0.2.6</a><time datetime="2026-08-11">2026-08-11</time></td>
+          <td>2026-08-11</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.2.5">0.2.5</a><time datetime="2026-08-10">2026-08-10</time></td>
+          <td>2026-08-10</td>
+          <td>3</td>
+          <td>2.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/capocasa/sandwall/releases/tag/0.2.4">0.2.4</a><time datetime="2026-08-08">2026-08-08</time></td>
+          <td>2026-08-08</td>
+          <td>6</td>
+          <td>4.8%</td>
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/capocasa/sandwall/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-sandwall">sandwall</h1>
+<p>A process sandbox for Nim, backed by OS-native primitives: Linux
+<a href="https://docs.kernel.org/userspace-api/landlock.html">Landlock</a> plus a
+network-namespace egress fence, and macOS
+<a href="https://developer.apple.com/library/archive/documentation/Security/Conceptual/SecureCodingGuide/Articles/Sandboxing.html">Seatbelt</a>.
+Restrict a process (and every child it spawns) to a fixed set of writable
+paths and a fixed set of connectable hosts. No root, no container, no
+helper binary, ~no runtime cost.</p>
+<p>Both backends use the same mechanism shape: an unprivileged process applies
+a restriction to itself, and the kernel enforces it on every syscall from
+the thread and all of its descendants. <code>mv</code>, <code>tee</code>, <code>rm -rf</code>, a rogue build
+script, it doesn't matter, the kernel checks every write.</p>
+<h2 id="readme-two-layers-one-call">Two layers, one call</h2>
+<pre><code>restrict(rules)            <span class="hljs-comment"># parsed policy: fs rules first, then the net wall</span>
+forkNimbox / exec          <span class="hljs-comment"># fork a child, where you restrict() then exec()</span></code></pre>
+<p><code>restrict</code> locks the current thread down: filesystem access per the
+policy's path rules, network egress per its host rules. <code>forkNimbox</code> +
+<code>exec</code> run a sandboxed child. The low-level
+<code>restrict(writable, read, denied)</code> form is still there when you want to
+skip the policy layer.</p>
+<h2 id="readme-platform-status">Platform status</h2>
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>Filesystem</th>
+<th>Network fence</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Linux</td>
+<td>Landlock</td>
+<td>netns (fresh namespace, loopback only) + allowlist proxy</td>
+</tr>
+<tr>
+<td>macOS</td>
+<td>Seatbelt <code>sandbox_init_with_parameters</code></td>
+<td>Seatbelt loopback-only + allowlist proxy</td>
+</tr>
+<tr>
+<td>Windows</td>
+<td>Dedicated local user + DACL grants</td>
+<td>WFP fence (after <code>sandwall setup</code>): loopback-only + allowlist proxy; without setup: open + warning</td>
+</tr>
+</tbody></table>
+<p>The Linux and macOS backends confine the calling thread via kernel hooks
+(Landlock domains, Seatbelt profiles). The Windows backend has no single
+syscall hook; it runs the child as a <strong>dedicated local user</strong>
+(<code>sandwall</code>, created by a one-time elevated <code>sandwall setup</code>): ALLOW ACEs
+for that user's SID are stamped on each writable path, traverse-only ACEs
+on their ancestors, and DENY ACEs (rolled back after the run) for
+deny-narrowing. The user boundary is the confinement: the sandbox user
+can write nowhere except the stamped roots. An unnamed Job Object with
+<code>KILL_ON_JOB_CLOSE</code> contains the whole tree. See <code>CROSSPLATFORM.md</code> for
+the design and <code>sandbox-research.md</code> for the prior-art survey.</p>
+<p>Windows notes:</p>
+<ul>
+<li>Network semantics: a policy with <strong>no host rules</strong> leaves the
+network working. A policy <strong>with host rules</strong> requires a one-time
+<code>sandwall setup</code> (elevated) to install WFP (Windows Filtering
+Platform) filters that confine the sandbox user to loopback. The
+per-run wall proxy (in the unrestricted parent) then enforces the
+hostname allowlist. <strong>Without</strong> <code>sandwall setup</code>, host rules
+produce a warning and the child has OPEN network access (accepted
+degrade posture). The WFP fence uses ALE_USER_ID conditions keyed
+on the sandbox user's SID.</li>
+</ul>
+<h2 id="readme-requirements">Requirements</h2>
+<ul>
+<li>Linux 5.19+ (Landlock ABI v2, for <code>REFER</code>/<code>TRUNCATE</code>). 6.2+ covers all
+access rights used here.</li>
+<li>Nim 2.0+.</li>
+</ul>
+<h2 id="readme-as-a-binary">As a binary</h2>
+<pre><code>sandwall RULES [--] CMD [ARGS ...]
+</code></pre>
+<p>RULES is a policy file (<code>-</code> reads it from stdin). The sandbox applies the
+file's path rules to the filesystem and its host rules to the network,
+then exec()s CMD. System directories (<code>/usr</code>, <code>/bin</code>, <code>/lib</code>, <code>/etc</code>) are
+made read-only automatically so the command's binaries stay runnable.</p>
+<pre><code>$ sandwall rules.txt <span class="hljs-attr">--</span> make <span class="hljs-built_in">test</span>
+$ sandwall rules.txt curl https://api.example.com
+$ <span class="hljs-built_in">cat</span> rules.txt | sandwall - <span class="hljs-attr">--</span> <span class="hljs-built_in">ls</span> <span class="hljs-attr">-la</span></code></pre>
+<p>The same binary is also the library, so a parent program can self-invoke
+via <code>/proc/self/exe</code> to run a sandboxed child without a separate helper.</p>
+<h2 id="readme-the-network-wall">The network wall</h2>
+<p>Host rules in the policy fence egress. The kernel restricts the process
+to loopback (a fresh network namespace on Linux, a loopback-only Seatbelt
+profile on macOS); a per-run proxy, forked before the restriction lands,
+is the only way off the machine and enforces the hostname allowlist. The
+proxy speaks HTTP CONNECT and SOCKS5, and <code>restrict</code> points the standard
+proxy env vars at it (<code>http_proxy</code>, <code>https_proxy</code>, <code>ALL_PROXY</code> with
+<code>socks5h</code> so DNS happens at the proxy), so curl, wget, and most HTTP
+libraries just work.</p>
+<pre><code>$ <span class="hljs-built_in">cat</span> rules.txt
+allow /tmp
+allow api.example.com
+$ sandwall rules.txt curl https://api.example.com   <span class="hljs-comment"># works</span>
+$ sandwall rules.txt curl https://elsewhere.com     <span class="hljs-comment"># 403 from the proxy</span></code></pre>
+<p>Editing the rules file mid-run takes effect on the next connection: the
+proxy watches its policy file's mtime. The proxy dies with the command
+tree (death pipe), one proxy per run, never a shared instance.</p>
+<p>Two honest limitations:</p>
+<ul>
+<li><strong>Plain <code>http://</code> through <code>http_proxy</code> does not work.</strong> A CONNECT
+proxy only tunnels; plain-HTTP proxying is a different protocol
+(GET-forwarding) and gets a 405. Use https (everything should anyway)
+or the SOCKS5 side, which tools pick up from <code>ALL_PROXY</code>.</li>
+<li><strong>UDP is not forwarded.</strong> No QUIC/HTTP3 (clients fall back to TCP),
+no DNS from inside the fence (by design: resolution happens at the
+proxy). Anything hard-requiring UDP fails closed.</li>
+</ul>
+<p>ssh does not read proxy env vars, so git-over-ssh needs an adapter:
+<code>sandwall connect HOST PORT</code> pumps stdio through the proxy, made for
+ssh's ProxyCommand:</p>
+<pre><code><span class="hljs-built_in">export</span> GIT_SSH_COMMAND=<span class="hljs-string">"ssh -o ProxyCommand='sandwall connect %h %p'"</span></code></pre>
+<p>(Setting that variable is the consumer's job, sandwall only provides the
+adapter.)</p>
+<h2 id="readme-the-policy-file">The policy file</h2>
+<p>The <code>rules</code> module parses a tiny line-based policy DSL, shared by every
+consumer so the sandbox subprocess and the host program evaluate paths
+with the same code. One rule per line: an access word, arbitrary
+whitespace, and a target.</p>
+<pre><code>deny /              deny everything under root
+allow /tmp/         writable, and everything under it
+allow /tmp          writable /tmp itself plus the files directly in it
+allow ./            the project dir and everything under it
+allow               the project dir itself and the files directly in it
+readonly /var/      read-only, recursive
+deny ./secrets      deny ./secrets itself; its subdirectories are untouched
+allow api.example.com   host rule (fenced through the wall proxy)
+allow 10.0.0.1:8080 host with port (bare host = all ports)
+allow *             no network restrictions
+allow $cache/pip    the user cache dir (per OS), with a subpath
+allow $repo/        the git repo root above the project dir
+</code></pre>
+<p>The trailing separator is the depth: <code>allow /tmp/</code> is the subtree, <code>allow /tmp</code> is the directory itself and the files directly inside it. A
+one-level rule never covers a directory in the target or anything behind
+it, which is what makes <code>ask /</code> + <code>deny ~</code> deny the home dir while the
+directories in it stay merely unmentioned, and <code>ask /</code> + <code>allow ~</code> reach
+the files in the home dir without opening the directories there. A rule
+with no target at all is the project dir, one level, like <code>.</code>. The
+universal root is always the subtree (<code>/</code>, <code>*:\</code>): "every directory" has
+no one-level spelling.</p>
+<p>The target's first character classifies it: <code>/</code>, <code>*:\</code> (Windows all-drives
+root), <code>\\</code> (Windows UNC share), or <code>C:</code> absolute path, <code>~</code> home path (<code>~/</code>
+or <code>~\</code>), <code>.</code> project-relative path (<code>./</code> or <code>.\</code>), <code>$</code> dynamic directory
+token, alnum host (hostname, IPv4, IPv6, optional <code>:port</code>). On Windows,
+POSIX/Git-Bash spellings (<code>/</code>, <code>./</code>, <code>~/</code>, <code>/c/...</code>) are accepted on input,
+path matching and rule
+deduplication are case-insensitive, and rendered/appended paths use native
+Windows separators (<code>*:\</code>, <code>.\</code>, <code>~\</code>, <code>C:\...</code>). Later rules supersede
+earlier ones for the targets they name; anything unmentioned is denied. <code>#</code>
+comments and blank lines are ignored. A line starting with no access word is
+treated as a host rule, so hostnames like <code>deny.corp.internal</code> still parse.</p>
+<p>A <code>$</code> target is a dynamic directory token, resolved per OS when the policy
+is parsed. <code>$tmp</code> is the temp dir the platform hands out (<code>$TMPDIR</code>, else
+<code>/tmp</code> on POSIX; <code>%TEMP%</code> on Windows), <code>$usertmp</code> the user's own temp
+dir, which is the same unless the OS keeps a private area per user
+(<code>getUserTempDir</code>: <code>$TMPDIR</code> or <code>/tmp/user/&lt;uid&gt;</code> when that is a real
+directory owned by the user on Linux, <code>/var/folders/...</code> on macOS,
+<code>%LOCALAPPDATA%\Temp</code> on Windows), <code>$config</code> /
+<code>$data</code> / <code>$cache</code> / <code>$state</code> the user
+directories (<code>$XDG_*</code> overrides, otherwise <code>~/.config</code>, <code>~/.local/share</code>,
+<code>~/.cache</code>, <code>~/.local/state</code>; macOS <code>~/Library/Application Support</code> and
+<code>~/Library/Caches</code>; Windows <code>%APPDATA%</code>, <code>%LOCALAPPDATA%</code>,
+<code>%LOCALAPPDATA%\Cache</code>), <code>$bin</code> is <code>~/.local/bin</code>, and <code>$repo</code> is the nearest
+<code>.git</code> ancestor of <code>projectDir</code> (a directory, or a file for a worktree or
+submodule). Bare or with a subpath (<code>$cache/pip</code>, <code>$repo/build</code>), the token
+keeps the usual depth rules. A token that cannot resolve - an unknown name,
+or <code>$repo</code> outside a git repository - drops its rule. <code>appendRule</code> keeps the
+token spelling in the file; <code>replaceAccess</code> matches a token against its
+resolved path, so a token rule and its literal spelling are one rule.</p>
+<p>Host rules fence networking per the previous section: the first host
+rule turns egress loopback-only, and the wall proxy enforces the
+allowlist. <code>allow *</code> allows every host through the proxy (the fence
+still applies; direct egress stays blocked).</p>
+<pre><code><span class="hljs-keyword">let</span> rules = loadPolicy(path, projectDir)  <span class="hljs-comment"># one file; discovery/cascade is the caller's job</span>
+<span class="hljs-keyword">let</span> rules2 = parsePolicy(text, projectDir)
+<span class="hljs-keyword">case</span> rules.checkPath(somePath)   <span class="hljs-comment"># akWritable / akReadOnly / akAsk / akDeny</span>
+<span class="hljs-keyword">let</span> r = rules.resolve()   <span class="hljs-comment"># writable, readonly, denied (+ *Self one-level</span>
+                          <span class="hljs-comment"># roots), hosts</span>
+restrict(rules, projectDir, policyPath = path)   <span class="hljs-comment"># fs + net, one call</span></code></pre>
+<p>A policy is a plain <code>seq[Rule]</code>; there is no wrapper object. File
+discovery, level cascading, and default rules belong to the consumer
+(3code concatenates its system and repo files and parses once; later
+text supersedes earlier exactly like rules within one file).</p>
+<p>Two backend caveats to know before writing tricky policies:</p>
+<ul>
+<li><strong>Sub-path narrowing is not kernel-enforced.</strong> The backends consume
+the resolved (writable, readonly) root lists, which are not
+subtractive: a deny or read-only rule for a path <em>under</em> a writable
+root has no effect on the sandboxed process (Landlock unions rules
+within a layer; the Seatbelt profile emits allows only). Deny
+overrides work for disjoint roots. <code>checkPath</code> (used by host programs
+for in-process gating) does honor nested last-wins exactly, so
+in-process checks are stricter than the kernel boundary.</li>
+<li><strong>Policy files under a writable root stay writable on Linux.</strong>
+Landlock unions rules within a layer, so force-adding the policy file
+read-only does not subtract write (Seatbelt and Windows ACLs do
+subtract). Put hard boundaries in a policy file outside every
+writable root.</li>
+</ul>
+<h2 id="readme-as-a-library">As a library</h2>
+<pre><code><span class="hljs-keyword">import</span> sandwall
+
+<span class="hljs-comment"># fork a child, restrict it, exec the untrusted command, wait</span>
+<span class="hljs-keyword">let</span> pid = forkNimbox()
+<span class="hljs-keyword">if</span> pid == <span class="hljs-number">0</span>:
+  restrict([<span class="hljs-string">"/tmp"</span>, <span class="hljs-string">"/home/me/work"</span>], read = [<span class="hljs-string">"/usr"</span>, <span class="hljs-string">"/bin"</span>, <span class="hljs-string">"/lib"</span>])
+  exec([<span class="hljs-string">"ls"</span>, <span class="hljs-string">"-la"</span>])
+  exitnow(<span class="hljs-number">127</span>)   <span class="hljs-comment"># only if exec failed</span>
+<span class="hljs-keyword">let</span> code = wait(pid)
+
+<span class="hljs-comment"># the parent never called restrict, so it stays fully privileged</span></code></pre>
+<p>Or just call <code>restrict</code> on yourself, if you don't need to stay free:</p>
+<pre><code>restrict([<span class="hljs-string">"/tmp"</span>, <span class="hljs-string">"/home/me/work"</span>])          <span class="hljs-comment"># paths only</span>
+restrict(rules, projectDir, policyPath)       <span class="hljs-comment"># full policy, fs + net</span></code></pre>
+<h2 id="readme-the-restrict-proc">The <code>restrict</code> proc</h2>
+<pre><code><span class="hljs-keyword">proc</span> restrict(writable: openArray[<span class="hljs-type">string</span>]; read: openArray[<span class="hljs-type">string</span>] = [])</code></pre>
+<p><code>writable</code> paths get full access (read, write, create, delete, rename,
+execute). <code>read</code> paths get read + execute only; defaults to empty. Everything
+else is denied. Each call layers a new Landlock domain; the effective access
+is the intersection of all applied domains, so later calls only <strong>narrow</strong>
+the window. Drop a path from <code>writable</code> and re-call to revoke it.</p>
+<h3 id="readme-why-theres-no-un-restrict">Why there's no un-restrict</h3>
+<p>Landlock is monotonic: once a domain is applied it can only get stricter,
+never looser. There is no <code>unrestrict</code>, no escape hatch, and <code>fork</code>/<code>exec</code>
+inherit the domain. This is the property that makes a sandbox a sandbox.</p>
+<p>The practical consequence: to run a sandboxed command while staying free
+yourself, <strong>fork first</strong>, then <code>restrict</code> in the child. The parent never
+restricts. That's what <code>forkNimbox</code> is for.</p>
+<h2 id="readme-what-gets-caught">What gets caught</h2>
+<p>Every filesystem mutation Landlock knows: <code>write</code>, <code>creat</code>, <code>unlink</code>,
+<code>rename</code> (so <code>mv</code>), <code>mkdir</code>, <code>rmdir</code>, <code>symlink</code>, <code>truncate</code>, <code>ftruncate</code>,
+<code>link</code>, cross-directory reparent. Read and execute are gated too.</p>
+<p>Not yet restricted by Landlock (kernel caveats): <code>chdir</code>, <code>stat</code>, <code>flock</code>,
+<code>chmod</code>, <code>chown</code>, <code>setxattr</code>, <code>utime</code>, <code>access</code>. Mostly safe for a coding
+agent; the dangerous ops are covered.</p>
+<h2 id="readme-running-the-demo">Running the demo</h2>
+<pre><code>nim c <span class="hljs-attr">--path</span>:src <span class="hljs-attr">-r</span> tests/demo.nim</code></pre>
+<p>Forks a child that runs <code>ls</code> sandboxed, then shows the parent still writing
+freely outside the sandbox.</p>
+<h2 id="readme-tests">Tests</h2>
+<pre><code>nimble <span class="hljs-built_in">test</span></code></pre>
+<p>CLI tests shell out to the binary; library tests fork a child per scenario
+(since a Landlock domain is permanent for the thread that applies it).</p>
+<h2 id="readme-cross-compiling-from-linux">Cross-compiling from Linux</h2>
+<p>Both non-Linux targets build on a Linux dev box. The full <code>wall.nim</code> does
+not cross-compile yet (proxy/connect/netns are POSIX-only and not yet gated
+behind <code>when defined(windows)</code>), but the Windows-only submodules do.</p>
+<h3 id="readme-macos-osxcross">macOS (osxcross)</h3>
+<p>Needs <a href="https://github.com/tpoechtrager/osxcross">osxcross</a> with an SDK
+installed (here at <code>/opt/osxcross</code>, SDK <code>MacOSX15.5.sdk</code>):</p>
+<pre><code>PATH=/opt/osxcross/bin:<span class="hljs-variable">$PATH</span> nim c <span class="hljs-attr">--os</span>:macosx <span class="hljs-attr">--cpu</span>:amd64 \
+  <span class="hljs-attr">--clang</span>.exe:x86_64-apple-darwin24.5-clang \
+  <span class="hljs-attr">--clang</span>.linkerexe:x86_64-apple-darwin24.5-clang \
+  <span class="hljs-attr">--path</span>:src <span class="hljs-attr">-d</span>:release <span class="hljs-attr">-o</span>:sandwall-osx src/sandwall.nim</code></pre>
+<p>The <code>darwin24.5</code> triple prefix tracks the SDK version; adjust to whatever
+<code>ls /opt/osxcross/bin</code> shows. Output is an x86_64 Mach-O you can <code>scp</code> to a
+Mac and run directly (no codesigning needed over ssh). For arm64 use
+<code>--cpu:arm64</code> with the <code>aarch64-apple-darwin24.5-clang</code> wrapper.</p>
+<h3 id="readme-windows-mingw">Windows (mingw)</h3>
+<p>Needs the <code>x86_64-w64-mingw32</code> toolchain (<code>mingw-w64</code> package on most
+distros). Compile-only checks of the Windows modules:</p>
+<pre><code>nim c <span class="hljs-attr">--os</span>:windows <span class="hljs-attr">-d</span>:mingw <span class="hljs-attr">--cpu</span>:amd64 <span class="hljs-attr">--compileOnly</span> <span class="hljs-attr">--path</span>:src src/sandwall/wall/wfp.nim
+nim c <span class="hljs-attr">--os</span>:windows <span class="hljs-attr">-d</span>:mingw <span class="hljs-attr">--cpu</span>:amd64 <span class="hljs-attr">--compileOnly</span> <span class="hljs-attr">--path</span>:src src/sandwall/wall/winuser.nim</code></pre>
+<p><code>--compileOnly</code> runs Nim's codegen and the C compile but skips linking; it
+catches API drift without needing a Windows host. The Windows test binaries
+(<code>tests/test_winwall.nim</code>) cross-build the same way minus <code>--compileOnly</code>,
+and run on a Windows machine.</p>
+<h2 id="readme-layout">Layout</h2>
+<pre><code>src/
+  sandwall.nim           # library + CLI (when isMainModule)
+  sandwall/
+    restrict.nim       # the restrict() procs - paths form and rules form
+    process.nim        # forkNimbox / exec / wait (posix fork-exec)
+    paths.nim          # path normalisation, shared across backends
+    rules.nim          # policy DSL: parsePolicy / loadPolicy / resolve
+    landlock.nim       # linux backend: Landlock ruleset
+    seatbelt.nim       # macos backend: sandbox_init_with_parameters
+    acl.nim            # windows backend: restricted token + ACLs
+    mask.nim           # linux userns+mountns for sub-path deny masks
+    wall/
+      hosts.nim        # hostname allowlist matching
+      proxy.nim        # CONNECT+SOCKS5 proxy, spawnWallProxy (forked)
+      connect.nim      # SOCKS5 stdio adapter (ssh ProxyCommand)
+      netns.nim        # linux fence: netns + unix-socket bridge
+      wfp.nim          # windows fence: WFP filters
+      winuser.nim      # windows sandwall user + spawn
+tests/
+  demo.nim
+  test_sandbox.nim     # CLI + library fs tests, fenced-network CLI test
+  test_rules.nim       # policy DSL
+  test_hosts.nim       # host matching
+  test_proxy.nim       # CONNECT/SOCKS proxy against a live echo server
+  test_connect.nim     # socks client adapter
+  test_wall.nim        # netns fence + bridge (linux)
+  test_winwall.nim     # wfp pure logic (guids, sddl)
+</code></pre>
+<p>See <code>sandbox-research.md</code> for the full prior-art survey (sandlock, Codex,
+Anthropic sandbox-runtime) and why the OS primitive beats command
+whitelisting.</p>
+<h2 id="readme-license">License</h2>
+<p>MIT.</p>
+
+        
+      </article>
+    </section>
+  </div>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

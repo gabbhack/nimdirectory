@@ -1,180 +1,297 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>nodejs · Nim Package Directory</title>
+  <meta name="description" content="NodeJS Standard Library for Nim">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/nodejs.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="nodejs · Nim Package Directory">
+  <meta property="og:description" content="NodeJS Standard Library for Nim">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/nodejs.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nodejs.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="nodejs · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="nodejs · Nim Package Directory">
+  <meta name="twitter:description" content="NodeJS Standard Library for Nim">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nodejs.jpg">
+  <meta name="twitter:image:alt" content="nodejs · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">nodejs</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">javascript</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">node</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">NodeJS Standard Library for Nim</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install nodejs" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nodejs"
+           data-pagefind-sort="catalog:1915" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">nodejs</h1>
+      <span class="version">20.0.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>NodeJS Standard Library for Nim</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=javascript">javascript</a>
+      
+        <a class="tag" href="/?tag=node">node</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Alternative StdLib for Nim for NodeJS/JavaScript targets</h1>
-<p>  <a href="https://juancarlospaco.github.io/nodejs">    <img src="https://raw.githubusercontent.com/juancarlospaco/nodejs/main/nodenim.jpg" style="max-width: 100%;" alt="" />  </a></p>
-<p>  <img src="https://img.shields.io/github/languages/top/juancarlospaco/nodejs?style=for-the-badge" style="max-width: 100%;" alt="" />  <img src="https://img.shields.io/github/stars/juancarlospaco/nodejs?style=for-the-badge" style="max-width: 100%;" alt="" />  <img src="https://img.shields.io/github/languages/code-size/juancarlospaco/nodejs?style=for-the-badge" style="max-width: 100%;" alt="" />  <img src="https://img.shields.io/github/issues-raw/juancarlospaco/nodejs?style=for-the-badge" style="max-width: 100%;" alt="" title="Bugs" />  <img src="https://img.shields.io/github/issues-pr-raw/juancarlospaco/nodejs?style=for-the-badge" style="max-width: 100%;" alt="" title="PRs" />  <img src="https://img.shields.io/github/last-commit/juancarlospaco/nodejs?style=for-the-badge" style="max-width: 100%;" alt="" title="Commits" />  <img src="https://github.com/juancarlospaco/nodejs/workflows/Build/badge.svg?branch=main" style="max-width: 100%;" alt="" />  <img src="https://bestpractices.coreinfrastructure.org/projects/6585/badge" style="max-width: 100%;" alt="" /></p>
-<h1>Documentation</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use nodejs">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install nodejs">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/juancarlospaco/nodestdlib">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Juan_Carlos.nim</dd>
+          <dt>Owner</dt> <dd>juancarlospaco</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-12-16</dd>
+          <dt>Stars</dt> <dd>227</dd>
+          
+          <dt>Forks</dt> <dd>6</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/juancarlospaco/nodestdlib/blob/HEAD/nodejs.nimble">nodejs.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/listenbrainz.html">listenbrainz</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/juancarlospaco/nodestdlib/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/juancarlospaco/nodestdlib/stargazers">227</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/juancarlospaco/nodestdlib/forks">6</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/juancarlospaco/nodestdlib/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/juancarlospaco/nodestdlib/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2020-12-16. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 61</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 60 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 61. Values below.">
+        
+          <rect x="1" y="30" width="8" height="70"><title>2020: 43</title></rect>
+        
+          <rect x="11" y="11" width="8" height="89"><title>2021: 54</title></rect>
+        
+          <rect x="21" y="0" width="8" height="100"><title>2022: 61</title></rect>
+        
+          <rect x="31" y="18" width="8" height="82"><title>2023: 50</title></rect>
+        
+          <rect x="41" y="57" width="8" height="43"><title>2024: 26</title></rect>
+        
+          <rect x="51" y="80" width="8" height="20"><title>2025: 12</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2020</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2020</dt><dd>43</dd><dt>2021</dt><dd>54</dd><dt>2022</dt><dd>61</dd><dt>2023</dt><dd>50</dd><dt>2024</dt><dd>26</dd><dt>2025</dt><dd>12</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-alternative-stdlib-for-nim-for-nodejsjavascript-targets">Alternative StdLib for Nim for NodeJS/JavaScript targets</h1>
+<p><a href="https://juancarlospaco.github.io/nodejs"><img src="https://raw.githubusercontent.com/juancarlospaco/nodejs/main/nodenim.jpg" alt="" loading="lazy" /></a></p>
+<p><img src="https://img.shields.io/github/languages/top/juancarlospaco/nodejs?style=for-the-badge" alt="" loading="lazy" />
+<img src="https://img.shields.io/github/stars/juancarlospaco/nodejs?style=for-the-badge" alt="" loading="lazy" />
+<img src="https://img.shields.io/github/languages/code-size/juancarlospaco/nodejs?style=for-the-badge" alt="" loading="lazy" />
+<img src="https://img.shields.io/github/issues-raw/juancarlospaco/nodejs?style=for-the-badge" alt="" title="Bugs" loading="lazy" />
+<img src="https://img.shields.io/github/issues-pr-raw/juancarlospaco/nodejs?style=for-the-badge" alt="" title="PRs" loading="lazy" />
+<img src="https://img.shields.io/github/last-commit/juancarlospaco/nodejs?style=for-the-badge" alt="" title="Commits" loading="lazy" />
+<img src="https://github.com/juancarlospaco/nodejs/workflows/Build/badge.svg?branch=main" alt="" loading="lazy" />
+<img src="https://bestpractices.coreinfrastructure.org/projects/6585/badge" alt="" loading="lazy" /></p>
+<h1 id="readme-documentation">Documentation</h1>
 <ul>
-<li>:heavy_check_mark: Index, all in 1 page :arrow_right: https://juancarlospaco.github.io/nodejs</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/assert.html">assert</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsassert</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/async_hooks.html">async_hooks</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsasynchooks</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/process.html">process</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsprocess</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/dns.html">dns</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsdns</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/fs.html">fs</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsfs</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/inspector.html">inspector</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsinspector</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/os.html">os</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsos</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/path.html">path</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jspath</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/perf_hooks.html">perf_hooks</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsperfhooks</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/punycode.html">punycode</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jspunycode</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/querystring.html">querystring</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsquerystring</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/util.html">util</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsutils</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/v8.html">v8</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsv8</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/zlib.html">zlib</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jszlib</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/readline.html">readline</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsreadline</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/timers.html">timers</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jstimers</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/repl.html">repl</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsrepl</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/url.html">url</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsurl</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/tracing.html">tracing</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jstracing</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/module.html">module</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsmodule</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/domain.html">domain</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsdomain</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/diagnostics_channel.html">diagnostics_channel</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsdiagnostics_channel</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/wasi.html">wasi</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jswasi</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/buffer.html">buffer</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsbuffer</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/stream.html">stream</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jstream</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/cluster.html">cluster</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jscluster</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/http.html">http</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jshttp</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/http2.html">http2</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jshttp2</li>
-<li>:heavy_check_mark: <a href="https://nodejs.org/api/worker_threads.html">worker_threads</a> :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsworker_threads</li>
-<li>:heavy_check_mark: WebSockets :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jswebsockets</li>
-<li>:heavy_check_mark: File IO API :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsfilesystemhandle</li>
-<li>:heavy_check_mark: Battery API :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsbattery</li>
-<li>:heavy_check_mark: USB 3.0 API :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jswebusb</li>
-<li>:heavy_check_mark: Share API :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsshare</li>
-<li>:heavy_check_mark: Eyedropper API :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jseyedropper</li>
-<li>:heavy_check_mark: Speech Synthesis API :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsspeechsynthesis</li>
-<li>:heavy_check_mark: Bluetooth API :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsbluetooth</li>
-<li>:heavy_check_mark: Gamepad API :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsgamepad</li>
-<li>:heavy_check_mark: GeoLocation API :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsgeolocation</li>
-<li>:heavy_check_mark: Video Subtitles API :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jswebvtt</li>
-<li>:heavy_check_mark: Canvas :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jscanvas</li>
-<li>:heavy_check_mark: URL Patterns :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsurlpattern</li>
-<li>:heavy_check_mark: WebRTC :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jswebrtc</li>
-<li>:heavy_check_mark: JS Classes :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsclasses</li>
-<li>:heavy_check_mark: Type-Safe DotEnv :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsdotenv</li>
-<li>:heavy_check_mark: Sets :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jssets</li>
-<li>:heavy_check_mark: Serializer :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsxmlserializer</li>
-<li>:heavy_check_mark: CRC :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jscrc</li>
-<li>:heavy_check_mark: Temporal :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jstemporal</li>
-<li>:heavy_check_mark: Chained Comparisons :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jschainedcomparisons</li>
-<li>:heavy_check_mark: Debug Utils :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsdebugutils</li>
-<li>:heavy_check_mark: Table Utils :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jstableutils</li>
-<li>:heavy_check_mark: Internationalization API :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsintl</li>
-<li>:heavy_check_mark: Payments API :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jspayments</li>
-<li>:heavy_check_mark: QR-Codes and Bar-Codes API :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsbarcodes</li>
-<li>:heavy_check_mark: Sanitizer API :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jssanitizer</li>
-<li>:heavy_check_mark: Regex utils :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsreutils</li>
-<li>:heavy_check_mark: HttpClient for JavaScript :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jshttpclient</li>
-<li>:heavy_check_mark: Async HttpClient for JavaScript :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsasynchttpclient</li>
-<li>:heavy_check_mark: Network utils :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsnetutils</li>
+<li>:heavy_check_mark: Index, all in 1 page :arrow_right: <a href="https://juancarlospaco.github.io/nodejs">https://juancarlospaco.github.io/nodejs</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/assert.html">assert</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsassert">https://juancarlospaco.github.io/nodejs/nodejs/jsassert</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/async_hooks.html">async_hooks</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsasynchooks">https://juancarlospaco.github.io/nodejs/nodejs/jsasynchooks</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/process.html">process</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsprocess">https://juancarlospaco.github.io/nodejs/nodejs/jsprocess</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/dns.html">dns</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsdns">https://juancarlospaco.github.io/nodejs/nodejs/jsdns</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/fs.html">fs</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsfs">https://juancarlospaco.github.io/nodejs/nodejs/jsfs</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/inspector.html">inspector</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsinspector">https://juancarlospaco.github.io/nodejs/nodejs/jsinspector</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/os.html">os</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsos">https://juancarlospaco.github.io/nodejs/nodejs/jsos</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/path.html">path</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jspath">https://juancarlospaco.github.io/nodejs/nodejs/jspath</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/perf_hooks.html">perf_hooks</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsperfhooks">https://juancarlospaco.github.io/nodejs/nodejs/jsperfhooks</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/punycode.html">punycode</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jspunycode">https://juancarlospaco.github.io/nodejs/nodejs/jspunycode</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/querystring.html">querystring</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsquerystring">https://juancarlospaco.github.io/nodejs/nodejs/jsquerystring</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/util.html">util</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsutils">https://juancarlospaco.github.io/nodejs/nodejs/jsutils</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/v8.html">v8</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsv8">https://juancarlospaco.github.io/nodejs/nodejs/jsv8</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/zlib.html">zlib</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jszlib">https://juancarlospaco.github.io/nodejs/nodejs/jszlib</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/readline.html">readline</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsreadline">https://juancarlospaco.github.io/nodejs/nodejs/jsreadline</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/timers.html">timers</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jstimers">https://juancarlospaco.github.io/nodejs/nodejs/jstimers</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/repl.html">repl</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsrepl">https://juancarlospaco.github.io/nodejs/nodejs/jsrepl</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/url.html">url</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsurl">https://juancarlospaco.github.io/nodejs/nodejs/jsurl</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/tracing.html">tracing</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jstracing">https://juancarlospaco.github.io/nodejs/nodejs/jstracing</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/module.html">module</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsmodule">https://juancarlospaco.github.io/nodejs/nodejs/jsmodule</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/domain.html">domain</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsdomain">https://juancarlospaco.github.io/nodejs/nodejs/jsdomain</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/diagnostics_channel.html">diagnostics_channel</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsdiagnostics_channel">https://juancarlospaco.github.io/nodejs/nodejs/jsdiagnostics_channel</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/wasi.html">wasi</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jswasi">https://juancarlospaco.github.io/nodejs/nodejs/jswasi</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/buffer.html">buffer</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsbuffer">https://juancarlospaco.github.io/nodejs/nodejs/jsbuffer</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/stream.html">stream</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jstream">https://juancarlospaco.github.io/nodejs/nodejs/jstream</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/cluster.html">cluster</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jscluster">https://juancarlospaco.github.io/nodejs/nodejs/jscluster</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/http.html">http</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jshttp">https://juancarlospaco.github.io/nodejs/nodejs/jshttp</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/http2.html">http2</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jshttp2">https://juancarlospaco.github.io/nodejs/nodejs/jshttp2</a></li>
+<li>:heavy_check_mark: <a href="https://nodejs.org/api/worker_threads.html">worker_threads</a> :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsworker_threads">https://juancarlospaco.github.io/nodejs/nodejs/jsworker_threads</a></li>
+<li>:heavy_check_mark: WebSockets :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jswebsockets">https://juancarlospaco.github.io/nodejs/nodejs/jswebsockets</a></li>
+<li>:heavy_check_mark: File IO API :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsfilesystemhandle">https://juancarlospaco.github.io/nodejs/nodejs/jsfilesystemhandle</a></li>
+<li>:heavy_check_mark: Battery API :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsbattery">https://juancarlospaco.github.io/nodejs/nodejs/jsbattery</a></li>
+<li>:heavy_check_mark: USB 3.0 API :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jswebusb">https://juancarlospaco.github.io/nodejs/nodejs/jswebusb</a></li>
+<li>:heavy_check_mark: Share API :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsshare">https://juancarlospaco.github.io/nodejs/nodejs/jsshare</a></li>
+<li>:heavy_check_mark: Eyedropper API :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jseyedropper">https://juancarlospaco.github.io/nodejs/nodejs/jseyedropper</a></li>
+<li>:heavy_check_mark: Speech Synthesis API :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsspeechsynthesis">https://juancarlospaco.github.io/nodejs/nodejs/jsspeechsynthesis</a></li>
+<li>:heavy_check_mark: Bluetooth API :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsbluetooth">https://juancarlospaco.github.io/nodejs/nodejs/jsbluetooth</a></li>
+<li>:heavy_check_mark: Gamepad API :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsgamepad">https://juancarlospaco.github.io/nodejs/nodejs/jsgamepad</a></li>
+<li>:heavy_check_mark: GeoLocation API :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsgeolocation">https://juancarlospaco.github.io/nodejs/nodejs/jsgeolocation</a></li>
+<li>:heavy_check_mark: Video Subtitles API :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jswebvtt">https://juancarlospaco.github.io/nodejs/nodejs/jswebvtt</a></li>
+<li>:heavy_check_mark: Canvas :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jscanvas">https://juancarlospaco.github.io/nodejs/nodejs/jscanvas</a></li>
+<li>:heavy_check_mark: URL Patterns :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsurlpattern">https://juancarlospaco.github.io/nodejs/nodejs/jsurlpattern</a></li>
+<li>:heavy_check_mark: WebRTC :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jswebrtc">https://juancarlospaco.github.io/nodejs/nodejs/jswebrtc</a></li>
+<li>:heavy_check_mark: JS Classes :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsclasses">https://juancarlospaco.github.io/nodejs/nodejs/jsclasses</a></li>
+<li>:heavy_check_mark: Type-Safe DotEnv :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsdotenv">https://juancarlospaco.github.io/nodejs/nodejs/jsdotenv</a></li>
+<li>:heavy_check_mark: Sets :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jssets">https://juancarlospaco.github.io/nodejs/nodejs/jssets</a></li>
+<li>:heavy_check_mark: Serializer :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsxmlserializer">https://juancarlospaco.github.io/nodejs/nodejs/jsxmlserializer</a></li>
+<li>:heavy_check_mark: CRC :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jscrc">https://juancarlospaco.github.io/nodejs/nodejs/jscrc</a></li>
+<li>:heavy_check_mark: Temporal :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jstemporal">https://juancarlospaco.github.io/nodejs/nodejs/jstemporal</a></li>
+<li>:heavy_check_mark: Chained Comparisons :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jschainedcomparisons">https://juancarlospaco.github.io/nodejs/nodejs/jschainedcomparisons</a></li>
+<li>:heavy_check_mark: Debug Utils :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsdebugutils">https://juancarlospaco.github.io/nodejs/nodejs/jsdebugutils</a></li>
+<li>:heavy_check_mark: Table Utils :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jstableutils">https://juancarlospaco.github.io/nodejs/nodejs/jstableutils</a></li>
+<li>:heavy_check_mark: Internationalization API :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsintl">https://juancarlospaco.github.io/nodejs/nodejs/jsintl</a></li>
+<li>:heavy_check_mark: Payments API :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jspayments">https://juancarlospaco.github.io/nodejs/nodejs/jspayments</a></li>
+<li>:heavy_check_mark: QR-Codes and Bar-Codes API :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsbarcodes">https://juancarlospaco.github.io/nodejs/nodejs/jsbarcodes</a></li>
+<li>:heavy_check_mark: Sanitizer API :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jssanitizer">https://juancarlospaco.github.io/nodejs/nodejs/jssanitizer</a></li>
+<li>:heavy_check_mark: Regex utils :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsreutils">https://juancarlospaco.github.io/nodejs/nodejs/jsreutils</a></li>
+<li>:heavy_check_mark: HttpClient for JavaScript :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jshttpclient">https://juancarlospaco.github.io/nodejs/nodejs/jshttpclient</a></li>
+<li>:heavy_check_mark: Async HttpClient for JavaScript :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsasynchttpclient">https://juancarlospaco.github.io/nodejs/nodejs/jsasynchttpclient</a></li>
+<li>:heavy_check_mark: Network utils :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsnetutils">https://juancarlospaco.github.io/nodejs/nodejs/jsnetutils</a></li>
 <li>:heavy_check_mark: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jszx.html">Google ZX</a></li>
 <li>:heavy_check_mark: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsunrolls.html">Compile-time macro-unrolled zero-overhead for loops.</a></li>
 <li>:heavy_check_mark: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsstrformat.html">Compile-time zero-overhead strformat</a></li>
-<li>:heavy_check_mark: Common module :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jscore.html</li>
-<li>:heavy_check_mark: Custom syntax sugar :arrow_right: https://juancarlospaco.github.io/nodejs/nodejs/jsugar.html</li>
+<li>:heavy_check_mark: Common module :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jscore.html">https://juancarlospaco.github.io/nodejs/nodejs/jscore.html</a></li>
+<li>:heavy_check_mark: Custom syntax sugar :arrow_right: <a href="https://juancarlospaco.github.io/nodejs/nodejs/jsugar.html">https://juancarlospaco.github.io/nodejs/nodejs/jsugar.html</a></li>
 <li>:trollface: More supported modules soon...</li>
 </ul>
-<h1>Mobile</h1>
-<p>  <a href="https://android-js.github.io" title="Mobile Apps using Nim, Nim running in Android">    <img src="https://raw.githubusercontent.com/juancarlospaco/nodejs/main/nodeandroid.png" style="max-width: 100%;" alt="" />  </a></p>
-<h1>Client Side</h1>
+<h1 id="readme-mobile">Mobile</h1>
+<p><a href="https://android-js.github.io/" title="Mobile Apps using Nim, Nim running in Android"><img src="https://raw.githubusercontent.com/juancarlospaco/nodejs/main/nodeandroid.png" alt="" loading="lazy" /></a></p>
+<h1 id="readme-client-side">Client Side</h1>
 <ul>
-<li>Backend in Frontend https://blog.stackblitz.com/posts/introducing-webcontainers</li>
+<li>Backend in Frontend <a href="https://blog.stackblitz.com/posts/introducing-webcontainers">https://blog.stackblitz.com/posts/introducing-webcontainers</a></li>
 </ul>
-<h1>Single file executable</h1>
+<h1 id="readme-single-file-executable">Single file executable</h1>
 <ul>
-<li>https://github.com/nexe/nexe</li>
+<li><a href="https://github.com/nexe/nexe">https://github.com/nexe/nexe</a></li>
 </ul>
-<h1>Install</h1>
+<h1 id="readme-install">Install</h1>
 <ul>
 <li><code>nimble install nodejs</code> OR <code>nimble install https://github.com/juancarlospaco/nodejs.git</code></li>
 </ul>
-<h1>Testing CI</h1>
+<h1 id="readme-testing-ci">Testing CI</h1>
 <p>All commits are run in CI using this matrix:</p>
-<pre>  <code class="language-yaml"><div class="line"><div class="line-content"><span class="str">matrix</span>:</div></div><div class="line"><div class="line-content">  <span class="str">platform</span>:     [<span class="str">ubuntu-latest</span>, <span class="str">windows-latest</span>]</div></div><div class="line"><div class="line-content">  <span class="str">architecture</span>: [<span class="str">&quot;</span><span class="str">x64&quot;</span>, <span class="str">&quot;</span><span class="str">x86&quot;</span>]</div></div><div class="line"><div class="line-content">  <span class="str">node</span>:         [<span class="num">12</span>, <span class="num">13</span>, <span class="num">14</span>, <span class="num">15</span>, <span class="num">16</span>, <span class="num">17</span>]</div></div><div class="line"><div class="line-content">  <span class="str">nim-channel</span>:  [<span class="str">stable</span>, <span class="str">devel</span>]</div></div>  </code></pre>
+<pre><code><span class="hljs-attr">matrix:</span>
+  <span class="hljs-attr">platform:</span>     [<span class="hljs-string">ubuntu-latest</span>, <span class="hljs-string">windows-latest</span>]
+  <span class="hljs-attr">architecture:</span> [<span class="hljs-string">"x64"</span>, <span class="hljs-string">"x86"</span>]
+  <span class="hljs-attr">node:</span>         [<span class="hljs-number">12</span>, <span class="hljs-number">13</span>, <span class="hljs-number">14</span>, <span class="hljs-number">15</span>, <span class="hljs-number">16</span>, <span class="hljs-number">17</span>]
+  <span class="hljs-attr">nim-channel:</span>  [<span class="hljs-string">stable</span>, <span class="hljs-string">devel</span>]</code></pre>
 <p>Everything works from Node 12 and newer.</p>
-<h1>Design</h1>
+<h1 id="readme-design">Design</h1>
 <ul>
 <li>It does not use anything from Nim standard library, very future-proof,
 just imports some types to be compatible with it, like <code>RegExp</code>, etc.</li>
@@ -183,99 +300,88 @@ just imports some types to be compatible with it, like <code>RegExp</code>, etc.
 <li>Experimental or Unstable API on NodeJS are automatically implicitly considered Experimental here.</li>
 <li>Package version == NodeJS version.</li>
 </ul>
-<h1>Doing Python ?</h1>
+<h1 id="readme-doing-python-">Doing Python ?</h1>
 <ul>
-<li>  <a href="https://github.com/juancarlospaco/cpython#alternative-stdlib-for-nim-for-python-targets">Alternative StdLib for Nim for Python targets, hijacks Python StdLib for Nim.</a></li>
+<li><a href="https://github.com/juancarlospaco/cpython#alternative-stdlib-for-nim-for-python-targets">Alternative StdLib for Nim for Python targets, hijacks Python StdLib for Nim.</a></li>
 </ul>
 <p>See also:</p>
 <ul>
-<li>https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents</li>
-<li>https://nim-lang.github.io/Nim/jsre.html</li>
-<li>https://nim-lang.github.io/Nim/jsbigints.html</li>
-<li>  <a href="https://github.com/nim-lang/Nim/pull/16871#issue-564361569">  <code>Promise.then()</code> and   <code>Promise.catch()</code> work in Nim.</a></li>
-<li>  <a href="https://nim-lang.github.io/fusion/src/fusion/js/jsxmlhttprequest.html">HTTPS Requests for JavaScript target in Nim.</a></li>
-<li>https://github.com/nim-lang/Nim/issues/7505#issue-311496454</li>
-<li>https://github.com/nim-lang/Nim/issues/3124#issue-95352255</li>
+<li><a href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents">https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents</a></li>
+<li><a href="https://nim-lang.github.io/Nim/jsre.html">https://nim-lang.github.io/Nim/jsre.html</a></li>
+<li><a href="https://nim-lang.github.io/Nim/jsbigints.html">https://nim-lang.github.io/Nim/jsbigints.html</a></li>
+<li><a href="https://github.com/nim-lang/Nim/pull/16871#issue-564361569"><code>Promise.then()</code> and <code>Promise.catch()</code> work in Nim.</a></li>
+<li><a href="https://nim-lang.github.io/fusion/src/fusion/js/jsxmlhttprequest.html">HTTPS Requests for JavaScript target in Nim.</a></li>
+<li><a href="https://github.com/nim-lang/Nim/issues/7505#issue-311496454">https://github.com/nim-lang/Nim/issues/7505#issue-311496454</a></li>
+<li><a href="https://github.com/nim-lang/Nim/issues/3124#issue-95352255">https://github.com/nim-lang/Nim/issues/3124#issue-95352255</a></li>
 </ul>
-<h1>💰➡️🍕</h1>
+<h1 id="readme-️">💰➡️🍕</h1>
 <details>
-<summary title="Send Bitcoin">  <kbd> Bitcoin BTC </kbd></summary>
-<p>  <strong>BEP20 Binance Smart Chain Network BSC</strong></p>
-<pre>  <code>0xb78c4cf63274bb22f83481986157d234105ac17e
+<summary><kbd> Bitcoin BTC </kbd></summary><p><strong>BEP20 Binance Smart Chain Network BSC</strong></p>
+<pre><code>0xb78c4cf63274bb22f83481986157d234105ac17e
 </code></pre>
-<p>  <strong>BTC Bitcoin Network</strong></p>
-<pre>  <code>1Pnf45MgGgY32X4KDNJbutnpx96E4FxqVi
+<p><strong>BTC Bitcoin Network</strong></p>
+<pre><code>1Pnf45MgGgY32X4KDNJbutnpx96E4FxqVi
 </code></pre>
-<p>  <strong>Lightning Network</strong></p>
-<pre>  <code>juancarlospaco@bitrefill.me
+<p><strong>Lightning Network</strong></p>
+<pre><code>juancarlospaco@bitrefill.me
+</code></pre>
+</details><details>
+<summary><kbd> Ethereum ETH </kbd> <kbd> Dai DAI </kbd> <kbd> Uniswap UNI </kbd> <kbd> Axie Infinity AXS </kbd> <kbd> Smooth Love Potion SLP </kbd> <kbd> Uniswap UNI </kbd> <kbd> USDC </kbd> </summary><p><strong>BEP20 Binance Smart Chain Network BSC</strong></p>
+<pre><code>0xb78c4cf63274bb22f83481986157d234105ac17e
+</code></pre>
+<p><strong>ERC20 Ethereum Network</strong></p>
+<pre><code>0xb78c4cf63274bb22f83481986157d234105ac17e
 </code></pre>
 </details>
 <details>
-<summary title="Send Ethereum and DAI"><kbd> Ethereum ETH </kbd> <kbd> Dai DAI </kbd> <kbd> Uniswap UNI </kbd> <kbd> Axie Infinity AXS </kbd> <kbd> Smooth Love Potion SLP </kbd> <kbd> Uniswap UNI </kbd> <kbd> USDC </kbd> </summary>
-<p>  <strong>BEP20 Binance Smart Chain Network BSC</strong></p>
-<pre>  <code>0xb78c4cf63274bb22f83481986157d234105ac17e
+<summary><kbd> Tether USDT </kbd></summary><p><strong>BEP20 Binance Smart Chain Network BSC</strong></p>
+<pre><code>0xb78c4cf63274bb22f83481986157d234105ac17e
 </code></pre>
-<p>  <strong>ERC20 Ethereum Network</strong></p>
-<pre>  <code>0xb78c4cf63274bb22f83481986157d234105ac17e
+<p><strong>ERC20 Ethereum Network</strong></p>
+<pre><code>0xb78c4cf63274bb22f83481986157d234105ac17e
 </code></pre>
-</details>
-<details>
-<summary title="Send Tether">  <kbd> Tether USDT </kbd></summary>
-<p>  <strong>BEP20 Binance Smart Chain Network BSC</strong></p>
-<pre>  <code>0xb78c4cf63274bb22f83481986157d234105ac17e
-</code></pre>
-<p>  <strong>ERC20 Ethereum Network</strong></p>
-<pre>  <code>0xb78c4cf63274bb22f83481986157d234105ac17e
-</code></pre>
-<p>  <strong>TRC20 Tron Network</strong></p>
-<pre>  <code>TWGft53WgWvH2mnqR8ZUXq1GD8M4gZ4Yfu
+<p><strong>TRC20 Tron Network</strong></p>
+<pre><code>TWGft53WgWvH2mnqR8ZUXq1GD8M4gZ4Yfu
 </code></pre>
 </details>
 <details>
-<summary title="Send Solana">  <kbd> Solana SOL </kbd></summary>
-<p>  <strong>BEP20 Binance Smart Chain Network BSC</strong></p>
-<pre>  <code>0xb78c4cf63274bb22f83481986157d234105ac17e
+<summary><kbd> Solana SOL </kbd></summary><p><strong>BEP20 Binance Smart Chain Network BSC</strong></p>
+<pre><code>0xb78c4cf63274bb22f83481986157d234105ac17e
 </code></pre>
-<p>  <strong>SOL Solana Network</strong></p>
-<pre>  <code>FKaPSd8kTUpH7Q76d77toy1jjPGpZSxR4xbhQHyCMSGq
-</code></pre>
-</details>
-<details>
-<summary title="Send Cardano">  <kbd> Cardano ADA </kbd></summary>
-<p>  <strong>BEP20 Binance Smart Chain Network BSC</strong></p>
-<pre>  <code>0xb78c4cf63274bb22f83481986157d234105ac17e
-</code></pre>
-<p>  <strong>ADA Cardano Network</strong></p>
-<pre>  <code>DdzFFzCqrht9Y1r4Yx7ouqG9yJNWeXFt69xavLdaeXdu4cQi2yXgNWagzh52o9k9YRh3ussHnBnDrg7v7W2hSXWXfBhbo2ooUKRFMieM
+<p><strong>SOL Solana Network</strong></p>
+<pre><code>FKaPSd8kTUpH7Q76d77toy1jjPGpZSxR4xbhQHyCMSGq
 </code></pre>
 </details>
 <details>
-<summary title="Send Sandbox"><kbd> Sandbox SAND </kbd> <kbd> Decentraland MANA </kbd></summary>
-<p>  <strong>ERC20 Ethereum Network</strong></p>
-<pre>  <code>0xb78c4cf63274bb22f83481986157d234105ac17e
+<summary><kbd> Cardano ADA </kbd></summary><p><strong>BEP20 Binance Smart Chain Network BSC</strong></p>
+<pre><code>0xb78c4cf63274bb22f83481986157d234105ac17e
+</code></pre>
+<p><strong>ADA Cardano Network</strong></p>
+<pre><code>DdzFFzCqrht9Y1r4Yx7ouqG9yJNWeXFt69xavLdaeXdu4cQi2yXgNWagzh52o9k9YRh3ussHnBnDrg7v7W2hSXWXfBhbo2ooUKRFMieM
 </code></pre>
 </details>
 <details>
-<summary title="Send Algorand">  <kbd> Algorand ALGO </kbd></summary>
-<p>  <strong>ALGO Algorand Network</strong></p>
-<pre>  <code>WM54DHVZQIQDVTHMPOH6FEZ4U2AU3OBPGAFTHSCYWMFE7ETKCUUOYAW24Q
+<summary><kbd> Sandbox SAND </kbd> <kbd> Decentraland MANA </kbd></summary><p><strong>ERC20 Ethereum Network</strong></p>
+<pre><code>0xb78c4cf63274bb22f83481986157d234105ac17e
 </code></pre>
 </details>
 <details>
-<summary title="Send Polkadot">  <kbd> Polkadot DOT </kbd></summary>
-<p>  <strong>DOT Network</strong></p>
-<pre>  <code>13GdxHQbQA1K6i7Ctf781nQkhQhoVhGgUnrjn9EvcJnYWCEd
-</code></pre>
-<p>  <strong>BEP20 Binance Smart Chain Network BSC</strong></p>
-<pre>  <code>0xb78c4cf63274bb22f83481986157d234105ac17e
+<summary><kbd> Algorand ALGO </kbd></summary><p><strong>ALGO Algorand Network</strong></p>
+<pre><code>WM54DHVZQIQDVTHMPOH6FEZ4U2AU3OBPGAFTHSCYWMFE7ETKCUUOYAW24Q
 </code></pre>
 </details>
 <details>
-<summary title="Send via Binance Pay"> Binance </summary>
-<p>  <a href="https://pay.binance.com/en/checkout/e92e536210fd4f62b426ea7ee65b49c3" title="Send via Binance Pay">https://pay.binance.com/en/checkout/e92e536210fd4f62b426ea7ee65b49c3</a></p>
+<summary><kbd> Polkadot DOT </kbd></summary><p><strong>DOT Network</strong></p>
+<pre><code>13GdxHQbQA1K6i7Ctf781nQkhQhoVhGgUnrjn9EvcJnYWCEd
+</code></pre>
+<p><strong>BEP20 Binance Smart Chain Network BSC</strong></p>
+<pre><code>0xb78c4cf63274bb22f83481986157d234105ac17e
+</code></pre>
 </details>
-<h1>Stars</h1>
-<p>  <img src="https://starchart.cc/juancarlospaco/nodejs.svg" style="max-width: 100%;" alt="" /></p>
+<details>
+<summary> Binance </summary><p><a href="https://pay.binance.com/en/checkout/e92e536210fd4f62b426ea7ee65b49c3" title="Send via Binance Pay">https://pay.binance.com/en/checkout/e92e536210fd4f62b426ea7ee65b49c3</a></p>
+</details><h1 id="readme-stars">Stars</h1>
+<p><img src="https://starchart.cc/juancarlospaco/nodejs.svg" alt="" loading="lazy" /></p>
 <p>:star: <a href="https://github.com/juancarlospaco" title="2022-02-15">@juancarlospaco</a>
 :star: <a href="https://github.com/tandy-1000" title="2022-02-15">@tandy-1000</a>
 :star: <a href="https://github.com/alexgustafson" title="2022-02-16">@alexgustafson</a>
@@ -414,82 +520,48 @@ just imports some types to be compatible with it, like <code>RegExp</code>, etc.
 :star: <a href="https://github.com/neunmalelf" title="2024-12-07">@neunmalelf</a>	
 :star: <a href="https://github.com/CarmeloMaitaO" title="2024-12-15">@CarmeloMaitaO</a>	
 :star: <a href="https://github.com/Cyberghxst" title="2024-12-20">@Cyberghxst</a>	
-:star: <a href="https://github.com/akileez" title="2024-12-25">@akileez</a></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+:star: <a href="https://github.com/akileez" title="2024-12-25">@akileez</a>	
+:star: <a href="https://github.com/planetis-m" title="2025-01-25">@planetis-m</a>	
+:star: <a href="https://github.com/bloomingchad" title="2025-02-25">@bloomingchad</a>	
+:star: <a href="https://github.com/tacogips" title="2025-03-06">@tacogips</a>	
+:star: <a href="https://github.com/dilawar" title="2025-03-09">@dilawar</a>	
+:star: <a href="https://github.com/Bergiu" title="2025-03-25">@Bergiu</a>	
+:star: <a href="https://github.com/EvgenyGuguev" title="2025-03-25">@EvgenyGuguev</a>	
+:star: <a href="https://github.com/trinhminhtriet" title="2025-03-27">@trinhminhtriet</a>	
+:star: <a href="https://github.com/jtonsing" title="2025-05-24">@jtonsing</a>	
+:star: <a href="https://github.com/letienndat" title="2025-07-17">@letienndat</a>	
+:star: <a href="https://github.com/sins921" title="2025-08-02">@sins921</a>	
+:star: <a href="https://github.com/suvanshenoy" title="2025-09-04">@suvanshenoy</a>	
+:star: <a href="https://github.com/suvanshenoy" title="2025-09-25">@suvanshenoy</a>	
+:star: <a href="https://github.com/AnNingUI" title="2025-09-26">@AnNingUI</a>	
+:star: <a href="https://github.com/Dregacorp" title="2025-10-03">@Dregacorp</a>	
+:star: <a href="https://github.com/hasansezertasan" title="2025-10-30">@hasansezertasan</a>	
+:star: <a href="https://github.com/moncefdhk999" title="2025-11-23">@moncefdhk999</a>	
+:star: <a href="https://github.com/buffmomoeveryday" title="2025-12-13">@buffmomoeveryday</a>	
+:star: <a href="https://github.com/suvanshenoy" title="2025-12-18">@suvanshenoy</a>	
+:star: <a href="https://github.com/suvanshenoy" title="2025-12-18">@suvanshenoy</a>	
+:star: <a href="https://github.com/Miqueas" title="2026-01-18">@Miqueas</a>	
+:star: <a href="https://github.com/aisangsangshu" title="2026-01-21">@aisangsangshu</a>	
+:star: <a href="https://github.com/pedrovhb" title="2026-05-07">@pedrovhb</a>	
+:star: <a href="https://github.com/dkapt" title="2026-06-04">@dkapt</a>	
+:star: <a href="https://github.com/toffeeframe" title="2026-07-14">@toffeeframe</a>	
+:star: <a href="https://github.com/Nightdavisao" title="2026-07-31">@Nightdavisao</a>	
+:star: <a href="https://github.com/Ignatz-CastroR" title="2026-09-07">@Ignatz-CastroR</a>	
+:star: <a href="https://github.com/mardon86" title="2026-12-16">@mardon86</a>	</p>
 
-                
-                    <p> <a href="https://github.com/juancarlospaco/nodestdlib">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

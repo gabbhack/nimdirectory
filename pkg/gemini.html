@@ -1,167 +1,267 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>gemini · Nim Package Directory</title>
+  <meta name="description" content="Building blocks for making async Gemini servers">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/gemini.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="gemini · Nim Package Directory">
+  <meta property="og:description" content="Building blocks for making async Gemini servers">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/gemini.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/gemini.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="gemini · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="gemini · Nim Package Directory">
+  <meta name="twitter:description" content="Building blocks for making async Gemini servers">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/gemini.jpg">
+  <meta name="twitter:image:alt" content="gemini · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">gemini</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">gemini,</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">server,</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">async</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Building blocks for making async Gemini servers</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install gemini" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:gemini"
+           data-pagefind-sort="catalog:824" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">gemini</h1>
+      <span class="version">0.2.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Building blocks for making async Gemini servers</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=gemini%2C">gemini,</a>
+      
+        <a class="tag" href="/?tag=server%2C">server,</a>
+      
+        <a class="tag" href="/?tag=async">async</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Gemini</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use gemini">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install gemini">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/benob/gemini">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Benoit Favre</dd>
+          <dt>Owner</dt> <dd>benob</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2021-03-20</dd>
+          <dt>Stars</dt> <dd>4</dd>
+          
+          <dt>Forks</dt> <dd>2</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/benob/gemini/blob/HEAD/gemini.nimble">gemini.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.4.2</a></li>
+            
+              <li><a href="/pkg/nimcrypto.html">nimcrypto &gt;= 0.5.4</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/nemini.html">nemini</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/benob/gemini/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/benob/gemini/stargazers">4</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/benob/gemini/forks">2</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/benob/gemini/issues">1</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/benob/gemini/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2021-02-02. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 1</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 50 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 1. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2021: 1</title></rect>
+        
+          <rect x="31" y="0" width="8" height="100"><title>2024: 1</title></rect>
+        
+          <rect x="41" y="0" width="8" height="100"><title>2025: 1</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2021</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2021</dt><dd>1</dd><dt>2024</dt><dd>1</dd><dt>2025</dt><dd>1</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-gemini">Gemini</h1>
 <p>Building blocks for creating Gemini servers and clients.</p>
-<p>Unlike <a href="https://github.com/ardek66/geminim">geminim</a>, this library does not handle serving files, cgi or configuration.</p>
-<h2>Example</h2>
+<p>Unlike <a href="https://github.com/ardek66/geminim">geminim</a>, this library does not handle serving files, cgi or configuration. </p>
+<h2 id="readme-example">Example</h2>
 <p>This library supports both Socket and AsyncSocket servers and clients. The async variants are prefixed with Async.
 Since Gemini requires TLS, you have to provide a certificate and private key associated with your domain name.</p>
 <p>Example server:</p>
-<pre>  <code>import gemini
+<pre><code>import gemini
 
 proc handle(req: Request) =
-  await req.respond(Success, &quot;text/gemini&quot;, &quot;# Hello world&quot;)
+  await req.respond(Success, "text/gemini", "# Hello world")
 
-var server = newGeminiServer(certFile = &quot;fullchain.pem&quot;, keyFile = &quot;privkey.pem&quot;)
+var server = newGeminiServer(certFile = "fullchain.pem", keyFile = "privkey.pem")
 server.serve(Port(1965), handle)
 </code></pre>
 <p>Example async server:</p>
-<pre>  <code>import asyncdispatch
+<pre><code>import asyncdispatch
 import gemini
 
 proc handle(req: AsyncRequest) {.async.} =
-  await req.respond(Success, &quot;text/gemini&quot;, &quot;# Hello world&quot;)
+  await req.respond(Success, "text/gemini", "# Hello world")
 
-var server = newAsyncGeminiServer(certFile = &quot;fullchain.pem&quot;, keyFile = &quot;privkey.pem&quot;)
+var server = newAsyncGeminiServer(certFile = "fullchain.pem", keyFile = "privkey.pem")
 waitFor server.serve(Port(1965), handle)
 </code></pre>
 <p>Example client:</p>
-<pre>  <code>import gemini
+<pre><code>import gemini
 
 try:
   let client = newGeminiClient()
-  let response = await client.request(&quot;gemini://gemini.circumlunar.space&quot;)
+  let response = await client.request("gemini://gemini.circumlunar.space")
 
-  echo &quot;status: &quot; &amp; $response.status
-  echo &quot;meta: &quot; &amp; response.meta
-  echo &quot;body: &quot; &amp; response.body
+  echo "status: " &amp; $response.status
+  echo "meta: " &amp; response.meta
+  echo "body: " &amp; response.body
 except GeminiError:
   echo getCurrentExceptionMsg()
 </code></pre>
 <p>Example async client:</p>
-<pre>  <code>import asyncdispatch
+<pre><code>import asyncdispatch
 import gemini
 
 proc main() {.async.} =
   try:
     let client = newAsyncGeminiClient()
-    let response = await client.request(&quot;gemini://gemini.circumlunar.space&quot;)
+    let response = await client.request("gemini://gemini.circumlunar.space")
 
-    echo &quot;status: &quot; &amp; $response.status
-    echo &quot;meta: &quot; &amp; response.meta
-    echo &quot;body: &quot; &amp; await response.body
+    echo "status: " &amp; $response.status
+    echo "meta: " &amp; response.meta
+    echo "body: " &amp; await response.body
   except GeminiError:
     echo getCurrentExceptionMsg()
 
 waitFor main()
 </code></pre>
-<h2>Documentation</h2>
+<h2 id="readme-documentation">Documentation</h2>
 <p>See <a href="https://gemini.circumlunar.space/docs/specification.html">https://gemini.circumlunar.space/docs/specification.html</a> for the protocol specification.</p>
 <p>Create a new server:</p>
-<pre>  <code>proc newGeminiServer*(reuseAddr = true; reusePort = false, certFile = &quot;&quot;, keyFile = &quot;&quot;): GeminiServer
-proc newAsyncGeminiServer*(reuseAddr = true; reusePort = false, certFile = &quot;&quot;, keyFile = &quot;&quot;): AsyncGeminiServer
+<pre><code>proc newGeminiServer*(reuseAddr = true; reusePort = false, certFile = "", keyFile = ""): GeminiServer
+proc newAsyncGeminiServer*(reuseAddr = true; reusePort = false, certFile = "", keyFile = ""): AsyncGeminiServer
 </code></pre>
 <p>Listen on a given port:</p>
-<pre>  <code>proc serve*(server: GeminiServer, port = Port(1965), callback: proc (request: Request) {.closure.}, address = &quot;&quot;)
-proc serve*(server: AsyncGeminiServer, port = Port(1965), callback: proc (request: AsyncRequest): Future[void] {.closure.}, address = &quot;&quot;) {.async.}
+<pre><code>proc serve*(server: GeminiServer, port = Port(1965), callback: proc (request: Request) {.closure.}, address = "")
+proc serve*(server: AsyncGeminiServer, port = Port(1965), callback: proc (request: AsyncRequest): Future[void] {.closure.}, address = "") {.async.}
 </code></pre>
 <p>The callback is given a request which contains the url requested and a certificate if the client provided one.</p>
-<p>Note that when address contains a column, &quot;:&quot; the code assumes that you are specifying an IPv6 address (such as :: or ::1 which correspond to 0.0.0.0 and 127.0.0.1).
-On Linux hosts, IPv4 requests are automatically mapped to IPv6 when listening to &quot;::&quot;.
+<p>Note that when address contains a column, ":" the code assumes that you are specifying an IPv6 address (such as :: or ::1 which correspond to 0.0.0.0 and 127.0.0.1). 
+On Linux hosts, IPv4 requests are automatically mapped to IPv6 when listening to "::".
 If the request url cannot be parsed, the server replies with status 50 INTERNAL ERROR.</p>
 <p>Use respond() to send back a response:</p>
-<pre>  <code>proc respond*(req: Request, status: Status, meta: string, body: string = &quot;&quot;)
-proc respond*(req: AsyncRequest, status: Status, meta: string, body: string = &quot;&quot;) {.async.}
+<pre><code>proc respond*(req: Request, status: Status, meta: string, body: string = "")
+proc respond*(req: AsyncRequest, status: Status, meta: string, body: string = "") {.async.}
 </code></pre>
 <p>Supported status codes:</p>
-<pre>  <code>type Status* = enum
+<pre><code>type Status* = enum
   Input = 10
   SensitiveInput = 11
   Success = 20
@@ -182,116 +282,55 @@ proc respond*(req: AsyncRequest, status: Status, meta: string, body: string = &q
   CertificateNotValid = 62
 </code></pre>
 <p>To create a new client:</p>
-<pre>  <code>proc newGeminiClient*(maxRedirects = 5, certFile = &quot;&quot;, keyFile = &quot;&quot;): GeminiClient
-proc newAsyncGeminiClient*(maxRedirects = 5, certFile = &quot;&quot;, keyFile = &quot;&quot;): AsyncGeminiClient
+<pre><code>proc newGeminiClient*(maxRedirects = 5, certFile = "", keyFile = ""): GeminiClient
+proc newAsyncGeminiClient*(maxRedirects = 5, certFile = "", keyFile = ""): AsyncGeminiClient
 </code></pre>
 <p>You can provide a certFile and keyFile to be sent along the query.</p>
-<p>Then you can submit a request to a &quot;gemini://&quot; url</p>
-<pre>  <code>proc request*(client: GeminiClient, url: string): Response
+<p>Then you can submit a request to a "gemini://" url</p>
+<pre><code>proc request*(client: GeminiClient, url: string): Response
 proc request*(client: AsyncGeminiClient, url: string): Future[AsyncResponse] {.async.}
 </code></pre>
 <p>The response contains three fields: the returned status code and the associated meta, and the server certificate. Redirects are handled.</p>
 <p>You cat get the response body with:</p>
-<pre>  <code>proc body*(response: Response): string 
+<pre><code>proc body*(response: Response): string 
 proc body*(response: Response): Future[string] {.async.}
 </code></pre>
 <p>If an exception occurs such as a protocol error, you will get a GeminiError exception.</p>
-<h2>Working with certificates</h2>
+<h2 id="readme-working-with-certificates">Working with certificates</h2>
 <p>Both requests and responses have a few functions for handling certificates:</p>
 <ul>
 <li><code>hasCertificate()</code> is true when there was a certificate</li>
 <li><code>isVerified()</code> is true when the certificate chain was verfied up to a known root (as with a https client)</li>
 <li><code>isSelfSigned()</code> is true when the certificate is self signed</li>
 </ul>
-<p>You are supposed to handle self-signed certificates in a &quot;Trust On First Use&quot; fashion by building a whitelist like openssh.</p>
+<p>You are supposed to handle self-signed certificates in a "Trust On First Use" fashion by building a whitelist like openssh.</p>
 <p>You can inspect a certificate with <code>$req.certificate</code>, get the associated common name with <code>req.certificate.commonName()</code>, and get a sha256 fingerprint with <code>req.certificate.fingerprint()</code>.</p>
-<h2>Warning</h2>
+<h2 id="readme-warning">Warning</h2>
 <p>The TLS implementation in Nim is not well tested, it may contain vulnerabilities.
 Note that the current code is too permissive and accepts SSL2/SSL3 handshakes.</p>
 <p>Also, since net/asyncnet do not expose the underlying SSL sockets, we use a terrible hack which complexifies the code quite a bit.
 See <a href="https://github.com/nim-lang/Nim/issues/17021">https://github.com/nim-lang/Nim/issues/17021</a> for details.</p>
-<h2>Todo</h2>
+<h2 id="readme-todo">Todo</h2>
 <ul>
-<li>[x] Handle client certificates</li>
-<li>[x] Trust self-signed certificates</li>
-<li>[x] Non-async interface</li>
-<li>[ ] Parse text/gemini</li>
+<li><input checked disabled="disabled" type="checkbox" /> Handle client certificates</li>
+<li><input checked disabled="disabled" type="checkbox" /> Trust self-signed certificates</li>
+<li><input checked disabled="disabled" type="checkbox" /> Non-async interface</li>
+<li><input disabled="disabled" type="checkbox" /> Parse text/gemini</li>
 </ul>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/benob/gemini">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

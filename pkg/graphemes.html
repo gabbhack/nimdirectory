@@ -1,189 +1,413 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>graphemes · Nim Package Directory</title>
+  <meta name="description" content="Grapheme aware string handling (Unicode tr29)">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/graphemes.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="graphemes · Nim Package Directory">
+  <meta property="og:description" content="Grapheme aware string handling (Unicode tr29)">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/graphemes.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/graphemes.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="graphemes · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="graphemes · Nim Package Directory">
+  <meta name="twitter:description" content="Grapheme aware string handling (Unicode tr29)">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/graphemes.jpg">
+  <meta name="twitter:image:alt" content="graphemes · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">graphemes</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">graphemes</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">grapheme-cluster</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">unicode</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Grapheme aware string handling (Unicode tr29)</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install graphemes" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:graphemes"
+           data-pagefind-sort="catalog:902" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">graphemes</h1>
+      <span class="version">0.12.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Grapheme aware string handling (Unicode tr29)</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=graphemes">graphemes</a>
+      
+        <a class="tag" href="/?tag=grapheme-cluster">grapheme-cluster</a>
+      
+        <a class="tag" href="/?tag=unicode">unicode</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>nim-graphemes</h1>
-<p><a href="https://travis-ci.org/nitely/nim-graphemes">  <img src="https://img.shields.io/travis/nitely/nim-graphemes.svg?style=flat-square" style="max-width: 100%;" alt="Build Status" /></a>
-<a href="https://raw.githubusercontent.com/nitely/nim-graphemes/master/LICENSE">  <img src="https://img.shields.io/github/license/nitely/nim-graphemes.svg?style=flat-square" style="max-width: 100%;" alt="licence" /></a></p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use graphemes">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install graphemes">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/nitely/nim-graphemes">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Esteban Castro Borsani (@nitely)</dd>
+          <dt>Owner</dt> <dd>nitely</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2024-09-19</dd>
+          <dt>Stars</dt> <dd>11</dd>
+          
+          <dt>Forks</dt> <dd>2</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.12.0">v0.12.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/nitely/nim-graphemes/blob/HEAD/graphemes.nimble">graphemes.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (4)</summary>
+          <ul><li><a href="/pkg/ngum.html">ngum</a></li><li><a href="/pkg/unicodeplus.html">unicodeplus</a></li><li><a href="/pkg/strunicode.html">strunicode</a></li><li><a href="/pkg/nimkdl.html">nimkdl</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>17</span></a>
+        
+        <a href="https://github.com/nitely/nim-graphemes/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/nitely/nim-graphemes/stargazers">11</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/nitely/nim-graphemes/forks">2</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/nitely/nim-graphemes/issues">1</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/nitely/nim-graphemes/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2017-09-05. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 6</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 90 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 6. Values below.">
+        
+          <rect x="1" y="83" width="8" height="17"><title>2017: 1</title></rect>
+        
+          <rect x="11" y="50" width="8" height="50"><title>2018: 3</title></rect>
+        
+          <rect x="61" y="0" width="8" height="100"><title>2023: 6</title></rect>
+        
+          <rect x="71" y="67" width="8" height="33"><title>2024: 2</title></rect>
+        
+          <rect x="81" y="83" width="8" height="17"><title>2025: 1</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2017</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2017</dt><dd>1</dd><dt>2018</dt><dd>3</dd><dt>2023</dt><dd>6</dd><dt>2024</dt><dd>2</dd><dt>2025</dt><dd>1</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.12.0">v0.12.0</a><time datetime="2024-09-19">2024-09-19</time></td>
+          <td>2024-09-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.11.0">v0.11.0</a><time datetime="2023-04-06">2023-04-06</time></td>
+          <td>2023-04-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.10.0">v0.10.0</a><time datetime="2021-10-24">2021-10-24</time></td>
+          <td>2021-10-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.8.0">v0.8.0</a><time datetime="2020-03-12">2020-03-12</time></td>
+          <td>2020-03-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.7.0">v0.7.0</a><time datetime="2020-02-21">2020-02-21</time></td>
+          <td>2020-02-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.6.0">v0.6.0</a><time datetime="2020-02-17">2020-02-17</time></td>
+          <td>2020-02-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.5.0">v0.5.0</a><time datetime="2019-09-08">2019-09-08</time></td>
+          <td>2019-09-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.4.1">v0.4.1</a><time datetime="2018-10-08">2018-10-08</time></td>
+          <td>2018-10-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.4.0">v0.4.0</a><time datetime="2018-06-07">2018-06-07</time></td>
+          <td>2018-06-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.3.0">v0.3.0</a><time datetime="2018-05-01">2018-05-01</time></td>
+          <td>2018-05-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.2.0">v0.2.0</a><time datetime="2018-03-22">2018-03-22</time></td>
+          <td>2018-03-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.1.5">v0.1.5</a><time datetime="2018-03-18">2018-03-18</time></td>
+          <td>2018-03-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.1.4">v0.1.4</a><time datetime="2017-11-07">2017-11-07</time></td>
+          <td>2017-11-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.1.3">v0.1.3</a><time datetime="2017-09-10">2017-09-10</time></td>
+          <td>2017-09-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.1.2">v0.1.2</a><time datetime="2017-09-07">2017-09-07</time></td>
+          <td>2017-09-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.1.1">v0.1.1</a><time datetime="2017-09-05">2017-09-05</time></td>
+          <td>2017-09-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nitely/nim-graphemes/releases/tag/v0.1.0">v0.1.0</a><time datetime="2017-09-05">2017-09-05</time></td>
+          <td>2017-09-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/nitely/nim-graphemes/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-nim-graphemes">nim-graphemes</h1>
+<p><a href="https://travis-ci.org/nitely/nim-graphemes"><img src="https://img.shields.io/travis/nitely/nim-graphemes.svg?style=flat-square" alt="Build Status" loading="lazy" /></a>
+<a href="https://raw.githubusercontent.com/nitely/nim-graphemes/master/LICENSE"><img src="https://img.shields.io/github/license/nitely/nim-graphemes.svg?style=flat-square" alt="licence" loading="lazy" /></a></p>
 <p>A Nim library for grapheme aware string handling (Unicode tr29).
 The splitting is made through a fast DFA.</p>
-<h2>Install</h2>
-<pre>  <code>nimble install graphemes
+<h2 id="readme-install">Install</h2>
+<pre><code>nimble install graphemes
 </code></pre>
-<h2>Compatibility</h2>
+<h2 id="readme-compatibility">Compatibility</h2>
 <ul>
 <li>Nim +1.0.0</li>
 </ul>
-<h2>Usage</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">graphemes</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Iterate over graphemes</span></div></div><div class="line"><div class="line-content"><span class="kwd">block</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">expected</span> <span class="op">=</span> [</div></div><div class="line"><div class="line-content">    <span class="str">&quot;u̲&quot;</span>, <span class="str">&quot;n̲&quot;</span>, <span class="str">&quot;d̲&quot;</span>, <span class="str">&quot;e̲&quot;</span>, <span class="str">&quot;r̲&quot;</span>, <span class="str">&quot;l̲&quot;</span>, <span class="str">&quot;i̲&quot;</span>, <span class="str">&quot;n̲&quot;</span>, <span class="str">&quot;e̲&quot;</span>, <span class="str">&quot;d̲&quot;</span>]</div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">i</span> <span class="op">=</span> <span class="num">0</span></div></div><div class="line"><div class="line-content">  <span class="kwd">for</span> <span class="ide">c</span> <span class="kwd">in</span> <span class="ide">graphemes</span>(<span class="str">&quot;u̲n̲d̲e̲r̲l̲i̲n̲e̲d̲&quot;</span>):</div></div><div class="line"><div class="line-content">    <span class="ide">doAssert</span> <span class="ide">c</span> <span class="op">==</span> <span class="ide">expected</span>[<span class="ide">i</span>]</div></div><div class="line"><div class="line-content">    <span class="ide">inc</span> <span class="ide">i</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">assert</span> <span class="ide">graphemesCount</span>(<span class="str">&quot;u̲n̲d̲e̲r̲l̲i̲n̲e̲d̲&quot;</span>) <span class="op">==</span> <span class="num">10</span></div></div><div class="line"><div class="line-content"><span class="ide">assert</span> <span class="ide">graphemesCount</span>(<span class="str">&quot;ю́&quot;</span>) <span class="op">==</span> <span class="num">1</span></div></div><div class="line"><div class="line-content"><span class="ide">assert</span> <span class="ide">graphemesCount</span>(<span class="str">&quot;👨‍👩‍👧‍👦&quot;</span>) <span class="op">==</span> <span class="num">1</span>  <span class="com"># Family of 4 emoji</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Get number of bytes the grapheme at index 0 takes</span></div></div><div class="line"><div class="line-content"><span class="ide">assert</span> <span class="ide">graphemeLenAt</span>(<span class="str">&quot;u̲n̲d̲e̲r̲&quot;</span>, <span class="num">0</span>) <span class="op">==</span> <span class="num">3</span></div></div><div class="line"><div class="line-content"><span class="ide">assert</span> <span class="ide">graphemeLenAt</span>(<span class="str">&quot;ю́&quot;</span>, <span class="num">0</span>) <span class="op">==</span> <span class="num">4</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Reverse graphemes</span></div></div><div class="line"><div class="line-content"><span class="kwd">block</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">s</span> <span class="op">=</span> <span class="str">&quot;🇦🇷🇺🇾🇨🇱&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">s</span><span class="op">.</span><span class="ide">graphemesReverse</span></div></div><div class="line"><div class="line-content">  <span class="ide">assert</span> <span class="ide">s</span> <span class="op">==</span> <span class="str">&quot;🇨🇱🇺🇾🇦🇷&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Remove last grapheme</span></div></div><div class="line"><div class="line-content"><span class="kwd">block</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">s</span> <span class="op">=</span> <span class="str">&quot;u̲n̲d̲e̲r̲l̲i̲n̲e̲d̲&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">s</span><span class="op">.</span><span class="ide">setLen</span>(<span class="ide">s</span><span class="op">.</span><span class="ide">len</span> <span class="op">-</span> <span class="ide">s</span><span class="op">.</span><span class="ide">graphemeLenAt</span>(<span class="op">^</span><span class="num">1</span>))</div></div><div class="line"><div class="line-content">  <span class="ide">assert</span> <span class="ide">s</span> <span class="op">==</span> <span class="str">&quot;u̲n̲d̲e̲r̲l̲i̲n̲e̲&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Get sub-string</span></div></div><div class="line"><div class="line-content"><span class="kwd">block</span>:</div></div><div class="line"><div class="line-content">  <span class="com"># This string contains the following emoji:</span></div></div><div class="line"><div class="line-content">  <span class="com"># &quot;flag, family, yawn, vampire, pinch, and diving mask&quot;</span></div></div><div class="line"><div class="line-content">  <span class="kwd">const</span> <span class="ide">s</span> <span class="op">=</span> <span class="str">&quot;🇦🇷👨‍👩‍👧‍👦🥱🧛🏻‍♂️🤏🤿&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">assert</span> <span class="ide">s</span><span class="op">.</span><span class="ide">graphemesSubStr</span>(<span class="num">1</span>, <span class="num">3</span>) <span class="op">==</span> <span class="str">&quot;👨‍👩‍👧‍👦🥱🧛🏻‍♂️&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Truncate to a limit of graphemes</span></div></div><div class="line"><div class="line-content"><span class="kwd">block</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">s</span> <span class="op">=</span> <span class="str">&quot;🇦🇷🇺🇾🇨🇱&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">graphemesTruncate</span>(<span class="ide">s</span>, <span class="num">2</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">assert</span> <span class="ide">s</span> <span class="op">==</span> <span class="str">&quot;🇦🇷🇺🇾&quot;</span></div></div><div class="line"><div class="line-content"><span class="kwd">block</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">s</span> <span class="op">=</span> <span class="str">&quot;u̲n̲d̲e̲r̲l̲i̲n̲e̲d̲&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">graphemesTruncate</span>(<span class="ide">s</span>, <span class="num">8</span>, <span class="str">&quot;...&quot;</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">assert</span> <span class="ide">s</span> <span class="op">==</span> <span class="str">&quot;u̲n̲d̲e̲r̲...&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Truncate to a limit of bytes preserving the graphemes</span></div></div><div class="line"><div class="line-content"><span class="kwd">block</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">s</span> <span class="op">=</span> <span class="str">&quot;🇦🇷🇺🇾🇨🇱&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">graphemesTruncateBytes</span>(<span class="ide">s</span>, <span class="num">20</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">assert</span> <span class="ide">s</span> <span class="op">==</span> <span class="str">&quot;🇦🇷🇺🇾&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">assert</span> <span class="ide">s</span><span class="op">.</span><span class="ide">len</span> <span class="op">==</span> <span class="num">16</span></div></div>  </code></pre>
-<p>|<br />
-|<br />
--&gt; <a href="https://nitely.github.io/nim-graphemes/">docs</a></p>
-<h2>Tests</h2>
-<pre>  <code>$ nimble test
+<h2 id="readme-usage">Usage</h2>
+<pre><code><span class="hljs-keyword">import</span> graphemes
+
+<span class="hljs-comment"># Iterate over graphemes</span>
+<span class="hljs-keyword">block</span>:
+  <span class="hljs-keyword">let</span> expected = [
+    <span class="hljs-string">"u̲"</span>, <span class="hljs-string">"n̲"</span>, <span class="hljs-string">"d̲"</span>, <span class="hljs-string">"e̲"</span>, <span class="hljs-string">"r̲"</span>, <span class="hljs-string">"l̲"</span>, <span class="hljs-string">"i̲"</span>, <span class="hljs-string">"n̲"</span>, <span class="hljs-string">"e̲"</span>, <span class="hljs-string">"d̲"</span>]
+  <span class="hljs-keyword">var</span> i = <span class="hljs-number">0</span>
+  <span class="hljs-keyword">for</span> c <span class="hljs-keyword">in</span> graphemes(<span class="hljs-string">"u̲n̲d̲e̲r̲l̲i̲n̲e̲d̲"</span>):
+    doAssert c == expected[i]
+    inc i
+
+assert graphemesCount(<span class="hljs-string">"u̲n̲d̲e̲r̲l̲i̲n̲e̲d̲"</span>) == <span class="hljs-number">10</span>
+assert graphemesCount(<span class="hljs-string">"ю́"</span>) == <span class="hljs-number">1</span>
+assert graphemesCount(<span class="hljs-string">"👨‍👩‍👧‍👦"</span>) == <span class="hljs-number">1</span>  <span class="hljs-comment"># Family of 4 emoji</span>
+
+<span class="hljs-comment"># Get number of bytes the grapheme at index 0 takes</span>
+assert graphemeLenAt(<span class="hljs-string">"u̲n̲d̲e̲r̲"</span>, <span class="hljs-number">0</span>) == <span class="hljs-number">3</span>
+assert graphemeLenAt(<span class="hljs-string">"ю́"</span>, <span class="hljs-number">0</span>) == <span class="hljs-number">4</span>
+
+<span class="hljs-comment"># Reverse graphemes</span>
+<span class="hljs-keyword">block</span>:
+  <span class="hljs-keyword">var</span> s = <span class="hljs-string">"🇦🇷🇺🇾🇨🇱"</span>
+  s.graphemesReverse
+  assert s == <span class="hljs-string">"🇨🇱🇺🇾🇦🇷"</span>
+
+<span class="hljs-comment"># Remove last grapheme</span>
+<span class="hljs-keyword">block</span>:
+  <span class="hljs-keyword">var</span> s = <span class="hljs-string">"u̲n̲d̲e̲r̲l̲i̲n̲e̲d̲"</span>
+  s.setLen(s.len - s.graphemeLenAt(^<span class="hljs-number">1</span>))
+  assert s == <span class="hljs-string">"u̲n̲d̲e̲r̲l̲i̲n̲e̲"</span>
+
+<span class="hljs-comment"># Get sub-string</span>
+<span class="hljs-keyword">block</span>:
+  <span class="hljs-comment"># This string contains the following emoji:</span>
+  <span class="hljs-comment"># "flag, family, yawn, vampire, pinch, and diving mask"</span>
+  <span class="hljs-keyword">const</span> s = <span class="hljs-string">"🇦🇷👨‍👩‍👧‍👦🥱🧛🏻‍♂️🤏🤿"</span>
+  assert s.graphemesSubStr(<span class="hljs-number">1</span>, <span class="hljs-number">3</span>) == <span class="hljs-string">"👨‍👩‍👧‍👦🥱🧛🏻‍♂️"</span>
+
+<span class="hljs-comment"># Truncate to a limit of graphemes</span>
+<span class="hljs-keyword">block</span>:
+  <span class="hljs-keyword">var</span> s = <span class="hljs-string">"🇦🇷🇺🇾🇨🇱"</span>
+  graphemesTruncate(s, <span class="hljs-number">2</span>)
+  assert s == <span class="hljs-string">"🇦🇷🇺🇾"</span>
+<span class="hljs-keyword">block</span>:
+  <span class="hljs-keyword">var</span> s = <span class="hljs-string">"u̲n̲d̲e̲r̲l̲i̲n̲e̲d̲"</span>
+  graphemesTruncate(s, <span class="hljs-number">8</span>, <span class="hljs-string">"..."</span>)
+  assert s == <span class="hljs-string">"u̲n̲d̲e̲r̲..."</span>
+
+<span class="hljs-comment"># Truncate to a limit of bytes preserving the graphemes</span>
+<span class="hljs-keyword">block</span>:
+  <span class="hljs-keyword">var</span> s = <span class="hljs-string">"🇦🇷🇺🇾🇨🇱"</span>
+  graphemesTruncateBytes(s, <span class="hljs-number">20</span>)
+  assert s == <span class="hljs-string">"🇦🇷🇺🇾"</span>
+  assert s.len == <span class="hljs-number">16</span></code></pre>
+<p>|<br />|<br />-&gt; <a href="https://nitely.github.io/nim-graphemes/">docs</a></p>
+<h2 id="readme-tests">Tests</h2>
+<pre><code>$ nimble test
 </code></pre>
-<h2>License</h2>
+<h2 id="readme-license">License</h2>
 <p>MIT</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/nitely/nim-graphemes">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

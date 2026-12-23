@@ -1,180 +1,1280 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>cligen · Nim Package Directory</title>
+  <meta name="description" content="Infer &amp; generate command-line interface/option/argument parsers">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/cligen.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="cligen · Nim Package Directory">
+  <meta property="og:description" content="Infer &amp; generate command-line interface/option/argument parsers">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/cligen.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/cligen.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="cligen · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="cligen · Nim Package Directory">
+  <meta name="twitter:description" content="Infer &amp; generate command-line interface/option/argument parsers">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/cligen.jpg">
+  <meta name="twitter:image:alt" content="cligen · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">cligen</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">cli</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">command-line</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">command line</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">commandline</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">arguments</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">switches</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">options</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">argparse</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">optparse</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">parser</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">parsing</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">formatter</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">formatting</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">template engines</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">highlighting</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">terminal</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">color</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">completion</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">help generation</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">abbreviation</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">multiprocessing</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Infer & generate command-line interface/option/argument parsers</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install cligen" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:cligen"
+           data-pagefind-sort="catalog:402" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">cligen</h1>
+      <span class="version">1.13.1</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Infer &amp; generate command-line interface/option/argument parsers</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=cli">cli</a>
+      
+        <a class="tag" href="/?tag=command-line">command-line</a>
+      
+        <a class="tag" href="/?tag=command+line">command line</a>
+      
+        <a class="tag" href="/?tag=commandline">commandline</a>
+      
+        <a class="tag" href="/?tag=arguments">arguments</a>
+      
+        <a class="tag" href="/?tag=switches">switches</a>
+      
+        <a class="tag" href="/?tag=options">options</a>
+      
+        <a class="tag" href="/?tag=argparse">argparse</a>
+      
+        <a class="tag" href="/?tag=optparse">optparse</a>
+      
+        <a class="tag" href="/?tag=parser">parser</a>
+      
+        <a class="tag" href="/?tag=parsing">parsing</a>
+      
+        <a class="tag" href="/?tag=formatter">formatter</a>
+      
+        <a class="tag" href="/?tag=formatting">formatting</a>
+      
+        <a class="tag" href="/?tag=template+engines">template engines</a>
+      
+        <a class="tag" href="/?tag=highlighting">highlighting</a>
+      
+        <a class="tag" href="/?tag=terminal">terminal</a>
+      
+        <a class="tag" href="/?tag=color">color</a>
+      
+        <a class="tag" href="/?tag=completion">completion</a>
+      
+        <a class="tag" href="/?tag=help+generation">help generation</a>
+      
+        <a class="tag" href="/?tag=abbreviation">abbreviation</a>
+      
+        <a class="tag" href="/?tag=multiprocessing">multiprocessing</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>cligen: A Native API-Inferred Command-Line Interface Generator For Nim</h1>
-<p>This approach to CLIs was inspired by Andrey Mikhaylenko&apos;s Python
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use cligen">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install cligen">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/c-blake/cligen">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Charles Blake</dd>
+          <dt>Owner</dt> <dd>c-blake</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-12-15</dd>
+          <dt>Stars</dt> <dd>584</dd>
+          
+          <dt>Forks</dt> <dd>28</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/c-blake/cligen/releases/tag/1.13.1">1.13.1</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/c-blake/cligen/blob/HEAD/cligen.nimble">cligen.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.4.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (110)</summary>
+          <ul><li><a href="/pkg/jobscheduler.html">jobscheduler</a></li><li><a href="/pkg/treestand.html">treestand</a></li><li><a href="/pkg/nimproto3.html">nimproto3</a></li><li><a href="/pkg/littlefs.html">littlefs</a></li><li><a href="/pkg/nio.html">nio</a></li><li><a href="/pkg/ratel.html">ratel</a></li><li><a href="/pkg/csvql.html">csvql</a></li><li><a href="/pkg/gplay.html">gplay</a></li><li><a href="/pkg/inim.html">inim</a></li><li><a href="/pkg/clr.html">clr</a></li><li><a href="/pkg/dumpincludes.html">dumpincludes</a></li><li><a href="/pkg/hottie.html">hottie</a></li><li><a href="/pkg/github_release.html">github_release</a></li><li><a href="/pkg/ntangle.html">ntangle</a></li><li><a href="/pkg/coco.html">coco</a></li><li><a href="/pkg/nimterop.html">nimterop</a></li><li><a href="/pkg/suggest.html">suggest</a></li><li><a href="/pkg/pinggraph.html">pinggraph</a></li><li><a href="/pkg/mpwc.html">mpwc</a></li><li><a href="/pkg/lc.html">lc</a></li><li><a href="/pkg/procs.html">procs</a></li><li><a href="/pkg/monit.html">monit</a></li><li><a href="/pkg/termnovel.html">termnovel</a></li><li><a href="/pkg/xcm.html">xcm</a></li><li><a href="/pkg/golden.html">golden</a></li><li><a href="/pkg/swayipc.html">swayipc</a></li><li><a href="/pkg/nimagehide.html">nimagehide</a></li><li><a href="/pkg/autotyper.html">autotyper</a></li><li><a href="/pkg/edens.html">edens</a></li><li><a href="/pkg/fidget.html">fidget</a></li><li><a href="/pkg/fidget2.html">fidget2</a></li><li><a href="/pkg/kslog.html">kslog</a></li><li><a href="/pkg/svgo.html">svgo</a></li><li><a href="/pkg/norman.html">norman</a></li><li><a href="/pkg/nimfm.html">nimfm</a></li><li><a href="/pkg/nmqtt.html">nmqtt</a></li><li><a href="/pkg/rena.html">rena</a></li><li><a href="/pkg/adix.html">adix</a></li><li><a href="/pkg/omnimax.html">omnimax</a></li><li><a href="/pkg/omnicollider.html">omnicollider</a></li><li><a href="/pkg/omni.html">omni</a></li><li><a href="/pkg/markx.html">markx</a></li><li><a href="/pkg/tam.html">tam</a></li><li><a href="/pkg/gerbil.html">gerbil</a></li><li><a href="/pkg/stage.html">stage</a></li><li><a href="/pkg/subnet.html">subnet</a></li><li><a href="/pkg/hldiff.html">hldiff</a></li><li><a href="/pkg/logue.html">logue</a></li><li><a href="/pkg/unimcli.html">unimcli</a></li><li><a href="/pkg/expander.html">expander</a></li><li><a href="/pkg/sayhissatsuwaza.html">sayhissatsuwaza</a></li><li><a href="/pkg/mcd.html">mcd</a></li><li><a href="/pkg/gnu.html">gnu</a></li><li><a href="/pkg/kombinator.html">kombinator</a></li><li><a href="/pkg/surfing.html">surfing</a></li><li><a href="/pkg/xidoc.html">xidoc</a></li><li><a href="/pkg/tokarax.html">tokarax</a></li><li><a href="/pkg/dataUrl.html">dataUrl</a></li><li><a href="/pkg/jester2swagger.html">jester2swagger</a></li><li><a href="/pkg/nimdenter.html">nimdenter</a></li><li><a href="/pkg/uap.html">uap</a></li><li><a href="/pkg/parsepage.html">parsepage</a></li><li><a href="/pkg/matext.html">matext</a></li><li><a href="/pkg/fushin.html">fushin</a></li><li><a href="/pkg/RaytracingAlgorithm.html">RaytracingAlgorithm</a></li><li><a href="/pkg/kiwifyDownload.html">kiwifyDownload</a></li><li><a href="/pkg/vimeo.html">vimeo</a></li><li><a href="/pkg/grAlg.html">grAlg</a></li><li><a href="/pkg/thes.html">thes</a></li><li><a href="/pkg/nbcnews.html">nbcnews</a></li><li><a href="/pkg/pricecsv.html">pricecsv</a></li><li><a href="/pkg/bu.html">bu</a></li><li><a href="/pkg/studiobacklottv.html">studiobacklottv</a></li><li><a href="/pkg/ndup.html">ndup</a></li><li><a href="/pkg/ezscr.html">ezscr</a></li><li><a href="/pkg/dimage.html">dimage</a></li><li><a href="/pkg/checkif.html">checkif</a></li><li><a href="/pkg/ytcc.html">ytcc</a></li><li><a href="/pkg/fitl.html">fitl</a></li><li><a href="/pkg/gptcli.html">gptcli</a></li><li><a href="/pkg/ants.html">ants</a></li><li><a href="/pkg/heine.html">heine</a></li><li><a href="/pkg/versicles.html">versicles</a></li><li><a href="/pkg/palladian.html">palladian</a></li><li><a href="/pkg/happyx.html">happyx</a></li><li><a href="/pkg/nimppt.html">nimppt</a></li><li><a href="/pkg/nimf.html">nimf</a></li><li><a href="/pkg/clibard.html">clibard</a></li><li><a href="/pkg/cligpt.html">cligpt</a></li><li><a href="/pkg/webidl2nim.html">webidl2nim</a></li><li><a href="/pkg/happyx-native.html">happyx-native</a></li><li><a href="/pkg/vier.html">vier</a></li><li><a href="/pkg/pon2.html">pon2</a></li><li><a href="/pkg/umriss.html">umriss</a></li><li><a href="/pkg/xrayAttenuation.html">xrayAttenuation</a></li><li><a href="/pkg/dira.html">dira</a></li><li><a href="/pkg/ninit.html">ninit</a></li><li><a href="/pkg/nim_2048.html">nim_2048</a></li><li><a href="/pkg/nmr.html">nmr</a></li><li><a href="/pkg/seance.html">seance</a></li><li><a href="/pkg/fastrpc.html">fastrpc</a></li><li><a href="/pkg/xm.html">xm</a></li><li><a href="/pkg/yfnim.html">yfnim</a></li><li><a href="/pkg/nimvault.html">nimvault</a></li><li><a href="/pkg/payf.html">payf</a></li><li><a href="/pkg/crown.html">crown</a></li><li><a href="/pkg/papr.html">papr</a></li><li><a href="/pkg/atem.html">atem</a></li><li><a href="/pkg/lxprs.html">lxprs</a></li><li><a href="/pkg/checkmate.html">checkmate</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>144</span></a>
+        
+        <a href="https://github.com/c-blake/cligen/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/c-blake/cligen/stargazers">584</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/c-blake/cligen/forks">28</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/c-blake/cligen/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/c-blake/cligen/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2015-12-31. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 123</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 110 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 123. Values below.">
+        
+          <rect x="1" y="99" width="8" height="1"><title>2015: 1</title></rect>
+        
+          <rect x="11" y="93" width="8" height="7"><title>2016: 9</title></rect>
+        
+          <rect x="21" y="89" width="8" height="11"><title>2017: 14</title></rect>
+        
+          <rect x="31" y="46" width="8" height="54"><title>2018: 67</title></rect>
+        
+          <rect x="41" y="53" width="8" height="47"><title>2019: 58</title></rect>
+        
+          <rect x="51" y="0" width="8" height="100"><title>2020: 123</title></rect>
+        
+          <rect x="61" y="33" width="8" height="67"><title>2021: 82</title></rect>
+        
+          <rect x="71" y="13" width="8" height="87"><title>2022: 107</title></rect>
+        
+          <rect x="81" y="41" width="8" height="59"><title>2023: 72</title></rect>
+        
+          <rect x="91" y="63" width="8" height="37"><title>2024: 46</title></rect>
+        
+          <rect x="101" y="81" width="8" height="19"><title>2025: 23</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2015</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2015</dt><dd>1</dd><dt>2016</dt><dd>9</dd><dt>2017</dt><dd>14</dd><dt>2018</dt><dd>67</dd><dt>2019</dt><dd>58</dd><dt>2020</dt><dd>123</dd><dt>2021</dt><dd>82</dd><dt>2022</dt><dd>107</dd><dt>2023</dt><dd>72</dd><dt>2024</dt><dd>46</dd><dt>2025</dt><dd>23</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.13.1">1.13.1</a><time datetime="2026-12-15">2026-12-15</time></td>
+          <td>2026-12-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.13.0">1.13.0</a><time datetime="2026-12-15">2026-12-15</time></td>
+          <td>2026-12-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.12.0">1.12.0</a><time datetime="2026-12-01">2026-12-01</time></td>
+          <td>2026-12-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.11.0">1.11.0</a><time datetime="2026-07-21">2026-07-21</time></td>
+          <td>2026-07-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.10.1">1.10.1</a><time datetime="2026-06-27">2026-06-27</time></td>
+          <td>2026-06-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.10.0">1.10.0</a><time datetime="2026-06-18">2026-06-18</time></td>
+          <td>2026-06-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.9.7">1.9.7</a><time datetime="2026-06-18">2026-06-18</time></td>
+          <td>2026-06-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.9.6">1.9.6</a><time datetime="2026-01-19">2026-01-19</time></td>
+          <td>2026-01-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.9.5">1.9.5</a><time datetime="2025-11-04">2025-11-04</time></td>
+          <td>2025-11-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.9.4">1.9.4</a><time datetime="2025-11-01">2025-11-01</time></td>
+          <td>2025-11-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.9.3">1.9.3</a><time datetime="2025-10-03">2025-10-03</time></td>
+          <td>2025-10-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.9.2">1.9.2</a><time datetime="2025-09-18">2025-09-18</time></td>
+          <td>2025-09-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.9.1">1.9.1</a><time datetime="2025-09-09">2025-09-09</time></td>
+          <td>2025-09-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.9.0">1.9.0</a><time datetime="2025-08-07">2025-08-07</time></td>
+          <td>2025-08-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.8.10">1.8.10</a><time datetime="2025-08-07">2025-08-07</time></td>
+          <td>2025-08-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.8.9">1.8.9</a><time datetime="2025-07-24">2025-07-24</time></td>
+          <td>2025-07-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.8.8">1.8.8</a><time datetime="2025-07-22">2025-07-22</time></td>
+          <td>2025-07-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.8.7">1.8.7</a><time datetime="2025-07-17">2025-07-17</time></td>
+          <td>2025-07-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.8.6">1.8.6</a><time datetime="2025-06-22">2025-06-22</time></td>
+          <td>2025-06-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.8.5">1.8.5</a><time datetime="2025-05-27">2025-05-27</time></td>
+          <td>2025-05-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.8.4">1.8.4</a><time datetime="2025-05-02">2025-05-02</time></td>
+          <td>2025-05-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.8.3">1.8.3</a><time datetime="2025-04-13">2025-04-13</time></td>
+          <td>2025-04-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.8.2">1.8.2</a><time datetime="2025-04-12">2025-04-12</time></td>
+          <td>2025-04-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.8.1">1.8.1</a><time datetime="2025-04-01">2025-04-01</time></td>
+          <td>2025-04-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.8.0">1.8.0</a><time datetime="2025-03-11">2025-03-11</time></td>
+          <td>2025-03-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.7.9">1.7.9</a><time datetime="2025-02-20">2025-02-20</time></td>
+          <td>2025-02-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.7.8">1.7.8</a><time datetime="2024-11-08">2024-11-08</time></td>
+          <td>2024-11-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.7.7">1.7.7</a><time datetime="2024-10-22">2024-10-22</time></td>
+          <td>2024-10-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.7.6">1.7.6</a><time datetime="2024-09-27">2024-09-27</time></td>
+          <td>2024-09-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.7.5">1.7.5</a><time datetime="2024-09-11">2024-09-11</time></td>
+          <td>2024-09-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.7.4">1.7.4</a><time datetime="2024-09-06">2024-09-06</time></td>
+          <td>2024-09-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.7.3">1.7.3</a><time datetime="2024-08-07">2024-08-07</time></td>
+          <td>2024-08-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.7.2">1.7.2</a><time datetime="2024-06-23">2024-06-23</time></td>
+          <td>2024-06-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.7.1">1.7.1</a><time datetime="2024-04-09">2024-04-09</time></td>
+          <td>2024-04-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.7.0">1.7.0</a><time datetime="2024-02-22">2024-02-22</time></td>
+          <td>2024-02-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.6.18">1.6.18</a><time datetime="2024-01-16">2024-01-16</time></td>
+          <td>2024-01-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.6.17">1.6.17</a><time datetime="2023-11-21">2023-11-21</time></td>
+          <td>2023-11-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.6.16">1.6.16</a><time datetime="2023-10-31">2023-10-31</time></td>
+          <td>2023-10-31</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.6.15">1.6.15</a><time datetime="2023-09-11">2023-09-11</time></td>
+          <td>2023-09-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.6.14">1.6.14</a><time datetime="2023-08-23">2023-08-23</time></td>
+          <td>2023-08-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.6.13">1.6.13</a><time datetime="2023-07-29">2023-07-29</time></td>
+          <td>2023-07-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.6.12">1.6.12</a><time datetime="2023-07-28">2023-07-28</time></td>
+          <td>2023-07-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.6.11">1.6.11</a><time datetime="2023-07-23">2023-07-23</time></td>
+          <td>2023-07-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.6.10">1.6.10</a><time datetime="2023-07-23">2023-07-23</time></td>
+          <td>2023-07-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.6.9">1.6.9</a><time datetime="2023-07-23">2023-07-23</time></td>
+          <td>2023-07-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.6.8">1.6.8</a><time datetime="2023-07-05">2023-07-05</time></td>
+          <td>2023-07-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.6.7">1.6.7</a><time datetime="2023-06-28">2023-06-28</time></td>
+          <td>2023-06-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.6.6">1.6.6</a><time datetime="2023-05-24">2023-05-24</time></td>
+          <td>2023-05-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.6.5">1.6.5</a><time datetime="2023-05-24">2023-05-24</time></td>
+          <td>2023-05-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.6.4">1.6.4</a><time datetime="2023-05-13">2023-05-13</time></td>
+          <td>2023-05-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.6.3">1.6.3</a><time datetime="2023-05-12">2023-05-12</time></td>
+          <td>2023-05-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.6.2">1.6.2</a><time datetime="2023-05-01">2023-05-01</time></td>
+          <td>2023-05-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.6.1">1.6.1</a><time datetime="2023-04-21">2023-04-21</time></td>
+          <td>2023-04-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/1.6.0">1.6.0</a><time datetime="2023-03-19">2023-03-19</time></td>
+          <td>2023-03-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.42">v1.5.42</a><time datetime="2023-03-12">2023-03-12</time></td>
+          <td>2023-03-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.41">v1.5.41</a><time datetime="2023-03-02">2023-03-02</time></td>
+          <td>2023-03-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.40">v1.5.40</a><time datetime="2023-02-25">2023-02-25</time></td>
+          <td>2023-02-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.39">v1.5.39</a><time datetime="2023-02-05">2023-02-05</time></td>
+          <td>2023-02-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.38">v1.5.38</a><time datetime="2023-01-24">2023-01-24</time></td>
+          <td>2023-01-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.37">v1.5.37</a><time datetime="2023-01-14">2023-01-14</time></td>
+          <td>2023-01-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.36">v1.5.36</a><time datetime="2023-01-04">2023-01-04</time></td>
+          <td>2023-01-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.35">v1.5.35</a><time datetime="2023-01-04">2023-01-04</time></td>
+          <td>2023-01-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.34">v1.5.34</a><time datetime="2023-01-04">2023-01-04</time></td>
+          <td>2023-01-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.33">v1.5.33</a><time datetime="2022-12-23">2022-12-23</time></td>
+          <td>2022-12-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.32">v1.5.32</a><time datetime="2022-11-25">2022-11-25</time></td>
+          <td>2022-11-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.31">v1.5.31</a><time datetime="2022-10-30">2022-10-30</time></td>
+          <td>2022-10-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.30">v1.5.30</a><time datetime="2022-10-14">2022-10-14</time></td>
+          <td>2022-10-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.29">v1.5.29</a><time datetime="2022-10-14">2022-10-14</time></td>
+          <td>2022-10-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.28">v1.5.28</a><time datetime="2022-09-01">2022-09-01</time></td>
+          <td>2022-09-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.27">v1.5.27</a><time datetime="2022-08-01">2022-08-01</time></td>
+          <td>2022-08-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.26">v1.5.26</a><time datetime="2022-07-25">2022-07-25</time></td>
+          <td>2022-07-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.25">v1.5.25</a><time datetime="2022-07-14">2022-07-14</time></td>
+          <td>2022-07-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.24">v1.5.24</a><time datetime="2022-06-17">2022-06-17</time></td>
+          <td>2022-06-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.23">v1.5.23</a><time datetime="2022-03-22">2022-03-22</time></td>
+          <td>2022-03-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.22">v1.5.22</a><time datetime="2022-03-12">2022-03-12</time></td>
+          <td>2022-03-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.21">v1.5.21</a><time datetime="2022-01-29">2022-01-29</time></td>
+          <td>2022-01-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.20">v1.5.20</a><time datetime="2022-01-03">2022-01-03</time></td>
+          <td>2022-01-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.19">v1.5.19</a><time datetime="2021-09-13">2021-09-13</time></td>
+          <td>2021-09-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.18">v1.5.18</a><time datetime="2021-09-03">2021-09-03</time></td>
+          <td>2021-09-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.17">v1.5.17</a><time datetime="2021-09-02">2021-09-02</time></td>
+          <td>2021-09-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.16">v1.5.16</a><time datetime="2021-09-02">2021-09-02</time></td>
+          <td>2021-09-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.15">v1.5.15</a><time datetime="2021-09-01">2021-09-01</time></td>
+          <td>2021-09-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.14">v1.5.14</a><time datetime="2021-08-31">2021-08-31</time></td>
+          <td>2021-08-31</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.13">v1.5.13</a><time datetime="2021-08-30">2021-08-30</time></td>
+          <td>2021-08-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.12">v1.5.12</a><time datetime="2021-08-29">2021-08-29</time></td>
+          <td>2021-08-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.11">v1.5.11</a><time datetime="2021-08-27">2021-08-27</time></td>
+          <td>2021-08-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.10">v1.5.10</a><time datetime="2021-08-16">2021-08-16</time></td>
+          <td>2021-08-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.9">v1.5.9</a><time datetime="2021-08-02">2021-08-02</time></td>
+          <td>2021-08-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.8">v1.5.8</a><time datetime="2021-07-30">2021-07-30</time></td>
+          <td>2021-07-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.7">v1.5.7</a><time datetime="2021-07-28">2021-07-28</time></td>
+          <td>2021-07-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.6">v1.5.6</a><time datetime="2021-07-23">2021-07-23</time></td>
+          <td>2021-07-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.5">v1.5.5</a><time datetime="2021-07-08">2021-07-08</time></td>
+          <td>2021-07-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.4">v1.5.4</a><time datetime="2021-05-20">2021-05-20</time></td>
+          <td>2021-05-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.3">v1.5.3</a><time datetime="2021-05-04">2021-05-04</time></td>
+          <td>2021-05-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.2">v1.5.2</a><time datetime="2021-04-22">2021-04-22</time></td>
+          <td>2021-04-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.1">v1.5.1</a><time datetime="2021-04-21">2021-04-21</time></td>
+          <td>2021-04-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.5.0">v1.5.0</a><time datetime="2021-03-04">2021-03-04</time></td>
+          <td>2021-03-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.4.1">v1.4.1</a><time datetime="2021-02-01">2021-02-01</time></td>
+          <td>2021-02-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.4.0">v1.4.0</a><time datetime="2021-01-14">2021-01-14</time></td>
+          <td>2021-01-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.3.2">v1.3.2</a><time datetime="2020-11-23">2020-11-23</time></td>
+          <td>2020-11-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.3.1">v1.3.1</a><time datetime="2020-11-23">2020-11-23</time></td>
+          <td>2020-11-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.3.0">v1.3.0</a><time datetime="2020-11-17">2020-11-17</time></td>
+          <td>2020-11-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.2.2">v1.2.2</a><time datetime="2020-09-18">2020-09-18</time></td>
+          <td>2020-09-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.2.1">v1.2.1</a><time datetime="2020-09-16">2020-09-16</time></td>
+          <td>2020-09-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.2.0">v1.2.0</a><time datetime="2020-08-26">2020-08-26</time></td>
+          <td>2020-08-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.1.0">v1.1.0</a><time datetime="2020-07-18">2020-07-18</time></td>
+          <td>2020-07-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v1.0.0">v1.0.0</a><time datetime="2020-05-26">2020-05-26</time></td>
+          <td>2020-05-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.47">v0.9.47</a><time datetime="2020-05-18">2020-05-18</time></td>
+          <td>2020-05-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.46">v0.9.46</a><time datetime="2020-05-05">2020-05-05</time></td>
+          <td>2020-05-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.45">v0.9.45</a><time datetime="2020-04-17">2020-04-17</time></td>
+          <td>2020-04-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.44">v0.9.44</a><time datetime="2020-04-17">2020-04-17</time></td>
+          <td>2020-04-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.43">v0.9.43</a><time datetime="2020-02-18">2020-02-18</time></td>
+          <td>2020-02-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.42">v0.9.42</a><time datetime="2020-01-17">2020-01-17</time></td>
+          <td>2020-01-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.41">v0.9.41</a><time datetime="2019-11-02">2019-11-02</time></td>
+          <td>2019-11-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.40">v0.9.40</a><time datetime="2019-10-24">2019-10-24</time></td>
+          <td>2019-10-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.39">v0.9.39</a><time datetime="2019-10-08">2019-10-08</time></td>
+          <td>2019-10-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.38">v0.9.38</a><time datetime="2019-09-07">2019-09-07</time></td>
+          <td>2019-09-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.37">v0.9.37</a><time datetime="2019-07-20">2019-07-20</time></td>
+          <td>2019-07-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.36">v0.9.36</a><time datetime="2019-07-13">2019-07-13</time></td>
+          <td>2019-07-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.35">v0.9.35</a><time datetime="2019-07-12">2019-07-12</time></td>
+          <td>2019-07-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.34">v0.9.34</a><time datetime="2019-07-10">2019-07-10</time></td>
+          <td>2019-07-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.33">v0.9.33</a><time datetime="2019-07-10">2019-07-10</time></td>
+          <td>2019-07-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.32">v0.9.32</a><time datetime="2019-07-07">2019-07-07</time></td>
+          <td>2019-07-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.31">v0.9.31</a><time datetime="2019-06-03">2019-06-03</time></td>
+          <td>2019-06-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.30">v0.9.30</a><time datetime="2019-05-28">2019-05-28</time></td>
+          <td>2019-05-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.29">v0.9.29</a><time datetime="2019-05-23">2019-05-23</time></td>
+          <td>2019-05-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.28">v0.9.28</a><time datetime="2019-05-18">2019-05-18</time></td>
+          <td>2019-05-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.27">v0.9.27</a><time datetime="2019-05-16">2019-05-16</time></td>
+          <td>2019-05-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.26">v0.9.26</a><time datetime="2019-05-12">2019-05-12</time></td>
+          <td>2019-05-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.25">v0.9.25</a><time datetime="2019-05-06">2019-05-06</time></td>
+          <td>2019-05-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.24">v0.9.24</a><time datetime="2019-04-27">2019-04-27</time></td>
+          <td>2019-04-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.23">v0.9.23</a><time datetime="2019-04-25">2019-04-25</time></td>
+          <td>2019-04-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.22">v0.9.22</a><time datetime="2019-04-24">2019-04-24</time></td>
+          <td>2019-04-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.19">v0.9.19</a><time datetime="2019-01-24">2019-01-24</time></td>
+          <td>2019-01-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.18">v0.9.18</a><time datetime="2018-12-06">2018-12-06</time></td>
+          <td>2018-12-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.17">v0.9.17</a><time datetime="2018-10-09">2018-10-09</time></td>
+          <td>2018-10-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.16">v0.9.16</a><time datetime="2018-09-28">2018-09-28</time></td>
+          <td>2018-09-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.15">v0.9.15</a><time datetime="2018-06-29">2018-06-29</time></td>
+          <td>2018-06-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.13">v0.9.13</a><time datetime="2018-06-28">2018-06-28</time></td>
+          <td>2018-06-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.12">v0.9.12</a><time datetime="2018-06-13">2018-06-13</time></td>
+          <td>2018-06-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.11">v0.9.11</a><time datetime="2018-05-09">2018-05-09</time></td>
+          <td>2018-05-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.10">v0.9.10</a><time datetime="2018-05-09">2018-05-09</time></td>
+          <td>2018-05-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/v0.9.9">v0.9.9</a><time datetime="2018-05-04">2018-05-04</time></td>
+          <td>2018-05-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/cligen/releases/tag/0.9.6">0.9.6</a><time datetime="2017-11-30">2017-11-30</time></td>
+          <td>2017-11-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/c-blake/cligen/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-cligen-a-native-api-inferred-command-line-interface-generator-for-nim">cligen: A Native API-Inferred Command-Line Interface Generator For Nim</h1>
+<p>This approach to CLIs was inspired by Andrey Mikhaylenko's Python
 <a href="https://pythonhosted.org/argh/">argh</a>
 (<a href="https://github.com/pallets/click/">Click</a> became more popular).
 The key observation is that proc signatures already encode what you need to
 generate CLIs - names, types, and default values.  Reflection then suffices to
 generate parser-dispatchers translating <code>seq[string]</code> command input into calls
 to a wrapped proc.  In Nim, adding a CLI can be 1-line of code:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">fun</span>(<span class="ide">foo</span><span class="op">=</span><span class="num">1</span>,<span class="ide">bar</span><span class="op">=</span><span class="num">2.0</span>,<span class="ide">baz</span><span class="op">=</span><span class="str">&quot;x&quot;</span>,<span class="ide">verb</span><span class="op">=</span><span class="ide">false</span>,<span class="ide">args</span>: <span class="ide">seq</span>[<span class="ide">string</span>]): <span class="ide">int</span><span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="com">## An API call doc comment</span></div></div><div class="line"><div class="line-content">  <span class="ide">result</span> <span class="op">=</span> <span class="num">1</span>      <span class="com"># Of course, real code would have real work here</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">cligen</span>; <span class="ide">dispatch</span> <span class="ide">fun</span> <span class="com"># Whoa..Just 1 line??</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> fun(foo=<span class="hljs-number">1</span>,bar=<span class="hljs-number">2</span>.<span class="hljs-number">0</span>,baz=<span class="hljs-string">"x"</span>,verb=<span class="hljs-literal">false</span>,args: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]): <span class="hljs-type">int</span>=
+  <span class="hljs-comment">## An API call doc comment</span>
+  <span class="hljs-built_in">result</span> = <span class="hljs-number">1</span>      <span class="hljs-comment"># Of course, real code would have real work here</span>
+<span class="hljs-keyword">import</span> cligen; dispatch fun <span class="hljs-comment"># Whoa..Just 1 line??</span></code></pre>
 <p>Compile it to <code>fun</code> (e.g., <code>nim c fun.nim</code>) and then run <code>./fun --help</code>
 to get a minimal (but not so useless!) help message:</p>
-<pre>  <code>Usage:
+<pre><code>Usage:
   fun [optional-params] [args: string...]
 An API call doc comment
 Options:
@@ -182,37 +1282,38 @@ Options:
   --help-syntax                 advanced: prepend,plurals,..
   -f=, --foo=    int     1      set foo
   -b=, --bar=    float   2.0    set bar
-  --baz=         string  &quot;x&quot;    set baz
+  --baz=         string  "x"    set baz
   -v, --verb     bool    false  set verb
 </code></pre>
-<p>That&apos;s it!  No specification language/complex arg parsing API/Nim pragma tags
+<p>That's it!  No specification language/complex arg parsing API/Nim pragma tags
 to learn.  Installing can be as simple as <code>nimble install cligen</code> or even just
 <code>git clone &lt;thisRepo&gt;</code> and <code>nim c --path:whereYouClonedTo myProgram.nim</code>.  If
-you aren&apos;t sold already, here is more
+you aren't sold already, here is more
 <a href="https://github.com/c-blake/cligen/tree/master/MOTIVATION.md">MOTIVATION</a>.</p>
 <p>The <code>help</code> column is filled with generic <code>set foo</code> placeholders by default.
 You can override that using parameter-keyed association-list literals:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">dispatch</span> <span class="ide">fun</span>, <span class="ide">help</span><span class="op">=</span>{<span class="str">&quot;foo&quot;</span>: <span class="str">&quot;the beginning&quot;</span>, <span class="str">&quot;bar&quot;</span>: <span class="str">&quot;the rate&quot;</span>}</div></div>  </code></pre>
+<pre><code>dispatch fun, help={<span class="hljs-string">"foo"</span>: <span class="hljs-string">"the beginning"</span>, <span class="hljs-string">"bar"</span>: <span class="hljs-string">"the rate"</span>}</code></pre>
 <p>The same goes for <code>short</code> versions of the CLI arguments.  More on that
-<a href="#common-overrides-program-exit-config-fileenvironment-vars">below</a>.</p>
-<p>Other invocations (<code>./fun --foo 2 -b=2.7 --baz:&quot;ho&quot;...</code>) work as expected.</p>
-<p>Default help tables work with automated &quot;help to X&quot; tools such as <code>complete -F _longopt</code> in bash, <code>compdef _gnu_generic</code> in Zsh, or the GNU <code>help2man</code> (e.g.
+<a href="#readme-common-overrides-program-exit-config-fileenvironment-vars">below</a>.</p>
+<p>Other invocations (<code>./fun --foo 2 -b=2.7 --baz:"ho"...</code>) work as expected.</p>
+<p>Default help tables work with automated "help to X" tools such as <code>complete -F _longopt</code> in bash, <code>compdef _gnu_generic</code> in Zsh, or the GNU <code>help2man</code> (e.g.
 <code>help2man -N ./fun|man /dev/stdin</code>).</p>
 <p>Nim CLI authors who have read this far can mostly use <code>cligen</code> already.  Enter
 <code>--help</code>, <code>--help-syntax</code>/<code>--helps</code>, or illegal commands to get help messages,
 syntax, exhibit mappings, etc.  Out of the box, <code>cligen</code> supports conversion for
 most basic Nim types (<code>int</code>s, <code>float</code>s, <code>enum</code>s, <code>seq</code>s, <code>set</code>s, <code>HashSet</code>s of
-them, ranges, etc.) <a href="#custom-parameter-types-or-parsing">but can be extended</a>.</p>
-<h3>CLusage: Param Match/Help Render, Trailing &amp; Required Args</h3>
+them, ranges, etc.) <a href="#readme-custom-parameter-types-or-parsing">but can be extended</a>.</p>
+<h3 id="readme-clusage-param-matchhelp-render-trailing--required-args">CLusage: Param Match/Help Render, Trailing &amp; Required Args</h3>
 <p><code>cligen</code>-erated parsers accept <strong>any unambiguous prefix</strong> for long options.
 In other words, long options can be as short as possible.  In yet other words,
 hitting the TAB key to complete is unnecessary <strong>if</strong> the completion is unique.
 This is patterned after, e.g. gnuplot, gdb, Vim ex-commands, etc.  Long options
-can also be <strong>spelled flexibly</strong>, e.g. <code>--dry-run</code>|<code>--dryRun</code>, like Nim&apos;s
-style-insensitive identifiers, but with extra &quot;kebab-case-insensitivity&quot;.
+can also be <strong>spelled flexibly</strong>, e.g. <code>--dry-run</code>|<code>--dryRun</code>, like Nim's
+style-insensitive identifiers, but with extra "kebab-case-insensitivity".
 The exact spelling of the key in <code>help</code> controls the look of printed help.</p>
-<p>Layout details like column spacing and help colorization are controlled <a href="https://github.com/c-blake/cligen/tree/master/configs">by a
-CL user config file</a>.
+<p>Layout details like column spacing and help colorization and <a href="https://github.com/c-blake/clsyntax">most relevant CL
+syntax choice</a> are run-time adjustable <a href="https://github.com/c-blake/cligen/tree/master/configs">by
+a CL user config file</a>.
 Here are screenshots of example
 <a href="https://raw.githubusercontent.com/c-blake/cligen/master/screenshots/dirqHelpNight.png">night</a>
 and
@@ -227,81 +1328,126 @@ values to such parameters.</p>
 <hr />
 <p>If a proc parameter has no <strong>explicit</strong> default value (via <code>=</code>) then it becomes
 required.  The input syntax is the same as for optional values.  So, in</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">fun</span>(<span class="ide">myRequired</span>: <span class="ide">float</span>, <span class="ide">mynums</span>: <span class="ide">seq</span>[<span class="ide">int</span>], <span class="ide">foo</span><span class="op">=</span><span class="num">1</span>) <span class="op">=</span> <span class="kwd">discard</span></div></div><div class="line"><div class="line-content"><span class="kwd">when</span> <span class="ide">isMainModule</span>: <span class="com"># Preserve ability to `import api`/call from Nim</span></div></div><div class="line"><div class="line-content">  <span class="kwd">import</span> <span class="ide">cligen</span>; <span class="ide">dispatch</span> <span class="ide">fun</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> fun(myRequired: <span class="hljs-type">float</span>, mynums: <span class="hljs-type">seq</span>[<span class="hljs-type">int</span>], foo=<span class="hljs-number">1</span>) = <span class="hljs-keyword">discard</span>
+<span class="hljs-keyword">when</span> isMainModule: <span class="hljs-comment"># Preserve ability to `import api`/call from Nim</span>
+  <span class="hljs-keyword">import</span> cligen; dispatch fun</code></pre>
 <p>the command-line user must give <code>--myRequired=something</code> somewhere.  Non-option
-arguments must be parsable as <code>int</code> with whitespace stripped, e.g. <code>./fun --myRequired=2.0 1 2 &quot; -3&quot; -- -4</code>.</p>
+arguments must be parsable as <code>int</code> with whitespace stripped, e.g. <code>./fun --myRequired=2.0 1 2 " -3" -- -4</code>.</p>
 <p>More general user semantics for argument validation (required-ness, length,
-&quot;sub-parsing&quot;, etc.) can be done like
+"sub-parsing", etc.) can be done like
 <a href="https://github.com/c-blake/cligen/blob/master/test/UserError.nim">UserError.nim</a>.</p>
-<h3>Custom Parameter Types, Parsing, Or Default Renders</h3>
+<h3 id="readme-custom-parameter-types-parsing-or-default-renders">Custom Parameter Types, Parsing, Or Default Renders</h3>
 <p>While <code>cligen/argcvt</code> supports basic Nim types, the parsing/printing system is
 <em>extensible</em> via in-<code>dispatch</code> scope <code>argParse</code> &amp; <code>argHelp</code> overloads for types.
 A simple example:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">std</span><span class="op">/</span><span class="ide">times</span></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">foo</span>(<span class="ide">i</span> <span class="op">=</span> <span class="num">42</span>, <span class="ide">d</span> <span class="op">=</span> <span class="ide">now</span>()): <span class="ide">void</span> <span class="op">=</span> <span class="ide">echo</span> <span class="ide">d</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">when</span> <span class="ide">isMainModule</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">import</span> <span class="ide">cligen</span><span class="op">/</span><span class="ide">argcvt</span>, <span class="ide">cligen</span></div></div><div class="line"><div class="line-content">  <span class="kwd">proc</span> <span class="ide">argParse</span>(<span class="ide">dst</span>: <span class="kwd">var</span> <span class="ide">DateTime</span>, <span class="ide">dfl</span>: <span class="ide">DateTime</span>,</div></div><div class="line"><div class="line-content">                <span class="ide">a</span>: <span class="kwd">var</span> <span class="ide">ArgcvtParams</span>): <span class="ide">bool</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">try</span>: <span class="ide">dst</span> <span class="op">=</span> <span class="ide">times</span><span class="op">.</span><span class="ide">parse</span>(<span class="ide">a</span><span class="op">.</span><span class="ide">val</span>, <span class="str">&quot;yyyyMMdd&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">except</span> <span class="ide">TimeParseError</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">echo</span> <span class="str">&quot;bad DateTime: &quot;</span>, <span class="ide">a</span><span class="op">.</span><span class="ide">val</span>; <span class="kwd">return</span> <span class="ide">false</span></div></div><div class="line"><div class="line-content">    <span class="kwd">return</span> <span class="ide">true</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="kwd">proc</span> <span class="ide">argHelp</span>(<span class="ide">dfl</span>: <span class="ide">DateTime</span>, <span class="ide">a</span>: <span class="kwd">var</span> <span class="ide">ArgcvtParams</span>): <span class="ide">seq</span>[<span class="ide">string</span>]<span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="op">@</span>[<span class="ide">a</span><span class="op">.</span><span class="ide">argKeys</span>, <span class="str">&quot;DateTime&quot;</span>, <span class="ide">getDateStr</span>(<span class="ide">dfl</span>)]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">dispatch</span> <span class="ide">foo</span>, <span class="ide">help</span><span class="op">=</span>{<span class="str">&quot;i&quot;</span>: <span class="str">&quot;favorite number&quot;</span>, <span class="str">&quot;d&quot;</span>: <span class="str">&quot;birthday&quot;</span>}</div></div>  </code></pre>
-<p>These two &quot;argument IO&quot; procs take a shared coordination parameter for argument
+<pre><code><span class="hljs-keyword">import</span> std/times
+<span class="hljs-keyword">proc</span> foo(i = <span class="hljs-number">42</span>, d = now()): <span class="hljs-type">void</span> = echo d
+
+<span class="hljs-keyword">when</span> isMainModule:
+  <span class="hljs-keyword">import</span> cligen/argcvt, cligen
+  <span class="hljs-keyword">proc</span> argParse(dst: <span class="hljs-keyword">var</span> <span class="hljs-type">DateTime</span>, dfl: <span class="hljs-type">DateTime</span>,
+                a: <span class="hljs-keyword">var</span> <span class="hljs-type">ArgcvtParams</span>): <span class="hljs-type">bool</span> =
+    <span class="hljs-keyword">try</span>: dst = times.parse(a.val, <span class="hljs-string">"yyyyMMdd"</span>)
+    <span class="hljs-keyword">except</span> <span class="hljs-type">TimeParseError</span>:
+      echo <span class="hljs-string">"bad DateTime: "</span>, a.val; <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">true</span>
+
+  <span class="hljs-keyword">proc</span> argHelp(dfl: <span class="hljs-type">DateTime</span>, a: <span class="hljs-keyword">var</span> <span class="hljs-type">ArgcvtParams</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]=
+    @[a.argKeys, <span class="hljs-string">"DateTime"</span>, getDateStr(dfl)]
+
+  dispatch foo, help={<span class="hljs-string">"i"</span>: <span class="hljs-string">"favorite number"</span>, <span class="hljs-string">"d"</span>: <span class="hljs-string">"birthday"</span>}</code></pre>
+<p>These two "argument IO" procs take a shared coordination parameter for argument
 metadata (more fully documented in <code>cligen/argcvt.nim</code>).  As just a simple e.g.,
 <code>a.parNm</code> is the name of the parameter being parsed.  While not usually useful,
 this can be used to parse the same Nim type differently (based on the name),
 detect when CLusers alter parameters from defaults, count uses, etc.</p>
-<p>This same mechanism can <em>  <strong>override existing</strong></em> <code>cligen/argcvt</code> parser/helpers
+<p>This same mechanism can <em><strong>override existing</strong></em> <code>cligen/argcvt</code> parser/helpers
 if the built-ins are not what you want.  Consulting <code>cligen/argcvt</code> for examples
-is a good idea.  E.g., <a href="test/FancyRepeats.nim">test/FancyRepeats.nim</a> shows how
+is a good idea.  E.g., <a href="https://github.com/c-blake/cligen/blob/HEAD/test/FancyRepeats.nim">test/FancyRepeats.nim</a> shows how
 to change <code>argParse</code> and/or <code>argHelp</code> for <code>int</code>.  <em>All</em> conversions can be
 overridden to taste this way (or even the whole <code>cligen/argcvt.nim</code> module).</p>
-<h3>Subcommands, dispatch to object init</h3>
+<h3 id="readme-subcommands-dispatch-to-object-init">Subcommands, dispatch to object init</h3>
 <p><code>dispatchMulti</code> lets you expose two or more procs with subcommands a la <code>git</code> or
 <code>nimble</code>. Each <code>[]</code> list in <code>dispatchMulti</code> is the argument list for each
 sub-<code>dispatch</code>.  Tune command syntax and help strings in the same way as
 <code>dispatch</code> as in:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">foo</span>(<span class="ide">myRequired</span>: <span class="ide">int</span>, <span class="ide">mynums</span>: <span class="ide">seq</span>[<span class="ide">int</span>], <span class="ide">foo</span><span class="op">=</span><span class="num">1</span>) <span class="op">=</span> <span class="kwd">discard</span></div></div><div class="line"><div class="line-content">  <span class="com">## Some API call</span></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">bar</span>(<span class="ide">yippee</span>: <span class="ide">int</span>, <span class="ide">myFlts</span>: <span class="ide">seq</span>[<span class="ide">float</span>], <span class="ide">verb</span><span class="op">=</span><span class="ide">false</span>) <span class="op">=</span> <span class="kwd">discard</span></div></div><div class="line"><div class="line-content">  <span class="com">## Some other API call</span></div></div><div class="line"><div class="line-content"><span class="kwd">when</span> <span class="ide">isMainModule</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">import</span> <span class="ide">cligen</span></div></div><div class="line"><div class="line-content">  <span class="ide">dispatchMulti</span>([<span class="ide">foo</span>, <span class="ide">help</span><span class="op">=</span>{<span class="str">&quot;myRequired&quot;</span>: <span class="str">&quot;Need it!&quot;</span>}], [<span class="ide">bar</span>])</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> foo(myRequired: <span class="hljs-type">int</span>, mynums: <span class="hljs-type">seq</span>[<span class="hljs-type">int</span>], foo=<span class="hljs-number">1</span>) = <span class="hljs-keyword">discard</span>
+  <span class="hljs-comment">## Some API call</span>
+<span class="hljs-keyword">proc</span> bar(yippee: <span class="hljs-type">int</span>, myFlts: <span class="hljs-type">seq</span>[<span class="hljs-type">float</span>], verb=<span class="hljs-literal">false</span>) = <span class="hljs-keyword">discard</span>
+  <span class="hljs-comment">## Some other API call</span>
+<span class="hljs-keyword">when</span> isMainModule:
+  <span class="hljs-keyword">import</span> cligen
+  dispatchMulti([foo, help={<span class="hljs-string">"myRequired"</span>: <span class="hljs-string">"Need it!"</span>}], [bar])</code></pre>
 <p>With the above in <code>cmd.nim</code>, CLI users can run <code>./cmd foo -m1</code> or
 <code>./cmd bar -y10 1.0 2.0</code>.  <code>./cmd</code> or <code>./cmd --help</code> print brief help messages
 while <code>./cmd help</code> prints a comprehensive message, and <code>./cmd SUBCMD --help</code>
 or <code>./cmd help SUBCMD</code> print a message for just <code>SUBCMD</code> (e.g. <code>foo</code>|<code>bar</code>).</p>
-<p>Like long option keys or <code>enum</code> value names, subcommand names can also be <em>  <strong>any
+<p>Like long option keys or <code>enum</code> value names, subcommand names can also be <em><strong>any
 unambiguous prefix and are case-kebab-insensitive</strong></em>.  So, <code>./cmd f-O -m1</code> would
 also work above.</p>
 <hr />
 <p>Rather than dispatching to a proc and exiting, you can also initialize the
-<em>  <strong>fields of an object/tuple</strong></em> from the command-line with <code>initFromCL</code> which
+<em><strong>fields of an object/tuple</strong></em> from the command-line with <code>initFromCL</code> which
 has the same keyword parameters as the most salient features of <code>dispatch</code>:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">type</span> <span class="ide">App</span><span class="op">*</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">  <span class="ide">srcFile</span><span class="op">*:</span> <span class="ide">string</span></div></div><div class="line"><div class="line-content">  <span class="ide">show</span><span class="op">*:</span> <span class="ide">bool</span></div></div><div class="line"><div class="line-content"><span class="kwd">const</span> <span class="ide">dfl</span><span class="op">*</span> <span class="op">=</span> <span class="ide">App</span>(<span class="ide">srcFile</span>: <span class="str">&quot;junk&quot;</span>) <span class="com"># set defaults!=default for type</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">logic</span><span class="op">*</span>(<span class="ide">a</span>: <span class="kwd">var</span> <span class="ide">App</span>) <span class="op">=</span> <span class="ide">echo</span> <span class="str">&quot;app is: &quot;</span>, <span class="ide">a</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">when</span> <span class="ide">isMainModule</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">import</span> <span class="ide">cligen</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">app</span> <span class="op">=</span> <span class="ide">initFromCL</span>(<span class="ide">dfl</span>, <span class="ide">help</span> <span class="op">=</span> { <span class="str">&quot;srcFile&quot;</span>: <span class="str">&quot;yadda yadda&quot;</span> })</div></div><div class="line"><div class="line-content">  <span class="ide">app</span><span class="op">.</span><span class="ide">logic</span> <span class="com"># Only --help/--version/parse errors cause early exit</span></div></div>  </code></pre>
-<h3>Common Overrides, Program Exit, Config File/Environment Vars</h3>
+<pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">App</span>* = <span class="hljs-keyword">object</span>
+  srcFile*: <span class="hljs-type">string</span>
+  show*: <span class="hljs-type">bool</span>
+<span class="hljs-keyword">const</span> dfl* = <span class="hljs-type">App</span>(srcFile: <span class="hljs-string">"junk"</span>) <span class="hljs-comment"># set defaults!=default for type</span>
+
+<span class="hljs-keyword">proc</span> logic*(a: <span class="hljs-keyword">var</span> <span class="hljs-type">App</span>) = echo <span class="hljs-string">"app is: "</span>, a
+
+<span class="hljs-keyword">when</span> isMainModule:
+  <span class="hljs-keyword">import</span> cligen
+  <span class="hljs-keyword">var</span> app = initFromCL(dfl, help = { <span class="hljs-string">"srcFile"</span>: <span class="hljs-string">"yadda yadda"</span> })
+  app.logic <span class="hljs-comment"># Only --help/--version/parse errors cause early exit</span></code></pre>
+<h3 id="readme-common-overrides-program-exit-config-fileenvironment-vars">Common Overrides, Program Exit, Config File/Environment Vars</h3>
 <p>You can manually control the short option for any parameter via <code>short</code>:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">dispatch</span> <span class="ide">fun</span>, <span class="ide">short</span><span class="op">=</span>{<span class="str">&quot;bar&quot;</span> : 'r'}</div></div>  </code></pre>
-<p>If you&apos;d like to define <code>short</code> or <code>help</code> parameters outside of a <code>dispatch</code>
+<pre><code>dispatch fun, short={<span class="hljs-string">"bar"</span> : 'r'}</code></pre>
+<p>If you'd like to define <code>short</code> or <code>help</code> parameters outside of a <code>dispatch</code>
 call, you need an explicit conversion to a <code>Table</code> symbol:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">cligen</span>; <span class="ide">clCfg</span><span class="op">.</span><span class="ide">longPfxOk</span> <span class="op">=</span> <span class="ide">false</span>  <span class="com"># {.define(cgCfgNone).}..</span></div></div><div class="line"><div class="line-content"><span class="kwd">from</span> <span class="ide">std</span><span class="op">/</span><span class="ide">tables</span> <span class="kwd">import</span> <span class="ide">toTable</span>          <span class="com">#..blocks syntax config</span></div></div><div class="line"><div class="line-content"><span class="kwd">const</span></div></div><div class="line"><div class="line-content">  <span class="ide">Help</span>  <span class="op">=</span> { <span class="str">&quot;foo&quot;</span>: <span class="str">&quot;the beginning&quot;</span>, <span class="str">&quot;bar&quot;</span>: <span class="str">&quot;the rate&quot;</span> }<span class="op">.</span><span class="ide">toTable</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">Short</span> <span class="op">=</span> { <span class="str">&quot;foo&quot;</span>: 'f', <span class="str">&quot;bar&quot;</span>: 'r'}<span class="op">.</span><span class="ide">toTable</span>()</div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">fun</span>(<span class="ide">foo</span> <span class="op">=</span> <span class="num">1</span>, <span class="ide">bar</span> <span class="op">=</span> <span class="num">2</span>, <span class="ide">baz</span> <span class="op">=</span> <span class="str">&quot;hi&quot;</span>) <span class="op">=</span> <span class="kwd">discard</span></div></div><div class="line"><div class="line-content"><span class="ide">dispatch</span>(<span class="ide">fun</span>, <span class="ide">help</span> <span class="op">=</span> <span class="ide">Help</span>, <span class="ide">short</span> <span class="op">=</span> <span class="ide">Short</span>)</div></div>  </code></pre>
-<p>With that <code>&quot;bar&quot;</code> gets <code>&apos;r&apos;</code> while <code>&quot;baz&quot;</code> gets <code>&apos;b&apos;</code> as short options.  To
-suppress a long option getting <em>any</em> short option, specify a short key <code>&apos;\0&apos;</code>.
-To suppress <em>all</em> short options, give <code>short</code> a key of <code>&quot;&quot;</code>.  Making <code>longPfxOk</code>
+<pre><code><span class="hljs-keyword">import</span> cligen; clCfg.longPfxOk = <span class="hljs-literal">false</span>  <span class="hljs-comment"># {.define(cgCfgNone).}..</span>
+<span class="hljs-keyword">from</span> std/tables <span class="hljs-keyword">import</span> toTable          <span class="hljs-comment">#..blocks syntax config</span>
+<span class="hljs-keyword">const</span>
+  <span class="hljs-type">Help</span>  = { <span class="hljs-string">"foo"</span>: <span class="hljs-string">"the beginning"</span>, <span class="hljs-string">"bar"</span>: <span class="hljs-string">"the rate"</span> }.toTable()
+  <span class="hljs-type">Short</span> = { <span class="hljs-string">"foo"</span>: 'f', <span class="hljs-string">"bar"</span>: 'r'}.toTable()
+<span class="hljs-keyword">proc</span> fun(foo = <span class="hljs-number">1</span>, bar = <span class="hljs-number">2</span>, baz = <span class="hljs-string">"hi"</span>) = <span class="hljs-keyword">discard</span>
+dispatch(fun, help = <span class="hljs-type">Help</span>, short = <span class="hljs-type">Short</span>)</code></pre>
+<p>With that <code>"bar"</code> gets <code>'r'</code> while <code>"baz"</code> gets <code>'b'</code> as short options.  To
+suppress a long option getting <em>any</em> short option, specify a short key <code>'\0'</code>.
+To suppress <em>all</em> short options, give <code>short</code> a key of <code>""</code>.  Making <code>longPfxOk</code>
 false instead of the default <code>true</code> means CLusers must say <code>--foo</code>, not <code>--fo</code>.</p>
-<p>To suppress API parameters in the CLI, pass <code>suppress = @[&quot;apiParam&quot;, ...]</code>.
-(For object init, &quot;ALL AFTER field&quot; stops fieldPairs iteration.)  To suppress
-presence only in help messages use <code>help={&quot;apiParam&quot;: &quot;CLIGEN-NOHELP&quot;}</code>.  Pass
-<code>implicitDefault = @[&quot;apiParam&quot;,...]</code> to let the CLI wrapper default API
+<p>To suppress API parameters in the CLI, pass <code>suppress = @["apiParam", ...]</code>.
+(For object init, "ALL AFTER field" stops fieldPairs iteration.)  To suppress
+presence only in help messages use <code>help={"apiParam": "CLIGEN-NOHELP"}</code>.  Pass
+<code>implicitDefault = @["apiParam",...]</code> to let the CLI wrapper default API
 parameter values with no explicit initialization to the Nim default for a type.</p>
 <hr />
-<p>The default exit protocol is (with boolean short-circuiting) <code>quit(int(result)) or (echo $result or discard; quit(0))</code>.  If <code>echoResult==true</code>, it&apos;s just
-<code>echo $result; quit(0)</code>, while if <code>noAutoEcho==true</code> it&apos;s <code>quit(int(result)) or (discard; quit(0))</code>.  The <code>or</code>s above are based on whether the wrapped proc has
+<p>The default exit protocol is (with boolean short-circuiting) <code>quit(int(result)) or (echo $result or discard; quit(0))</code>.  If <code>echoResult==true</code>, it's just
+<code>echo $result; quit(0)</code>, while if <code>noAutoEcho==true</code> it's <code>quit(int(result)) or (discard; quit(0))</code>.  The <code>or</code>s above are based on whether the wrapped proc has
 a return type or <code>$</code> defined on the type.  So,</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">editdistance</span>, <span class="ide">cligen</span> <span class="com"># gen CLI for a Nim stdlib API</span></div></div><div class="line"><div class="line-content"><span class="ide">dispatch</span>(<span class="ide">editDistanceASCII</span>, <span class="ide">echoResult</span><span class="op">=</span><span class="ide">true</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> editdistance, cligen <span class="hljs-comment"># gen CLI for a Nim stdlib API</span>
+dispatch(editDistanceASCII, echoResult=<span class="hljs-literal">true</span>)</code></pre>
 <p>makes a program to print edit distance between two required parameters while
 without <code>echoResult</code> it would be in the shell <code>$?</code> variable.</p>
 <p>If these exit protocols are inadequate then you may need to call <code>dispatchGen()</code>
 and later call <code>try: dispatchFoo(someSeqString) except: discard</code> yourself.
-This is all <code>dispatch</code> itself does.  <em>  <strong>Return</strong></em> <em>types and values</em> of the
+This is all <code>dispatch</code> itself does.  <em><strong>Return</strong></em> <em>types and values</em> of the
 generated dispatcher match the wrapped proc. { Other parameters to generated
-dispatchers are for internal use in <code>dispatchMulti</code> and probably don&apos;t matter to
+dispatchers are for internal use in <code>dispatchMulti</code> and probably don't matter to
 you. }  A dispatcher raises 3 exception types: <code>HelpOnly</code>, <code>VersionOnly</code>,
 <code>ParseError</code>.  These are hopefully self-explanatory.</p>
 <hr />
 <p>If you want <code>cligen</code> to merge parameters from other sources, like a per-program
 config file and/or <code>$CMD</code> environment variable, then you can redefine
 <code>mergeParams()</code> after <code>import cligen</code> but before <code>dispatch</code>/<code>dispatchMulti</code>:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">cligen</span>, <span class="ide">os</span>, <span class="ide">strutils</span> <span class="com"># multi foo/multi bar are like subcommand example</span></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">mergeParams</span>(<span class="ide">cmdNames</span>: <span class="ide">seq</span>[<span class="ide">string</span>], <span class="ide">cmdLine</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">                 <span class="ide">commandLineParams</span>()): <span class="ide">seq</span>[<span class="ide">string</span>] <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">e</span> <span class="op">=</span> <span class="ide">cmdNames</span><span class="op">.</span><span class="ide">join</span>(<span class="str">&quot;_&quot;</span>)<span class="op">.</span><span class="ide">toUpperAscii</span><span class="op">.</span><span class="ide">getEnv</span> <span class="com"># $MULTI_(FOO|BAR)</span></div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> <span class="ide">e</span><span class="op">.</span><span class="ide">len</span><span class="op">&gt;</span><span class="num">0</span>: <span class="ide">e</span><span class="op">.</span><span class="ide">parseCmdLine</span> <span class="op">&amp;</span> <span class="ide">cmdLine</span> <span class="kwd">else</span>: <span class="ide">cmdLine</span> <span class="com"># os.parseCmdLine</span></div></div><div class="line"><div class="line-content"><span class="ide">dispatchMulti</span>([<span class="ide">foo</span>, <span class="ide">short</span><span class="op">=</span>{<span class="str">&quot;verb&quot;</span>: 'v'}], [<span class="ide">bar</span>])</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> cligen, os, strutils <span class="hljs-comment"># multi foo/multi bar are like subcommand example</span>
+<span class="hljs-keyword">proc</span> mergeParams(cmdNames: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>], cmdLine =
+                 commandLineParams()): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] =
+  <span class="hljs-keyword">let</span> e = cmdNames.join(<span class="hljs-string">"_"</span>).toUpperAscii.getEnv <span class="hljs-comment"># $MULTI_(FOO|BAR)</span>
+  <span class="hljs-keyword">if</span> e.len&gt;<span class="hljs-number">0</span>: e.parseCmdLine &amp; cmdLine <span class="hljs-keyword">else</span>: cmdLine <span class="hljs-comment"># os.parseCmdLine</span>
+dispatchMulti([foo, short={<span class="hljs-string">"verb"</span>: 'v'}], [bar])</code></pre>
 <p>You can <code>include cligen/mergeCfgEnv</code> between <code>import cligen</code> &amp; <code>dispatch</code> to
-merge <code>${CMD_CONFIG:-${XDG_CONFIG_HOME:-$HOME/.config}}/CMD</code> (with Nim stdlib&apos;s
+merge <code>${CMD_CONFIG:-${XDG_CONFIG_HOME:-$HOME/.config}}/CMD</code> (with Nim stdlib's
 <code>parsecfg</code> module) and then <code>$CMD</code> with <code>parseCmdLine</code> as above.</p>
 <p>Unless <code>cgCfgNone</code> is defined, <code>cligen</code> programs look for
 <code>${XDG_CONFIG_HOME:-$HOME/.config}/cligen</code>, e.g.
@@ -309,104 +1455,42 @@ merge <code>${CMD_CONFIG:-${XDG_CONFIG_HOME:-$HOME/.config}}/CMD</code> (with Ni
 which allows command-line end users to tweak colors, layout, syntax, and usage
 help templates and generally set things that command authors can also <a href="https://github.com/c-blake/cligen#common-overrides-program-exit-config-fileenvironment-vars">alter
 defaults for</a>
-in the global <a href="cligen.nim#L28C1-L56C1">  <code>cligen.clCfg</code></a>.</p>
-<h3>Restrictions</h3>
+in the global <a href="https://github.com/c-blake/cligen/blob/HEAD/cligen.nim#L28C1-L56C1"><code>cligen.clCfg</code></a>.</p>
+<h3 id="readme-restrictions">Restrictions</h3>
 <ol>
-<li>
-<p>Can only wrap basic funcs/procs -- no <code>auto|var</code> types, generics, etc.</p>
+<li><p>Can only wrap basic funcs/procs -- no <code>auto|var</code> types, generics, etc.</p>
 </li>
-<li>
-<p>Param types used must have argParse, argHelp in scope (including generic
+<li><p>Param types used must have argParse, argHelp in scope (including generic
 parameters like the <code>T</code> in <code>seq[T]</code>).</p>
 </li>
-<li>
-<p>No param of a wrapped proc can be named &quot;help&quot;.  (Name collision!)</p>
+<li><p>No param of a wrapped proc can be named "help".  (Name collision!)</p>
 </li>
 </ol>
-<h2>Even More Controls and Details</h2>
-<p><code>cligen</code> grew many features upon request &amp; usage.  The <a href="https://github.com/c-blake/cligen/tree/master/test/">test
-suite</a> has suggestively
-named examples.  There&apos;s also <a href="https://github.com/c-blake/cligen/wiki">a Wiki</a>,
-<a href="https://c-blake.github.io/cligen/">generated docs for various modules</a> (which
-include various system interfaces useful in writing CLIs) and a <a href="https://github.com/c-blake/bu">set of fully
-worked utilities</a> which may be useful to you in
-their own right.  I also try to mention breaking changes &amp; new features in
+<h2 id="readme-even-more-controls-and-details">Even More Controls and Details</h2>
+<p><code>cligen</code> grew many features upon request &amp; usage and discussed many others in
+<a href="https://github.com/c-blake/cligen/issues?q=is%3Aissue">closed issues</a>.  The
+<a href="https://github.com/c-blake/cligen/tree/master/test/">test suite</a> has
+suggestively named examples.  There's also <a href="https://github.com/c-blake/cligen/wiki">a
+Wiki</a>, <a href="https://c-blake.github.io/cligen/">generated docs for various
+modules</a> (which include various system
+interfaces useful in writing CLIs) and a <a href="https://github.com/c-blake/bu">set of fully worked
+utilities</a> which may be useful to you in their
+own right.  I also try to mention breaking changes &amp; new features in
 <a href="https://github.com/c-blake/cligen/tree/master/RELEASE-NOTES.md">RELEASE-NOTES</a>.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/c-blake/cligen">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

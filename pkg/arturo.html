@@ -1,153 +1,461 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>arturo · Nim Package Directory</title>
+  <meta name="description" content="Simple, modern and portable interpreted programming language for efficient scripting">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/arturo.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="arturo · Nim Package Directory">
+  <meta property="og:description" content="Simple, modern and portable interpreted programming language for efficient scripting">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/arturo.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/arturo.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="arturo · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="arturo · Nim Package Directory">
+  <meta name="twitter:description" content="Simple, modern and portable interpreted programming language for efficient scripting">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/arturo.jpg">
+  <meta name="twitter:image:alt" content="arturo · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">arturo</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">nim</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">vm</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">programming</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">rebol</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">ruby</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">haskell</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">functional</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">homoiconic</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Simple, modern and portable interpreted programming language for efficient scripting</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install arturo" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:arturo"
+           data-pagefind-sort="catalog:128" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">arturo</h1>
+      
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Simple, modern and portable interpreted programming language for efficient scripting</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=nim">nim</a>
+      
+        <a class="tag" href="/?tag=vm">vm</a>
+      
+        <a class="tag" href="/?tag=programming">programming</a>
+      
+        <a class="tag" href="/?tag=rebol">rebol</a>
+      
+        <a class="tag" href="/?tag=ruby">ruby</a>
+      
+        <a class="tag" href="/?tag=haskell">haskell</a>
+      
+        <a class="tag" href="/?tag=functional">functional</a>
+      
+        <a class="tag" href="/?tag=homoiconic">homoiconic</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <div align="center">
-<img src="docs/images/logo.png#gh-light-mode-only" align="center" style="max-width: 100%;" width="150" />
-<img src="docs/images/logo-lightgray.png#gh-dark-mode-only" align="center" style="max-width: 100%;" width="150" />
-<h1>Arturo</h1> 
-<h3>Simple, expressive &amp; portable<br />programming language for efficient scripting<br /><br /><img src="https://img.shields.io/github/license/arturo-lang/arturo?style=for-the-badge" style="max-width: 100%;" alt="License" /><img src="https://img.shields.io/badge/language-Nim-6A7FC8.svg?style=for-the-badge" style="max-width: 100%;" alt="Language" />  <a href="https://github.com/arturo-lang/arturo/actions">  <img src="https://img.shields.io/github/actions/workflow/status/arturo-lang/arturo/linux.yml?branch=master&amp;style=for-the-badge" style="max-width: 100%;" alt="Build Status" /></a> <a target="_blank" href="https://discord.gg/YdVK2CB"><img src="https://img.shields.io/discord/765519132186640445?color=orange&amp;label=@Discord&amp;style=for-the-badge" style="max-width: 100%;" alt="Chat on Discord" />/a&gt;</a></h3>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use arturo">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install arturo">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/arturo-lang/arturo">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          <a href="https://arturo-lang.io/">Documentation <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          <a href="https://arturo-lang.io/">Website <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          
+          <dt>Owner</dt> <dd>arturo-lang</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-12-19</dd>
+          <dt>Stars</dt> <dd>902</dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">20,815</a></dd>
+          <dt>Forks</dt> <dd>41</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.11.1">v0.11.1</a></dd>
+          
+          
+        </dl>
+      </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>28</span></a>
+        
+        <a href="https://github.com/arturo-lang/arturo/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/arturo-lang/arturo/stargazers">902</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/arturo-lang/arturo/forks">41</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/arturo-lang/arturo/issues">328</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/arturo-lang/arturo/pulls">24</a></dd></div>
+  </dl>
+  <p>Repository created 2019-09-22. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+    <p><a href="#releases">20,815 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 182</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 70 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 182. Values below.">
+        
+          <rect x="1" y="91" width="8" height="9"><title>2019: 17</title></rect>
+        
+          <rect x="11" y="8" width="8" height="92"><title>2020: 167</title></rect>
+        
+          <rect x="21" y="0" width="8" height="100"><title>2021: 182</title></rect>
+        
+          <rect x="31" y="1" width="8" height="99"><title>2022: 180</title></rect>
+        
+          <rect x="41" y="35" width="8" height="65"><title>2023: 118</title></rect>
+        
+          <rect x="51" y="21" width="8" height="79"><title>2024: 144</title></rect>
+        
+          <rect x="61" y="60" width="8" height="40"><title>2025: 72</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2019</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2019</dt><dd>17</dd><dt>2020</dt><dd>167</dd><dt>2021</dt><dd>182</dd><dt>2022</dt><dd>180</dd><dt>2023</dt><dd>118</dd><dt>2024</dt><dd>144</dd><dt>2025</dt><dd>72</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <div class="download-summary">
+        <div>
+          <h2>Release file downloads</h2>
+          <strong>20,815</strong>
+          <span>All versions · all time</span>
+        </div>
+        
+          <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="40.00960845544079 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="34.6865241412443 100" stroke-dashoffset="-40.00960845544079" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="25.303867403314918 100" stroke-dashoffset="-74.69613259668509" transform="rotate(-90 51 51)"/>
+            
+          </svg>
+          <dl class="split-key">
+            <div><dt>v0.10.0</dt><dd>40.0%</dd></div><div><dt>v0.9.83</dt><dd>34.7%</dd></div><div><dt>Other versions</dt><dd>25.3%</dd></div>
+          </dl>
+        
+      </div>
+      <p>GitHub release files only. Excludes automatic source archives and doesn’t measure installs.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th><th>Share</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.11.1">v0.11.1</a><time datetime="2026-12-19">2026-12-19</time></td>
+          <td>2026-12-19</td>
+          <td>477</td>
+          <td>2.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.11.0">v0.11.0</a><time datetime="2026-12-12">2026-12-12</time></td>
+          <td>2026-12-12</td>
+          <td>943</td>
+          <td>4.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.10.0">v0.10.0</a><time datetime="2026-01-15">2026-01-15</time></td>
+          <td>2026-01-15</td>
+          <td>8,328</td>
+          <td>40.0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.83">v0.9.83</a><time datetime="2023-02-10">2023-02-10</time></td>
+          <td>2023-02-10</td>
+          <td>7,220</td>
+          <td>34.7%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.82">v0.9.82</a><time datetime="2023-02-09">2023-02-09</time></td>
+          <td>2023-02-09</td>
+          <td>222</td>
+          <td>1.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.82-pre2">v0.9.82-pre2</a> <small>Pre-release</small><time datetime="2023-02-08">2023-02-08</time></td>
+          <td>2023-02-08</td>
+          <td>158</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.80">v0.9.80</a><time datetime="2022-03-18">2022-03-18</time></td>
+          <td>2022-03-18</td>
+          <td>1,240</td>
+          <td>6.0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.78">v0.9.78</a><time datetime="2021-11-25">2021-11-25</time></td>
+          <td>2021-11-25</td>
+          <td>332</td>
+          <td>1.6%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.77">v0.9.77</a><time datetime="2021-06-05">2021-06-05</time></td>
+          <td>2021-06-05</td>
+          <td>664</td>
+          <td>3.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.76">v0.9.76</a><time datetime="2021-05-13">2021-05-13</time></td>
+          <td>2021-05-13</td>
+          <td>246</td>
+          <td>1.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.75">v0.9.75</a><time datetime="2021-04-15">2021-04-15</time></td>
+          <td>2021-04-15</td>
+          <td>356</td>
+          <td>1.7%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.7.4">v0.9.7.4</a><time datetime="2021-03-20">2021-03-20</time></td>
+          <td>2021-03-20</td>
+          <td>184</td>
+          <td>0.9%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.7.2">v0.9.7.2</a><time datetime="2021-03-04">2021-03-04</time></td>
+          <td>2021-03-04</td>
+          <td>178</td>
+          <td>0.9%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.7">v0.9.7</a><time datetime="2021-02-12">2021-02-12</time></td>
+          <td>2021-02-12</td>
+          <td>111</td>
+          <td>0.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.6.5">v0.9.6.5</a><time datetime="2021-02-04">2021-02-04</time></td>
+          <td>2021-02-04</td>
+          <td>45</td>
+          <td>0.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.6.1">v0.9.6.1</a><time datetime="2021-02-01">2021-02-01</time></td>
+          <td>2021-02-01</td>
+          <td>39</td>
+          <td>0.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.6">v0.9.6</a><time datetime="2021-01-20">2021-01-20</time></td>
+          <td>2021-01-20</td>
+          <td>44</td>
+          <td>0.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.9.5">v0.9.5</a><time datetime="2020-11-02">2020-11-02</time></td>
+          <td>2020-11-02</td>
+          <td>28</td>
+          <td>0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/0.9.4">0.9.4</a><time datetime="2020-09-28">2020-09-28</time></td>
+          <td>2020-09-28</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.4.0">v0.4.0</a><time datetime="2019-11-11">2019-11-11</time></td>
+          <td>2019-11-11</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.9">v0.3.9</a><time datetime="2019-10-19">2019-10-19</time></td>
+          <td>2019-10-19</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.8">v0.3.8</a><time datetime="2019-10-16">2019-10-16</time></td>
+          <td>2019-10-16</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.7">v0.3.7</a><time datetime="2019-10-11">2019-10-11</time></td>
+          <td>2019-10-11</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.6">v0.3.6</a><time datetime="2019-10-09">2019-10-09</time></td>
+          <td>2019-10-09</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.5">v0.3.5</a><time datetime="2019-10-07">2019-10-07</time></td>
+          <td>2019-10-07</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.4">v0.3.4</a><time datetime="2019-10-05">2019-10-05</time></td>
+          <td>2019-10-05</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.3">v0.3.3</a><time datetime="2019-10-01">2019-10-01</time></td>
+          <td>2019-10-01</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/arturo-lang/arturo/releases/tag/v0.3.1">v0.3.1</a><time datetime="2019-09-27">2019-09-27</time></td>
+          <td>2019-09-27</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/arturo-lang/arturo/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <div align="center"><img width="150" src="https://raw.githubusercontent.com/arturo-lang/arturo/HEAD/docs/images/logo.png#gh-light-mode-only" loading="lazy" />
+<img width="150" src="https://raw.githubusercontent.com/arturo-lang/arturo/HEAD/docs/images/logo-lightgray.png#gh-dark-mode-only" loading="lazy" /><h1>Arturo</h1> <h3 id="readme-simple-expressive--portableprogramming-language-for-efficient-scripting-----">Simple, expressive &amp; portable<br />programming language for efficient scripting<br /><br /><img src="https://img.shields.io/github/license/arturo-lang/arturo?style=for-the-badge" alt="License" loading="lazy" /> <img src="https://img.shields.io/badge/language-Nim-6A7FC8.svg?style=for-the-badge" alt="Language" loading="lazy" />   <a href="https://github.com/arturo-lang/arturo/actions"><img src="https://img.shields.io/github/actions/workflow/status/arturo-lang/arturo/ci.yml?branch=master&amp;style=for-the-badge" alt="Build Status" loading="lazy" /></a> <a href="https://discord.gg/YdVK2CB"><img src="https://img.shields.io/discord/765519132186640445?color=orange&amp;label=@Discord&amp;style=for-the-badge" alt="Chat on Discord" loading="lazy" /></a></h3>
+</div><hr />
+
 <ul>
-<li>  <a href="#the-language">The Language</a></li>
-<li>  <a href="#documentation">Documentation</a></li>
-<li><a href="#installation">Installation</a>
-<ul>
-<li>  <a href="#pre-built-binaries">Pre-built binaries</a></li>
-<li>  <a href="#the-alternative-way">The alternative way</a></li>
-<li>  <a href="#manually">Manually</a></li>
-<li><a href="#other-methods">Other methods</a>
-<ul>
-<li>  <a href="#docker">Docker</a></li>
-<li>  <a href="#homebrew">Homebrew</a></li>
+<li><a href="#readme-the-language">The Language</a></li>
+<li><a href="#readme-documentation">Documentation</a></li>
+<li><a href="#readme-installation">Installation</a><ul>
+<li><a href="#readme-pre-built-binaries">Pre-built binaries</a></li>
+<li><a href="#readme-the-alternative-way">The alternative way</a></li>
+<li><a href="#readme-manually">Manually</a></li>
+<li><a href="#readme-other-methods">Other methods</a><ul>
+<li><a href="#readme-docker">Docker</a></li>
+<li><a href="#readme-homebrew">Homebrew</a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li>  <a href="#showcase">Showcase</a></li>
-<li>  <a href="#community">Community</a></li>
-<li>  <a href="#faq">FAQ</a></li>
-<li><a href="#contributing">Contributing</a>
-<ul>
-<li>  <a href="#activity">Activity</a></li>
-<li>  <a href="#how-can-i-contribute">How can I contribute?</a></li>
+<li><a href="#readme-showcase">Showcase</a></li>
+<li><a href="#readme-community">Community</a></li>
+<li><a href="#readme-faq">FAQ</a></li>
+<li><a href="#readme-contributing">Contributing</a><ul>
+<li><a href="#readme-activity">Activity</a> </li>
+<li><a href="#readme-how-can-i-contribute">How can I contribute?</a></li>
 </ul>
 </li>
-<li><a href="#donations">Donations</a>
-<ul>
-<li>  <a href="#how-can-i-donate">How can I donate?</a></li>
-<li>  <a href="#sponsors">Sponsors</a></li>
+<li><a href="#readme-donations">Donations</a><ul>
+<li><a href="#readme-how-can-i-donate">How can I donate?</a></li>
+<li><a href="#readme-sponsors">Sponsors</a></li>
 </ul>
 </li>
-<li>  <a href="#license">License</a></li>
+<li><a href="#readme-license">License</a></li>
 </ul>
-<!-- te -->
 <hr />
-<h2>The Language</h2>
+<h2 id="readme-the-language">The Language</h2>
 <p>Arturo is an independently-developed, modern programming language, vaguely related to various other ones - including but not limited to: Logo, Rebol, Forth, Ruby, Haskell, D, Smalltalk, Tcl, and Lisp.</p>
 <p>The language has been designed following some very simple and straightforward principles:</p>
 <ul>
@@ -155,224 +463,150 @@
 <li>Words and symbols within a block are interpreted - when needed - according to the context</li>
 <li>No reserved words or keywords - look for them as hard as you can; there are absolutely none</li>
 </ul>
-<pre>  <code class="language-red">factorial: function [n][
-    switch n &gt; 0 -&gt; n * factorial n-1
-                 -&gt; 1
+<pre><code>factorial: function [n][
+	switch n &gt; 0 -&gt; n * factorial n-1
+	             -&gt; 1
 ] 
 
 loop 1..19 [x]-&gt;
-    print [&quot;Factorial of&quot; x &quot;=&quot; factorial x]
+	print ["Factorial of" x "=" factorial x]
 </code></pre>
 <blockquote>
-<p>➤ Want to see more?</p>
+<p>➤ Want to see more?    </p>
 <p>For more - working - examples, just have a look at the <a href="https://arturo-lang.io/documentation/examples/">Examples</a> in the official website.</p>
 </blockquote>
-<h2>Documentation</h2>
+<h2 id="readme-documentation">Documentation</h2>
 <p>For more information about the language and access to the library reference, please visit the official <a href="https://arturo-lang.io/documentation/">Arturo Programming Language documentation</a> website.</p>
 <table>
 <thead>
 <tr>
-<th>  <p align="center">    <img src="docs/images/icons/getting-started.png#gh-light-mode-only" style="max-width: 100%;" width="50%" />    <img src="docs/images/icons/getting-started-white.png#gh-dark-mode-only" style="max-width: 100%;" width="50%" />  </p></th>
-<th>  <p align="center">    <img src="docs/images/icons/in-a-nutshell.png#gh-light-mode-only" style="max-width: 100%;" width="50%" />    <img src="docs/images/icons/in-a-nutshell-white.png#gh-dark-mode-only" style="max-width: 100%;" width="50%" />  </p></th>
-<th>  <p align="center">    <img src="docs/images/icons/language.png#gh-light-mode-only" style="max-width: 100%;" width="50%" />    <img src="docs/images/icons/language-white.png#gh-dark-mode-only" style="max-width: 100%;" width="50%" />  </p></th>
+<th><p align="center"><img width="50%" src="https://raw.githubusercontent.com/arturo-lang/arturo/HEAD/docs/images/icons/getting-started.png#gh-light-mode-only" loading="lazy" /><img width="50%" src="https://raw.githubusercontent.com/arturo-lang/arturo/HEAD/docs/images/icons/getting-started-white.png#gh-dark-mode-only" loading="lazy" /></p></th>
+<th><p align="center"><img width="50%" src="https://raw.githubusercontent.com/arturo-lang/arturo/HEAD/docs/images/icons/in-a-nutshell.png#gh-light-mode-only" loading="lazy" /><img width="50%" src="https://raw.githubusercontent.com/arturo-lang/arturo/HEAD/docs/images/icons/in-a-nutshell-white.png#gh-dark-mode-only" loading="lazy" /></p></th>
+<th><p align="center"><img width="50%" src="https://raw.githubusercontent.com/arturo-lang/arturo/HEAD/docs/images/icons/language.png#gh-light-mode-only" loading="lazy" /><img width="50%" src="https://raw.githubusercontent.com/arturo-lang/arturo/HEAD/docs/images/icons/language-white.png#gh-dark-mode-only" loading="lazy" /></p></th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td>  <p align="center">**  <a href="https://arturo-lang.io/documentation/getting-started/">Getting Started</a>**</p></td>
-<td>  <p align="center">**  <a href="https://arturo-lang.io/documentation/in-a-nutshell/">In A Nutshell</a>**</p></td>
-<td>  <p align="center">**  <a href="https://arturo-lang.io/documentation/language/">Language</a>**</p></td>
+<tbody><tr>
+<td><p align="center"><strong><a href="https://arturo-lang.io/documentation/getting-started/">Getting Started</a></strong></p></td>
+<td><p align="center"><strong><a href="https://arturo-lang.io/documentation/in-a-nutshell/">In A Nutshell</a></strong></p></td>
+<td><p align="center"><strong><a href="https://arturo-lang.io/documentation/language/">Language</a></strong></p></td>
 </tr>
 <tr>
-<td>  <p align="center">    <img src="docs/images/icons/command-line.png#gh-light-mode-only" style="max-width: 100%;" width="50%" />    <img src="docs/images/icons/command-line-white.png#gh-dark-mode-only" style="max-width: 100%;" width="50%" />  </p></td>
-<td>  <p align="center">    <img src="docs/images/icons/library.png#gh-light-mode-only" style="max-width: 100%;" width="50%" />    <img src="docs/images/icons/library-white.png#gh-dark-mode-only" style="max-width: 100%;" width="50%" />  </p></td>
-<td>  <p align="center">    <img src="docs/images/icons/examples.png#gh-light-mode-only" style="max-width: 100%;" width="50%" />    <img src="docs/images/icons/examples-white.png#gh-dark-mode-only" style="max-width: 100%;" width="50%" />  </p></td>
+<td><p align="center"><img width="50%" src="https://raw.githubusercontent.com/arturo-lang/arturo/HEAD/docs/images/icons/command-line.png#gh-light-mode-only" loading="lazy" /><img width="50%" src="https://raw.githubusercontent.com/arturo-lang/arturo/HEAD/docs/images/icons/command-line-white.png#gh-dark-mode-only" loading="lazy" /></p></td>
+<td><p align="center"><img width="50%" src="https://raw.githubusercontent.com/arturo-lang/arturo/HEAD/docs/images/icons/library.png#gh-light-mode-only" loading="lazy" /><img width="50%" src="https://raw.githubusercontent.com/arturo-lang/arturo/HEAD/docs/images/icons/library-white.png#gh-dark-mode-only" loading="lazy" /></p></td>
+<td><p align="center"><img width="50%" src="https://raw.githubusercontent.com/arturo-lang/arturo/HEAD/docs/images/icons/examples.png#gh-light-mode-only" loading="lazy" /><img width="50%" src="https://raw.githubusercontent.com/arturo-lang/arturo/HEAD/docs/images/icons/examples-white.png#gh-dark-mode-only" loading="lazy" /></p></td>
 </tr>
 <tr>
-<td>  <p align="center">**  <a href="https://arturo-lang.io/documentation/command-line/">Command Line</a>**</p></td>
-<td>  <p align="center">**  <a href="https://arturo-lang.io/documentation/library">Library</a>**</p></td>
-<td>  <p align="center">**  <a href="https://arturo-lang.io/documentation/examples">Examples</a>**</p></td>
-</tr></tbody></table>
-<h2>Installation</h2>
-<h3>Pre-built binaries</h3>
-<p>Arturo comes with its own pre-built binaries - for, practically, all OSes - so, technically, it doesn&apos;t require any &quot;installation&quot;. All you have to do is download one of them and run it - that&apos;s it!</p>
+<td><p align="center"><strong><a href="https://arturo-lang.io/documentation/command-line/">Command Line</a></strong></p></td>
+<td><p align="center"><strong><a href="https://arturo-lang.io/documentation/library">Library</a></strong></p></td>
+<td><p align="center"><strong><a href="https://arturo-lang.io/documentation/examples">Examples</a></strong></p></td>
+</tr>
+</tbody></table>
+<h2 id="readme-installation">Installation</h2>
+<h3 id="readme-pre-built-binaries">Pre-built binaries</h3>
+<p>Arturo comes with its own pre-built binaries - for, practically, all OSes - so, technically, it doesn't require any "installation". All you have to do is download one of them and run it - that's it!</p>
 <p>    </p>
-<h3>  <p align="center">    <a href="https://arturo-lang.io/#download">⇩ Download Arturo</a>  </p></h3>
+<h3 id="readme--download-arturo"><p align="center"><a href="https://arturo-lang.io/#download">⇩ Download Arturo</a></p></h3>
 <p>    </p>
 <blockquote>
-<p>➤ Wanna be as up-to-date as possible?</p>
+<p>➤ Wanna be as up-to-date as possible?    </p>
 <p>Head over to the <a href="https://github.com/arturo-lang/nightly/releases">Nightlies repo</a> and simply download the latest release!</p>
 </blockquote>
-<h3>The alternative way</h3>
-<pre>  <code class="language-bash">curl -sSL https://get.arturo-lang.io | sh
-</code></pre>
-<p>For Unix/Mac, you may also copy-paste the code above in your terminal and Arturo&apos;s most recent stable version will be automatically installed.
+<h3 id="readme-the-alternative-way">The alternative way</h3>
+<pre><code>curl <span class="hljs-attr">-sSL</span> https://get.arturo-lang.io | sh</code></pre>
+<p>For Unix/Mac, you may also copy-paste the code above in your terminal and Arturo's most recent stable version will be automatically installed.
 To get the most recent (nightly) build, just use: <code>curl -sSL https://get.arturo-lang.io/latest | sh</code></p>
-<h3>Manually</h3>
+<h3 id="readme-manually">Manually</h3>
 <p>In order to build Arturo manually, you may have a look here at the <a href="https://github.com/arturo-lang/arturo/wiki/Building-Arturo">instructions here</a>.</p>
-<h3>Other methods</h3>
-<h4>Docker</h4>
-<p>Although it won&apos;t cut it, if what you need is the real-deal compiler for everyday use, if you just need a taste of it, the Docker image will absolutely do.</p>
+<h3 id="readme-other-methods">Other methods</h3>
+<h4 id="readme-docker">Docker</h4>
+<p>Although it won't cut it, if what you need is the real-deal compiler for everyday use, if you just need a taste of it, the Docker image will absolutely do.</p>
 <p>Just use the existing docker image:</p>
-<pre>  <code>docker run -it arturolang/arturo
+<pre><code>docker run -it arturolang/arturo
 </code></pre>
 <p>or (to run a specific local script):</p>
-<pre>  <code>docker run -it -v $(pwd):/home arturolang/arturo &lt;yourscript.art&gt;
+<pre><code>docker run -it -v $(pwd):/home arturolang/arturo &lt;yourscript.art&gt;
 </code></pre>
-<h4>Homebrew</h4>
+<h4 id="readme-homebrew">Homebrew</h4>
 <p>If you are on macOS, you can easily install Arturo using <a href="https://brew.sh/">Homebrew</a> as well - although I cannot guarantee it will be the latest version:</p>
-<pre>  <code class="language-bash">brew install arturo
-</code></pre>
+<pre><code>brew install arturo</code></pre>
 <blockquote>
-<p>➤ Trouble with the installation?</p>
-<p>If there is any issue with the installation, just let me know (by opening an issue) and I&apos;ll try to fix it. In any case, it would be safer to try one of the pre-built binaries.*</p>
+<p>➤ Trouble with the installation?    </p>
+<p>If there is any issue with the installation, just let me know (by opening an issue) and I'll try to fix it. In any case, it would be safer to try one of the pre-built binaries.*</p>
 </blockquote>
-<h2>Showcase</h2>
+<h2 id="readme-showcase">Showcase</h2>
 <p align="center">
-    <img src="https://raw.githubusercontent.com/arturo-lang/grafito/master/logo.png#gh-light-mode-only" align="center" style="max-width: 100%;" width="250" /><img src="https://raw.githubusercontent.com/arturo-lang/grafito/master/logo-dark.png#gh-dark-mode-only" align="center" style="max-width: 100%;" width="250" />   
+	<img width="250" src="https://raw.githubusercontent.com/arturo-lang/grafito/master/logo.png#gh-light-mode-only" loading="lazy" /><img width="250" src="https://raw.githubusercontent.com/arturo-lang/grafito/master/logo-dark.png#gh-dark-mode-only" loading="lazy" />   
 </p>
 <p align="center">
-    <a href="https://github.com/arturo-lang/grafito">  <b>Portable, Serverless &amp; Lightweight  <br />SQLite-based Graph Database</b></a>
-</p>
-<hr />
+	<a href="https://github.com/arturo-lang/grafito"><b>Portable, Serverless &amp; Lightweight<br />SQLite-based Graph Database</b></a>
+</p><hr />
 <p align="center">
-    <img src="https://raw.githubusercontent.com/arturo-lang/aguila/master/docs/assets/logo.png" align="center" style="max-width: 100%;" width="250" />  
+	<img width="250" src="https://raw.githubusercontent.com/arturo-lang/aguila/master/docs/assets/logo.png" loading="lazy" />  
 </p>
 <p align="center">
-    <a href="https://github.com/arturo-lang/aguila">  <b>Modern cross-platform webview-based desktop apps  <br />without HTML/CSS/JS</b></a>
-</p>
-<h2>Community</h2>
+	<a href="https://github.com/arturo-lang/aguila"><b>Modern cross-platform webview-based desktop apps<br />without HTML/CSS/JS</b></a>
+</p><h2 id="readme-community">Community</h2>
 <p>In case you want to ask a question, suggest an idea, or practically anything related to Arturo - feel free! Everything and everyone is welcome.</p>
 <p>For that, the most convenient place for me would be the <a href="https://github.com/arturo-lang/arturo/issues">GitHub Issues</a> page.</p>
 <p>For questions, quick ideas, and discussing generally the language, there is also a <a href="https://discord.gg/YdVK2CB">dedicated Discord Server</a> for all things Arturo.</p>
-<img src="https://starchart.cc/arturo-lang/arturo.svg#gh-light-mode-only" style="max-width: 100%;" />
-<h2>FAQ</h2>
-<p>  <strong>What&apos;s in a name?</strong></p>
-<p>In case you&apos;re wondering why I went for a programming language with a... Spanish male name, let me shed some light: Arturo was the name of my little pet <a href="https://en.wikipedia.org/wiki/Emperor_scorpion">Emperor Scorpion</a> - hence the logo -, or <em>Pandinus Imperator</em>, who passed away in early 2020.</p>
-<p>Despite being seemingly intimidating - as most scorpions do to those who don&apos;t know about the species - he was a very quiet, totally docile, easy-going and noble creature.</p>
+<h2 id="readme-faq">FAQ</h2>
+<p><strong>What's in a name?</strong></p>
+<p>In case you're wondering why I went for a programming language with a... Spanish male name, let me shed some light: Arturo was the name of my little pet <a href="https://en.wikipedia.org/wiki/Emperor_scorpion">Emperor Scorpion</a> - hence the logo -, or <em>Pandinus Imperator</em>, who passed away in early 2020. </p>
+<p>Despite being seemingly intimidating - as most scorpions do to those who don't know about the species - he was a very quiet, totally docile, easy-going and noble creature. </p>
 <p>So, the name is a subtle hommage to him; and also a hint as to what this programming language aspires to be.</p>
-<h2>Contributing</h2>
-<h3>Activity</h3>
+<h2 id="readme-contributing">Contributing</h2>
+<h3 id="readme-activity">Activity</h3>
 <p align="center">
-<img src="https://repobeats.axiom.co/api/embed/8c5035a3893bd66bdcc4e8295a6eee2ab8399b2f.svg" style="max-width: 100%;" />
-</p>
-<h3>How can I contribute?</h3>
-<p>Please read <a href="docs/CONTRIBUTING.md">docs/CONTRIBUTING.md</a> for more details and the process for submitting pull requests.</p>
-<h2>Donations</h2>
-<p>Given that Arturo is written and maintained by people for free, in their own free time, that also have their daily jobs, any donation would give the project the help it needs to get to the next level. And for that, we&apos;d also need you help.</p>
+<img src="https://repobeats.axiom.co/api/embed/8c5035a3893bd66bdcc4e8295a6eee2ab8399b2f.svg" loading="lazy" />
+</p><h3 id="readme-how-can-i-contribute">How can I contribute?</h3>
+<p>Please read <a href="https://github.com/arturo-lang/arturo/blob/HEAD/docs/CONTRIBUTING.md">docs/CONTRIBUTING.md</a> for more details and the process for submitting pull requests.</p>
+<h2 id="readme-donations">Donations</h2>
+<p>Given that Arturo is written and maintained by people for free, in their own free time, that also have their daily jobs, any donation would give the project the help it needs to get to the next level. And for that, we'd also need you help.</p>
 <p>So...</p>
-<h3>How can I donate?</h3>
-<p>We have different options for you:</p>
+<h3 id="readme-how-can-i-donate">How can I donate?</h3>
+<p>Our main sponsor channel is <a href="https://github.com/sponsors/drkameleon">GitHub Sponsors</a>.</p>
+<p>You may also donate via crypto:</p>
 <ul>
-<li>  <a href="https://github.com/sponsors/drkameleon">GitHub Sponsors</a></li>
-<li>  <a href="https://patreon.com/arturolang">Patreon</a></li>
+<li><strong>BTC</strong>: <code>bc1qpjlmktrz79muz4yksm8aadz3d3srh0rmnn3hhd</code></li>
+<li><strong>ETH</strong>: <code>0x8552a389ea3d77e0e13573a642cff5ef745447b9</code></li>
+<li><strong>SOL</strong>: <code>FS47tEruHesSbWFPdhqbJpixtwHVgU38DvJYYYLRk2MS</code></li>
 </ul>
-<p>You may also donate <a href="https://blockchain.info/address/bc1qpjlmktrz79muz4yksm8aadz3d3srh0rmnn3hhd">via Bitcoin</a>:</p>
-<img src="docs/images/bitc.png" style="max-width: 100%;" width="150" />
-<h3>Sponsors</h3>
+<h3 id="readme-sponsors">Sponsors</h3>
 <p>Every little bit counts and the least we could do is to thank you all for your help and making us stick to the project:</p>
-<!-- &lt;div align=&quot;center&quot;&gt; -->
-<h4>🩶 Silver sponsors</h4>
-<p>  <a href="https://github.com/hcengineering">    <img src="https://avatars.githubusercontent.com/u/87086734?s=200&amp;v=4" align="center" style="max-width: 100%;" width="100" />    <br />    <b>Huly® Platform™</b>  </a></p>
-<!-- &lt;/div&gt; -->
-<!-- &lt;div align=&quot;center&quot;&gt; -->
-<h4>⚡️ Bronze sponsors</h4>
-<p>  <a href="https://github.com/BNAndras">    <img src="https://avatars.githubusercontent.com/u/20251272?v=4" align="center" style="max-width: 100%;" width="50" />  </a></p>
-<!-- &lt;/div&gt; -->
+<p><a href="https://github.com/BNAndras"><img width="50" src="https://avatars.githubusercontent.com/u/20251272?v=4" loading="lazy" /></a></p>
 <hr />
-<h2>License</h2>
+<h2 id="readme-license">License</h2>
 <p>MIT License</p>
-<p>Copyright (c) 2019-2025 Yanis Zafirópulos (aka Dr.Kameleon)</p>
+<p>Copyright (c) 2019-2026 Yanis Zafirópulos (aka Dr.Kameleon)</p>
 <p>Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the &quot;Software&quot;), to deal
+of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
 to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:</p>
 <p>The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.</p>
-<p>THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+<p>THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
 AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</p>
-</div>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://arturo-lang.io/">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

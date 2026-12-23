@@ -1,211 +1,560 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>cairo · Nim Package Directory</title>
+  <meta name="description" content="Wrapper for cairo, a vector graphics library with display and print output">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/cairo.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="cairo · Nim Package Directory">
+  <meta property="og:description" content="Wrapper for cairo, a vector graphics library with display and print output">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/cairo.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/cairo.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="cairo · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="cairo · Nim Package Directory">
+  <meta name="twitter:description" content="Wrapper for cairo, a vector graphics library with display and print output">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/cairo.jpg">
+  <meta name="twitter:image:alt" content="cairo · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">cairo</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">wrapper</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Wrapper for cairo, a vector graphics library with display and print output</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install cairo" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:cairo"
+           data-pagefind-sort="catalog:318" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">cairo</h1>
+      <span class="version">1.1.1</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Wrapper for cairo, a vector graphics library with display and print output</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=wrapper">wrapper</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Cairo</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use cairo">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install cairo">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/nim-lang/cairo">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Andreas Rumpf</dd>
+          <dt>Owner</dt> <dd>nim-lang</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-06-30</dd>
+          <dt>Stars</dt> <dd>42</dd>
+          
+          <dt>Forks</dt> <dd>11</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/nim-lang/cairo/blob/HEAD/cairo.nimble">cairo.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (3)</summary>
+          <ul><li><a href="/pkg/ginger.html">ginger</a></li><li><a href="/pkg/denim_ui_cairo.html">denim_ui_cairo</a></li><li><a href="/pkg/nimanim.html">nimanim</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/nim-lang/cairo/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/nim-lang/cairo/stargazers">42</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/nim-lang/cairo/forks">11</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/nim-lang/cairo/issues">3</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/nim-lang/cairo/pulls">1</a></dd></div>
+  </dl>
+  <p>Repository created 2013-10-15. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 16</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 110 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 16. Values below.">
+        
+          <rect x="1" y="81" width="8" height="19"><title>2015: 3</title></rect>
+        
+          <rect x="21" y="81" width="8" height="19"><title>2017: 3</title></rect>
+        
+          <rect x="41" y="87" width="8" height="13"><title>2019: 2</title></rect>
+        
+          <rect x="51" y="0" width="8" height="100"><title>2020: 16</title></rect>
+        
+          <rect x="61" y="69" width="8" height="31"><title>2021: 5</title></rect>
+        
+          <rect x="71" y="87" width="8" height="13"><title>2022: 2</title></rect>
+        
+          <rect x="81" y="69" width="8" height="31"><title>2023: 5</title></rect>
+        
+          <rect x="91" y="69" width="8" height="31"><title>2024: 5</title></rect>
+        
+          <rect x="101" y="94" width="8" height="6"><title>2025: 1</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2015</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2015</dt><dd>3</dd><dt>2017</dt><dd>3</dd><dt>2019</dt><dd>2</dd><dt>2020</dt><dd>16</dd><dt>2021</dt><dd>5</dd><dt>2022</dt><dd>2</dd><dt>2023</dt><dd>5</dd><dt>2024</dt><dd>5</dd><dt>2025</dt><dd>1</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-cairo">Cairo</h1>
 <p>Nim Cairo wrapper, solving your vector and text drawing needs.</p>
-<h2>example: tests/arc.nim</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span></div></div><div class="line"><div class="line-content">  <span class="ide">xc</span> <span class="op">=</span> <span class="num">128.0</span></div></div><div class="line"><div class="line-content">  <span class="ide">yc</span> <span class="op">=</span> <span class="num">128.0</span></div></div><div class="line"><div class="line-content">  <span class="ide">radius</span> <span class="op">=</span> <span class="num">100.0</span></div></div><div class="line"><div class="line-content">  <span class="ide">angle1</span> <span class="op">=</span> <span class="num">45.0</span>  <span class="op">*</span> <span class="ide">PI</span> <span class="op">/</span> <span class="num">180.0</span>  <span class="com"># angles are specified</span></div></div><div class="line"><div class="line-content">  <span class="ide">angle2</span> <span class="op">=</span> <span class="num">180.0</span> <span class="op">*</span> <span class="ide">PI</span> <span class="op">/</span> <span class="num">180.0</span>  <span class="com"># in radians</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setLineWidth</span>(<span class="num">10.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">arc</span>(<span class="ide">xc</span>, <span class="ide">yc</span>, <span class="ide">radius</span>, <span class="ide">angle1</span>, <span class="ide">angle2</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">stroke</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># draw helping lines</span></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setSourceRGBA</span>(<span class="num">1.0</span>, <span class="num">0.2</span>, <span class="num">0.2</span>, <span class="num">0.6</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setLineWidth</span>(<span class="num">6.0</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">arc</span>(<span class="ide">xc</span>, <span class="ide">yc</span>, <span class="num">10.0</span>, <span class="num">0</span>, <span class="num">2</span><span class="op">*</span><span class="ide">PI</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">fill</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">arc</span>(<span class="ide">xc</span>, <span class="ide">yc</span>, <span class="ide">radius</span>, <span class="ide">angle1</span>, <span class="ide">angle1</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">lineTo</span>(<span class="ide">xc</span>, <span class="ide">yc</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">arc</span>(<span class="ide">xc</span>, <span class="ide">yc</span>, <span class="ide">radius</span>, <span class="ide">angle2</span>, <span class="ide">angle2</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">lineTo</span>(<span class="ide">xc</span>, <span class="ide">yc</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">stroke</span>()</div></div>  </code></pre>
-<p>  <img src="tests/arc.png" style="max-width: 100%;" alt="example output" /></p>
-<h2>example: tests/clip.nim</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">arc</span>(<span class="num">128.0</span>, <span class="num">128.0</span>, <span class="num">76.8</span>, <span class="num">0</span>, <span class="num">2</span> <span class="op">*</span> <span class="ide">PI</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">clip</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">newPath</span>()  <span class="com"># current path is not consumed by ctx.clip()</span></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">rectangle</span>(<span class="num">0</span>, <span class="num">0</span>, <span class="num">256</span>, <span class="num">256</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">fill</span>()</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setSourceRGB</span>(<span class="num">0</span>, <span class="num">1</span>, <span class="num">0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">moveTo</span>(<span class="num">0</span>, <span class="num">0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">lineTo</span>(<span class="num">256</span>, <span class="num">256</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">moveTo</span>(<span class="num">256</span>, <span class="num">0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">lineTo</span>(<span class="num">0</span>, <span class="num">256</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setLineWidth</span>(<span class="num">10.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">stroke</span>()</div></div>  </code></pre>
-<p>  <img src="tests/clip.png" style="max-width: 100%;" alt="example output" /></p>
-<h2>example: tests/clip_image.nim</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">arc</span>(<span class="num">128.0</span>, <span class="num">128.0</span>, <span class="num">76.8</span>, <span class="num">0</span>, <span class="num">2</span><span class="op">*</span><span class="ide">PI</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">clip</span>()</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">newPath</span>() <span class="com"># path not consumed by clip()</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span></div></div><div class="line"><div class="line-content">  <span class="ide">image</span> <span class="op">=</span> <span class="ide">imageSurfaceCreateFromPng</span>(<span class="str">&quot;tests/data/romedalen.png&quot;</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">w</span> <span class="op">=</span> <span class="ide">float</span> <span class="ide">image</span><span class="op">.</span><span class="ide">getWidth</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">h</span> <span class="op">=</span> <span class="ide">float</span> <span class="ide">image</span><span class="op">.</span><span class="ide">getHeight</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">scale</span>(<span class="num">256.0</span> <span class="op">/</span> <span class="ide">w</span>, <span class="num">256.0</span> <span class="op">/</span> <span class="ide">h</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setSource</span>(<span class="ide">image</span>, <span class="num">0</span>, <span class="num">0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">paint</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">stroke</span>()</div></div>  </code></pre>
-<p>  <img src="tests/clip_image.png" style="max-width: 100%;" alt="example output" /></p>
-<h2>example: tests/curve_to.nim</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span></div></div><div class="line"><div class="line-content">  <span class="ide">x</span><span class="op">=</span><span class="num">25.6</span></div></div><div class="line"><div class="line-content">  <span class="ide">y</span><span class="op">=</span><span class="num">128.0</span></div></div><div class="line"><div class="line-content">  <span class="ide">x1</span><span class="op">=</span><span class="num">102.4</span></div></div><div class="line"><div class="line-content">  <span class="ide">y1</span><span class="op">=</span><span class="num">230.4</span></div></div><div class="line"><div class="line-content">  <span class="ide">x2</span><span class="op">=</span><span class="num">153.6</span></div></div><div class="line"><div class="line-content">  <span class="ide">y2</span><span class="op">=</span><span class="num">25.6</span></div></div><div class="line"><div class="line-content">  <span class="ide">x3</span><span class="op">=</span><span class="num">230.4</span></div></div><div class="line"><div class="line-content">  <span class="ide">y3</span><span class="op">=</span><span class="num">128.0</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">moveTo</span>(<span class="ide">x</span>, <span class="ide">y</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">curveTo</span>(<span class="ide">x1</span>, <span class="ide">y1</span>, <span class="ide">x2</span>, <span class="ide">y2</span>, <span class="ide">x3</span>, <span class="ide">y3</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setLineWidth</span>( <span class="num">10.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">stroke</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setSourceRGBA</span>(<span class="num">1</span>, <span class="num">0.2</span>, <span class="num">0.2</span>, <span class="num">0.6</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setLineWidth</span>(<span class="num">6.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">moveTo</span>(<span class="ide">x</span>, <span class="ide">y</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">lineTo</span>(<span class="ide">x1</span>, <span class="ide">y1</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">moveTo</span>(<span class="ide">x2</span>, <span class="ide">y2</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">lineTo</span>(<span class="ide">x3</span>, <span class="ide">y3</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">stroke</span>()</div></div>  </code></pre>
-<p>  <img src="tests/curve_to.png" style="max-width: 100%;" alt="example output" /></p>
-<h2>example: tests/dash.nim</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span></div></div><div class="line"><div class="line-content">  <span class="ide">dashes</span> <span class="op">=</span> <span class="op">@</span>[</div></div><div class="line"><div class="line-content">    <span class="num">50.0</span>,  <span class="com"># ink</span></div></div><div class="line"><div class="line-content">    <span class="num">10.0</span>,  <span class="com"># skip</span></div></div><div class="line"><div class="line-content">    <span class="num">10.0</span>,  <span class="com"># ink</span></div></div><div class="line"><div class="line-content">    <span class="num">10.0</span>   <span class="com"># skip</span></div></div><div class="line"><div class="line-content">  ]</div></div><div class="line"><div class="line-content">  <span class="ide">offset</span> <span class="op">=</span> <span class="op">-</span><span class="num">50.0</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setDash</span>(<span class="ide">dashes</span>, <span class="ide">offset</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setLineWidth</span>(<span class="num">10.0</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">moveTo</span>(<span class="num">128.0</span>, <span class="num">25.6</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">lineTo</span>(<span class="num">230.4</span>, <span class="num">230.4</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">relLineTo</span>(<span class="op">-</span><span class="num">102.4</span>, <span class="num">0.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">curveTo</span>(<span class="num">51.2</span>, <span class="num">230.4</span>, <span class="num">51.2</span>, <span class="num">128.0</span>, <span class="num">128.0</span>, <span class="num">128.0</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">stroke</span>()</div></div>  </code></pre>
-<p>  <img src="tests/dash.png" style="max-width: 100%;" alt="example output" /></p>
-<h2>example: tests/fill_and_stroke.nim</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">moveTo</span>(<span class="num">128.0</span>, <span class="num">25.6</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">lineTo</span>(<span class="num">230.4</span>, <span class="num">230.4</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">relLineTo</span>(<span class="op">-</span><span class="num">102.4</span>, <span class="num">0.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">curveTo</span>(<span class="num">51.2</span>, <span class="num">230.4</span>, <span class="num">51.2</span>, <span class="num">128.0</span>, <span class="num">128.0</span>, <span class="num">128.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">closePath</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">moveTo</span>(<span class="num">64.0</span>, <span class="num">25.6</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">relLineTo</span>(<span class="num">51.2</span>, <span class="num">51.2</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">relLineTo</span>(<span class="op">-</span><span class="num">51.2</span>, <span class="num">51.2</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">relLineTo</span>(<span class="op">-</span><span class="num">51.2</span>, <span class="op">-</span><span class="num">51.2</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">closePath</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setLineWidth</span>(<span class="num">10.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setSourceRGB</span>(<span class="num">0</span>, <span class="num">0</span>, <span class="num">1</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">fillPreserve</span>()</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setSourceRGB</span>(<span class="num">0</span>, <span class="num">0</span>, <span class="num">0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">stroke</span>()</div></div>  </code></pre>
-<p>  <img src="tests/fill_and_stroke.png" style="max-width: 100%;" alt="example output" /></p>
-<h2>example: tests/gradient.nim</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">linerGradient</span> <span class="op">=</span> <span class="ide">patternCreateLinear</span>(<span class="num">0.0</span>, <span class="num">0.0</span>,  <span class="num">0.0</span>, <span class="num">256.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">linerGradient</span><span class="op">.</span><span class="ide">addColorStopRgba</span>(<span class="num">1</span>, <span class="num">0</span>, <span class="num">0</span>, <span class="num">0</span>, <span class="num">1</span>)</div></div><div class="line"><div class="line-content"><span class="ide">linerGradient</span><span class="op">.</span><span class="ide">addColorStopRgba</span>(<span class="num">0</span>, <span class="num">1</span>, <span class="num">1</span>, <span class="num">1</span>, <span class="num">1</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">rectangle</span>(<span class="num">0</span>, <span class="num">0</span>, <span class="num">256</span>, <span class="num">256</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setSource</span>(<span class="ide">linerGradient</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">fill</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">radialGradient</span>  <span class="op">=</span> <span class="ide">patternCreateRadial</span>(<span class="num">115.2</span>, <span class="num">102.4</span>, <span class="num">25.6</span>, <span class="num">102.4</span>,  <span class="num">102.4</span>, <span class="num">128.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">radialGradient</span><span class="op">.</span><span class="ide">addColorStopRgba</span>(<span class="num">0</span>, <span class="num">1</span>, <span class="num">1</span>, <span class="num">1</span>, <span class="num">1</span>)</div></div><div class="line"><div class="line-content"><span class="ide">radialGradient</span><span class="op">.</span><span class="ide">addColorStopRgba</span>(<span class="num">1</span>, <span class="num">0</span>, <span class="num">0</span>, <span class="num">0</span>, <span class="num">1</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setSource</span>(<span class="ide">radialGradient</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">arc</span>(<span class="num">128.0</span>, <span class="num">128.0</span>, <span class="num">76.8</span>, <span class="num">0</span>, <span class="num">2</span> <span class="op">*</span> <span class="ide">PI</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">fill</span>()</div></div>  </code></pre>
-<p>  <img src="tests/gradient.png" style="max-width: 100%;" alt="example output" /></p>
-<h2>example: tests/image.nim</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span></div></div><div class="line"><div class="line-content">  <span class="ide">image</span> <span class="op">=</span> <span class="ide">imageSurfaceCreateFromPng</span>(<span class="str">&quot;tests/data/romedalen.png&quot;</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">w</span> <span class="op">=</span> <span class="ide">float</span> <span class="ide">image</span><span class="op">.</span><span class="ide">getWidth</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">h</span> <span class="op">=</span> <span class="ide">float</span> <span class="ide">image</span><span class="op">.</span><span class="ide">getHeight</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">translate</span>(<span class="num">128.0</span>, <span class="num">128.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">rotate</span>(<span class="num">45</span> <span class="op">*</span> <span class="ide">PI</span><span class="op">/</span><span class="num">180</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">scale</span>(<span class="num">256.0</span> <span class="op">/</span> <span class="ide">w</span>, <span class="num">256.0</span> <span class="op">/</span> <span class="ide">h</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">translate</span>(<span class="op">-</span><span class="num">0.5</span> <span class="op">*</span> <span class="ide">w</span>, <span class="op">-</span><span class="num">0.5</span> <span class="op">*</span> <span class="ide">h</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setSource</span>(<span class="ide">image</span>, <span class="num">0</span>, <span class="num">0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">paint</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">stroke</span>()</div></div>  </code></pre>
-<p>  <img src="tests/image.png" style="max-width: 100%;" alt="example output" /></p>
-<h2>example: tests/image_pattern.nim</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span></div></div><div class="line"><div class="line-content">  <span class="ide">image</span> <span class="op">=</span> <span class="ide">imageSurfaceCreateFromPng</span>(<span class="str">&quot;tests/data/romedalen.png&quot;</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">w</span> <span class="op">=</span> <span class="ide">float</span> <span class="ide">image</span><span class="op">.</span><span class="ide">getWidth</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">h</span> <span class="op">=</span> <span class="ide">float</span> <span class="ide">image</span><span class="op">.</span><span class="ide">getHeight</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">pattern</span> <span class="op">=</span> <span class="ide">patternCreateForSurface</span>(<span class="ide">image</span>)</div></div><div class="line"><div class="line-content"><span class="ide">pattern</span><span class="op">.</span><span class="ide">setExtend</span>(<span class="ide">EXTEND_REPEAT</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">translate</span>(<span class="num">128.0</span>, <span class="num">128.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">rotate</span>(<span class="ide">PI</span> <span class="op">/</span> <span class="num">4</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">scale</span>(<span class="num">1.0</span> <span class="op">/</span> <span class="ide">sqrt</span>(<span class="num">2.0</span>), <span class="num">1.0</span> <span class="op">/</span> <span class="ide">sqrt</span>(<span class="num">2.0</span>))</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">translate</span>(<span class="op">-</span><span class="num">128.0</span>, <span class="op">-</span><span class="num">128.0</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">matrix</span>: <span class="ide">TMatrix</span></div></div><div class="line"><div class="line-content"><span class="ide">initScale</span>(<span class="kwd">addr</span> <span class="ide">matrix</span>, <span class="ide">w</span><span class="op">/</span><span class="num">256.0</span> <span class="op">*</span> <span class="num">5.0</span>, <span class="ide">h</span><span class="op">/</span><span class="num">256.0</span> <span class="op">*</span> <span class="num">5.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">pattern</span><span class="op">.</span><span class="ide">setMatrix</span>(<span class="kwd">addr</span> <span class="ide">matrix</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setSource</span>(<span class="ide">pattern</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">rectangle</span>(<span class="num">0</span>, <span class="num">0</span>, <span class="num">256.0</span>, <span class="num">256.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">fill</span>()</div></div>  </code></pre>
-<p>  <img src="tests/image_pattern.png" style="max-width: 100%;" alt="example output" /></p>
-<h2>example: tests/line_cap.nim</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setLineWidth</span>(<span class="num">30.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setLineCap</span>(<span class="ide">LINE_CAP_BUTT</span>) <span class="com"># default</span></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">moveTo</span>(<span class="num">64.0</span>, <span class="num">50.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">lineTo</span>(<span class="num">64.0</span>, <span class="num">200.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">stroke</span>()</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setLineCap</span>(<span class="ide">LINE_CAP_ROUND</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">moveTo</span>(<span class="num">128.0</span>, <span class="num">50.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">lineTo</span>(<span class="num">128.0</span>, <span class="num">200.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">stroke</span>()</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setLineCap</span>(<span class="ide">LINE_CAP_SQUARE</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">moveTo</span>(<span class="num">192.0</span>, <span class="num">50.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">lineTo</span>(<span class="num">192.0</span>, <span class="num">200.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">stroke</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># draw helping lines</span></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setSourceRGB</span>(<span class="num">1.0</span>, <span class="num">0.2</span>, <span class="num">0.2</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setLineWidth</span>(<span class="num">2.56</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">moveTo</span>(<span class="num">64.0</span>, <span class="num">50.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">lineTo</span>(<span class="num">64.0</span>, <span class="num">200.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">moveTo</span>(<span class="num">128.0</span>, <span class="num">50.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">lineTo</span>(<span class="num">128.0</span>, <span class="num">200.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">moveTo</span>(<span class="num">192.0</span>, <span class="num">50.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">lineTo</span>(<span class="num">192.0</span>, <span class="num">200.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">stroke</span>()</div></div>  </code></pre>
-<p>  <img src="tests/line_cap.png" style="max-width: 100%;" alt="example output" /></p>
-<h2>example: tests/line_join.nim</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setLineWidth</span>(<span class="num">40.96</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">moveTo</span>(<span class="num">76.8</span>, <span class="num">84.48</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">relLineTo</span>(<span class="num">51.2</span>, <span class="op">-</span><span class="num">51.2</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">relLineTo</span>(<span class="num">51.2</span>, <span class="num">51.2</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setLineJoin</span>(<span class="ide">LINE_JOIN_MITER</span>) <span class="com"># default</span></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">stroke</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">moveTo</span>(<span class="num">76.8</span>, <span class="num">161.28</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">relLineTo</span>(<span class="num">51.2</span>, <span class="op">-</span><span class="num">51.2</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">relLineTo</span>(<span class="num">51.2</span>, <span class="num">51.2</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setLineJoin</span>(<span class="ide">LINE_JOIN_BEVEL</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">stroke</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">moveTo</span>(<span class="num">76.8</span>, <span class="num">238.08</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">relLineTo</span>(<span class="num">51.2</span>, <span class="op">-</span><span class="num">51.2</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">relLineTo</span>(<span class="num">51.2</span>, <span class="num">51.2</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setLineJoin</span>(<span class="ide">LINE_JOIN_ROUND</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">stroke</span>()</div></div>  </code></pre>
-<p>  <img src="tests/line_join.png" style="max-width: 100%;" alt="example output" /></p>
-<h2>example: tests/rounded_rectangle.nim</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com"># a custom shape that could be wrapped in a function</span></div></div><div class="line"><div class="line-content"><span class="kwd">var</span></div></div><div class="line"><div class="line-content">  <span class="ide">x</span>         <span class="op">=</span> <span class="num">25.6</span>        <span class="com"># parameters like ctx.rectangle</span></div></div><div class="line"><div class="line-content">  <span class="ide">y</span>         <span class="op">=</span> <span class="num">25.6</span></div></div><div class="line"><div class="line-content">  <span class="ide">width</span>         <span class="op">=</span> <span class="num">204.8</span></div></div><div class="line"><div class="line-content">  <span class="ide">height</span>        <span class="op">=</span> <span class="num">204.8</span></div></div><div class="line"><div class="line-content">  <span class="ide">aspect</span>        <span class="op">=</span> <span class="num">1.0</span>     <span class="com"># aspect ratio</span></div></div><div class="line"><div class="line-content">  <span class="ide">cornerRadius</span> <span class="op">=</span> <span class="ide">height</span> <span class="op">/</span> <span class="num">10.0</span>   <span class="com"># and corner curvature radius</span></div></div><div class="line"><div class="line-content">  <span class="ide">radius</span> <span class="op">=</span> <span class="ide">cornerRadius</span> <span class="op">/</span> <span class="ide">aspect</span></div></div><div class="line"><div class="line-content">  <span class="ide">degrees</span> <span class="op">=</span> <span class="ide">PI</span> <span class="op">/</span> <span class="num">180.0</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">newSubPath</span>()</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">arc</span>(<span class="ide">x</span> <span class="op">+</span> <span class="ide">width</span> <span class="op">-</span> <span class="ide">radius</span>, <span class="ide">y</span> <span class="op">+</span> <span class="ide">radius</span>, <span class="ide">radius</span>, <span class="op">-</span><span class="num">90</span> <span class="op">*</span> <span class="ide">degrees</span>, <span class="num">0</span> <span class="op">*</span> <span class="ide">degrees</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">arc</span>(<span class="ide">x</span> <span class="op">+</span> <span class="ide">width</span> <span class="op">-</span> <span class="ide">radius</span>, <span class="ide">y</span> <span class="op">+</span> <span class="ide">height</span> <span class="op">-</span> <span class="ide">radius</span>, <span class="ide">radius</span>, <span class="num">0</span> <span class="op">*</span> <span class="ide">degrees</span>, <span class="num">90</span> <span class="op">*</span> <span class="ide">degrees</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">arc</span>(<span class="ide">x</span> <span class="op">+</span> <span class="ide">radius</span>, <span class="ide">y</span> <span class="op">+</span> <span class="ide">height</span> <span class="op">-</span> <span class="ide">radius</span>, <span class="ide">radius</span>, <span class="num">90</span> <span class="op">*</span> <span class="ide">degrees</span>, <span class="num">180</span> <span class="op">*</span> <span class="ide">degrees</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">arc</span>(<span class="ide">x</span> <span class="op">+</span> <span class="ide">radius</span>, <span class="ide">y</span> <span class="op">+</span> <span class="ide">radius</span>, <span class="ide">radius</span>, <span class="num">180</span> <span class="op">*</span> <span class="ide">degrees</span>, <span class="num">270</span> <span class="op">*</span> <span class="ide">degrees</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">closePath</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setSourceRGB</span>(<span class="num">0.5</span>, <span class="num">0.5</span>, <span class="num">1</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">fillPreserve</span>()</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setSourceRGBA</span>(<span class="num">0.5</span>, <span class="num">0</span>, <span class="num">0</span>, <span class="num">0.5</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setLineWidth</span>(<span class="num">10.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">stroke</span>()</div></div>  </code></pre>
-<p>  <img src="tests/rounded_rectangle.png" style="max-width: 100%;" alt="example output" /></p>
-<h2>example: tests/text.nim</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">selectFontFace</span>(<span class="str">&quot;Sans&quot;</span>, <span class="ide">FONT_SLANT_NORMAL</span>, <span class="ide">FONT_WEIGHT_NORMAL</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setFontSize</span>(<span class="num">90.0</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">moveTo</span>(<span class="num">10.0</span>, <span class="num">135.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">showText</span>(<span class="str">&quot;Hello&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">moveTo</span>(<span class="num">70.0</span>, <span class="num">165.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">textPath</span>(<span class="str">&quot;void&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setSourceRGB</span>(<span class="num">0.5</span>, <span class="num">0.5</span>, <span class="num">1</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">fillPreserve</span>()</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setSourceRGB</span>(<span class="num">0</span>, <span class="num">0</span>, <span class="num">0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setLineWidth</span>(<span class="num">2.56</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">stroke</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># draw helping lines</span></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setSourceRGBA</span>(<span class="num">1</span>, <span class="num">0.2</span>, <span class="num">0.2</span>, <span class="num">0.6</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">arc</span>(<span class="num">10.0</span>, <span class="num">135.0</span>, <span class="num">5.12</span>, <span class="num">0</span>, <span class="num">2</span><span class="op">*</span><span class="ide">PI</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">closePath</span>()</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">arc</span>(<span class="num">70.0</span>, <span class="num">165.0</span>, <span class="num">5.12</span>, <span class="num">0</span>, <span class="num">2</span><span class="op">*</span><span class="ide">PI</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">fill</span>()</div></div>  </code></pre>
-<p>  <img src="tests/text.png" style="max-width: 100%;" alt="example output" /></p>
-<h2>example: tests/text_align.nim</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">selectFontFace</span>(<span class="str">&quot;Sans&quot;</span>, <span class="ide">FONT_SLANT_NORMAL</span>, <span class="ide">FONT_WEIGHT_NORMAL</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setFontSize</span>(<span class="num">52.0</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span></div></div><div class="line"><div class="line-content">  <span class="ide">text</span> <span class="op">=</span> <span class="str">&quot;cairo&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">extents</span>: <span class="ide">TTextExtents</span></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">textExtents</span>(<span class="ide">text</span>, <span class="kwd">addr</span> <span class="ide">extents</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span></div></div><div class="line"><div class="line-content">  <span class="ide">x</span> <span class="op">=</span> <span class="num">128.0</span> <span class="op">-</span> (<span class="ide">extents</span><span class="op">.</span><span class="ide">width</span> <span class="op">/</span> <span class="num">2</span> <span class="op">+</span> <span class="ide">extents</span><span class="op">.</span><span class="ide">xBearing</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">y</span> <span class="op">=</span> <span class="num">128.0</span> <span class="op">-</span> (<span class="ide">extents</span><span class="op">.</span><span class="ide">height</span> <span class="op">/</span> <span class="num">2</span> <span class="op">+</span> <span class="ide">extents</span><span class="op">.</span><span class="ide">yBearing</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">moveTo</span>(<span class="ide">x</span>, <span class="ide">y</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">showText</span>(<span class="ide">text</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># draw helping lines</span></div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setSourceRGBA</span>(<span class="num">1</span>, <span class="num">0.2</span>, <span class="num">0.2</span>, <span class="num">0.6</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">setLineWidth</span>(<span class="num">6.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">arc</span>(<span class="ide">x</span>, <span class="ide">y</span>, <span class="num">10.0</span>, <span class="num">0</span>, <span class="num">2</span><span class="op">*</span><span class="ide">PI</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">fill</span>()</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">moveTo</span>(<span class="num">128.0</span>, <span class="num">0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">relLineTo</span>(<span class="num">0</span>, <span class="num">256</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">moveTo</span>(<span class="num">0</span>, <span class="num">128.0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">relLineTo</span>(<span class="num">256</span>, <span class="num">0</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">stroke</span>()</div></div>  </code></pre>
-<p>  <img src="tests/text_align.png" style="max-width: 100%;" alt="example output" /></p>
-<h1>Realtime</h1>
-<p>  <img src="tests/realtime.png" style="max-width: 100%;" alt="realtime example" /></p>
+<h2 id="readme-example-testsarcnim">example: tests/arc.nim</h2>
+<pre><code>
+<span class="hljs-keyword">var</span>
+  xc = <span class="hljs-number">128</span>.<span class="hljs-number">0</span>
+  yc = <span class="hljs-number">128</span>.<span class="hljs-number">0</span>
+  radius = <span class="hljs-number">100</span>.<span class="hljs-number">0</span>
+  angle1 = <span class="hljs-number">45</span>.<span class="hljs-number">0</span>  * <span class="hljs-type">PI</span> / <span class="hljs-number">180</span>.<span class="hljs-number">0</span>  <span class="hljs-comment"># angles are specified</span>
+  angle2 = <span class="hljs-number">180</span>.<span class="hljs-number">0</span> * <span class="hljs-type">PI</span> / <span class="hljs-number">180</span>.<span class="hljs-number">0</span>  <span class="hljs-comment"># in radians</span>
+
+ctx.setLineWidth(<span class="hljs-number">10</span>.<span class="hljs-number">0</span>)
+ctx.arc(xc, yc, radius, angle1, angle2)
+ctx.stroke()
+
+<span class="hljs-comment"># draw helping lines</span>
+ctx.setSourceRGBA(<span class="hljs-number">1</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">2</span>, <span class="hljs-number">0</span>.<span class="hljs-number">2</span>, <span class="hljs-number">0</span>.<span class="hljs-number">6</span>)
+ctx.setLineWidth(<span class="hljs-number">6</span>.<span class="hljs-number">0</span>)
+
+ctx.arc(xc, yc, <span class="hljs-number">10</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">2</span>*<span class="hljs-type">PI</span>)
+ctx.fill()
+
+ctx.arc(xc, yc, radius, angle1, angle1)
+ctx.lineTo(xc, yc)
+ctx.arc(xc, yc, radius, angle2, angle2)
+ctx.lineTo(xc, yc)
+ctx.stroke()
+
+</code></pre>
+<p><img src="https://raw.githubusercontent.com/nim-lang/cairo/HEAD/tests/arc.png" alt="example output" loading="lazy" /></p>
+<h2 id="readme-example-testsclipnim">example: tests/clip.nim</h2>
+<pre><code>
+ctx.arc(<span class="hljs-number">128</span>.<span class="hljs-number">0</span>, <span class="hljs-number">128</span>.<span class="hljs-number">0</span>, <span class="hljs-number">76</span>.<span class="hljs-number">8</span>, <span class="hljs-number">0</span>, <span class="hljs-number">2</span> * <span class="hljs-type">PI</span>)
+ctx.clip()
+
+ctx.newPath()  <span class="hljs-comment"># current path is not consumed by ctx.clip()</span>
+ctx.rectangle(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">256</span>, <span class="hljs-number">256</span>)
+ctx.fill()
+ctx.setSourceRGB(<span class="hljs-number">0</span>, <span class="hljs-number">1</span>, <span class="hljs-number">0</span>)
+ctx.moveTo(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>)
+ctx.lineTo(<span class="hljs-number">256</span>, <span class="hljs-number">256</span>)
+ctx.moveTo(<span class="hljs-number">256</span>, <span class="hljs-number">0</span>)
+ctx.lineTo(<span class="hljs-number">0</span>, <span class="hljs-number">256</span>)
+ctx.setLineWidth(<span class="hljs-number">10</span>.<span class="hljs-number">0</span>)
+ctx.stroke()
+
+</code></pre>
+<p><img src="https://raw.githubusercontent.com/nim-lang/cairo/HEAD/tests/clip.png" alt="example output" loading="lazy" /></p>
+<h2 id="readme-example-testsclip_imagenim">example: tests/clip_image.nim</h2>
+<pre><code>
+ctx.arc(<span class="hljs-number">128</span>.<span class="hljs-number">0</span>, <span class="hljs-number">128</span>.<span class="hljs-number">0</span>, <span class="hljs-number">76</span>.<span class="hljs-number">8</span>, <span class="hljs-number">0</span>, <span class="hljs-number">2</span>*<span class="hljs-type">PI</span>)
+ctx.clip()
+ctx.newPath() <span class="hljs-comment"># path not consumed by clip()</span>
+
+<span class="hljs-keyword">var</span>
+  image = imageSurfaceCreateFromPng(<span class="hljs-string">"tests/data/romedalen.png"</span>)
+  w = <span class="hljs-type">float</span> image.getWidth()
+  h = <span class="hljs-type">float</span> image.getHeight()
+
+ctx.scale(<span class="hljs-number">256</span>.<span class="hljs-number">0</span> / w, <span class="hljs-number">256</span>.<span class="hljs-number">0</span> / h)
+
+ctx.setSource(image, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>)
+ctx.paint()
+
+ctx.stroke()
+
+</code></pre>
+<p><img src="https://raw.githubusercontent.com/nim-lang/cairo/HEAD/tests/clip_image.png" alt="example output" loading="lazy" /></p>
+<h2 id="readme-example-testscurve_tonim">example: tests/curve_to.nim</h2>
+<pre><code>
+<span class="hljs-keyword">var</span>
+  x=<span class="hljs-number">25</span>.<span class="hljs-number">6</span>
+  y=<span class="hljs-number">128</span>.<span class="hljs-number">0</span>
+  x1=<span class="hljs-number">102</span>.<span class="hljs-number">4</span>
+  y1=<span class="hljs-number">230</span>.<span class="hljs-number">4</span>
+  x2=<span class="hljs-number">153</span>.<span class="hljs-number">6</span>
+  y2=<span class="hljs-number">25</span>.<span class="hljs-number">6</span>
+  x3=<span class="hljs-number">230</span>.<span class="hljs-number">4</span>
+  y3=<span class="hljs-number">128</span>.<span class="hljs-number">0</span>
+
+ctx.moveTo(x, y)
+ctx.curveTo(x1, y1, x2, y2, x3, y3)
+
+ctx.setLineWidth( <span class="hljs-number">10</span>.<span class="hljs-number">0</span>)
+ctx.stroke()
+
+ctx.setSourceRGBA(<span class="hljs-number">1</span>, <span class="hljs-number">0</span>.<span class="hljs-number">2</span>, <span class="hljs-number">0</span>.<span class="hljs-number">2</span>, <span class="hljs-number">0</span>.<span class="hljs-number">6</span>)
+ctx.setLineWidth(<span class="hljs-number">6</span>.<span class="hljs-number">0</span>)
+ctx.moveTo(x, y)
+ctx.lineTo(x1, y1)
+ctx.moveTo(x2, y2)
+ctx.lineTo(x3, y3)
+ctx.stroke()
+
+</code></pre>
+<p><img src="https://raw.githubusercontent.com/nim-lang/cairo/HEAD/tests/curve_to.png" alt="example output" loading="lazy" /></p>
+<h2 id="readme-example-testsdashnim">example: tests/dash.nim</h2>
+<pre><code>
+<span class="hljs-keyword">var</span>
+  dashes = @[
+    <span class="hljs-number">50</span>.<span class="hljs-number">0</span>,  <span class="hljs-comment"># ink</span>
+    <span class="hljs-number">10</span>.<span class="hljs-number">0</span>,  <span class="hljs-comment"># skip</span>
+    <span class="hljs-number">10</span>.<span class="hljs-number">0</span>,  <span class="hljs-comment"># ink</span>
+    <span class="hljs-number">10</span>.<span class="hljs-number">0</span>   <span class="hljs-comment"># skip</span>
+  ]
+  offset = -<span class="hljs-number">50</span>.<span class="hljs-number">0</span>
+
+ctx.setDash(dashes, offset)
+ctx.setLineWidth(<span class="hljs-number">10</span>.<span class="hljs-number">0</span>)
+
+ctx.moveTo(<span class="hljs-number">128</span>.<span class="hljs-number">0</span>, <span class="hljs-number">25</span>.<span class="hljs-number">6</span>)
+ctx.lineTo(<span class="hljs-number">230</span>.<span class="hljs-number">4</span>, <span class="hljs-number">230</span>.<span class="hljs-number">4</span>)
+ctx.relLineTo(-<span class="hljs-number">102</span>.<span class="hljs-number">4</span>, <span class="hljs-number">0</span>.<span class="hljs-number">0</span>)
+ctx.curveTo(<span class="hljs-number">51</span>.<span class="hljs-number">2</span>, <span class="hljs-number">230</span>.<span class="hljs-number">4</span>, <span class="hljs-number">51</span>.<span class="hljs-number">2</span>, <span class="hljs-number">128</span>.<span class="hljs-number">0</span>, <span class="hljs-number">128</span>.<span class="hljs-number">0</span>, <span class="hljs-number">128</span>.<span class="hljs-number">0</span>)
+
+ctx.stroke()
+
+</code></pre>
+<p><img src="https://raw.githubusercontent.com/nim-lang/cairo/HEAD/tests/dash.png" alt="example output" loading="lazy" /></p>
+<h2 id="readme-example-testsfill_and_strokenim">example: tests/fill_and_stroke.nim</h2>
+<pre><code>
+ctx.moveTo(<span class="hljs-number">128</span>.<span class="hljs-number">0</span>, <span class="hljs-number">25</span>.<span class="hljs-number">6</span>)
+ctx.lineTo(<span class="hljs-number">230</span>.<span class="hljs-number">4</span>, <span class="hljs-number">230</span>.<span class="hljs-number">4</span>)
+ctx.relLineTo(-<span class="hljs-number">102</span>.<span class="hljs-number">4</span>, <span class="hljs-number">0</span>.<span class="hljs-number">0</span>)
+ctx.curveTo(<span class="hljs-number">51</span>.<span class="hljs-number">2</span>, <span class="hljs-number">230</span>.<span class="hljs-number">4</span>, <span class="hljs-number">51</span>.<span class="hljs-number">2</span>, <span class="hljs-number">128</span>.<span class="hljs-number">0</span>, <span class="hljs-number">128</span>.<span class="hljs-number">0</span>, <span class="hljs-number">128</span>.<span class="hljs-number">0</span>)
+ctx.closePath()
+
+ctx.moveTo(<span class="hljs-number">64</span>.<span class="hljs-number">0</span>, <span class="hljs-number">25</span>.<span class="hljs-number">6</span>)
+ctx.relLineTo(<span class="hljs-number">51</span>.<span class="hljs-number">2</span>, <span class="hljs-number">51</span>.<span class="hljs-number">2</span>)
+ctx.relLineTo(-<span class="hljs-number">51</span>.<span class="hljs-number">2</span>, <span class="hljs-number">51</span>.<span class="hljs-number">2</span>)
+ctx.relLineTo(-<span class="hljs-number">51</span>.<span class="hljs-number">2</span>, -<span class="hljs-number">51</span>.<span class="hljs-number">2</span>)
+ctx.closePath()
+
+ctx.setLineWidth(<span class="hljs-number">10</span>.<span class="hljs-number">0</span>)
+ctx.setSourceRGB(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">1</span>)
+ctx.fillPreserve()
+ctx.setSourceRGB(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>)
+ctx.stroke()
+
+</code></pre>
+<p><img src="https://raw.githubusercontent.com/nim-lang/cairo/HEAD/tests/fill_and_stroke.png" alt="example output" loading="lazy" /></p>
+<h2 id="readme-example-testsgradientnim">example: tests/gradient.nim</h2>
+<pre><code>
+<span class="hljs-keyword">var</span> linerGradient = patternCreateLinear(<span class="hljs-number">0</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">0</span>,  <span class="hljs-number">0</span>.<span class="hljs-number">0</span>, <span class="hljs-number">256</span>.<span class="hljs-number">0</span>)
+linerGradient.addColorStopRgba(<span class="hljs-number">1</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">1</span>)
+linerGradient.addColorStopRgba(<span class="hljs-number">0</span>, <span class="hljs-number">1</span>, <span class="hljs-number">1</span>, <span class="hljs-number">1</span>, <span class="hljs-number">1</span>)
+ctx.rectangle(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">256</span>, <span class="hljs-number">256</span>)
+ctx.setSource(linerGradient)
+ctx.fill()
+
+<span class="hljs-keyword">var</span> radialGradient  = patternCreateRadial(<span class="hljs-number">115</span>.<span class="hljs-number">2</span>, <span class="hljs-number">102</span>.<span class="hljs-number">4</span>, <span class="hljs-number">25</span>.<span class="hljs-number">6</span>, <span class="hljs-number">102</span>.<span class="hljs-number">4</span>,  <span class="hljs-number">102</span>.<span class="hljs-number">4</span>, <span class="hljs-number">128</span>.<span class="hljs-number">0</span>)
+radialGradient.addColorStopRgba(<span class="hljs-number">0</span>, <span class="hljs-number">1</span>, <span class="hljs-number">1</span>, <span class="hljs-number">1</span>, <span class="hljs-number">1</span>)
+radialGradient.addColorStopRgba(<span class="hljs-number">1</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">1</span>)
+ctx.setSource(radialGradient)
+ctx.arc(<span class="hljs-number">128</span>.<span class="hljs-number">0</span>, <span class="hljs-number">128</span>.<span class="hljs-number">0</span>, <span class="hljs-number">76</span>.<span class="hljs-number">8</span>, <span class="hljs-number">0</span>, <span class="hljs-number">2</span> * <span class="hljs-type">PI</span>)
+ctx.fill()
+
+</code></pre>
+<p><img src="https://raw.githubusercontent.com/nim-lang/cairo/HEAD/tests/gradient.png" alt="example output" loading="lazy" /></p>
+<h2 id="readme-example-testsimagenim">example: tests/image.nim</h2>
+<pre><code>
+<span class="hljs-keyword">var</span>
+  image = imageSurfaceCreateFromPng(<span class="hljs-string">"tests/data/romedalen.png"</span>)
+  w = <span class="hljs-type">float</span> image.getWidth()
+  h = <span class="hljs-type">float</span> image.getHeight()
+
+ctx.translate(<span class="hljs-number">128</span>.<span class="hljs-number">0</span>, <span class="hljs-number">128</span>.<span class="hljs-number">0</span>)
+ctx.rotate(<span class="hljs-number">45</span> * <span class="hljs-type">PI</span>/<span class="hljs-number">180</span>)
+ctx.scale(<span class="hljs-number">256</span>.<span class="hljs-number">0</span> / w, <span class="hljs-number">256</span>.<span class="hljs-number">0</span> / h)
+ctx.translate(-<span class="hljs-number">0</span>.<span class="hljs-number">5</span> * w, -<span class="hljs-number">0</span>.<span class="hljs-number">5</span> * h)
+
+ctx.setSource(image, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>)
+ctx.paint()
+
+ctx.stroke()
+
+</code></pre>
+<p><img src="https://raw.githubusercontent.com/nim-lang/cairo/HEAD/tests/image.png" alt="example output" loading="lazy" /></p>
+<h2 id="readme-example-testsimage_patternnim">example: tests/image_pattern.nim</h2>
+<pre><code>
+<span class="hljs-keyword">var</span>
+  image = imageSurfaceCreateFromPng(<span class="hljs-string">"tests/data/romedalen.png"</span>)
+  w = <span class="hljs-type">float</span> image.getWidth()
+  h = <span class="hljs-type">float</span> image.getHeight()
+
+<span class="hljs-keyword">var</span> pattern = patternCreateForSurface(image)
+pattern.setExtend(<span class="hljs-type">EXTEND_REPEAT</span>)
+
+ctx.translate(<span class="hljs-number">128</span>.<span class="hljs-number">0</span>, <span class="hljs-number">128</span>.<span class="hljs-number">0</span>)
+ctx.rotate(<span class="hljs-type">PI</span> / <span class="hljs-number">4</span>)
+ctx.scale(<span class="hljs-number">1</span>.<span class="hljs-number">0</span> / sqrt(<span class="hljs-number">2</span>.<span class="hljs-number">0</span>), <span class="hljs-number">1</span>.<span class="hljs-number">0</span> / sqrt(<span class="hljs-number">2</span>.<span class="hljs-number">0</span>))
+ctx.translate(-<span class="hljs-number">128</span>.<span class="hljs-number">0</span>, -<span class="hljs-number">128</span>.<span class="hljs-number">0</span>)
+
+<span class="hljs-keyword">var</span> matrix: <span class="hljs-type">TMatrix</span>
+initScale(<span class="hljs-keyword">addr</span> matrix, w/<span class="hljs-number">256</span>.<span class="hljs-number">0</span> * <span class="hljs-number">5</span>.<span class="hljs-number">0</span>, h/<span class="hljs-number">256</span>.<span class="hljs-number">0</span> * <span class="hljs-number">5</span>.<span class="hljs-number">0</span>)
+pattern.setMatrix(<span class="hljs-keyword">addr</span> matrix)
+
+ctx.setSource(pattern)
+
+ctx.rectangle(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">256</span>.<span class="hljs-number">0</span>, <span class="hljs-number">256</span>.<span class="hljs-number">0</span>)
+ctx.fill()
+
+</code></pre>
+<p><img src="https://raw.githubusercontent.com/nim-lang/cairo/HEAD/tests/image_pattern.png" alt="example output" loading="lazy" /></p>
+<h2 id="readme-example-testsline_capnim">example: tests/line_cap.nim</h2>
+<pre><code>
+ctx.setLineWidth(<span class="hljs-number">30</span>.<span class="hljs-number">0</span>)
+ctx.setLineCap(<span class="hljs-type">LINE_CAP_BUTT</span>) <span class="hljs-comment"># default</span>
+ctx.moveTo(<span class="hljs-number">64</span>.<span class="hljs-number">0</span>, <span class="hljs-number">50</span>.<span class="hljs-number">0</span>)
+ctx.lineTo(<span class="hljs-number">64</span>.<span class="hljs-number">0</span>, <span class="hljs-number">200</span>.<span class="hljs-number">0</span>)
+ctx.stroke()
+ctx.setLineCap(<span class="hljs-type">LINE_CAP_ROUND</span>)
+ctx.moveTo(<span class="hljs-number">128</span>.<span class="hljs-number">0</span>, <span class="hljs-number">50</span>.<span class="hljs-number">0</span>)
+ctx.lineTo(<span class="hljs-number">128</span>.<span class="hljs-number">0</span>, <span class="hljs-number">200</span>.<span class="hljs-number">0</span>)
+ctx.stroke()
+ctx.setLineCap(<span class="hljs-type">LINE_CAP_SQUARE</span>)
+ctx.moveTo(<span class="hljs-number">192</span>.<span class="hljs-number">0</span>, <span class="hljs-number">50</span>.<span class="hljs-number">0</span>)
+ctx.lineTo(<span class="hljs-number">192</span>.<span class="hljs-number">0</span>, <span class="hljs-number">200</span>.<span class="hljs-number">0</span>)
+ctx.stroke()
+
+<span class="hljs-comment"># draw helping lines</span>
+ctx.setSourceRGB(<span class="hljs-number">1</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">2</span>, <span class="hljs-number">0</span>.<span class="hljs-number">2</span>)
+ctx.setLineWidth(<span class="hljs-number">2</span>.<span class="hljs-number">56</span>)
+ctx.moveTo(<span class="hljs-number">64</span>.<span class="hljs-number">0</span>, <span class="hljs-number">50</span>.<span class="hljs-number">0</span>)
+ctx.lineTo(<span class="hljs-number">64</span>.<span class="hljs-number">0</span>, <span class="hljs-number">200</span>.<span class="hljs-number">0</span>)
+ctx.moveTo(<span class="hljs-number">128</span>.<span class="hljs-number">0</span>, <span class="hljs-number">50</span>.<span class="hljs-number">0</span>)
+ctx.lineTo(<span class="hljs-number">128</span>.<span class="hljs-number">0</span>, <span class="hljs-number">200</span>.<span class="hljs-number">0</span>)
+ctx.moveTo(<span class="hljs-number">192</span>.<span class="hljs-number">0</span>, <span class="hljs-number">50</span>.<span class="hljs-number">0</span>)
+ctx.lineTo(<span class="hljs-number">192</span>.<span class="hljs-number">0</span>, <span class="hljs-number">200</span>.<span class="hljs-number">0</span>)
+ctx.stroke()
+
+</code></pre>
+<p><img src="https://raw.githubusercontent.com/nim-lang/cairo/HEAD/tests/line_cap.png" alt="example output" loading="lazy" /></p>
+<h2 id="readme-example-testsline_joinnim">example: tests/line_join.nim</h2>
+<pre><code>
+ctx.setLineWidth(<span class="hljs-number">40</span>.<span class="hljs-number">96</span>)
+ctx.moveTo(<span class="hljs-number">76</span>.<span class="hljs-number">8</span>, <span class="hljs-number">84</span>.<span class="hljs-number">48</span>)
+ctx.relLineTo(<span class="hljs-number">51</span>.<span class="hljs-number">2</span>, -<span class="hljs-number">51</span>.<span class="hljs-number">2</span>)
+ctx.relLineTo(<span class="hljs-number">51</span>.<span class="hljs-number">2</span>, <span class="hljs-number">51</span>.<span class="hljs-number">2</span>)
+ctx.setLineJoin(<span class="hljs-type">LINE_JOIN_MITER</span>) <span class="hljs-comment"># default</span>
+ctx.stroke()
+
+ctx.moveTo(<span class="hljs-number">76</span>.<span class="hljs-number">8</span>, <span class="hljs-number">161</span>.<span class="hljs-number">28</span>)
+ctx.relLineTo(<span class="hljs-number">51</span>.<span class="hljs-number">2</span>, -<span class="hljs-number">51</span>.<span class="hljs-number">2</span>)
+ctx.relLineTo(<span class="hljs-number">51</span>.<span class="hljs-number">2</span>, <span class="hljs-number">51</span>.<span class="hljs-number">2</span>)
+ctx.setLineJoin(<span class="hljs-type">LINE_JOIN_BEVEL</span>)
+ctx.stroke()
+
+ctx.moveTo(<span class="hljs-number">76</span>.<span class="hljs-number">8</span>, <span class="hljs-number">238</span>.<span class="hljs-number">08</span>)
+ctx.relLineTo(<span class="hljs-number">51</span>.<span class="hljs-number">2</span>, -<span class="hljs-number">51</span>.<span class="hljs-number">2</span>)
+ctx.relLineTo(<span class="hljs-number">51</span>.<span class="hljs-number">2</span>, <span class="hljs-number">51</span>.<span class="hljs-number">2</span>)
+ctx.setLineJoin(<span class="hljs-type">LINE_JOIN_ROUND</span>)
+ctx.stroke()
+
+</code></pre>
+<p><img src="https://raw.githubusercontent.com/nim-lang/cairo/HEAD/tests/line_join.png" alt="example output" loading="lazy" /></p>
+<h2 id="readme-example-testsrounded_rectanglenim">example: tests/rounded_rectangle.nim</h2>
+<pre><code>
+<span class="hljs-comment"># a custom shape that could be wrapped in a function</span>
+<span class="hljs-keyword">var</span>
+  x         = <span class="hljs-number">25</span>.<span class="hljs-number">6</span>        <span class="hljs-comment"># parameters like ctx.rectangle</span>
+  y         = <span class="hljs-number">25</span>.<span class="hljs-number">6</span>
+  width         = <span class="hljs-number">204</span>.<span class="hljs-number">8</span>
+  height        = <span class="hljs-number">204</span>.<span class="hljs-number">8</span>
+  aspect        = <span class="hljs-number">1</span>.<span class="hljs-number">0</span>     <span class="hljs-comment"># aspect ratio</span>
+  cornerRadius = height / <span class="hljs-number">10</span>.<span class="hljs-number">0</span>   <span class="hljs-comment"># and corner curvature radius</span>
+  radius = cornerRadius / aspect
+  degrees = <span class="hljs-type">PI</span> / <span class="hljs-number">180</span>.<span class="hljs-number">0</span>
+
+ctx.newSubPath()
+ctx.arc(x + width - radius, y + radius, radius, -<span class="hljs-number">90</span> * degrees, <span class="hljs-number">0</span> * degrees)
+ctx.arc(x + width - radius, y + height - radius, radius, <span class="hljs-number">0</span> * degrees, <span class="hljs-number">90</span> * degrees)
+ctx.arc(x + radius, y + height - radius, radius, <span class="hljs-number">90</span> * degrees, <span class="hljs-number">180</span> * degrees)
+ctx.arc(x + radius, y + radius, radius, <span class="hljs-number">180</span> * degrees, <span class="hljs-number">270</span> * degrees)
+ctx.closePath()
+
+ctx.setSourceRGB(<span class="hljs-number">0</span>.<span class="hljs-number">5</span>, <span class="hljs-number">0</span>.<span class="hljs-number">5</span>, <span class="hljs-number">1</span>)
+ctx.fillPreserve()
+ctx.setSourceRGBA(<span class="hljs-number">0</span>.<span class="hljs-number">5</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>.<span class="hljs-number">5</span>)
+ctx.setLineWidth(<span class="hljs-number">10</span>.<span class="hljs-number">0</span>)
+ctx.stroke()
+
+</code></pre>
+<p><img src="https://raw.githubusercontent.com/nim-lang/cairo/HEAD/tests/rounded_rectangle.png" alt="example output" loading="lazy" /></p>
+<h2 id="readme-example-teststextnim">example: tests/text.nim</h2>
+<pre><code>
+ctx.selectFontFace(<span class="hljs-string">"Sans"</span>, <span class="hljs-type">FONT_SLANT_NORMAL</span>, <span class="hljs-type">FONT_WEIGHT_NORMAL</span>)
+ctx.setFontSize(<span class="hljs-number">90</span>.<span class="hljs-number">0</span>)
+
+ctx.moveTo(<span class="hljs-number">10</span>.<span class="hljs-number">0</span>, <span class="hljs-number">135</span>.<span class="hljs-number">0</span>)
+ctx.showText(<span class="hljs-string">"Hello"</span>)
+
+ctx.moveTo(<span class="hljs-number">70</span>.<span class="hljs-number">0</span>, <span class="hljs-number">165</span>.<span class="hljs-number">0</span>)
+ctx.textPath(<span class="hljs-string">"void"</span>)
+ctx.setSourceRGB(<span class="hljs-number">0</span>.<span class="hljs-number">5</span>, <span class="hljs-number">0</span>.<span class="hljs-number">5</span>, <span class="hljs-number">1</span>)
+ctx.fillPreserve()
+ctx.setSourceRGB(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>)
+ctx.setLineWidth(<span class="hljs-number">2</span>.<span class="hljs-number">56</span>)
+ctx.stroke()
+
+<span class="hljs-comment"># draw helping lines</span>
+ctx.setSourceRGBA(<span class="hljs-number">1</span>, <span class="hljs-number">0</span>.<span class="hljs-number">2</span>, <span class="hljs-number">0</span>.<span class="hljs-number">2</span>, <span class="hljs-number">0</span>.<span class="hljs-number">6</span>)
+ctx.arc(<span class="hljs-number">10</span>.<span class="hljs-number">0</span>, <span class="hljs-number">135</span>.<span class="hljs-number">0</span>, <span class="hljs-number">5</span>.<span class="hljs-number">12</span>, <span class="hljs-number">0</span>, <span class="hljs-number">2</span>*<span class="hljs-type">PI</span>)
+ctx.closePath()
+ctx.arc(<span class="hljs-number">70</span>.<span class="hljs-number">0</span>, <span class="hljs-number">165</span>.<span class="hljs-number">0</span>, <span class="hljs-number">5</span>.<span class="hljs-number">12</span>, <span class="hljs-number">0</span>, <span class="hljs-number">2</span>*<span class="hljs-type">PI</span>)
+ctx.fill()
+
+
+</code></pre>
+<p><img src="https://raw.githubusercontent.com/nim-lang/cairo/HEAD/tests/text.png" alt="example output" loading="lazy" /></p>
+<h2 id="readme-example-teststext_alignnim">example: tests/text_align.nim</h2>
+<pre><code>
+ctx.selectFontFace(<span class="hljs-string">"Sans"</span>, <span class="hljs-type">FONT_SLANT_NORMAL</span>, <span class="hljs-type">FONT_WEIGHT_NORMAL</span>)
+ctx.setFontSize(<span class="hljs-number">52</span>.<span class="hljs-number">0</span>)
+
+<span class="hljs-keyword">var</span>
+  text = <span class="hljs-string">"cairo"</span>
+  extents: <span class="hljs-type">TTextExtents</span>
+ctx.textExtents(text, <span class="hljs-keyword">addr</span> extents)
+
+<span class="hljs-keyword">var</span>
+  x = <span class="hljs-number">128</span>.<span class="hljs-number">0</span> - (extents.width / <span class="hljs-number">2</span> + extents.xBearing)
+  y = <span class="hljs-number">128</span>.<span class="hljs-number">0</span> - (extents.height / <span class="hljs-number">2</span> + extents.yBearing)
+
+ctx.moveTo(x, y)
+ctx.showText(text)
+
+<span class="hljs-comment"># draw helping lines</span>
+ctx.setSourceRGBA(<span class="hljs-number">1</span>, <span class="hljs-number">0</span>.<span class="hljs-number">2</span>, <span class="hljs-number">0</span>.<span class="hljs-number">2</span>, <span class="hljs-number">0</span>.<span class="hljs-number">6</span>)
+ctx.setLineWidth(<span class="hljs-number">6</span>.<span class="hljs-number">0</span>)
+ctx.arc(x, y, <span class="hljs-number">10</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">2</span>*<span class="hljs-type">PI</span>)
+ctx.fill()
+ctx.moveTo(<span class="hljs-number">128</span>.<span class="hljs-number">0</span>, <span class="hljs-number">0</span>)
+ctx.relLineTo(<span class="hljs-number">0</span>, <span class="hljs-number">256</span>)
+ctx.moveTo(<span class="hljs-number">0</span>, <span class="hljs-number">128</span>.<span class="hljs-number">0</span>)
+ctx.relLineTo(<span class="hljs-number">256</span>, <span class="hljs-number">0</span>)
+ctx.stroke()
+
+</code></pre>
+<p><img src="https://raw.githubusercontent.com/nim-lang/cairo/HEAD/tests/text_align.png" alt="example output" loading="lazy" /></p>
+<h1 id="readme-realtime">Realtime</h1>
+<p><img src="https://raw.githubusercontent.com/nim-lang/cairo/HEAD/tests/realtime.png" alt="realtime example" loading="lazy" /></p>
 <p>You can also use cairo for real time graphics using. Here are examples on how to use cairo with:</p>
 <ul>
-<li>  <a href="tests/realtime_sdl2.nim">SDL2</a></li>
-<li>  <a href="tests/realtime_glut.nim">GLUT</a></li>
-<li>  <a href="tests/realtime_glfw.nim">GLFW</a></li>
+<li><a href="https://github.com/nim-lang/cairo/blob/HEAD/tests/realtime_sdl2.nim">SDL2</a></li>
+<li><a href="https://github.com/nim-lang/cairo/blob/HEAD/tests/realtime_glut.nim">GLUT</a></li>
+<li><a href="https://github.com/nim-lang/cairo/blob/HEAD/tests/realtime_glfw.nim">GLFW</a></li>
 </ul>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/nim-lang/cairo">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

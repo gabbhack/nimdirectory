@@ -1,106 +1,312 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>choosenim · Nim Package Directory</title>
+  <meta name="description" content="The Nim toolchain installer.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/choosenim.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="choosenim · Nim Package Directory">
+  <meta property="og:description" content="The Nim toolchain installer.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/choosenim.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/choosenim.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="choosenim · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="choosenim · Nim Package Directory">
+  <meta name="twitter:description" content="The Nim toolchain installer.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/choosenim.jpg">
+  <meta name="twitter:image:alt" content="choosenim · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">choosenim</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">install</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">multiple</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">multiplexer</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">pyenv</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">rustup</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">toolchain</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">The Nim toolchain installer.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install choosenim" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:choosenim"
+           data-pagefind-sort="catalog:369" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">choosenim</h1>
+      <span class="version">0.8.16</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>The Nim toolchain installer.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=install">install</a>
+      
+        <a class="tag" href="/?tag=multiple">multiple</a>
+      
+        <a class="tag" href="/?tag=multiplexer">multiplexer</a>
+      
+        <a class="tag" href="/?tag=pyenv">pyenv</a>
+      
+        <a class="tag" href="/?tag=rustup">rustup</a>
+      
+        <a class="tag" href="/?tag=toolchain">toolchain</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>choosenim</h1>
-<p>choosenim installs the <a href="https://nim-lang.org">Nim programming language</a> from
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use choosenim">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install choosenim">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/nim-lang/choosenim">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Dominik Picheta</dd>
+          <dt>Owner</dt> <dd>nim-lang</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2025-07-12</dd>
+          <dt>Stars</dt> <dd>143</dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">1,144,185</a></dd>
+          <dt>Forks</dt> <dd>16</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/nim-lang/choosenim/releases/tag/v0.8.16">v0.8.16</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/nim-lang/choosenim/blob/HEAD/choosenim.nimble">choosenim.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (5)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/sat.html">https://github.com/nim-lang/sat</a></li>
+            
+              <li><a href="/pkg/nim.html">nim</a></li>
+            
+              <li><a href="/pkg/nimble.html">nimble#ed0b6ee</a></li>
+            
+              <li><a href="/pkg/osinfo.html">osinfo</a></li>
+            
+              <li><a href="/pkg/zippy.html">zippy &gt;= 0.7.2</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>11</span></a>
+        
+        <a href="https://github.com/nim-lang/choosenim/blob/HEAD/readme.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/nim-lang/choosenim/stargazers">143</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/nim-lang/choosenim/forks">16</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/nim-lang/choosenim/issues">18</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/nim-lang/choosenim/pulls">10</a></dd></div>
+  </dl>
+  <p>Repository created 2024-06-06. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+    <p><a href="#releases">1,144,185 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 49</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 20 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 49. Values below.">
+        
+          <rect x="1" y="18" width="8" height="82"><title>2024: 40</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2025: 49</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2024</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2024</dt><dd>40</dd><dt>2025</dt><dd>49</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <div class="download-summary">
+        <div>
+          <h2>Release file downloads</h2>
+          <strong>1,144,185</strong>
+          <span>All versions · all time</span>
+        </div>
+        
+          <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="82.4704920969948 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="12.520178118049092 100" stroke-dashoffset="-82.4704920969948" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="5.009329784956104 100" stroke-dashoffset="-94.99067021504389" transform="rotate(-90 51 51)"/>
+            
+          </svg>
+          <dl class="split-key">
+            <div><dt>v0.8.16</dt><dd>82.5%</dd></div><div><dt>v0.8.12</dt><dd>12.5%</dd></div><div><dt>Other versions</dt><dd>5.0%</dd></div>
+          </dl>
+        
+      </div>
+      <p>GitHub release files only. Excludes automatic source archives and doesn’t measure installs.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th><th>Share</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/choosenim/releases/tag/v0.8.16">v0.8.16</a><time datetime="2025-07-12">2025-07-12</time></td>
+          <td>2025-07-12</td>
+          <td>943,615</td>
+          <td>82.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/choosenim/releases/tag/v0.8.14">v0.8.14</a><time datetime="2025-07-08">2025-07-08</time></td>
+          <td>2025-07-08</td>
+          <td>6,574</td>
+          <td>0.6%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/choosenim/releases/tag/v0.8.12">v0.8.12</a><time datetime="2025-02-06">2025-02-06</time></td>
+          <td>2025-02-06</td>
+          <td>143,254</td>
+          <td>12.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/choosenim/releases/tag/v0.8.10">v0.8.10</a><time datetime="2024-11-05">2024-11-05</time></td>
+          <td>2024-11-05</td>
+          <td>26,521</td>
+          <td>2.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/choosenim/releases/tag/v0.8.9">v0.8.9</a><time datetime="2024-10-02">2024-10-02</time></td>
+          <td>2024-10-02</td>
+          <td>10,282</td>
+          <td>0.9%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/choosenim/releases/tag/v0.8.7">v0.8.7</a><time datetime="2024-09-19">2024-09-19</time></td>
+          <td>2024-09-19</td>
+          <td>3,032</td>
+          <td>0.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/choosenim/releases/tag/v0.8.6">v0.8.6</a><time datetime="2024-09-18">2024-09-18</time></td>
+          <td>2024-09-18</td>
+          <td>114</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/choosenim/releases/tag/v0.8.5">v0.8.5</a><time datetime="2024-08-19">2024-08-19</time></td>
+          <td>2024-08-19</td>
+          <td>9,151</td>
+          <td>0.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/choosenim/releases/tag/master">master</a><time datetime="2024-06-19">2024-06-19</time></td>
+          <td>2024-06-19</td>
+          <td>42</td>
+          <td>&lt;0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/choosenim/releases/tag/v0.8.4">v0.8.4</a><time datetime="2024-06-06">2024-06-06</time></td>
+          <td>2024-06-06</td>
+          <td>1,600</td>
+          <td>0.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/nim-lang/choosenim/releases/tag/v0.8.2">v0.8.2</a><time datetime="2024-06-06">2024-06-06</time></td>
+          <td>2024-06-06</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/nim-lang/choosenim/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-choosenim">choosenim</h1>
+<p>choosenim installs the <a href="https://nim-lang.org/">Nim programming language</a> from
 official downloads and sources, enabling you to easily switch between stable
 and development compilers.</p>
 <p>The aim of this tool is two-fold:</p>
@@ -108,54 +314,52 @@ and development compilers.</p>
 <li>Provide an easy way to install the Nim compiler and tools.</li>
 <li>Manage multiple Nim installations and allow them to be selected on-demand.</li>
 </ul>
-<h2>Typical usage</h2>
+<h2 id="readme-typical-usage">Typical usage</h2>
 <p>To select the current <code>stable</code> release of Nim:</p>
-<pre>  <code class="language-bash">$ choosenim stable
-  Installed component &apos;nim&apos;
-  Installed component &apos;nimble&apos;
-  Installed component &apos;nimgrep&apos;
-  Installed component &apos;nimpretty&apos;
-  Installed component &apos;nimsuggest&apos;
-  Installed component &apos;testament&apos;
+<pre><code>$ choosenim stable
+  Installed component <span class="hljs-string">'nim'</span>
+  Installed component <span class="hljs-string">'nimble'</span>
+  Installed component <span class="hljs-string">'nimgrep'</span>
+  Installed component <span class="hljs-string">'nimpretty'</span>
+  Installed component <span class="hljs-string">'nimsuggest'</span>
+  Installed component <span class="hljs-string">'testament'</span>
    Switched to Nim 1.0.0
-$ nim -v
-Nim Compiler Version 1.0.0 [Linux: amd64]
-</code></pre>
+$ nim <span class="hljs-attr">-v</span>
+Nim Compiler Version 1.0.0 [Linux: amd64]</code></pre>
 <p>To update to the latest <code>stable</code> release of Nim:</p>
-<pre>  <code class="language-bash">$ choosenim update stable
-</code></pre>
+<pre><code>$ choosenim update stable</code></pre>
 <p>To display which versions are currently installed:</p>
-<pre>  <code class="language-bash">$ choosenim show
+<pre><code>$ choosenim show
   Selected: 1.6.6
    Channel: stable
-      Path: /home/dom/.choosenim/toolchains/nim-1.6.6
+      Path: /home/user/.choosenim/toolchains/nim-1.6.6
 
   Versions:
-            #devel
+            <span class="hljs-comment">#devel</span>
           * 1.6.6
             1.0.0
-            #v1.0.0
-</code></pre>
+            <span class="hljs-comment">#v1.0.0</span></code></pre>
 <p>Versions can be selected via <code>choosenim 1.6.6</code> or by branch/tag name via <code>choosenim #devel</code> (note that selecting branches is likely to require Nim to be bootstrapped which may be slow).</p>
-<h2>Installation</h2>
-<h3>Windows</h3>
+<h2 id="readme-installation">Installation</h2>
+<h3 id="readme-windows">Windows</h3>
 <p>Download the latest Windows version from the
-<a href="https://github.com/dom96/choosenim/releases">releases</a> page (the .zip file, for example here is <a href="https://github.com/dom96/choosenim/releases/download/v0.7.4/choosenim-0.7.4_windows_amd64.zip">  <code>v0.7.4</code></a>).</p>
+<a href="https://github.com/nim-lang/choosenim/releases">releases</a> page (the .zip file, for example here is <a href="https://github.com/nim-lang/choosenim/releases/download/v0.8.4/choosenim-0.8.4_windows_amd64.zip"><code>v0.8.4</code></a>).</p>
 <p>Extract the zip archive and run the <code>runme.bat</code> script. Follow any on screen
 prompts and enjoy your new Nim and choosenim installation.</p>
 <hr />
-<p>There is also a third-party project to provide an installer for choosenim,
-you can find it <a href="https://gitlab.com/ArMour85/choosenim-setup">here</a> (note that
-this isn&apos;t vetted by the Nim team so you do so at your own risk).</p>
-<h3>Unix</h3>
-<pre>  <code>curl https://nim-lang.org/choosenim/init.sh -sSf | sh
+<p>There is also a third-party project to provide an installer for choosenim on
+Windows and a <a href="https://community.chocolatey.org/packages/choosenim">Chocolatey package</a>,
+you can find it <a href="https://gitlab.com/EchoPouet/choosenim-setup">here</a> (note that
+this isn't vetted by the Nim team so use these install methods at your own risk).</p>
+<h3 id="readme-unix">Unix</h3>
+<pre><code>curl https://nim-lang.org/choosenim/init.sh -sSf | sh
 </code></pre>
-<pre>  <code>wget -qO - https://nim-lang.org/choosenim/init.sh | sh
+<pre><code>wget -qO - https://nim-lang.org/choosenim/init.sh | sh
 </code></pre>
 <p><strong>Optional:</strong> You can specify the initial version you would like the <code>init.sh</code>
 script to install by specifying the <code>CHOOSENIM_CHOOSE_VERSION</code>
 environment variable.</p>
-<h2>How choosenim works</h2>
+<h2 id="readme-how-choosenim-works">How choosenim works</h2>
 <p>Similar to the likes of <code>rustup</code> and <code>pyenv</code>, <code>choosenim</code> is a
 <em>toolchain multiplexer</em>. It installs and manages multiple Nim toolchains and
 presents them all through a single set of tools installed in <code>~/.nimble/bin</code>.</p>
@@ -166,7 +370,7 @@ to change the active toolchain by reconfiguring the behaviour of the proxies.</p
 example running <code>nim</code> will execute the proxy in <code>~/.nimble/bin/nim</code>, which
 in turn will run the compiler in <code>~/.choosenim/toolchains/nim-1.0.0/bin/nim</code>,
 assuming that 1.0.0 was selected.</p>
-<h3>How toolchains are installed</h3>
+<h3 id="readme-how-toolchains-are-installed">How toolchains are installed</h3>
 <p><code>choosenim</code> downloads and installs the official release
 <a href="https://nim-lang.org/install.html">binaries</a> on Windows and Linux. On other
 platforms, the official source <a href="https://nim-lang.org/install_unix.html">release</a>
@@ -174,20 +378,19 @@ is downloaded and built. This operation is only performed once when a new
 version is selected.</p>
 <p>As official binaries are made available for more platforms, <code>choosenim</code> will
 install them accordingly.</p>
-<h2>Dependencies</h2>
+<h2 id="readme-dependencies">Dependencies</h2>
 <table>
 <thead>
 <tr>
-<th />
+<th></th>
 <th align="center">Windows</th>
 <th align="center">Linux</th>
 <th align="center">macOS (*)</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>C compiler</td>
-<td align="center">  <em>Downloaded automatically</em></td>
+<td align="center"><em>Downloaded automatically</em></td>
 <td align="center">gcc/clang</td>
 <td align="center">gcc/clang</td>
 </tr>
@@ -202,15 +405,16 @@ install them accordingly.</p>
 <td align="center">N/A</td>
 <td align="center">Any recent version (※)</td>
 <td align="center">Any recent version</td>
-</tr></tbody></table>
+</tr>
+</tbody></table>
 <p>* Many macOS dependencies should already be installed. You may need to install
 a C compiler however. More information on dependencies is available
 <a href="https://nim-lang.org/install_unix.html">here</a>.</p>
 <p>※ Some users needed to install <code>libcurl4-gnutls-dev</code> (see <a href="https://github.com/dom96/choosenim/issues/303">here</a>)</p>
 <p>Git is required when installing #HEAD or a specific commit of Nim. The <code>unxz</code>
 binary is optional but will allow choosenim to download the smallest tarballs.</p>
-<h2>Usage</h2>
-<pre>  <code>&gt; choosenim -h
+<h2 id="readme-usage">Usage</h2>
+<pre><code>&gt; choosenim -h
 choosenim: The Nim toolchain installer.
 
 Choose a job. Choose a mortgage. Choose life. Choose Nim.
@@ -226,7 +430,7 @@ Example:
     and then selects it.
   choosenim #head
     Installs (if necessary) and selects the latest current commit of Nim.
-    Warning: Your shell may need quotes around `#head`: choosenim &quot;#head&quot;.
+    Warning: Your shell may need quotes around `#head`: choosenim "#head".
   choosenim ~/projects/nim
     Selects the specified Nim installation.
   choosenim update stable
@@ -257,7 +461,7 @@ Options:
   --version             Show version.
   --verbose             Show low (and higher) priority output.
   --debug               Show debug (and higher) priority output.
-  --noColor             Don&apos;t colorise output.
+  --noColor             Don't colorise output.
 
   --choosenimDir:&lt;dir&gt;  Specify the directory where toolchains should be
                         installed. Default: ~/.choosenim.
@@ -265,87 +469,26 @@ Options:
                         placed. Default: ~/.nimble.
   --firstInstall        Used by install script.
 </code></pre>
-<h2>Analytics</h2>
+<h2 id="readme-analytics">Analytics</h2>
 <p>Check out the
-<a href="https://github.com/dom96/choosenim/blob/master/analytics.md">analytics</a>
+<a href="https://github.com/nim-lang/choosenim/blob/master/analytics.md">analytics</a>
 document for details.</p>
-<h2>License</h2>
+<h2 id="readme-license">License</h2>
 <p>MIT</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/dom96/choosenim">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

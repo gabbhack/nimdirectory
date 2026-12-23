@@ -1,125 +1,308 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>crunchy · Nim Package Directory</title>
+  <meta name="description" content="SIMD-optimized hashing, checksums and CRCs">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/crunchy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="crunchy · Nim Package Directory">
+  <meta property="og:description" content="SIMD-optimized hashing, checksums and CRCs">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/crunchy.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/crunchy.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="crunchy · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="crunchy · Nim Package Directory">
+  <meta name="twitter:description" content="SIMD-optimized hashing, checksums and CRCs">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/crunchy.jpg">
+  <meta name="twitter:image:alt" content="crunchy · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">crunchy</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">sha</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">sha256</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">sha-256</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">crc32</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">crc-32</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">adler32</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">adler-32</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">crc</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">checksum</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">hash</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">SIMD-optimized hashing, checksums and CRCs</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install crunchy" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:crunchy"
+           data-pagefind-sort="catalog:495" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">crunchy</h1>
+      <span class="version">0.1.11</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>SIMD-optimized hashing, checksums and CRCs</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=sha">sha</a>
+      
+        <a class="tag" href="/?tag=sha256">sha256</a>
+      
+        <a class="tag" href="/?tag=sha-256">sha-256</a>
+      
+        <a class="tag" href="/?tag=crc32">crc32</a>
+      
+        <a class="tag" href="/?tag=crc-32">crc-32</a>
+      
+        <a class="tag" href="/?tag=adler32">adler32</a>
+      
+        <a class="tag" href="/?tag=adler-32">adler-32</a>
+      
+        <a class="tag" href="/?tag=crc">crc</a>
+      
+        <a class="tag" href="/?tag=checksum">checksum</a>
+      
+        <a class="tag" href="/?tag=hash">hash</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Crunchy</h1>
-<p>  <img src="https://github.com/guzba/crunchy/workflows/Github%20Actions/badge.svg" style="max-width: 100%;" alt="Github Actions" /></p>
-<p>  <code>nimble install crunchy</code></p>
-<p>  <a href="https://guzba.github.io/crunchy/">API reference</a></p>
-<h2>About</h2>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use crunchy">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install crunchy">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/guzba/crunchy">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Ryan Oldenburg</dd>
+          <dt>Owner</dt> <dd>guzba</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-11-15</dd>
+          <dt>Stars</dt> <dd>42</dd>
+          
+          <dt>Forks</dt> <dd>4</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/guzba/crunchy/releases/tag/0.1.11">0.1.11</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/guzba/crunchy/blob/HEAD/crunchy.nimble">crunchy.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.4.8</a></li>
+            
+              <li><a href="/pkg/nimsimd.html">nimsimd &gt;= 1.2.4</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (10)</summary>
+          <ul><li><a href="/pkg/pixie.html">pixie</a></li><li><a href="/pkg/mummy.html">mummy</a></li><li><a href="/pkg/depot.html">depot</a></li><li><a href="/pkg/jwtea.html">jwtea</a></li><li><a href="/pkg/nmostr.html">nmostr</a></li><li><a href="/pkg/awsSigV4.html">awsSigV4</a></li><li><a href="/pkg/openai_leap.html">openai_leap</a></li><li><a href="/pkg/bali.html">bali</a></li><li><a href="/pkg/merenda.html">merenda</a></li><li><a href="/pkg/qummy.html">qummy</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>12</span></a>
+        
+        <a href="https://github.com/guzba/crunchy/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/guzba/crunchy/stargazers">42</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/guzba/crunchy/forks">4</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/guzba/crunchy/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/guzba/crunchy/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2022-06-12. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 21</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 30 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 21. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2023: 21</title></rect>
+        
+          <rect x="11" y="71" width="8" height="29"><title>2024: 6</title></rect>
+        
+          <rect x="21" y="57" width="8" height="43"><title>2025: 9</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2023</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2023</dt><dd>21</dd><dt>2024</dt><dd>6</dd><dt>2025</dt><dd>9</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.11">0.1.11</a><time datetime="2024-01-26">2024-01-26</time></td>
+          <td>2024-01-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.10">0.1.10</a><time datetime="2023-12-26">2023-12-26</time></td>
+          <td>2023-12-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.9">0.1.9</a><time datetime="2023-07-08">2023-07-08</time></td>
+          <td>2023-07-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.8">0.1.8</a><time datetime="2023-01-28">2023-01-28</time></td>
+          <td>2023-01-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.7">0.1.7</a><time datetime="2023-01-27">2023-01-27</time></td>
+          <td>2023-01-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.6">0.1.6</a><time datetime="2023-01-26">2023-01-26</time></td>
+          <td>2023-01-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.5">0.1.5</a><time datetime="2023-01-26">2023-01-26</time></td>
+          <td>2023-01-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.4">0.1.4</a><time datetime="2023-01-24">2023-01-24</time></td>
+          <td>2023-01-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.3">0.1.3</a><time datetime="2023-01-22">2023-01-22</time></td>
+          <td>2023-01-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.2">0.1.2</a><time datetime="2023-01-13">2023-01-13</time></td>
+          <td>2023-01-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.1">0.1.1</a><time datetime="2023-01-13">2023-01-13</time></td>
+          <td>2023-01-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/crunchy/releases/tag/0.1.0">0.1.0</a><time datetime="2023-01-10">2023-01-10</time></td>
+          <td>2023-01-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/guzba/crunchy/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-crunchy">Crunchy</h1>
+<p><img src="https://github.com/guzba/crunchy/workflows/Github%20Actions/badge.svg" alt="Github Actions" loading="lazy" /></p>
+<p><code>nimble install crunchy</code></p>
+<p><a href="https://guzba.github.io/crunchy/">API reference</a></p>
+<h2 id="readme-about">About</h2>
 <p>Crunchy provides pure Nim implementations of common hashes and data integrity checks (cyclic redundancy checks and checksums). These implementations are intended to be high-performance, including amd64 and arm64 SIMD implementations or using instruction set intrinsics.</p>
 <table>
 <thead>
@@ -131,132 +314,84 @@
 <th align="right">arm64</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>SHA-1</td>
 <td>✅</td>
-<td />
+<td></td>
 <td>⛔</td>
 <td align="right">⛔</td>
 </tr>
 <tr>
 <td>SHA-256</td>
 <td>✅</td>
-<td />
+<td></td>
 <td>✅</td>
 <td align="right">⛔</td>
 </tr>
 <tr>
 <td>CRC-32</td>
 <td>✅</td>
-<td />
+<td></td>
 <td>✅</td>
 <td align="right">✅</td>
 </tr>
 <tr>
 <td>CRC-32C</td>
 <td>⛔</td>
-<td />
+<td></td>
 <td>✅</td>
 <td align="right">⛔</td>
 </tr>
 <tr>
 <td>Adler-32</td>
 <td>✅</td>
-<td />
+<td></td>
 <td>✅</td>
 <td align="right">✅</td>
-</tr></tbody></table>
+</tr>
+</tbody></table>
 <p>Crunchy is a new repo so keep an eye on releases for more functions and SIMD optimization.</p>
-<h2>Examples</h2>
+<h2 id="readme-examples">Examples</h2>
 <p>Runnable examples using Crunchy can be found in the <a href="https://github.com/guzba/crunchy/blob/master/examples">examples/</a> folder.</p>
 <p>Here is a basic example that prints the hex-encoded SHA-256 of a string:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">crunchy</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">data</span> <span class="op">=</span> <span class="str">&quot;The quick brown fox jumps over the lazy dog&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">sha256</span>(<span class="ide">data</span>)<span class="op">.</span><span class="ide">toHex</span>()</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> crunchy
+
+<span class="hljs-keyword">let</span> data = <span class="hljs-string">"The quick brown fox jumps over the lazy dog"</span>
+echo sha256(data).toHex()</code></pre>
 <p>Or calculating the CRC-32 of a string:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">crunchy</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">data</span> <span class="op">=</span> <span class="str">&quot;The quick brown fox jumps over the lazy dog&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">crc32</span>(<span class="ide">data</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> crunchy
+
+<span class="hljs-keyword">let</span> data = <span class="hljs-string">"The quick brown fox jumps over the lazy dog"</span>
+echo crc32(data)</code></pre>
 <p>Now, lets say you want to compute the CRC-32 of a file. Many approaches are possible, but lets look at these two:</p>
 <p>First, the easy way. Just read the file into memory and compute:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">crunchy</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">data</span> <span class="op">=</span> <span class="ide">readFile</span>(<span class="str">&quot;tests/data/zlib.rfc&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">crc32</span>(<span class="ide">data</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> crunchy
+
+<span class="hljs-keyword">let</span> data = readFile(<span class="hljs-string">"tests/data/zlib.rfc"</span>)
+echo crc32(data)</code></pre>
 <p>Alternatively, to avoid copying the file, memory-map the file and compute instead:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">crunchy</span>, <span class="ide">std</span><span class="op">/</span><span class="ide">memfiles</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">memFile</span> <span class="op">=</span> <span class="ide">memfiles</span><span class="op">.</span><span class="ide">open</span>(<span class="str">&quot;tests/data/zlib.rfc&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">crc32</span>(<span class="ide">memFile</span><span class="op">.</span><span class="ide">mem</span>, <span class="ide">memFile</span><span class="op">.</span><span class="ide">size</span>)</div></div><div class="line"><div class="line-content"><span class="ide">memFile</span><span class="op">.</span><span class="ide">close</span>()</div></div>  </code></pre>
-<p>Memory-mapping the file is great if the file is very large or you want to avoid copying a large file&apos;s contents. This uses Crunchy&apos;s pointer + len API.</p>
-<h2>Testing</h2>
-<p>  <code>nimble test</code></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<pre><code><span class="hljs-keyword">import</span> crunchy, std/memfiles
 
-                
-                    <p> <a href="https://github.com/guzba/crunchy">Project website</a> </p>
-                
+<span class="hljs-keyword">var</span> memFile = memfiles.open(<span class="hljs-string">"tests/data/zlib.rfc"</span>)
+echo crc32(memFile.mem, memFile.size)
+memFile.close()</code></pre>
+<p>Memory-mapping the file is great if the file is very large or you want to avoid copying a large file's contents. This uses Crunchy's pointer + len API.</p>
+<h2 id="readme-testing">Testing</h2>
+<p><code>nimble test</code></p>
 
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

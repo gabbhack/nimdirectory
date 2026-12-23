@@ -1,201 +1,411 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>ready · Nim Package Directory</title>
+  <meta name="description" content="A Redis client for multi-threaded servers">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/ready.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="ready · Nim Package Directory">
+  <meta property="og:description" content="A Redis client for multi-threaded servers">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/ready.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/ready.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ready · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ready · Nim Package Directory">
+  <meta name="twitter:description" content="A Redis client for multi-threaded servers">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/ready.jpg">
+  <meta name="twitter:image:alt" content="ready · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">ready</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">redis</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">A Redis client for multi-threaded servers</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install ready" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:ready"
+           data-pagefind-sort="catalog:2269" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">ready</h1>
+      <span class="version">0.1.9</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>A Redis client for multi-threaded servers</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=redis">redis</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Ready</h1>
-<p>  <code>nimble install ready</code></p>
-<p>  <a href="https://guzba.github.io/ready/">API reference</a></p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use ready">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install ready">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/guzba/ready">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Ryan Oldenburg</dd>
+          <dt>Owner</dt> <dd>guzba</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2024-01-23</dd>
+          <dt>Stars</dt> <dd>47</dd>
+          
+          <dt>Forks</dt> <dd>3</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/guzba/ready/releases/tag/0.1.9">0.1.9</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/guzba/ready/blob/HEAD/ready.nimble">ready.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.6.10</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (2)</summary>
+          <ul><li><a href="/pkg/zoominvitr.html">zoominvitr</a></li><li><a href="/pkg/flowbrigade_ready.html">flowbrigade_ready</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>10</span></a>
+        
+        <a href="https://github.com/guzba/ready/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/guzba/ready/stargazers">47</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/guzba/ready/forks">3</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/guzba/ready/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/guzba/ready/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2023-01-01. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 25</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 30 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 25. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2023: 25</title></rect>
+        
+          <rect x="11" y="48" width="8" height="52"><title>2024: 13</title></rect>
+        
+          <rect x="21" y="84" width="8" height="16"><title>2025: 4</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2023</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2023</dt><dd>25</dd><dt>2024</dt><dd>13</dd><dt>2025</dt><dd>4</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/ready/releases/tag/0.1.9">0.1.9</a><time datetime="2024-01-15">2024-01-15</time></td>
+          <td>2024-01-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/ready/releases/tag/0.1.8">0.1.8</a><time datetime="2023-12-26">2023-12-26</time></td>
+          <td>2023-12-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/ready/releases/tag/0.1.7">0.1.7</a><time datetime="2023-10-02">2023-10-02</time></td>
+          <td>2023-10-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/ready/releases/tag/0.1.6">0.1.6</a><time datetime="2023-08-29">2023-08-29</time></td>
+          <td>2023-08-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/ready/releases/tag/0.1.5">0.1.5</a><time datetime="2023-08-23">2023-08-23</time></td>
+          <td>2023-08-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/ready/releases/tag/0.1.4">0.1.4</a><time datetime="2023-07-08">2023-07-08</time></td>
+          <td>2023-07-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/ready/releases/tag/0.1.3">0.1.3</a><time datetime="2023-06-28">2023-06-28</time></td>
+          <td>2023-06-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/ready/releases/tag/0.1.2">0.1.2</a><time datetime="2023-05-20">2023-05-20</time></td>
+          <td>2023-05-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/ready/releases/tag/0.1.1">0.1.1</a><time datetime="2023-02-26">2023-02-26</time></td>
+          <td>2023-02-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/ready/releases/tag/0.1.0">0.1.0</a><time datetime="2023-01-29">2023-01-29</time></td>
+          <td>2023-01-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/guzba/ready/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-ready">Ready</h1>
+<p><code>nimble install ready</code></p>
+<p><a href="https://guzba.github.io/ready/">API reference</a></p>
 <p>Ready is a Redis client that is built to work well in multi-threaded programs. A great use-case for Ready is in a multi-threaded HTTP server like <a href="https://github.com/guzba/mummy">Mummy</a>.</p>
 <p>Check out the <a href="https://github.com/guzba/ready/tree/master/examples">examples/</a> folder for more sample code using Ready.</p>
-<h2>Using Ready</h2>
-<p>First you&apos;ll need to open a Redis connection. By default Ready connects to the default Redis server at localhost:6379. You can easily specify a different address and port in <code>newRedisConn</code> when needed.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">ready</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">redis</span> <span class="op">=</span> <span class="ide">newRedisConn</span>() <span class="com"># Defaults to localhost:6379</span></div></div>  </code></pre>
-<p>After opening a connection you can start sending commands. You can send any of Redis&apos;s vast set of commands.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">ready</span>, <span class="ide">std</span><span class="op">/</span><span class="ide">options</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">redis</span> <span class="op">=</span> <span class="ide">newRedisConn</span>() <span class="com"># Defaults to localhost:6379</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">value</span> <span class="op">=</span> <span class="ide">redis</span><span class="op">.</span><span class="ide">command</span>(<span class="str">&quot;GET&quot;</span>, <span class="str">&quot;key&quot;</span>)<span class="op">.</span><span class="ide">to</span>(<span class="ide">Option</span>[<span class="ide">string</span>])</div></div>  </code></pre>
+<h2 id="readme-using-ready">Using Ready</h2>
+<p>First you'll need to open a Redis connection. By default Ready connects to the default Redis server at localhost:6379. You can easily specify a different address and port in <code>newRedisConn</code> when needed.</p>
+<pre><code><span class="hljs-keyword">import</span> ready
+
+<span class="hljs-keyword">let</span> redis = newRedisConn() <span class="hljs-comment"># Defaults to localhost:6379</span></code></pre>
+<p>After opening a connection you can start sending commands. You can send any of Redis's vast set of commands.</p>
+<pre><code><span class="hljs-keyword">import</span> ready, std/options
+
+<span class="hljs-keyword">let</span> redis = newRedisConn() <span class="hljs-comment"># Defaults to localhost:6379</span>
+
+<span class="hljs-keyword">let</span> value = redis.command(<span class="hljs-string">"GET"</span>, <span class="hljs-string">"key"</span>).to(<span class="hljs-type">Option</span>[<span class="hljs-type">string</span>])</code></pre>
 <p>We use <code>Option[string]</code> above since the reply may be nil if the key is not present. Alternatively, if you know the key exists, you could just use <code>string</code>.</p>
 <p>You can also easily work with replies to more complex commands:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">ready</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">redis</span> <span class="op">=</span> <span class="ide">newRedisConn</span>() <span class="com"># Defaults to localhost:6379</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">values</span> <span class="op">=</span> <span class="ide">redis</span><span class="op">.</span><span class="ide">command</span>(<span class="str">&quot;MGET&quot;</span>, <span class="str">&quot;key1&quot;</span>, <span class="str">&quot;key2&quot;</span>, <span class="str">&quot;key3&quot;</span>)<span class="op">.</span><span class="ide">to</span>(<span class="ide">seq</span>[<span class="ide">string</span>])</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> ready
+
+<span class="hljs-keyword">let</span> redis = newRedisConn() <span class="hljs-comment"># Defaults to localhost:6379</span>
+
+<span class="hljs-keyword">let</span> values = redis.command(<span class="hljs-string">"MGET"</span>, <span class="hljs-string">"key1"</span>, <span class="hljs-string">"key2"</span>, <span class="hljs-string">"key3"</span>).to(<span class="hljs-type">seq</span>[<span class="hljs-type">string</span>])</code></pre>
 <p>Here we are using <code>MGET</code> to request multiple keys in one command. Since we expect multiple reply entries, we can use <code>to</code> to convert the reply to a <code>seq[string]</code>.</p>
-<h2>Working with replies</h2>
-<p>A call to <code>command</code> or <code>receive</code> will return a <code>RedisReply</code> object. You&apos;ll want to convert that into the types you expect. Ready makes that easy by providing the <code>to</code> proc.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com"># Basic conversions:</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">reply</span><span class="op">.</span><span class="ide">to</span>(<span class="ide">int</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">reply</span><span class="op">.</span><span class="ide">to</span>(<span class="ide">string</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">reply</span><span class="op">.</span><span class="ide">to</span>(<span class="ide">Option</span>[<span class="ide">string</span>]) <span class="com"># If the reply can be nil</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Convert array replies to seq:</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">reply</span><span class="op">.</span><span class="ide">to</span>(<span class="ide">seq</span>[<span class="ide">int</span>])</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">reply</span><span class="op">.</span><span class="ide">to</span>(<span class="ide">seq</span>[<span class="ide">string</span>])</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">reply</span><span class="op">.</span><span class="ide">to</span>(<span class="ide">seq</span>[<span class="ide">Option</span>[<span class="ide">string</span>]])</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Convert array replies to tuples:</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">reply</span><span class="op">.</span><span class="ide">to</span>((<span class="ide">int</span>, <span class="ide">string</span>))</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">reply</span><span class="op">.</span><span class="ide">to</span>((<span class="ide">int</span>, <span class="ide">Option</span>[<span class="ide">string</span>]))</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">reply</span><span class="op">.</span><span class="ide">to</span>((<span class="ide">string</span>, <span class="ide">Option</span>[<span class="ide">string</span>], <span class="ide">int</span>))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Mix and match:</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">reply</span><span class="op">.</span><span class="ide">to</span>((<span class="ide">string</span>, <span class="ide">Option</span>[<span class="ide">string</span>], <span class="ide">seq</span>[<span class="ide">int</span>]))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Index access, if you know the reply is an array you can access its elements</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">reply</span>[<span class="num">0</span>]<span class="op">.</span><span class="ide">to</span>(<span class="ide">string</span>)</div></div>  </code></pre>
+<h2 id="readme-working-with-replies">Working with replies</h2>
+<p>A call to <code>command</code> or <code>receive</code> will return a <code>RedisReply</code> object. You'll want to convert that into the types you expect. Ready makes that easy by providing the <code>to</code> proc.</p>
+<pre><code><span class="hljs-comment"># Basic conversions:</span>
+
+echo reply.to(<span class="hljs-type">int</span>)
+echo reply.to(<span class="hljs-type">string</span>)
+echo reply.to(<span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]) <span class="hljs-comment"># If the reply can be nil</span>
+
+<span class="hljs-comment"># Convert array replies to seq:</span>
+
+echo reply.to(<span class="hljs-type">seq</span>[<span class="hljs-type">int</span>])
+echo reply.to(<span class="hljs-type">seq</span>[<span class="hljs-type">string</span>])
+echo reply.to(<span class="hljs-type">seq</span>[<span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]])
+
+<span class="hljs-comment"># Convert array replies to tuples:</span>
+
+echo reply.to((<span class="hljs-type">int</span>, <span class="hljs-type">string</span>))
+echo reply.to((<span class="hljs-type">int</span>, <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>]))
+echo reply.to((<span class="hljs-type">string</span>, <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>], <span class="hljs-type">int</span>))
+
+<span class="hljs-comment"># Mix and match:</span>
+
+echo reply.to((<span class="hljs-type">string</span>, <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>], <span class="hljs-type">seq</span>[<span class="hljs-type">int</span>]))
+
+<span class="hljs-comment"># Index access, if you know the reply is an array you can access its elements</span>
+
+echo reply[<span class="hljs-number">0</span>].to(<span class="hljs-type">string</span>)
+
+</code></pre>
 <p>A call to <code>reply.to</code> for a type Ready does not know how to convert to will fail at compile time.</p>
 <p>If Ready is unable to convert the reply from Redis to your requested type, a <code>RedisError</code> is raised.</p>
-<h2>Connection pooling</h2>
+<h2 id="readme-connection-pooling">Connection pooling</h2>
 <p>Ready includes a built-in connection pool when compiled with <code>--threads:on</code>:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">ready</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">redisPool</span> <span class="op">=</span> <span class="ide">newRedisPool</span>(<span class="num">3</span>) <span class="com"># Defaults to localhost:6379</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># This automatically removes a connection from the pool, runs the command</span></div></div><div class="line"><div class="line-content"><span class="com"># and then returns it back to the pool</span></div></div><div class="line"><div class="line-content"><span class="ide">redisPool</span><span class="op">.</span><span class="ide">command</span>(<span class="str">&quot;PING&quot;</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> ready
+
+<span class="hljs-keyword">let</span> redisPool = newRedisPool(<span class="hljs-number">3</span>) <span class="hljs-comment"># Defaults to localhost:6379</span>
+
+<span class="hljs-comment"># This automatically removes a connection from the pool, runs the command</span>
+<span class="hljs-comment"># and then returns it back to the pool</span>
+redisPool.command(<span class="hljs-string">"PING"</span>)</code></pre>
 <p>Or, if you want to run more than one command with the same connection:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">ready</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">redisPool</span> <span class="op">=</span> <span class="ide">newRedisPool</span>(<span class="num">3</span>) <span class="com"># Defaults to localhost:6379</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">redisPool</span><span class="op">.</span><span class="ide">withConnection</span> <span class="ide">conn</span>:</div></div><div class="line"><div class="line-content">    <span class="com"># `conn` is automatically recycled back into the pool after this block</span></div></div><div class="line"><div class="line-content">    <span class="kwd">discard</span> <span class="ide">conn</span><span class="op">.</span><span class="ide">command</span>(<span class="str">&quot;PING&quot;</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> ready
+
+<span class="hljs-keyword">let</span> redisPool = newRedisPool(<span class="hljs-number">3</span>) <span class="hljs-comment"># Defaults to localhost:6379</span>
+
+redisPool.withConnection conn:
+    <span class="hljs-comment"># `conn` is automatically recycled back into the pool after this block</span>
+    <span class="hljs-keyword">discard</span> conn.command(<span class="hljs-string">"PING"</span>)</code></pre>
 <p>Reusing Redis connections is much faster and more efficient than opening new connections for every command.</p>
-<h2>Pipelining commands and transactions</h2>
+<h2 id="readme-pipelining-commands-and-transactions">Pipelining commands and transactions</h2>
 <p>Ready also includes separate <code>send</code> and <code>receive</code> calls as an alternative to the <code>command</code> call. These commands make pipelining commands easy:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">ready</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">redis</span> <span class="op">=</span> <span class="ide">newRedisConn</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">redis</span><span class="op">.</span><span class="ide">send</span>(<span class="str">&quot;MULTI&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">redis</span><span class="op">.</span><span class="ide">send</span>(<span class="str">&quot;INCR&quot;</span>, <span class="str">&quot;mycount&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">redis</span><span class="op">.</span><span class="ide">send</span>(<span class="str">&quot;SET&quot;</span>, <span class="str">&quot;mykey&quot;</span>, <span class="str">&quot;myvalue&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">redis</span><span class="op">.</span><span class="ide">send</span>(<span class="str">&quot;EXEC&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com">## OR:</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># redis.send([</span></div></div><div class="line"><div class="line-content"><span class="com">#  (&quot;MULTI&quot;, @[]),</span></div></div><div class="line"><div class="line-content"><span class="com">#  (&quot;INCR&quot;, @[&quot;mycount&quot;]),</span></div></div><div class="line"><div class="line-content"><span class="com">#  (&quot;SET&quot;, @[&quot;mykey&quot;, &quot;myvalue&quot;]),</span></div></div><div class="line"><div class="line-content"><span class="com">#  (&quot;EXEC&quot;, @[])</span></div></div><div class="line"><div class="line-content"><span class="com">#])</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Match the number of `receive` calls to the number of commands sent</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">discard</span> <span class="ide">redis</span><span class="op">.</span><span class="ide">receive</span>() <span class="com"># OK</span></div></div><div class="line"><div class="line-content"><span class="kwd">discard</span> <span class="ide">redis</span><span class="op">.</span><span class="ide">receive</span>() <span class="com"># QUEUED</span></div></div><div class="line"><div class="line-content"><span class="kwd">discard</span> <span class="ide">redis</span><span class="op">.</span><span class="ide">receive</span>() <span class="com"># QUEUED</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> (<span class="ide">num</span>, <span class="ide">_</span>) <span class="op">=</span> <span class="ide">redis</span><span class="op">.</span><span class="ide">receive</span>()<span class="op">.</span><span class="ide">to</span>((<span class="ide">int</span>, <span class="ide">string</span>))</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> ready
+
+<span class="hljs-keyword">let</span> redis = newRedisConn()
+
+redis.send(<span class="hljs-string">"MULTI"</span>)
+redis.send(<span class="hljs-string">"INCR"</span>, <span class="hljs-string">"mycount"</span>)
+redis.send(<span class="hljs-string">"SET"</span>, <span class="hljs-string">"mykey"</span>, <span class="hljs-string">"myvalue"</span>)
+redis.send(<span class="hljs-string">"EXEC"</span>)
+
+<span class="hljs-comment">## OR:</span>
+
+<span class="hljs-comment"># redis.send([</span>
+<span class="hljs-comment">#  ("MULTI", @[]),</span>
+<span class="hljs-comment">#  ("INCR", @["mycount"]),</span>
+<span class="hljs-comment">#  ("SET", @["mykey", "myvalue"]),</span>
+<span class="hljs-comment">#  ("EXEC", @[])</span>
+<span class="hljs-comment">#])</span>
+
+<span class="hljs-comment"># Match the number of `receive` calls to the number of commands sent</span>
+
+<span class="hljs-keyword">discard</span> redis.receive() <span class="hljs-comment"># OK</span>
+<span class="hljs-keyword">discard</span> redis.receive() <span class="hljs-comment"># QUEUED</span>
+<span class="hljs-keyword">discard</span> redis.receive() <span class="hljs-comment"># QUEUED</span>
+<span class="hljs-keyword">let</span> (num, _) = redis.receive().to((<span class="hljs-type">int</span>, <span class="hljs-type">string</span>))</code></pre>
 <p>Pipelining as an advanced technique when using Redis that can drastically increase performance when possible.</p>
 <p>Important! Remember to match the number of <code>receive</code> calls to the number of commands sent.</p>
-<h2>Publish and subscribe (PubSub)</h2>
-<p>Ready makes it easy to use Redis&apos;s <a href="https://redis.io/docs/manual/pubsub/">PubSub</a> functionality.</p>
+<h2 id="readme-publish-and-subscribe-pubsub">Publish and subscribe (PubSub)</h2>
+<p>Ready makes it easy to use Redis's <a href="https://redis.io/docs/manual/pubsub/">PubSub</a> functionality.</p>
 <p>Here we dedicate a thread to receiving messages on a PubSub connection while our other thread is free to send commands like <code>SUBSCRIBE</code> and <code>UNSUBSCRIBE</code> to manage the PubSub connection.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">pubsub</span> <span class="op">=</span> <span class="ide">newRedisConn</span>() <span class="com"># Defaults to localhost:6379</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">receiveThreadProc</span>() <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">try</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">while</span> <span class="ide">true</span>:</div></div><div class="line"><div class="line-content">      <span class="kwd">let</span> <span class="ide">reply</span> <span class="op">=</span> <span class="ide">pubsub</span><span class="op">.</span><span class="ide">receive</span>()</div></div><div class="line"><div class="line-content">      <span class="ide">echo</span> <span class="str">&quot;Event: &quot;</span>, <span class="ide">reply</span>[<span class="num">0</span>]<span class="op">.</span><span class="ide">to</span>(<span class="ide">string</span>)</div></div><div class="line"><div class="line-content">      <span class="ide">echo</span> <span class="str">&quot;Channel: &quot;</span>, <span class="ide">reply</span>[<span class="num">1</span>]<span class="op">.</span><span class="ide">to</span>(<span class="ide">string</span>)</div></div><div class="line"><div class="line-content">      <span class="ide">echo</span> <span class="str">&quot;Raw: &quot;</span>, <span class="ide">reply</span></div></div><div class="line"><div class="line-content">  <span class="kwd">except</span> <span class="ide">RedisError</span> <span class="kwd">as</span> <span class="ide">e</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="ide">e</span><span class="op">.</span><span class="ide">msg</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">receiveThread</span>: <span class="ide">Thread</span>[<span class="ide">void</span>]</div></div><div class="line"><div class="line-content"><span class="ide">createThread</span>(<span class="ide">receiveThread</span>, <span class="ide">receiveThreadProc</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">pubsub</span><span class="op">.</span><span class="ide">send</span>(<span class="str">&quot;SUBSCRIBE&quot;</span>, <span class="str">&quot;mychannel&quot;</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span> pubsub = newRedisConn() <span class="hljs-comment"># Defaults to localhost:6379</span>
+
+<span class="hljs-keyword">proc</span> receiveThreadProc() =
+  <span class="hljs-keyword">try</span>:
+    <span class="hljs-keyword">while</span> <span class="hljs-literal">true</span>:
+      <span class="hljs-keyword">let</span> reply = pubsub.receive()
+      echo <span class="hljs-string">"Event: "</span>, reply[<span class="hljs-number">0</span>].to(<span class="hljs-type">string</span>)
+      echo <span class="hljs-string">"Channel: "</span>, reply[<span class="hljs-number">1</span>].to(<span class="hljs-type">string</span>)
+      echo <span class="hljs-string">"Raw: "</span>, reply
+  <span class="hljs-keyword">except</span> <span class="hljs-type">RedisError</span> <span class="hljs-keyword">as</span> e:
+    echo e.msg
+
+<span class="hljs-keyword">var</span> receiveThread: <span class="hljs-type">Thread</span>[<span class="hljs-type">void</span>]
+createThread(receiveThread, receiveThreadProc)
+
+pubsub.send(<span class="hljs-string">"SUBSCRIBE"</span>, <span class="hljs-string">"mychannel"</span>)</code></pre>
 <p>Note that using PubSub with Ready requires threads.</p>
-<h2>Pro Tips</h2>
+<h2 id="readme-pro-tips">Pro Tips</h2>
 <p>You can use Ready in two ways, either by calling <code>command</code> or by calling <code>send</code> and <code>receive</code>. Calling <code>command</code> is the equivalent of calling <code>send</code> and then calling <code>receive</code> immediately.</p>
-<p>Whenever a <code>command</code> or <code>receive</code> call gets an error reply from Redis a <code>RedisError</code> is raised. This means discarding the reply in <code>discard redis.command(&quot;PING&quot;)</code> is perfectly ok. If the reply was an error an exception would have been raised.</p>
+<p>Whenever a <code>command</code> or <code>receive</code> call gets an error reply from Redis a <code>RedisError</code> is raised. This means discarding the reply in <code>discard redis.command("PING")</code> is perfectly ok. If the reply was an error an exception would have been raised.</p>
 <p>If you open a short-lived Redis connection, remember to call <code>close</code> when you no longer need it. The connections are not garbage collected. (For HTTP servers this is unlikely, see <a href="https://github.com/guzba/ready/issues/1#issuecomment-1586255510">#1</a> for a brief discussion.)</p>
-<h2>Why use <code>send</code> and <code>receive</code> separately? Two reasons:</h2>
+<h2 id="readme-why-use-send-and-receive-separately-two-reasons">Why use <code>send</code> and <code>receive</code> separately? Two reasons:</h2>
 <p>First, where possible, it is more efficient to pipeline many Redis commands. This is easy to do with Ready, just call <code>send</code> multiple times (or ideally call <code>send</code> with a seq of commands).</p>
 <p>Second, you may want to have a separate thread be sending vs receiving. A common use of this is <a href="https://redis.io/docs/manual/pubsub/">PubSub</a>, where one thread is dedicated to receiving messages and the sending thread manages what channels are subscribed to. See <a href="https://github.com/guzba/ready/blob/master/examples/pubsub.nim">this example</a>.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/guzba/ready">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

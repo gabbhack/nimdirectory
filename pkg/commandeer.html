@@ -1,115 +1,286 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>commandeer · Nim Package Directory</title>
+  <meta name="description" content="Provides a small command line parsing DSL (domain specific language)">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/commandeer.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="commandeer · Nim Package Directory">
+  <meta property="og:description" content="Provides a small command line parsing DSL (domain specific language)">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/commandeer.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/commandeer.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="commandeer · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="commandeer · Nim Package Directory">
+  <meta name="twitter:description" content="Provides a small command line parsing DSL (domain specific language)">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/commandeer.jpg">
+  <meta name="twitter:image:alt" content="commandeer · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">commandeer</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">command-line</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">arguments</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">switches</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">parsing</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">options</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Provides a small command line parsing DSL (domain specific language)</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install commandeer" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:commandeer"
+           data-pagefind-sort="catalog:439" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">commandeer</h1>
+      <span class="version">0.12.3</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Provides a small command line parsing DSL (domain specific language)</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=command-line">command-line</a>
+      
+        <a class="tag" href="/?tag=arguments">arguments</a>
+      
+        <a class="tag" href="/?tag=switches">switches</a>
+      
+        <a class="tag" href="/?tag=parsing">parsing</a>
+      
+        <a class="tag" href="/?tag=options">options</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Commandeer</h1>
-<p>  <a href="https://circleci.com/gh/fenekku/commandeer">    <img src="https://circleci.com/gh/fenekku/commandeer/tree/master.png?style=shield&amp;circle-token=7697da2b7caad879ca17ab6ea7acf8729163a06b" style="max-width: 100%;" alt="Build Status" />  </a></p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use commandeer">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install commandeer">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/fenekku/commandeer">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Guillaume Viger</dd>
+          <dt>Owner</dt> <dd>fenekku</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2018-01-02</dd>
+          <dt>Stars</dt> <dd>93</dd>
+          
+          <dt>Forks</dt> <dd>14</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/fenekku/commandeer/releases/tag/0.11.0">0.11.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/fenekku/commandeer/blob/HEAD/commandeer.nimble">commandeer.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 0.16.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (2)</summary>
+          <ul><li><a href="/pkg/moustachu.html">moustachu</a></li><li><a href="/pkg/cucumber.html">cucumber</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>3</span></a>
+        
+        <a href="https://github.com/fenekku/commandeer/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/fenekku/commandeer/stargazers">93</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/fenekku/commandeer/forks">14</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/fenekku/commandeer/issues">3</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/fenekku/commandeer/pulls">1</a></dd></div>
+  </dl>
+  <p>Repository created 2013-11-30. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 18</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 120 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 18. Values below.">
+        
+          <rect x="1" y="83" width="8" height="17"><title>2013: 3</title></rect>
+        
+          <rect x="11" y="56" width="8" height="44"><title>2014: 8</title></rect>
+        
+          <rect x="21" y="0" width="8" height="100"><title>2015: 18</title></rect>
+        
+          <rect x="31" y="33" width="8" height="67"><title>2016: 12</title></rect>
+        
+          <rect x="41" y="11" width="8" height="89"><title>2017: 16</title></rect>
+        
+          <rect x="51" y="0" width="8" height="100"><title>2018: 18</title></rect>
+        
+          <rect x="61" y="11" width="8" height="89"><title>2019: 16</title></rect>
+        
+          <rect x="71" y="44" width="8" height="56"><title>2020: 10</title></rect>
+        
+          <rect x="81" y="72" width="8" height="28"><title>2021: 5</title></rect>
+        
+          <rect x="91" y="72" width="8" height="28"><title>2022: 5</title></rect>
+        
+          <rect x="101" y="89" width="8" height="11"><title>2023: 2</title></rect>
+        
+          <rect x="111" y="78" width="8" height="22"><title>2024: 4</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2013</span><span>2024</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2013</dt><dd>3</dd><dt>2014</dt><dd>8</dd><dt>2015</dt><dd>18</dd><dt>2016</dt><dd>12</dd><dt>2017</dt><dd>16</dd><dt>2018</dt><dd>18</dd><dt>2019</dt><dd>16</dd><dt>2020</dt><dd>10</dd><dt>2021</dt><dd>5</dd><dt>2022</dt><dd>5</dd><dt>2023</dt><dd>2</dd><dt>2024</dt><dd>4</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/fenekku/commandeer/releases/tag/0.11.0">0.11.0</a><time datetime="2017-03-05">2017-03-05</time></td>
+          <td>2017-03-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/fenekku/commandeer/releases/tag/0.3.0">0.3.0</a><time datetime="2014-05-24">2014-05-24</time></td>
+          <td>2014-05-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/fenekku/commandeer/releases/tag/0.2.0">0.2.0</a><time datetime="2014-05-11">2014-05-11</time></td>
+          <td>2014-05-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/fenekku/commandeer/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-commandeer">Commandeer</h1>
+<p><a href="https://circleci.com/gh/fenekku/commandeer"><img src="https://circleci.com/gh/fenekku/commandeer/tree/master.png?style=shield&amp;circle-token=7697da2b7caad879ca17ab6ea7acf8729163a06b" alt="Build Status" loading="lazy" /></a></p>
 <p>Take command of your command line.</p>
 <p>Commandeer gets data from the command line to your variables and exits
 gracefully if there is any issue.</p>
 <p>It does this little thing well and lets <em>you</em> deal with the rest.</p>
-<h2>Usage</h2>
-<p>  <strong>In code</strong></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com">## myCLApp.nim</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">commandeer</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">commandline</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">argument</span> <span class="ide">integer</span>, <span class="ide">int</span></div></div><div class="line"><div class="line-content">  <span class="ide">argument</span> <span class="ide">floatingPoint</span>, <span class="ide">float</span></div></div><div class="line"><div class="line-content">  <span class="ide">argument</span> <span class="ide">character</span>, <span class="ide">char</span></div></div><div class="line"><div class="line-content">  <span class="ide">arguments</span> <span class="ide">strings</span>, <span class="ide">string</span></div></div><div class="line"><div class="line-content">  <span class="ide">option</span> <span class="ide">optionalInteger</span>, <span class="ide">int</span>, <span class="str">&quot;int&quot;</span>, <span class="str">&quot;i&quot;</span>, <span class="op">-</span><span class="num">1</span></div></div><div class="line"><div class="line-content">  <span class="ide">option</span> <span class="ide">testing</span>, <span class="ide">bool</span>, <span class="str">&quot;testing&quot;</span>, <span class="str">&quot;t&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">exitoption</span> <span class="str">&quot;help&quot;</span>, <span class="str">&quot;h&quot;</span>,</div></div><div class="line"><div class="line-content">             <span class="str">&quot;Usage: myCLApp [--testing|--int=&lt;int&gt;|--help] &quot;</span> <span class="op">&amp;</span></div></div><div class="line"><div class="line-content">             <span class="str">&quot;&lt;int&gt; &lt;float&gt; &lt;char&gt; &lt;string&gt;...&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">errormsg</span> <span class="str">&quot;You made a mistake!&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span>(<span class="str">&quot;integer = &quot;</span>, <span class="ide">integer</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span>(<span class="str">&quot;floatingPoint = &quot;</span>, <span class="ide">floatingPoint</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span>(<span class="str">&quot;character = &quot;</span>, <span class="ide">character</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span>(<span class="str">&quot;strings (one or more) = &quot;</span>, <span class="ide">strings</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">if</span> <span class="ide">optionalInteger</span> <span class="op">!=</span> <span class="num">0</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span>(<span class="str">&quot;optionalInteger = &quot;</span>, <span class="ide">optionalInteger</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">if</span> <span class="ide">testing</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span>(<span class="str">&quot;Testing enabled&quot;</span>)</div></div>  </code></pre>
-<p>  <strong>On the command line</strong></p>
-<pre>  <code>$ myCLApp --testing 4 8.0 a one two -i:100
+<h2 id="readme-usage">Usage</h2>
+<p><strong>In code</strong></p>
+<pre><code><span class="hljs-comment">## myCLApp.nim</span>
+
+<span class="hljs-keyword">import</span> commandeer
+
+commandline:
+  argument integer, <span class="hljs-type">int</span>
+  argument floatingPoint, <span class="hljs-type">float</span>
+  argument character, <span class="hljs-type">char</span>
+  arguments strings, <span class="hljs-type">string</span>
+  option optionalInteger, <span class="hljs-type">int</span>, <span class="hljs-string">"int"</span>, <span class="hljs-string">"i"</span>, -<span class="hljs-number">1</span>
+  option testing, <span class="hljs-type">bool</span>, <span class="hljs-string">"testing"</span>, <span class="hljs-string">"t"</span>
+  exitoption <span class="hljs-string">"help"</span>, <span class="hljs-string">"h"</span>,
+             <span class="hljs-string">"Usage: myCLApp [--testing|--int=&lt;int&gt;|--help] "</span> &amp;
+             <span class="hljs-string">"&lt;int&gt; &lt;float&gt; &lt;char&gt; &lt;string&gt;..."</span>
+  errormsg <span class="hljs-string">"You made a mistake!"</span>
+
+echo(<span class="hljs-string">"integer = "</span>, integer)
+echo(<span class="hljs-string">"floatingPoint = "</span>, floatingPoint)
+echo(<span class="hljs-string">"character = "</span>, character)
+echo(<span class="hljs-string">"strings (one or more) = "</span>, strings)
+
+<span class="hljs-keyword">if</span> optionalInteger != <span class="hljs-number">0</span>:
+  echo(<span class="hljs-string">"optionalInteger = "</span>, optionalInteger)
+
+<span class="hljs-keyword">if</span> testing:
+  echo(<span class="hljs-string">"Testing enabled"</span>)
+
+</code></pre>
+<p><strong>On the command line</strong></p>
+<pre><code>$ myCLApp --testing 4 8.0 a one two -i:100
 integer = 4
 floatingPoint = 8.0
 character = a
@@ -122,35 +293,44 @@ Usage: myCLApp [--testing|--int=&lt;int&gt;|--help] &lt;int&gt; &lt;float&gt; &l
 <p>When you have commandeer installed, try passing an incorrect set of
 command line arguments for fun!</p>
 <p>See the <code>tests</code> folder for other examples.</p>
-<p>It doesn&apos;t seek to do too much; it just does what&apos;s needed.</p>
-<h2>Installation</h2>
+<p>It doesn't seek to do too much; it just does what's needed.</p>
+<h2 id="readme-installation">Installation</h2>
 <p>There are 2 ways to install commandeer:</p>
-<p>  <strong>nimble</strong></p>
+<p><strong>nimble</strong></p>
 <p>Install <a href="https://github.com/nim-lang/nimble">nimble</a>. Then do:</p>
-<pre>  <code>$ nimble install commandeer
+<pre><code>$ nimble install commandeer
 </code></pre>
 <p>This will install the latest tagged version of commandeer.</p>
-<p>  <strong>raw</strong></p>
+<p><strong>raw</strong></p>
 <p>Copy the commandeer.nim file to your project and import it.</p>
 <p>When I go this way for Nim libraries, I like to create a <code>libs/</code>
 folder in my project and put third-party files in it. I then add the
-line <code>path = &quot;libs&quot;</code> to my <code>nim.cfg</code> file so that the <code>libs/</code>
+line <code>path = "libs"</code> to my <code>nim.cfg</code> file so that the <code>libs/</code>
 directory is looked into at compile time.</p>
-<h2>Documentation</h2>
-<p>  <strong>commandline</strong></p>
+<h2 id="readme-documentation">Documentation</h2>
+<p><strong>commandline</strong></p>
 <p><code>commandline</code> is used to delimit the space where you define the command line
 arguments and options you expect. All other commandeer constructs (described below)
 are placed under it. They are all optional - although you probably want to use
 at least one, right?</p>
-<p>  <strong>subcommand   <code>identifier</code>,   <code>name</code>[,   <code>alias1</code>,   <code>alias2</code>...]</strong></p>
+<p><strong>subcommand <code>identifier</code>, <code>name</code>[, <code>alias1</code>, <code>alias2</code>...]</strong></p>
 <p><code>subcommand</code> declares <code>identifier</code> to be a variable of type <code>bool</code> that is <code>true</code>
 if the first command line argument passed is <code>name</code> or one of the aliases (<code>alias1</code>, <code>alias2</code>, etc.) and is <code>false</code> otherwise.
 Under it, you define the subcommand arguments and options you expect.
 All other commandeer constructs (described below) <em>can be</em> placed under it.</p>
 <p>For example:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">commandline</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">subcommand</span> <span class="ide">add</span>, <span class="str">&quot;add&quot;</span>, <span class="str">&quot;a&quot;</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">arguments</span> <span class="ide">filenames</span>, <span class="ide">string</span></div></div><div class="line"><div class="line-content">    <span class="ide">option</span> <span class="ide">force</span>, <span class="ide">bool</span>, <span class="str">&quot;force&quot;</span>, <span class="str">&quot;f&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">option</span> <span class="ide">globalOption</span>, <span class="ide">bool</span>, <span class="str">&quot;global&quot;</span>, <span class="str">&quot;g&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">if</span> <span class="ide">add</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;Adding&quot;</span>, <span class="ide">filenames</span></div></div><div class="line"><div class="line-content"><span class="kwd">if</span> <span class="ide">globalOption</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;Global option activated&quot;</span></div></div>  </code></pre>
+<pre><code>commandline:
+  subcommand add, <span class="hljs-string">"add"</span>, <span class="hljs-string">"a"</span>:
+    arguments filenames, <span class="hljs-type">string</span>
+    option force, <span class="hljs-type">bool</span>, <span class="hljs-string">"force"</span>, <span class="hljs-string">"f"</span>
+  option globalOption, <span class="hljs-type">bool</span>, <span class="hljs-string">"global"</span>, <span class="hljs-string">"g"</span>
+
+<span class="hljs-keyword">if</span> add:
+  echo <span class="hljs-string">"Adding"</span>, filenames
+<span class="hljs-keyword">if</span> globalOption:
+  echo <span class="hljs-string">"Global option activated"</span></code></pre>
 <p>See <code>tests/testSubcommands.nim</code> for a larger example.</p>
-<p>  <strong>argument   <code>identifier</code>,   <code>type</code></strong></p>
+<p><strong>argument <code>identifier</code>, <code>type</code></strong></p>
 <p><code>argument</code> declares a variable named <code>identifier</code> of type <code>type</code> initialized with
 the value of the corresponding command line argument converted to type <code>type</code>.</p>
 <p>Correspondence works as follows: the first occurrence of <code>argument</code> corresponds
@@ -158,7 +338,7 @@ to the first argument, the second to the second argument and so on. Note that
 if a <code>subcommand</code> is declared then 1) any top-level occurrence of <code>argument</code> is
 ignored, 2) the first subcommand <code>argument</code> corresponds to the first command line argument
 after the subcommand, the second to the second argument after the subcommand and so on.</p>
-<p>  <strong>arguments   <code>identifier</code>,   <code>type</code> [,   <code>atLeast1</code>]</strong></p>
+<p><strong>arguments <code>identifier</code>, <code>type</code> [, <code>atLeast1</code>]</strong></p>
 <p><code>arguments</code> declares a variable named <code>identifier</code> of type <code>seq[type]</code> initialized with
 the value of the sequential command line arguments that can be converted to type <code>type</code>.
 By default <code>atLeast1</code> is <code>true</code> which means there must be at least one argument of type
@@ -167,29 +347,33 @@ same type to be stored at <code>identifier</code>.</p>
 <p><em>Warning</em>: <code>arguments myListOfStrings, string</code> will eat all arguments on
 the command line. The same applies to other situations where one type is
 a supertype of another type in terms of conversion e.g., floats eat ints.</p>
-<p>  <strong>option   <code>identifier</code>,   <code>type</code>,   <code>long name</code>,   <code>short name</code> [,   <code>default</code>]</strong></p>
+<p><strong>option <code>identifier</code>, <code>type</code>, <code>long name</code>, <code>short name</code> [, <code>default</code>]</strong></p>
 <p><code>option</code> declares a variable named <code>identifier</code> of type <code>type</code> initialized with
 the value of the corresponding command line option <code>--long name</code> or <code>-short name</code>
 converted to type <code>type</code> if it is present. The <code>--</code> and <code>-</code> are added
 by commandeer for your convenience. If the option is not present,
 <code>identifier</code> is initialized to its default type value or the passed
 <code>default</code> value.</p>
-<p>The command line option syntax follows Nim&apos;s one and adds space (!) i.e.,
+<p>The command line option syntax follows Nim's one and adds space (!) i.e.,
 <code>--times=3</code>, <code>--times:3</code>, <code>-t=3</code>, <code>-t:3</code>, <code>--times 3</code> and <code>-t 3</code> are all valid.</p>
 <p>Syntactic sugar is provided for boolean options such that only the presence of
 the option is needed to give a true value.</p>
-<p>  <strong>exitoption   <code>long name</code>,   <code>short name</code>,   <code>exit message</code></strong></p>
+<p><strong>exitoption <code>long name</code>, <code>short name</code>, <code>exit message</code></strong></p>
 <p><code>exitoption</code> declares a long and short option string for which the application
 will immediately output <code>exit message</code> and exit. This can be used for subcommand specific exit messages too:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">commandline</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">subcommand</span> <span class="ide">add</span>, <span class="str">&quot;add&quot;</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">arguments</span> <span class="ide">filenames</span>, <span class="ide">string</span></div></div><div class="line"><div class="line-content">    <span class="ide">exitoption</span> <span class="str">&quot;help&quot;</span>, <span class="str">&quot;h&quot;</span>, <span class="str">&quot;add help&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">exitoption</span> <span class="str">&quot;help&quot;</span>, <span class="str">&quot;h&quot;</span>, <span class="str">&quot;general help&quot;</span></div></div>  </code></pre>
+<pre><code>commandline:
+  subcommand add, <span class="hljs-string">"add"</span>:
+    arguments filenames, <span class="hljs-type">string</span>
+    exitoption <span class="hljs-string">"help"</span>, <span class="hljs-string">"h"</span>, <span class="hljs-string">"add help"</span>
+  exitoption <span class="hljs-string">"help"</span>, <span class="hljs-string">"h"</span>, <span class="hljs-string">"general help"</span></code></pre>
 <p>This is mostly used for printing the version or the help message.</p>
-<p>  <strong>errormsg   <code>custom error message</code></strong></p>
+<p><strong>errormsg <code>custom error message</code></strong></p>
 <p><code>errormsg</code> sets a string <code>custom error message</code> that will be displayed after the other error messages if the command line arguments or options are invalid.</p>
-<p>  <strong>Valid types for   <code>type</code> are:</strong></p>
+<p><strong>Valid types for <code>type</code> are:</strong></p>
 <ul>
 <li><code>int</code>, <code>float</code>, <code>string</code>, <code>bool</code>, <code>char</code></li>
 </ul>
-<h2>Design</h2>
+<h2 id="readme-design">Design</h2>
 <ul>
 <li>Keep as much logic out of the module and into the hands of
 the developer as possible</li>
@@ -200,89 +384,28 @@ you, but I prefer to be in adequate control.</li>
 <li>Test in context. Tests are run on the installed package because that
 is what people get.</li>
 </ul>
-<h2>Tests</h2>
+<h2 id="readme-tests">Tests</h2>
 <p>Run the test suite:</p>
-<pre>  <code>nimble tests
+<pre><code>nimble tests
 </code></pre>
-<h2>TODO and Contribution</h2>
+<h2 id="readme-todo-and-contribution">TODO and Contribution</h2>
 <ul>
 <li>Use and see what needs to be added</li>
 </ul>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/fenekku/commandeer">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

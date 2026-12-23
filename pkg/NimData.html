@@ -1,148 +1,323 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>NimData · Nim Package Directory</title>
+  <meta name="description" content="DataFrame API enabling fast out-of-core data analytics">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/NimData.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="NimData · Nim Package Directory">
+  <meta property="og:description" content="DataFrame API enabling fast out-of-core data analytics">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/NimData.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/NimData.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="NimData · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NimData · Nim Package Directory">
+  <meta name="twitter:description" content="DataFrame API enabling fast out-of-core data analytics">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/NimData.jpg">
+  <meta name="twitter:image:alt" content="NimData · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">NimData</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">dataframe</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">DataFrame API enabling fast out-of-core data analytics</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install NimData" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:NimData"
+           data-pagefind-sort="catalog:27" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">NimData</h1>
+      <span class="version">0.1.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>DataFrame API enabling fast out-of-core data analytics</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=dataframe">dataframe</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>NimData  <a href="https://github.com/bluenote10/NimData/actions?query=workflow%3Aci">  <img src="https://github.com/bluenote10/NimData/workflows/ci/badge.svg" style="max-width: 100%;" alt="Build Status" /></a> <a href="LICENSE">  <img src="https://img.shields.io/github/license/mashape/apistatus.svg" style="max-width: 100%;" alt="license" /></a> <a href="https://github.com/yglukhov/nimble-tag">  <img src="https://raw.githubusercontent.com/yglukhov/nimble-tag/master/nimble.png" style="max-width: 100%;" height="23" /></a></h1>
-<h2>Overview</h2>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use NimData">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install NimData">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/bluenote10/NimData">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Fabian Keller</dd>
+          <dt>Owner</dt> <dd>bluenote10</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2021-06-09</dd>
+          <dt>Stars</dt> <dd>342</dd>
+          
+          <dt>Forks</dt> <dd>22</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/bluenote10/NimData/blob/HEAD/nimdata.nimble">nimdata.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (3)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.0.0</a></li>
+            
+              <li><a href="/pkg/zip.html">zip &gt;= 0.3.1</a></li>
+            
+              <li><a href="/pkg/plotly.html">plotly</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/bluenote10/NimData/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/bluenote10/NimData/stargazers">342</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/bluenote10/NimData/forks">22</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/bluenote10/NimData/issues">29</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/bluenote10/NimData/pulls">1</a></dd></div>
+  </dl>
+  <p>Repository created 2017-02-02. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 97</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 90 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 97. Values below.">
+        
+          <rect x="1" y="34" width="8" height="66"><title>2017: 64</title></rect>
+        
+          <rect x="11" y="60" width="8" height="40"><title>2018: 39</title></rect>
+        
+          <rect x="21" y="36" width="8" height="64"><title>2019: 62</title></rect>
+        
+          <rect x="31" y="0" width="8" height="100"><title>2020: 97</title></rect>
+        
+          <rect x="41" y="35" width="8" height="65"><title>2021: 63</title></rect>
+        
+          <rect x="51" y="65" width="8" height="35"><title>2022: 34</title></rect>
+        
+          <rect x="61" y="89" width="8" height="11"><title>2023: 11</title></rect>
+        
+          <rect x="71" y="81" width="8" height="19"><title>2024: 18</title></rect>
+        
+          <rect x="81" y="97" width="8" height="3"><title>2025: 3</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2017</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2017</dt><dd>64</dd><dt>2018</dt><dd>39</dd><dt>2019</dt><dd>62</dd><dt>2020</dt><dd>97</dd><dt>2021</dt><dd>63</dd><dt>2022</dt><dd>34</dd><dt>2023</dt><dd>11</dd><dt>2024</dt><dd>18</dd><dt>2025</dt><dd>3</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-nimdata----">NimData  <a href="https://github.com/bluenote10/NimData/actions?query=workflow%3Aci"><img src="https://github.com/bluenote10/NimData/workflows/ci/badge.svg" alt="Build Status" loading="lazy" /></a> <a href="https://github.com/bluenote10/NimData/blob/HEAD/LICENSE"><img src="https://img.shields.io/github/license/mashape/apistatus.svg" alt="license" loading="lazy" /></a> <a href="https://github.com/yglukhov/nimble-tag"><img src="https://raw.githubusercontent.com/yglukhov/nimble-tag/master/nimble.png" loading="lazy" /></a></h1>
+<h2 id="readme-overview">Overview</h2>
 <p><strong>NimData</strong> is a data manipulation and analysis library for the Nim programming language. It combines Pandas-like syntax with the type-safe, lazy APIs of distributed frameworks like Spark/Flink/Thrill. Although NimData is  currently non-distributed, it harnesses the power of Nim to perform out-of-core processing at native speed.</p>
-<p>NimData&apos;s core data type is the generic <code>DataFrame[T]</code>. All <code>DataFrame</code> methods are based on the MapReduce paradigm and fall into two categories:</p>
+<p>NimData's core data type is the generic <code>DataFrame[T]</code>. All <code>DataFrame</code> methods are based on the MapReduce paradigm and fall into two categories:</p>
 <ul>
 <li><strong>Transformations</strong>: Operations like <code>map</code> or <code>filter</code> transform one <code>DataFrame</code> into another. Transformations are lazy, meaning that they are not executed until an <em>action</em> is called. They can also be chained.</li>
 <li><strong>Actions</strong>: Operations like <code>count</code>, <code>min</code>, <code>max</code>, <code>sum</code>, <code>reduce</code>, <code>fold</code>, <code>collect</code>, or <code>show</code> perform an aggregation on a <code>DataFrame</code>. Calling an action triggers the processing pipeline.</li>
 </ul>
-<p>For a complete list of NimData&apos;s supported operations, see the
+<p>For a complete list of NimData's supported operations, see the
 <a href="https://bluenote10.github.io/NimData/nimdata.html">module docs</a>.</p>
-<h2>Installation</h2>
+<h2 id="readme-installation">Installation</h2>
 <ol>
-<li><a href="https://nim-lang.org/install.html">Install Nim</a> and ensure that both Nim and Nimble (Nim&apos;s package manager) are added to your PATH.</li>
-<li>From the command line, run <code>$ nimble install NimData</code> (this will download NimData&apos;s source from GitHub to <code>~/.nimble/pkgs</code>).</li>
+<li><a href="https://nim-lang.org/install.html">Install Nim</a> and ensure that both Nim and Nimble (Nim's package manager) are added to your PATH.</li>
+<li>From the command line, run <code>$ nimble install NimData</code> (this will download NimData's source from GitHub to <code>~/.nimble/pkgs</code>).</li>
 </ol>
-<h2>Quickstart</h2>
-<h3>Hello, World!</h3>
-<p>Once NimData is installed, we&apos;ll write a simple program to test it. Create a new file named <code>test.nim</code> with the following contents:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nimdata</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">DF</span><span class="op">.</span><span class="ide">fromRange</span>(<span class="num">0</span>, <span class="num">10</span>)<span class="op">.</span><span class="ide">collect</span>()</div></div>  </code></pre>
+<h2 id="readme-quickstart">Quickstart</h2>
+<h3 id="readme-hello-world">Hello, World!</h3>
+<p>Once NimData is installed, we'll write a simple program to test it. Create a new file named <code>test.nim</code> with the following contents:</p>
+<pre><code><span class="hljs-keyword">import</span> nimdata
+
+echo <span class="hljs-type">DF</span>.fromRange(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>).collect()</code></pre>
 <p>From the command line, use <code>$ nim c -r test.nim</code> to compile and run the program (<code>c</code> for <em>compile</em>, and <code>-r</code> to <em>run</em> directly after compilation). It should print this <a href="https://nim-by-example.github.io/seqs/">sequence</a>:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com"># =&gt; @[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]</span></div></div>  </code></pre>
+<pre><code><span class="hljs-comment"># =&gt; @[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]</span></code></pre>
 <p><em>Pandas users</em>: This is roughly equivalent to <code>print(pd.DataFrame(range(10))[0].values)</code></p>
-<h3>Reading raw text data</h3>
-<p>Next we&apos;ll use <a href="examples/Bundesliga.csv">this</a> German soccer data set to explore NimData&apos;s main functionality.</p>
+<h3 id="readme-reading-raw-text-data">Reading raw text data</h3>
+<p>Next we'll use <a href="https://github.com/bluenote10/NimData/blob/HEAD/examples/Bundesliga.csv">this</a> German soccer data set to explore NimData's main functionality.</p>
 <p>To create a <code>DataFrame</code> which simply iterates over the raw text content
 of a file, we can use <code>DF.fromFile()</code>:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">dfRawText</span> <span class="op">=</span> <span class="ide">DF</span><span class="op">.</span><span class="ide">fromFile</span>(<span class="str">&quot;examples/Bundesliga.csv&quot;</span>)</div></div>  </code></pre>
-<p>Note that <code>fromFile</code> is a <em>lazy</em> operation, meaning that NimData doesn&apos;t actually read the contents of the file yet. To read the file, we need to call an <em>action</em> on our dataframe. Calling <code>count</code>, for example, triggers a line-by-line reading of the file and returns the number of rows:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">dfRawText</span><span class="op">.</span><span class="ide">count</span>()</div></div><div class="line"><div class="line-content"><span class="com"># =&gt; 14018</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span> dfRawText = <span class="hljs-type">DF</span>.fromFile(<span class="hljs-string">"examples/Bundesliga.csv"</span>)</code></pre>
+<p>Note that <code>fromFile</code> is a <em>lazy</em> operation, meaning that NimData doesn't actually read the contents of the file yet. To read the file, we need to call an <em>action</em> on our dataframe. Calling <code>count</code>, for example, triggers a line-by-line reading of the file and returns the number of rows:</p>
+<pre><code>echo dfRawText.count()
+<span class="hljs-comment"># =&gt; 14018</span></code></pre>
 <p>We can chain multiple operations on <code>dfRawText</code>. For example, we can use <code>take</code> to filter the file down to its first five rows, and <code>show</code> to print the result:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">dfRawText</span><span class="op">.</span><span class="ide">take</span>(<span class="num">5</span>)<span class="op">.</span><span class="ide">show</span>()</div></div><div class="line"><div class="line-content"><span class="com"># =&gt;</span></div></div><div class="line"><div class="line-content"><span class="com"># &quot;1&quot;,&quot;Werder Bremen&quot;,&quot;Borussia Dortmund&quot;,3,2,1,1963,1963-08-24 09:30:00</span></div></div><div class="line"><div class="line-content"><span class="com"># &quot;2&quot;,&quot;Hertha BSC Berlin&quot;,&quot;1. FC Nuernberg&quot;,1,1,1,1963,1963-08-24 09:30:00</span></div></div><div class="line"><div class="line-content"><span class="com"># &quot;3&quot;,&quot;Preussen Muenster&quot;,&quot;Hamburger SV&quot;,1,1,1,1963,1963-08-24 09:30:00</span></div></div><div class="line"><div class="line-content"><span class="com"># &quot;4&quot;,&quot;Eintracht Frankfurt&quot;,&quot;1. FC Kaiserslautern&quot;,1,1,1,1963,1963-08-24 09:30:00</span></div></div><div class="line"><div class="line-content"><span class="com"># &quot;5&quot;,&quot;Karlsruher SC&quot;,&quot;Meidericher SV&quot;,1,4,1,1963,1963-08-24 09:30:00</span></div></div>  </code></pre>
+<pre><code>dfRawText.take(<span class="hljs-number">5</span>).show()
+<span class="hljs-comment"># =&gt;</span>
+<span class="hljs-comment"># "1","Werder Bremen","Borussia Dortmund",3,2,1,1963,1963-08-24 09:30:00</span>
+<span class="hljs-comment"># "2","Hertha BSC Berlin","1. FC Nuernberg",1,1,1,1963,1963-08-24 09:30:00</span>
+<span class="hljs-comment"># "3","Preussen Muenster","Hamburger SV",1,1,1,1963,1963-08-24 09:30:00</span>
+<span class="hljs-comment"># "4","Eintracht Frankfurt","1. FC Kaiserslautern",1,1,1,1963,1963-08-24 09:30:00</span>
+<span class="hljs-comment"># "5","Karlsruher SC","Meidericher SV",1,4,1,1963,1963-08-24 09:30:00</span></code></pre>
 <p><em>Pandas users</em>: This is equivalent to <code>print(dfRawText.head(5))</code>.</p>
-<p>Note, however, that every time an action is called, the file is read from scratch, which is inefficient. We&apos;ll improve on that in a moment.</p>
-<h3>Type-safe schema parsing</h3>
-<p>At this stage, <code>dfRawText</code>&apos;s data type is a plain <code>DataFrame[string]</code>. It also doesn&apos;t have any column headers, and the first field isn&apos;t a proper index, but rather contains <a href="https://nim-lang.org/docs/manual.html#lexical-analysis-generalized-raw-string-literals">string literals</a>. Let&apos;s transform our dataframe into something more useful for analysis:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">const</span> <span class="ide">schema</span> <span class="op">=</span> [</div></div><div class="line"><div class="line-content">  <span class="ide">strCol</span>(<span class="str">&quot;index&quot;</span>),</div></div><div class="line"><div class="line-content">  <span class="ide">strCol</span>(<span class="str">&quot;homeTeam&quot;</span>),</div></div><div class="line"><div class="line-content">  <span class="ide">strCol</span>(<span class="str">&quot;awayTeam&quot;</span>),</div></div><div class="line"><div class="line-content">  <span class="ide">intCol</span>(<span class="str">&quot;homeGoals&quot;</span>),</div></div><div class="line"><div class="line-content">  <span class="ide">intCol</span>(<span class="str">&quot;awayGoals&quot;</span>),</div></div><div class="line"><div class="line-content">  <span class="ide">intCol</span>(<span class="str">&quot;round&quot;</span>),</div></div><div class="line"><div class="line-content">  <span class="ide">intCol</span>(<span class="str">&quot;year&quot;</span>),</div></div><div class="line"><div class="line-content">  <span class="ide">dateCol</span>(<span class="str">&quot;date&quot;</span>, <span class="ide">format</span><span class="op">=</span><span class="str">&quot;yyyy-MM-dd hh:mm:ss&quot;</span>)</div></div><div class="line"><div class="line-content">]</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">df</span> <span class="op">=</span> <span class="ide">dfRawText</span><span class="op">.</span><span class="ide">map</span>(<span class="ide">schemaParser</span>(<span class="ide">schema</span>, ','))</div></div><div class="line"><div class="line-content">                  <span class="op">.</span><span class="ide">map</span>(<span class="ide">record</span> <span class="op">=&gt;</span> <span class="ide">record</span><span class="op">.</span><span class="ide">projectAway</span>(<span class="ide">index</span>))</div></div><div class="line"><div class="line-content">                  <span class="op">.</span><span class="ide">cache</span>()</div></div>  </code></pre>
+<p>Note, however, that every time an action is called, the file is read from scratch, which is inefficient. We'll improve on that in a moment.</p>
+<h3 id="readme-type-safe-schema-parsing">Type-safe schema parsing</h3>
+<p>At this stage, <code>dfRawText</code>'s data type is a plain <code>DataFrame[string]</code>. It also doesn't have any column headers, and the first field isn't a proper index, but rather contains <a href="https://nim-lang.org/docs/manual.html#lexical-analysis-generalized-raw-string-literals">string literals</a>. Let's transform our dataframe into something more useful for analysis:</p>
+<pre><code><span class="hljs-keyword">const</span> schema = [
+  strCol(<span class="hljs-string">"index"</span>),
+  strCol(<span class="hljs-string">"homeTeam"</span>),
+  strCol(<span class="hljs-string">"awayTeam"</span>),
+  intCol(<span class="hljs-string">"homeGoals"</span>),
+  intCol(<span class="hljs-string">"awayGoals"</span>),
+  intCol(<span class="hljs-string">"round"</span>),
+  intCol(<span class="hljs-string">"year"</span>),
+  dateCol(<span class="hljs-string">"date"</span>, format=<span class="hljs-string">"yyyy-MM-dd hh:mm:ss"</span>)
+]
+<span class="hljs-keyword">let</span> df = dfRawText.map(schemaParser(schema, ','))
+                  .map(record =&gt; record.projectAway(index))
+                  .cache()</code></pre>
 <p>This code does three things:</p>
 <ol>
-<li>
-<p>The <a href="https://bluenote10.github.io/NimData/nimdata/schema_parser.html#12"><code>schemaParser</code> macro</a> constructs a specialized parsing function for each field, which takes a string as input and returns a type-safe named tuple corresponding to the type definition in <code>schema</code>. For instance, <code>dateCol(&quot;date&quot;)</code> tells the parser that the last column is named &quot;date&quot; and contains <code>datetime</code> values. We can even specify the datetime format by passing a format string to <code>dateCol()</code> as a named parameter. A key benefit of defining the schema at compile time is that the parser produces highly optimized machine code, resulting in very fast performance.</p>
+<li><p>The <a href="https://bluenote10.github.io/NimData/nimdata/schema_parser.html#12"><code>schemaParser</code> macro</a> constructs a specialized parsing function for each field, which takes a string as input and returns a type-safe named tuple corresponding to the type definition in <code>schema</code>. For instance, <code>dateCol("date")</code> tells the parser that the last column is named "date" and contains <code>datetime</code> values. We can even specify the datetime format by passing a format string to <code>dateCol()</code> as a named parameter. A key benefit of defining the schema at compile time is that the parser produces highly optimized machine code, resulting in very fast performance.</p>
 </li>
-<li>
-<p>The <code>projectAway</code> macro transforms the results of <code>schemeParser</code> into a new dataframe with the &quot;index&quot; column removed (<em>Pandas users</em>: this is roughly equivalent to <code>dfRawText.drop(columns=[&apos;index&apos;])</code>). See also <code>projectTo</code>, which instead <em>keeps</em> certain fields, and <code>addFields</code>, which extends the schema by new fields.</p>
+<li><p>The <code>projectAway</code> macro transforms the results of <code>schemeParser</code> into a new dataframe with the "index" column removed (<em>Pandas users</em>: this is roughly equivalent to <code>dfRawText.drop(columns=['index'])</code>). See also <code>projectTo</code>, which instead <em>keeps</em> certain fields, and <code>addFields</code>, which extends the schema by new fields.</p>
 </li>
-<li>
-<p>The <code>cache</code> method stores the parsing result in memory. This allows us to perform multiple actions on the data without having to re-read the file contents every time. <em>Spark users</em>: In contrast to Spark, <code>cache</code> is currently implemented as an action.</p>
+<li><p>The <code>cache</code> method stores the parsing result in memory. This allows us to perform multiple actions on the data without having to re-read the file contents every time. <em>Spark users</em>: In contrast to Spark, <code>cache</code> is currently implemented as an action.</p>
 </li>
 </ol>
 <p>Now we can perform the same operations as before, but this time our dataframe contains the parsed tuples:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">df</span><span class="op">.</span><span class="ide">count</span>()</div></div><div class="line"><div class="line-content"><span class="com"># =&gt; 14018</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">df</span><span class="op">.</span><span class="ide">take</span>(<span class="num">5</span>)<span class="op">.</span><span class="ide">show</span>()</div></div><div class="line"><div class="line-content"><span class="com"># =&gt;</span></div></div><div class="line"><div class="line-content"><span class="com"># +------------+------------+------------+------------+------------+------------+------------+</span></div></div><div class="line"><div class="line-content"><span class="com"># | homeTeam   | awayTeam   |  homeGoals |  awayGoals |      round |       year | date       |</span></div></div><div class="line"><div class="line-content"><span class="com"># +------------+------------+------------+------------+------------+------------+------------+</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Werder B… | &quot;Borussia… |          3 |          2 |          1 |       1963 | 1963-08-2… |</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Hertha B… | &quot;1. FC Nu… |          1 |          1 |          1 |       1963 | 1963-08-2… |</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Preussen… | &quot;Hamburge… |          1 |          1 |          1 |       1963 | 1963-08-2… |</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Eintrach… | &quot;1. FC Ka… |          1 |          1 |          1 |       1963 | 1963-08-2… |</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Karlsruh… | &quot;Meideric… |          1 |          4 |          1 |       1963 | 1963-08-2… |</span></div></div><div class="line"><div class="line-content"><span class="com"># +------------+------------+------------+------------+------------+------------+------------+</span></div></div>  </code></pre>
+<pre><code>echo df.count()
+<span class="hljs-comment"># =&gt; 14018</span>
+
+df.take(<span class="hljs-number">5</span>).show()
+<span class="hljs-comment"># =&gt;</span>
+<span class="hljs-comment"># +------------+------------+------------+------------+------------+------------+------------+</span>
+<span class="hljs-comment"># | homeTeam   | awayTeam   |  homeGoals |  awayGoals |      round |       year | date       |</span>
+<span class="hljs-comment"># +------------+------------+------------+------------+------------+------------+------------+</span>
+<span class="hljs-comment"># | "Werder B… | "Borussia… |          3 |          2 |          1 |       1963 | 1963-08-2… |</span>
+<span class="hljs-comment"># | "Hertha B… | "1. FC Nu… |          1 |          1 |          1 |       1963 | 1963-08-2… |</span>
+<span class="hljs-comment"># | "Preussen… | "Hamburge… |          1 |          1 |          1 |       1963 | 1963-08-2… |</span>
+<span class="hljs-comment"># | "Eintrach… | "1. FC Ka… |          1 |          1 |          1 |       1963 | 1963-08-2… |</span>
+<span class="hljs-comment"># | "Karlsruh… | "Meideric… |          1 |          4 |          1 |       1963 | 1963-08-2… |</span>
+<span class="hljs-comment"># +------------+------------+------------+------------+------------+------------+------------+</span></code></pre>
 <p>Note that instead of starting the pipeline from <code>dfRawText</code> and using
 caching, we could always write the pipeline from scratch:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">DF</span><span class="op">.</span><span class="ide">fromFile</span>(<span class="str">&quot;examples/Bundesliga.csv&quot;</span>)</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">map</span>(<span class="ide">schemaParser</span>(<span class="ide">schema</span>, ','))</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">map</span>(<span class="ide">record</span> <span class="op">=&gt;</span> <span class="ide">record</span><span class="op">.</span><span class="ide">projectAway</span>(<span class="ide">index</span>))</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">take</span>(<span class="num">5</span>)</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">show</span>()</div></div>  </code></pre>
-<h3>Filter</h3>
+<pre><code><span class="hljs-type">DF</span>.fromFile(<span class="hljs-string">"examples/Bundesliga.csv"</span>)
+  .map(schemaParser(schema, ','))
+  .map(record =&gt; record.projectAway(index))
+  .take(<span class="hljs-number">5</span>)
+  .show()</code></pre>
+<h3 id="readme-filter">Filter</h3>
 <p>Data can be filtered by using <code>filter</code>. For instance, we can filter the data to get games
 of a certain team only:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">strutils</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">df</span><span class="op">.</span><span class="ide">filter</span>(<span class="ide">record</span> <span class="op">=&gt;</span></div></div><div class="line"><div class="line-content">    <span class="ide">record</span><span class="op">.</span><span class="ide">homeTeam</span><span class="op">.</span><span class="ide">contains</span>(<span class="str">&quot;Freiburg&quot;</span>) <span class="kwd">or</span></div></div><div class="line"><div class="line-content">    <span class="ide">record</span><span class="op">.</span><span class="ide">awayTeam</span><span class="op">.</span><span class="ide">contains</span>(<span class="str">&quot;Freiburg&quot;</span>)</div></div><div class="line"><div class="line-content">  )</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">take</span>(<span class="num">5</span>)</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">show</span>()</div></div><div class="line"><div class="line-content"><span class="com"># =&gt;</span></div></div><div class="line"><div class="line-content"><span class="com"># +------------+------------+------------+------------+------------+------------+------------+</span></div></div><div class="line"><div class="line-content"><span class="com"># | homeTeam   | awayTeam   |  homeGoals |  awayGoals |      round |       year | date       |</span></div></div><div class="line"><div class="line-content"><span class="com"># +------------+------------+------------+------------+------------+------------+------------+</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Bayern M… | &quot;SC Freib… |          3 |          1 |          1 |       1993 | 1993-08-0… |</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;SC Freib… | &quot;Wattensc… |          4 |          1 |          2 |       1993 | 1993-08-1… |</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Borussia… | &quot;SC Freib… |          3 |          2 |          3 |       1993 | 1993-08-2… |</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;SC Freib… | &quot;Hamburge… |          0 |          1 |          4 |       1993 | 1993-08-2… |</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;1. FC Ko… | &quot;SC Freib… |          2 |          0 |          5 |       1993 | 1993-09-0… |</span></div></div><div class="line"><div class="line-content"><span class="com"># +------------+------------+------------+------------+------------+------------+------------+</span></div></div>  </code></pre>
-<p>  <em>Note: Without the   <code>strutils</code> module,   <code>contains</code> will throw a type error here.</em></p>
+<pre><code><span class="hljs-keyword">import</span> strutils
+
+df.filter(record =&gt;
+    record.homeTeam.contains(<span class="hljs-string">"Freiburg"</span>) <span class="hljs-keyword">or</span>
+    record.awayTeam.contains(<span class="hljs-string">"Freiburg"</span>)
+  )
+  .take(<span class="hljs-number">5</span>)
+  .show()
+<span class="hljs-comment"># =&gt;</span>
+<span class="hljs-comment"># +------------+------------+------------+------------+------------+------------+------------+</span>
+<span class="hljs-comment"># | homeTeam   | awayTeam   |  homeGoals |  awayGoals |      round |       year | date       |</span>
+<span class="hljs-comment"># +------------+------------+------------+------------+------------+------------+------------+</span>
+<span class="hljs-comment"># | "Bayern M… | "SC Freib… |          3 |          1 |          1 |       1993 | 1993-08-0… |</span>
+<span class="hljs-comment"># | "SC Freib… | "Wattensc… |          4 |          1 |          2 |       1993 | 1993-08-1… |</span>
+<span class="hljs-comment"># | "Borussia… | "SC Freib… |          3 |          2 |          3 |       1993 | 1993-08-2… |</span>
+<span class="hljs-comment"># | "SC Freib… | "Hamburge… |          0 |          1 |          4 |       1993 | 1993-08-2… |</span>
+<span class="hljs-comment"># | "1. FC Ko… | "SC Freib… |          2 |          0 |          5 |       1993 | 1993-09-0… |</span>
+<span class="hljs-comment"># +------------+------------+------------+------------+------------+------------+------------+</span></code></pre>
+<p><em>Note: Without the <code>strutils</code> module, <code>contains</code> will throw a type error here.</em></p>
 <p>Or search for games with many home goals:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">df</span><span class="op">.</span><span class="ide">filter</span>(<span class="ide">record</span> <span class="op">=&gt;</span> <span class="ide">record</span><span class="op">.</span><span class="ide">homeGoals</span> <span class="op">&gt;=</span> <span class="num">10</span>)</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">show</span>()</div></div><div class="line"><div class="line-content"><span class="com"># =&gt;</span></div></div><div class="line"><div class="line-content"><span class="com"># +------------+------------+------------+------------+------------+------------+------------+</span></div></div><div class="line"><div class="line-content"><span class="com"># | homeTeam   | awayTeam   |  homeGoals |  awayGoals |      round |       year | date       |</span></div></div><div class="line"><div class="line-content"><span class="com"># +------------+------------+------------+------------+------------+------------+------------+</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Borussia… | &quot;Schalke … |         11 |          0 |         18 |       1966 | 1967-01-0… |</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Borussia… | &quot;Borussia… |         10 |          0 |         12 |       1967 | 1967-11-0… |</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Bayern M… | &quot;Borussia… |         11 |          1 |         16 |       1971 | 1971-11-2… |</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Borussia… | &quot;Borussia… |         12 |          0 |         34 |       1977 | 1978-04-2… |</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Borussia… | &quot;Arminia … |         11 |          1 |         12 |       1982 | 1982-11-0… |</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Borussia… | &quot;Eintrach… |         10 |          0 |          8 |       1984 | 1984-10-1… |</span></div></div><div class="line"><div class="line-content"><span class="com"># +------------+------------+------------+------------+------------+------------+------------+</span></div></div>  </code></pre>
+<pre><code>df.filter(record =&gt; record.homeGoals &gt;= <span class="hljs-number">10</span>)
+  .show()
+<span class="hljs-comment"># =&gt;</span>
+<span class="hljs-comment"># +------------+------------+------------+------------+------------+------------+------------+</span>
+<span class="hljs-comment"># | homeTeam   | awayTeam   |  homeGoals |  awayGoals |      round |       year | date       |</span>
+<span class="hljs-comment"># +------------+------------+------------+------------+------------+------------+------------+</span>
+<span class="hljs-comment"># | "Borussia… | "Schalke … |         11 |          0 |         18 |       1966 | 1967-01-0… |</span>
+<span class="hljs-comment"># | "Borussia… | "Borussia… |         10 |          0 |         12 |       1967 | 1967-11-0… |</span>
+<span class="hljs-comment"># | "Bayern M… | "Borussia… |         11 |          1 |         16 |       1971 | 1971-11-2… |</span>
+<span class="hljs-comment"># | "Borussia… | "Borussia… |         12 |          0 |         34 |       1977 | 1978-04-2… |</span>
+<span class="hljs-comment"># | "Borussia… | "Arminia … |         11 |          1 |         12 |       1982 | 1982-11-0… |</span>
+<span class="hljs-comment"># | "Borussia… | "Eintrach… |         10 |          0 |          8 |       1984 | 1984-10-1… |</span>
+<span class="hljs-comment"># +------------+------------+------------+------------+------------+------------+------------+</span></code></pre>
 <p>Note that we can now fully benefit from type-safety:
 The compiler knows the exact fields and types of a record.
 No dynamic field lookup and/or type casting is required.
@@ -157,66 +332,129 @@ pipelines, reducing the risk of runtime errors.</p>
 <li><code>drop</code>, which discard the first N records.</li>
 <li><code>filterWithIndex</code>, which allows to define a filter function that take both the index and the elements as input.</li>
 </ul>
-<h3>Collecting data</h3>
-<p>A <code>DataFrame[T]</code> can be converted easily into a <code>seq[T]</code> (Nim&apos;s native dynamic
+<h3 id="readme-collecting-data">Collecting data</h3>
+<p>A <code>DataFrame[T]</code> can be converted easily into a <code>seq[T]</code> (Nim's native dynamic
 arrays) by using <code>collect</code>:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">df</span><span class="op">.</span><span class="ide">map</span>(<span class="ide">record</span> <span class="op">=&gt;</span> <span class="ide">record</span><span class="op">.</span><span class="ide">homeGoals</span>)</div></div><div class="line"><div class="line-content">       <span class="op">.</span><span class="ide">filter</span>(<span class="ide">goals</span> <span class="op">=&gt;</span> <span class="ide">goals</span> <span class="op">&gt;=</span> <span class="num">10</span>)</div></div><div class="line"><div class="line-content">       <span class="op">.</span><span class="ide">collect</span>()</div></div><div class="line"><div class="line-content"><span class="com"># =&gt; @[11, 10, 11, 12, 11, 10]</span></div></div>  </code></pre>
-<h3>Numerical aggregation</h3>
+<pre><code>echo df.map(record =&gt; record.homeGoals)
+       .filter(goals =&gt; goals &gt;= <span class="hljs-number">10</span>)
+       .collect()
+<span class="hljs-comment"># =&gt; @[11, 10, 11, 12, 11, 10]</span></code></pre>
+<h3 id="readme-numerical-aggregation">Numerical aggregation</h3>
 <p>A DataFrame of a numerical type allows to use functions like <code>min</code>/<code>max</code>/<code>mean</code>.
 This allows to get things like:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;Min date: &quot;</span>, <span class="ide">df</span><span class="op">.</span><span class="ide">map</span>(<span class="ide">record</span> <span class="op">=&gt;</span> <span class="ide">record</span><span class="op">.</span><span class="ide">year</span>)<span class="op">.</span><span class="ide">min</span>()</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;Max date: &quot;</span>, <span class="ide">df</span><span class="op">.</span><span class="ide">map</span>(<span class="ide">record</span> <span class="op">=&gt;</span> <span class="ide">record</span><span class="op">.</span><span class="ide">year</span>)<span class="op">.</span><span class="ide">max</span>()</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;Average home goals: &quot;</span>, <span class="ide">df</span><span class="op">.</span><span class="ide">map</span>(<span class="ide">record</span> <span class="op">=&gt;</span> <span class="ide">record</span><span class="op">.</span><span class="ide">homeGoals</span>)<span class="op">.</span><span class="ide">mean</span>()</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;Average away goals: &quot;</span>, <span class="ide">df</span><span class="op">.</span><span class="ide">map</span>(<span class="ide">record</span> <span class="op">=&gt;</span> <span class="ide">record</span><span class="op">.</span><span class="ide">awayGoals</span>)<span class="op">.</span><span class="ide">mean</span>()</div></div><div class="line"><div class="line-content"><span class="com"># =&gt;</span></div></div><div class="line"><div class="line-content"><span class="com"># Min date: 1963</span></div></div><div class="line"><div class="line-content"><span class="com"># Max date: 2008</span></div></div><div class="line"><div class="line-content"><span class="com"># Average home goals: 1.898130974461407</span></div></div><div class="line"><div class="line-content"><span class="com"># Average away goals: 1.190754743900699</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Let&apos;s find the highest defeat</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">maxDiff</span> <span class="op">=</span> <span class="ide">df</span><span class="op">.</span><span class="ide">map</span>(<span class="ide">record</span> <span class="op">=&gt;</span> (<span class="ide">record</span><span class="op">.</span><span class="ide">homeGoals</span> <span class="op">-</span> <span class="ide">record</span><span class="op">.</span><span class="ide">awayGoals</span>)<span class="op">.</span><span class="ide">abs</span>)<span class="op">.</span><span class="ide">max</span>()</div></div><div class="line"><div class="line-content"><span class="ide">df</span><span class="op">.</span><span class="ide">filter</span>(<span class="ide">record</span> <span class="op">=&gt;</span> (<span class="ide">record</span><span class="op">.</span><span class="ide">homeGoals</span> <span class="op">-</span> <span class="ide">record</span><span class="op">.</span><span class="ide">awayGoals</span>) <span class="op">==</span> <span class="ide">maxDiff</span>)</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">show</span>()</div></div><div class="line"><div class="line-content"><span class="com"># =&gt;</span></div></div><div class="line"><div class="line-content"><span class="com"># +------------+------------+------------+------------+------------+------------+------------+</span></div></div><div class="line"><div class="line-content"><span class="com"># | homeTeam   | awayTeam   |  homeGoals |  awayGoals |      round |       year | date       |</span></div></div><div class="line"><div class="line-content"><span class="com"># +------------+------------+------------+------------+------------+------------+------------+</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Borussia… | &quot;Borussia… |         12 |          0 |         34 |       1977 | 1978-04-2… |</span></div></div><div class="line"><div class="line-content"><span class="com"># +------------+------------+------------+------------+------------+------------+------------+</span></div></div>  </code></pre>
-<h3>Sorting</h3>
+<pre><code>echo <span class="hljs-string">"Min date: "</span>, df.map(record =&gt; record.year).min()
+echo <span class="hljs-string">"Max date: "</span>, df.map(record =&gt; record.year).max()
+echo <span class="hljs-string">"Average home goals: "</span>, df.map(record =&gt; record.homeGoals).mean()
+echo <span class="hljs-string">"Average away goals: "</span>, df.map(record =&gt; record.awayGoals).mean()
+<span class="hljs-comment"># =&gt;</span>
+<span class="hljs-comment"># Min date: 1963</span>
+<span class="hljs-comment"># Max date: 2008</span>
+<span class="hljs-comment"># Average home goals: 1.898130974461407</span>
+<span class="hljs-comment"># Average away goals: 1.190754743900699</span>
+
+<span class="hljs-comment"># Let's find the highest defeat</span>
+<span class="hljs-keyword">let</span> maxDiff = df.map(record =&gt; (record.homeGoals - record.awayGoals).abs).max()
+df.filter(record =&gt; (record.homeGoals - record.awayGoals) == maxDiff)
+  .show()
+<span class="hljs-comment"># =&gt;</span>
+<span class="hljs-comment"># +------------+------------+------------+------------+------------+------------+------------+</span>
+<span class="hljs-comment"># | homeTeam   | awayTeam   |  homeGoals |  awayGoals |      round |       year | date       |</span>
+<span class="hljs-comment"># +------------+------------+------------+------------+------------+------------+------------+</span>
+<span class="hljs-comment"># | "Borussia… | "Borussia… |         12 |          0 |         34 |       1977 | 1978-04-2… |</span>
+<span class="hljs-comment"># +------------+------------+------------+------------+------------+------------+------------+</span></code></pre>
+<h3 id="readme-sorting">Sorting</h3>
 <p>A <code>DataFrame</code> can be transformed into a sorted <code>DataFrame</code> by the <code>sort()</code> method.
 Without specifying any arguments, the operation would sort using default
 comparison over all columns. By specifying a key function and the sort order,
 we can for instance rank the games by the number of away goals:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">df</span><span class="op">.</span><span class="ide">sort</span>(<span class="ide">record</span> <span class="op">=&gt;</span> <span class="ide">record</span><span class="op">.</span><span class="ide">awayGoals</span>, <span class="ide">SortOrder</span><span class="op">.</span><span class="ide">Descending</span>)</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">take</span>(<span class="num">5</span>)</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">show</span>()</div></div><div class="line"><div class="line-content"><span class="com"># =&gt;</span></div></div><div class="line"><div class="line-content"><span class="com"># +------------+------------+------------+------------+------------+------------+------------+</span></div></div><div class="line"><div class="line-content"><span class="com"># | homeTeam   | awayTeam   |  homeGoals |  awayGoals |      round |       year | date       |</span></div></div><div class="line"><div class="line-content"><span class="com"># +------------+------------+------------+------------+------------+------------+------------+</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Tasmania… | &quot;Meideric… |          0 |          9 |         27 |       1965 | 1966-03-2… |</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Borussia… | &quot;TSV 1860… |          1 |          9 |         29 |       1965 | 1966-04-1… |</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;SSV Ulm&quot;  | &quot;Bayer Le… |          1 |          9 |         25 |       1999 | 2000-03-1… |</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Rot-Weis… | &quot;Eintrach… |          1 |          8 |         32 |       1976 | 1977-05-0… |</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Borussia… | &quot;Bayer Le… |          2 |          8 |         10 |       1998 | 1998-10-3… |</span></div></div><div class="line"><div class="line-content"><span class="com"># +------------+------------+------------+------------+------------+------------+------------+</span></div></div>  </code></pre>
-<h3>Unique values</h3>
+<pre><code>df.sort(record =&gt; record.awayGoals, <span class="hljs-type">SortOrder</span>.<span class="hljs-type">Descending</span>)
+  .take(<span class="hljs-number">5</span>)
+  .show()
+<span class="hljs-comment"># =&gt;</span>
+<span class="hljs-comment"># +------------+------------+------------+------------+------------+------------+------------+</span>
+<span class="hljs-comment"># | homeTeam   | awayTeam   |  homeGoals |  awayGoals |      round |       year | date       |</span>
+<span class="hljs-comment"># +------------+------------+------------+------------+------------+------------+------------+</span>
+<span class="hljs-comment"># | "Tasmania… | "Meideric… |          0 |          9 |         27 |       1965 | 1966-03-2… |</span>
+<span class="hljs-comment"># | "Borussia… | "TSV 1860… |          1 |          9 |         29 |       1965 | 1966-04-1… |</span>
+<span class="hljs-comment"># | "SSV Ulm"  | "Bayer Le… |          1 |          9 |         25 |       1999 | 2000-03-1… |</span>
+<span class="hljs-comment"># | "Rot-Weis… | "Eintrach… |          1 |          8 |         32 |       1976 | 1977-05-0… |</span>
+<span class="hljs-comment"># | "Borussia… | "Bayer Le… |          2 |          8 |         10 |       1998 | 1998-10-3… |</span>
+<span class="hljs-comment"># +------------+------------+------------+------------+------------+------------+------------+</span></code></pre>
+<h3 id="readme-unique-values">Unique values</h3>
 <p>The <code>DataFrame[T].unique()</code> transformation filters a <code>DataFrame</code> to unique elements.
 This can be used for instance to find the number of teams that appear in the data:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">df</span><span class="op">.</span><span class="ide">map</span>(<span class="ide">record</span> <span class="op">=&gt;</span> <span class="ide">record</span><span class="op">.</span><span class="ide">homeTeam</span>)<span class="op">.</span><span class="ide">unique</span>()<span class="op">.</span><span class="ide">count</span>()</div></div><div class="line"><div class="line-content"><span class="com"># =&gt; 52</span></div></div>  </code></pre>
+<pre><code>echo df.map(record =&gt; record.homeTeam).unique().count()
+<span class="hljs-comment"># =&gt; 52</span></code></pre>
 <p><em>Pandas user note</em>: In contrast to Pandas, there is no differentiation between
 a one-dimensional series and multi-dimensional <code>DataFrame</code> (<code>unique</code> vs <code>drop_duplicates</code>).
 <code>unique</code> works the same in for any hashable type <code>T</code>, e.g., we might as well get
 a <code>DataFrame</code> of unique pairs:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">df</span><span class="op">.</span><span class="ide">map</span>(<span class="ide">record</span> <span class="op">=&gt;</span> <span class="ide">record</span><span class="op">.</span><span class="ide">projectTo</span>(<span class="ide">homeTeam</span>, <span class="ide">awayTeam</span>))</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">unique</span>()</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">take</span>(<span class="num">5</span>)</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">show</span>()</div></div><div class="line"><div class="line-content"><span class="com"># =&gt;</span></div></div><div class="line"><div class="line-content"><span class="com"># +------------+------------+</span></div></div><div class="line"><div class="line-content"><span class="com"># | homeTeam   | awayTeam   |</span></div></div><div class="line"><div class="line-content"><span class="com"># +------------+------------+</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Werder B… | &quot;Borussia… |</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Hertha B… | &quot;1. FC Nu… |</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Preussen… | &quot;Hamburge… |</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Eintrach… | &quot;1. FC Ka… |</span></div></div><div class="line"><div class="line-content"><span class="com"># | &quot;Karlsruh… | &quot;Meideric… |</span></div></div><div class="line"><div class="line-content"><span class="com"># +------------+------------+</span></div></div>  </code></pre>
-<h3>Value counts</h3>
+<pre><code>df.map(record =&gt; record.projectTo(homeTeam, awayTeam))
+  .unique()
+  .take(<span class="hljs-number">5</span>)
+  .show()
+<span class="hljs-comment"># =&gt;</span>
+<span class="hljs-comment"># +------------+------------+</span>
+<span class="hljs-comment"># | homeTeam   | awayTeam   |</span>
+<span class="hljs-comment"># +------------+------------+</span>
+<span class="hljs-comment"># | "Werder B… | "Borussia… |</span>
+<span class="hljs-comment"># | "Hertha B… | "1. FC Nu… |</span>
+<span class="hljs-comment"># | "Preussen… | "Hamburge… |</span>
+<span class="hljs-comment"># | "Eintrach… | "1. FC Ka… |</span>
+<span class="hljs-comment"># | "Karlsruh… | "Meideric… |</span>
+<span class="hljs-comment"># +------------+------------+</span></code></pre>
+<h3 id="readme-value-counts">Value counts</h3>
 <p>The <code>DataFrame[T].valueCounts()</code> transformation extends the functionality of
 <code>unique()</code> by returning the unique values and their respective counts.
 The type of the transformed <code>DataFrame</code> is a tuple of <code>(key: T, count: int)</code>,
 where <code>T</code> is the original type.</p>
 <p>In our example, we can use <code>valueCounts()</code> for instance to find the most
 frequent results in German soccer:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">df</span><span class="op">.</span><span class="ide">map</span>(<span class="ide">record</span> <span class="op">=&gt;</span> <span class="ide">record</span><span class="op">.</span><span class="ide">projectTo</span>(<span class="ide">homeGoals</span>, <span class="ide">awayGoals</span>))</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">valueCounts</span>()</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">sort</span>(<span class="ide">x</span> <span class="op">=&gt;</span> <span class="ide">x</span><span class="op">.</span><span class="ide">count</span>, <span class="ide">SortOrder</span><span class="op">.</span><span class="ide">Descending</span>)</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">map</span>(<span class="ide">x</span> <span class="op">=&gt;</span> (</div></div><div class="line"><div class="line-content">    <span class="ide">homeGoals</span>: <span class="ide">x</span><span class="op">.</span><span class="ide">key</span><span class="op">.</span><span class="ide">homeGoals</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">awayGoals</span>: <span class="ide">x</span><span class="op">.</span><span class="ide">key</span><span class="op">.</span><span class="ide">awayGoals</span>,</div></div><div class="line"><div class="line-content">    <span class="ide">count</span>: <span class="ide">x</span><span class="op">.</span><span class="ide">count</span></div></div><div class="line"><div class="line-content">  ))</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">take</span>(<span class="num">5</span>)</div></div><div class="line"><div class="line-content">  <span class="op">.</span><span class="ide">show</span>()</div></div><div class="line"><div class="line-content"><span class="com"># =&gt;</span></div></div><div class="line"><div class="line-content"><span class="com"># +------------+------------+------------+</span></div></div><div class="line"><div class="line-content"><span class="com"># |  homeGoals |  awayGoals |      count |</span></div></div><div class="line"><div class="line-content"><span class="com"># +------------+------------+------------+</span></div></div><div class="line"><div class="line-content"><span class="com"># |          1 |          1 |       1632 |</span></div></div><div class="line"><div class="line-content"><span class="com"># |          2 |          1 |       1203 |</span></div></div><div class="line"><div class="line-content"><span class="com"># |          1 |          0 |       1109 |</span></div></div><div class="line"><div class="line-content"><span class="com"># |          2 |          0 |       1092 |</span></div></div><div class="line"><div class="line-content"><span class="com"># |          0 |          0 |        914 |</span></div></div><div class="line"><div class="line-content"><span class="com"># +------------+------------+------------+</span></div></div>  </code></pre>
+<pre><code>df.map(record =&gt; record.projectTo(homeGoals, awayGoals))
+  .valueCounts()
+  .sort(x =&gt; x.count, <span class="hljs-type">SortOrder</span>.<span class="hljs-type">Descending</span>)
+  .map(x =&gt; (
+    homeGoals: x.key.homeGoals,
+    awayGoals: x.key.awayGoals,
+    count: x.count
+  ))
+  .take(<span class="hljs-number">5</span>)
+  .show()
+<span class="hljs-comment"># =&gt;</span>
+<span class="hljs-comment"># +------------+------------+------------+</span>
+<span class="hljs-comment"># |  homeGoals |  awayGoals |      count |</span>
+<span class="hljs-comment"># +------------+------------+------------+</span>
+<span class="hljs-comment"># |          1 |          1 |       1632 |</span>
+<span class="hljs-comment"># |          2 |          1 |       1203 |</span>
+<span class="hljs-comment"># |          1 |          0 |       1109 |</span>
+<span class="hljs-comment"># |          2 |          0 |       1092 |</span>
+<span class="hljs-comment"># |          0 |          0 |        914 |</span>
+<span class="hljs-comment"># +------------+------------+------------+</span></code></pre>
 <p>This transformation first projects the data onto a named tuple of
 <code>(homeGoals, awayGoals)</code>. After applying <code>valueCounts()</code> the data
 frame is sorted according to the counts. The final <code>map()</code> function
 is purely for cosmetics of the resulting table, projecting the nested
 <code>(key: (homeGaols: int, awayGoals: int), counts: int)</code> tuple back
 to a flat result.</p>
-<h3><code>DataFrame</code> viewer</h3>
+<h3 id="readme-dataframe-viewer"><code>DataFrame</code> viewer</h3>
 <p><code>DataFrame</code>s can be opened and inspected in the browser by using <code>df.openInBrowser()</code>,
 which offers a simple Javascript based data browser:</p>
-<p>  <img src="docs/viewer_example.png" style="max-width: 100%;" alt="Viewer example" /></p>
+<p><img src="https://raw.githubusercontent.com/bluenote10/NimData/HEAD/docs/viewer_example.png" alt="Viewer example" loading="lazy" /></p>
 <p>Note that the viewer uses static HTML, so it should only be applied to small
 or heavily filtered <code>DataFrame</code>s.</p>
-<h2>Benchmarks</h2>
+<h2 id="readme-benchmarks">Benchmarks</h2>
 <p>More meaningful benchmarks are still on the todo list. This just shows a
 few first results. The benchmarks will be split into small (data
 which fits into memory so we can compare against Pandas or R easily) and
 big (where we can only compare against out-of-core frameworks).</p>
-<p>All implementations are available in the <a href="benchmarks">benchmarks</a> folder.</p>
-<h3>Basic operations (small data)</h3>
+<p>All implementations are available in the <a href="https://github.com/bluenote10/NimData/blob/HEAD/benchmarks">benchmarks</a> folder.</p>
+<h3 id="readme-basic-operations-small-data">Basic operations (small data)</h3>
 <p>The test data set is 1 million rows CSV with two int and two float columns.
 The test tasks are:</p>
 <ul>
-<li>
-<p>Parse/Count: Just the most basic operations -- iterating the file, applying
-parsing, and return a count.</p>
-</li>
-<li>
-<p>Column Averages: Same steps, plus an additional computation of all 4 column means.</p>
-</li>
+<li>Parse/Count: Just the most basic operations -- iterating the file, applying
+parsing, and return a count.</li>
+<li>Column Averages: Same steps, plus an additional computation of all 4 column means.</li>
 </ul>
 <p>The results are average runtime in seconds of three runs:</p>
 <table>
@@ -229,8 +467,7 @@ parsing, and return a count.</p>
 <th align="right">Dask (4 cores)</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td align="left">Parse/Count</td>
 <td align="right">0.165</td>
 <td align="right">0.321</td>
@@ -243,124 +480,61 @@ parsing, and return a count.</p>
 <td align="right">0.340</td>
 <td align="right">1.179</td>
 <td align="right">0.622</td>
-</tr></tbody></table>
+</tr>
+</tbody></table>
 <p>Note that Spark internally caches the file over the three runs, so the first iteration
 is much slower (with &gt; 3 sec) while it reaches run times of 0.6 sec in the last iterations
 (obviously the data is too small to justify the overhead anyway).</p>
-<h2>Next steps</h2>
+<h2 id="readme-next-steps">Next steps</h2>
 <ul>
-<li>More transformations:
-<ul>
-<li>[x] map</li>
-<li>[x] filter</li>
-<li>[x] flatMap</li>
-<li>[x] sort</li>
-<li>[x] unique</li>
-<li>[x] valueCounts</li>
-<li>[x] groupBy (reduce)</li>
-<li>[ ] groupBy (transform)</li>
-<li>[x] join (inner)</li>
-<li>[ ] join (outer)</li>
-<li>[ ] concat/union</li>
-<li>[ ] window</li>
+<li>More transformations:<ul>
+<li><input checked disabled="disabled" type="checkbox" /> map</li>
+<li><input checked disabled="disabled" type="checkbox" /> filter</li>
+<li><input checked disabled="disabled" type="checkbox" /> flatMap</li>
+<li><input checked disabled="disabled" type="checkbox" /> sort</li>
+<li><input checked disabled="disabled" type="checkbox" /> unique</li>
+<li><input checked disabled="disabled" type="checkbox" /> valueCounts</li>
+<li><input checked disabled="disabled" type="checkbox" /> groupBy (reduce)</li>
+<li><input disabled="disabled" type="checkbox" /> groupBy (transform)</li>
+<li><input checked disabled="disabled" type="checkbox" /> join (inner)</li>
+<li><input disabled="disabled" type="checkbox" /> join (outer)</li>
+<li><input disabled="disabled" type="checkbox" /> concat/union</li>
+<li><input disabled="disabled" type="checkbox" /> window</li>
 </ul>
 </li>
-<li>More actions:
-<ul>
-<li>[x] numerical aggergations (count, min, max, sum, mean)</li>
-<li>[x] collect</li>
-<li>[x] show</li>
-<li>[x] openInBrowser</li>
+<li>More actions:<ul>
+<li><input checked disabled="disabled" type="checkbox" /> numerical aggergations (count, min, max, sum, mean)</li>
+<li><input checked disabled="disabled" type="checkbox" /> collect</li>
+<li><input checked disabled="disabled" type="checkbox" /> show</li>
+<li><input checked disabled="disabled" type="checkbox" /> openInBrowser</li>
 </ul>
 </li>
-<li>More data formats/sources
-<ul>
-<li>[x] csv</li>
-<li>[x] gzipped csv</li>
-<li>[ ] parquet</li>
-<li>[ ] S3</li>
+<li>More data formats/sources<ul>
+<li><input checked disabled="disabled" type="checkbox" /> csv</li>
+<li><input checked disabled="disabled" type="checkbox" /> gzipped csv</li>
+<li><input disabled="disabled" type="checkbox" /> parquet</li>
+<li><input disabled="disabled" type="checkbox" /> S3</li>
 </ul>
 </li>
 <li>REPL or Jupyter kernel?</li>
 <li>Plotting (maybe in the form of Bokeh bindings)?</li>
 </ul>
-<h2>License</h2>
+<h2 id="readme-license">License</h2>
 <p>This project is licensed under the terms of the MIT license.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/bluenote10/NimData">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

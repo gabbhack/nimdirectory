@@ -1,202 +1,674 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>chalk · Nim Package Directory</title>
+  <meta name="description" content="Software artifact metadata to make it easy to tie deployments to source code and collect metadata.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/chalk.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="chalk · Nim Package Directory">
+  <meta property="og:description" content="Software artifact metadata to make it easy to tie deployments to source code and collect metadata.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/chalk.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/chalk.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="chalk · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="chalk · Nim Package Directory">
+  <meta name="twitter:description" content="Software artifact metadata to make it easy to tie deployments to source code and collect metadata.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/chalk.jpg">
+  <meta name="twitter:image:alt" content="chalk · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">chalk</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">observability</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">security</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">docker</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">sbom</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Software artifact metadata to make it easy to tie deployments to source code and collect metadata.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install chalk" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:chalk"
+           data-pagefind-sort="catalog:354" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">chalk</h1>
+      
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Software artifact metadata to make it easy to tie deployments to source code and collect metadata.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=observability">observability</a>
+      
+        <a class="tag" href="/?tag=security">security</a>
+      
+        <a class="tag" href="/?tag=docker">docker</a>
+      
+        <a class="tag" href="/?tag=sbom">sbom</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><p>  <img src="https://crashoverride.com/images/logos/chalk-logo.png" style="max-width: 100%;" alt="Chalk Logo" /></p>
-<p>  <a href="https://github.com/crashappsec/chalk/actions/workflows/tests.yml?query=branch%3Amain">    <img src="https://github.com/crashappsec/chalk/actions/workflows/tests.yml/badge.svg?branch=main&amp;event=push" style="max-width: 100%;" alt="tests" />  </a></p>
-<h2>About Chalk</h2>
-<p>Chalk™ captures metadata at build time, and can add a small &apos;chalk mark&apos; (metadata) to any artifacts, so they can be identified in production. Chalk can also extract chalk marks and collect additional metadata about the operating environment when it does this.</p>
-<p>Using Chalk, you can build a graph connecting people, development, builds and production, so that devops engineers understand what is happening in the development process, and so that developers can understand what is happening in the infrastructure.</p>
-<h2>How-tos</h2>
-<p>You can use Chalk to solve a variety of specific use cases such as:</p>
-<h3>Create software security supply chain compliance reports automatically</h3>
-<p>Many companies and the US Government are now mandating suppliers to provide supply chain statements when delivering software. This how to is an easy button to deliver the <a href="https://www.ntia.gov/page/software-bill-materials">software bill of materials (SBOM)</a>, code and builds provenance and supports <a href="https://www.slsa.dev">SLSA</a>, Supply-chain Levels for Software Artifacts, <a href="https://slsa.dev/spec/v1.0/levels">level 2</a> compliance (an emerging supply chain standard) before SLSA <a href="https://slsa.dev/spec/v1.0/levels">level 1</a> has been mandated. Follow this how-to on our docs site <a href="https://crashoverride.com/docs/how-to-guides/how-to-create-software-security-supply-chain-compliance-reports-automatically">here</a>.</p>
-<h3>Create and maintain real-time application inventory</h3>
-<p>From a code base, easily understand the environments where code and even particular branches are running. Gather code owners for the applications and code repos. Follow this how-to on our docs site <a href="https://crashoverride.com/docs/how-to-guides/how-to-create-a-real-time-application-inventory">here</a>.</p>
-<h3>Deploy Chalk globally using Docker</h3>
-<p>You can deploy Chalk by setting a global alias for Docker and having it call Chalk, so that every build that runs through your build server using Docker, will automatically be &apos;chalked&apos;. It&apos;s a technique that can be combined with chalks ability to deploy tools and configure monitoring, to automatically add security controls and collect information for every application. Follow this how-to on our docs site <a href="https://crashoverride.com/docs/how-to-guides/how-to-deploy-chalk-globally-using-docker">here</a>]</p>
-<p>All documentation for Chalk is available at https://crashoverride.com/docs and is also fully accessible though the command line interface.</p>
-<h2>Getting started</h2>
-<p>We recommend following the <a href="https://crashoverride.com/docs/chalk/getting-started">getting started guide</a> on our documentation web site. Full documentation is also available directly inside the CLI.</p>
-<p>We provide free binary downloads on our <a href="https://crashoverride.com/releases">release page</a>.</p>
-<h2>Issues</h2>
-<p>If you encounter any issues with Chalk please submit a GitHub issue to
-<a href="https://github.com/crashappsec/chalk/issues">this repo</a>.</p>
-<h2>Ideas and feedback</h2>
-<p>We are constantly learning about emerging use cases for Chalk, and are always interested in hearing about how others are using it. We are also interested in ideas and feature requests.If you would like to talk, please get in touch using hello@crashoverride.com.</p>
-<h2>Making contributions</h2>
-<p>We welcome contributions but do require you to complete a contributor license agreement or CLA. You can read the CLA and about our process <a href="https://crashoverride.com/docs/other/contributing">here</a>.</p>
-<h2>Getting additional help</h2>
-<p>If you need additional help including a demo of the cloud platform, please contact us using hello@crashoverride.com</p>
-<h2>License</h2>
-<p>Chalk is licensed under the GPL version 3 license.</p>
-<h2>Try our cloud platform.</h2>
-<p>Our cloud hosted platform is built using Chalk. It makes enterprise deployments easy, and provides additional functionality including prebuilt integrations to enrich your data.</p>
-<p>You can learn more at <a href="https://crashoverride.com/">crashoverride.com</a>.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        GPLv3
-                    </p>
-                
-
-                
-                    <p> <a href="https://github.com/crashappsec/chalk">Project website</a> </p>
-                
-
-                
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use chalk">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
             </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install chalk">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/crashappsec/chalk">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
         </div>
-    </div>
-</div>
-</div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>John Viega</dd>
+          <dt>Owner</dt> <dd>crashappsec</dd>
+          <dt>License</dt> <dd>GPLv3</dd>
+          <dt>Last commit</dt> <dd>2026-12-08</dd>
+          <dt>Stars</dt> <dd>439</dd>
+          
+          <dt>Forks</dt> <dd>25</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/crashappsec/chalk/releases/tag/v1.2.0">v1.2.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/crashappsec/chalk/blob/HEAD/chalk.nimble">chalk.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (4)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.8</a></li>
+            
+              <li><a href="/pkg/unicodedb.html">unicodedb == 0.12.0</a></li>
+            
+              <li>https://github.com/viega/zippy == 0.10.7</li>
+            
+              <li><a href="/pkg/parsetoml.html">https://github.com/NimParsers/parsetoml == 0.7.1</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>53</span></a>
+        
+        <a href="https://github.com/crashappsec/chalk/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/crashappsec/chalk/stargazers">439</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/crashappsec/chalk/forks">25</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/crashappsec/chalk/issues">60</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/crashappsec/chalk/pulls">3</a></dd></div>
+  </dl>
+  <p>Repository created 2023-09-26. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 202</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 30 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 202. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2023: 202</title></rect>
+        
+          <rect x="11" y="32" width="8" height="68"><title>2024: 138</title></rect>
+        
+          <rect x="21" y="84" width="8" height="16"><title>2025: 32</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2023</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2023</dt><dd>202</dd><dt>2024</dt><dd>138</dd><dt>2025</dt><dd>32</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v1.2.0">v1.2.0</a><time datetime="2026-08-11">2026-08-11</time></td>
+          <td>2026-08-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v1.1.3">v1.1.3</a><time datetime="2026-07-06">2026-07-06</time></td>
+          <td>2026-07-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v1.1.2">v1.1.2</a><time datetime="2026-06-26">2026-06-26</time></td>
+          <td>2026-06-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v1.1.1">v1.1.1</a><time datetime="2026-06-22">2026-06-22</time></td>
+          <td>2026-06-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v1.1.0">v1.1.0</a><time datetime="2026-06-08">2026-06-08</time></td>
+          <td>2026-06-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v1.0.2">v1.0.2</a><time datetime="2026-04-30">2026-04-30</time></td>
+          <td>2026-04-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v1.0.1">v1.0.1</a><time datetime="2026-04-30">2026-04-30</time></td>
+          <td>2026-04-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v1.0.0">v1.0.0</a><time datetime="2026-03-24">2026-03-24</time></td>
+          <td>2026-03-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.8">v0.6.8</a><time datetime="2026-02-23">2026-02-23</time></td>
+          <td>2026-02-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.7">v0.6.7</a><time datetime="2026-02-18">2026-02-18</time></td>
+          <td>2026-02-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.6">v0.6.6</a><time datetime="2026-02-10">2026-02-10</time></td>
+          <td>2026-02-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.5">v0.6.5</a><time datetime="2025-12-19">2025-12-19</time></td>
+          <td>2025-12-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.4">v0.6.4</a><time datetime="2025-12-12">2025-12-12</time></td>
+          <td>2025-12-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.3">v0.6.3</a><time datetime="2025-10-28">2025-10-28</time></td>
+          <td>2025-10-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.2">v0.6.2</a><time datetime="2025-09-30">2025-09-30</time></td>
+          <td>2025-09-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.1">v0.6.1</a><time datetime="2025-09-23">2025-09-23</time></td>
+          <td>2025-09-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.6.0">v0.6.0</a><time datetime="2025-09-09">2025-09-09</time></td>
+          <td>2025-09-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/dust-0.0.0">dust-0.0.0</a><time datetime="2025-09-09">2025-09-09</time></td>
+          <td>2025-09-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.9">v0.5.9</a><time datetime="2025-08-14">2025-08-14</time></td>
+          <td>2025-08-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.8">v0.5.8</a><time datetime="2025-07-29">2025-07-29</time></td>
+          <td>2025-07-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.7">v0.5.7</a><time datetime="2025-05-23">2025-05-23</time></td>
+          <td>2025-05-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.6">v0.5.6</a><time datetime="2025-04-30">2025-04-30</time></td>
+          <td>2025-04-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.5">v0.5.5</a><time datetime="2025-04-15">2025-04-15</time></td>
+          <td>2025-04-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.4">v0.5.4</a><time datetime="2025-02-19">2025-02-19</time></td>
+          <td>2025-02-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.3">v0.5.3</a><time datetime="2025-02-03">2025-02-03</time></td>
+          <td>2025-02-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.2">v0.5.2</a><time datetime="2025-01-29">2025-01-29</time></td>
+          <td>2025-01-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.1">v0.5.1</a><time datetime="2025-01-17">2025-01-17</time></td>
+          <td>2025-01-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.5.0">v0.5.0</a><time datetime="2025-01-08">2025-01-08</time></td>
+          <td>2025-01-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.14">v0.4.14</a><time datetime="2024-11-11">2024-11-11</time></td>
+          <td>2024-11-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.13">v0.4.13</a><time datetime="2024-10-10">2024-10-10</time></td>
+          <td>2024-10-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.12">v0.4.12</a><time datetime="2024-08-29">2024-08-29</time></td>
+          <td>2024-08-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.11">v0.4.11</a><time datetime="2024-08-13">2024-08-13</time></td>
+          <td>2024-08-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.10">v0.4.10</a><time datetime="2024-08-05">2024-08-05</time></td>
+          <td>2024-08-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.9">v0.4.9</a><time datetime="2024-07-30">2024-07-30</time></td>
+          <td>2024-07-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.8">v0.4.8</a><time datetime="2024-07-12">2024-07-12</time></td>
+          <td>2024-07-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.7">v0.4.7</a><time datetime="2024-06-24">2024-06-24</time></td>
+          <td>2024-06-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.6">v0.4.6</a><time datetime="2024-06-20">2024-06-20</time></td>
+          <td>2024-06-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.5">v0.4.5</a><time datetime="2024-06-14">2024-06-14</time></td>
+          <td>2024-06-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.4">v0.4.4</a><time datetime="2024-06-12">2024-06-12</time></td>
+          <td>2024-06-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.3">v0.4.3</a><time datetime="2024-06-10">2024-06-10</time></td>
+          <td>2024-06-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.2">v0.4.2</a><time datetime="2024-06-05">2024-06-05</time></td>
+          <td>2024-06-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.1">v0.4.1</a><time datetime="2024-05-30">2024-05-30</time></td>
+          <td>2024-05-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.4.0">v0.4.0</a><time datetime="2024-05-29">2024-05-29</time></td>
+          <td>2024-05-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.3.5">v0.3.5</a><time datetime="2024-04-05">2024-04-05</time></td>
+          <td>2024-04-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.3.4">v0.3.4</a><time datetime="2024-03-18">2024-03-18</time></td>
+          <td>2024-03-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.3.3">v0.3.3</a><time datetime="2024-02-26">2024-02-26</time></td>
+          <td>2024-02-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.3.2">v0.3.2</a><time datetime="2024-02-05">2024-02-05</time></td>
+          <td>2024-02-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.3.1">v0.3.1</a><time datetime="2024-01-23">2024-01-23</time></td>
+          <td>2024-01-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.3.0">v0.3.0</a><time datetime="2024-01-18">2024-01-18</time></td>
+          <td>2024-01-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.2.2">v0.2.2</a><time datetime="2024-01-18">2024-01-18</time></td>
+          <td>2024-01-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.2.1">v0.2.1</a><time datetime="2024-01-18">2024-01-18</time></td>
+          <td>2024-01-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.2.0">v0.2.0</a><time datetime="2024-01-18">2024-01-18</time></td>
+          <td>2024-01-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/crashappsec/chalk/releases/tag/v0.1.2">v0.1.2</a><time datetime="2024-01-18">2024-01-18</time></td>
+          <td>2024-01-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/crashappsec/chalk/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <p><img src="https://chalkproject.io/logo.svg" alt="Chalk Logo" loading="lazy" /></p>
+<p><img src="https://github.com/crashappsec/chalk/actions/workflows/tests.yml/badge.svg?branch=main&amp;event=push" alt="tests" loading="lazy" /></p>
+<h2 id="readme-software-provenance-and-attestation-made-easy">Software provenance and attestation made easy</h2>
+<p>Chalk gives you a cryptographically verifiable chain of custody from build through production, with minimal configuration, and no changes to how your software is run.</p>
+<h3 id="readme-overview">Overview</h3>
+<p>Chalk seamlessly handles provenance and attestation for production software, collecting detailed environmental info about software being built or run, cradle to grave.</p>
+<p>Correlating all that provenance information is the hard part. We handle this by adding a tamperproof identifier into all artifacts (the <em>chalk mark</em>). The identifier is inert JSON; we can auto-insert into a containers, executables, JARs (and other ZIP-based archives), shell scripts and source for nearly all interpreted languages. Chalking never impacts execution.</p>
+<p>Automatically chalking software during the build process makes it trivial to do two things that can be a large source of enterprise pain:</p>
+<ol>
+<li>Easily determine the integrity of individual artifacts.</li>
+<li>Automatically correlate information collected about those artifacts at any point.</li>
+</ol>
+<p>When collecting attestation information, we handle a lot of plumbing transparently. For instance, we automatically apply Docker’s SBOM tooling when available, but will fall back to using a stand-alone OSS tool (Syft) when not available. Similarly, we collect cloud-specific metadata, probing for common cloud metadata interfaces.</p>
+<p>If you set up build signature mode, the build attestation will be signed using <a href="https://www.sigstore.dev/">Sigstore</a>, and automatically pushed to the container registry when your image is pushed.</p>
+<p>In a build environment, Chalk can be set up to “wrap” container entry points and lambdas, changing them to fire off a background process to collect provenance information at startup.</p>
+<p>All collected data can automatically be written to files, REST APIs, S3 buckets, or even into the embedded artifact metadata.</p>
+<p>Chalk is already used at scale in enterprises of varying sizes, including multiple Fortune 50 companies.</p>
+<h2 id="readme-use-cases">Use Cases</h2>
+<ul>
+<li><strong>Incident response.</strong> When there’s a production incident, you will already have all the key information authoritatively connected, such as the branch, commit, package changes, committers, and container base.</li>
+<li><strong>Tech stack visibility.</strong> Keep track of software as it changes, and have answers about what’s actually true right now. For supply chain poisoning, you’ll have all the data to be able to automatically find any affected production systems.</li>
+<li><strong>Compliance.</strong> SLSA Level 2 compliance is trivial; you don’t need to select a patchwork of tools, nor do you have to worry about how to map artifacts to attestations (the needed identifying info is embedded directly into the artifact).</li>
+<li><strong>Audit.</strong> Chalk’s continuous attestation model makes it easy to validate whether appropriate controls were applied.</li>
+</ul>
+<h2 id="readme-design-goals">Design Goals</h2>
+<ul>
+<li><strong>Ease of use.</strong> Our internal mantra is “give engineers value, not work.” It’s straightforward to integrate with your existing CI/CD, and then operates transparently as your build and deploy software.</li>
+<li><strong>Minimal overhead.</strong> Chalk collects only “cheap” data during builds and deployments, and is deployed as a statically linked executable.</li>
+<li><strong>Safety</strong>. Chalk “fails open”; if a build fails, Chalk reruns the original build without itself in the path. Your pipeline should never break due to Chalk. Additionally, Chalk’s written in a type-safe language with full bounds checking.</li>
+<li><strong>Flexibility</strong>. Chalk collects a lot of cheaply available data when it runs. It gives you control over what data goes where, and supports custom data collection.</li>
+</ul>
+<h2 id="readme-quick-start">Quick start</h2>
+<ol>
+<li>Download a pre-compiled executable from our release page. Alternately, download the latest:</li>
+</ol>
+<pre><code>   VERSION=$(curl -fsSL https://dl.crashoverride.run/chalk/current-version.txt)
+   curl -Lo chalk https://dl.crashoverride.run/chalk/chalk-$VERSION-$(uname -s)-$(uname -m)
+   chmod +x chalk</code></pre>
+<ol start="2">
+<li>If desired, set up full <a href="https://www.sigstore.dev/">Sigstore</a> signing:</li>
+</ol>
+<pre><code>./chalk setup</code></pre>
+<p>The setup process generates a key pair, and embeds them in your Chalk binary. The embedded private key is encrypted, so you will see a secret that you'll need to provide via the <code>CHALK_PASSWORD</code> environment variable. For instance:</p>
+<pre><code> ------------------------------------------
+ CHALK_PASSWORD=p66oICCD8ME7xdjcClWEQg==
+ ------------------------------------------
+ Write this down. In future chalk commands, you will need
+ to provide it via CHALK_PASSWORD environment variable.</code></pre>
+<p>Now you're ready to add chalk marks. To chalk executables and shell scripts, you can just use the <code>chalk insert</code> command:</p>
+<pre><code>echo '#include&lt;stdio.h&gt;
+int main() {
+  printf("Hello world!\n");
+  return 0;
+}' &gt; hello.c
+gcc -o hello hello.c
+CHALK_PASSWORD=p66oICCD8ME7xdjcClWEQg== ./chalk insert ./hello 2&gt;/dev/null | jq '.[]|._CHALKS[]|.'</code></pre>
+<p>Remember here to use <em>your</em> generated password if signing. After insertion, you should see something like:</p>
+<pre><code><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"CHALK_ID"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"6RW6AD-1SCM-T3CE-3561JP"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"PRE_CHALK_HASH"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"2796945bbcbd5ce33d1833d6b49569e9d4035322aabf6f772d2e49be65d327c2"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"PATH_WHEN_CHALKED"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"/home/admin/hello/hello"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"ARTIFACT_TYPE"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"ELF"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"CHALK_VERSION"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"1.0.0"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"METADATA_ID"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"RQCGKG-M8CK-FG5Z-2YHSSW"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"SIGNATURE"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"MEUCIHD8ev5tijJ/m8U7c0U5pXNpE/OYTr2sfGEv6BqNja9lAiEA3eMTPU0Pj78NNcinM83wEZ46tqmHlol9yvCoQSH25kc="</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"_VIRTUAL"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">false</span></span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"_CURRENT_HASH"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"2796945bbcbd5ce33d1833d6b49569e9d4035322aabf6f772d2e49be65d327c2"</span>
+<span class="hljs-punctuation">}</span></code></pre>
+<p>That <code>jq</code> command filters out the host-level data we collect. To see the entire report, you can drop the <code>jq</code> command.</p>
+<h2 id="readme-resources">Resources</h2>
+<ul>
+<li>Our <a href="https://chalkproject.io/docs/quick-start/">getting started guide</a> covers how to chalk mark your own binaries and Docker images.</li>
+<li>See how to hook Chalk up to your build environment with <a href="https://chalkproject.io/docs/integration/ci-cd/">our CI/CD guide</a>.</li>
+<li>You can learn more about our <a href="https://chalkproject.io/docs/use-cases/exec/">automatic tracking of program execution</a>.</li>
+<li><a href="https://chalkproject.io/docs/integration/attestation/">Set up Sigstore</a> for more detail on adding full provenance attestations to container manifests.</li>
+</ul>
+<p>If you’re not familiar with the in-toto format, there is an overview <a href="https://docs.sigstore.dev/cosign/verifying/attestation/">here</a>.</p>
+<h2 id="readme-bugs--feature-requests">Bugs + Feature Requests</h2>
+<p>Please create a <a href="https://github.com/crashappsec/chalk/issues">GitHub issue</a> for any bugs or feature requests.</p>
+<h2 id="readme-contributions">Contributions</h2>
+<p>Chalk is maintained by <a href="https://crashoverride.com/">Crash Override</a>. Outside contributions are welcome. The CLA process is <a href="https://chalkproject.io/docs/contributing/contributions/">here</a>.</p>
+<h2 id="readme-license">License</h2>
+<p>Chalk is licensed under the GPL version 3 license.</p>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

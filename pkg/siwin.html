@@ -1,229 +1,957 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>siwin · Nim Package Directory</title>
+  <meta name="description" content="Simple window maker.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/siwin.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="siwin · Nim Package Directory">
+  <meta property="og:description" content="Simple window maker.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/siwin.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/siwin.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="siwin · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="siwin · Nim Package Directory">
+  <meta name="twitter:description" content="Simple window maker.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/siwin.jpg">
+  <meta name="twitter:image:alt" content="siwin · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">siwin</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">windows</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">linux</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Simple window maker.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install siwin" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:siwin"
+           data-pagefind-sort="catalog:2468" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">siwin</h1>
+      <span class="version">1.1.4</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Simple window maker.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=windows">windows</a>
+      
+        <a class="tag" href="/?tag=linux">linux</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Siwin</h1>
-<img src="http://levovix.ru:8000/docs/siwin/banner.png" style="max-width: 100%;" width="100%" alt="siwin" />
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use siwin">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install siwin">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/levovix0/siwin">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>levovix0</dd>
+          <dt>Owner</dt> <dd>levovix0</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-12-14</dd>
+          <dt>Stars</dt> <dd>34</dd>
+          
+          <dt>Forks</dt> <dd>11</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/levovix0/siwin/releases/tag/1.1.3">1.1.3</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/levovix0/siwin/blob/HEAD/siwin.nimble">siwin.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (3)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0</a></li>
+            
+              <li><a href="/pkg/chroma.html">chroma &gt;= 1.0.0</a></li>
+            
+              <li><a href="/pkg/vmath.html">vmath &gt;= 3.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/sigui.html">sigui</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>36</span></a>
+        
+        <a href="https://github.com/levovix0/siwin/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/levovix0/siwin/stargazers">34</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/levovix0/siwin/forks">11</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/levovix0/siwin/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/levovix0/siwin/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2020-11-14. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 7</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 60 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 7. Values below.">
+        
+          <rect x="1" y="43" width="8" height="57"><title>2020: 4</title></rect>
+        
+          <rect x="21" y="29" width="8" height="71"><title>2022: 5</title></rect>
+        
+          <rect x="31" y="0" width="8" height="100"><title>2023: 7</title></rect>
+        
+          <rect x="41" y="57" width="8" height="43"><title>2024: 3</title></rect>
+        
+          <rect x="51" y="57" width="8" height="43"><title>2025: 3</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2020</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2020</dt><dd>4</dd><dt>2022</dt><dd>5</dd><dt>2023</dt><dd>7</dd><dt>2024</dt><dd>3</dd><dt>2025</dt><dd>3</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/1.1.3">1.1.3</a><time datetime="2026-11-19">2026-11-19</time></td>
+          <td>2026-11-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/1.1.2">1.1.2</a><time datetime="2026-09-12">2026-09-12</time></td>
+          <td>2026-09-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/1.1.1">1.1.1</a><time datetime="2026-09-04">2026-09-04</time></td>
+          <td>2026-09-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/1.1.0">1.1.0</a><time datetime="2026-08-07">2026-08-07</time></td>
+          <td>2026-08-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/1.0.4">1.0.4</a><time datetime="2026-07-20">2026-07-20</time></td>
+          <td>2026-07-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/1.0.3.1">1.0.3.1</a><time datetime="2026-06-26">2026-06-26</time></td>
+          <td>2026-06-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/1.0.3">1.0.3</a><time datetime="2026-06-25">2026-06-25</time></td>
+          <td>2026-06-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/1.0.2">1.0.2</a><time datetime="2026-06-02">2026-06-02</time></td>
+          <td>2026-06-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/1.0.1">1.0.1</a><time datetime="2026-04-15">2026-04-15</time></td>
+          <td>2026-04-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/1.0.0">1.0.0</a><time datetime="2026-02-26">2026-02-26</time></td>
+          <td>2026-02-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.9.3">0.9.3</a><time datetime="2025-04-03">2025-04-03</time></td>
+          <td>2025-04-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.9.1">0.9.1</a><time datetime="2024-10-22">2024-10-22</time></td>
+          <td>2024-10-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.9.0">0.9.0</a><time datetime="2024-06-23">2024-06-23</time></td>
+          <td>2024-06-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.8.4.6">0.8.4.6</a><time datetime="2024-02-13">2024-02-13</time></td>
+          <td>2024-02-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.8.4.1">0.8.4.1</a><time datetime="2023-08-06">2023-08-06</time></td>
+          <td>2023-08-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.8.4">0.8.4</a><time datetime="2023-08-05">2023-08-05</time></td>
+          <td>2023-08-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.8.3.1">0.8.3.1</a><time datetime="2023-08-05">2023-08-05</time></td>
+          <td>2023-08-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.8.3">0.8.3</a><time datetime="2023-08-05">2023-08-05</time></td>
+          <td>2023-08-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.8.2">0.8.2</a><time datetime="2023-08-02">2023-08-02</time></td>
+          <td>2023-08-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.8.1">0.8.1</a><time datetime="2023-08-02">2023-08-02</time></td>
+          <td>2023-08-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.8">0.8</a><time datetime="2023-06-27">2023-06-27</time></td>
+          <td>2023-06-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.7.3">0.7.3</a><time datetime="2023-06-16">2023-06-16</time></td>
+          <td>2023-06-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.7.2">0.7.2</a><time datetime="2023-05-21">2023-05-21</time></td>
+          <td>2023-05-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.7.1">0.7.1</a><time datetime="2022-10-17">2022-10-17</time></td>
+          <td>2022-10-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.7">0.7</a><time datetime="2022-08-07">2022-08-07</time></td>
+          <td>2022-08-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.6.5">0.6.5</a><time datetime="2022-06-10">2022-06-10</time></td>
+          <td>2022-06-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.6.4">0.6.4</a><time datetime="2022-05-29">2022-05-29</time></td>
+          <td>2022-05-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.6.3">0.6.3</a><time datetime="2022-05-29">2022-05-29</time></td>
+          <td>2022-05-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.6.2">0.6.2</a><time datetime="2022-05-28">2022-05-28</time></td>
+          <td>2022-05-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.6.1">0.6.1</a><time datetime="2022-05-24">2022-05-24</time></td>
+          <td>2022-05-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.6">0.6</a><time datetime="2022-05-24">2022-05-24</time></td>
+          <td>2022-05-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.5.3">0.5.3</a><time datetime="2022-05-10">2022-05-10</time></td>
+          <td>2022-05-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.5.2">0.5.2</a><time datetime="2022-05-06">2022-05-06</time></td>
+          <td>2022-05-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.5.1">0.5.1</a><time datetime="2022-05-04">2022-05-04</time></td>
+          <td>2022-05-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/0.4">0.4</a><time datetime="2021-09-19">2021-09-19</time></td>
+          <td>2021-09-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/levovix0/siwin/releases/tag/v0.3">v0.3</a><time datetime="2021-09-13">2021-09-13</time></td>
+          <td>2021-09-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/levovix0/siwin/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h2>Siwin</h2>
+<img width="1280" alt="banner" src="https://github.com/user-attachments/assets/2b5851c2-0e2c-410b-a1a4-b6e7859b8009" loading="lazy" />
 <p align="center">
   Cross-platform window creation and event handling library.
-</p>
-<p>Can be used as an alternative to GLFW/GLUT/windy</p>
-<p>  <img src="https://img.shields.io/badge/language-Nim-orange.svg?style=flat-square" style="max-width: 100%;" alt="Language" />  <img src="https://img.shields.io/github/languages/code-size/levovix0/siwin?style=flat-square" style="max-width: 100%;" alt="Code size" />  <img src="https://img.shields.io/tokei/lines/github/levovix0/siwin?color=purple&amp;style=flat-square" style="max-width: 100%;" alt="Total Lines" /></p>
-<h1>Features</h1>
-<ul>
-<li>works with: OpenGL, Vulkan, software rendering</li>
-<li>works on: Linux(X11 and Wayland), Windows</li>
-<li>handles events from: mouse, keyboard</li>
-<li>and also supports: clipboard, offscreen rendering, interactive move/resize, etc.</li>
+</p><p>Can be used as an alternative to GLFW/GLUT/windy</p>
+<p><img src="https://img.shields.io/badge/language-Nim-orange.svg?style=flat-square" alt="Language" loading="lazy" /> <img src="https://img.shields.io/github/languages/code-size/levovix0/siwin?style=flat-square" alt="Code size" loading="lazy" /> <img src="https://img.shields.io/github/v/tag/levovix0/siwin?label=Latest%20version&amp;color=purple&amp;style=flat-square" alt="Latest version" loading="lazy" /></p>
+<h2>Features</h2><ul>
+<li>works with: OpenGL, OpenGL ES, Vulkan, Metal (macOS and iOS), software rendering</li>
+<li>works on: Linux(X11 and Wayland), Windows, macOS, iOS (UIKit)</li>
+<li>handles events from: mouse, keyboard, touch</li>
+<li>and also supports: clipboard, offscreen rendering, interactive move/resize, multithreading, etc.</li>
 </ul>
-<h1>Examples</h1>
-<h2>simple window</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">siwin</span>, <span class="ide">vmath</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">const</span> <span class="ide">color</span> <span class="op">=</span> [<span class="num">32&apos;</span><span class="ide">u8</span>, <span class="num">32</span>, <span class="num">32</span>, <span class="num">255</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">run</span> <span class="ide">newSoftwareRenderingWindow</span>(), <span class="ide">WindowEventsHandler</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">onRender</span>: <span class="kwd">proc</span>(<span class="ide">e</span>: <span class="ide">RenderEvent</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> <span class="ide">pixelBuffer</span> <span class="op">=</span> <span class="ide">e</span><span class="op">.</span><span class="ide">window</span><span class="op">.</span><span class="ide">pixelBuffer</span></div></div><div class="line"><div class="line-content">    </div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> <span class="ide">y</span> <span class="kwd">in</span> <span class="num">0.</span><span class="op">.&lt;</span><span class="ide">pixelBuffer</span><span class="op">.</span><span class="ide">size</span><span class="op">.</span><span class="ide">y</span>:</div></div><div class="line"><div class="line-content">      <span class="kwd">for</span> <span class="ide">x</span> <span class="kwd">in</span> <span class="num">0.</span><span class="op">.&lt;</span><span class="ide">pixelBuffer</span><span class="op">.</span><span class="ide">size</span><span class="op">.</span><span class="ide">x</span>:</div></div><div class="line"><div class="line-content">        <span class="kwd">cast</span>[<span class="kwd">ptr</span> <span class="ide">UncheckedArray</span>[<span class="ide">array</span>[<span class="num">4</span>, <span class="ide">uint8</span>]]](<span class="ide">pixelBuffer</span><span class="op">.</span><span class="ide">pixels</span>)[<span class="ide">y</span> <span class="op">*</span> <span class="ide">pixelBuffer</span><span class="op">.</span><span class="ide">size</span><span class="op">.</span><span class="ide">x</span> <span class="op">+</span> <span class="ide">x</span>] <span class="op">=</span> <span class="ide">color</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">convertPixelsInplace</span>(<span class="ide">pixelBuffer</span><span class="op">.</span><span class="ide">data</span>, <span class="ide">pixelBuffer</span><span class="op">.</span><span class="ide">size</span>, <span class="ide">PixelBufferFormat</span><span class="op">.</span><span class="ide">bgrx_32bit</span>, <span class="ide">pixelBuffer</span><span class="op">.</span><span class="ide">format</span>)</div></div><div class="line"><div class="line-content">  ,</div></div><div class="line"><div class="line-content">  <span class="ide">onKey</span>: <span class="kwd">proc</span>(<span class="ide">e</span>: <span class="ide">KeyEvent</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> (<span class="kwd">not</span> <span class="ide">e</span><span class="op">.</span><span class="ide">pressed</span>) <span class="kwd">and</span> <span class="ide">e</span><span class="op">.</span><span class="ide">key</span> <span class="op">==</span> <span class="ide">Key</span><span class="op">.</span><span class="ide">escape</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">close</span> <span class="ide">e</span><span class="op">.</span><span class="ide">window</span></div></div><div class="line"><div class="line-content">)</div></div>  </code></pre>
-<h2>OpenGL</h2>
-<p>  <img src="https://ia.wampi.ru/2021/09/07/31.png" style="max-width: 100%;" alt="" /></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">siwin</span>, <span class="ide">opengl</span>, <span class="ide">vmath</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">window</span> <span class="op">=</span> <span class="ide">newOpenglWindow</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">title</span><span class="op">=</span><span class="str">&quot;OpenGL example&quot;</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">preferedPlatform</span> <span class="op">=</span> (<span class="kwd">when</span> <span class="ide">defined</span>(<span class="ide">linux</span>): <span class="ide">x11</span> <span class="kwd">else</span>: <span class="ide">defaultPreferedPlatform</span>)</div></div><div class="line"><div class="line-content">  <span class="com"># note: glBegin and other non- OpenGL ES functions don&apos;t work on Wayland</span></div></div><div class="line"><div class="line-content">  <span class="com"># see tests/t_opengl_es.nim for more complex, wayland-compatible opengl example</span></div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"><span class="ide">loadExtensions</span>()  <span class="com"># init opengl</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">run</span> <span class="ide">window</span>, <span class="ide">WindowEventsHandler</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">onResize</span>: <span class="kwd">proc</span>(<span class="ide">e</span>: <span class="ide">ResizeEvent</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">glViewport</span> <span class="num">0</span>, <span class="num">0</span>, <span class="ide">e</span><span class="op">.</span><span class="ide">size</span><span class="op">.</span><span class="ide">x</span><span class="op">.</span><span class="ide">GLsizei</span>, <span class="ide">e</span><span class="op">.</span><span class="ide">size</span><span class="op">.</span><span class="ide">y</span><span class="op">.</span><span class="ide">GLsizei</span></div></div><div class="line"><div class="line-content">    <span class="ide">glMatrixMode</span> <span class="ide">GlProjection</span></div></div><div class="line"><div class="line-content">    <span class="ide">glLoadIdentity</span>()</div></div><div class="line"><div class="line-content">    <span class="ide">glOrtho</span> <span class="op">-</span><span class="num">30</span>, <span class="num">30</span>, <span class="op">-</span><span class="num">30</span>, <span class="num">30</span>, <span class="op">-</span><span class="num">30</span>, <span class="num">30</span></div></div><div class="line"><div class="line-content">    <span class="ide">glMatrixMode</span>(<span class="ide">GlModelView</span>)</div></div><div class="line"><div class="line-content">  ,</div></div><div class="line"><div class="line-content">  <span class="ide">onRender</span>: <span class="kwd">proc</span>(<span class="ide">e</span>: <span class="ide">RenderEvent</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">glClearColor</span> <span class="num">0.3</span>, <span class="num">0.3</span>, <span class="num">0.3</span>, <span class="num">0</span></div></div><div class="line"><div class="line-content">    <span class="ide">glClear</span> <span class="ide">GlColorBufferBit</span> <span class="kwd">or</span> <span class="ide">GlDepthBufferBit</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">glShadeModel</span> <span class="ide">GlSmooth</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">glLoadIdentity</span>()</div></div><div class="line"><div class="line-content">    <span class="ide">glTranslatef</span> <span class="op">-</span><span class="num">15</span>, <span class="op">-</span><span class="num">15</span>, <span class="num">0</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">glBegin</span> <span class="ide">GlTriangles</span></div></div><div class="line"><div class="line-content">    <span class="ide">glColor3f</span> <span class="num">1</span>, <span class="num">0</span>, <span class="num">0</span></div></div><div class="line"><div class="line-content">    <span class="ide">glVertex2f</span> <span class="num">0</span>, <span class="num">0</span></div></div><div class="line"><div class="line-content">    <span class="ide">glColor3f</span> <span class="num">0</span>, <span class="num">1</span>, <span class="num">0</span></div></div><div class="line"><div class="line-content">    <span class="ide">glVertex2f</span> <span class="num">30</span>, <span class="num">0</span></div></div><div class="line"><div class="line-content">    <span class="ide">glColor3f</span> <span class="num">0</span>, <span class="num">0</span>, <span class="num">1</span></div></div><div class="line"><div class="line-content">    <span class="ide">glVertex2f</span> <span class="num">0</span>, <span class="num">30</span></div></div><div class="line"><div class="line-content">    <span class="ide">glEnd</span>()</div></div><div class="line"><div class="line-content">)</div></div>  </code></pre>
-<p>note: call redraw(window) every time you want window.render to be called. siwin will automatically call window.render only when window resizes.<br />
+<h2>Examples</h2><h2 id="readme-simple-window">simple window</h2>
+<p>Create a window with continuous event polling. For iOS build flags, see
+<a href="#readme-ios-with-uikit">iOS with UIKit</a>.</p>
+<pre><code><span class="hljs-keyword">import</span> siwin, opengl
+
+<span class="hljs-keyword">let</span> window = newOpenglWindow()
+<span class="hljs-keyword">when</span> declared(opengl.loadExtensions):
+  opengl.loadExtensions()
+
+window.eventsHandler.onRender = <span class="hljs-keyword">proc</span>(e: <span class="hljs-type">RenderEvent</span>) =
+  glClearColor(<span class="hljs-number">0</span>.<span class="hljs-number">1</span>, <span class="hljs-number">0</span>.<span class="hljs-number">1</span>, <span class="hljs-number">0</span>.<span class="hljs-number">1</span>, <span class="hljs-number">1</span>)
+  glClear(<span class="hljs-type">GlColorBufferBit</span> <span class="hljs-keyword">or</span> <span class="hljs-type">GlDepthBufferBit</span>)
+
+run window</code></pre>
+<p><code>window.size</code> and pointer positions use the window's backing pixels.
+For layout in logical units, divide by <code>window.uiScale</code>. On a 3× display,
+a point 10 units from the left edge maps to pixel 30.</p>
+<h2 id="readme-event-loop-window">event loop window</h2>
+<p>Run an application with a more efficient blocking event loop:</p>
+<pre><code><span class="hljs-keyword">import</span> siwin, opengl
+
+<span class="hljs-keyword">let</span> globals = newSiwinGlobals()
+<span class="hljs-keyword">let</span> window = globals.newOpenglWindow()
+opengl.loadExtensions()  <span class="hljs-comment"># load opengl functions</span>
+
+window.eventsHandler.onRender = <span class="hljs-keyword">proc</span>(e: <span class="hljs-type">RenderEvent</span>) =
+  glClearColor(<span class="hljs-number">0</span>.<span class="hljs-number">1</span>, <span class="hljs-number">0</span>.<span class="hljs-number">1</span>, <span class="hljs-number">0</span>.<span class="hljs-number">1</span>, <span class="hljs-number">1</span>)
+  glClear(<span class="hljs-type">GlColorBufferBit</span> <span class="hljs-keyword">or</span> <span class="hljs-type">GlDepthBufferBit</span>)
+
+globals.runEventDriven(window)</code></pre>
+<p>This approach handles many windows with a shared event loop.</p>
+<h2 id="readme-software-rendering-window">software-rendering window</h2>
+<pre><code><span class="hljs-keyword">import</span> siwin, vmath
+
+<span class="hljs-keyword">const</span> color = [<span class="hljs-number">32'u8</span>, <span class="hljs-number">32</span>, <span class="hljs-number">32</span>, <span class="hljs-number">255</span>]
+
+run newSoftwareRenderingWindow(), <span class="hljs-type">WindowEventsHandler</span>(
+  onRender: <span class="hljs-keyword">proc</span>(e: <span class="hljs-type">RenderEvent</span>) =
+    <span class="hljs-keyword">let</span> pixelBuffer = e.window.pixelBuffer
+    
+    <span class="hljs-keyword">for</span> y <span class="hljs-keyword">in</span> <span class="hljs-number">0</span>..&lt;pixelBuffer.size.y:
+      <span class="hljs-keyword">for</span> x <span class="hljs-keyword">in</span> <span class="hljs-number">0</span>..&lt;pixelBuffer.size.x:
+        <span class="hljs-keyword">cast</span>[<span class="hljs-keyword">ptr</span> <span class="hljs-type">UncheckedArray</span>[<span class="hljs-type">array</span>[<span class="hljs-number">4</span>, <span class="hljs-type">uint8</span>]]](pixelBuffer.data)[y * pixelBuffer.size.x + x] = color
+
+    convertPixelsInplace(pixelBuffer.data, pixelBuffer.size, <span class="hljs-type">PixelBufferFormat</span>.bgrx_32bit, pixelBuffer.format)
+  ,
+  onKey: <span class="hljs-keyword">proc</span>(e: <span class="hljs-type">KeyEvent</span>) =
+    <span class="hljs-keyword">if</span> (<span class="hljs-keyword">not</span> e.pressed) <span class="hljs-keyword">and</span> e.key == <span class="hljs-type">Key</span>.escape:
+      close e.window
+)</code></pre>
+<h2 id="readme-opengl">OpenGL</h2>
+<p><img src="http://levovix.ru:8000/docs/siwin/example-opengl.png" alt="" loading="lazy" /></p>
+<pre><code><span class="hljs-keyword">import</span> siwin, opengl, vmath
+
+<span class="hljs-keyword">let</span> siwinGlobals = newSiwinGlobals(
+  preferedPlatform = (<span class="hljs-keyword">when</span> defined(linux): x11 <span class="hljs-keyword">else</span>: defaultPreferedPlatform)
+  <span class="hljs-comment"># note: glBegin and other non- OpenGL ES functions don't work on Wayland,</span>
+  <span class="hljs-comment">#       so we should set preferedPlatform to x11 on linux when using regular OpenGL.</span>
+  <span class="hljs-comment">#       see tests/t_opengl_es.nim for more complex, wayland-compatible opengl example</span>
+)
+
+<span class="hljs-keyword">var</span> window = siwinGlobals.newOpenglWindow(
+  title=<span class="hljs-string">"OpenGL example"</span>,
+)
+loadExtensions()  <span class="hljs-comment"># init opengl</span>
+
+run window, <span class="hljs-type">WindowEventsHandler</span>(
+  onResize: <span class="hljs-keyword">proc</span>(e: <span class="hljs-type">ResizeEvent</span>) =
+    glViewport <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, e.size.x.<span class="hljs-type">GLsizei</span>, e.size.y.<span class="hljs-type">GLsizei</span>
+    glMatrixMode <span class="hljs-type">GlProjection</span>
+    glLoadIdentity()
+    glOrtho -<span class="hljs-number">30</span>, <span class="hljs-number">30</span>, -<span class="hljs-number">30</span>, <span class="hljs-number">30</span>, -<span class="hljs-number">30</span>, <span class="hljs-number">30</span>
+    glMatrixMode(<span class="hljs-type">GlModelView</span>)
+  ,
+  onRender: <span class="hljs-keyword">proc</span>(e: <span class="hljs-type">RenderEvent</span>) =
+    glClearColor <span class="hljs-number">0</span>.<span class="hljs-number">3</span>, <span class="hljs-number">0</span>.<span class="hljs-number">3</span>, <span class="hljs-number">0</span>.<span class="hljs-number">3</span>, <span class="hljs-number">1</span>
+    glClear <span class="hljs-type">GlColorBufferBit</span> <span class="hljs-keyword">or</span> <span class="hljs-type">GlDepthBufferBit</span>
+
+    glShadeModel <span class="hljs-type">GlSmooth</span>
+
+    glLoadIdentity()
+    glTranslatef -<span class="hljs-number">15</span>, -<span class="hljs-number">15</span>, <span class="hljs-number">0</span>
+
+    glBegin <span class="hljs-type">GlTriangles</span>
+    glColor3f <span class="hljs-number">1</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>
+    glVertex2f <span class="hljs-number">0</span>, <span class="hljs-number">0</span>
+    glColor3f <span class="hljs-number">0</span>, <span class="hljs-number">1</span>, <span class="hljs-number">0</span>
+    glVertex2f <span class="hljs-number">30</span>, <span class="hljs-number">0</span>
+    glColor3f <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">1</span>
+    glVertex2f <span class="hljs-number">0</span>, <span class="hljs-number">30</span>
+    glEnd()
+)</code></pre>
+<p>Call <code>redraw(window)</code> when application content changes. Siwin also schedules
+<code>onRender</code> when the window resizes or its native surface needs repainting, such
+as X11 <code>Expose</code> and WinAPI <code>WM_PAINT</code> damage. An event-loop wake does not itself
+request a redraw. Render a complete frame in <code>onRender</code>, including when your
+application state is unchanged.
 note: opengl 1.x and 2.x functions (like <code>glBegin</code>), is not supported on Wayland, due to Wayland only beeng able to initialize with EGL</p>
-<h2>Vulkan</h2>
+<h2 id="readme-vulkan">Vulkan</h2>
 <p>see <a href="https://github.com/levovix0/siwin/blob/master/tests/t_vulkan.nim">t_vulkan.nim</a></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">siwin</span>, <span class="ide">nimgl</span><span class="op">/</span><span class="ide">vulkan</span>, <span class="ide">sequtils</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">doassert</span> <span class="ide">vkInit</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">exts</span> <span class="op">=</span> <span class="ide">getRequiredVulkanExtensions</span>()</div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">cexts</span> <span class="op">=</span> <span class="ide">exts</span><span class="op">.</span><span class="ide">mapit</span>(<span class="ide">it</span>[<span class="num">0</span>]<span class="op">.</span><span class="kwd">addr</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">appInfo</span> <span class="op">=</span> <span class="ide">newVkApplicationInfo</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">pApplicationName</span> <span class="op">=</span> <span class="str">&quot;siwin Vulkan example&quot;</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">applicationVersion</span> <span class="op">=</span> <span class="ide">vkMakeVersion</span>(<span class="num">1</span>, <span class="num">0</span>, <span class="num">0</span>),</div></div><div class="line"><div class="line-content">  <span class="ide">pEngineName</span> <span class="op">=</span> <span class="str">&quot;No Engine&quot;</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">engineVersion</span> <span class="op">=</span> <span class="ide">vkMakeVersion</span>(<span class="num">1</span>, <span class="num">0</span>, <span class="num">0</span>),</div></div><div class="line"><div class="line-content">  <span class="ide">apiVersion</span> <span class="op">=</span> <span class="ide">vkApiVersion1_1</span></div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">instanceCreateInfo</span> <span class="op">=</span> <span class="ide">newVkInstanceCreateInfo</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">pApplicationInfo</span> <span class="op">=</span> <span class="ide">appInfo</span><span class="op">.</span><span class="kwd">addr</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">enabledExtensionCount</span> <span class="op">=</span> <span class="ide">exts</span><span class="op">.</span><span class="ide">len</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">ppEnabledExtensionNames</span> <span class="op">=</span> <span class="kwd">cast</span>[<span class="ide">cstringArray</span>](<span class="ide">cexts</span>[<span class="num">0</span>]<span class="op">.</span><span class="kwd">addr</span>),</div></div><div class="line"><div class="line-content">  <span class="ide">enabledLayerCount</span> <span class="op">=</span> <span class="num">0</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">ppEnabledLayerNames</span> <span class="op">=</span> <span class="kwd">nil</span>,</div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">instance</span>: <span class="ide">VkInstance</span></div></div><div class="line"><div class="line-content"><span class="ide">doassert</span> <span class="ide">vkCreateInstance</span>(<span class="ide">instanceCreateInfo</span><span class="op">.</span><span class="kwd">addr</span>, <span class="kwd">nil</span>, <span class="ide">result</span><span class="op">.</span><span class="kwd">addr</span>) <span class="op">==</span> <span class="ide">VKSuccess</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">window</span> <span class="op">=</span> <span class="ide">newVulkanWindow</span>(<span class="kwd">cast</span>[<span class="ide">pointer</span>](<span class="ide">instance</span>), <span class="ide">title</span><span class="op">=</span><span class="str">&quot;Vulkan example&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">surface</span> <span class="op">=</span> <span class="kwd">cast</span>[<span class="ide">VkSurfaceKHR</span>](<span class="ide">window</span><span class="op">.</span><span class="ide">vulkanSurface</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># do other initialization using instance and surface...</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">run</span> <span class="ide">window</span>, <span class="ide">WindowEventsHandler</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">onRender</span>: <span class="kwd">proc</span>(<span class="ide">e</span>: <span class="ide">RenderEvent</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="com">## do rendering...</span></div></div><div class="line"><div class="line-content">  ,</div></div><div class="line"><div class="line-content">  <span class="ide">onClose</span>: <span class="kwd">proc</span>(<span class="ide">e</span>: <span class="ide">CloseEvent</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="com">## uninitialize before surface destruction</span></div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># surface already destroyed, continue uninitializing...</span></div></div>  </code></pre>
-<h2>pixie</h2>
-<p>  <img src="https://ia.wampi.ru/2021/09/07/32.png" style="max-width: 100%;" alt="" /></p>
+<pre><code><span class="hljs-keyword">import</span> siwin, nimgl/vulkan, sequtils
+
+doassert vkInit()
+
+<span class="hljs-keyword">let</span> exts = getRequiredVulkanExtensions()
+<span class="hljs-keyword">var</span> cexts = exts.mapit(it[<span class="hljs-number">0</span>].<span class="hljs-keyword">addr</span>)
+
+<span class="hljs-keyword">var</span> appInfo = newVkApplicationInfo(
+  pApplicationName = <span class="hljs-string">"siwin Vulkan example"</span>,
+  applicationVersion = vkMakeVersion(<span class="hljs-number">1</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>),
+  pEngineName = <span class="hljs-string">"No Engine"</span>,
+  engineVersion = vkMakeVersion(<span class="hljs-number">1</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>),
+  apiVersion = vkApiVersion1_1
+)
+
+<span class="hljs-keyword">var</span> instanceCreateInfo = newVkInstanceCreateInfo(
+  pApplicationInfo = appInfo.<span class="hljs-keyword">addr</span>,
+  enabledExtensionCount = exts.len,
+  ppEnabledExtensionNames = <span class="hljs-keyword">cast</span>[cstringArray](cexts[<span class="hljs-number">0</span>].<span class="hljs-keyword">addr</span>),
+  enabledLayerCount = <span class="hljs-number">0</span>,
+  ppEnabledLayerNames = <span class="hljs-keyword">nil</span>,
+)
+
+<span class="hljs-keyword">var</span> instance: <span class="hljs-type">VkInstance</span>
+doassert vkCreateInstance(instanceCreateInfo.<span class="hljs-keyword">addr</span>, <span class="hljs-keyword">nil</span>, <span class="hljs-built_in">result</span>.<span class="hljs-keyword">addr</span>) == <span class="hljs-type">VKSuccess</span>
+
+<span class="hljs-keyword">let</span> siwinGlobals = newSiwinGlobals()
+
+<span class="hljs-keyword">let</span> window = siwinGlobals.newVulkanWindow(<span class="hljs-keyword">cast</span>[<span class="hljs-type">pointer</span>](instance), title=<span class="hljs-string">"Vulkan example"</span>)
+<span class="hljs-keyword">let</span> surface = <span class="hljs-keyword">cast</span>[<span class="hljs-type">VkSurfaceKHR</span>](window.vulkanSurface)
+
+<span class="hljs-comment"># do other initialization using instance and surface...</span>
+
+run window, <span class="hljs-type">WindowEventsHandler</span>(
+  onRender: <span class="hljs-keyword">proc</span>(e: <span class="hljs-type">RenderEvent</span>) =
+    <span class="hljs-comment">## do rendering...</span>
+  ,
+  onClose: <span class="hljs-keyword">proc</span>(e: <span class="hljs-type">CloseEvent</span>) =
+    <span class="hljs-comment">## uninitialize before surface destruction</span>
+)
+
+<span class="hljs-comment"># surface already destroyed, continue uninitializing...</span></code></pre>
+<h2 id="readme-pixie">pixie</h2>
+<p><img src="http://levovix.ru:8000/docs/siwin/example-pixie.png" alt="" loading="lazy" /></p>
 <p>note: very slow, but useful if opengl not needed and if window is used to just display one single image</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">siwin</span>, <span class="ide">pixie</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">image</span>: <span class="ide">Image</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">run</span> <span class="ide">newSoftwareRenderingWindow</span>(<span class="ide">title</span><span class="op">=</span><span class="str">&quot;pixie example&quot;</span>), <span class="ide">WindowEventsHandler</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">onResize</span>: <span class="kwd">proc</span>(<span class="ide">e</span>: <span class="ide">ResizeEvent</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> <span class="ide">e</span><span class="op">.</span><span class="ide">size</span><span class="op">.</span><span class="ide">x</span> <span class="op">*</span> <span class="ide">e</span><span class="op">.</span><span class="ide">size</span><span class="op">.</span><span class="ide">y</span> <span class="op">&lt;=</span> <span class="num">0</span>: <span class="kwd">return</span></div></div><div class="line"><div class="line-content">    <span class="ide">image</span> <span class="op">=</span> <span class="ide">newImage</span>(<span class="ide">e</span><span class="op">.</span><span class="ide">size</span><span class="op">.</span><span class="ide">x</span>, <span class="ide">e</span><span class="op">.</span><span class="ide">size</span><span class="op">.</span><span class="ide">y</span>)</div></div><div class="line"><div class="line-content">  ,</div></div><div class="line"><div class="line-content">  <span class="ide">onRender</span>: <span class="kwd">proc</span>(<span class="ide">e</span>: <span class="ide">RenderEvent</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> <span class="ide">e</span><span class="op">.</span><span class="ide">window</span><span class="op">.</span><span class="ide">size</span><span class="op">.</span><span class="ide">x</span> <span class="op">*</span> <span class="ide">e</span><span class="op">.</span><span class="ide">window</span><span class="op">.</span><span class="ide">size</span><span class="op">.</span><span class="ide">y</span> <span class="op">&lt;=</span> <span class="num">0</span>: <span class="kwd">return</span></div></div><div class="line"><div class="line-content">    <span class="ide">image</span><span class="op">.</span><span class="ide">fill</span>(<span class="ide">rgba</span>(<span class="num">255</span>, <span class="num">255</span>, <span class="num">255</span>, <span class="num">255</span>))</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> <span class="ide">ctx</span> <span class="op">=</span> <span class="ide">image</span><span class="op">.</span><span class="ide">newContext</span></div></div><div class="line"><div class="line-content">    <span class="ide">ctx</span><span class="op">.</span><span class="ide">fillStyle</span> <span class="op">=</span> <span class="ide">rgba</span>(<span class="num">0</span>, <span class="num">255</span>, <span class="num">0</span>, <span class="num">255</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="kwd">let</span></div></div><div class="line"><div class="line-content">      <span class="ide">wh</span> <span class="op">=</span> <span class="ide">vec2</span>(<span class="num">250</span>, <span class="num">250</span>)</div></div><div class="line"><div class="line-content">      <span class="ide">pos</span> <span class="op">=</span> <span class="ide">vec2</span>(<span class="ide">image</span><span class="op">.</span><span class="ide">width</span><span class="op">.</span><span class="ide">float</span>, <span class="ide">image</span><span class="op">.</span><span class="ide">height</span><span class="op">.</span><span class="ide">float</span>) <span class="op">/</span> <span class="num">2</span> <span class="op">-</span> <span class="ide">wh</span> <span class="op">/</span> <span class="num">2</span></div></div><div class="line"><div class="line-content">    </div></div><div class="line"><div class="line-content">    <span class="ide">ctx</span><span class="op">.</span><span class="ide">fillRoundedRect</span>(<span class="ide">rect</span>(<span class="ide">pos</span>, <span class="ide">wh</span>), <span class="num">25.0</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> <span class="ide">pixelBuffer</span> <span class="op">=</span> <span class="ide">e</span><span class="op">.</span><span class="ide">window</span><span class="op">.</span><span class="ide">pixelBuffer</span></div></div><div class="line"><div class="line-content">    <span class="ide">copyMem</span>(<span class="ide">pixelBuffer</span><span class="op">.</span><span class="ide">data</span>, <span class="ide">image</span><span class="op">.</span><span class="ide">data</span>[<span class="num">0</span>]<span class="op">.</span><span class="kwd">addr</span>, <span class="ide">pixelBuffer</span><span class="op">.</span><span class="ide">size</span><span class="op">.</span><span class="ide">x</span> <span class="op">*</span> <span class="ide">pixelBuffer</span><span class="op">.</span><span class="ide">size</span><span class="op">.</span><span class="ide">y</span> <span class="op">*</span> <span class="ide">Color32bit</span><span class="op">.</span><span class="ide">sizeof</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">convertPixelsInplace</span>(<span class="ide">pixelBuffer</span><span class="op">.</span><span class="ide">data</span>, <span class="ide">pixelBuffer</span><span class="op">.</span><span class="ide">size</span>, <span class="ide">PixelBufferFormat</span><span class="op">.</span><span class="ide">rgbx_32bit</span>, <span class="ide">pixelBuffer</span><span class="op">.</span><span class="ide">format</span>)</div></div><div class="line"><div class="line-content">  ,</div></div><div class="line"><div class="line-content">  <span class="ide">onKey</span>: <span class="kwd">proc</span>(<span class="ide">e</span>: <span class="ide">KeyEvent</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> (<span class="kwd">not</span> <span class="ide">e</span><span class="op">.</span><span class="ide">pressed</span>) <span class="kwd">and</span> <span class="ide">e</span><span class="op">.</span><span class="ide">key</span> <span class="op">==</span> <span class="ide">Key</span><span class="op">.</span><span class="ide">escape</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">close</span> <span class="ide">e</span><span class="op">.</span><span class="ide">window</span></div></div><div class="line"><div class="line-content">)</div></div>  </code></pre>
-<h2>clipboard</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">siwin</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">clipboard</span> <span class="op">=</span> <span class="ide">clipboard</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">clipboard</span><span class="op">.</span><span class="ide">text</span></div></div><div class="line"><div class="line-content"><span class="ide">clipboard</span><span class="op">.</span><span class="ide">text</span> <span class="op">=</span> <span class="str">&quot;some text&quot;</span></div></div>  </code></pre>
-<p>note: on x11 setting cliboard text requires creating window</p>
-<h2>offscreen rendering</h2>
-<p>note: this will create invisible window. <code>ctx</code> mustn&apos;t be discarded as its destructor will close the window.<br />
-If you have multiple contexts, use <code>makeCurrent</code> to select.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">siwin</span><span class="op">/</span><span class="ide">offscreen</span>, <span class="ide">opengl</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">ctx</span> {<span class="op">.</span><span class="ide">used</span><span class="op">.</span>} <span class="op">=</span> <span class="ide">newOpenglContext</span>()</div></div><div class="line"><div class="line-content"><span class="ide">loadExtensions</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># do any opengl computing</span></div></div>  </code></pre>
-<h2>manual main cycle</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">siwin</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">window</span> <span class="op">=</span> <span class="ide">newOenglWindow</span>()</div></div><div class="line"><div class="line-content"><span class="ide">loadExtensions</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">eventsHandler</span> <span class="op">=</span> <span class="ide">WindowEventsHandler</span>(</div></div><div class="line"><div class="line-content">  <span class="com"># ...</span></div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">window</span><span class="op">.</span><span class="ide">firstStep</span>(<span class="ide">eventsHandler</span>, <span class="ide">makeVisible</span><span class="op">=</span><span class="ide">true</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">while</span> <span class="ide">window</span><span class="op">.</span><span class="ide">opened</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">window</span><span class="op">.</span><span class="ide">step</span>(<span class="ide">eventsHandler</span>)</div></div>  </code></pre>
-<h2>running multiple windows</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">siwin</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">win1</span> <span class="op">=</span> <span class="ide">newOpenglWindow</span>()</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">win2</span> <span class="op">=</span> <span class="ide">newOpenglWindow</span>()</div></div><div class="line"><div class="line-content"><span class="ide">loadExtensions</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">win1_eventsHandler</span> <span class="op">=</span> <span class="ide">WindowEventsHandler</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">onResize</span>: <span class="kwd">proc</span>(<span class="ide">e</span>: <span class="ide">ResizeEvent</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">makeCurrent</span> <span class="ide">e</span><span class="op">.</span><span class="ide">window</span></div></div><div class="line"><div class="line-content">    <span class="com">#...</span></div></div><div class="line"><div class="line-content">  ,</div></div><div class="line"><div class="line-content">  <span class="ide">onRender</span>: <span class="kwd">proc</span>(<span class="ide">e</span>: <span class="ide">RenderEvent</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">makeCurrent</span> <span class="ide">e</span><span class="op">.</span><span class="ide">window</span></div></div><div class="line"><div class="line-content">    <span class="com">#...</span></div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">win2_eventsHandler</span> <span class="op">=</span> <span class="ide">WindowEventsHandler</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">onResize</span>: <span class="kwd">proc</span>(<span class="ide">e</span>: <span class="ide">ResizeEvent</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">makeCurrent</span> <span class="ide">e</span><span class="op">.</span><span class="ide">window</span></div></div><div class="line"><div class="line-content">    <span class="com">#...</span></div></div><div class="line"><div class="line-content">  ,</div></div><div class="line"><div class="line-content">  <span class="ide">onRender</span>: <span class="kwd">proc</span>(<span class="ide">e</span>: <span class="ide">RenderEvent</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">makeCurrent</span> <span class="ide">e</span><span class="op">.</span><span class="ide">window</span></div></div><div class="line"><div class="line-content">    <span class="com">#...</span></div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">runMultiple</span>(</div></div><div class="line"><div class="line-content">  (<span class="ide">window</span>: <span class="ide">win1</span>, <span class="ide">eventsHandler</span>: <span class="ide">win1_eventsHandler</span>, <span class="ide">makeVisible</span>: <span class="ide">true</span>),</div></div><div class="line"><div class="line-content">  (<span class="ide">window</span>: <span class="ide">win2</span>, <span class="ide">eventsHandler</span>: <span class="ide">win2_eventsHandler</span>, <span class="ide">makeVisible</span>: <span class="ide">true</span>),</div></div><div class="line"><div class="line-content">)</div></div>  </code></pre>
-<h2>client-side decorations</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">siwin</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">window</span> <span class="op">=</span> <span class="ide">newOpenglWindow</span>(<span class="ide">transparent</span><span class="op">=</span><span class="ide">true</span>, <span class="ide">frameless</span><span class="op">=</span><span class="ide">true</span>)</div></div><div class="line"><div class="line-content"><span class="ide">loadExtensions</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">run</span> <span class="ide">window</span>, <span class="ide">WindowEventsHandler</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">onMouseMove</span>: <span class="kwd">proc</span>(<span class="ide">e</span>: <span class="ide">MouseMoveEvent</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">if</span> <span class="ide">MouseButton</span><span class="op">.</span><span class="ide">left</span> <span class="kwd">in</span> <span class="ide">e</span><span class="op">.</span><span class="ide">window</span><span class="op">.</span><span class="ide">mouse</span><span class="op">.</span><span class="ide">pressed</span>:</div></div><div class="line"><div class="line-content">      <span class="ide">window</span><span class="op">.</span><span class="ide">startInteractiveMove</span>()</div></div><div class="line"><div class="line-content">      <span class="com"># see also: startInteractiveResize</span></div></div><div class="line"><div class="line-content">)</div></div>  </code></pre>
-<h2>all methods and events</h2>
-<p>see <a href="https://github.com/levovix0/siwin/blob/master/src/siwin/platforms/any/window.nim">siwin/platforms/any/window</a></p>
-<h2>I want to get system handle of window and do some magic, but it is private?</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">std</span><span class="op">/</span><span class="ide">importutils</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">siwin</span><span class="op">/</span><span class="ide">platforms</span><span class="op">/</span><span class="ide">x11</span><span class="op">/</span><span class="ide">window</span></div></div><div class="line"><div class="line-content"><span class="ide">privateAccess</span> <span class="ide">WindowX11Obj</span></div></div><div class="line"><div class="line-content"><span class="com"># ...</span></div></div><div class="line"><div class="line-content"><span class="ide">window</span><span class="op">.</span><span class="ide">handle</span></div></div>  </code></pre>
-<h1>Contributions</h1>
-<p>If you want to support this project, here is some tasks to do:</p>
+<pre><code><span class="hljs-keyword">import</span> siwin, pixie
+
+<span class="hljs-keyword">var</span> image: <span class="hljs-type">Image</span>
+
+<span class="hljs-keyword">let</span> siwinGlobals = newSiwinGlobals()
+
+run siwinGlobals.newSoftwareRenderingWindow(title=<span class="hljs-string">"pixie example"</span>), <span class="hljs-type">WindowEventsHandler</span>(
+  onResize: <span class="hljs-keyword">proc</span>(e: <span class="hljs-type">ResizeEvent</span>) =
+    <span class="hljs-keyword">if</span> e.size.x * e.size.y &lt;= <span class="hljs-number">0</span>: <span class="hljs-keyword">return</span>
+    image = newImage(e.size.x, e.size.y)
+  ,
+  onRender: <span class="hljs-keyword">proc</span>(e: <span class="hljs-type">RenderEvent</span>) =
+    <span class="hljs-keyword">if</span> e.window.size.x * e.window.size.y &lt;= <span class="hljs-number">0</span>: <span class="hljs-keyword">return</span>
+    image.fill(rgba(<span class="hljs-number">255</span>, <span class="hljs-number">255</span>, <span class="hljs-number">255</span>, <span class="hljs-number">255</span>))
+
+    <span class="hljs-keyword">let</span> ctx = image.newContext
+    ctx.fillStyle = rgba(<span class="hljs-number">0</span>, <span class="hljs-number">255</span>, <span class="hljs-number">0</span>, <span class="hljs-number">255</span>)
+
+    <span class="hljs-keyword">let</span>
+      wh = vec2(<span class="hljs-number">250</span>, <span class="hljs-number">250</span>)
+      pos = vec2(image.width.<span class="hljs-type">float</span>, image.height.<span class="hljs-type">float</span>) / <span class="hljs-number">2</span> - wh / <span class="hljs-number">2</span>
+    
+    ctx.fillRoundedRect(rect(pos, wh), <span class="hljs-number">25</span>.<span class="hljs-number">0</span>)
+
+    <span class="hljs-keyword">let</span> pixelBuffer = e.window.pixelBuffer
+    copyMem(pixelBuffer.data, image.data[<span class="hljs-number">0</span>].<span class="hljs-keyword">addr</span>, pixelBuffer.size.x * pixelBuffer.size.y * <span class="hljs-type">Color32bit</span>.sizeof)
+    convertPixelsInplace(pixelBuffer.data, pixelBuffer.size, <span class="hljs-type">PixelBufferFormat</span>.rgbx_32bit, pixelBuffer.format)
+  ,
+  onKey: <span class="hljs-keyword">proc</span>(e: <span class="hljs-type">KeyEvent</span>) =
+    <span class="hljs-keyword">if</span> (<span class="hljs-keyword">not</span> e.pressed) <span class="hljs-keyword">and</span> e.key == <span class="hljs-type">Key</span>.escape:
+      close e.window
+)</code></pre>
+<h2 id="readme-ios-with-uikit">iOS with UIKit</h2>
+<p>Build with <code>--os:ios --cc:clang</code> and the target and SDK for the device
+or Simulator. Use a single scene in the app's <a href="https://github.com/levovix0/siwin/blob/HEAD/tests/ios/Info.plist">Info.plist</a>
+by setting <code>UIApplicationSupportsMultipleScenes</code> to false inside
+<code>UIApplicationSceneManifest</code>.</p>
+<h3 id="readme-using-run-or-step">Using run or step</h3>
+<p>For a program like the <a href="#readme-simple-window">simple window</a> above, add
+<code>--noMain -d:siwinUIKitStep</code> to the iOS build. Siwin supplies the entry
+point. Leave Nim's default <code>--threads:on</code> enabled for its thread-local
+runtime state. Use <code>run(window)</code> or the usual loop without importing UIKit.</p>
+<pre><code>window.firstStep()
+<span class="hljs-keyword">while</span> window.opened:
+  window.step()</code></pre>
+<p>UIKit runs on the main thread. Your program and its event handlers run on
+one application thread. Each <code>step()</code> handles pending callbacks and waits
+for the next display frame or window close. UIKit waits for the application
+to yield, so keep work between steps short.</p>
+<p><code>newOpenglWindow()</code> creates an OpenGL ES 3 context with an ES 2 fallback.
+Use ES-compatible shaders and drawing calls. Desktop-only calls such as
+<code>glBegin</code> are unavailable. Siwin binds the window framebuffer before
+<code>onRender</code> and presents it afterward. The display link controls frame pacing.
+<code>newOpenglContext()</code> also supports offscreen work with your own framebuffer.</p>
+<h3 id="readme-using-uikit-callbacks">Using UIKit callbacks</h3>
+<p>To run on the main thread (including with <code>--threads:off</code>), omit both
+step build flags and import <code>siwin/platforms/uikit</code>. Call <code>runUIKitApp</code> once.
+In the connection callback, create one Metal or OpenGL ES window, install
+handlers, then return to UIKit.
+The display link calls <code>onTick</code> while active and <code>onRender</code> for requested
+redraws. Release renderer resources in <code>onClose</code> while the layer is valid.</p>
+<pre><code><span class="hljs-keyword">import</span> siwin
+<span class="hljs-keyword">import</span> siwin/platforms/uikit
+
+<span class="hljs-keyword">proc</span> connect() =
+  <span class="hljs-keyword">let</span> window = newMetalWindow()
+  <span class="hljs-keyword">let</span> layer = <span class="hljs-type">WindowUIKit</span>(window).nativeMetalLayer()
+  <span class="hljs-comment"># Attach your renderer to layer here.</span>
+  window.separateTouch = <span class="hljs-literal">true</span>
+  window.eventsHandler.onTouch = <span class="hljs-keyword">proc</span>(e: <span class="hljs-type">TouchEvent</span>) =
+    <span class="hljs-keyword">if</span> e.pressed:
+      e.window.setTextInputActive(<span class="hljs-literal">true</span>)
+  window.eventsHandler.onTextInput = <span class="hljs-keyword">proc</span>(e: <span class="hljs-type">TextInputEvent</span>) =
+    echo e.text
+  window.eventsHandler.onKey = <span class="hljs-keyword">proc</span>(e: <span class="hljs-type">KeyEvent</span>) =
+    <span class="hljs-keyword">if</span> e.pressed <span class="hljs-keyword">and</span> e.key == <span class="hljs-type">Key</span>.enter:
+      e.window.setTextInputActive(<span class="hljs-literal">false</span>)
+  window.eventsHandler.onRender = <span class="hljs-keyword">proc</span>(e: <span class="hljs-type">RenderEvent</span>) =
+    <span class="hljs-keyword">discard</span> <span class="hljs-comment"># Draw and present here.</span>
+
+runUIKitApp(connect)</code></pre>
+<p>The optional second callback in <code>runUIKitApp(connect, onSceneEvent)</code> receives
+<code>UIKitSceneEvent</code> values. Save state in <code>didEnterBackground</code> and restore
+resources in <code>willEnterForeground</code>. The display link pauses before
+<code>willResignActive</code> and resumes after <code>didBecomeActive</code>. A temporary
+interruption can deliver just those two events.</p>
+<h3 id="readme-touch-keyboard-and-clipboard">Touch, keyboard and clipboard</h3>
+<p>By default, the first finger to touch the screen moves the mouse and
+presses the left mouse button. Lifting it releases the button. Additional
+fingers generate touch events. Set <code>window.separateTouch = true</code> to receive
+touch events for every finger.</p>
+<p>Hardware keys use <code>onKey</code>. Call <code>window.setTextInputActive(true)</code> to show
+the system keyboard. <code>onTextInput</code> receives the final UTF-8 text to insert,
+including words confirmed in an input method. It does not report the
+unfinished text a user edits while choosing a candidate. Backspace and
+Return use <code>onKey</code> on either keyboard.</p>
+<p>Use <code>window.clipboard.text</code> to copy and paste plain text. File lists,
+popups and the global <code>pollEvents</code> and <code>waitEvents</code> APIs are unavailable
+on iOS.</p>
+<h2>popup windows</h2><p>This api adds popup windows. On Wayland these are required to do popups, but on other platforms these will just be frameless windows.</p>
+<pre><code><span class="hljs-keyword">import</span> siwin, vmath
+
+<span class="hljs-keyword">let</span> globals = newSiwinGlobals()
+<span class="hljs-keyword">let</span> parent = globals.newSoftwareRenderingWindow()
+
+<span class="hljs-keyword">let</span> placement = <span class="hljs-type">PopupPlacement</span>(
+  anchorRectPos: ivec2(<span class="hljs-number">100</span>, <span class="hljs-number">100</span>),
+  anchorRectSize: ivec2(<span class="hljs-number">120</span>, <span class="hljs-number">40</span>),
+  size: ivec2(<span class="hljs-number">320</span>, <span class="hljs-number">220</span>),
+  anchor: <span class="hljs-type">Edge</span>.bottomLeft,
+  gravity: <span class="hljs-type">Edge</span>.topLeft,
+  offset: ivec2(<span class="hljs-number">0</span>, <span class="hljs-number">8</span>),
+  constraintAdjustment: {<span class="hljs-type">PopupConstraintAdjustment</span>.pcaSlideX, <span class="hljs-type">PopupConstraintAdjustment</span>.pcaFlipY},
+  reactive: <span class="hljs-literal">true</span>,
+)
+
+<span class="hljs-keyword">let</span> popup = globals.newPopupWindow(parent, placement)</code></pre>
+<h2>clipboard</h2><pre><code><span class="hljs-keyword">let</span> clipboard = window.clipboard
+
+echo clipboard.text
+clipboard.text = <span class="hljs-string">"some text"</span></code></pre>
+<h2>offscreen rendering</h2><p>note: this will create invisible window. <code>ctx</code> mustn't be discarded as its destructor will close the window.<br />If you have multiple contexts, use <code>makeCurrent</code> to select.</p>
+<pre><code><span class="hljs-keyword">import</span> siwin/offscreen, opengl
+
+<span class="hljs-keyword">let</span> siwinGlobals = newSiwinGlobals()
+
+<span class="hljs-keyword">let</span> ctx <span class="hljs-meta">{.used.}</span> = siwinGlobals.newOpenglContext()
+loadExtensions()
+
+<span class="hljs-comment"># do any opengl computing</span></code></pre>
+<h2>manual main cycle</h2><pre><code><span class="hljs-keyword">import</span> std/times
+<span class="hljs-keyword">import</span> siwin, opengl
+
+<span class="hljs-keyword">let</span> globals = newSiwinGlobals()
+<span class="hljs-keyword">let</span> window = globals.newOpenglWindow()
+opengl.loadExtensions()
+
+<span class="hljs-keyword">var</span> elapsed = initDuration()
+window.eventsHandler = <span class="hljs-type">WindowEventsHandler</span>(
+  onTick: <span class="hljs-keyword">proc</span>(event: <span class="hljs-type">TickEvent</span>) =
+    elapsed += event.deltaTime
+    event.window.redraw()
+  ,
+  onRender: <span class="hljs-keyword">proc</span>(event: <span class="hljs-type">RenderEvent</span>) =
+    <span class="hljs-keyword">let</span> brightness = (elapsed.inMilliseconds <span class="hljs-keyword">mod</span> <span class="hljs-number">1000</span>).<span class="hljs-type">float32</span> / <span class="hljs-number">1000</span>
+    glClearColor(brightness, brightness, brightness, <span class="hljs-number">1</span>)
+    glClear(<span class="hljs-type">GlColorBufferBit</span> <span class="hljs-keyword">or</span> <span class="hljs-type">GlDepthBufferBit</span>)
+)
+
+window.firstStep(makeVisible = <span class="hljs-literal">true</span>)
+<span class="hljs-keyword">while</span> window.opened:
+  window.step()</code></pre>
+<h2>manual event loop cycle</h2><p>The blocking event loop approach is recommended when apps don't need continuous <code>onTick</code> events. Wake events can be added for short lived animations or other needs. This can significantly reduce CPU usage over the polling approach.</p>
+<p>Switch applications from <code>run</code> to <code>runEvenDrive</code> which waits once for native input or an explicit wake event and then services every window. This means <code>onTick</code> callbacks and others will only be called on wake events or when there's new events.</p>
+<pre><code><span class="hljs-keyword">import</span> siwin
+
+<span class="hljs-keyword">let</span> globals = newSiwinGlobals()
+<span class="hljs-keyword">let</span> window = globals.newSoftwareRenderingWindow(title = <span class="hljs-string">"Siwin event loop"</span>)
+
+window.eventsHandler = <span class="hljs-type">WindowEventsHandler</span>(
+  onKey: <span class="hljs-keyword">proc</span>(event: <span class="hljs-type">KeyEvent</span>) =
+    <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> event.pressed <span class="hljs-keyword">and</span> event.key == <span class="hljs-type">Key</span>.escape:
+      event.window.close()
+)
+
+globals.runEventDriven(window)</code></pre>
+<p><code>runEventDriven</code> is a convenience runner built from lower-level event-loop APIs. Use them directly when integrating Siwin with another event loop, scheduler, or application queue:</p>
+<ul>
+<li><code>globals.pollEvents()</code> dispatches available native events and returns immediately.</li>
+<li><code>globals.waitEvents()</code> waits for native input or an explicit application wakeup.</li>
+<li><code>globals.waitEvents(timeout)</code> also accepts a deadline and returns <code>eventActivity</code>
+or <code>eventTimeout</code>.</li>
+<li><code>window.serviceWindow()</code> performs one nonblocking tick, render, and presentation
+pass after the application has handled the dispatched work.</li>
+</ul>
+<p>Applications that need to drain another event loop or queue can own the wait directly. Install one copied <code>EventLoopWaker</code> on each application-thread destination queue instead of sharing all of <code>SiwinGlobals</code>. Every producer must enqueue its message before waking the application thread:</p>
+<p>The queue names below are illustrative; use the queue owned by your runtime:</p>
+<pre><code><span class="hljs-keyword">let</span> waker = globals.eventLoopWaker()
+
+<span class="hljs-comment"># On a producer thread:</span>
+destinationQueue.send(message)
+waker.wake()
+
+<span class="hljs-comment"># On the application thread, after waitEvents returns:</span>
+destinationQueue.drain()</code></pre>
+<p>Wakeups carry no data and may be coalesced, so the destination queue remains the source of truth. Drain every relevant queue after each <code>waitEvents</code> return, then call <code>serviceWindow</code> for every open window. A copied waker is safe to retain and becomes harmless after its event loop shuts down.</p>
+<p>The C ABI provides the same lifetime model through the independently retained opaque <code>SiwinEventLoopWaker</code> handle. Create it with <code>siwin_event_loop_waker</code>, wake it from a producer with <code>siwin_event_loop_waker_wake</code>, and release it with <code>siwin_destroy_event_loop_waker</code>; the handle does not require the producer to retain <code>SiwinGlobals</code>.</p>
+<p>For animation, pass the next real deadline instead of scheduling an unconditional 16 ms wake:</p>
+<pre><code><span class="hljs-keyword">discard</span> globals.waitEvents(timeUntilNextAnimation)
+window.serviceWindow()</code></pre>
+<p>See <a href="https://github.com/levovix0/siwin/blob/HEAD/examples/text_input.nim">text_input.nim</a> for a complete loop that combines native input, cursor blinking, and scroll-decay deadlines.</p>
+<h2>rendering on a separate thread</h2><p>Normally Siwin presents the window's surface when <code>onRender</code> returns.
+If a worker draws the frame, call <code>delay()</code> <strong>before</strong> sending it the job.
+Keep the window and event on the window thread. Send the worker a copy of
+the frame token and the size it should draw.</p>
+<p>For example, if your application has a render queue, you can use the same
+handler for animations and live resizing.</p>
+<pre><code>window.rendersResizeSynchronously = <span class="hljs-literal">true</span>  <span class="hljs-comment"># optional</span>
+window.eventsHandler.onRender = <span class="hljs-keyword">proc</span>(e: <span class="hljs-type">RenderEvent</span>) =
+  <span class="hljs-keyword">let</span> frame = e.frame
+  frame.delay()
+  renderQueue.send(<span class="hljs-type">RenderJob</span>(frame: frame, size: e.window.size))</code></pre>
+<p>When the worker finishes, call one of the following.</p>
+<ul>
+<li><code>frame.finish()</code> tells Siwin it can present its usual surface.</li>
+<li><code>frame.finish(presentation)</code> gives Siwin a callback to run on the window
+thread in place of its usual swap. Use this when the renderer owns the
+image, for example a Metal drawable.</li>
+<li><code>frame.cancel()</code> drops the frame. Cancel jobs you replace or fail to draw.</li>
+</ul>
+<p>During normal drawing the window keeps processing input. When the worker
+finishes, Siwin checks that the frame is still current and fits the window.
+A newer render, a size change or a closed window can cause Siwin to drop it.
+An image the renderer already presented is outside Siwin's control.</p>
+<h3 id="readme-live-resizing">Live resizing</h3>
+<p>When a window grows, its old image may leave a strip along the new edge.
+Set <code>window.rendersResizeSynchronously = true</code> to give the renderer a chance
+to show the new image together with the new size. It defaults to false.</p>
+<ul>
+<li><strong>macOS</strong> draws inside AppKit's resize callback. A Metal renderer can present
+in the same Core Animation transaction as the window resize.</li>
+<li><strong>Wayland</strong> acknowledges the compositor's requested size before committing
+the new buffer.</li>
+<li><strong>X11</strong> signals a sync counter after drawing if the window manager requested
+it. With extended sync, the compositor can hold the old image until then.</li>
+<li><strong>Windows</strong> draws during <code>WM_SIZE</code>. The window thread can answer messages
+sent directly by a worker while it waits. Windows still decides when the
+image appears, so a resize can briefly show an uncovered edge.</li>
+<li>Other platforms keep the normal redraw path.</li>
+</ul>
+<p>The worker can check <code>frame.renderingResize</code> to decide whether to prepare a
+special presentation. During these resizes the window thread waits up to
+one second for a delayed frame. Slow frames slow down resizing. The worker
+must be able to finish without the normal event loop running.
+Late or duplicate calls to <code>finish</code> return false.</p>
+<p>See <a href="https://github.com/levovix0/siwin/blob/HEAD/tests/t_frame_presentation.nim">the frame tests</a> for examples of
+<code>newFramePresentation</code> with a shared pointer or an isolated Nim value.
+Siwin releases the payload once, even if it drops the frame. Cleanup must
+be safe on either thread.</p>
+<h2>running multiple windows</h2><pre><code><span class="hljs-keyword">import</span> siwin
+
+<span class="hljs-keyword">let</span> siwinGlobals = newSiwinGlobals()
+
+<span class="hljs-keyword">let</span> win1 = siwinGlobals.newOpenglWindow()
+<span class="hljs-keyword">let</span> win2 = siwinGlobals.newOpenglWindow()
+loadExtensions()
+
+<span class="hljs-keyword">let</span> win1_eventsHandler = <span class="hljs-type">WindowEventsHandler</span>(
+  onResize: <span class="hljs-keyword">proc</span>(e: <span class="hljs-type">ResizeEvent</span>) =
+    <span class="hljs-comment">#...</span>
+  ,
+  onRender: <span class="hljs-keyword">proc</span>(e: <span class="hljs-type">RenderEvent</span>) =
+    <span class="hljs-comment">#...</span>
+)
+<span class="hljs-keyword">let</span> win2_eventsHandler = <span class="hljs-type">WindowEventsHandler</span>(
+  onResize: <span class="hljs-keyword">proc</span>(e: <span class="hljs-type">ResizeEvent</span>) =
+    <span class="hljs-comment">#...</span>
+  ,
+  onRender: <span class="hljs-keyword">proc</span>(e: <span class="hljs-type">RenderEvent</span>) =
+    <span class="hljs-comment">#...</span>
+)
+
+runMultiple(
+  (window: win1, eventsHandler: win1_eventsHandler, makeVisible: <span class="hljs-literal">true</span>),
+  (window: win2, eventsHandler: win2_eventsHandler, makeVisible: <span class="hljs-literal">true</span>),
+)</code></pre>
+<p>Use <code>runMultipleEventDriven</code> instead when the application doesn't need continous <code>onTick</code> events and can use the more efficient blocking call:</p>
+<pre><code>siwinGlobals.runMultipleEventDriven(
+  (window: win1, eventsHandler: win1_eventsHandler, makeVisible: <span class="hljs-literal">true</span>),
+  (window: win2, eventsHandler: win2_eventsHandler, makeVisible: <span class="hljs-literal">true</span>),
+)</code></pre>
+<h2>client-side decorations</h2><pre><code><span class="hljs-keyword">import</span> siwin
+
+<span class="hljs-keyword">let</span> siwinGlobals = newSiwinGlobals()
+
+<span class="hljs-keyword">let</span> window = siwinGlobals.newOpenglWindow(transparent=<span class="hljs-literal">true</span>, frameless=<span class="hljs-literal">true</span>)
+loadExtensions()
+
+run window, <span class="hljs-type">WindowEventsHandler</span>(
+  onMouseMove: <span class="hljs-keyword">proc</span>(e: <span class="hljs-type">MouseMoveEvent</span>) =
+    <span class="hljs-keyword">if</span> <span class="hljs-type">MouseButton</span>.left <span class="hljs-keyword">in</span> e.window.mouse.pressed:
+      window.startInteractiveMove()
+      <span class="hljs-comment"># see also: startInteractiveResize</span>
+)</code></pre>
+<h2>transparent backdrop blur</h2><p>Backdrop blur uses the same API on macOS, Windows, Wayland, and X11. It is available on macOS,
+Windows 11 build 22621 or newer, and KDE compositors that advertise the KWin blur extension.
+Create the window with an alpha-capable surface so the effect can show through transparent pixels.</p>
+<pre><code><span class="hljs-keyword">import</span> siwin
+
+<span class="hljs-keyword">let</span> window = newSoftwareRenderingWindow(transparent = <span class="hljs-literal">true</span>, frameless = <span class="hljs-literal">true</span>)
+
+<span class="hljs-keyword">if</span> window.supports(wvcBackdropBlur):
+  <span class="hljs-keyword">discard</span> window.trySetBackdrop(initWindowBackdrop()) <span class="hljs-comment"># whole-window blur</span>
+
+<span class="hljs-comment"># Empty regions mean the whole window. Non-empty regions use Siwin window coordinates.</span>
+<span class="hljs-comment"># Regional blur is currently available on macOS and KDE only.</span>
+<span class="hljs-comment"># discard window.trySetBackdrop(initWindowBackdrop(regions))</span>
+
+window.clearBackdrop()</code></pre>
+<p>macOS also supports system materials such as <code>wbmSidebar</code> and <code>wbmHud</code>:</p>
+<pre><code><span class="hljs-keyword">if</span> window.supports(wvcBackdropMaterial):
+  window.setBackdrop(initWindowBackdrop(wbmSidebar))</code></pre>
+<p>See <a href="https://github.com/levovix0/siwin/blob/HEAD/examples/backdrop_blur.nim">backdrop_blur.nim</a> for a runnable cross-platform example.</p>
+<h2>all methods and events</h2><p>see <a href="https://github.com/levovix0/siwin/blob/master/src/siwin/platforms/any/window.nim">siwin/platforms/any/window</a></p>
+<h2>I want to get system handle of window and do some magic, but it is private?</h2><pre><code><span class="hljs-keyword">import</span> std/importutils
+<span class="hljs-keyword">import</span> siwin/platforms/x11/window
+privateAccess <span class="hljs-type">WindowX11Obj</span>
+<span class="hljs-comment"># ...</span>
+window.handle</code></pre>
+<h2>Contributions</h2><p>If you want to support this project, here is some tasks to do:</p>
 <ul>
 <li>See <a href="https://github.com/levovix0/siwin/issues">issues</a></li>
 <li>Any bugfixes is always accepted, just describe somewhere what you fixed</li>
-<li>Refactoring (my code is bad, i know it)
-<ul>
+<li>Refactoring (my code is bad, i know it)<ul>
 <li>if you doing very big refactoring, first create issue to ask is all your changes needed, and if it is, refactor</li>
 </ul>
 </li>
 <li>Documentation</li>
 <li>Optimization</li>
-<li>MacOS support</li>
 <li>Android/IOS support</li>
 <li>Web support</li>
 <li>copy/paste images</li>
 <li>Make cool site that adverts siwin</li>
 </ul>
-<p>Just fork levovix0/siwin to your account, make changes and submit a pull request.<br />
-<em>Or if it requires new repository to be created, create it and add an &quot;change dependency&quot; issue.</em></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<p>Just fork levovix0/siwin to your account, make changes and submit a pull request.<br /><em>Or if it requires new repository to be created, create it and add an "change dependency" issue.</em></p>
 
-                
-                    <p> <a href="https://github.com/levovix0/siwin">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

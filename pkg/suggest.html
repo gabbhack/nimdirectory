@@ -1,120 +1,325 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>suggest · Nim Package Directory</title>
+  <meta name="description" content="mmap-persistent SymSpell spell checking algorithm">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/suggest.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="suggest · Nim Package Directory">
+  <meta property="og:description" content="mmap-persistent SymSpell spell checking algorithm">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/suggest.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/suggest.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="suggest · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="suggest · Nim Package Directory">
+  <meta name="twitter:description" content="mmap-persistent SymSpell spell checking algorithm">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/suggest.jpg">
+  <meta name="twitter:image:alt" content="suggest · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">suggest</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">spell-check</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">edit-distance</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">mmap-persistent SymSpell spell checking algorithm</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install suggest" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:suggest"
+           data-pagefind-sort="catalog:2613" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">suggest</h1>
+      <span class="version">2.0.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>mmap-persistent SymSpell spell checking algorithm</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=spell-check">spell-check</a>
+      
+        <a class="tag" href="/?tag=edit-distance">edit-distance</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>High Level Usage:</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use suggest">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install suggest">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/c-blake/suggest">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          <a href="https://github.com/c-blake/suggest.git">Website <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Charles Blake</dd>
+          <dt>Owner</dt> <dd>c-blake</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-09-07</dd>
+          <dt>Stars</dt> <dd>18</dd>
+          
+          <dt>Forks</dt> <dd>0</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/c-blake/suggest/releases/tag/v2.0.0">v2.0.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/c-blake/suggest/blob/HEAD/suggest.nimble">suggest.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (3)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.2.0</a></li>
+            
+              <li><a href="/pkg/cligen.html">cligen &gt;= 1.10.0</a></li>
+            
+              <li><a href="/pkg/nio.html">nio &gt;= 0.7.12</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>12</span></a>
+        
+        <a href="https://github.com/c-blake/suggest/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/c-blake/suggest/stargazers">18</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/c-blake/suggest/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/c-blake/suggest/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/c-blake/suggest/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2018-12-24. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 7</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 50 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 7. Values below.">
+        
+          <rect x="1" y="71" width="8" height="29"><title>2021: 2</title></rect>
+        
+          <rect x="11" y="14" width="8" height="86"><title>2022: 6</title></rect>
+        
+          <rect x="21" y="0" width="8" height="100"><title>2023: 7</title></rect>
+        
+          <rect x="31" y="86" width="8" height="14"><title>2024: 1</title></rect>
+        
+          <rect x="41" y="57" width="8" height="43"><title>2025: 3</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2021</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2021</dt><dd>2</dd><dt>2022</dt><dd>6</dd><dt>2023</dt><dd>7</dd><dt>2024</dt><dd>1</dd><dt>2025</dt><dd>3</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/suggest/releases/tag/v2.0.0">v2.0.0</a><time datetime="2026-09-07">2026-09-07</time></td>
+          <td>2026-09-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/suggest/releases/tag/1.4.6">1.4.6</a><time datetime="2026-06-18">2026-06-18</time></td>
+          <td>2026-06-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/suggest/releases/tag/1.4.5">1.4.5</a><time datetime="2025-02-20">2025-02-20</time></td>
+          <td>2025-02-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/suggest/releases/tag/1.4.4">1.4.4</a><time datetime="2024-11-16">2024-11-16</time></td>
+          <td>2024-11-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/suggest/releases/tag/1.4.3">1.4.3</a><time datetime="2024-09-07">2024-09-07</time></td>
+          <td>2024-09-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/suggest/releases/tag/1.4.2">1.4.2</a><time datetime="2023-07-10">2023-07-10</time></td>
+          <td>2023-07-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/suggest/releases/tag/1.4.1">1.4.1</a><time datetime="2023-05-12">2023-05-12</time></td>
+          <td>2023-05-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/suggest/releases/tag/1.4.0">1.4.0</a><time datetime="2023-03-02">2023-03-02</time></td>
+          <td>2023-03-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/suggest/releases/tag/v.13">v.13</a><time datetime="2023-01-15">2023-01-15</time></td>
+          <td>2023-01-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/suggest/releases/tag/v1.2">v1.2</a><time datetime="2022-12-08">2022-12-08</time></td>
+          <td>2022-12-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/suggest/releases/tag/v1.1">v1.1</a><time datetime="2021-01-14">2021-01-14</time></td>
+          <td>2021-01-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/c-blake/suggest/releases/tag/v1.0">v1.0</a><time datetime="2021-01-14">2021-01-14</time></td>
+          <td>2021-01-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/c-blake/suggest/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-high-level-usage">High Level Usage:</h1>
 <p>Given a dictionary file with term frequency/probability like:</p>
-<pre>  <code>the 23135851162
+<pre><code>the 23135851162
 of 13151942776
 and 12997637966
 to 12136980858
 ...
 </code></pre>
 <p>(or even just one column, such as the SOWPODS scrabble dictionary), you
-just &quot;compile&quot; a dictionary with:</p>
-<pre>  <code>suggest update -d2 -iMY_DICT_FILE -p/tmp/p
+just "compile" a dictionary with:</p>
+<pre><code>suggest update -d2 -iMY_DICT_FILE -p/tmp/p
 </code></pre>
 <p>(suggest.update is also pretty simple if you want to write your own..) and
 then do something like <code>suggest q -p/tmp/p myMispelling anotherWord..</code> from
 the command-line.  From Nim code, it would look more like:</p>
-<pre>  <code class="language-Nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">suggest</span></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">maybe</span>(<span class="ide">prefix</span><span class="op">=</span><span class="str">&quot;/tmp/p&quot;</span>, <span class="ide">badWord</span><span class="op">=</span><span class="str">&quot;slugde&quot;</span>, <span class="ide">dmax</span><span class="op">=</span><span class="num">2</span>,</div></div><div class="line"><div class="line-content">           <span class="ide">kind</span><span class="op">=</span><span class="ide">osa</span>, <span class="ide">matches</span><span class="op">=</span><span class="num">6</span>): <span class="ide">seq</span>[<span class="ide">string</span>] <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">s</span> <span class="op">=</span> <span class="ide">suggest</span><span class="op">.</span><span class="ide">open</span>(<span class="ide">prefix</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">result</span> <span class="op">=</span> <span class="ide">s</span><span class="op">.</span><span class="ide">suggestions</span>(<span class="ide">badWord</span>, <span class="ide">dmax</span>, <span class="ide">kind</span>, <span class="ide">matches</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">s</span><span class="op">.</span><span class="ide">close</span></div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">maybe</span>() <span class="com"># @[&quot;sludge&quot;, &quot;slide&quot;, ..]</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> suggest
+<span class="hljs-keyword">proc</span> maybe(prefix=<span class="hljs-string">"/tmp/p"</span>, badWord=<span class="hljs-string">"slugde"</span>, dmax=<span class="hljs-number">2</span>,
+           kind=osa, matches=<span class="hljs-number">6</span>): <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] =
+  <span class="hljs-keyword">var</span> s = suggest.open(prefix)
+  <span class="hljs-built_in">result</span> = s.suggestions(badWord, dmax, kind, matches)
+  s.close
+echo maybe() <span class="hljs-comment"># @["sludge", "slide", ..]</span></code></pre>
 <p>In light of subsequent analysis, you may also just want to <code>import suggest</code>,
-scan a dictionary &quot;however&quot; &amp; use <code>myersCompile, levenshtein|optimStrAlign</code>.
-That is likely &quot;fast enough&quot; with no preprocessed/compiled dictionary and is
-<em>easily</em> parallelized (just segment your file into N threads chunks with, e.g.
-<code>cligen/mslice.nSplit</code> &amp; handle each, not unlike <code>adix/tests/wf.nim</code>).  There
-are also other notions in <code>cligen/textUt.distDamerau</code> and <code>hldiff/edits</code>.</p>
-<h1>More Detailed Analysis:</h1>
-<h2>Architecture</h2>
-<p>This is a from-scratch implementation in Nim of Wolf Garbe&apos;s Symmetric Delete
+scan a dictionary "however" &amp; use <code>myersCompile, levenshtein|optimStrAlign</code>.
+That is likely "fast enough" with a dictionary no more preprocessed than being
+sorted by use frequency and is <em>easily</em> parallelized with perfect linear scale
+up (just segment your file into N chunks with, e.g. <code>cligen/mslice.nSplit</code> &amp;
+handle each, not unlike <code>adix/tests/wf.nim</code>).  There are also other notions in
+<code>cligen/textUt.distDamerau</code> and <code>hldiff/edits</code>.</p>
+<h1 id="readme-more-detailed-analysis">More Detailed Analysis:</h1>
+<h2 id="readme-architecture">Architecture</h2>
+<p>This is a from-scratch implementation in Nim of Wolf Garbe's Symmetric Delete
 Algorithm for correct spelling suggestions.  It is identical, in essence, to
-Variation 1 of Mor &amp; Fraenkel 1982 &quot;A Hash Code Method for Detecting and
-Correcting Spelling Errors&quot; (DOI 10.1145/358728.358752).</p>
+Variation 1 of Mor &amp; Fraenkel 1982 "A Hash Code Method for Detecting and
+Correcting Spelling Errors" (DOI 10.1145/358728.358752).</p>
 <p>The basic idea is easy: corpus words within edit distance N of a query can only
 be <em>at most</em> N units longer or N units shorter and the shorter must be derived
 from deletes of longer strings.  So, build a map from all shortenings to all
@@ -122,8 +327,8 @@ corpus words which generate them.  When queried with a string, we can then
 lookup all possible edits lengthening the query into a corpus word.  We also
 on-the-fly compute all shortenings of a query (&amp; shortenings of lengthenings,
 though Mor &amp; Fraenkel neglects mentioning this).  From the union of all sets,
-we filter &quot;maybe within N edits of a corpus word&quot; to &quot;actually within N edits&quot;.
-The filter can be any &quot;distance&quot; successfully bounded by N-indels.</p>
+we filter "maybe within N edits of a corpus word" to "actually within N edits".
+The filter can be any "distance" successfully bounded by N-indels.</p>
 <p>If it helps your mental model/image, this idea is like Monte Carlo numerical
 integration of shapes within easy bounding boxes (but this is deterministic &amp;
 points which pass are reported, not just counted) or importance sampling in
@@ -133,35 +338,40 @@ space to make a lengthenings table - comparable to <em>thousands</em> of linear 
 of a large-ish correct word corpus.  So, it is a useful strategy if you A) can
 save the big map to disk <strong>and very</strong> efficiently load it <strong>and/or</strong> B) have
 <strong>many</strong> queries to amortize build costs over.  Rebuilding is lame (though what
-almost every other SymSpell impl does) while &quot;real&quot; DB query latency is hostile.
-So, this module does an efficient external file format with five files to &quot;mmap
-&amp; go&quot;:</p>
-<pre>  <code>A .tabl pointing to (keyIx-&gt;varlen.keys, .sugg=varlen[array[CNo]])
+almost every other SymSpell impl does) while "real" DB query latency is hostile.
+So, this module does an efficient external file format with five files to "mmap
+&amp; go":</p>
+<pre><code>A .tabl pointing to (keyIx-&gt;varlen.keys, .sugg=varlen[array[CNo]])
 and a .meta(ix,cnt) file pointing to varlen .corp.
 </code></pre>
 <p><code>varlen[arr[CNo]]</code> is an typical allocation arena with early entries the heads
 of per-list-size free lists.  The reason for 5 files not 1 is mostly just for
 dynamic updating convenience, letting the file system allocate/grow each file
 as needed.</p>
-<h2>Background</h2>
+<h2 id="readme-background">Background</h2>
 <p>I originally wrote this to understand and perhaps debunk SymSpell, though the
 work has (sort of) validated it.  Or not.  Let you, dear reader, be the judge.
-I think that I have at least found information I didn&apos;t see elsewhere that
+I think that I have at least found information I didn't see elsewhere that
 brackets its applicability which is worth letting people know about.  In
 particular, SymSpell offers only modest speed-up vs-linear scan at large
-(4,5,..) edit distances of a medium-sized (40 kWord) corpus, as shown in <img src="https://raw.githubusercontent.com/c-blake/suggest/master/scanVsymspellD5.png" style="max-width: 100%;" alt="this plot." />This does roughly contradict Garbe&apos;s &quot;large distance, large dictionary&quot; sales
+(4,5,..) edit distances of a medium-sized (40 kWord) corpus, as shown in <img src="https://raw.githubusercontent.com/c-blake/suggest/master/scanVsymspellD5.png" alt="this
+plot." loading="lazy" />
+This does roughly contradict Garbe's "large distance, large dictionary" sales
 pitch.  False positive rates for d&gt;3 probably makes that regime less interesting
-in natural language settings.  Still, SymSpell benefit remains <em>  <strong>only 7.3x-ish
-for 80 kWord @d=3</strong></em> which is not great.  Indeed, <strong>parallel</strong> storage &amp;
-processing optimizations on both linear scan and SymSpell querying <strong>might even
-nullify</strong> such a small advantage (the linear case has easily ensured work
-independence while SymSpell has plausibly high L3 cache competition.)</p>
-<h2>Experimental Set Up and Basics</h2>
-<p>The basic experimental set up is to use &quot;frequency_dictionary_en_82_765.txt&quot;
-from the SymSpell repository as our input.  We create synthetic &quot;batches of
-typos&quot; by sampling words from that very same distribution and then deleting one
+in natural language settings.</p>
+<p>Still, SymSpell benefit remains <em><strong>only 7.3x-ish for 80 kWord @d=3</strong></em> which is
+not great.  Indeed, <strong>&gt;8X parallel</strong> storage &amp; processing optimizations
+available today applied to both linear scan and SymSpell querying would <em>very
+likely</em> make the <strong>linear scan strongly beat SymSpell</strong>.  It is easy to see why.
+The linear case has easily ensured work independence while SymSpell has
+plausibly very high L3 cache competition (since the misspelling dictionaries are
+<em>so</em> much larger than typical L3s for even d=1).</p>
+<h2 id="readme-experimental-set-up-and-basics">Experimental Set Up and Basics</h2>
+<p>The basic experimental set up is to use "frequency_dictionary_en_82_765.txt"
+from the SymSpell repository as our input.  We create synthetic "batches of
+typos" by sampling words from that very same distribution and then deleting one
 or more random characters.  Create 2000 synthetic batches and feed these into a
-&apos;compare&apos; mode of &apos;suggest&apos; that times both a linear scan approach and an mmap &amp;
+'compare' mode of 'suggest' that times both a linear scan approach and an mmap &amp;
 query SymSpell approach.  The averages should thus be pretty representative.
 Batch size of 6 typos per document/user interaction felt about right, but typo
 rates probably vary a lot.  The script is provided for users wanting to study
@@ -169,13 +379,14 @@ how things vary.  The error bars are the standard deviation of the mean.  The
 distribution is wide with 95th percentile times often 4X the 5th percentile.</p>
 <p>Both linear scanning and SymSpell querying have an additional optimization of
 shrinking the max distance passed to optimized edit distance calculators once
-&quot;enough&quot; correct suggestions have been found at lesser distances.  This can
+"enough" correct suggestions have been found at lesser distances.  This can
 speed up such distance computations somewhat, especially for linear scans of
 short words near popular portions of word-space or when very few matches are
 requested.</p>
 <p>You can see the general scaling of SymSpell costs with max distance and
-vocabulary size from <img src="https://raw.githubusercontent.com/c-blake/suggest/master/scanVsymspell4k.png" style="max-width: 100%;" alt="this plot." /></p>
-<h2>System Layer Stress Test</h2>
+vocabulary size from <img src="https://raw.githubusercontent.com/c-blake/suggest/master/scanVsymspell4k.png" alt="this
+plot." loading="lazy" /></p>
+<h2 id="readme-system-layer-stress-test">System Layer Stress Test</h2>
 <p>Along the way, I also found that SymSpell is a pretty good stress test for a
 some system-layer functionality - in particular memory allocators, string hash
 functions, and even virtual memory operation.  Indeed, unless you really need
@@ -183,26 +394,26 @@ that last 10x-50x speed boost from 100s of microseconds to 10s of microseconds,
 it is likely not advisable to try to implement SymSpell (at least without the
 systems layer warnings in this README).  A simple linear scan of a corpus which
 has been pre-sorted by descending recommendation order is fast enough and very
-simple - you needn&apos;t even sort results.  You simply bin them by edit distance.</p>
+simple - you needn't even sort results.  You simply bin them by edit distance.</p>
 <p>For the curious about the systems layer problems, sensitivity to string hash
 functions is perhaps the most obvious.  Because each key in the main table is
 formed by 1-deletions (and more) of other keys the amount of key similarity is
-an almost hash-attack level end-point.  One doesn&apos;t quite need cryptographically
-secure hash functions, but almost any &quot;weak but fast&quot; will be defeated.  The
+an almost hash-attack level end-point.  One doesn't quite need cryptographically
+secure hash functions, but almost any "weak but fast" will be defeated.  The
 symptom is the usual one - long collision chains and slow operations on what is
 usually a gigantic table.  My timing results use a variant of the late Robert
-Uzgalis&apos; BuzHash that runs in (1.75 cycles + 0.63 cycles/byte).  The default Nim
+Uzgalis' BuzHash that runs in (1.75 cycles + 0.63 cycles/byte).  The default Nim
 hash also works all right, but will have not quite as good numbers.  (For one,
-it&apos;s 4.3cyc+4.2 cyc/byte, but also not quite as randomizing.)  I tried hard to
+it's 4.3cyc+4.2 cyc/byte, but also not quite as randomizing.)  I tried hard to
 have SymSpell be cast in the best light possible here, and that meant using the
 best hash.  Similarly, I did not try to implement the prefix optimization that
-https://github.com/wolfgarbe/symspell discusses which slows things down a little
+<a href="https://github.com/wolfgarbe/symspell">https://github.com/wolfgarbe/symspell</a> discusses which slows things down a little
 at some significant memory savings. { In the years since I first wrote this, the
 default Nim hash has been updated to a faster, higher output entropy 32-bit
 murmur hash. }</p>
 <p>The memory allocator problem comes from a long-tailed distribution of how many
-&quot;correct suggestions&quot; any given typo has.  The distribution shape defeats most
-attempts to &quot;speed-up&quot; memory allocators with, say, &quot;power of two&quot; spaced region
+"correct suggestions" any given typo has.  The distribution shape defeats most
+attempts to "speed-up" memory allocators with, say, "power of two" spaced region
 sizes.  Almost any spacing besides the minimal one results in very low space
 utilization by suggestion lists.  Indeed, an early non-persistent version of the
 code blew up most GCs that Nim offers.  Only the Boehm-Demers-Weiser garbage
@@ -211,15 +422,17 @@ Thankfully, minimal spacing is fast enough and we get 70% utilization or so.</p>
 <p>Finally, while 4096 byte virtual memory pages are rarely a performance obstacle,
 the size and access pattern of SymSpell queries is particularly hostile to use
 from a fresh mmap.  For larger dictionaries and distances &lt;=~ 3, using 2M pages
-so-called &quot;huge TLB&quot; pages resulted in &gt;2x speed-ups for a &quot;fresh mapping&quot;, as
-can be seen in <img src="https://raw.githubusercontent.com/c-blake/suggest/master/4kVs2M.png" style="max-width: 100%;" alt="this graph" />That relative speed-up of large pages does owe to the small absolute time
+so-called "huge TLB" pages resulted in &gt;2x speed-ups for a "fresh mapping", as
+can be seen in <img src="https://raw.githubusercontent.com/c-blake/suggest/master/4kVs2M.png" alt="this
+graph" loading="lazy" />
+That relative speed-up of large pages does owe to the small absolute time
 SymSpell queries take, of course, but still indicates many non-local 4k page
 accesses (which will become relevant in later discussion).</p>
-<h2>Build/Compile Time</h2>
+<h2 id="readme-buildcompile-time">Build/Compile Time</h2>
 <p>It also bears mentioning that table building time is still costly in this fairly
 optimized implementation.  When using a Linux tmpfs RAM filesystem the resource
 usage looks like this:</p>
-<pre>  <code>maxDist dt(sec) size(bytes) Misspells  dt(sec)Presized
+<pre><code>maxDist dt(sec) size(bytes) Misspells  dt(sec)Presized
    1      0.182  19,456,529    647786   0.141
    2      0.957  76,853,412   2562636   0.710
    3      3.203 175,542,825   6852017   2.589
@@ -229,22 +442,22 @@ usage looks like this:</p>
 <p>The final column is for when the table is clairvoyantly pre-sized perfectly to
 avoid hash table resizes.  Some reasonably precise formula for the number of
 delete misspellings for a given (corpus, distance) might be able to provide this
-modest speed-up systematically.  It is also unlikely that &quot;less persistent&quot;
+modest speed-up systematically.  It is also unlikely that "less persistent"
 implementations can achieve much better build times.</p>
 <p>Garbe claims significant space reduction for modest slow downs which might also
 help build times.  About a 10x space reduction seems available using ideas from
-Karch, Luxen, &amp; Sanders 2008 (https://arxiv.org/abs/1008.1191v2) following the
-work of Bocek, Hunt, &amp; Stiller 2007 (https://fastss.csg.uzh.ch/ifi-2007.02.pdf).</p>
-<p>The main take-away though, is just making concrete my &quot;long time and a lot of
-space&quot; from the introductory paragraphs.  This puts real pressure on saving the
+Karch, Luxen, &amp; Sanders 2008 (<a href="https://arxiv.org/abs/1008.1191v2">https://arxiv.org/abs/1008.1191v2</a>) following the
+work of Bocek, Hunt, &amp; Stiller 2007 (<a href="https://fastss.csg.uzh.ch/ifi-2007.02.pdf">https://fastss.csg.uzh.ch/ifi-2007.02.pdf</a>).</p>
+<p>The main take-away though, is just making concrete my "long time and a lot of
+space" from the introductory paragraphs.  This puts real pressure on saving the
 answer of this build, especially for larger dictionaries with longer words.  One
 really does need thousands of future queries before the investment in build time
-pays off in query performance.  This natural &quot;save the answer on disk&quot; response
+pays off in query performance.  This natural "save the answer on disk" response
 to slow builds begs the question of cold-cache performance (say after a reboot),
 though folks familiar with systems under load might have lept to it.</p>
-<h2>Hot vs. Cold Cache; aka Average vs Worst-ish Case</h2>
-<p>To clarify the sense of &quot;coldness&quot; here, I mean only worst case run-times for
-queries on efficiently constructed tables.  The &quot;complexity theory&quot; worst case
+<h2 id="readme-hot-vs-cold-cache-aka-average-vs-worst-ish-case">Hot vs. Cold Cache; aka Average vs Worst-ish Case</h2>
+<p>To clarify the sense of "coldness" here, I mean only worst case run-times for
+queries on efficiently constructed tables.  The "complexity theory" worst case
 (with, e.g., an attack on the hash) is so slow as to invalidate the entire table
 approach if it a real concern.</p>
 <p>For a linear scan of just the corpus file, it is only 752,702 bytes and can be
@@ -260,11 +473,13 @@ or about 17.5 ms - not great but under 100X slower than a fast NVMe time.
 Getting suggestions for multiple words can easily share that IO as well, making
 amortized per-word time for batch-of-6-typos more like 3 ms.  Meanwhile, just
 one cold-cache SymSpell query on freshly opened data files could take 100s of
-random accesses or <em>  <strong>seconds</strong></em> (at 10 ms latencies).</p>
+random accesses or <em><strong>seconds</strong></em> (at 10 ms latencies).</p>
 <p>We can measure this cost directly via <code>getrusage</code> instrumentation to measure
 minor page faults.  <code>suggest iquery</code> does this.  In a cold cache scenario,
 these would all be major 10 ms-ish faults with very little locality.  Results
-for a sample of 10,000 typos at various distances are <img src="https://raw.githubusercontent.com/c-blake/suggest/master/randAcc.png" style="max-width: 100%;" alt="this graph" />We see that for the fairly relevant d=3, 5% of the time there are 200+ accesses
+for a sample of 10,000 typos at various distances are <img src="https://raw.githubusercontent.com/c-blake/suggest/master/randAcc.png" alt="this
+graph" loading="lazy" />
+We see that for the fairly relevant d=3, 5% of the time there are 200+ accesses
 and 1% of the time there are 373 accesses which translate to 2..4 seconds at 10
 ms / access, 100..200x the 17.5 ms of a cold-cache linear scan.  Running this
 measurement against an actual 10 ms-slow device would be quite slow.  This 10,000
@@ -272,13 +487,13 @@ sample case did 2870453 faults, which would be 287045 seconds which is 80 hours.
 Even a 1000 sample case would take a good fraction of a day.</p>
 <p>While multiple words in a linear scan share IO perfectly, this is not the case
 for the random access pattern of SymSpell IO.  For the first batch of 6 off a
-cold cache, a <em>  <strong>fraction of a minute</strong></em> is conceivable for SymSpell and not
+cold cache, a <em><strong>fraction of a minute</strong></em> is conceivable for SymSpell and not
 very conceivable for a linear scan.  Indeed, if multiple words are expected, the
 wisest SymSpell IO strategy is to get all the data paged into RAM via streaming
 IO (only 1.75 sec for the d=3 case @100 MB/s) before running queries.</p>
-<p>This cold-cache scenario is yet another &quot;system layer performance fragility&quot; of
-SymSpell.  Notice that linear scan&apos;s order 10s of ms cold-cache can now be 100x
-faster than SymSpell&apos;s seconds.  Indeed the probability is order 50% that the
+<p>This cold-cache scenario is yet another "system layer performance fragility" of
+SymSpell.  Notice that linear scan's order 10s of ms cold-cache can now be 100x
+faster than SymSpell's seconds.  Indeed the probability is order 50% that the
 first typo query will be 25x slower or worse than a linear scan as well as this
 time being in end-user noticeable regimes.  Faster storage than 10 ms + 1e-5
 ms/MB storage like SSDs and NVMe is more common these days, but even so..to keep
@@ -287,98 +502,38 @@ SymSpell a performance winner in deployment, one must ensure cached pages.</p>
 implementations in execution environments where swap/page files are possible.
 Competition for memory is usually beyond the control of the authors of any
 single components.  Pre-paging non-persistent data can be more involved than
-&quot;cat spell.* &gt; /dev/null&quot; as in a persistent variant.  SymSpell&apos;s large memory
+"cat spell.* &gt; /dev/null" as in a persistent variant.  SymSpell's large memory
 requirements make it likely one of the fiercer memory competitors.</p>
 <p>There are of course system facilities to help with this problem such as <code>mlock</code>
 and <code>MAP_LOCKED</code> and such (also a bit easier to use with persistent files than
-volatile &quot;language runtime&quot; data structures), if the developer even thinks to
+volatile "language runtime" data structures), if the developer even thinks to
 use them. [ They may also require <code>CAP_IPC_LOCK</code> or superuser privileges. ]</p>
-<h2>Conclusion</h2>
-<p>The TL;DR?  While a well-implemented SymSpell with a well guarded deployment
-environment can indeed be always faster <em>on average</em> than a similarly well done
-linear scan, it is far more &quot;performance risky&quot; without a variety of cautions.
-It may be 10-100x faster than a linear scan in some hot cache circumstances or
-10-100x slower in cold-cache/worst case circumstances.  Meanwhile, a cold-cache
-linear scan might be only about 20x worse than a hot-cache linear scan while for
-SymSpell cold vs hot could be 10000x different.  In those terms, SymSpell is
-500x more performance risky than a linear scan, not even considering things like
-allocator and hash function implementation risk and parallelization.</p>
-<p>The TL;DR;DR?  &quot;YMMV from hell&quot;.  ;-)</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<h2 id="readme-conclusion">Conclusion</h2>
+<p>The TL;DR?  A well-implemented SymSpell with a strong deployment environment
+<em>can</em> be always faster <em>on average</em> than a similarly well done <em>single core</em>
+linear scan, BUT it is far more "performance risky" without a variety of
+cautions.  It may be 10-100x faster than a linear scan in some hot cache
+circumstances or 10-100x slower in cold-cache/worst case circumstances.
+Meanwhile, a cold-cache linear scan might be only about 20x worse than a
+hot-cache linear scan while for SymSpell cold vs hot could be 10000x different.
+In those terms, SymSpell is 500x more performance risky than a linear scan, not
+even considering things like allocators, hash function implementation risk, and
+parallelization.</p>
+<p>The TL;DR;DR?  "YMMV from hell".  ;-)</p>
 
-                
-                    <p> <a href="https://github.com/c-blake/suggest.git">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

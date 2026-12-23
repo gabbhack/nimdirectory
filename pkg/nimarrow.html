@@ -1,129 +1,273 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>nimarrow · Nim Package Directory</title>
+  <meta name="description" content="apache arrow bindings for nim">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/nimarrow.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="nimarrow · Nim Package Directory">
+  <meta property="og:description" content="apache arrow bindings for nim">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/nimarrow.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nimarrow.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="nimarrow · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="nimarrow · Nim Package Directory">
+  <meta name="twitter:description" content="apache arrow bindings for nim">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nimarrow.jpg">
+  <meta name="twitter:image:alt" content="nimarrow · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">nimarrow</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">data</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">format</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">arrow</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">parquet</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">apache arrow bindings for nim</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install nimarrow" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nimarrow"
+           data-pagefind-sort="catalog:1607" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">nimarrow</h1>
+      <span class="version">0.1.3</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>apache arrow bindings for nim</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=data">data</a>
+      
+        <a class="tag" href="/?tag=format">format</a>
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+        <a class="tag" href="/?tag=arrow">arrow</a>
+      
+        <a class="tag" href="/?tag=parquet">parquet</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><p><a href="https://github.com/emef/nimarrow/actions/workflows/ci.yaml">  <img src="https://github.com/emef/nimarrow/actions/workflows/ci.yaml/badge.svg" style="max-width: 100%;" alt="nimarrow CI" /></a> <a href="https://opensource.org/licenses/Apache-2.0">  <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" style="max-width: 100%;" alt="License" /></a> <img src="https://img.shields.io/badge/stability-experimental-orange.svg" style="max-width: 100%;" alt="Stability" /></p>
-<h1>nimarrow - libarrow bindings for nim</h1>
-<p>  <a href="https://emef.github.io/nimarrow/theindex.html">API Documentation</a></p>
-<p>&quot;<a href="https://arrow.apache.org/">Apache Arrow</a> defines a language-independent columnar memory format for flat and hierarchical data, organized for efficient analytic operations on modern hardware like CPUs and GPUs. The Arrow memory format also supports zero-copy reads for lightning-fast data access without serialization overhead.&quot;</p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use nimarrow">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install nimarrow">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/emef/nimarrow">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Matt Forbes</dd>
+          <dt>Owner</dt> <dd>emef</dd>
+          <dt>License</dt> <dd>Apache-2.0</dd>
+          <dt>Last commit</dt> <dd>2021-07-08</dd>
+          <dt>Stars</dt> <dd>26</dd>
+          
+          <dt>Forks</dt> <dd>2</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/emef/nimarrow/blob/HEAD/nimarrow.nimble">nimarrow.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/emef/nimarrow/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/emef/nimarrow/stargazers">26</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/emef/nimarrow/forks">2</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/emef/nimarrow/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/emef/nimarrow/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2021-06-22. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 13</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 50 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 13. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2021: 13</title></rect>
+        
+          <rect x="11" y="69" width="8" height="31"><title>2022: 4</title></rect>
+        
+          <rect x="21" y="46" width="8" height="54"><title>2023: 7</title></rect>
+        
+          <rect x="31" y="92" width="8" height="8"><title>2024: 1</title></rect>
+        
+          <rect x="41" y="85" width="8" height="15"><title>2025: 2</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2021</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2021</dt><dd>13</dd><dt>2022</dt><dd>4</dd><dt>2023</dt><dd>7</dd><dt>2024</dt><dd>1</dd><dt>2025</dt><dd>2</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <p><a href="https://github.com/emef/nimarrow/actions/workflows/ci.yaml"><img src="https://github.com/emef/nimarrow/actions/workflows/ci.yaml/badge.svg" alt="nimarrow CI" loading="lazy" /></a> <a href="https://opensource.org/licenses/Apache-2.0"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License" loading="lazy" /></a> <img src="https://img.shields.io/badge/stability-experimental-orange.svg" alt="Stability" loading="lazy" /></p>
+<h1 id="readme-nimarrow---libarrow-bindings-for-nim">nimarrow - libarrow bindings for nim</h1>
+<p><a href="https://emef.github.io/nimarrow/theindex.html">API Documentation</a></p>
+<p>"<a href="https://arrow.apache.org/">Apache Arrow</a> defines a language-independent columnar memory format for flat and hierarchical data, organized for efficient analytic operations on modern hardware like CPUs and GPUs. The Arrow memory format also supports zero-copy reads for lightning-fast data access without serialization overhead."</p>
 <p><code>nimarrow</code> provides an ergonomic nim interface to the lower level libarrow c api.</p>
-<h1>Dependencies</h1>
+<h1 id="readme-dependencies">Dependencies</h1>
 <p><code>nimarrow</code> depends on the package <code>nimarrow_glib</code> which provides bindings to the  libarrow-glib and libparquet-glib shared libraries. See the <a href="https://github.com/emef/nimarrow_glib/#installation-notes">installation notes</a> for instructions on how to install those libraries.</p>
-<h1>Project Status</h1>
+<h1 id="readme-project-status">Project Status</h1>
 <p>This library is still a WIP and will be developed alongside the <a href="https://github.com/emef/nimarrow_glib/">nimarrow_glib</a> library which exposes the libarrow-glib c API.</p>
 <ul>
-<li>[x] arrays (with Option support)</li>
-<li>[ ] date/timestamp/decimal types</li>
-<li>[x] tables</li>
-<li>[x] parquet read/write</li>
-<li>[x] typed API (without Option support)</li>
-<li>[ ] typed API (with Option support)</li>
-<li>[ ] IPC format</li>
+<li><input checked disabled="disabled" type="checkbox" /> arrays (with Option support)</li>
+<li><input disabled="disabled" type="checkbox" /> date/timestamp/decimal types</li>
+<li><input checked disabled="disabled" type="checkbox" /> tables</li>
+<li><input checked disabled="disabled" type="checkbox" /> parquet read/write</li>
+<li><input checked disabled="disabled" type="checkbox" /> typed API (without Option support)</li>
+<li><input disabled="disabled" type="checkbox" /> typed API (with Option support)</li>
+<li><input disabled="disabled" type="checkbox" /> IPC format</li>
 </ul>
-<h1>Code Samples</h1>
-<h2>Arrays</h2>
+<h1 id="readme-code-samples">Code Samples</h1>
+<h2 id="readme-arrays">Arrays</h2>
 <p>An ArrowArray[T] is simply a 1D array of type T. It manages its own data on the heap in 64byte-aligned buffers to interop with the libarrow-glib c API.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">options</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nimarrow</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">arr</span> <span class="op">=</span> <span class="ide">newArrowArray</span>[<span class="ide">int32</span>](<span class="op">@</span>[<span class="num">1&apos;i32</span>, <span class="num">2&apos;i32</span>, <span class="num">3&apos;i32</span>])</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">arr</span>[<span class="num">0</span>] <span class="op">==</span> <span class="num">1&apos;i32</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="op">@</span><span class="ide">arr</span> <span class="op">==</span> <span class="op">@</span>[<span class="num">1&apos;i32</span>, <span class="num">2&apos;i32</span>, <span class="num">3&apos;i32</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># can take a slice of an existing array, returning a view (no copy).</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">s</span> <span class="op">=</span> <span class="ide">arr</span>[<span class="num">1.</span><span class="op">.</span><span class="num">3</span>]</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="op">@</span><span class="ide">s</span> <span class="op">==</span> <span class="op">@</span>[<span class="num">2&apos;i32</span>, <span class="num">3&apos;i32</span>]</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># use array builders to avoid creating a copy of the data, .build()</span></div></div><div class="line"><div class="line-content"><span class="com"># transfers ownership of its buffer into the newly-created array.</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">builder</span> <span class="op">=</span> <span class="ide">newArrowArrayBuilder</span>[<span class="ide">int64</span>]()</div></div><div class="line"><div class="line-content"><span class="ide">builder</span><span class="op">.</span><span class="ide">add</span> <span class="num">1&apos;i64</span></div></div><div class="line"><div class="line-content"><span class="ide">builder</span><span class="op">.</span><span class="ide">add</span> <span class="num">2&apos;i64</span></div></div><div class="line"><div class="line-content"><span class="ide">builder</span><span class="op">.</span><span class="ide">add</span> <span class="ide">none</span>(<span class="ide">int64</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">withNulls</span> <span class="op">=</span> <span class="ide">builder</span><span class="op">.</span><span class="ide">build</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># nulls show up as 0, must check isNullAt(i)</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="op">@</span><span class="ide">withNulls</span> <span class="op">==</span> <span class="op">@</span>[<span class="num">1&apos;i64</span>, <span class="num">2&apos;i64</span>, <span class="num">0&apos;i64</span>]</div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">withNulls</span><span class="op">.</span><span class="ide">isNullAt</span>(<span class="num">2</span>)</div></div>  </code></pre>
-<h2>Tables</h2>
+<pre><code><span class="hljs-keyword">import</span> options
+<span class="hljs-keyword">import</span> nimarrow
+
+<span class="hljs-keyword">let</span> arr = newArrowArray[<span class="hljs-type">int32</span>](@[<span class="hljs-number">1'i32</span>, <span class="hljs-number">2'i32</span>, <span class="hljs-number">3'i32</span>])
+doAssert arr[<span class="hljs-number">0</span>] == <span class="hljs-number">1'i32</span>
+doAssert @arr == @[<span class="hljs-number">1'i32</span>, <span class="hljs-number">2'i32</span>, <span class="hljs-number">3'i32</span>]
+
+<span class="hljs-comment"># can take a slice of an existing array, returning a view (no copy).</span>
+<span class="hljs-keyword">let</span> s = arr[<span class="hljs-number">1</span>..<span class="hljs-number">3</span>]
+doAssert @s == @[<span class="hljs-number">2'i32</span>, <span class="hljs-number">3'i32</span>]
+
+<span class="hljs-comment"># use array builders to avoid creating a copy of the data, .build()</span>
+<span class="hljs-comment"># transfers ownership of its buffer into the newly-created array.</span>
+<span class="hljs-keyword">let</span> builder = newArrowArrayBuilder[<span class="hljs-type">int64</span>]()
+builder.add <span class="hljs-number">1'i64</span>
+builder.add <span class="hljs-number">2'i64</span>
+builder.add none(<span class="hljs-type">int64</span>)
+<span class="hljs-keyword">let</span> withNulls = builder.build()
+
+<span class="hljs-comment"># nulls show up as 0, must check isNullAt(i)</span>
+doAssert @withNulls == @[<span class="hljs-number">1'i64</span>, <span class="hljs-number">2'i64</span>, <span class="hljs-number">0'i64</span>]
+doAssert withNulls.isNullAt(<span class="hljs-number">2</span>)</code></pre>
+<h2 id="readme-tables">Tables</h2>
 <p>An ArrowTable is an ordered collection of named arrays (columns). Each column name and type is described by its ArrowField, and an ArrowSchema describes all of the columns in a table.</p>
-<p>To construct a table, we use an ArrowTableBuilder which is constructed with the intended schema. Each column&apos;s data must then be added to the builder in the order specified by the schema. Creating a table does not copy any of the column data, it will share the internal buffers of the arrays used to construct it.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nimarrow</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Schema will be (a: int32, b: string)</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">field1</span> <span class="op">=</span> <span class="ide">newArrowField</span>(<span class="str">&quot;a&quot;</span>, <span class="ide">int32</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">field2</span> <span class="op">=</span> <span class="ide">newArrowField</span>(<span class="str">&quot;b&quot;</span>, <span class="ide">string</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">schema</span> <span class="op">=</span> <span class="ide">newArrowSchema</span>(<span class="op">@</span>[<span class="ide">field1</span>, <span class="ide">field2</span>])</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Column data for the described fields in the schema.</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">data1</span> <span class="op">=</span> <span class="ide">newArrowArray</span>(<span class="op">@</span>[<span class="num">1&apos;i32</span>, <span class="num">2&apos;i32</span>, <span class="num">3&apos;i32</span>])</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">data2</span> <span class="op">=</span> <span class="ide">newArrowArray</span>(<span class="op">@</span>[<span class="str">&quot;first&quot;</span>, <span class="str">&quot;second&quot;</span>, <span class="str">&quot;third&quot;</span>])</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Add each column to the table in order specified by the schema.</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">tableBuilder</span> <span class="op">=</span> <span class="ide">newArrowTableBuilder</span>(<span class="ide">schema</span>)</div></div><div class="line"><div class="line-content"><span class="ide">tableBuilder</span><span class="op">.</span><span class="ide">add</span> <span class="ide">data1</span></div></div><div class="line"><div class="line-content"><span class="ide">tableBuilder</span><span class="op">.</span><span class="ide">add</span> <span class="ide">data2</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">table</span> <span class="op">=</span> <span class="ide">tableBuilder</span><span class="op">.</span><span class="ide">build</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># Convert the table into string representation including</span></div></div><div class="line"><div class="line-content"><span class="com"># it&apos;s metadata and all contents.</span></div></div><div class="line"><div class="line-content"><span class="kwd">discard</span> <span class="op">$</span><span class="ide">table</span></div></div>  </code></pre>
-<h2>Basic parquet I/O</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nimarrow</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># write to a parquet file with default properties</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">table</span>: <span class="ide">ArrowTable</span> <span class="op">=</span> <span class="op">...</span></div></div><div class="line"><div class="line-content"><span class="ide">table</span><span class="op">.</span><span class="ide">toParquet</span>(<span class="str">&quot;/tmp/test.parquet&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># can specify additional writer properties</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">props</span> <span class="op">=</span> <span class="ide">newParquetWriterProps</span>(<span class="ide">compression</span>: <span class="ide">GARROW_COMPRESSION_TYPE_SNAPPY</span>)</div></div><div class="line"><div class="line-content"><span class="ide">table</span><span class="op">.</span><span class="ide">toParquet</span>(<span class="str">&quot;/tmp/test.parquet.snappy&quot;</span>, <span class="ide">props</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># read a parquet file into an arrow table</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">table</span> <span class="op">=</span> <span class="ide">fromParquet</span>(<span class="str">&quot;/tmp/test.parquet&quot;</span>)</div></div>  </code></pre>
-<h2>Typed API</h2>
+<p>To construct a table, we use an ArrowTableBuilder which is constructed with the intended schema. Each column's data must then be added to the builder in the order specified by the schema. Creating a table does not copy any of the column data, it will share the internal buffers of the arrays used to construct it.</p>
+<pre><code><span class="hljs-keyword">import</span> nimarrow
+
+<span class="hljs-comment"># Schema will be (a: int32, b: string)</span>
+<span class="hljs-keyword">let</span> field1 = newArrowField(<span class="hljs-string">"a"</span>, <span class="hljs-type">int32</span>)
+<span class="hljs-keyword">let</span> field2 = newArrowField(<span class="hljs-string">"b"</span>, <span class="hljs-type">string</span>)
+<span class="hljs-keyword">let</span> schema = newArrowSchema(@[field1, field2])
+
+<span class="hljs-comment"># Column data for the described fields in the schema.</span>
+<span class="hljs-keyword">let</span> data1 = newArrowArray(@[<span class="hljs-number">1'i32</span>, <span class="hljs-number">2'i32</span>, <span class="hljs-number">3'i32</span>])
+<span class="hljs-keyword">let</span> data2 = newArrowArray(@[<span class="hljs-string">"first"</span>, <span class="hljs-string">"second"</span>, <span class="hljs-string">"third"</span>])
+
+<span class="hljs-comment"># Add each column to the table in order specified by the schema.</span>
+<span class="hljs-keyword">let</span> tableBuilder = newArrowTableBuilder(schema)
+tableBuilder.add data1
+tableBuilder.add data2
+<span class="hljs-keyword">let</span> table = tableBuilder.build
+
+<span class="hljs-comment"># Convert the table into string representation including</span>
+<span class="hljs-comment"># it's metadata and all contents.</span>
+<span class="hljs-keyword">discard</span> $table</code></pre>
+<h2 id="readme-basic-parquet-io">Basic parquet I/O</h2>
+<pre><code><span class="hljs-keyword">import</span> nimarrow
+
+<span class="hljs-comment"># write to a parquet file with default properties</span>
+<span class="hljs-keyword">let</span> table: <span class="hljs-type">ArrowTable</span> = ...
+table.toParquet(<span class="hljs-string">"/tmp/test.parquet"</span>)
+
+<span class="hljs-comment"># can specify additional writer properties</span>
+<span class="hljs-keyword">let</span> props = newParquetWriterProps(compression: <span class="hljs-type">GARROW_COMPRESSION_TYPE_SNAPPY</span>)
+table.toParquet(<span class="hljs-string">"/tmp/test.parquet.snappy"</span>, props)
+
+<span class="hljs-comment"># read a parquet file into an arrow table</span>
+<span class="hljs-keyword">let</span> table = fromParquet(<span class="hljs-string">"/tmp/test.parquet"</span>)</code></pre>
+<h2 id="readme-typed-api">Typed API</h2>
 <p>The Typed API provides convenience methods for creating ArrowTables and
 reading/writing from parquet for a custom nim object. In order to the use
 the typed API the macro <code>registerTypedTable(T)</code> must be called for the
@@ -144,91 +288,65 @@ copied in order to convert to nim values.</p>
 </ul>
 <p>Failure to meet these criteria may lead to some strange compile errors when
 running the <code>registerTypedTable</code> macro.</p>
-<h4>Register a type for the Typed API</h4>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">  <span class="ide">CustomType</span><span class="op">*</span> <span class="op">=</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">a</span><span class="op">*:</span> <span class="ide">int32</span></div></div><div class="line"><div class="line-content">    <span class="ide">b</span><span class="op">*:</span> <span class="ide">string</span></div></div><div class="line"><div class="line-content">    <span class="ide">c</span><span class="op">*:</span> <span class="ide">uint8</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">registerTypedTable</span>(<span class="ide">CustomType</span>)</div></div>  </code></pre>
-<h4>Use a TypedBuilder to construct an ArrowTable from custom objects</h4>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com"># construct a new TypedBuilder for our type.</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">typedBuilder</span> <span class="op">=</span> <span class="ide">newTypedBuilder</span>(<span class="ide">CustomType</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># append rows to the builder using CustomType objects.</span></div></div><div class="line"><div class="line-content"><span class="ide">typedBuilder</span><span class="op">.</span><span class="ide">add</span> <span class="ide">CustomType</span>(<span class="ide">a</span>: <span class="num">0&apos;i32</span>, <span class="ide">b</span>: <span class="str">&quot;some string&quot;</span>, <span class="ide">c</span>: <span class="num">0&apos;</span><span class="ide">u8</span>)</div></div><div class="line"><div class="line-content"><span class="ide">typedBuilder</span><span class="op">.</span><span class="ide">add</span> <span class="ide">CustomType</span>(<span class="ide">a</span>: <span class="num">1&apos;i32</span>, <span class="ide">b</span>: <span class="str">&quot;another&quot;</span>, <span class="ide">c</span>: <span class="num">10&apos;</span><span class="ide">u8</span>)</div></div><div class="line"><div class="line-content"><span class="ide">typedBuilder</span><span class="op">.</span><span class="ide">add</span> <span class="ide">CustomType</span>(<span class="ide">a</span>: <span class="num">2&apos;i32</span>, <span class="ide">b</span>: <span class="str">&quot;three&quot;</span>, <span class="ide">c</span>: <span class="num">100&apos;</span><span class="ide">u8</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># build an ArrowTable from the typedBuilder.</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">tbl</span> <span class="op">=</span> <span class="ide">typedBuilder</span><span class="op">.</span><span class="ide">build</span></div></div>  </code></pre>
-<h4>Iterate over a Table, treating each row as a custom object</h4>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com"># some ArrowTable with compatible schema of CustomType.</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">tbl</span>: <span class="ide">ArrowTable</span> <span class="op">=</span> <span class="op">...</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">x</span> <span class="kwd">in</span> <span class="ide">tbl</span><span class="op">.</span><span class="ide">iter</span>(<span class="ide">CustomType</span>):</div></div><div class="line"><div class="line-content">  <span class="com"># x is a CustomType object</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="op">$</span><span class="ide">x</span></div></div>  </code></pre>
-<h4>Stream custom objects to a parquet file (writer)</h4>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com"># create a new typed parquet writer for our custom type.</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">typedWriter</span> <span class="op">=</span> <span class="ide">newTypedParquetWriter</span>[<span class="ide">CustomType</span>](<span class="str">&quot;/path/to/file.parquet&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># stream records to the parquet file.</span></div></div><div class="line"><div class="line-content"><span class="ide">typedWriter</span><span class="op">.</span><span class="ide">add</span> <span class="ide">CustomType</span>(<span class="ide">x</span>: <span class="num">0&apos;i32</span>, <span class="ide">y</span>: <span class="str">&quot;y&quot;</span>, <span class="ide">z</span>: <span class="num">0&apos;</span><span class="ide">u8</span>)</div></div><div class="line"><div class="line-content"><span class="ide">typedWriter</span><span class="op">.</span><span class="ide">add</span> <span class="ide">CustomType</span>(<span class="ide">x</span>: <span class="num">0&apos;i32</span>, <span class="ide">y</span>: <span class="str">&quot;y&quot;</span>, <span class="ide">z</span>: <span class="num">0&apos;</span><span class="ide">u8</span>)</div></div><div class="line"><div class="line-content"><span class="op">...</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># don&apos;t forget to close the parquet file or it will be corrupt!</span></div></div><div class="line"><div class="line-content"><span class="ide">typedWriter</span><span class="op">.</span><span class="ide">close</span>()</div></div>  </code></pre>
-<h4>Stream custom objects from a parquet file (reader)</h4>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com"># create a generic parquet reader for a parquet file.</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">reader</span> <span class="op">=</span> <span class="ide">newParquetReader</span>(<span class="str">&quot;/path/to/file.parquet&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># use the .iter(T) iterator to access each row as a custom type</span></div></div><div class="line"><div class="line-content"><span class="kwd">for</span> <span class="ide">x</span> <span class="kwd">in</span> <span class="ide">reader</span><span class="op">.</span><span class="ide">iter</span>(<span class="ide">CustomType</span>):</div></div><div class="line"><div class="line-content">  <span class="com"># x is a CustomType object</span></div></div><div class="line"><div class="line-content">  <span class="op">...</span></div></div>  </code></pre>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        Apache-2.0
-                    </p>
-                
+<h4 id="readme-register-a-type-for-the-typed-api">Register a type for the Typed API</h4>
+<pre><code><span class="hljs-keyword">type</span>
+  <span class="hljs-type">CustomType</span>* = <span class="hljs-keyword">object</span>
+    a*: <span class="hljs-type">int32</span>
+    b*: <span class="hljs-type">string</span>
+    c*: <span class="hljs-type">uint8</span>
 
-                
-                    <p> <a href="https://github.com/emef/nimarrow">Project website</a> </p>
-                
+registerTypedTable(<span class="hljs-type">CustomType</span>)</code></pre>
+<h4 id="readme-use-a-typedbuilder-to-construct-an-arrowtable-from-custom-objects">Use a TypedBuilder to construct an ArrowTable from custom objects</h4>
+<pre><code><span class="hljs-comment"># construct a new TypedBuilder for our type.</span>
+<span class="hljs-keyword">let</span> typedBuilder = newTypedBuilder(<span class="hljs-type">CustomType</span>)
 
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
+<span class="hljs-comment"># append rows to the builder using CustomType objects.</span>
+typedBuilder.add <span class="hljs-type">CustomType</span>(a: <span class="hljs-number">0'i32</span>, b: <span class="hljs-string">"some string"</span>, c: <span class="hljs-number">0'u8</span>)
+typedBuilder.add <span class="hljs-type">CustomType</span>(a: <span class="hljs-number">1'i32</span>, b: <span class="hljs-string">"another"</span>, c: <span class="hljs-number">10'u8</span>)
+typedBuilder.add <span class="hljs-type">CustomType</span>(a: <span class="hljs-number">2'i32</span>, b: <span class="hljs-string">"three"</span>, c: <span class="hljs-number">100'u8</span>)
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+<span class="hljs-comment"># build an ArrowTable from the typedBuilder.</span>
+<span class="hljs-keyword">let</span> tbl = typedBuilder.build</code></pre>
+<h4 id="readme-iterate-over-a-table-treating-each-row-as-a-custom-object">Iterate over a Table, treating each row as a custom object</h4>
+<pre><code><span class="hljs-comment"># some ArrowTable with compatible schema of CustomType.</span>
+<span class="hljs-keyword">let</span> tbl: <span class="hljs-type">ArrowTable</span> = ...
+
+<span class="hljs-keyword">for</span> x <span class="hljs-keyword">in</span> tbl.iter(<span class="hljs-type">CustomType</span>):
+  <span class="hljs-comment"># x is a CustomType object</span>
+  echo $x</code></pre>
+<h4 id="readme-stream-custom-objects-to-a-parquet-file-writer">Stream custom objects to a parquet file (writer)</h4>
+<pre><code><span class="hljs-comment"># create a new typed parquet writer for our custom type.</span>
+<span class="hljs-keyword">let</span> typedWriter = newTypedParquetWriter[<span class="hljs-type">CustomType</span>](<span class="hljs-string">"/path/to/file.parquet"</span>)
+
+<span class="hljs-comment"># stream records to the parquet file.</span>
+typedWriter.add <span class="hljs-type">CustomType</span>(x: <span class="hljs-number">0'i32</span>, y: <span class="hljs-string">"y"</span>, z: <span class="hljs-number">0'u8</span>)
+typedWriter.add <span class="hljs-type">CustomType</span>(x: <span class="hljs-number">0'i32</span>, y: <span class="hljs-string">"y"</span>, z: <span class="hljs-number">0'u8</span>)
+...
+
+<span class="hljs-comment"># don't forget to close the parquet file or it will be corrupt!</span>
+typedWriter.close()</code></pre>
+<h4 id="readme-stream-custom-objects-from-a-parquet-file-reader">Stream custom objects from a parquet file (reader)</h4>
+<pre><code><span class="hljs-comment"># create a generic parquet reader for a parquet file.</span>
+<span class="hljs-keyword">let</span> reader = newParquetReader(<span class="hljs-string">"/path/to/file.parquet"</span>)
+
+<span class="hljs-comment"># use the .iter(T) iterator to access each row as a custom type</span>
+<span class="hljs-keyword">for</span> x <span class="hljs-keyword">in</span> reader.iter(<span class="hljs-type">CustomType</span>):
+  <span class="hljs-comment"># x is a CustomType object</span>
+  ...</code></pre>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

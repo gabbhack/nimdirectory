@@ -1,102 +1,478 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>mummy · Nim Package Directory</title>
+  <meta name="description" content="Multithreaded HTTP + WebSocket server">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/mummy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="mummy · Nim Package Directory">
+  <meta property="og:description" content="Multithreaded HTTP + WebSocket server">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/mummy.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/mummy.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="mummy · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="mummy · Nim Package Directory">
+  <meta name="twitter:description" content="Multithreaded HTTP + WebSocket server">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/mummy.jpg">
+  <meta name="twitter:image:alt" content="mummy · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">mummy</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">web</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">http</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">server</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">websockets</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Multithreaded HTTP + WebSocket server</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install mummy" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:mummy"
+           data-pagefind-sort="catalog:1450" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">mummy</h1>
+      <span class="version">0.4.8</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Multithreaded HTTP + WebSocket server</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=web">web</a>
+      
+        <a class="tag" href="/?tag=http">http</a>
+      
+        <a class="tag" href="/?tag=server">server</a>
+      
+        <a class="tag" href="/?tag=websockets">websockets</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Mummy</h1>
-<p>  <code>nimble install mummy</code></p>
-<p>  <img src="https://github.com/guzba/mummy/workflows/Github%20Actions/badge.svg" style="max-width: 100%;" alt="Github Actions" /></p>
-<p>  <a href="https://guzba.github.io/mummy/mummy.html">API reference</a></p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use mummy">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install mummy">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/guzba/mummy">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Ryan Oldenburg</dd>
+          <dt>Owner</dt> <dd>guzba</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-04-30</dd>
+          <dt>Stars</dt> <dd>342</dd>
+          
+          <dt>Forks</dt> <dd>32</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/guzba/mummy/releases/tag/0.4.8">0.4.8</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/guzba/mummy/blob/HEAD/mummy.nimble">mummy.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (4)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.6.8</a></li>
+            
+              <li><a href="/pkg/zippy.html">zippy &gt;= 0.10.9</a></li>
+            
+              <li><a href="/pkg/webby.html">webby &gt;= 0.2.1</a></li>
+            
+              <li><a href="/pkg/crunchy.html">crunchy &gt;= 0.1.11</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (7)</summary>
+          <ul><li><a href="/pkg/rowdy.html">rowdy</a></li><li><a href="/pkg/note.html">note</a></li><li><a href="/pkg/mummy_utils.html">mummy_utils</a></li><li><a href="/pkg/pharao.html">pharao</a></li><li><a href="/pkg/jazzy.html">jazzy</a></li><li><a href="/pkg/nimctx.html">nimctx</a></li><li><a href="/pkg/sarcophagus.html">sarcophagus</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>37</span></a>
+        
+        <a href="https://github.com/guzba/mummy/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/guzba/mummy/stargazers">342</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/guzba/mummy/forks">32</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/guzba/mummy/issues">6</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/guzba/mummy/pulls">3</a></dd></div>
+  </dl>
+  <p>Repository created 2022-11-17. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 113</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 40 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 113. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2022: 113</title></rect>
+        
+          <rect x="11" y="11" width="8" height="89"><title>2023: 101</title></rect>
+        
+          <rect x="21" y="45" width="8" height="55"><title>2024: 62</title></rect>
+        
+          <rect x="31" y="79" width="8" height="21"><title>2025: 24</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2022</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2022</dt><dd>113</dd><dt>2023</dt><dd>101</dd><dt>2024</dt><dd>62</dd><dt>2025</dt><dd>24</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.4.8">0.4.8</a><time datetime="2026-04-27">2026-04-27</time></td>
+          <td>2026-04-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.4.7">0.4.7</a><time datetime="2025-06-29">2025-06-29</time></td>
+          <td>2025-06-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.4.6">0.4.6</a><time datetime="2025-04-06">2025-04-06</time></td>
+          <td>2025-04-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.4.5">0.4.5</a><time datetime="2024-10-17">2024-10-17</time></td>
+          <td>2024-10-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.4.4">0.4.4</a><time datetime="2024-10-17">2024-10-17</time></td>
+          <td>2024-10-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.4.3">0.4.3</a><time datetime="2024-10-17">2024-10-17</time></td>
+          <td>2024-10-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.4.2">0.4.2</a><time datetime="2024-05-09">2024-05-09</time></td>
+          <td>2024-05-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.4.1">0.4.1</a><time datetime="2024-02-08">2024-02-08</time></td>
+          <td>2024-02-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.4.0">0.4.0</a><time datetime="2024-02-06">2024-02-06</time></td>
+          <td>2024-02-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.3.8">0.3.8</a><time datetime="2024-02-02">2024-02-02</time></td>
+          <td>2024-02-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.3.7">0.3.7</a><time datetime="2024-01-15">2024-01-15</time></td>
+          <td>2024-01-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.3.6">0.3.6</a><time datetime="2023-12-30">2023-12-30</time></td>
+          <td>2023-12-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.3.5">0.3.5</a><time datetime="2023-10-29">2023-10-29</time></td>
+          <td>2023-10-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.3.4">0.3.4</a><time datetime="2023-08-18">2023-08-18</time></td>
+          <td>2023-08-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.3.3">0.3.3</a><time datetime="2023-08-18">2023-08-18</time></td>
+          <td>2023-08-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.3.2">0.3.2</a><time datetime="2023-06-23">2023-06-23</time></td>
+          <td>2023-06-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.3.1">0.3.1</a><time datetime="2023-06-13">2023-06-13</time></td>
+          <td>2023-06-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.3.0">0.3.0</a><time datetime="2023-05-31">2023-05-31</time></td>
+          <td>2023-05-31</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.2.17">0.2.17</a><time datetime="2023-05-13">2023-05-13</time></td>
+          <td>2023-05-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.2.16">0.2.16</a><time datetime="2023-05-08">2023-05-08</time></td>
+          <td>2023-05-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.2.15">0.2.15</a><time datetime="2023-05-01">2023-05-01</time></td>
+          <td>2023-05-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.2.14">0.2.14</a><time datetime="2023-04-27">2023-04-27</time></td>
+          <td>2023-04-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.2.13">0.2.13</a><time datetime="2023-04-26">2023-04-26</time></td>
+          <td>2023-04-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.2.12">0.2.12</a><time datetime="2023-03-25">2023-03-25</time></td>
+          <td>2023-03-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.2.11">0.2.11</a><time datetime="2023-02-14">2023-02-14</time></td>
+          <td>2023-02-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.2.10">0.2.10</a><time datetime="2023-02-07">2023-02-07</time></td>
+          <td>2023-02-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.2.9">0.2.9</a><time datetime="2023-01-30">2023-01-30</time></td>
+          <td>2023-01-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.2.8">0.2.8</a><time datetime="2023-01-27">2023-01-27</time></td>
+          <td>2023-01-27</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.2.7">0.2.7</a><time datetime="2023-01-23">2023-01-23</time></td>
+          <td>2023-01-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.2.6">0.2.6</a><time datetime="2023-01-20">2023-01-20</time></td>
+          <td>2023-01-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.2.5">0.2.5</a><time datetime="2023-01-10">2023-01-10</time></td>
+          <td>2023-01-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.2.4">0.2.4</a><time datetime="2022-12-29">2022-12-29</time></td>
+          <td>2022-12-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.2.3">0.2.3</a><time datetime="2022-12-19">2022-12-19</time></td>
+          <td>2022-12-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.2.1">0.2.1</a><time datetime="2022-12-17">2022-12-17</time></td>
+          <td>2022-12-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.2.0">0.2.0</a><time datetime="2022-12-09">2022-12-09</time></td>
+          <td>2022-12-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.1.1">0.1.1</a><time datetime="2022-12-04">2022-12-04</time></td>
+          <td>2022-12-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/mummy/releases/tag/0.1.0">0.1.0</a><time datetime="2022-12-02">2022-12-02</time></td>
+          <td>2022-12-02</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/guzba/mummy/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-mummy">Mummy</h1>
+<p><code>nimble install mummy</code></p>
+<p><img src="https://github.com/guzba/mummy/workflows/Github%20Actions/badge.svg" alt="Github Actions" loading="lazy" /></p>
+<p><a href="https://guzba.github.io/mummy/mummy.html">API reference</a></p>
 <p>Mummy is a multi-threaded HTTP 1.1 and WebSocket server written entirely in Nim.</p>
-<p>  <em>A return to the ancient ways of threads.</em></p>
+<p><em>A return to the ancient ways of threads.</em></p>
 <p>Mummy has been written specifically to maximize the performance of your server hardware without compromising on programmer happiness.</p>
 <ul>
 <li>Supports HTTP keep-alive and gzip response compression automatically.</li>
@@ -104,208 +480,175 @@
 <li>Multiplexed socket IO without the <code>{.async.}</code> price.</li>
 </ul>
 <p>Mummy requires <code>--threads:on</code> and <code>--mm:orc</code> or <code>--mm:arc</code>.</p>
-<p>The Mummy name refers to <a href="docs/mummy.jpg">historical Egypt stuff</a>.</p>
-<h2>Sites using Mummy</h2>
+<p>The Mummy name refers to <a href="https://github.com/guzba/mummy/blob/HEAD/docs/mummy.jpg">historical Egypt stuff</a>.</p>
+<h2 id="readme-sites-using-mummy">Sites using Mummy</h2>
 <ul>
 <li><a href="https://forum.nim-lang.org/t/9902">Mummy in Production #1</a> - 500+ HTTP requests per second on a small VM, very light use of CPU+RAM</li>
 <li><a href="https://forum.nim-lang.org/t/10066">Mummy in Production #2</a> - 100k concurrent WebSocket connections, room for 1M+</li>
 </ul>
-<h2>Other libraries built to work with Mummy</h2>
+<h2 id="readme-other-libraries-built-to-work-with-mummy">Other libraries built to work with Mummy</h2>
 <ul>
 <li><a href="https://github.com/guzba/curly/">Curly</a> - Makes using libcurl efficiently easy, great for HTTP RPC.</li>
 <li><a href="https://github.com/guzba/ready">Ready</a> - A Redis client for multi-threaded servers.</li>
 </ul>
-<h2>How is Mummy different?</h2>
-<p>Mummy operates with this basic model: handle all socket IO on one thread and dispatch incoming HTTP requests and WebSocket events to a pool of worker threads. Your HTTP handlers probably won&apos;t even need to think about threads at all.</p>
+<h2 id="readme-how-is-mummy-different">How is Mummy different?</h2>
+<p>Mummy operates with this basic model: handle all socket IO on one thread and dispatch incoming HTTP requests and WebSocket events to a pool of worker threads. Your HTTP handlers probably won't even need to think about threads at all.</p>
 <p>This model has many great benefits and is ready to take advantage of continued server core count increases (AMD just announced a 96 core 192 thread server CPU!).</p>
-<h2>Why use Mummy instead of async?</h2>
+<h2 id="readme-why-use-mummy-instead-of-async">Why use Mummy instead of async?</h2>
 <ul>
-<li>
-<p>No more needing to use <code>{.async.}</code>, <code>Future[]</code>, <code>await</code> etc and deal with <a href="https://journal.stuffwithstuff.com/2015/02/01/what-color-is-your-function/">functions having colors</a>.</p>
+<li><p>No more needing to use <code>{.async.}</code>, <code>Future[]</code>, <code>await</code> etc and deal with <a href="https://journal.stuffwithstuff.com/2015/02/01/what-color-is-your-function/">functions having colors</a>.</p>
 </li>
-<li>
-<p>Maintain the same excellent throughput of multiplexed nonblocking socket IO.</p>
+<li><p>Maintain the same excellent throughput of multiplexed nonblocking socket IO.</p>
 </li>
-<li>
-<p>No concern that one blocking or expensive call will stall your entire server.</p>
+<li><p>No concern that one blocking or expensive call will stall your entire server.</p>
 </li>
-<li>
-<p>Async blocks on surprising things like DNS resolution and file reads which will stall all request handling.</p>
+<li><p>Async blocks on surprising things like DNS resolution and file reads which will stall all request handling.</p>
 </li>
-<li>
-<p>Simpler to write request handlers. Blocking the thread is totally fine! Need to make a Postgres query? No problem, just wait for the results.</p>
+<li><p>Simpler to write request handlers. Blocking the thread is totally fine! Need to make a Postgres query? No problem, just wait for the results.</p>
 </li>
-<li>
-<p>There is substantial advantage to writing simpler code vs theoretically fast but possibly convoluted and buggy code.</p>
+<li><p>There is substantial advantage to writing simpler code vs theoretically fast but possibly convoluted and buggy code.</p>
 </li>
-<li>
-<p>Much simpler debugging. Async stack traces are huge and confusing.</p>
+<li><p>Much simpler debugging. Async stack traces are huge and confusing.</p>
 </li>
-<li>
-<p>Easier error handling, just <code>try except</code> like you normally do. Uncaught exceptions in Mummy handlers also do not bring down your entire server.</p>
+<li><p>Easier error handling, just <code>try except</code> like you normally do. Uncaught exceptions in Mummy handlers also do not bring down your entire server.</p>
 </li>
-<li>
-<p>Mummy handles the threading and dispatch so your handlers may not need to think about threads at all.</p>
+<li><p>Mummy handles the threading and dispatch so your handlers may not need to think about threads at all.</p>
 </li>
-<li>
-<p>Takes advantage of multiple cores and the amazing work of the Nim team on ARC / ORC and Nim 2.0.</p>
+<li><p>Takes advantage of multiple cores and the amazing work of the Nim team on ARC / ORC and Nim 2.0.</p>
 </li>
 </ul>
-<h2>Why prioritize WebSockets?</h2>
+<h2 id="readme-why-prioritize-websockets">Why prioritize WebSockets?</h2>
 <p>WebSockets are wonderful and can have substantial advantages over more traditional API paradigms like REST and various flavors of RPC.</p>
-<p>Unfortunately, most HTTP servers pretend WebSockets don&apos;t exist.</p>
+<p>Unfortunately, most HTTP servers pretend WebSockets don't exist.</p>
 <p>This means developers need to hack support in through additional dependencies, hijacking connections etc and it all rarely adds up into something really great.</p>
-<p>I see no reason why Websockets should not work exceptionally well right out of the box, saving developers a lot of uncertainty and time researching which of the possible ways to wedge WebSocket support in to an HTTP server is &quot;best&quot;.</p>
-<h2>What is Mummy not great for?</h2>
+<p>I see no reason why Websockets should not work exceptionally well right out of the box, saving developers a lot of uncertainty and time researching which of the possible ways to wedge WebSocket support in to an HTTP server is "best".</p>
+<h2 id="readme-what-is-mummy-not-great-for">What is Mummy not great for?</h2>
 <p>Everything comes with trade-offs. Mummy is focused on being an exceptional API server. Think REST, JSON, RPC, WebSockets, HTML from templates etc.</p>
-<p>The property these share in common is they are all relatively memory-light. Most things are, which is great, but if you&apos;re specifically going to be serving a lot of very large files or expect large file uploads, Mummy is probably not the best choice unless your server has the RAM to handle the large files.</p>
+<p>The property these share in common is they are all relatively memory-light. Most things are, which is great, but if you're specifically going to be serving a lot of very large files or expect large file uploads, Mummy is probably not the best choice unless your server has the RAM to handle the large files.</p>
 <p>Why is Mummy not great for large files? This is because Mummy dispatches fully received in-memory requests to worker threads and sends in-memory responses. This is great for everything except very large files.</p>
-<h2>Example HTTP server</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">mummy</span>, <span class="ide">mummy</span><span class="op">/</span><span class="ide">routers</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">indexHandler</span>(<span class="ide">request</span>: <span class="ide">Request</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">headers</span>: <span class="ide">HttpHeaders</span></div></div><div class="line"><div class="line-content">  <span class="ide">headers</span>[<span class="str">&quot;Content-Type&quot;</span>] <span class="op">=</span> <span class="str">&quot;text/plain&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">request</span><span class="op">.</span><span class="ide">respond</span>(<span class="num">200</span>, <span class="ide">headers</span>, <span class="str">&quot;Hello, World!&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">router</span>: <span class="ide">Router</span></div></div><div class="line"><div class="line-content"><span class="ide">router</span><span class="op">.</span><span class="ide">get</span>(<span class="str">&quot;/&quot;</span>, <span class="ide">indexHandler</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">server</span> <span class="op">=</span> <span class="ide">newServer</span>(<span class="ide">router</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;Serving on http://localhost:8080&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">server</span><span class="op">.</span><span class="ide">serve</span>(<span class="ide">Port</span>(<span class="num">8080</span>))</div></div>  </code></pre>
-<p>  <code>nim c --threads:on --mm:orc -r examples/basic_router.nim</code></p>
-<h2>Example WebSocket server</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">mummy</span>, <span class="ide">mummy</span><span class="op">/</span><span class="ide">routers</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">indexHandler</span>(<span class="ide">request</span>: <span class="ide">Request</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">var</span> <span class="ide">headers</span>: <span class="ide">HttpHeaders</span></div></div><div class="line"><div class="line-content">  <span class="ide">headers</span>[<span class="str">&quot;Content-Type&quot;</span>] <span class="op">=</span> <span class="str">&quot;text/html&quot;</span></div></div><div class="line"><div class="line-content">  <span class="ide">request</span><span class="op">.</span><span class="ide">respond</span>(<span class="num">200</span>, <span class="ide">headers</span>, """
-  <script>
+<h2 id="readme-example-http-server">Example HTTP server</h2>
+<pre><code><span class="hljs-keyword">import</span> mummy, mummy/routers
+
+<span class="hljs-keyword">proc</span> indexHandler(request: <span class="hljs-type">Request</span>) =
+  <span class="hljs-keyword">var</span> headers: <span class="hljs-type">HttpHeaders</span>
+  headers[<span class="hljs-string">"Content-Type"</span>] = <span class="hljs-string">"text/plain"</span>
+  request.respond(<span class="hljs-number">200</span>, headers, <span class="hljs-string">"Hello, World!"</span>)
+
+<span class="hljs-keyword">var</span> router: <span class="hljs-type">Router</span>
+router.get(<span class="hljs-string">"/"</span>, indexHandler)
+
+<span class="hljs-keyword">let</span> server = newServer(router)
+echo <span class="hljs-string">"Serving on http://localhost:8080"</span>
+server.serve(<span class="hljs-type">Port</span>(<span class="hljs-number">8080</span>))</code></pre>
+<p><code>nim c --threads:on --mm:orc -r examples/basic_router.nim</code></p>
+<h2 id="readme-example-websocket-server">Example WebSocket server</h2>
+<pre><code><span class="hljs-keyword">import</span> mummy, mummy/routers
+
+<span class="hljs-keyword">proc</span> indexHandler(request: <span class="hljs-type">Request</span>) =
+  <span class="hljs-keyword">var</span> headers: <span class="hljs-type">HttpHeaders</span>
+  headers[<span class="hljs-string">"Content-Type"</span>] = <span class="hljs-string">"text/html"</span>
+  request.respond(<span class="hljs-number">200</span>, headers, <span class="hljs-string">"""
+  &lt;script&gt;
     var ws = new WebSocket("ws://localhost:8080/ws");
     ws.onmessage = function (event) {
       document.body.innerHTML = event.data;
     };
-  </script>
-  """)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">upgradeHandler</span>(<span class="ide">request</span>: <span class="ide">Request</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">websocket</span> <span class="op">=</span> <span class="ide">request</span><span class="op">.</span><span class="ide">upgradeToWebSocket</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">websocket</span><span class="op">.</span><span class="ide">send</span>(<span class="str">&quot;Hello world from WebSocket!&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">websocketHandler</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">websocket</span>: <span class="ide">WebSocket</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">event</span>: <span class="ide">WebSocketEvent</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">message</span>: <span class="ide">Message</span></div></div><div class="line"><div class="line-content">) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">case</span> <span class="ide">event</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">of</span> <span class="ide">OpenEvent</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">discard</span></div></div><div class="line"><div class="line-content">  <span class="kwd">of</span> <span class="ide">MessageEvent</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="ide">message</span><span class="op">.</span><span class="ide">kind</span>, <span class="str">&quot;: &quot;</span>, <span class="ide">message</span><span class="op">.</span><span class="ide">data</span></div></div><div class="line"><div class="line-content">  <span class="kwd">of</span> <span class="ide">ErrorEvent</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">discard</span></div></div><div class="line"><div class="line-content">  <span class="kwd">of</span> <span class="ide">CloseEvent</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">discard</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">router</span>: <span class="ide">Router</span></div></div><div class="line"><div class="line-content"><span class="ide">router</span><span class="op">.</span><span class="ide">get</span>(<span class="str">&quot;/&quot;</span>, <span class="ide">indexHandler</span>)</div></div><div class="line"><div class="line-content"><span class="ide">router</span><span class="op">.</span><span class="ide">get</span>(<span class="str">&quot;/ws&quot;</span>, <span class="ide">upgradeHandler</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">server</span> <span class="op">=</span> <span class="ide">newServer</span>(<span class="ide">router</span>, <span class="ide">websocketHandler</span>)</div></div><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="str">&quot;Serving on http://localhost:8080&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">server</span><span class="op">.</span><span class="ide">serve</span>(<span class="ide">Port</span>(<span class="num">8080</span>))</div></div>  </code></pre>
+  &lt;/script&gt;
+  """</span>)
+
+<span class="hljs-keyword">proc</span> upgradeHandler(request: <span class="hljs-type">Request</span>) =
+  <span class="hljs-keyword">let</span> websocket = request.upgradeToWebSocket()
+  websocket.send(<span class="hljs-string">"Hello world from WebSocket!"</span>)
+
+<span class="hljs-keyword">proc</span> websocketHandler(
+  websocket: <span class="hljs-type">WebSocket</span>,
+  event: <span class="hljs-type">WebSocketEvent</span>,
+  message: <span class="hljs-type">Message</span>
+) =
+  <span class="hljs-keyword">case</span> event:
+  <span class="hljs-keyword">of</span> <span class="hljs-type">OpenEvent</span>:
+    <span class="hljs-keyword">discard</span>
+  <span class="hljs-keyword">of</span> <span class="hljs-type">MessageEvent</span>:
+    echo message.kind, <span class="hljs-string">": "</span>, message.data
+  <span class="hljs-keyword">of</span> <span class="hljs-type">ErrorEvent</span>:
+    <span class="hljs-keyword">discard</span>
+  <span class="hljs-keyword">of</span> <span class="hljs-type">CloseEvent</span>:
+    <span class="hljs-keyword">discard</span>
+
+<span class="hljs-keyword">var</span> router: <span class="hljs-type">Router</span>
+router.get(<span class="hljs-string">"/"</span>, indexHandler)
+router.get(<span class="hljs-string">"/ws"</span>, upgradeHandler)
+
+<span class="hljs-keyword">let</span> server = newServer(router, websocketHandler)
+echo <span class="hljs-string">"Serving on http://localhost:8080"</span>
+server.serve(<span class="hljs-type">Port</span>(<span class="hljs-number">8080</span>))</code></pre>
 <p>See the examples/ folder for more sample code, including an example WebSocket chat server.</p>
-<p>  <code>nim c --threads:on --mm:orc -r examples/basic_websockets.nim</code></p>
-<h2>Performance</h2>
+<p><code>nim c --threads:on --mm:orc -r examples/basic_websockets.nim</code></p>
+<h2 id="readme-performance">Performance</h2>
 <p>Benchmarking HTTP servers is a bit like benchmarking running shoes.</p>
-<p>Certainly, there are some terrible shoes to run in (heels, clogs, etc), but once you&apos;re in a reasonable pair of shoes it is the runner that&apos;s going to matter, not the shoes.</p>
+<p>Certainly, there are some terrible shoes to run in (heels, clogs, etc), but once you're in a reasonable pair of shoes it is the runner that's going to matter, not the shoes.</p>
 <p>In this analogy, the runner is what your handlers are actually doing and the shoes are the HTTP server choice.</p>
 <p>With that in mind, I suggest three priorities:</p>
 <ol>
-<li>
-<p>Ensure your HTTP server choice does not unnecessarily hamper performance.</p>
+<li><p>Ensure your HTTP server choice does not unnecessarily hamper performance.</p>
 </li>
-<li>
-<p>Avoid HTTP servers that have easy performance vulnerabilities.</p>
+<li><p>Avoid HTTP servers that have easy performance vulnerabilities.</p>
 </li>
-<li>
-<p>Prioritize what will enable you to write and maintain performant and reliable handlers.</p>
+<li><p>Prioritize what will enable you to write and maintain performant and reliable handlers.</p>
 </li>
 </ol>
 <p>I believe Mummy clears all three priorities:</p>
 <ol>
-<li>
-<p>Mummy prioritizes efficiency in receiving and dispatching incoming requests and sending outgoing responses. This means things like avoiding unnecessary memory copying, ensuring the CPU spends all of its time in your handlers.</p>
+<li><p>Mummy prioritizes efficiency in receiving and dispatching incoming requests and sending outgoing responses. This means things like avoiding unnecessary memory copying, ensuring the CPU spends all of its time in your handlers.</p>
 </li>
-<li>
-<p>Because Mummy uses multiplexed IO just like async, Mummy is not vulnerable to attacks like low-and-slow which traditionally multi-threaded servers are vulnerable to. Additionally, while a single blocking or CPU heavy operation can stall an entire async server, this is not a problem for Mummy.</p>
+<li><p>Because Mummy uses multiplexed IO just like async, Mummy is not vulnerable to attacks like low-and-slow which traditionally multi-threaded servers are vulnerable to. Additionally, while a single blocking or CPU heavy operation can stall an entire async server, this is not a problem for Mummy.</p>
 </li>
-<li>
-<p>Request handlers with Mummy are just plain-old inline Nim code. They have a straightforward request-in-response-out API. Keeping things simple is great for maintenance, reliability and performance.</p>
+<li><p>Request handlers with Mummy are just plain-old inline Nim code. They have a straightforward request-in-response-out API. Keeping things simple is great for maintenance, reliability and performance.</p>
 </li>
 </ol>
-<h2>Benchmarks</h2>
+<h2 id="readme-benchmarks">Benchmarks</h2>
 <p>Benchmarking was done on an Ubuntu 22.04 server with a 4 core / 8 thread CPU.</p>
 <p>The tests/wrk_ servers that are being benchmarked attempt to simulate requests that take ~10ms to complete.</p>
 <p>All benchmarks were tested by:</p>
-<p>  <code>wrk -t10 -c100 -d10s http://localhost:8080</code></p>
+<p><code>wrk -t10 -c100 -d10s http://localhost:8080</code></p>
 <p>The exact commands for each server are:</p>
-<h3>Mummy</h3>
-<p>  <code>nim c --mm:orc --threads:on -d:release -r tests/wrk_mummy.nim</code></p>
+<h3 id="readme-mummy-1">Mummy</h3>
+<p><code>nim c --mm:orc --threads:on -d:release -r tests/wrk_mummy.nim</code></p>
 <p>Requests/sec: 9,547.56</p>
-<h3>AsyncHttpServer</h3>
-<p>  <code>nim c --mm:orc --threads:off -d:release -r tests/wrk_asynchttpserver.nim</code></p>
+<h3 id="readme-asynchttpserver">AsyncHttpServer</h3>
+<p><code>nim c --mm:orc --threads:off -d:release -r tests/wrk_asynchttpserver.nim</code></p>
 <p>Requests/sec: 7,979.67</p>
-<h3>HttpBeast</h3>
-<p>  <code>nim c --mm:orc --threads:on -d:release -r tests/wrk_httpbeast.nim</code></p>
+<h3 id="readme-httpbeast">HttpBeast</h3>
+<p><code>nim c --mm:orc --threads:on -d:release -r tests/wrk_httpbeast.nim</code></p>
 <p>Requests/sec: 9,862.00</p>
-<h3>Jester</h3>
-<p>  <code>nim c --mm:orc --threads:off -d:release -r tests/wrk_jester.nim</code></p>
+<h3 id="readme-jester">Jester</h3>
+<p><code>nim c --mm:orc --threads:off -d:release -r tests/wrk_jester.nim</code></p>
 <p>Requests/sec: 9,692.81</p>
-<h3>Prologue</h3>
-<p>  <code>nim c --mm:orc --threads:off -d:release -r tests/wrk_prologue.nim</code></p>
+<h3 id="readme-prologue">Prologue</h3>
+<p><code>nim c --mm:orc --threads:off -d:release -r tests/wrk_prologue.nim</code></p>
 <p>Requests/sec: 9,749.22</p>
-<h3>NodeJS</h3>
-<p>  <code>node tests/wrk_node.js</code></p>
+<h3 id="readme-nodejs">NodeJS</h3>
+<p><code>node tests/wrk_node.js</code></p>
 <p>Requests/sec:   8,544.60</p>
-<h3>Go</h3>
-<p>  <code>go run tests/wrk_go.go</code></p>
+<h3 id="readme-go">Go</h3>
+<p><code>go run tests/wrk_go.go</code></p>
 <p>Requests/sec:   9,171.55</p>
-<h2>Testing</h2>
-<p>A fuzzer has been run against Mummy&apos;s socket reading and parsing code to ensure Mummy does not crash or otherwise misbehave on bad data from sockets. You can run the fuzzer any time by running <code>nim c -r tests/fuzz_recv.nim</code>.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<h2 id="readme-testing">Testing</h2>
+<p>A fuzzer has been run against Mummy's socket reading and parsing code to ensure Mummy does not crash or otherwise misbehave on bad data from sockets. You can run the fuzzer any time by running <code>nim c -r tests/fuzz_recv.nim</code>.</p>
 
-                
-                    <p> <a href="https://github.com/guzba/mummy">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

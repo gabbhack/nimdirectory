@@ -1,151 +1,300 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>webui · Nim Package Directory</title>
+  <meta name="description" content="Nim wrapper for WebUI">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/webui.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="webui · Nim Package Directory">
+  <meta property="og:description" content="Nim wrapper for WebUI">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/webui.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/webui.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="webui · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="webui · Nim Package Directory">
+  <meta name="twitter:description" content="Nim wrapper for WebUI">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/webui.jpg">
+  <meta name="twitter:image:alt" content="webui · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">webui</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">webui</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">web</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">gui</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">ui</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">wrapper</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">bindings</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">cross-platform</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">browser</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">chrome</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">firefox</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">safari</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">webapp</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Nim wrapper for WebUI</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install webui" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:webui"
+           data-pagefind-sort="catalog:2944" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">webui</h1>
+      <span class="version">2.5.0.2</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Nim wrapper for WebUI</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=webui">webui</a>
+      
+        <a class="tag" href="/?tag=web">web</a>
+      
+        <a class="tag" href="/?tag=gui">gui</a>
+      
+        <a class="tag" href="/?tag=ui">ui</a>
+      
+        <a class="tag" href="/?tag=wrapper">wrapper</a>
+      
+        <a class="tag" href="/?tag=bindings">bindings</a>
+      
+        <a class="tag" href="/?tag=cross-platform">cross-platform</a>
+      
+        <a class="tag" href="/?tag=browser">browser</a>
+      
+        <a class="tag" href="/?tag=chrome">chrome</a>
+      
+        <a class="tag" href="/?tag=firefox">firefox</a>
+      
+        <a class="tag" href="/?tag=safari">safari</a>
+      
+        <a class="tag" href="/?tag=webapp">webapp</a>
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><div align="center">
-<p>  <img src="https://raw.githubusercontent.com/webui-dev/webui-logo/main/webui_nim.png" style="max-width: 100%;" alt="Logo" /></p>
-<h1>Nim-WebUI</h1>
-<!--  [build-status]: https://img.shields.io/github/actions/workflow/status/webui-dev/webui-nim/ci.yml?branch=main&amp;style=for-the-badge&amp;logo=githubactions&amp;labelColor=414868&amp;logoColor=C0CAF5  -->
-<!--  [![][build-status]](https://github.com/webui-dev/webui-nim/actions?query=branch%3Amain)  -->
-<p><a href="https://github.com/webui-dev/nim-webui/pulse">  <img src="https://img.shields.io/github/last-commit/webui-dev/nim-webui?style=for-the-badge&amp;logo=github&amp;logoColor=C0CAF5&amp;labelColor=414868" style="max-width: 100%;" alt="" /></a>
-<a href="https://github.com/webui-dev/nim-webui/releases/latest">  <img src="https://img.shields.io/github/v/tag/webui-dev/nim-webui?style=for-the-badge&amp;logo=webtrees&amp;logoColor=C0CAF5&amp;labelColor=414868&amp;color=7664C6" style="max-width: 100%;" alt="" /></a>
-<a href="https://github.com/webui-dev/nim-webui/blob/main/LICENSE">  <img src="https://img.shields.io/github/license/webui-dev/nim-webui?style=for-the-badge&amp;logo=opensourcehardware&amp;label=License&amp;logoColor=C0CAF5&amp;labelColor=414868&amp;color=8c73cc" style="max-width: 100%;" alt="" /></a></p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use webui">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install webui">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/webui-dev/nim-webui">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          <a href="https://webui.me/docs">Documentation <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          <a href="https://webui.me/">Website <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Jasmine</dd>
+          <dt>Owner</dt> <dd>webui-dev</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-12-11</dd>
+          <dt>Stars</dt> <dd>165</dd>
+          
+          <dt>Forks</dt> <dd>15</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/webui-dev/nim-webui/releases/tag/2.4.2">2.4.2</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/webui-dev/nim-webui/blob/HEAD/webui.nimble">webui.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.2.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>10</span></a>
+        
+        <a href="https://github.com/webui-dev/nim-webui/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/webui-dev/nim-webui/stargazers">165</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/webui-dev/nim-webui/forks">15</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/webui-dev/nim-webui/issues">9</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/webui-dev/nim-webui/pulls">1</a></dd></div>
+  </dl>
+  <p>Repository created 2023-03-11. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 56</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 30 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 56. Values below.">
+        
+          <rect x="1" y="41" width="8" height="59"><title>2023: 33</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2024: 56</title></rect>
+        
+          <rect x="21" y="79" width="8" height="21"><title>2025: 12</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2023</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2023</dt><dd>33</dd><dt>2024</dt><dd>56</dd><dt>2025</dt><dd>12</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/webui-dev/nim-webui/releases/tag/2.4.2">2.4.2</a><time datetime="2024-01-01">2024-01-01</time></td>
+          <td>2024-01-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/webui-dev/nim-webui/releases/tag/2.3.0.2">2.3.0.2</a><time datetime="2023-06-20">2023-06-20</time></td>
+          <td>2023-06-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/webui-dev/nim-webui/releases/tag/2.3.0.1">2.3.0.1</a><time datetime="2023-05-24">2023-05-24</time></td>
+          <td>2023-05-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/webui-dev/nim-webui/releases/tag/0.5.0">0.5.0</a><time datetime="2023-05-09">2023-05-09</time></td>
+          <td>2023-05-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/webui-dev/nim-webui/releases/tag/0.4.0">0.4.0</a><time datetime="2023-04-01">2023-04-01</time></td>
+          <td>2023-04-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/webui-dev/nim-webui/releases/tag/0.3.1">0.3.1</a><time datetime="2023-03-31">2023-03-31</time></td>
+          <td>2023-03-31</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/webui-dev/nim-webui/releases/tag/0.3.0">0.3.0</a><time datetime="2023-03-31">2023-03-31</time></td>
+          <td>2023-03-31</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/webui-dev/nim-webui/releases/tag/0.2.1">0.2.1</a><time datetime="2023-03-19">2023-03-19</time></td>
+          <td>2023-03-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/webui-dev/nim-webui/releases/tag/0.2.0">0.2.0</a><time datetime="2023-03-13">2023-03-13</time></td>
+          <td>2023-03-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/webui-dev/nim-webui/releases/tag/0.1.0">0.1.0</a><time datetime="2023-03-12">2023-03-12</time></td>
+          <td>2023-03-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/webui-dev/nim-webui/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <div align="center"><p><img src="https://raw.githubusercontent.com/webui-dev/webui-logo/main/webui_nim.png" alt="Logo" loading="lazy" /></p>
+<h1 id="readme-nim-webui">Nim-WebUI</h1>
+
+
+<p><a href="https://github.com/webui-dev/nim-webui/pulse"><img src="https://img.shields.io/github/last-commit/webui-dev/nim-webui?style=for-the-badge&amp;logo=github&amp;logoColor=C0CAF5&amp;labelColor=414868" alt="" loading="lazy" /></a>
+<a href="https://github.com/webui-dev/nim-webui/releases/latest"><img src="https://img.shields.io/github/v/tag/webui-dev/nim-webui?style=for-the-badge&amp;logo=webtrees&amp;logoColor=C0CAF5&amp;labelColor=414868&amp;color=7664C6" alt="" loading="lazy" /></a>
+<a href="https://github.com/webui-dev/nim-webui/blob/main/LICENSE"><img src="https://img.shields.io/github/license/webui-dev/nim-webui?style=for-the-badge&amp;logo=opensourcehardware&amp;label=License&amp;logoColor=C0CAF5&amp;labelColor=414868&amp;color=8c73cc" alt="" loading="lazy" /></a></p>
 <blockquote>
 <p>Use any web browser or WebView as GUI, with Nim in the backend and modern web technologies in the frontend, all in a lightweight portable lib.</p>
 </blockquote>
-<!-- 
-Nim wrapper and bindings for [WebUI](https://github.com/webui-dev/webui), a fully independent and cross-platform web UI library.
-
-Instead of using a third-party library, WebUI instead uses a pre-installed browser (Edge, Firefox, Chrome, Chromium, or Safari). So, there&apos;s no need for any large SDK or library for development/production, all you need is a web browser (or a webview, if you&apos;re into that)!
- -->
-<p>  <img src="https://raw.githubusercontent.com/webui-dev/webui-logo/main/screenshot.png" style="max-width: 100%;" alt="Screenshot" /></p>
-</div>
-<h2>Features</h2>
+<p><img src="https://raw.githubusercontent.com/webui-dev/webui-logo/main/screenshot.png" alt="Screenshot" loading="lazy" /></p>
+</div><h2 id="readme-features">Features</h2>
 <ul>
 <li>Fully Independent (<em>Only needs a web browser or a WebView at runtime</em>)</li>
 <li>Lightweight &amp; Small memory footprint</li>
@@ -154,40 +303,43 @@ Instead of using a third-party library, WebUI instead uses a pre-installed brows
 <li>Using private profile for safety</li>
 <li>Cross-platform WebView</li>
 </ul>
-<h2>Installation</h2>
+<h2 id="readme-installation">Installation</h2>
 <p>Install via Nimble:</p>
-<pre>  <code class="language-shell">nimble install webui
-</code></pre>
-<h2>Documentation</h2>
+<pre><code>nimble install webui</code></pre>
+<h2 id="readme-documentation">Documentation</h2>
 <p>Online documentation can be found here:</p>
 <ul>
-<li>  <a href="https://webui.me/docs/2.4.0/#/nim_api">https://webui.me/docs/2.4.0/#/nim_api</a></li>
-<li><a href="https://neroist.github.io/webui-docs/">https://neroist.github.io/webui-docs/</a> (same thing but made in nimib)</li>
+<li><a href="https://webui.me/docs/2.4.0/#/nim_api">https://webui.me/docs/2.4.0/#/nim_api</a></li>
+<li><a href="https://yesdrx.github.io/nim-webui//">https://yesdrx.github.io/nim-webui//</a> (docs in Nim format)</li>
 </ul>
-<p>I suggest to get started using some <a href="#examples">examples</a> or WebUI&apos;s own <a href="https://github.com/webui-dev/webui/tree/main/examples">examples</a> or <a href="https://webui.me/docs/">documentation</a>.</p>
-<p>Heres a very <a href="examples/minimal.nim">  <em>minimal</em></a> example of using the wrapper:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">webui</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">window</span> <span class="op">=</span> <span class="ide">newWindow</span>() <span class="com"># Create a new Window</span></div></div><div class="line"><div class="line-content"><span class="ide">window</span><span class="op">.</span><span class="ide">show</span>(<span class="str">&quot;&lt;html&gt;Hello&lt;/html&gt;&quot;</span>) <span class="com"># Show the window with html content</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">wait</span>() <span class="com"># Wait until the window gets closed</span></div></div>  </code></pre>
-<h3>Examples</h3>
-<p>Examples can be found here at <a href="examples/">  <code>examples/</code></a>.</p>
-<p>If you&apos;re trying to run the examples remember to clone the repository <em>recursively</em>, as it depends on the WebUI repo as a submodule. Here&apos;s the command to do so for the truly lazy:</p>
-<pre>  <code class="language-shell">git clone --recursive https://github.com/webui-dev/nim-webui.git
-</code></pre>
-<h2>Bindings and Wrapper</h2>
+<p>I suggest to get started using some <a href="#readme-examples">examples</a> or WebUI's own <a href="https://github.com/webui-dev/webui/tree/main/examples">examples</a> or <a href="https://webui.me/docs/">documentation</a>.</p>
+<p>Heres a very <a href="https://github.com/webui-dev/nim-webui/blob/HEAD/examples/minimal.nim"><em>minimal</em></a> example of using the wrapper:</p>
+<pre><code><span class="hljs-keyword">import</span> webui
+
+<span class="hljs-keyword">let</span> window = newWindow() <span class="hljs-comment"># Create a new Window</span>
+window.show(<span class="hljs-string">"&lt;html&gt;Hello&lt;/html&gt;"</span>) <span class="hljs-comment"># Show the window with html content</span>
+
+wait() <span class="hljs-comment"># Wait until the window gets closed</span></code></pre>
+<h3 id="readme-examples">Examples</h3>
+<p>Examples can be found here at <a href="https://github.com/webui-dev/nim-webui/blob/HEAD/examples/"><code>examples/</code></a>.</p>
+<p>If you're trying to run the examples remember to clone the repository <em>recursively</em>, as it depends on the WebUI repo as a submodule. Here's the command to do so for the truly lazy:</p>
+<pre><code>git clone --recursive https://github.com/webui-dev/nim-webui.git</code></pre>
+<h2 id="readme-bindings-and-wrapper">Bindings and Wrapper</h2>
 <p>The Nim library exposes two files: <code>webui.nim</code> and <code>webui/bindings.nim</code>.
 <code>webui/bindings.nim</code> are low-level bindings for WebUI, generated by
-<a href="https://github.com/nim-lang/c2nim">c2nim</a>. <code>webui.nim</code> is a high-level wrapper for
+<a href="https://github.com/nim-lang/c2nim">c2nim</a> using script <a href="https://github.com/webui-dev/nim-webui/blob/HEAD/scripts/generate_bindings.nims">generate_bindings.nims</a>. <code>webui.nim</code> is a high-level wrapper for
 WebUI, using native Nim types and avoiding pointers.</p>
 <p>The wrapper and bindings also allow to to control whether or not to statically
-compile WebUI&apos;s C sources into your application, compile with a static library, or
+compile WebUI's C sources into your application, compile with a static library, or
 to depend on a DLL. Static compilation is the default behavior.</p>
 <p>To compile with a static library, pass <code>-d:useWebviewStaticLib</code> or
 <code>-d:useWebviewStaticLibrary</code> to the Nim compiler. To depend on a DLL, pass
 <code>-d:useWebviewDll</code> instead. If neither of these flags are passed to the Nim
 compiler, static compilation will take place instead. Static libraries and DLLs can
-be found in WebUI&apos;s website <a href="https://webui.me/#download">here</a>.</p>
-<p>In addition, you can also enable WebUI&apos;s logging via <code>-d:webuiLog</code> but that flag
+be found in WebUI's website <a href="https://webui.me/#download">here</a>.</p>
+<p>In addition, you can also enable WebUI's logging via <code>-d:webuiLog</code> but that flag
 only works for static compilation.</p>
-<h2>Other Wrappers/Bindings</h2>
+<h2 id="readme-other-wrappersbindings">Other Wrappers/Bindings</h2>
 <table>
 <thead>
 <tr>
@@ -196,63 +348,63 @@ only works for static compilation.</p>
 <th>Link</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>Go</td>
 <td>✔️</td>
-<td>  <a href="https://github.com/webui-dev/go-webui">Go-WebUI</a></td>
+<td><a href="https://github.com/webui-dev/go-webui">Go-WebUI</a></td>
 </tr>
 <tr>
 <td>Nim</td>
 <td>✔️</td>
-<td>  <a href="https://github.com/webui-dev/nim-webui">Nim-WebUI</a></td>
+<td><a href="https://github.com/webui-dev/nim-webui">Nim-WebUI</a></td>
 </tr>
 <tr>
 <td>Pascal</td>
 <td>✔️</td>
-<td>  <a href="https://github.com/webui-dev/pascal-webui">Pascal-WebUI</a></td>
+<td><a href="https://github.com/webui-dev/pascal-webui">Pascal-WebUI</a></td>
 </tr>
 <tr>
 <td>Python</td>
 <td>✔️</td>
-<td>  <a href="https://github.com/webui-dev/python-webui">Python-WebUI</a></td>
+<td><a href="https://github.com/webui-dev/python-webui">Python-WebUI</a></td>
 </tr>
 <tr>
 <td>Rust</td>
 <td>✔️</td>
-<td>  <a href="https://github.com/webui-dev/rust-webui">Rust-WebUI</a></td>
+<td><a href="https://github.com/webui-dev/rust-webui">Rust-WebUI</a></td>
 </tr>
 <tr>
 <td>TypeScript / JavaScript</td>
 <td>✔️</td>
-<td>  <a href="https://github.com/webui-dev/deno-webui">Deno-WebUI</a></td>
+<td><a href="https://github.com/webui-dev/deno-webui">Deno-WebUI</a></td>
 </tr>
 <tr>
 <td>V</td>
 <td>✔️</td>
-<td>  <a href="https://github.com/webui-dev/v-webui">V-WebUI</a></td>
+<td><a href="https://github.com/webui-dev/v-webui">V-WebUI</a></td>
 </tr>
 <tr>
 <td>Zig</td>
 <td>✔️</td>
-<td>  <a href="https://github.com/webui-dev/zig-webui">Zig-WebUI</a></td>
+<td><a href="https://github.com/webui-dev/zig-webui">Zig-WebUI</a></td>
 </tr>
 <tr>
 <td>Odin</td>
-<td>  <em>not complete</em></td>
-<td>  <a href="https://github.com/webui-dev/odin-webui">Odin-WebUI</a></td>
+<td><em>not complete</em></td>
+<td><a href="https://github.com/webui-dev/odin-webui">Odin-WebUI</a></td>
 </tr>
 <tr>
 <td>Delphi</td>
 <td>✔️</td>
-<td>  <a href="https://github.com/salvadordf/WebUI4Delphi">WebUI4Delphi</a></td>
+<td><a href="https://github.com/salvadordf/WebUI4Delphi">WebUI4Delphi</a></td>
 </tr>
 <tr>
 <td>QuickJS</td>
 <td>✔️</td>
-<td>  <a href="https://github.com/xland/QuickUI">QuickUI</a></td>
-</tr></tbody></table>
-<h2>Supported Web Browsers</h2>
+<td><a href="https://github.com/xland/QuickUI">QuickUI</a></td>
+</tr>
+</tbody></table>
+<h2 id="readme-supported-web-browsers">Supported Web Browsers</h2>
 <table>
 <thead>
 <tr>
@@ -262,8 +414,7 @@ only works for static compilation.</p>
 <th>Linux</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>Mozilla Firefox</td>
 <td>✔️</td>
 <td>✔️</td>
@@ -309,21 +460,22 @@ only works for static compilation.</p>
 <td>Epic</td>
 <td>✔️</td>
 <td>✔️</td>
-<td>  <em>not available</em></td>
+<td><em>not available</em></td>
 </tr>
 <tr>
 <td>Apple Safari</td>
-<td>  <em>not available</em></td>
-<td>  <em>coming soon</em></td>
-<td>  <em>not available</em></td>
+<td><em>not available</em></td>
+<td><em>coming soon</em></td>
+<td><em>not available</em></td>
 </tr>
 <tr>
 <td>Opera</td>
-<td>  <em>coming soon</em></td>
-<td>  <em>coming soon</em></td>
-<td>  <em>coming soon</em></td>
-</tr></tbody></table>
-<h2>Supported WebView Platforms</h2>
+<td><em>coming soon</em></td>
+<td><em>coming soon</em></td>
+<td><em>coming soon</em></td>
+</tr>
+</tbody></table>
+<h2 id="readme-supported-webview-platforms">Supported WebView Platforms</h2>
 <table>
 <thead>
 <tr>
@@ -331,8 +483,7 @@ only works for static compilation.</p>
 <th>Status</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>Windows WebView2</td>
 <td>✔️</td>
 </tr>
@@ -343,88 +494,26 @@ only works for static compilation.</p>
 <tr>
 <td>macOS WKWebView</td>
 <td>✔️</td>
-</tr></tbody></table>
-<h2>License</h2>
-<p>MIT License. See <a href="LICENSE">LICENSE</a></p>
+</tr>
+</tbody></table>
+<h2 id="readme-license">License</h2>
+<p>MIT License. See <a href="https://github.com/webui-dev/nim-webui/blob/HEAD/LICENSE">LICENSE</a></p>
 <p>Original WebUI library is licensed under MIT. See
 <a href="https://github.com/webui-dev/webui/blob/main/LICENSE">LICENSE</a>.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://webui.me/">Project website</a> </p>
-                
-
-                
-                    <p><a href="https://webui.me/docs">Docs</a></p>
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

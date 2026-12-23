@@ -1,110 +1,417 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>typography · Nim Package Directory</title>
+  <meta name="description" content="Fonts, Typesetting and Rasterization.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/typography.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="typography · Nim Package Directory">
+  <meta property="og:description" content="Fonts, Typesetting and Rasterization.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/typography.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/typography.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="typography · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="typography · Nim Package Directory">
+  <meta name="twitter:description" content="Fonts, Typesetting and Rasterization.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/typography.jpg">
+  <meta name="twitter:image:alt" content="typography · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">typography</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">font</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">text</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">2d</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Fonts, Typesetting and Rasterization.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install typography" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:typography"
+           data-pagefind-sort="catalog:2803" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">typography</h1>
+      <span class="version">0.7.14</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Fonts, Typesetting and Rasterization.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=font">font</a>
+      
+        <a class="tag" href="/?tag=text">text</a>
+      
+        <a class="tag" href="/?tag=2d">2d</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Typography - Fonts, Typesetting and Rasterization.</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use typography">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install typography">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/treeform/typography">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Andre von Houck</dd>
+          <dt>Owner</dt> <dd>treeform</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-11-15</dd>
+          <dt>Stars</dt> <dd>150</dd>
+          
+          <dt>Forks</dt> <dd>14</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/treeform/typography/releases/tag/0.7.14">0.7.14</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/treeform/typography/blob/HEAD/typography.nimble">typography.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (3)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.4.0</a></li>
+            
+              <li><a href="/pkg/pixie.html">pixie &gt;= 5.0.1</a></li>
+            
+              <li><a href="/pkg/print.html">print &gt;= 0.1.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (4)</summary>
+          <ul><li><a href="/pkg/gamelight.html">gamelight</a></li><li><a href="/pkg/nimetry.html">nimetry</a></li><li><a href="/pkg/fidget.html">fidget</a></li><li><a href="/pkg/fidgetty.html">fidgetty</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>26</span></a>
+        
+        <a href="https://github.com/treeform/typography/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/treeform/typography/stargazers">150</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/treeform/typography/forks">14</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/treeform/typography/issues">1</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/treeform/typography/pulls">1</a></dd></div>
+  </dl>
+  <p>Repository created 2018-08-11. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 60</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 80 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 60. Values below.">
+        
+          <rect x="1" y="57" width="8" height="43"><title>2018: 26</title></rect>
+        
+          <rect x="11" y="32" width="8" height="68"><title>2019: 41</title></rect>
+        
+          <rect x="21" y="0" width="8" height="100"><title>2020: 60</title></rect>
+        
+          <rect x="31" y="55" width="8" height="45"><title>2021: 27</title></rect>
+        
+          <rect x="41" y="87" width="8" height="13"><title>2022: 8</title></rect>
+        
+          <rect x="51" y="95" width="8" height="5"><title>2023: 3</title></rect>
+        
+          <rect x="61" y="97" width="8" height="3"><title>2024: 2</title></rect>
+        
+          <rect x="71" y="98" width="8" height="2"><title>2025: 1</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2018</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2018</dt><dd>26</dd><dt>2019</dt><dd>41</dd><dt>2020</dt><dd>60</dd><dt>2021</dt><dd>27</dd><dt>2022</dt><dd>8</dd><dt>2023</dt><dd>3</dd><dt>2024</dt><dd>2</dd><dt>2025</dt><dd>1</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.7.14">0.7.14</a><time datetime="2022-08-21">2022-08-21</time></td>
+          <td>2022-08-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.7.13">0.7.13</a><time datetime="2021-12-16">2021-12-16</time></td>
+          <td>2021-12-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.7.12">0.7.12</a><time datetime="2021-07-28">2021-07-28</time></td>
+          <td>2021-07-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.7.11">0.7.11</a><time datetime="2021-06-19">2021-06-19</time></td>
+          <td>2021-06-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.7.10">0.7.10</a><time datetime="2021-05-29">2021-05-29</time></td>
+          <td>2021-05-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.7.9">0.7.9</a><time datetime="2021-05-07">2021-05-07</time></td>
+          <td>2021-05-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.7.8">0.7.8</a><time datetime="2021-03-26">2021-03-26</time></td>
+          <td>2021-03-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.7.7">0.7.7</a><time datetime="2021-02-28">2021-02-28</time></td>
+          <td>2021-02-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.7.6">0.7.6</a><time datetime="2021-02-28">2021-02-28</time></td>
+          <td>2021-02-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.7.5">0.7.5</a><time datetime="2021-02-28">2021-02-28</time></td>
+          <td>2021-02-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.7.4">0.7.4</a><time datetime="2021-01-25">2021-01-25</time></td>
+          <td>2021-01-25</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.7.3">0.7.3</a><time datetime="2021-01-23">2021-01-23</time></td>
+          <td>2021-01-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.7.2">0.7.2</a><time datetime="2021-01-11">2021-01-11</time></td>
+          <td>2021-01-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.7.1">0.7.1</a><time datetime="2020-12-11">2020-12-11</time></td>
+          <td>2020-12-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.7.0">0.7.0</a><time datetime="2020-12-11">2020-12-11</time></td>
+          <td>2020-12-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.6.0">0.6.0</a><time datetime="2020-12-03">2020-12-03</time></td>
+          <td>2020-12-03</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.3.3">0.3.3</a><time datetime="2020-08-22">2020-08-22</time></td>
+          <td>2020-08-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.3.2">0.3.2</a><time datetime="2020-06-05">2020-06-05</time></td>
+          <td>2020-06-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.3.1">0.3.1</a><time datetime="2020-06-05">2020-06-05</time></td>
+          <td>2020-06-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.3.0">0.3.0</a><time datetime="2020-04-29">2020-04-29</time></td>
+          <td>2020-04-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/v0.2.4">v0.2.4</a><time datetime="2020-01-20">2020-01-20</time></td>
+          <td>2020-01-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/v0.2.3">v0.2.3</a><time datetime="2020-01-18">2020-01-18</time></td>
+          <td>2020-01-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.2.3">0.2.3</a><time datetime="2019-11-14">2019-11-14</time></td>
+          <td>2019-11-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.2.2">0.2.2</a><time datetime="2019-11-11">2019-11-11</time></td>
+          <td>2019-11-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.2.1">0.2.1</a><time datetime="2019-11-11">2019-11-11</time></td>
+          <td>2019-11-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/treeform/typography/releases/tag/0.2.0">0.2.0</a><time datetime="2019-11-05">2019-11-05</time></td>
+          <td>2019-11-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/treeform/typography/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-typography---fonts-typesetting-and-rasterization">Typography - Fonts, Typesetting and Rasterization.</h1>
 <p>⚠️ Typography has been integrated into <a href="https://github.com/treeform/pixie">Pixie</a>, a full-featured 2D graphics library for Nim. This repo is no longer being actively worked on. ⚠️</p>
 <p>Pixie supports more TrueType / OpenType font features as well as rich text layout and rasterizizing through spans.</p>
 <p>Consider migrating projects from Typography to <a href="https://github.com/treeform/pixie">Pixie</a> for additional functionality and future improvements. 🚀🚀🚀🚀🚀</p>
 <hr />
-<p>  <code>nimble install typography</code></p>
-<p>  <a href="https://github.com/treeform/typography/actions/workflows/build.yml">    <img src="https://github.com/treeform/typography/actions/workflows/build.yml/badge.svg" style="max-width: 100%;" alt="Run tests" />  </a></p>
-<p>  <a href="https://nimdocs.com/treeform/typography">API reference</a></p>
-<h2>About</h2>
+<p><code>nimble install typography</code></p>
+<p><a href="https://github.com/treeform/typography/actions/workflows/build.yml"><img src="https://github.com/treeform/typography/actions/workflows/build.yml/badge.svg" alt="Run tests" loading="lazy" /></a></p>
+<p><a href="https://nimdocs.com/treeform/typography">API reference</a></p>
+<h2 id="readme-about">About</h2>
 <p>Typography is pure nim implementation for font rasterization (letter drawing) and text typesetting (text layout). It does <em>not</em> rely on any external library such as FreeType, stb_truetype, pango or HarfBuzz.</p>
-<p>See api reference: https://treeform.github.io/typography/typography.html</p>
-<h1>Font file formats:</h1>
+<p>See api reference: <a href="https://treeform.github.io/typography/typography.html">https://treeform.github.io/typography/typography.html</a></p>
+<h1 id="readme-font-file-formats">Font file formats:</h1>
 <ul>
 <li>SVG fonts - Most features are supported.</li>
 <li>TTF fonts - Fair support. Most modern features are supported but font format came out in 1994 and has a bunch of formats for different OSes that are not supported.</li>
 <li>OTF fonts - Basic TTF outline support only. No support for CFF or SVG outlines.</li>
 </ul>
-<h1>Requred Packages</h1>
+<h1 id="readme-requred-packages">Requred Packages</h1>
 <ul>
 <li><a href="https://github.com/treeform/vmath">vmath</a> - vector stuff, vec2 and matrices.</li>
 <li><a href="https://github.com/treeform/pixie">pixie</a> - image stuff, saving and loading PNGs.</li>
@@ -113,67 +420,86 @@
 <li><a href="https://github.com/treeform/bumpy">bumpy</a> - geometry stuff.</li>
 <li><a href="https://github.com/treeform/flatty">flatty</a> - dealing with binary encoding.</li>
 </ul>
-<h1>Basic usage</h1>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">font</span> <span class="op">=</span> <span class="ide">readFontSvg</span>(<span class="str">&quot;fonts/Ubuntu.svg&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">font</span><span class="op">.</span><span class="ide">drawText</span>(<span class="ide">image</span>, <span class="ide">vec2</span>(<span class="num">10</span>, <span class="num">50</span>), <span class="str">&quot;The quick brown fox jumps over the lazy dog.&quot;</span>)</div></div>  </code></pre>
-<p>  <img src="tests/rendered/basicSvg.png?raw=true" style="max-width: 100%;" alt="example output" /></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">font</span> <span class="op">=</span> <span class="ide">readFontTtf</span>(<span class="str">&quot;fonts/Ubuntu.ttf&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">font</span><span class="op">.</span><span class="ide">drawText</span>(<span class="ide">image</span>, <span class="ide">vec2</span>(<span class="num">10</span>, <span class="num">50</span>), <span class="str">&quot;The quick brown fox jumps over the lazy dog.&quot;</span>)</div></div>  </code></pre>
-<p>  <img src="tests/rendered/basicTtf.png?raw=true" style="max-width: 100%;" alt="example output" /></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">font</span><span class="op">.</span><span class="ide">size</span> <span class="op">=</span> <span class="num">8</span></div></div><div class="line"><div class="line-content"><span class="ide">font</span><span class="op">.</span><span class="ide">drawText</span>(<span class="ide">image</span>, <span class="ide">vec2</span>(<span class="num">10</span>, <span class="num">10</span>), <span class="str">&quot;The quick brown fox jumps over the lazy dog.&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">font</span><span class="op">.</span><span class="ide">size</span> <span class="op">=</span> <span class="num">10</span></div></div><div class="line"><div class="line-content"><span class="ide">font</span><span class="op">.</span><span class="ide">drawText</span>(<span class="ide">image</span>, <span class="ide">vec2</span>(<span class="num">10</span>, <span class="num">25</span>), <span class="str">&quot;The quick brown fox jumps over the lazy dog.&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">font</span><span class="op">.</span><span class="ide">size</span> <span class="op">=</span> <span class="num">14</span></div></div><div class="line"><div class="line-content"><span class="ide">font</span><span class="op">.</span><span class="ide">drawText</span>(<span class="ide">image</span>, <span class="ide">vec2</span>(<span class="num">10</span>, <span class="num">45</span>), <span class="str">&quot;The quick brown fox jumps over the lazy dog.&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">font</span><span class="op">.</span><span class="ide">size</span> <span class="op">=</span> <span class="num">22</span></div></div><div class="line"><div class="line-content"><span class="ide">font</span><span class="op">.</span><span class="ide">drawText</span>(<span class="ide">image</span>, <span class="ide">vec2</span>(<span class="num">10</span>, <span class="num">75</span>), <span class="str">&quot;The quick brown fox jumps over the lazy dog.&quot;</span>)</div></div>  </code></pre>
-<p>  <img src="tests/rendered/sizes.png?raw=true" style="max-width: 100%;" alt="example output" /></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">font</span><span class="op">.</span><span class="ide">drawText</span>(<span class="ide">image</span>, <span class="ide">vec2</span>(<span class="num">10</span>, <span class="num">10</span>), <span class="ide">readFile</span>(<span class="str">&quot;examples/sample.ru.txt&quot;</span>))</div></div>  </code></pre>
-<p>  <img src="tests/rendered/ru.png?raw=true" style="max-width: 100%;" alt="example output" /></p>
-<h1>Dealing with Glyphs</h1>
+<h1 id="readme-basic-usage">Basic usage</h1>
+<pre><code><span class="hljs-keyword">var</span> font = readFontSvg(<span class="hljs-string">"fonts/Ubuntu.svg"</span>)
+font.drawText(image, vec2(<span class="hljs-number">10</span>, <span class="hljs-number">50</span>), <span class="hljs-string">"The quick brown fox jumps over the lazy dog."</span>)</code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/typography/HEAD/tests/rendered/basicSvg.png?raw=true" alt="example output" loading="lazy" /></p>
+<pre><code><span class="hljs-keyword">var</span> font = readFontTtf(<span class="hljs-string">"fonts/Ubuntu.ttf"</span>)
+font.drawText(image, vec2(<span class="hljs-number">10</span>, <span class="hljs-number">50</span>), <span class="hljs-string">"The quick brown fox jumps over the lazy dog."</span>)</code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/typography/HEAD/tests/rendered/basicTtf.png?raw=true" alt="example output" loading="lazy" /></p>
+<pre><code>font.size = <span class="hljs-number">8</span>
+font.drawText(image, vec2(<span class="hljs-number">10</span>, <span class="hljs-number">10</span>), <span class="hljs-string">"The quick brown fox jumps over the lazy dog."</span>)
+font.size = <span class="hljs-number">10</span>
+font.drawText(image, vec2(<span class="hljs-number">10</span>, <span class="hljs-number">25</span>), <span class="hljs-string">"The quick brown fox jumps over the lazy dog."</span>)
+font.size = <span class="hljs-number">14</span>
+font.drawText(image, vec2(<span class="hljs-number">10</span>, <span class="hljs-number">45</span>), <span class="hljs-string">"The quick brown fox jumps over the lazy dog."</span>)
+font.size = <span class="hljs-number">22</span>
+font.drawText(image, vec2(<span class="hljs-number">10</span>, <span class="hljs-number">75</span>), <span class="hljs-string">"The quick brown fox jumps over the lazy dog."</span>)</code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/typography/HEAD/tests/rendered/sizes.png?raw=true" alt="example output" loading="lazy" /></p>
+<pre><code>font.drawText(image, vec2(<span class="hljs-number">10</span>, <span class="hljs-number">10</span>), readFile(<span class="hljs-string">"examples/sample.ru.txt"</span>))</code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/typography/HEAD/tests/rendered/ru.png?raw=true" alt="example output" loading="lazy" /></p>
+<h1 id="readme-dealing-with-glyphs">Dealing with Glyphs</h1>
 <p>Each font has an table of glyphs.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">font</span><span class="op">.</span><span class="ide">glyphs</span>[<span class="str">&quot;Q&quot;</span>]</div></div>  </code></pre>
+<pre><code>font.glyphs[<span class="hljs-string">"Q"</span>]</code></pre>
 <p>And for each glyphs, you can see what the SVG path of a glyph looks like:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">echo</span> <span class="ide">font</span><span class="op">.</span><span class="ide">glyphs</span>[<span class="str">&quot;Q&quot;</span>]<span class="op">.</span><span class="ide">path</span></div></div>  </code></pre>
-<pre>  <code>M754,236 Q555,236 414,377  Q273,518 273,717  Q273,916 414,1057  Q555,1198 754,1198  Q953,1198 1094,1057  Q1235,916 1235,717  Q1235,593 1175,485  L1096,565  Q1062,599 1013,599  Q964,599 929,565  Q895,530 895,481  Q895,432 929,398  L1014,313  Q895,236 754,236  Z M1347,314  Q1471,496 1471,717  Q1471,1014 1261,1224  Q1051,1434 754,1434  Q458,1434 247,1224 Q37,1014 37,717  Q37,421 247,210  Q458,0 754,0  Q993,0 1184,143  L1292,35  Q1327,0 1376,0  Q1425,0 1459,35  Q1494,69 1494,118  Q1494,167 1459,201  Z
+<pre><code>echo font.glyphs[<span class="hljs-string">"Q"</span>].path</code></pre>
+<pre><code>M754,236 Q555,236 414,377  Q273,518 273,717  Q273,916 414,1057  Q555,1198 754,1198  Q953,1198 1094,1057  Q1235,916 1235,717  Q1235,593 1175,485  L1096,565  Q1062,599 1013,599  Q964,599 929,565  Q895,530 895,481  Q895,432 929,398  L1014,313  Q895,236 754,236  Z M1347,314  Q1471,496 1471,717  Q1471,1014 1261,1224  Q1051,1434 754,1434  Q458,1434 247,1224 Q37,1014 37,717  Q37,421 247,210  Q458,0 754,0  Q993,0 1184,143  L1292,35  Q1327,0 1376,0  Q1425,0 1459,35  Q1494,69 1494,118  Q1494,167 1459,201  Z
 </code></pre>
 <p>You can also draw this path to see all of the paths and all of the curve contorl points:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">font</span><span class="op">.</span><span class="ide">getGlyphOutlineImage</span>(<span class="str">&quot;Q&quot;</span>)</div></div>  </code></pre>
-<p>  <img src="tests/rendered/qOutLine.png?raw=true" style="max-width: 100%;" alt="example output" /></p>
+<pre><code>font.getGlyphOutlineImage(<span class="hljs-string">"Q"</span>)</code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/typography/HEAD/tests/rendered/qOutLine.png?raw=true" alt="example output" loading="lazy" /></p>
 <p>Most of the time you would like to just get the image instead:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">font</span><span class="op">.</span><span class="ide">getGlyphImage</span>(<span class="str">&quot;Q&quot;</span>)</div></div>  </code></pre>
-<p>  <img src="tests/rendered/qFill.png?raw=true" style="max-width: 100%;" alt="example output" /></p>
+<pre><code>font.getGlyphImage(<span class="hljs-string">"Q"</span>)</code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/typography/HEAD/tests/rendered/qFill.png?raw=true" alt="example output" loading="lazy" /></p>
 <p>You can then use this image in openGL, canvas, or even HTML.</p>
-<h1>Subpixel glyphs with subpixel layout:</h1>
+<h1 id="readme-subpixel-glyphs-with-subpixel-layout">Subpixel glyphs with subpixel layout:</h1>
 <p>Each glyphs can be rendered with a subpixel offset, so that it fits into the layout:</p>
-<p>  <img src="tests/rendered/subpixelpos.png?raw=true" style="max-width: 100%;" alt="example output" /></p>
-<p>Note how many of the &quot;o&quot;s and &quot;m&quot;s are different from each other. This happens because spaces between letters are not an integer number of pixels so glyphs must be rendred shifted by fraction of a pixel.</p>
+<p><img src="https://raw.githubusercontent.com/treeform/typography/HEAD/tests/rendered/subpixelpos.png?raw=true" alt="example output" loading="lazy" /></p>
+<p>Note how many of the "o"s and "m"s are different from each other. This happens because spaces between letters are not an integer number of pixels so glyphs must be rendred shifted by fraction of a pixel.</p>
 <p>Here is how glyph changes with different subpixel offsets:</p>
-<p>  <img src="tests/rendered/subpixelglyphs.png?raw=true" style="max-width: 100%;" alt="example output" /></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">glyphOffset</span> <span class="com"># this is an offset of the image from the 0,0 position</span></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">image</span> <span class="op">=</span> <span class="ide">font</span><span class="op">.</span><span class="ide">getGlyphImage</span>(<span class="ide">glyph</span>, <span class="ide">glyphOffset</span>, <span class="ide">subPixelShift</span><span class="op">=</span><span class="ide">X</span>)</div></div>  </code></pre>
-<h1>Typesetting</h1>
+<p><img src="https://raw.githubusercontent.com/treeform/typography/HEAD/tests/rendered/subpixelglyphs.png?raw=true" alt="example output" loading="lazy" /></p>
+<pre><code><span class="hljs-keyword">var</span> glyphOffset <span class="hljs-comment"># this is an offset of the image from the 0,0 position</span>
+<span class="hljs-keyword">var</span> image = font.getGlyphImage(glyph, glyphOffset, subPixelShift=X)</code></pre>
+<h1 id="readme-typesetting">Typesetting</h1>
 <p>Before glyphs can be rendered they need to be typeset:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">layout</span> <span class="op">=</span> <span class="ide">font</span><span class="op">.</span><span class="ide">typeset</span>("""
+<pre><code><span class="hljs-keyword">var</span> layout = font.typeset(<span class="hljs-string">"""
 Two roads diverged in a yellow wood,
 And sorry I could not travel both
 And be one traveler, long I stood
 And looked down one as far as I could
-To where it bent in the undergrowth;""")</div></div>  </code></pre>
+To where it bent in the undergrowth;"""</span>)</code></pre>
 <p>This produces a layout.</p>
-<p>  <img src="tests/rendered/layoutNoText.png?raw=true" style="max-width: 100%;" alt="example output" /></p>
-<h2>Drawing the layout</h2>
+<p><img src="https://raw.githubusercontent.com/treeform/typography/HEAD/tests/rendered/layoutNoText.png?raw=true" alt="example output" loading="lazy" /></p>
+<h2 id="readme-drawing-the-layout">Drawing the layout</h2>
 <p>You can then use the simple drawing included to draw to an image, or use some other graphical librarry like openGL, canvas, or even HTML:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">image</span><span class="op">.</span><span class="ide">drawText</span>(<span class="ide">layout</span>)</div></div>  </code></pre>
-<p>  <img src="tests/rendered/layout.png?raw=true" style="max-width: 100%;" alt="example output" /></p>
-<h2>Wrapping and Clipping</h2>
+<pre><code>image.drawText(layout)</code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/typography/HEAD/tests/rendered/layout.png?raw=true" alt="example output" loading="lazy" /></p>
+<h2 id="readme-wrapping-and-clipping">Wrapping and Clipping</h2>
 <p>You can also give the typeset region width and height so that text wraps and clips:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">font</span><span class="op">.</span><span class="ide">typeset</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">readFile</span>(<span class="str">&quot;sample.wrap.txt&quot;</span>),</div></div><div class="line"><div class="line-content">  <span class="ide">pos</span><span class="op">=</span><span class="ide">vec2</span>(<span class="num">100</span>, <span class="num">20</span>),</div></div><div class="line"><div class="line-content">  <span class="ide">size</span><span class="op">=</span><span class="ide">vec2</span>(<span class="num">300</span>, <span class="num">160</span>)</div></div><div class="line"><div class="line-content">)</div></div>  </code></pre>
-<p>  <img src="tests/rendered/wordwrap.png?raw=true" style="max-width: 100%;" alt="example output" /></p>
-<h2>Alignment</h2>
+<pre><code>font.typeset(
+  readFile(<span class="hljs-string">"sample.wrap.txt"</span>),
+  pos=vec2(<span class="hljs-number">100</span>, <span class="hljs-number">20</span>),
+  size=vec2(<span class="hljs-number">300</span>, <span class="hljs-number">160</span>)
+)</code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/typography/HEAD/tests/rendered/wordwrap.png?raw=true" alt="example output" loading="lazy" /></p>
+<h2 id="readme-alignment">Alignment</h2>
 <p>There are 3 horizontal and 3 vertical alignment modes:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">font</span><span class="op">.</span><span class="ide">typeset</span>(<span class="str">&quot;Center, Bottom&quot;</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">pos</span><span class="op">=</span><span class="ide">vec2</span>(<span class="num">20</span>, <span class="num">20</span>),</div></div><div class="line"><div class="line-content">  <span class="ide">size</span><span class="op">=</span><span class="ide">vec2</span>(<span class="num">460</span>, <span class="num">160</span>),</div></div><div class="line"><div class="line-content">  <span class="ide">hAlign</span><span class="op">=</span><span class="ide">Center</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">vAlign</span><span class="op">=</span><span class="ide">Bottom</span></div></div><div class="line"><div class="line-content">)</div></div>  </code></pre>
-<p>  <img src="tests/rendered/alignment.png?raw=true" style="max-width: 100%;" alt="example output" /></p>
-<h2>Selection</h2>
+<pre><code>font.typeset(<span class="hljs-string">"Center, Bottom"</span>,
+  pos=vec2(<span class="hljs-number">20</span>, <span class="hljs-number">20</span>),
+  size=vec2(<span class="hljs-number">460</span>, <span class="hljs-number">160</span>),
+  hAlign=<span class="hljs-type">Center</span>,
+  vAlign=<span class="hljs-type">Bottom</span>
+)</code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/typography/HEAD/tests/rendered/alignment.png?raw=true" alt="example output" loading="lazy" /></p>
+<h2 id="readme-selection">Selection</h2>
 <p>When selecting text is useful to know where to highlighting rectangles.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">layout</span><span class="op">.</span><span class="ide">getSelection</span>(<span class="num">23</span>, <span class="num">120</span>) <span class="com"># selects char 23 to char 120 (not glyphs)</span></div></div>  </code></pre>
-<p>  <img src="tests/rendered/selection.png?raw=true" style="max-width: 100%;" alt="example output" /></p>
-<h2>Picking</h2>
+<pre><code>layout.getSelection(<span class="hljs-number">23</span>, <span class="hljs-number">120</span>) <span class="hljs-comment"># selects char 23 to char 120 (not glyphs)</span></code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/typography/HEAD/tests/rendered/selection.png?raw=true" alt="example output" loading="lazy" /></p>
+<h2 id="readme-picking">Picking</h2>
 <p>When clicking on text is useful to know where to highlighting what glyph and what is the string index.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">layout</span><span class="op">.</span><span class="ide">pickGlyphAt</span>(<span class="ide">vec2</span>(<span class="num">120</span>, <span class="num">48</span>)) <span class="com"># selects glyph at cordiantes</span></div></div>  </code></pre>
-<p>  <img src="tests/rendered/picking.png?raw=true" style="max-width: 100%;" alt="example output" /></p>
-<h1>Comparison to different OSs.</h1>
+<pre><code>layout.pickGlyphAt(vec2(<span class="hljs-number">120</span>, <span class="hljs-number">48</span>)) <span class="hljs-comment"># selects glyph at cordiantes</span></code></pre>
+<p><img src="https://raw.githubusercontent.com/treeform/typography/HEAD/tests/rendered/picking.png?raw=true" alt="example output" loading="lazy" /></p>
+<h1 id="readme-comparison-to-different-oss">Comparison to different OSs.</h1>
 <p>At the large font sizes (more then 24 pixels) the fonts on most operating system looks nearly identical. But when you scale the font below 24px different OSs take different approaches.</p>
 <ul>
 <li>OSX - tries to render fonts most true to how font designer intended even if they look a blurry.</li>
@@ -181,28 +507,30 @@ To where it bent in the undergrowth;""")</div></div>  </code></pre>
 <li>Linux - configurable and somewhere between the two.</li>
 <li>iOS, Android - it really does not matter how the font is rendered because its almost always above 24px because of high resolution screens phones have.</li>
 </ul>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">font</span> <span class="op">=</span> <span class="ide">readFontSvg</span>(<span class="str">&quot;fonts/DejaVuSans.svg&quot;</span>)</div></div><div class="line"><div class="line-content">   <span class="ide">font</span><span class="op">.</span><span class="ide">size</span> <span class="op">=</span> <span class="num">11</span> <span class="com"># 11px or 8pt</span></div></div><div class="line"><div class="line-content">   <span class="ide">font</span><span class="op">.</span><span class="ide">drawText</span>(<span class="ide">image</span>, <span class="ide">vec2</span>(<span class="num">10</span>, <span class="num">15</span>), <span class="str">&quot;The quick brown fox jumps over the lazy dog.&quot;</span>)</div></div>  </code></pre>
+<pre><code>   <span class="hljs-keyword">var</span> font = readFontSvg(<span class="hljs-string">"fonts/DejaVuSans.svg"</span>)
+   font.size = <span class="hljs-number">11</span> <span class="hljs-comment"># 11px or 8pt</span>
+   font.drawText(image, vec2(<span class="hljs-number">10</span>, <span class="hljs-number">15</span>), <span class="hljs-string">"The quick brown fox jumps over the lazy dog."</span>)</code></pre>
 <p>Typography renderer - <strong>this library</strong> (4x):</p>
-<p>  <img src="tests/rendered/scaledup.png?raw=true" style="max-width: 100%;" alt="example output" /></p>
+<p><img src="https://raw.githubusercontent.com/treeform/typography/HEAD/tests/rendered/scaledup.png?raw=true" alt="example output" loading="lazy" /></p>
 <p><a href="https://developer.apple.com/documentation/coretext">Apple Core Text</a> renderer (4x):</p>
-<p>  <img src="docs/sketchMac.png?raw=true" style="max-width: 100%;" alt="example output" /></p>
-<p><a href="Paint.net">Paint.net</a> renderer (4x):</p>
-<p>  <img src="docs/paintNetWindows.png?raw=true" style="max-width: 100%;" alt="example output" /></p>
+<p><img src="https://raw.githubusercontent.com/treeform/typography/HEAD/docs/sketchMac.png?raw=true" alt="example output" loading="lazy" /></p>
+<p><a href="https://github.com/treeform/typography/blob/HEAD/Paint.net">Paint.net</a> renderer (4x):</p>
+<p><img src="https://raw.githubusercontent.com/treeform/typography/HEAD/docs/paintNetWindows.png?raw=true" alt="example output" loading="lazy" /></p>
 <p><a href="https://www.sketch.com/">Bohemian Sketch</a> renderer (4x):</p>
-<p>  <img src="docs/sketchMac.png?raw=true" style="max-width: 100%;" alt="example output" /></p>
+<p><img src="https://raw.githubusercontent.com/treeform/typography/HEAD/docs/sketchMac.png?raw=true" alt="example output" loading="lazy" /></p>
 <p><a href="https://docs.microsoft.com/en-us/typography/cleartype/">Window ClearType</a> renderer (4x):</p>
-<p>  <img src="docs/notepadWindows.png?raw=true" style="max-width: 100%;" alt="example output" /></p>
-<p>How the font should look on screen is very subjective, some people love the crisp windows fonts, others swear by the apples adherence to design. But my opinion is it&apos;s all related a lot with familiarity. What you are used to is what you would like best, and when a person switches to a different screen with a different font rendering style brain immediately rejects it.</p>
-<h1>Subpixel Antialising is on its way out</h1>
+<p><img src="https://raw.githubusercontent.com/treeform/typography/HEAD/docs/notepadWindows.png?raw=true" alt="example output" loading="lazy" /></p>
+<p>How the font should look on screen is very subjective, some people love the crisp windows fonts, others swear by the apples adherence to design. But my opinion is it's all related a lot with familiarity. What you are used to is what you would like best, and when a person switches to a different screen with a different font rendering style brain immediately rejects it.</p>
+<h1 id="readme-subpixel-antialising-is-on-its-way-out">Subpixel Antialising is on its way out</h1>
 <p>About a decade ago use of Subpixel Antialising improved readability of fonts. It would leak a bit of color to the left and right of text because color pixels were not square. The monitors followed predictable pixel patterns first in CRTs then in LCDs.</p>
-<p>  <img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Subpixel-rendering-RGB.png?raw=true" style="max-width: 100%;" alt="example output" /></p>
-<p>Then everything changed. Today our pixels small and they don&apos;t follow a typical CRT or LCD orientation.</p>
-<p>  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Pixel_geometry_01_Pengo.jpg/220px-Pixel_geometry_01_Pengo.jpg" style="max-width: 100%;" alt="example output" /></p>
+<p><img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Subpixel-rendering-RGB.png?raw=true" alt="example output" loading="lazy" /></p>
+<p>Then everything changed. Today our pixels small and they don't follow a typical CRT or LCD orientation.</p>
+<p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Pixel_geometry_01_Pengo.jpg/220px-Pixel_geometry_01_Pengo.jpg" alt="example output" loading="lazy" /></p>
 <p>The fact that there is no standard pixel layout grid anymore. And the fact that high resolution displays are everywhere makes subpixeling obsolete. Apple, Adobe, Bohemian and others in the typography space are abandoning subpixeling.</p>
 <p>This library does not support Subpixel Antialising.</p>
 <p><a href="http://www.typophile.com/node/60577">Neat tricks</a> with <a href="http://www.typophile.com/node/61920">Subpixel rendering</a></p>
-<p>  <a href="https://www.reddit.com/r/apple/comments/8wpk18/macos_mojave_nukes_subpixel_antialiasing_making/">Apple removes Subpixel Antialising</a></p>
-<h1>Text Boxes</h1>
+<p><a href="https://www.reddit.com/r/apple/comments/8wpk18/macos_mojave_nukes_subpixel_antialiasing_making/">Apple removes Subpixel Antialising</a></p>
+<h1 id="readme-text-boxes">Text Boxes</h1>
 <p>Full backend implementation of a text area. You need to connect your own rendering, keyboard and mouse input.</p>
 <p>Often when displaying text you also need to edit text. This is where the textbox part of this library comes in. This implemented the backend of a text box/text area/input element/text field. Text boxes are surprisingly hard to implement right because the users are very familiar with how they work, so any missing features or inconsistencies are painfully obvious.</p>
 <p>Here is a small list of some of the features:</p>
@@ -219,87 +547,25 @@ To where it bent in the undergrowth;""")</div></div>  </code></pre>
 <li>Resizing of the text box while it’s being added.</li>
 <li>Remember your horizontal position when going up or down with short lines.</li>
 </ul>
-<p>  <img src="tests/textbox/left_right.gif?raw=true" style="max-width: 100%;" alt="example output" /></p>
-<p>  <img src="tests/textbox/select.gif?raw=true" style="max-width: 100%;" alt="example output" /></p>
-<h1>How to convert any font to SVG font using FontForge:</h1>
+<p><img src="https://raw.githubusercontent.com/treeform/typography/HEAD/tests/textbox/left_right.gif?raw=true" alt="example output" loading="lazy" /></p>
+<p><img src="https://raw.githubusercontent.com/treeform/typography/HEAD/tests/textbox/select.gif?raw=true" alt="example output" loading="lazy" /></p>
+<h1 id="readme-how-to-convert-any-font-to-svg-font-using-fontforge">How to convert any font to SVG font using FontForge:</h1>
 <p>SVG fonts are really nice. The are simple to parse and understand and debug. They are very uncommon though. But they are good as a debug input, output, or intermediate step.</p>
-<pre>  <code class="language-bash">$ fontforge -c &apos;Open($1); Generate($2)&apos; foo.ttf foo.svg
-</code></pre>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<pre><code>$ fontforge <span class="hljs-attr">-c</span> <span class="hljs-string">'Open($1); Generate($2)'</span> foo.ttf foo.svg</code></pre>
 
-                
-                    <p> <a href="https://github.com/treeform/typography">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

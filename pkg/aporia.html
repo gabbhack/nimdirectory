@@ -1,171 +1,376 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>aporia · Nim Package Directory</title>
+  <meta name="description" content="A Nim IDE.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/aporia.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="aporia · Nim Package Directory">
+  <meta property="og:description" content="A Nim IDE.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/aporia.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/aporia.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="aporia · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="aporia · Nim Package Directory">
+  <meta name="twitter:description" content="A Nim IDE.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/aporia.jpg">
+  <meta name="twitter:image:alt" content="aporia · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">aporia</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">app</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">binary</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">ide</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">gtk</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">A Nim IDE.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install aporia" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:aporia"
+           data-pagefind-sort="catalog:105" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">aporia</h1>
+      <span class="version">0.4.2</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>A Nim IDE.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=app">app</a>
+      
+        <a class="tag" href="/?tag=binary">binary</a>
+      
+        <a class="tag" href="/?tag=ide">ide</a>
+      
+        <a class="tag" href="/?tag=gtk">gtk</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <p class="no-readme"><i>The package README is not present or from an unsupported forge.</i></p>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        GPLv2
-                    </p>
-                
-
-                
-                    <p> <a href="https://github.com/nim-lang/Aporia">Project website</a> </p>
-                
-
-                
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use aporia">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
             </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install aporia">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/nim-lang/Aporia">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
         </div>
-    </div>
-</div>
-</div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Dominik Picheta</dd>
+          <dt>Owner</dt> <dd>nim-lang</dd>
+          <dt>License</dt> <dd>GPLv2</dd>
+          <dt>Last commit</dt> <dd>2018-03-19</dd>
+          <dt>Stars</dt> <dd>379</dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">1,957</a></dd>
+          <dt>Forks</dt> <dd>34</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/dom96/Aporia/releases/tag/v0.4.1">v0.4.1</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/nim-lang/Aporia/blob/HEAD/aporia.nimble">aporia.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>2</span></a>
+        
+        <a href="https://github.com/nim-lang/Aporia/blob/HEAD/readme.markdown" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/nim-lang/Aporia/stargazers">379</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/nim-lang/Aporia/forks">34</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/nim-lang/Aporia/issues">24</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/nim-lang/Aporia/pulls">1</a></dd></div>
+  </dl>
+  <p>Repository created 2010-04-21. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+    <p><a href="#releases">1,957 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 14</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 40 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 14. Values below.">
+        
+          <rect x="1" y="57" width="8" height="43"><title>2022: 6</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2023: 14</title></rect>
+        
+          <rect x="21" y="86" width="8" height="14"><title>2024: 2</title></rect>
+        
+          <rect x="31" y="79" width="8" height="21"><title>2025: 3</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2022</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2022</dt><dd>6</dd><dt>2023</dt><dd>14</dd><dt>2024</dt><dd>2</dd><dt>2025</dt><dd>3</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <div class="download-summary">
+        <div>
+          <h2>Release file downloads</h2>
+          <strong>1,957</strong>
+          <span>All versions · all time</span>
+        </div>
+        
+          <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="54.011241696474194 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="45.988758303525806 100" stroke-dashoffset="-54.011241696474194" transform="rotate(-90 51 51)"/>
+            
+          </svg>
+          <dl class="split-key">
+            <div><dt>v0.4.1</dt><dd>54.0%</dd></div><div><dt>v0.4.0</dt><dd>46.0%</dd></div>
+          </dl>
+        
       </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+      <p>GitHub release files only. Excludes automatic source archives and doesn’t measure installs.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th><th>Share</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/dom96/Aporia/releases/tag/v0.4.1">v0.4.1</a><time datetime="2016-06-25">2016-06-25</time></td>
+          <td>2016-06-25</td>
+          <td>1,057</td>
+          <td>54.0%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/dom96/Aporia/releases/tag/v0.4.0">v0.4.0</a><time datetime="2016-06-08">2016-06-08</time></td>
+          <td>2016-06-08</td>
+          <td>900</td>
+          <td>46.0%</td>
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/nim-lang/Aporia/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-aporia">Aporia</h1>
+<p><strong>Note:</strong> As of 2018 Aporia is considered obsolete. Most of the Nim community
+has switched to VS Code instead. Feel free to use Aporia, but know that it
+may not be maintained anymore.</p>
+<p>Aporia is an IDE for the Nim programming language. Aporia uses GTK as the
+default toolkit, and the gtksourceview for the text editor component.</p>
+<p><img src="https://github.com/nim-lang/Aporia/raw/master/screenshots/windows.png" alt="Aporia on Windows 7" title="Aporia on Windows 7" loading="lazy" /></p>
+<p><img src="https://github.com/nim-lang/Aporia/raw/master/screenshots/osx.png" alt="Aporia on Mac OS X" title="Aporia on Mac OS X" loading="lazy" /></p>
+<h2 id="readme-installing">Installing</h2>
+<p>The method by which Aporia can be installed depends on your platform. The
+following installation instructions are valid as of version 0.4.1 of Aporia.</p>
+<h3 id="readme-windows">Windows</h3>
+<p>No windows binaries available right now I'm afraid. Sorry!</p>
+<p>You can install Aporia via the Nimble package manager, take a look at
+the Linux/BSD installation instructions to see how this can be done.
+Keep in mind that you will
+need to also install Aporia's dependencies manually if you install Aporia
+this way. The dependencies are listed below under the
+<a href="#readme-dependencies">#dependencies</a> section.</p>
+<h3 id="readme-mac-os-x">Mac OS X</h3>
+<p>As of version 0.4.0 Aporia now offers very good Mac OS X support. The
+<a href="https://github.com/nim-lang/Aporia/releases">releases</a> page contains a
+zipped archive to an Aporia app bundle, which you can download and begin
+using immediately!</p>
+<p>For your convenience, here is the app bundle for Aporia v0.4.0:
+<a href="https://github.com/nim-lang/Aporia/releases/download/v0.4.0/Aporia_0.4.0_MacOSX.zip">https://github.com/nim-lang/Aporia/releases/download/v0.4.0/Aporia_0.4.0_MacOSX.zip</a></p>
+<h3 id="readme-linuxbsd">Linux/BSD</h3>
+<p>Some Linux/BSD distributions may package Aporia so make sure to search for it
+using your favourite package manager. For example, AUR offers an
+<a href="https://aur.archlinux.org/packages/aporia-git/"><code>aporia-git</code></a> package.</p>
+<p>In most cases, you will need to compile and install Aporia manually. The
+easiest way to do so is using <a href="http://github.com/nim-lang/nimble">Nimble</a>.
+First, if you haven't already done so, install Nimble. The instructions for
+doing so can be found <a href="https://github.com/nim-lang/nimble#installation">here</a>.</p>
+<p>Once Nimble is installed, you can install Aporia by executing the following
+in a terminal:</p>
+<pre><code>nimble install aporia</code></pre>
+<p>This will download the latest Aporia release, compile it and install it to
+<code>~/.nimble/pkgs/</code> and <code>~/.nimble/bin/aporia</code>. You can then execute Aporia
+by executing <code>~/.nimble/bin/aporia</code> from your terminal. You can add
+<code>~/.nimble/bin</code> to your <code>$PATH</code> to make the execution easier.</p>
+<p>If Aporia fails to start with an error similar to the following:</p>
+<pre><code>could not load: libgtk2.so
+</code></pre>
+<p>Then you will need to use your Linux/BSD distribution's package manager to
+install Aporia's dependencies. These include <code>gtk2</code>, <code>gtksourceview</code>
+(version 2, not 3), and <code>pcre</code>. More information about these can be found
+in the <a href="#readme-dependencies">#dependencies</a> section.</p>
+<h2 id="readme-compiling">Compiling</h2>
+<p>To compile Aporia you need the latest version of the nim compiler, preferably
+the unstable release from github. Aporia sometimes relies on bug fixes
+which have not yet made it to a stable release.</p>
+<p>To build Aporia execute <code>nimble build</code> in its directory. To build and install
+Aporia execute <code>nimble install</code> in its directory.</p>
+<p>You can also quickly install it using nimble without the need to clone this repo
+yourself, just execute <code>nimble install aporia@#head</code>.</p>
+<p><strong>Note:</strong> You also need to install some dependencies for Aporia to run. The
+section below explains this in more detail.</p>
+<p>Assuming that all dependencies are installed and you installed Nimble properly,
+you will be able to launch Aporia by executing <code>aporia</code> in the terminal.</p>
+<h3 id="readme-compiling-from-c-sources">Compiling from C sources</h3>
+<p>If you do not want to get the nim compiler you can still compile Aporia from
+the generated C sources, it's as simple as executing the <code>build.sh</code> script
+(or <code>build.bat</code> on Windows). You can then also use <code>install.sh</code> to install
+Aporia.</p>
+<h2 id="readme-dependencies">Dependencies</h2>
+<p>Aporia depends on the following libraries. You may already have those installed
+especially if you are on Linux.</p>
+<ul>
+<li>GTK (version 2!)</li>
+<li>GtkSourceView (any version compatible with GTK2)</li>
+<li>PCRE</li>
+</ul>
+<h3 id="readme-windows-1">Windows</h3>
+<p><strong>Warning:</strong> If you are on a 64bit version of Windows you must not compile Aporia using a 64 bit version of Nim.
+This is because there are no 64 bit GTK+ binaries available, see discussion <a href="https://github.com/nim-lang/Aporia/issues/51">here</a>.</p>
+<h4 id="readme-gtk">GTK+</h4>
+<p>If you already have GTK+ on your system, you don't need to do anything. Just
+make sure GTK+ is in your PATH.</p>
+<p>If you don't have GTK+ installed then you need to install it. You can get the
+latest version from <a href="http://sourceforge.net/projects/gtk-win/" title="GTK+ Runtime">here</a>.
+Make sure that the installer adds GTK+ to the PATH.</p>
+<h4 id="readme-gtksourceview">GtkSourceView</h4>
+<p>The GtkSourceView doesn't have an installer, however binaries are available
+from <a href="http://ftp.acc.umu.se/pub/gnome/binaries/win32/gtksourceview/" title="GtkSourceView">here</a>
+(these are 32 bit only!). Just pick
+the latest version and download the archive then copy the files/folders
+in the archive into the 'bin' directory in gtk's directory
+(Most likely: <code>C:\Program Files\GTK2-Runtime\bin</code>).</p>
+<h4 id="readme-libxml2-2">libxml2-2</h4>
+<p>GtkSourceView depends on libxml2-2. This should be downloaded from
+<a href="http://ftp.gnome.org/pub/GNOME/binaries/win32/dependencies/" title="dependencies">here</a>
+(these are 32 bit only!).
+And the contents of it should be copied the same 'bin' directory as GtkSourceView above.
+The zip you are looking for is usually called <code>libxml2_2.X.X-1_win32.zip</code></p>
+<h4 id="readme-pcre">pcre</h4>
+<p>The dll for this can be found in nim's repo, in the <code>"dist"</code> directory. Just
+copy it into aporia's directory or somewhere into your PATH.</p>
+<h4 id="readme-microsoft-visual-c-2010-redistributable-package-optional">Microsoft Visual C++ 2010 Redistributable Package (<em>optional</em>)</h4>
+<p>If you are experiencing a <code>MSVC100.dll cannot be found</code> then you may need to install
+the Microsoft Visual C++ 2010 Redistributable Package, this can be downloaded from <a href="http://www.microsoft.com/download/en/details.aspx?id=5555">here</a>
+(<a href="http://www.microsoft.com/download/en/details.aspx?id=14632">win64</a>)</p>
+<h3 id="readme-linux">Linux</h3>
+<p>Use your package manager to install the dependencies
+(gtk2, gtksourceview and PCRE).</p>
+<h3 id="readme-mac-os-x-1">Mac OS X</h3>
+<p>The easiest way to get Aporia running on Mac OS X is by installing its
+dependencies using Homebrew.</p>
+<pre><code>$ brew install gtk gtksourceview</code></pre>
+<p>To get a nice OS X theme you will also need the GTK Quartz engine. The best
+one to get is from <a href="https://github.com/TingPing/homebrew-gnome">TingPing/homebrew-gnome</a>.</p>
+<pre><code>$ brew tap TingPing/gnome
+$ brew install <span class="hljs-attr">--HEAD</span> gtk-quartz-engine</code></pre>
+<p>To use the Quartz engine you must also define the following environment
+variables.</p>
+<pre><code><span class="hljs-built_in">export</span> GTK_DATA_PREFIX=/usr/local
+<span class="hljs-built_in">export</span> GTK_EXE_PREFIX=/usr/local
+<span class="hljs-built_in">export</span> GTK2_RC_FILES=$(nimble path aporia | <span class="hljs-built_in">tail</span> <span class="hljs-attr">-n</span> 1)/share/themes/Quartz/gtk-2.0/gtkrc</code></pre>
+<p>You can put those in your <code>.bash_rc</code> file or similar to make it system-wide.</p>
+<p>For El Capitan Mac OSX</p>
+<pre><code>brew tap homebrew/dupes
+brew install libiconv
+<span class="hljs-built_in">cd</span> /usr/local/lib/
+<span class="hljs-built_in">sudo</span> <span class="hljs-built_in">ln</span> <span class="hljs-attr">-s</span> libgdk-quartz-2.0.dylib libgdk-x11-2.0.dylib
+<span class="hljs-built_in">sudo</span> <span class="hljs-built_in">ln</span> <span class="hljs-attr">-s</span> libgtk-quartz-2.0.dylib libgtk-x11-2.0.dylib</code></pre>
+<p><strong>Note:</strong> For this to work you must have Aporia installed via Nimble.</p>
+<p>If running <code>aporia</code> now tells you about a missing dynamic library,
+dependencies might have changed and you could need to <code>brew install</code> another
+package (tell us this is broken by <a href="https://github.com/nim-lang/Aporia/issues">creating an
+issue</a> and we will update the
+documentation).</p>
+<p>Assuming that you have set everything up correctly, you should see an Aporia
+window that looks like this:</p>
+<p><img src="https://github.com/nim-lang/Aporia/raw/master/screenshots/osx.png" alt="Aporia on Mac OS X" title="Aporia on Mac OS X" loading="lazy" /></p>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

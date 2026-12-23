@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>nimlm · Nim Package Directory</title>
+  <meta name="description" content="Run, fine-tune and build language models in pure Nim. No dependencies: no llama.cpp, no Python, no BLAS, no C library.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/nimlm.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="nimlm · Nim Package Directory">
+  <meta property="og:description" content="Run, fine-tune and build language models in pure Nim. No dependencies: no llama.cpp, no Python, no BLAS, no C library.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/nimlm.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nimlm.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="nimlm · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="nimlm · Nim Package Directory">
+  <meta name="twitter:description" content="Run, fine-tune and build language models in pure Nim. No dependencies: no llama.cpp, no Python, no BLAS, no C library.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nimlm.jpg">
+  <meta name="twitter:image:alt" content="nimlm · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  
+  <script src="/js/app.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nimlm"
+           data-pagefind-sort="catalog:1737" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">nimlm</h1>
+      <span class="version">1.0.0</span>
+      
+      
+    </div>
+    <p>Run, fine-tune and build language models in pure Nim. No dependencies: no llama.cpp, no Python, no BLAS, no C library.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=LPCS">LPCS</a>
+      
+        <a class="tag" href="/?tag=Lab%27Oratoire">Lab&#39;Oratoire</a>
+      
+        <a class="tag" href="/?tag=sonaliwan">sonaliwan</a>
+      
+        <a class="tag" href="/?tag=llm">llm</a>
+      
+        <a class="tag" href="/?tag=fine-tune">fine-tune</a>
+      
+        <a class="tag" href="/?tag=model">model</a>
+      
+        <a class="tag" href="/?tag=text">text</a>
+      
+        <a class="tag" href="/?tag=image">image</a>
+      
+        <a class="tag" href="/?tag=sound">sound</a>
+      
+        <a class="tag" href="/?tag=rag">rag</a>
+      
+        <a class="tag" href="/?tag=embedding">embedding</a>
+      
+        <a class="tag" href="/?tag=tutorial">tutorial</a>
+      
+        <a class="tag" href="/?tag=english">english</a>
+      
+        <a class="tag" href="/?tag=french">french</a>
+      
+        <a class="tag" href="/?tag=macOS">macOS</a>
+      
+        <a class="tag" href="/?tag=Linux">Linux</a>
+      
+        <a class="tag" href="/?tag=Windows">Windows</a>
+      
+        <a class="tag" href="/?tag=cli">cli</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
+            
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use nimlm">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install nimlm">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/lipunila-sonaliwan-fr/nim.llm">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>nimllm</dd>
+          <dt>Owner</dt> <dd>lipunila-sonaliwan-fr</dd>
+          <dt>License</dt> <dd>CC BY-NC-SA 4.0</dd>
+          <dt>Last commit</dt> <dd>2026-10-16</dd>
+          <dt>Stars</dt> <dd>0</dd>
+          
+          <dt>Forks</dt> <dd>0</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/nimllm.nimble">nimllm.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/stargazers">0</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2026-10-07. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+  <p>No historical observations available yet.</p>
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <div align="center"><p><a><img src="https://raw.githubusercontent.com/lipunila-sonaliwan-fr/nim.llm/HEAD/nimllm.png" alt="" loading="lazy" /></a></p>
+<h1 id="readme-nimllm">nimllm</h1>
+<p><strong>Run, fine-tune and build language models in pure Nim.</strong>
+No dependencies: no llama.cpp, no Python, no BLAS, no C library.</p>
+<p><a href="https://nim-lang.org/"><img src="https://img.shields.io/badge/Nim-%E2%89%A5%202.0-ffe953?logo=nim&amp;logoColor=black" alt="Nim" loading="lazy" /></a>
+<a href="#readme-installation"><img src="https://img.shields.io/badge/dependencies-none-2ea44f" alt="Dependencies" loading="lazy" /></a>
+<a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/docs/12-gguf-et-quantification.md"><img src="https://img.shields.io/badge/models-GGUF-6f42c1" alt="Format" loading="lazy" /></a>
+<a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/LICENCE.md"><img src="https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey" alt="License" loading="lazy" /></a>
+<a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/nimllm-doc-fr.md"><img src="https://img.shields.io/badge/docs-French-0366d6" alt="Docs" loading="lazy" /></a>
+<a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/nimllm-doc-en.md"><img src="https://img.shields.io/badge/docs-English-0366d6" alt="Docs" loading="lazy" /></a></p>
+<p><strong>English</strong> · <a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/LISEZMOI.md">Français</a></p>
+<p><a href="#readme-quick-start">Quick start</a> ·
+<a href="#readme-features">Features</a> ·
+<a href="#readme-documentation">Documentation</a> ·
+<a href="#readme-examples">Examples</a> ·
+<a href="#readme-limitations">Limitations</a> ·
+<a href="#readme-license">License</a></p>
+</div><hr />
+<pre><code><span class="hljs-keyword">import</span> nimllm
+
+<span class="hljs-keyword">let</span> model = loadModel(<span class="hljs-string">"Llama-3.2-1B-Instruct-Q4_K_M.gguf"</span>)
+<span class="hljs-keyword">let</span> chat = newChat(model, system = <span class="hljs-string">"You are a concise assistant."</span>)
+echo chat.ask(<span class="hljs-string">"What is the capital of Japan?"</span>).text
+<span class="hljs-comment"># The capital of Japan is Tokyo.</span></code></pre>
+<p>nimllm reads <strong>GGUF</strong> files (the format used by llama.cpp, Ollama and LM Studio)
+and provides everything you need to:</p>
+<ul>
+<li><strong>chat</strong> with a model: system prompt, history, attachments, answers as text,
+JSON, image or audio;</li>
+<li><strong>fine-tune</strong> an existing model such as Llama 3.2 on your own data with LoRA;</li>
+<li><strong>build</strong> a new model from scratch: tokenizer, architecture, training, and
+export to a GGUF file that runs anywhere.</li>
+</ul>
+<h2 id="readme-quick-start">Quick start</h2>
+<h3 id="readme-installation">Installation</h3>
+<p>You need <a href="https://nim-lang.org/install.html">Nim 2.0 or later</a> and a C compiler.</p>
+<pre><code>git <span class="hljs-built_in">clone</span> https://github.com/&lt;your-account&gt;/nimllm.git
+<span class="hljs-built_in">cd</span> nimllm
+nimble install          <span class="hljs-comment"># or, without installing: nim c --path:src ...</span></code></pre>
+<h3 id="readme-check-that-everything-works-no-model-needed">Check that everything works (no model needed)</h3>
+<pre><code>nim c <span class="hljs-attr">-r</span> tests/t_complet.nim</code></pre>
+<p>This test builds a tokenizer and trains a small model. It exports the model to
+GGUF, quantizes it and chats with it. It also checks the image, audio and JSON
+outputs. It takes about 30 seconds.</p>
+<h3 id="readme-use-a-real-model">Use a real model</h3>
+<p>Download a GGUF model, for example <strong>Llama 3.2 1B Instruct Q4_K_M</strong> (~0.8 GB)
+from Hugging Face. If you already use Ollama, its models are GGUF files too (see
+<a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/docs/01-installation.md#13-obtenir-un-mod%C3%A8le">installation</a>, in French).</p>
+<pre><code><span class="hljs-built_in">export</span> NIMLLM_MODEL=~/models/Llama-3.2-1B-Instruct-Q4_K_M.gguf
+
+nim c <span class="hljs-attr">-r</span> examples/ex01_bonjour.nim          <span class="hljs-comment"># one question, one answer</span>
+nim c <span class="hljs-attr">-r</span> examples/ex04_chat_terminal.nim    <span class="hljs-comment"># full interactive assistant</span>
+nim c <span class="hljs-attr">-r</span> examples/ex17_creer_modele.nim     <span class="hljs-comment"># build your own model (~2 min, no download)</span></code></pre>
+<blockquote>
+<p>[!IMPORTANT]
+Always compile with <code>-d:release</code>. The <code>config.nims</code> in <code>examples/</code> does it for
+you. In debug mode, computation is 10 to 30 times slower.</p>
+</blockquote>
+<h2 id="readme-features">Features</h2>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>What is supported</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Models</strong></td>
+<td>Memory-mapped GGUF v2/v3. Architectures <code>llama</code> (Llama 2, 3, 3.1, 3.2, Mistral, TinyLlama…), <code>qwen2</code>, <code>qwen3</code>. Weights F32, F16, BF16, Q8_0, Q4_0, Q4_1, Q5_0, Q5_1, Q2_K to Q6_K</td>
+</tr>
+<tr>
+<td><strong>Tokenizers</strong></td>
+<td>Byte-level BPE (Llama 3, Qwen, GPT-2) and SentencePiece (Llama 2, Mistral)</td>
+</tr>
+<tr>
+<td><strong>Chat</strong></td>
+<td>System prompt, multi-turn history, Llama 3, ChatML, Mistral, Llama 2, Gemma and Phi-3 templates. KV cache reuse, context overflow handling, save and resume, undo, regenerate, continue</td>
+</tr>
+<tr>
+<td><strong>Generation</strong></td>
+<td>Token streaming, temperature, top-k, top-p, min-p, penalties, seed, stop strings, logit bias</td>
+</tr>
+<tr>
+<td><strong>Attachments</strong></td>
+<td>Text, code, CSV, JSON, Markdown, HTML, PDF (text extraction), PNG, BMP, PPM (decoded), JPEG, GIF, WebP (dimensions), WAV</td>
+</tr>
+<tr>
+<td><strong>Output formats</strong></td>
+<td>Text, Markdown, JSON (validated, with retries), <strong>image</strong> (SVG rasterized to BMP), <strong>audio</strong> (WAV via speech synthesis), <strong>file</strong></td>
+</tr>
+<tr>
+<td><strong>Tools</strong></td>
+<td>Embeddings, semantic search (RAG), perplexity, function calling (agents)</td>
+</tr>
+<tr>
+<td><strong>Training</strong></td>
+<td>Tensors with automatic differentiation, AdamW, SGD, cosine schedule, gradient clipping and accumulation, checkpoints</td>
+</tr>
+<tr>
+<td><strong>Fine-tuning</strong></td>
+<td>LoRA on a quantized model, applied on the fly or merged into a new GGUF</td>
+</tr>
+<tr>
+<td><strong>Model creation</strong></td>
+<td>BPE tokenizer, configurable Llama-style Transformer, pre-training, chat fine-tuning, GGUF export, quantization</td>
+</tr>
+</tbody></table>
+<details>
+<summary><b>A few API examples</b></summary><p><strong>Streaming answer with an attachment</strong></p>
+<pre><code><span class="hljs-keyword">let</span> r = chat.ask(<span class="hljs-string">"Which item is over budget?"</span>,
+                 attachments = @[attach(<span class="hljs-string">"budget.csv"</span>)],
+                 onToken = <span class="hljs-keyword">proc</span> (s: <span class="hljs-type">string</span>): <span class="hljs-type">bool</span> = (<span class="hljs-built_in">stdout</span>.write s; <span class="hljs-literal">true</span>))</code></pre>
+<p><strong>Structured JSON answer</strong></p>
+<pre><code><span class="hljs-keyword">let</span> ad = chat.askJson(<span class="hljs-string">"Extract the details of this listing: ..."</span>,
+  schema = <span class="hljs-string">"""{"item": str, "price_eur": int, "city": str}"""</span>)
+echo ad[<span class="hljs-string">"price_eur"</span>].getInt</code></pre>
+<p><strong>Image and audio</strong></p>
+<pre><code><span class="hljs-keyword">discard</span> chat.ask(<span class="hljs-string">"Draw a house and a sun."</span>, format = ofImage, outPath = <span class="hljs-string">"house.svg"</span>)   <span class="hljs-comment"># .svg + .bmp</span>
+<span class="hljs-keyword">discard</span> chat.ask(<span class="hljs-string">"Wish me a nice day."</span>, format = ofAudio, outPath = <span class="hljs-string">"hello.wav"</span>)</code></pre>
+<p><strong>LoRA fine-tuning of Llama 3.2</strong></p>
+<pre><code><span class="hljs-keyword">let</span> m = loadForTraining(<span class="hljs-string">"Llama-3.2-1B-Instruct-Q4_K_M.gguf"</span>, tmLora, defaultLora())
+<span class="hljs-keyword">let</span> data = loadChatJsonl(<span class="hljs-string">"faq.jsonl"</span>, m.tokenizer, detectTemplate(m.tokenizer))
+<span class="hljs-keyword">discard</span> m.train(data, defaultTrainConfig())
+m.saveLora(<span class="hljs-string">"faq.lora.gguf"</span>)
+mergeLora(<span class="hljs-string">"Llama-3.2-1B-Instruct-Q4_K_M.gguf"</span>, <span class="hljs-string">"faq.lora.gguf"</span>, <span class="hljs-string">"llama-faq.gguf"</span>)</code></pre>
+<p><strong>New model from scratch</strong></p>
+<pre><code><span class="hljs-keyword">let</span> tok = trainBpe([corpus], vocabSize = <span class="hljs-number">2000</span>)
+<span class="hljs-keyword">let</span> m = newTransformer(newModelConfig(tok.vocabSize, dim = <span class="hljs-number">256</span>, layers = <span class="hljs-number">6</span>, heads = <span class="hljs-number">8</span>), tok)
+<span class="hljs-keyword">discard</span> m.train(newTextDataset(tok, corpus), defaultTrainConfig())
+m.saveGguf(<span class="hljs-string">"my-model.gguf"</span>)      <span class="hljs-comment"># usable with nimllm, llama.cpp, Ollama…</span></code></pre>
+</details><h2 id="readme-documentation">Documentation</h2>
+<p>The documentation is <strong>progressive</strong>: each chapter builds on the previous one,
+from a first "hello" to creating a model. Every chapter contains complete
+programs, ready to compile.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Chapter</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>🟢</td>
+<td><a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/docs/01-installation.md">01 Installation</a></td>
+<td>Nim, compiling, choosing a model, memory</td>
+</tr>
+<tr>
+<td>🟢</td>
+<td><a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/docs/02-premiers-pas.md">02 First steps</a></td>
+<td>Asking a question, streaming, errors</td>
+</tr>
+<tr>
+<td>🟢</td>
+<td><a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/docs/03-conversation-et-contexte.md">03 Conversation and context</a></td>
+<td>System prompt, history, saving, context window</td>
+</tr>
+<tr>
+<td>🟡</td>
+<td><a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/docs/04-reglages-generation.md">04 Generation settings</a></td>
+<td>Temperature, top-k/p, repetition, reproducibility</td>
+</tr>
+<tr>
+<td>🟡</td>
+<td><a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/docs/05-pieces-jointes.md">05 Attachments</a></td>
+<td>Text, CSV, PDF, images, sound</td>
+</tr>
+<tr>
+<td>🟡</td>
+<td><a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/docs/06-formats-de-reponse.md">06 Output formats</a></td>
+<td>JSON, image, audio, file</td>
+</tr>
+<tr>
+<td>🟡</td>
+<td><a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/docs/07-cas-pratiques.md">07 Practical use cases</a></td>
+<td>RAG, summarizing long documents, agents, HTTP server</td>
+</tr>
+<tr>
+<td>🟠</td>
+<td><a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/docs/08-sous-le-capot.md">08 Under the hood</a></td>
+<td>Tokens, logits, KV cache, templates, embeddings</td>
+</tr>
+<tr>
+<td>🟠</td>
+<td><a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/docs/09-apprentissage-bases.md">09 Machine learning basics</a></td>
+<td>Tensors, gradients, optimizers</td>
+</tr>
+<tr>
+<td>🔴</td>
+<td><a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/docs/10-ajuster-avec-lora.md">10 Fine-tuning with LoRA</a></td>
+<td>Specializing Llama 3.2 on your data</td>
+</tr>
+<tr>
+<td>🔴</td>
+<td><a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/docs/11-creer-un-modele.md">11 Building a model</a></td>
+<td>Tokenizer, architecture, pre-training, export</td>
+</tr>
+<tr>
+<td>🔴</td>
+<td><a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/docs/12-gguf-et-quantification.md">12 GGUF and quantization</a></td>
+<td>Inspecting, writing and quantizing models</td>
+</tr>
+<tr>
+<td>⚙️</td>
+<td><a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/docs/13-performances-et-depannage.md">13 Performance and troubleshooting</a></td>
+<td>Speed, threads, common errors</td>
+</tr>
+<tr>
+<td>📖</td>
+<td><a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/docs/14-reference-api.md">14 API reference</a></td>
+<td>Every public function</td>
+</tr>
+</tbody></table>
+<p>🟢 beginner · 🟡 intermediate · 🟠 advanced · 🔴 expert</p>
+<h2 id="readme-examples">Examples</h2>
+<p>The 20 programs in <a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/examples/"><code>examples/</code></a> compile and run as is (comments and
+prompts are in French).</p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Topic</th>
+<th>File</th>
+<th>Topic</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>ex01_bonjour</code></td>
+<td>First question</td>
+<td><code>ex11_bas_niveau</code></td>
+<td>Tokens, logits, manual loop</td>
+</tr>
+<tr>
+<td><code>ex02_flux</code></td>
+<td>Streaming, speed</td>
+<td><code>ex12_rag</code></td>
+<td>Questions about your documents</td>
+</tr>
+<tr>
+<td><code>ex03_conversation</code></td>
+<td>Context, history, saving</td>
+<td><code>ex13_resume_long</code></td>
+<td>Map-reduce summarization</td>
+</tr>
+<tr>
+<td><code>ex04_chat_terminal</code></td>
+<td>Interactive assistant</td>
+<td><code>ex14_outils</code></td>
+<td>Agent with function calling</td>
+</tr>
+<tr>
+<td><code>ex05_parametres</code></td>
+<td>Sampling settings</td>
+<td><code>ex15_autograd</code></td>
+<td>Gradients, regression, XOR</td>
+</tr>
+<tr>
+<td><code>ex06_pieces_jointes</code></td>
+<td>CSV, code, images, PDF</td>
+<td><code>ex16_tokeniseur</code></td>
+<td>Training a tokenizer</td>
+</tr>
+<tr>
+<td><code>ex07_json</code></td>
+<td>Structured extraction</td>
+<td><code>ex17_creer_modele</code></td>
+<td>Building a model end to end</td>
+</tr>
+<tr>
+<td><code>ex08_image</code></td>
+<td>Image (SVG → BMP), drawing</td>
+<td><code>ex18_lora</code></td>
+<td>LoRA fine-tuning</td>
+</tr>
+<tr>
+<td><code>ex09_audio</code></td>
+<td>Speech synthesis, melody</td>
+<td><code>ex19_gguf_quantification</code></td>
+<td>Inspection, quantization</td>
+</tr>
+<tr>
+<td><code>ex10_fichier</code></td>
+<td>File generation</td>
+<td><code>ex20_reprise_entrainement</code></td>
+<td>Checkpoints, resuming</td>
+</tr>
+</tbody></table>
+<h2 id="readme-correctness">Correctness</h2>
+<p>The engine has been checked against the reference implementation,
+<a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a>:</p>
+<ul>
+<li><strong>Tokenizers</strong>: llama.cpp's official test cases (Llama 3, Llama 2, Qwen 2,
+GPT-2, Phi-3, DeepSeek) produce exactly the same tokens.</li>
+<li><strong>Dequantization</strong>: bit-identical to the <code>gguf-py</code> reference, for every format.</li>
+<li><strong>Inference</strong>: greedy generation is identical to llama.cpp token for token
+(llama and qwen2 architectures; F32, F16, BF16, Q8_0, Q4_0, Q4_K, Q5_K formats).</li>
+<li><strong>Export</strong>: models created, quantized or merged by nimllm load in llama.cpp and
+give the same answers there.</li>
+<li><strong>Automatic differentiation</strong>: every operation is checked with finite differences.</li>
+</ul>
+<pre><code>nim c <span class="hljs-attr">-r</span> tests/t_complet.nim                            <span class="hljs-comment"># end to end, self-contained</span>
+nim c <span class="hljs-attr">-r</span> tests/t_grad.nim                               <span class="hljs-comment"># gradients</span>
+LLAMA_CPP=~/src/llama.cpp nim c <span class="hljs-attr">-r</span> tests/t_tok.nim      <span class="hljs-comment"># tokenizers vs llama.cpp</span></code></pre>
+<h2 id="readme-architecture">Architecture</h2>
+<pre><code>src/
+├── nimllm.nim            main module (imports everything)
+└── nimllm/
+    ├── gguf.nim          GGUF reading / writing
+    ├── quant.nim         quantized formats, integer dot products
+    ├── tokenizer.nim     BPE and SentencePiece
+    ├── model.nim         inference: KV cache, RoPE, grouped-query attention, on-the-fly LoRA
+    ├── sampler.nim       sampling
+    ├── chat.nim          conversation, templates, output formats
+    ├── attachments.nim   attachments (with inflate.nim for PNG and PDF)
+    ├── image.nim         BMP/PPM images, drawing, SVG rendering
+    ├── audio.nim         WAV, formant speech synthesis, melodies
+    ├── autograd.nim      differentiable tensors
+    ├── nn.nim            trainable Transformer, LoRA, export
+    ├── train.nim         optimizers, datasets, training loop
+    ├── tokentrain.nim    BPE tokenizer training
+    └── parallel.nim      thread pool
+</code></pre>
+<h2 id="readme-limitations">Limitations</h2>
+<ul>
+<li><strong>CPU only</strong>, no GPU. On 12 cores, a model the size of Llama 3.2 1B Q4_K_M
+generates about 65 to 70 tokens/s (on a Mac Mini M5 Pro).</li>
+<li><strong>Image and audio input</strong>: Llama 3.2 1B/3B is a text-only model. Attached files
+are <em>described</em> to it (size, colors, ASCII preview, duration); it does not
+perceive them.</li>
+<li><strong>Image output</strong>: the model writes SVG, which nimllm rasterizes. Drawing
+quality depends on the size of the model.</li>
+<li><strong>Audio output</strong>: formant speech synthesis, intelligible but robotic. The
+pronunciation rules cover French and (more roughly) English.</li>
+<li><strong>Training</strong>: realistic on a CPU for small models and for LoRA. On 2 cores, a
+LoRA step on Llama 3.2 1B (128-token batch) takes about 30 s.</li>
+<li><strong>Not supported</strong>: Gemma, Phi-3, Mixture-of-Experts models, multimodal models,
+IQ* formats (i-quants).</li>
+</ul>
+<h2 id="readme-contributing">Contributing</h2>
+<p>Bug reports and suggestions are welcome in the issues. For a model-related
+problem, please include the output of:</p>
+<pre><code>echo openGguf(<span class="hljs-string">"model.gguf"</span>).describe()</code></pre>
+<p>Before submitting a change, make sure <code>nim c -r tests/t_complet.nim</code> and
+<code>nim c -r tests/t_grad.nim</code> pass. All contributions are published under the
+terms of <a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/LICENCE.md"><code>LICENCE.md</code></a>.</p>
+<h2 id="readme-license">License</h2>
+<p>nimllm is distributed under <strong><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></strong>
+(© sonaliwan.fr). A few third-party portions keep their own licenses (MIT,
+Unicode v3, zlib): details are in <a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/LICENCE.md"><code>LICENCE.md</code></a> and the full texts
+in <a href="https://github.com/lipunila-sonaliwan-fr/nim.llm/blob/HEAD/LICENSES/"><code>LICENSES/</code></a>.</p>
+<p><strong>Commercial use</strong>: a commercial license can be purchased from <strong>sonaliwan.fr</strong>
+at <a href="mailto:metalab@sonaliwan.fr">metalab@sonaliwan.fr</a>.</p>
+<p>Models used with nimllm have their own licenses, for example Meta's <em>Llama 3.2
+Community License</em>.</p>
+<h2 id="readme-acknowledgements">Acknowledgements</h2>
+<ul>
+<li><a href="https://github.com/ggml-org/llama.cpp">llama.cpp / ggml</a>: GGUF format,
+quantization formats and tokenization algorithms (MIT).</li>
+<li><a href="https://github.com/openai/gpt-2">GPT-2</a>: byte-level BPE encoding.</li>
+<li><a href="https://github.com/madler/zlib">zlib / puff.c</a>: DEFLATE decoding.</li>
+<li><a href="https://www.unicode.org/ucd/">Unicode Character Database</a>: character categories.</li>
+</ul>
+
+        
+      </article>
+    </section>
+  </div>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

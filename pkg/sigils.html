@@ -1,218 +1,902 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>sigils · Nim Package Directory</title>
+  <meta name="description" content="A slot and signals implementation for the Nim programming language">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/sigils.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="sigils · Nim Package Directory">
+  <meta property="og:description" content="A slot and signals implementation for the Nim programming language">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/sigils.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/sigils.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="sigils · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="sigils · Nim Package Directory">
+  <meta name="twitter:description" content="A slot and signals implementation for the Nim programming language">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/sigils.jpg">
+  <meta name="twitter:image:alt" content="sigils · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">sigils</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">slots</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">signals</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">event</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">broadcast</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">gui</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">ui</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">multithreading</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">A slot and signals implementation for the Nim programming language</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install sigils" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:sigils"
+           data-pagefind-sort="catalog:2442" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">sigils</h1>
+      <span class="version">0.43.1</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>A slot and signals implementation for the Nim programming language</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=slots">slots</a>
+      
+        <a class="tag" href="/?tag=signals">signals</a>
+      
+        <a class="tag" href="/?tag=event">event</a>
+      
+        <a class="tag" href="/?tag=broadcast">broadcast</a>
+      
+        <a class="tag" href="/?tag=gui">gui</a>
+      
+        <a class="tag" href="/?tag=ui">ui</a>
+      
+        <a class="tag" href="/?tag=multithreading">multithreading</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Sigils</h1>
-<p>A <a href="https://en.wikipedia.org/wiki/Signals_and_slots">signal and slots library</a> implemented for the Nim programming language. The signals and slots are type checked and implemented purely in Nim.</p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use sigils">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install sigils">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/elcritch/sigils">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Jaremy Creechley</dd>
+          <dt>Owner</dt> <dd>elcritch</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-12-21</dd>
+          <dt>Stars</dt> <dd>55</dd>
+          
+          <dt>Forks</dt> <dd>2</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/elcritch/sigils/releases/tag/v0.43.1">v0.43.1</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/elcritch/sigils/blob/HEAD/sigils.nimble">sigils.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (4)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.2.12</a></li>
+            
+              <li><a href="/pkg/threading.html">threading &gt;= 0.2.1</a></li>
+            
+              <li><a href="/pkg/results.html">results &gt;= 0.5.1</a></li>
+            
+              <li>gh:elcritch/thetos &gt;= 0.17.3</li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/figdraw.html">figdraw</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>34</span></a>
+        
+        <a href="https://github.com/elcritch/sigils/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/elcritch/sigils/stargazers">55</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/elcritch/sigils/forks">2</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/elcritch/sigils/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/elcritch/sigils/pulls">1</a></dd></div>
+  </dl>
+  <p>Repository created 2024-11-26. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 26</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 20 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 26. Values below.">
+        
+          <rect x="1" y="42" width="8" height="58"><title>2024: 15</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2025: 26</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2024</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2024</dt><dd>15</dd><dt>2025</dt><dd>26</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.43.1">v0.43.1</a><time datetime="2026-12-21">2026-12-21</time></td>
+          <td>2026-12-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.42.1">v0.42.1</a><time datetime="2026-12-17">2026-12-17</time></td>
+          <td>2026-12-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.42.0">v0.42.0</a><time datetime="2026-12-12">2026-12-12</time></td>
+          <td>2026-12-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.41.2">v0.41.2</a><time datetime="2026-12-09">2026-12-09</time></td>
+          <td>2026-12-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.41.1">v0.41.1</a><time datetime="2026-12-09">2026-12-09</time></td>
+          <td>2026-12-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.41.0">v0.41.0</a><time datetime="2026-12-07">2026-12-07</time></td>
+          <td>2026-12-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.40.2">v0.40.2</a><time datetime="2026-12-07">2026-12-07</time></td>
+          <td>2026-12-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.40.1">v0.40.1</a><time datetime="2026-12-06">2026-12-06</time></td>
+          <td>2026-12-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.39.4">v0.39.4</a><time datetime="2026-12-01">2026-12-01</time></td>
+          <td>2026-12-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.39.3">v0.39.3</a><time datetime="2026-11-30">2026-11-30</time></td>
+          <td>2026-11-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.39.2">v0.39.2</a><time datetime="2026-11-30">2026-11-30</time></td>
+          <td>2026-11-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.38.1">v0.38.1</a><time datetime="2026-11-29">2026-11-29</time></td>
+          <td>2026-11-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.38.0">v0.38.0</a><time datetime="2026-11-28">2026-11-28</time></td>
+          <td>2026-11-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.37.3">v0.37.3</a><time datetime="2026-11-23">2026-11-23</time></td>
+          <td>2026-11-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.37.2">v0.37.2</a><time datetime="2026-11-23">2026-11-23</time></td>
+          <td>2026-11-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.37.1">v0.37.1</a><time datetime="2026-11-23">2026-11-23</time></td>
+          <td>2026-11-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.37.0">v0.37.0</a><time datetime="2026-11-23">2026-11-23</time></td>
+          <td>2026-11-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.36.0">v0.36.0</a><time datetime="2026-11-22">2026-11-22</time></td>
+          <td>2026-11-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.35.1">v0.35.1</a><time datetime="2026-11-22">2026-11-22</time></td>
+          <td>2026-11-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.35.0">v0.35.0</a><time datetime="2026-11-22">2026-11-22</time></td>
+          <td>2026-11-22</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.34.0">v0.34.0</a><time datetime="2026-11-05">2026-11-05</time></td>
+          <td>2026-11-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.33.0">v0.33.0</a><time datetime="2026-11-04">2026-11-04</time></td>
+          <td>2026-11-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.32.1">v0.32.1</a><time datetime="2026-10-21">2026-10-21</time></td>
+          <td>2026-10-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.32.0">v0.32.0</a><time datetime="2026-10-18">2026-10-18</time></td>
+          <td>2026-10-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.31.1">v0.31.1</a><time datetime="2026-10-01">2026-10-01</time></td>
+          <td>2026-10-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.31.0">v0.31.0</a><time datetime="2026-09-21">2026-09-21</time></td>
+          <td>2026-09-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.30.0">v0.30.0</a><time datetime="2026-09-15">2026-09-15</time></td>
+          <td>2026-09-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.28.2">v0.28.2</a><time datetime="2026-09-14">2026-09-14</time></td>
+          <td>2026-09-14</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.28.1">v0.28.1</a><time datetime="2026-09-09">2026-09-09</time></td>
+          <td>2026-09-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.28.0">v0.28.0</a><time datetime="2026-09-09">2026-09-09</time></td>
+          <td>2026-09-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.27.3">v0.27.3</a><time datetime="2026-08-30">2026-08-30</time></td>
+          <td>2026-08-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.27.0">v0.27.0</a><time datetime="2026-08-04">2026-08-04</time></td>
+          <td>2026-08-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.18.0">v0.18.0</a><time datetime="2025-12-15">2025-12-15</time></td>
+          <td>2025-12-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/elcritch/sigils/releases/tag/v0.14.0">v0.14.0</a><time datetime="2025-08-19">2025-08-19</time></td>
+          <td>2025-08-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/elcritch/sigils/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-sigils">Sigils</h1>
+<p>A <a href="https://en.wikipedia.org/wiki/Signals_and_slots">signal and slots library</a> implemented for the Nim programming language. The signals and slots are type checked and implemented purely in Nim. It can be used for event based programming both with GUIs or standalone.</p>
+<p>Read the <a href="https://elcritch.github.io/sigils/">Sigils documentation</a> for guides on selectors, protocols, collections, threading, and messaging.</p>
 <blockquote>
 <p>Signals and slots is a language construct introduced in Qt for communication between objects which makes it easy to implement the observer pattern while avoiding boilerplate code. The concept is that GUI widgets, and other objects, can send signals containing event information which can be received by other objects using special member functions known as slots. This is similar to C/C++ function pointers, but the signal/slot system ensures the type-correctness of callback arguments.</p>
 <ul>
 <li>Wikipedia</li>
 </ul>
 </blockquote>
-<p>Note that this implementation shares many or most of the limitations you&apos;d see in Qt&apos;s implementation. Sigils currently only has rudimentary multi-threading, but I hope to expand them over time.</p>
-<h2>Basics</h2>
-<p>Only objects inheriting from <code>Agent</code> can recieve signals. Slots must take an <code>Agent</code> object as the first argument. The rest of the arguments must match that of the <code>signal</code> you wish to connect a slot to.</p>
-<p>You need to wrap procs with a <code>slot</code> to setup the proc to support recieving signals. The proc can still be used as a normal function though. Signals use the proc syntax but don&apos;t have a implementation. They just provide the type checking and naming for the signal.</p>
+<p>Note that this implementation shares many or most of the limitations you'd see in Qt's implementation. Sigils also includes a message-passing threading model; see <code>docs/threading.md</code> for the detailed architecture and safety notes.</p>
+<h2 id="readme-changelog">Changelog</h2>
+<ul>
+<li>v0.22 includes several potential breaking changes</li>
+</ul>
+<h2 id="readme-basics">Basics</h2>
+<p>Only objects inheriting from <code>Agent</code> can receive signals. Slots must take an <code>Agent</code> object as the first argument. The rest of the arguments must match that of the <code>signal</code> you wish to connect a slot to.</p>
+<p>For threaded usage, prefer <code>AgentActor</code> (it extends <code>Agent</code> with a mailbox and lock for thread-safe subscription updates). <code>AgentActor</code> is required by <code>moveToThread</code> and by the proxy-based cross-thread APIs.</p>
+<p>You need to wrap procs with a <code>slot</code> to set up the proc to support receiving signals. The proc can still be used as a normal function though. Signals use the proc syntax but don't have a implementation. They just provide the type checking and naming for the signal.</p>
 <p>Connecting signals and slots is accomplished using <code>connect</code>. Note that <code>connect</code> is idempotent, meaning that you can call it on the same objects the multiple times without ill effect.</p>
-<h2>Examples</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">sigils</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">  <span class="ide">Counter</span><span class="op">*</span>[<span class="ide">T</span>] <span class="op">=</span> <span class="kwd">ref</span> <span class="kwd">object</span> <span class="kwd">of</span> <span class="ide">Agent</span></div></div><div class="line"><div class="line-content">    <span class="ide">value</span>: <span class="ide">T</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">valueChanged</span><span class="op">*</span>[<span class="ide">T</span>](<span class="ide">tp</span>: <span class="ide">Counter</span>[<span class="ide">T</span>], <span class="ide">val</span>: <span class="ide">T</span>) {<span class="op">.</span><span class="ide">signal</span><span class="op">.</span>}</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">setValue</span><span class="op">*</span>[<span class="ide">T</span>](<span class="ide">self</span>: <span class="ide">Counter</span>[<span class="ide">T</span>], <span class="ide">value</span>: <span class="ide">T</span>) {<span class="op">.</span><span class="ide">slot</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;setValue! &quot;</span>, <span class="ide">value</span></div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> <span class="ide">self</span><span class="op">.</span><span class="ide">value</span> <span class="op">!=</span> <span class="ide">value</span>:</div></div><div class="line"><div class="line-content">    <span class="com"># we want to be careful not to set circular triggers</span></div></div><div class="line"><div class="line-content">    <span class="ide">self</span><span class="op">.</span><span class="ide">value</span> <span class="op">=</span> <span class="ide">value</span></div></div><div class="line"><div class="line-content">    <span class="ide">emit</span> <span class="ide">self</span><span class="op">.</span><span class="ide">valueChanged</span>(<span class="ide">value</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">var</span></div></div><div class="line"><div class="line-content">  <span class="ide">a</span> <span class="op">=</span> <span class="ide">Counter</span>[<span class="ide">uint</span>]<span class="op">.</span><span class="ide">new</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">b</span> <span class="op">=</span> <span class="ide">Counter</span>[<span class="ide">uint</span>]<span class="op">.</span><span class="ide">new</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">c</span> <span class="op">=</span> <span class="ide">Counter</span>[<span class="ide">uint</span>]<span class="op">.</span><span class="ide">new</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">connect</span>(<span class="ide">a</span>, <span class="ide">valueChanged</span>,</div></div><div class="line"><div class="line-content">        <span class="ide">b</span>, <span class="ide">Counter</span>[<span class="ide">uint</span>]<span class="op">.</span><span class="ide">setValue</span>())</div></div><div class="line"><div class="line-content"><span class="ide">connect</span>(<span class="ide">a</span>, <span class="ide">valueChanged</span>,</div></div><div class="line"><div class="line-content">        <span class="ide">c</span>, <span class="ide">Counter</span>[<span class="ide">uint</span>]<span class="op">.</span><span class="ide">setValue</span>())</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">b</span><span class="op">.</span><span class="ide">value</span> <span class="op">==</span> <span class="num">0</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">c</span><span class="op">.</span><span class="ide">value</span> <span class="op">==</span> <span class="num">0</span></div></div><div class="line"><div class="line-content"><span class="ide">emit</span> <span class="ide">a</span><span class="op">.</span><span class="ide">valueChanged</span>(<span class="num">137</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">a</span><span class="op">.</span><span class="ide">value</span> <span class="op">==</span> <span class="num">0</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">b</span><span class="op">.</span><span class="ide">value</span> <span class="op">==</span> <span class="num">137</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">c</span><span class="op">.</span><span class="ide">value</span> <span class="op">==</span> <span class="num">137</span></div></div>  </code></pre>
-<h2>Generic Examples</h2>
-<p>It&apos;s also possible to use generics! Note that all connects are type checked by Nim.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">connect</span>(<span class="ide">a</span>, <span class="ide">valueChanged</span>,</div></div><div class="line"><div class="line-content">        <span class="ide">b</span>, <span class="ide">Counter</span>[<span class="ide">uint</span>]<span class="op">.</span><span class="ide">setValue</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">a</span><span class="op">.</span><span class="ide">value</span> <span class="op">==</span> <span class="num">0</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">b</span><span class="op">.</span><span class="ide">value</span> <span class="op">==</span> <span class="num">0</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">a</span><span class="op">.</span><span class="ide">setValue</span>(<span class="num">42</span>) <span class="com"># we can directly call `setValue` which will then call emit</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">a</span><span class="op">.</span><span class="ide">value</span> <span class="op">==</span> <span class="num">42</span></div></div><div class="line"><div class="line-content"><span class="ide">doAssert</span> <span class="ide">b</span><span class="op">.</span><span class="ide">value</span> <span class="op">==</span> <span class="num">42</span></div></div>  </code></pre>
-<p>We can get / check signal types like this:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">test</span> <span class="str">&quot;signal / slot types&quot;</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">doAssert</span> <span class="ide">SignalTypes</span><span class="op">.</span><span class="ide">avgChanged</span>(<span class="ide">Counter</span>[<span class="ide">uint</span>]) <span class="kwd">is</span> (<span class="ide">float</span>, )</div></div><div class="line"><div class="line-content">  <span class="ide">doAssert</span> <span class="ide">SignalTypes</span><span class="op">.</span><span class="ide">valueChanged</span>(<span class="ide">Counter</span>[<span class="ide">uint</span>]) <span class="kwd">is</span> (<span class="ide">uint</span>, )</div></div><div class="line"><div class="line-content">  <span class="ide">doAssert</span> <span class="ide">SignalTypes</span><span class="op">.</span><span class="ide">setValue</span>(<span class="ide">Counter</span>[<span class="ide">uint</span>]) <span class="kwd">is</span> (<span class="ide">uint</span>, )</div></div>  </code></pre>
-<h2>Threads</h2>
-<p>Sigils 0.9+ can now do threaded signals!</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">test</span> <span class="str">&quot;agent connect then moveToThread and run&quot;</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">var</span></div></div><div class="line"><div class="line-content">    <span class="ide">a</span> <span class="op">=</span> <span class="ide">SomeAction</span><span class="op">.</span><span class="ide">new</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="kwd">block</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;sigil object thread connect change&quot;</span></div></div><div class="line"><div class="line-content">    <span class="kwd">var</span></div></div><div class="line"><div class="line-content">      <span class="ide">b</span> <span class="op">=</span> <span class="ide">Counter</span><span class="op">.</span><span class="ide">new</span>()</div></div><div class="line"><div class="line-content">      <span class="ide">c</span> <span class="op">=</span> <span class="ide">SomeAction</span><span class="op">.</span><span class="ide">new</span>()</div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;thread runner!&quot;</span>, <span class="str">&quot; (th: &quot;</span>, <span class="ide">getThreadId</span>(), <span class="str">&quot;)&quot;</span></div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> <span class="ide">thread</span> <span class="op">=</span> <span class="ide">newSigilThread</span>()</div></div><div class="line"><div class="line-content">    <span class="ide">thread</span><span class="op">.</span><span class="ide">start</span>()</div></div><div class="line"><div class="line-content">    <span class="ide">startLocalThread</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">connect</span>(<span class="ide">a</span>, <span class="ide">valueChanged</span>, <span class="ide">b</span>, <span class="ide">setValue</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">connect</span>(<span class="ide">b</span>, <span class="ide">updated</span>, <span class="ide">c</span>, <span class="ide">SomeAction</span><span class="op">.</span><span class="ide">completed</span>())</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> <span class="ide">bp</span>: <span class="ide">AgentProxy</span>[<span class="ide">Counter</span>] <span class="op">=</span> <span class="ide">b</span><span class="op">.</span><span class="ide">moveToThread</span>(<span class="ide">thread</span>)</div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;obj bp: &quot;</span>, <span class="ide">bp</span><span class="op">.</span><span class="ide">getSigilId</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">    <span class="ide">emit</span> <span class="ide">a</span><span class="op">.</span><span class="ide">valueChanged</span>(<span class="num">314</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">let</span> <span class="ide">ct</span> <span class="op">=</span> <span class="ide">getCurrentSigilThread</span>()</div></div><div class="line"><div class="line-content">    <span class="ide">ct</span>[]<span class="op">.</span><span class="ide">poll</span>() <span class="com"># we need to either `poll` or do `runForever` similar to async</span></div></div><div class="line"><div class="line-content">    <span class="ide">check</span> <span class="ide">c</span><span class="op">.</span><span class="ide">value</span> <span class="op">==</span> <span class="num">314</span></div></div>  </code></pre>
-<h2>Closures</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">  <span class="ide">Counter</span><span class="op">*</span> <span class="op">=</span> <span class="kwd">ref</span> <span class="kwd">object</span> <span class="kwd">of</span> <span class="ide">Agent</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">test</span> <span class="str">&quot;callback creation&quot;</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">var</span></div></div><div class="line"><div class="line-content">    <span class="ide">a</span> <span class="op">=</span> <span class="ide">Counter</span>()</div></div><div class="line"><div class="line-content">    <span class="ide">b</span> <span class="op">=</span> <span class="ide">Counter</span>(<span class="ide">value</span>: <span class="num">100</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span></div></div><div class="line"><div class="line-content">    <span class="ide">clsAgent</span> <span class="op">=</span></div></div><div class="line"><div class="line-content">      <span class="ide">connectTo</span>(<span class="ide">a</span>, <span class="ide">valueChanged</span>) <span class="kwd">do</span> (<span class="ide">val</span>: <span class="ide">int</span>):</div></div><div class="line"><div class="line-content">        <span class="ide">b</span><span class="op">.</span><span class="ide">value</span> <span class="op">=</span> <span class="ide">val</span></div></div><div class="line"><div class="line-content">  </div></div><div class="line"><div class="line-content">  <span class="ide">emit</span> <span class="ide">a</span><span class="op">.</span><span class="ide">valueChanged</span>(<span class="num">42</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">check</span> <span class="ide">b</span><span class="op">.</span><span class="ide">value</span> <span class="op">==</span> <span class="num">42</span> <span class="com"># callback modifies base</span></div></div><div class="line"><div class="line-content">                      <span class="com"># beware capturing values like this</span></div></div><div class="line"><div class="line-content">                      <span class="com"># it causes headaches, but can be handy</span></div></div><div class="line"><div class="line-content">  <span class="ide">check</span> <span class="ide">clsAgent</span><span class="op">.</span><span class="ide">typeof</span>() <span class="kwd">is</span> <span class="ide">ClosureAgent</span>[(<span class="ide">int</span>,)]</div></div>  </code></pre>
-<h2>Advanced</h2>
-<p>Signal names aren&apos;t <code>string</code> types for performance considerations. Instead they&apos;re arrays with a maximum name size of 48 bytes currently. This can be changed if needed.</p>
-<h3>Void Slots</h3>
-<p>There&apos;s an exception to the type checking. It&apos;s common in UI programming to want to trigger a <code>slot</code> without caring about the actual values in the signal. To achieve this you can call <code>connect</code> like this:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">valueChanged</span><span class="op">*</span>(<span class="ide">tp</span>: <span class="ide">Counter</span>, <span class="ide">val</span>: <span class="ide">int</span>) {<span class="op">.</span><span class="ide">signal</span><span class="op">.</span>}</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">someAction</span><span class="op">*</span>(<span class="ide">self</span>: <span class="ide">Counter</span>) {<span class="op">.</span><span class="ide">slot</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;action&quot;</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">connect</span>(<span class="ide">a</span>, <span class="ide">valueChanged</span>, <span class="ide">c</span>, <span class="ide">someAction</span>, <span class="ide">acceptVoidSlot</span> <span class="op">=</span> <span class="ide">true</span>)</div></div><div class="line"><div class="line-content"><span class="ide">emit</span> <span class="ide">a</span><span class="op">.</span><span class="ide">valueChange</span>(<span class="num">42</span>)</div></div>  </code></pre>
+<p>Use <code>sig"valueChanged"</code> for a literal <code>SigilName</code> and <code>toSigilName(name)</code> for a runtime string.</p>
+<p>Generated protocols share persistent Thetos method maps across agents. Sigils
+requires Nim 2.2.12 or later. See the <a href="https://github.com/elcritch/sigils/blob/HEAD/benchmarks/README.md#persistent-protocol-and-slot-storage">Merenda protocol benchmarks</a>.</p>
+<h2 id="readme-compile-time-options">Compile-time Options</h2>
+<ul>
+<li>Closure slots: enable <code>-d:sigilsClosures</code>, <code>-d:sigils.closures</code>, or the <code>closures</code> package feature, then import <code>sigils/closures</code> to use <code>connectTo(...) do:</code>.</li>
+<li><code>SigilName</code> uses Nim's <code>string</code> by default. Enable the <code>sigNameAsStackString</code> package feature to restore <code>StackString[48]</code> and its 48-byte limit.</li>
+<li>Chronos threads: enable the <code>chronos</code> package feature to make <code>SigilChronosThread</code> available through <code>sigils/threads</code>.</li>
+<li>CBOR-RPC: enable the <code>cbor</code> or <code>ipc</code> package feature, import <code>sigils/rpcs/cborRpc</code>, and choose a selector or Chronos transport. The Chronos transport also requires the <code>chronos</code> feature.</li>
+<li>JSON-RPC: import <code>sigils/rpcs/jsonrpc</code> and a desired <code>sigils/rpcs/json/jr*</code> transport module directly; <code>jrStdio</code> and <code>jrFraming</code> provide LSP-compatible stdin/stdout framing; no package feature or compile-time define is required.</li>
+<li>Package features can be requested by dependents with <code>requires "sigils[sigNameAsStackString, closures, chronos, ipc]"</code>.</li>
+</ul>
+<h2 id="readme-examples">Examples</h2>
+<p>A <code>TypeA</code> agent announces changes to its value, and a <code>TypeB</code> agent receives
+them:</p>
+<pre><code><span class="hljs-keyword">import</span> sigils
+
+<span class="hljs-keyword">type</span>
+  <span class="hljs-type">TypeA</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">Agent</span>
+    value: <span class="hljs-type">int</span>
+
+  <span class="hljs-type">TypeB</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">Agent</span>
+    value: <span class="hljs-type">int</span>
+
+<span class="hljs-comment"># Declare a signal that TypeA emits.</span>
+<span class="hljs-keyword">proc</span> valueChanged(self: <span class="hljs-type">TypeA</span>, value: <span class="hljs-type">int</span>) <span class="hljs-meta">{.signal.}</span>
+
+<span class="hljs-comment"># Declare a TypeB slot that receives the new value.</span>
+<span class="hljs-keyword">proc</span> updateValue(self: <span class="hljs-type">TypeB</span>, value: <span class="hljs-type">int</span>) <span class="hljs-meta">{.slot.}</span> =
+  self.value = value
+  echo <span class="hljs-string">"TypeB received: "</span>, value
+
+<span class="hljs-comment"># Update TypeA's value and emit the signal.</span>
+<span class="hljs-keyword">proc</span> setValue(self: <span class="hljs-type">TypeA</span>, value: <span class="hljs-type">int</span>) =
+  self.value = value
+  emit self.valueChanged(value)
+
+<span class="hljs-keyword">let</span> a = <span class="hljs-type">TypeA</span>()
+<span class="hljs-keyword">let</span> b = <span class="hljs-type">TypeB</span>()
+
+<span class="hljs-comment"># Connect TypeA's signal to TypeB's slot.</span>
+connect(a, valueChanged, b, updateValue)
+
+<span class="hljs-comment"># Updating `a` updates `b` through the connection.</span>
+a.setValue(<span class="hljs-number">137</span>)
+
+doAssert a.value == <span class="hljs-number">137</span>
+doAssert b.value == <span class="hljs-number">137</span></code></pre>
+<h2 id="readme-alternative-connect-for-slots">Alternative Connect for Slots</h2>
+<p>Sometimes the Nim compiler can't determine which slot you want from the types passed to <code>connect</code>. Other times you may want to name a parent type's slot.</p>
+<p>For these cases, the <code>{.slot.}</code> pragma generates a helper proc that takes the receiver type as its first argument. Pass it to <code>connect</code> to choose the slot explicitly:</p>
+<pre><code><span class="hljs-keyword">let</span> c = <span class="hljs-type">TypeB</span>()
+connect(a, valueChanged, c, <span class="hljs-type">TypeB</span>.updateValue)
+
+a.setValue(<span class="hljs-number">42</span>)
+
+doAssert b.value == <span class="hljs-number">42</span>
+doAssert c.value == <span class="hljs-number">42</span></code></pre>
+<p>The <code>{.signal.}</code> and <code>{.slot.}</code> pragmas also generate helpers that return the payload type. Pass <code>SignalTypes</code> as the first argument to distinguish them from ordinary calls:</p>
+<pre><code>doAssert <span class="hljs-type">SignalTypes</span>.valueChanged(<span class="hljs-type">TypeA</span>) <span class="hljs-keyword">is</span> (<span class="hljs-type">int</span>, )
+doAssert <span class="hljs-type">SignalTypes</span>.updateValue(<span class="hljs-type">TypeB</span>) <span class="hljs-keyword">is</span> (<span class="hljs-type">int</span>, )</code></pre>
+<h2 id="readme-threads">Threads</h2>
+<p>Move an <code>AgentActor</code> to a worker with <code>moveToThread</code>, then use the returned
+<code>AgentProxy</code> to send it work. Connect signals and slots with <code>connectThreaded</code>.
+The worker owns the actor's state; your application receives replies by
+processing its local scheduler's queue.</p>
+<p>This complete example sends a value to a background counter and waits for its
+reply before shutting down:</p>
+<pre><code><span class="hljs-keyword">import</span> sigils
+<span class="hljs-keyword">import</span> sigils/threads
+
+<span class="hljs-keyword">type</span>
+  <span class="hljs-type">App</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">Agent</span>
+    received: <span class="hljs-type">bool</span>
+    value: <span class="hljs-type">int</span>
+  <span class="hljs-type">Counter</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">AgentActor</span>
+    value: <span class="hljs-type">int</span>
+
+<span class="hljs-keyword">proc</span> changeRequested(self: <span class="hljs-type">App</span>, value: <span class="hljs-type">int</span>) <span class="hljs-meta">{.signal.}</span>
+<span class="hljs-keyword">proc</span> updated(self: <span class="hljs-type">Counter</span>, value: <span class="hljs-type">int</span>) <span class="hljs-meta">{.signal.}</span>
+
+<span class="hljs-keyword">proc</span> setValue(self: <span class="hljs-type">Counter</span>, value: <span class="hljs-type">int</span>) <span class="hljs-meta">{.slot.}</span> =
+  self.value = value
+  emit self.updated(value)
+
+<span class="hljs-keyword">proc</span> record(self: <span class="hljs-type">App</span>, value: <span class="hljs-type">int</span>) <span class="hljs-meta">{.slot.}</span> =
+  self.value = value
+  self.received = <span class="hljs-literal">true</span>
+
+startLocalThreadDefault()
+<span class="hljs-keyword">let</span> home = getCurrentSigilThread()
+<span class="hljs-keyword">let</span> worker = newSigilThread()
+worker.start()
+
+<span class="hljs-keyword">try</span>:
+  <span class="hljs-comment"># This scope releases the proxy before we stop the worker.</span>
+  <span class="hljs-keyword">block</span>:
+    <span class="hljs-keyword">let</span> app = <span class="hljs-type">App</span>()
+    <span class="hljs-keyword">var</span> counter = <span class="hljs-type">Counter</span>()
+    <span class="hljs-keyword">let</span> proxy = counter.moveToThread(worker)
+
+    connectThreaded(app, changeRequested, proxy, setValue)
+    connectThreaded(proxy, updated, app, <span class="hljs-type">App</span>.record())
+
+    emit app.changeRequested(<span class="hljs-number">42</span>)
+
+    <span class="hljs-comment"># Wait for the reply, running local callbacks as they arrive.</span>
+    <span class="hljs-keyword">while</span> <span class="hljs-keyword">not</span> app.received:
+      <span class="hljs-keyword">discard</span> home.poll()
+    doAssert app.value == <span class="hljs-number">42</span>
+<span class="hljs-keyword">finally</span>:
+  worker.setRunning(<span class="hljs-literal">false</span>)
+  worker.join()</code></pre>
+<p>Compile with <code>--mm:arc --threads:on</code> (ORC also works). The actor must have a unique
+strong reference when moved. After the move, use its proxy for communication.</p>
+<p>For an owned value such as a parsed document, declare both the signal payload and
+the receiving slot parameter as <code>sink Document</code>. Emit a temporary or use
+<code>ensureMove(document)</code> at its last use. Sigils moves sink fields through the
+argument tuple and consumes the final delivery, including replies forwarded
+through a worker proxy. Earlier fanout deliveries receive copies; direct local
+fanout retains reference identity, while packed/threaded fanout follows the
+subscription's clone policy.</p>
+<p>An explicitly retained packed request remains reusable with <code>emit((agent, request))</code>
+or <code>callSlotsCopy</code>. Low-level <code>callSlots</code> takes ownership of its request, and
+<code>rpcUnpackMove</code> destructively extracts its payload; do not retain aliases to that
+payload. Direct <code>rpcPack(Isolated[T])</code> supports extraction without a cloner, so
+cloning it raises <code>ValueError</code>. This overload does not make tuples containing
+<code>Isolated[T]</code> valid signal payloads. JSON and CBOR still deserialize values.</p>
+<p>Receiver-bound closure environments stay on their creating thread. Moving a
+signal source preserves its local closure subscriptions and disconnect handles.
+Disconnect receiver-bound closures before moving their receiver; <code>moveToThread</code>
+rejects that move before changing the connections. Endpoint delivery also reports
+an error if it would have to send a receiver-bound environment to another thread.</p>
+<p><code>poll()</code> waits for a message; <code>pollAll()</code> processes messages until the queue is
+empty and returns. In a GUI, use <code>pollAll()</code> when the application loop wakes.
+Calling it once immediately after sending a request does not guarantee that the
+reply has arrived.</p>
+<p>Live proxies keep their remote actors alive. Ordinary sends let queues grow;
+limit outstanding work if a producer can outpace its worker. For ownership,
+queue limits, shutdown, and choosing between a single worker, a thread pool,
+selectors, asyncdispatch, or Chronos, see the <a href="https://github.com/elcritch/sigils/blob/HEAD/docs/threading.md">threading guide</a>.</p>
+<p><code>sigils/isolateutils</code> provides <code>isolateRuntime(move payload)</code> for runtime checks
+of unique refs in declared fields and nested sequences or arrays. Elements with
+ref-free types are skipped. An <code>IsolationError</code> means a supported ref has more
+than one owner; this also rejects sharing within the payload, including cycles.
+It does not prove general graph ownership. Dynamic subtype fields, distinct
+wrappers, closures, and raw/shared pointers are outside the checker; weak refs
+are deliberately skipped, and <code>SharedPtr</code> retains its explicit sharing contract.</p>
+<p>For exposing typed selectors through JSON-RPC 2.0 on a local selector scheduler, a
+selector helper thread, a Chronos helper thread, or an LSP-style stdin/stdout
+transport, see the
+<a href="https://github.com/elcritch/sigils/blob/HEAD/docs/jsonrpc.md">JSON-RPC adapter guide</a>.</p>
+<h3 id="readme-siwin-application-loop">Siwin application loop</h3>
+<p>With the <code>siwin</code> package feature enabled, attach Siwin to the application
+thread's existing scheduler before creating proxies whose home is that thread.
+The scheduler retains a copied <code>EventLoopWaker</code>, not the complete
+<code>SiwinGlobals</code>:</p>
+<pre><code><span class="hljs-keyword">import</span> sigils
+<span class="hljs-keyword">import</span> siwin
+
+<span class="hljs-keyword">let</span> globals = newSiwinGlobals()
+<span class="hljs-keyword">let</span> window = globals.newSoftwareRenderingWindow(title = <span class="hljs-string">"Sigils + Siwin"</span>)
+<span class="hljs-keyword">let</span> sigilThread = installSiwinEventLoopWaker(globals)
+
+<span class="hljs-keyword">while</span> <span class="hljs-keyword">not</span> window.closed:
+  globals.waitEvents()
+  <span class="hljs-keyword">discard</span> sigilThread.pollAll()
+  window.serviceWindow()</code></pre>
+<p>Every successful Sigils send publishes its message to the destination queue
+before waking Siwin. Wake notifications may be coalesced, so always drain the
+queue after <code>waitEvents</code> returns. The same hook can be installed explicitly on
+a <code>SigilThreadDefault</code>, <code>SigilSelectorThread</code>, <code>AsyncSigilThread</code>, or
+<code>SigilChronosThread</code> with
+<code>thread.toSigilThread().installSiwinEventLoopWaker(globals)</code>. This preserves the
+scheduler and its own wake mechanism; it only bridges messages enqueued in its
+Sigils queue. Selector file-descriptor readiness and selector/Chronos timer
+deadlines still need to be serviced by their respective event loops.</p>
+<p>The underlying integration is generic: each <code>SigilThread</code> retains a sequence of
+<code>SigilThreadWakeCallback</code> closures registered with <code>addWakeCallback</code>. This lets
+other event queues add their own thread-safe, nonblocking wake primitive without
+changing the scheduler types. Registration invokes the callback once
+immediately so already-queued work is not stranded. After stopping producers,
+<code>clearWakeCallbacks</code> releases all integrations retained by that scheduler.</p>
+<p>Producers may use the scheduler from worker threads, but install the waker
+before starting them. The Siwin globals and native event pump stay on the
+application thread.</p>
+<h2 id="readme-cbor-rpc-and-ipc">CBOR RPC and IPC</h2>
+<p>The generic CBOR-RPC layer carries typed selectors, slots, and signal
+notifications. Registering an endpoint installs CBOR codecs for that endpoint's
+argument and result types; local selectors never instantiate those codecs.
+Import <code>sigils/rpcs/cborRpc</code> for routing, then
+import <code>sigils/rpcs/cbor/crSelector</code> or <code>sigils/rpcs/cbor/crChronos</code> for the
+desired scheduler. <code>CborRpcIoAgent</code> is the extension point for other transports.
+Selector I/O can run locally or on a helper selector thread; Chronos I/O runs on
+a helper Chronos thread.</p>
+<p>The <code>ipc</code> feature also provides a selector-backed bidirectional peer via
+<code>sigils/ipc/selectorPeer</code>. It supports numeric IPv4/IPv6 TCP and Unix-domain socket endpoints
+using <code>sigils/transports/selectorStream</code>; requests complete through signals on
+the owning selector thread. Keep peers and accepted streams alive and close
+them before closing the scheduler. Streams provide bounded output queues, read
+pause/resume, flush-before-close, and explicit deadlines. The selector
+transport does not yet provide Windows named pipes, DNS, or TLS; use the
+Chronos peer for named pipes and <code>sigils/http</code> for HTTP downloads.</p>
+<p>The <code>sigils/ipc</code> module also retains the Chronos peer API when the <code>chronos</code>
+feature is enabled. A Unix-family Chronos address uses a Unix-domain socket on
+POSIX and a named pipe on Windows.</p>
+<pre><code>protocol <span class="hljs-type">Calculator</span>:
+  <span class="hljs-comment">## Declares the calculator operation exposed over IPC.</span>
+  <span class="hljs-keyword">method</span> addNumbers(left, right: <span class="hljs-type">int</span>): <span class="hljs-type">int</span> <span class="hljs-comment">## Returns the sum of two integers.</span>
+
+protocol <span class="hljs-type">CalculatorService</span> <span class="hljs-keyword">of</span> <span class="hljs-type">Calculator</span>:
+  <span class="hljs-comment">## Implements calculator requests on the server.</span>
+  <span class="hljs-keyword">method</span> addNumbers(self: <span class="hljs-type">DynamicAgent</span>, left, right: <span class="hljs-type">int</span>): <span class="hljs-type">int</span> =
+    left + right
+
+<span class="hljs-keyword">let</span> calculator = <span class="hljs-type">DynamicAgent</span>().withProtocol(<span class="hljs-type">CalculatorService</span>)
+<span class="hljs-keyword">let</span> router = newIpcRouter()
+router.registerSelector(<span class="hljs-string">"calculator"</span>, calculator, addNumbers)</code></pre>
+<p>Put protocol summaries inside the block with <code>##</code>. Put method and proc docs
+after their signatures; formatters can wrap these comments when needed.</p>
+<p><code>createIpcServer</code>, <code>connectIpc</code>, and <code>callSelector</code> complete the Chronos side of
+the flow. Build the example, then launch its server and client modes in separate
+terminals:</p>
+<pre><code>nim c examples/chronos_ipc.nim
+./examples/chronos_ipc server</code></pre>
+<pre><code>./examples/chronos_ipc client</code></pre>
+<p>Append <code>.exe</code> to the executable name on Windows. See
+<a href="https://github.com/elcritch/sigils/blob/HEAD/examples/chronos_ipc.nim"><code>examples/chronos_ipc.nim</code></a> for the complete example
+and <a href="https://github.com/elcritch/sigils/blob/HEAD/docs/ipc.md"><code>docs/ipc.md</code></a> for the framing design and the WebSocket/CoAP
+comparison.</p>
+<h2 id="readme-closures">Closures</h2>
+<pre><code><span class="hljs-keyword">type</span>
+  <span class="hljs-type">Counter</span>* = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">Agent</span>
+
+test <span class="hljs-string">"callback creation"</span>:
+  <span class="hljs-keyword">var</span>
+    a = <span class="hljs-type">Counter</span>()
+    b = <span class="hljs-type">Counter</span>(value: <span class="hljs-number">100</span>)
+
+  <span class="hljs-keyword">let</span>
+    clsAgent =
+      connectTo(a, valueChanged) <span class="hljs-keyword">do</span> (val: <span class="hljs-type">int</span>):
+        b.value = val
+  
+  emit a.valueChanged(<span class="hljs-number">42</span>)
+  check b.value == <span class="hljs-number">42</span> <span class="hljs-comment"># callback modifies base</span>
+                      <span class="hljs-comment"># beware capturing values like this</span>
+                      <span class="hljs-comment"># it causes headaches, but can be handy</span>
+  check clsAgent.typeof() <span class="hljs-keyword">is</span> <span class="hljs-type">ClosureAgent</span>[(<span class="hljs-type">int</span>,)]</code></pre>
+<h2 id="readme-advanced">Advanced</h2>
+<h3 id="readme-signal-and-selector-names">Signal and selector names</h3>
+<p>The default <code>string</code> representation supports names longer than 48 bytes.
+To use the previous representation, request <code>requires "sigils[sigNameAsStackString]"</code>
+in a dependent project or run <code>atlas --feature=sigNameAsStackString install</code> in
+the Sigils checkout. Atlas installs <code>stack_strings</code> only for this feature.
+If that dependency is already on the compiler path, <code>-d:sigilsSigilNameStack</code>
+or <code>-d:sigils.sigNameAsStackString</code> also selects stack names.</p>
+<p>The old <code>sigNameAsString</code> feature and string defines are still accepted.
+An explicit request for stack names takes precedence.</p>
+<p>Generated selectors are constants. If a <code>gcsafe</code> procedure uses a manually
+declared module-level selector with a fixed name, declare it as a <code>const</code>
+too. For example, use <code>const count = selector[tuple[], int]("count")</code>.</p>
+<h3 id="readme-overriding-destructors">Overriding Destructors</h3>
+<p>Overriding the <code>=destroy</code> destructors will result in bad things if you don't properly call the Agent destructor. See the following code for how to do this. Note that calling <code>=destroy</code> directly with casts doesn't seem to work.</p>
+<pre><code><span class="hljs-keyword">type</span> <span class="hljs-type">CounterWithDestroy</span>* = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">Agent</span>
+
+<span class="hljs-keyword">proc</span> `=destroy`*(x: <span class="hljs-keyword">var</span> typeof(<span class="hljs-type">CounterWithDestroy</span>()[])) =
+  echo <span class="hljs-string">"CounterWithDestroy:destroy: "</span>, x.debugName
+  destroyAgent(x)</code></pre>
+<h3 id="readme-void-slots">Void Slots</h3>
+<p>There's an exception to the type checking. It's common in UI programming to want to trigger a <code>slot</code> without caring about the actual values in the signal. To achieve this you can call <code>connect</code> like this:</p>
+<pre><code><span class="hljs-keyword">proc</span> valueChanged*(tp: <span class="hljs-type">Counter</span>, val: <span class="hljs-type">int</span>) <span class="hljs-meta">{.signal.}</span>
+
+<span class="hljs-keyword">proc</span> someAction*(self: <span class="hljs-type">Counter</span>) <span class="hljs-meta">{.slot.}</span> =
+  echo <span class="hljs-string">"action"</span>
+
+connect(a, valueChanged, c, someAction, acceptVoidSlot = <span class="hljs-literal">true</span>)
+emit a.valueChange(<span class="hljs-number">42</span>)</code></pre>
 <p>Now whenever <code>valueChanged</code> is emitted then <code>someAction</code> will be triggered.</p>
-<h3>WeakRefs</h3>
+<h3 id="readme-weakrefs">WeakRefs</h3>
 <p>Calling <code>connect</code> <em>does not</em> create a new reference of either the target or source agents. This is done primarily to prevent cycles from being created accidentally. This is necessary for easing UI development with <em>Sigil</em>.</p>
-<p>However, <code>Agent</code> objects are still memory safe to use. They have a destructor which removes an <code>Agent</code> from any of it&apos;s &quot;listeners&quot; connections to ensure freed agents aren&apos;t signaled after they&apos;re freed. Nifty!</p>
-<p>Note however, that means you need to ensure your <code>Agent</code>&apos;s aren&apos;t destroyed before you&apos;re done with them. This applies to threaded signals using <code>AgentProxy[T]</code> as well.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<p>However, <code>Agent</code> objects are still memory safe to use. They have a destructor which removes an <code>Agent</code> from any of it's "listeners" connections to ensure freed agents aren't signaled after they're freed. Nifty!</p>
+<p>Note however, that means you need to ensure your <code>Agent</code>'s aren't destroyed before you're done with them. This applies to threaded signals using <code>AgentProxy[T]</code> as well.</p>
+<h3 id="readme-serialization">Serialization</h3>
+<p>Internally <code>sigils</code> was based on an RPC system. There are many similarities when calling typed compiled functions in a generic fashion.</p>
+<p>To wit <code>sigils</code> supports multiple serialization methods. The default uses Sigils' own typed Variant payloads; no external <code>variant</code> package is required. Additionally JSON and CBOR methods are also supported by passing <code>-d:sigilsCborSerde</code> or <code>-d:sigilsJsonSerde</code>. These can be useful for backeneds such as NimScript and JavaScript. Using CBOR can be handy for networking which might be added in the future.</p>
+<h3 id="readme-multiple-threads">Multiple Threads</h3>
+<p>This example sends one signal to two different agents living on two different threads, then collects both results back on the main thread.</p>
+<pre><code><span class="hljs-keyword">import</span> sigils, sigils/threads
 
-                
-                    <p> <a href="https://github.com/elcritch/sigils">Project website</a> </p>
-                
+<span class="hljs-keyword">type</span>
+  <span class="hljs-type">Trigger</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">AgentActor</span>
+  <span class="hljs-type">Worker</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">AgentActor</span>
+    value: <span class="hljs-type">int</span>
+  <span class="hljs-type">Collector</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">AgentActor</span>
+    a: <span class="hljs-type">int</span>
+    b: <span class="hljs-type">int</span>
 
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
+<span class="hljs-keyword">proc</span> valueChanged(tp: <span class="hljs-type">Trigger</span>, val: <span class="hljs-type">int</span>) <span class="hljs-meta">{.signal.}</span>
+<span class="hljs-keyword">proc</span> updated(tp: <span class="hljs-type">Worker</span>, final: <span class="hljs-type">int</span>) <span class="hljs-meta">{.signal.}</span>
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+<span class="hljs-keyword">proc</span> setValue(self: <span class="hljs-type">Worker</span>, value: <span class="hljs-type">int</span>) <span class="hljs-meta">{.slot.}</span> =
+  self.value = value
+  echo <span class="hljs-string">"worker:setValue: "</span>, value, <span class="hljs-string">" (th: "</span>, getThreadId(), <span class="hljs-string">")"</span>
+  emit self.updated(self.value)
+
+<span class="hljs-keyword">proc</span> gotA(self: <span class="hljs-type">Collector</span>, final: <span class="hljs-type">int</span>) <span class="hljs-meta">{.slot.}</span> =
+  echo <span class="hljs-string">"collector: gotA: "</span>, final, <span class="hljs-string">" (th: "</span>, getThreadId(), <span class="hljs-string">")"</span>
+  self.a = final
+
+<span class="hljs-keyword">proc</span> gotB(self: <span class="hljs-type">Collector</span>, final: <span class="hljs-type">int</span>) <span class="hljs-meta">{.slot.}</span> =
+  echo <span class="hljs-string">"collector: gotB: "</span>, final, <span class="hljs-string">" (th: "</span>, getThreadId(), <span class="hljs-string">")"</span>
+  self.b = final
+
+<span class="hljs-keyword">let</span> trigger = <span class="hljs-type">Trigger</span>()
+<span class="hljs-keyword">let</span> collector = <span class="hljs-type">Collector</span>()
+
+<span class="hljs-keyword">let</span> threadA = newSigilThread()
+<span class="hljs-keyword">let</span> threadB = newSigilThread()
+threadA.start()
+threadB.start()
+startLocalThreadDefault()
+
+<span class="hljs-keyword">var</span> wA = <span class="hljs-type">Worker</span>()
+<span class="hljs-keyword">var</span> wB = <span class="hljs-type">Worker</span>()
+
+<span class="hljs-keyword">let</span> workerA: <span class="hljs-type">AgentProxy</span>[<span class="hljs-type">Worker</span>] = wA.moveToThread(threadA)
+<span class="hljs-keyword">let</span> workerB: <span class="hljs-type">AgentProxy</span>[<span class="hljs-type">Worker</span>] = wB.moveToThread(threadB)
+
+connectThreaded(trigger, valueChanged, workerA, setValue)
+connectThreaded(trigger, valueChanged, workerB, setValue)
+connectThreaded(workerA, updated, collector, <span class="hljs-type">Collector</span>.gotA())
+connectThreaded(workerB, updated, collector, <span class="hljs-type">Collector</span>.gotB())
+
+emit trigger.valueChanged(<span class="hljs-number">42</span>)
+
+<span class="hljs-keyword">let</span> ct = getCurrentSigilThread()
+<span class="hljs-keyword">discard</span> ct.poll() <span class="hljs-comment"># workerA result</span>
+<span class="hljs-keyword">discard</span> ct.poll() <span class="hljs-comment"># workerB result</span>
+doAssert collector.a == <span class="hljs-number">42</span>
+doAssert collector.b == <span class="hljs-number">42</span>
+
+setRunning(threadA, <span class="hljs-literal">false</span>)
+setRunning(threadB, <span class="hljs-literal">false</span>)
+threadA.join()
+threadB.join()</code></pre>
+<h2 id="readme-http-downloads">HTTP downloads</h2>
+<p><code>sigils/http</code> provides bounded, cancellable download queues that stream
+responses through signals. Enable one or both backends as package features:</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Runs on</th>
+<th>TLS</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>httpAsync</code></td>
+<td><code>AsyncSigilThread</code> (std/asyncdispatch, std/httpclient)</td>
+<td>OpenSSL with <code>-d:ssl</code></td>
+</tr>
+<tr>
+<td><code>httpChronos</code></td>
+<td><code>SigilChronosThread</code> (Chronos)</td>
+<td>BearSSL by default</td>
+</tr>
+<tr>
+<td><code>httpChronosOpenSSL</code></td>
+<td><code>SigilChronosThread</code> (Chronos)</td>
+<td><a href="https://github.com/elcritch/sigils/blob/HEAD/docs/chronos-openssl.md">Experimental OpenSSL patch</a></td>
+</tr>
+</tbody></table>
+<p>Both backends share one API, so code written against <code>sigils/http</code> switches
+backends with a build flag. With both features enabled, Chronos is used unless
+you pass <code>-d:sigilsHttpBackend=async</code>; <code>HttpBackend</code> reports the choice.</p>
+<pre><code><span class="hljs-keyword">import</span> sigils, sigils/http
+
+<span class="hljs-keyword">let</span> worker = newDownloadThread()
+worker.start()
+<span class="hljs-keyword">var</span> queue: <span class="hljs-type">DownloadQueue</span> = newDownloadQueue(maxActive = <span class="hljs-number">4</span>, maxBody = <span class="hljs-number">8</span> * <span class="hljs-number">1024</span> * <span class="hljs-number">1024</span>)
+<span class="hljs-keyword">let</span> downloads = queue.moveToThread(worker)
+
+connectThreaded(app, startDownload, downloads, enqueueDownload)
+connectThreaded(downloads, downloadHeaders, app, <span class="hljs-type">App</span>.onHeaders())
+connectThreaded(downloads, downloadData, app, <span class="hljs-type">App</span>.onChunk())
+connectThreaded(downloads, downloadFinished, app, <span class="hljs-type">App</span>.onFinished())
+emit app.startDownload(<span class="hljs-number">1</span>, <span class="hljs-string">"https://example.com/file"</span>)</code></pre>
+<p>Callers choose a unique nonzero ID for each request. <code>downloadHeaders</code> reports
+the final status with lowercase header names, <code>downloadData</code> streams body
+chunks, and <code>downloadFinished</code> fires once per request with an empty error on
+success. Invalid or duplicate requests, a full or closed queue, and
+cancellation (<code>cancelDownload</code>, <code>closeDownloads</code>) are reported through
+<code>downloadFinished</code> too. Both backends follow up to five redirects and apply the
+body limit to every response, including redirects.</p>
+<p>To try OpenSSL with <code>httpChronos</code>, include
+<code>"sigils/http/experimental/chronosOpenSsl.nims"</code> from your
+application's <code>config.nims</code> and compile with <code>-d:chronosOpenSSL</code>. The
+<code>httpChronosOpenSSL</code> Atlas feature enables that switch automatically when
+the script is included. This replaces the Chronos TLS module throughout
+the executable. See the <a href="https://github.com/elcritch/sigils/blob/HEAD/docs/chronos-openssl.md">setup and limitations</a>.</p>
+<p>For the std/async backend on macOS, <code>-d:ssl</code> loads the system LibreSSL by default, which fails the
+handshake with many current servers; point the process at OpenSSL 3 (for
+example with <code>DYLD_LIBRARY_PATH=/opt/homebrew/opt/openssl@3/lib</code>) or link
+OpenSSL statically. <code>tests/thttpTls.nim</code> checks real HTTPS downloads and
+certificate rejection when built with <code>-d:sigilsNetworkTests</code>.</p>
+<p>Each request uses its own connection. DNS lookups run synchronously on the
+worker thread and cannot be interrupted. The std/async backend compiles the
+installed <code>std/httpclient</code> with a guarded fix so malformed status lines become
+errors instead of defects; a future Nim that changes that code fails to compile
+until the fix is reviewed. A std/async request cancelled while connecting
+finishes after the connection attempt completes.</p>
+<h2 id="readme-selectors">Selectors</h2>
+<p>Sigils also includes selectors: a dynamic dispatch layer for delegate-style behavior, responder chains, protocols, and method wrappers when a signal is the wrong shape because you need one answer back. See <a href="https://github.com/elcritch/sigils/blob/HEAD/docs/selectors.md">docs/selectors.md</a> for the guide and examples. The optional <code>binny</code> feature exports protocol contracts through generated native binding modules. <a href="https://github.com/elcritch/sigils/blob/HEAD/examples/protocol_dynlib/README.md">Native library example</a></p>
+<h2 id="readme-collection-sigils">Collection Sigils</h2>
+<p>For reactive keyed value collections and targeted item observations, see the <a href="https://github.com/elcritch/sigils/blob/HEAD/docs/collection-sigils.md">collection Sigils guide</a>.</p>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

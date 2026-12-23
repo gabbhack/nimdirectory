@@ -1,132 +1,336 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>forge · Nim Package Directory</title>
+  <meta name="description" content="basic toolchain to forge (cross-compile) your multi-platform nim binaries">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/forge.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="forge · Nim Package Directory">
+  <meta property="og:description" content="basic toolchain to forge (cross-compile) your multi-platform nim binaries">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/forge.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/forge.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="forge · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="forge · Nim Package Directory">
+  <meta name="twitter:description" content="basic toolchain to forge (cross-compile) your multi-platform nim binaries">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/forge.jpg">
+  <meta name="twitter:image:alt" content="forge · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">forge</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">compilation</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">compile</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">cross-compile</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">cli</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">zig</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">basic toolchain to forge (cross-compile) your multi-platform nim binaries</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install forge" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:forge"
+           data-pagefind-sort="catalog:776" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">forge</h1>
+      <span class="version">2026.1013</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>basic toolchain to forge (cross-compile) your multi-platform nim binaries</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=compilation">compilation</a>
+      
+        <a class="tag" href="/?tag=compile">compile</a>
+      
+        <a class="tag" href="/?tag=cross-compile">cross-compile</a>
+      
+        <a class="tag" href="/?tag=cli">cli</a>
+      
+        <a class="tag" href="/?tag=zig">zig</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>forge</h1>
-<p>  <a href="https://nimpkgs.dayl.in/#/pkg/forge">    <img src="https://img.shields.io/github/v/tag/daylinmorgan/forge?filter=v*&amp;logo=Nim&amp;label=nimble&amp;labelColor=black&amp;color=%23f3d400" style="max-width: 100%;" alt="nimble" />  </a></p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use forge">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install forge">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/daylinmorgan/forge">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Daylin Morgan</dd>
+          <dt>Owner</dt> <dd>daylinmorgan</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-04-15</dd>
+          <dt>Stars</dt> <dd>23</dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">320</a></dd>
+          <dt>Forks</dt> <dd>1</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/daylinmorgan/forge/releases/tag/v2025.1012">v2025.1012</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/daylinmorgan/forge/blob/HEAD/forge.nimble">forge.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (3)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
+            
+              <li><a href="/pkg/hwylterm.html">hwylterm &gt;= 0.3.1</a></li>
+            
+              <li><a href="/pkg/usu.html">usu#09b8ba9e</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>11</span></a>
+        
+        <a href="https://github.com/daylinmorgan/forge/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/daylinmorgan/forge/stargazers">23</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/daylinmorgan/forge/forks">1</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/daylinmorgan/forge/issues">1</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/daylinmorgan/forge/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2023-09-07. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+    <p><a href="#releases">320 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 8</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 30 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 8. Values below.">
+        
+          <rect x="1" y="50" width="8" height="50"><title>2023: 4</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2024: 8</title></rect>
+        
+          <rect x="21" y="37" width="8" height="63"><title>2025: 5</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2023</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2023</dt><dd>4</dd><dt>2024</dt><dd>8</dd><dt>2025</dt><dd>5</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <div class="download-summary">
+        <div>
+          <h2>Release file downloads</h2>
+          <strong>320</strong>
+          <span>All versions · all time</span>
+        </div>
+        
+          <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="18.75 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="17.5 100" stroke-dashoffset="-18.75" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="63.75 100" stroke-dashoffset="-36.25" transform="rotate(-90 51 51)"/>
+            
+          </svg>
+          <dl class="split-key">
+            <div><dt>v2023.1001</dt><dd>18.8%</dd></div><div><dt>v2023.1002</dt><dd>17.5%</dd></div><div><dt>Other versions</dt><dd>63.8%</dd></div>
+          </dl>
+        
+      </div>
+      <p>GitHub release files only. Excludes automatic source archives and doesn’t measure installs.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th><th>Share</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/daylinmorgan/forge/releases/tag/v2025.1012">v2025.1012</a><time datetime="2025-11-12">2025-11-12</time></td>
+          <td>2025-11-12</td>
+          <td>46</td>
+          <td>14.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/daylinmorgan/forge/releases/tag/v2025.1011">v2025.1011</a><time datetime="2025-11-03">2025-11-03</time></td>
+          <td>2025-11-03</td>
+          <td>9</td>
+          <td>2.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/daylinmorgan/forge/releases/tag/v2025.1010">v2025.1010</a><time datetime="2025-09-29">2025-09-29</time></td>
+          <td>2025-09-29</td>
+          <td>33</td>
+          <td>10.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/daylinmorgan/forge/releases/tag/v2025.1009">v2025.1009</a><time datetime="2025-09-26">2025-09-26</time></td>
+          <td>2025-09-26</td>
+          <td>9</td>
+          <td>2.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/daylinmorgan/forge/releases/tag/v2025.1008">v2025.1008</a><time datetime="2025-09-26">2025-09-26</time></td>
+          <td>2025-09-26</td>
+          <td>9</td>
+          <td>2.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/daylinmorgan/forge/releases/tag/v2025.1007">v2025.1007</a><time datetime="2025-08-14">2025-08-14</time></td>
+          <td>2025-08-14</td>
+          <td>10</td>
+          <td>3.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/daylinmorgan/forge/releases/tag/v2025.1006">v2025.1006</a><time datetime="2025-08-14">2025-08-14</time></td>
+          <td>2025-08-14</td>
+          <td>30</td>
+          <td>9.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/daylinmorgan/forge/releases/tag/v2024.1004">v2024.1004</a><time datetime="2024-12-11">2024-12-11</time></td>
+          <td>2024-12-11</td>
+          <td>25</td>
+          <td>7.8%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/daylinmorgan/forge/releases/tag/v2024.1003">v2024.1003</a><time datetime="2024-09-27">2024-09-27</time></td>
+          <td>2024-09-27</td>
+          <td>33</td>
+          <td>10.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/daylinmorgan/forge/releases/tag/v2023.1002">v2023.1002</a><time datetime="2023-10-23">2023-10-23</time></td>
+          <td>2023-10-23</td>
+          <td>56</td>
+          <td>17.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/daylinmorgan/forge/releases/tag/v2023.1001">v2023.1001</a><time datetime="2023-09-07">2023-09-07</time></td>
+          <td>2023-09-07</td>
+          <td>60</td>
+          <td>18.8%</td>
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/daylinmorgan/forge/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-forge">forge</h1>
+<p><a href="https://nimpkgs.dayl.in/#/pkg/forge"><img src="https://img.shields.io/github/v/tag/daylinmorgan/forge?filter=v*&amp;logo=Nim&amp;label=nimble&amp;labelColor=black&amp;color=%23f3d400" alt="nimble" loading="lazy" /></a></p>
 <p>A basic toolchain to forge (cross-compile) your multi-platform <code>nim</code> binaries.</p>
-<h2>Why?</h2>
+<h2 id="readme-why">Why?</h2>
 <p><code>Nim</code> is a great language and the code is as portable as any other code written in C.
-But who wants to manage C toolchains or CI/CD DSL&apos;s to cross-compile your code into easily sharable native executable binaries</p>
-<h2>Installation</h2>
-<p>In order to use <code>forge</code> you must first install <a href="https://ziglang.org/">  <code>zig</code></a> as all compilation
+But who wants to manage C toolchains or CI/CD DSL's to cross-compile your code into easily shareable native executable binaries</p>
+<h2 id="readme-installation">Installation</h2>
+<p>In order to use <code>forge</code> you must first install <a href="https://ziglang.org/"><code>zig</code></a> as all compilation
 is done using a thin wrapper around <code>zig cc</code>.</p>
 <blockquote>
 <p>[!NOTE]
 Future versions may use an automated/isolated <code>zig</code> installation.</p>
 </blockquote>
-<pre>  <code class="language-sh">nimble install https://github.com/daylinmorgan/forge
-</code></pre>
-<h2>Usage</h2>
-<p><code>Forge</code> provide two key methods to compile your <code>nim</code> source <code>forge cc</code> and <code>forge release</code>.</p>
-<h3>  <code>forge cc</code></h3>
-<p>To compile a single binary for a platform you can use <code>forge cc</code>.</p>
+<pre><code>nimble install forge</code></pre>
+<h2 id="readme-usage">Usage</h2>
+<p><code>forge</code> has a number of subcommands to facilitate compiling <code>nim</code> binaries (see <code>forge --help</code> for more info.)</p>
+<h3 id="readme-forge-cc"><code>forge +cc</code></h3>
+<p>To compile a single binary for a platform you can use <code>forge +cc</code>.</p>
 <p>Example:</p>
-<pre>  <code class="language-sh">forge cc --target x86_64-linux-musl -- -d:release src/forge.nim -o:forge
-</code></pre>
-<h3>  <code>forge release</code></h3>
-<p>This command is useful for generating many compiled binaries like you may be accustomed to seeing from <code>go</code> or <code>rust</code> cli&apos;s.
-<code>Forge release</code> will make attempts to infer many values based on the assumption that it&apos;s
+<pre><code>forge +cc <span class="hljs-attr">--target</span> x86_64-linux-musl <span class="hljs-attr">--</span> <span class="hljs-attr">-d</span>:release src/forge.nim <span class="hljs-attr">-o</span>:forge</code></pre>
+<h3 id="readme-forge-release"><code>forge +release</code></h3>
+<p>This command is useful for generating many compiled binaries like you may be accustomed to seeing from <code>go</code> or <code>rust</code> cli's.
+<code>forge +release</code> will make attempts to infer many values based on the assumption that it's
 likely run from the root directory of a <code>nim</code> project with a <code>&lt;project&gt;.nimble</code></p>
-<p>You can either specify all commands on the CLI or use a config file.</p>
+<p>You can either specify all commands on the CLI or use a <a href="#readme-configuration">config</a> file.</p>
+<h3 id="readme-forge-release-wconfiguration"><code>forge +release</code> w/configuration</h3>
 <p>Example:</p>
-<pre>  <code class="language-sh">forge release --target,=x86_64-linux-musl,x86_64-macos-none --bin src/forge.nim
-</code></pre>
+<pre><code>forge +release <span class="hljs-attr">--target</span>,=x86_64-linux-musl,x86_64-macos-none <span class="hljs-attr">--bin</span> src/forge.nim</code></pre>
 <p>Result:</p>
-<pre>  <code>dist
+<pre><code>dist
 ├── forge-v2023.1001-x86_64-linux-musl
 │   └── forge
 └── forge-v2023.1001-x86_64-macos-none
@@ -135,124 +339,73 @@ likely run from the root directory of a <code>nim</code> project with a <code>&l
 <p>The output directories used for each binary are determined
 by a format string: <code>${name}-v${version}-${target}</code>.
 You can modify this with additional info at runtime like using
-date instead of version string: <code>--format &quot;\${name}-$(date +&apos;%Y%M%d&apos;)-\${target}&quot;</code>.</p>
+date instead of version string: <code>--format "\${name}-$(date +'%Y%M%d')-\${target}"</code>.</p>
 <p>You can also create a config file by default at <code>./.forge.cfg</code> that controls the behavior of <code>forge release</code>:</p>
-<pre>  <code class="language-dosini"># flags are specified at the top level
+<pre><code># flags are specified at the top level
 nimble # key without value for booleans
-format = &quot;${name}-${target}&quot;
+format = "${name}-${target}"
 outdir = forge-dist
 
 # use sections to list targets/bins with optional args
 [target]
-x86_64-linux-musl = &quot;--debugInfo:on&quot;
+x86_64-linux-musl = "--debugInfo:on"
 x86_64-linux-gnu
 
 [bin]
 src/forge
-src/forgecc = &quot;--opt:size&quot; # use a custom flag for this binary
+src/forgecc = "--opt:size" # use a custom flag for this binary
 </code></pre>
-<p>Example:</p>
-<pre>  <code class="language-sh">forge release --verbose --dryrun
-</code></pre>
-<p>Output:</p>
-<pre>  <code>forge release -V --dryrun
-forge || config =
-| nimble  true
-| outdir  forge-dist
-| format  ${name}-${target}
-| version 2023.1001
-| targets:
-|   x86_64-linux-musl|--debugInfo:on
-|   x86_64-linux-gnu
-| bins:
-|   src/forge
-|   src/forgecc|--opt:size
-forge || dry run...see below for commands
-forge || compiling 2 binaries for 2 targets
-nimble c --cpu:amd64 --os:Linux --cc:clang --clang.exe=&apos;forgecc&apos; --clang.linkerexe=&apos;forgecc&apos; --passC:&apos;-target x86_64-linux-musl&apos; --passL:&apos;-target x86_64-linux-musl&apos; -d:release --outdir:&apos;dist/forge-x86_64-linux-musl&apos; --debugInfo:on src/forge
-nimble c --cpu:amd64 --os:Linux --cc:clang --clang.exe=&apos;forgecc&apos; --clang.linkerexe=&apos;forgecc&apos; --passC:&apos;-target x86_64-linux-musl&apos; --passL:&apos;-target x86_64-linux-musl&apos; -d:release --outdir:&apos;dist/forge-x86_64-linux-musl&apos; --debugInfo:on --opt:size src/forgecc
-nimble c --cpu:amd64 --os:Linux --cc:clang --clang.exe=&apos;forgecc&apos; --clang.linkerexe=&apos;forgecc&apos; --passC:&apos;-target x86_64-linux-gnu&apos; --passL:&apos;-target x86_64-linux-gnu&apos; -d:release --outdir:&apos;dist/forge-x86_64-linux-gnu&apos; src/forge
-nimble c --cpu:amd64 --os:Linux --cc:clang --clang.exe=&apos;forgecc&apos; --clang.linkerexe=&apos;forgecc&apos; --passC:&apos;-target x86_64-linux-gnu&apos; --passL:&apos;-target x86_64-linux-gnu&apos; -d:release --outdir:&apos;dist/forge-x86_64-linux-gnu&apos; --opt:size src/forgecc
+<details><summary>config example using new usu format</summary><pre><code>.nimble true
+.format "${name}-${target}"
+.outdir forge-dist
 
+.targets [
+  x86_64-linux-musl
+  {.triple x86_64-macos-none .args [--opt:speed]}
+  {.triple x86_64-linxu-gnu .format "${name}-x86_64-linux-not-musl"}
+]
+
+.bins [
+  src/forge
+  {.path  src/forgecc .args [--opt:size] .format "${name}-small"}
+]
 </code></pre>
-<h2>Acknowledgements</h2>
+</details><p>Example:</p>
+<pre><code>forge +release <span class="hljs-attr">--verbose</span> <span class="hljs-attr">--dryrun</span></code></pre>
+<h3 id="readme-forge-nims"><code>forge +nims</code></h3>
+<p>If you prefer to invoke <code>nim</code> directly to compile your program, you can easily extend your existing configuration to rely on <code>forge</code>.</p>
+<p><code>forge +nims</code> will print a nimscript snippet that will interpret compile time defines (<code>--os</code>, <code>--cpu</code>, <code>--d:libc</code>) to inject the necessary compiler/linker flags to <code>forge</code> (<code>zig cc</code>).</p>
+<p>Example to optionally enable it for your project:</p>
+<pre><code><span class="hljs-built_in">cat</span> &gt;&gt; config.nims &lt;&lt;<span class="hljs-string">EOF
+when withDir(thisDir(), fileExists(".forge.nims")):
+  when defined(forge): include ".forge.nims"
+EOF</span>
+forge +nims &gt;  .forge.nims</code></pre>
+<p>Then to compile you can define <code>forge</code> and pass the os and cpu flags to <code>nim</code> and a <code>forge</code> specific <code>libc</code> flag.</p>
+<pre><code>nim c <span class="hljs-attr">-d</span>:forge <span class="hljs-attr">--os</span>:Macosx <span class="hljs-attr">--cpu</span>:aarch64 src/forge.nim
+nim c <span class="hljs-attr">-d</span>:forge <span class="hljs-attr">--d</span>:libc:musl src/forge.nim
+nim c <span class="hljs-attr">-d</span>:forge <span class="hljs-attr">-d</span>:target:x86_64-linux-musl src/forge.nim</code></pre>
+<h3 id="readme-forge-zig"><code>forge +zig</code></h3>
+<p><code>forge</code> is a wrapper around <code>zig</code> and <code>zig cc</code>.
+If it's called without any of it's known subcommands (all prefixed by "+") or global flags then it will fall back to <code>zig cc</code>.
+This way we can deploy a single self-invoking binary since the <code>clang.exe</code> specified to <code>nim</code> can't have subcommands.</p>
+<p>To invoke the same <code>zig</code> used by <code>forge</code> directly, forwarding all other args, see <code>forge +zig</code>.</p>
+<h2 id="readme-acknowledgements">Acknowledgements</h2>
 <p>Thanks to <a href="https://github.com/andrewrk">Andrew Kelley</a> and the many <code>zig</code> <a href="https://github.com/ziglang/zig/graphs/contributors">contributors</a>.</p>
-<!--  shields/links  -->
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/daylinmorgan/forge">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

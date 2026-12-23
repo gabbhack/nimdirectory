@@ -1,118 +1,269 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>Nimscripter · Nim Package Directory</title>
+  <meta name="description" content="Easy to use Nim/Nimscript interop, for scripting logic in compiled binaries.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/Nimscripter.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="Nimscripter · Nim Package Directory">
+  <meta property="og:description" content="Easy to use Nim/Nimscript interop, for scripting logic in compiled binaries.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/Nimscripter.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/Nimscripter.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Nimscripter · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nimscripter · Nim Package Directory">
+  <meta name="twitter:description" content="Easy to use Nim/Nimscript interop, for scripting logic in compiled binaries.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/Nimscripter.jpg">
+  <meta name="twitter:image:alt" content="Nimscripter · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">Nimscripter</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">scripting</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">nimscript</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Easy to use Nim/Nimscript interop, for scripting logic in compiled binaries.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install Nimscripter" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:Nimscripter"
+           data-pagefind-sort="catalog:35" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">Nimscripter</h1>
+      <span class="version">1.1.6</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Easy to use Nim/Nimscript interop, for scripting logic in compiled binaries.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=scripting">scripting</a>
+      
+        <a class="tag" href="/?tag=nimscript">nimscript</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Nimscripter</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use Nimscripter">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install Nimscripter">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/beef331/nimscripter">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Jason Beetham</dd>
+          <dt>Owner</dt> <dd>beef331</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2025-11-23</dd>
+          <dt>Stars</dt> <dd>158</dd>
+          
+          <dt>Forks</dt> <dd>7</dd>
+          
+          <dt>Manifest</dt> <dd><a href="https://github.com/beef331/nimscripter/blob/HEAD/nimscripter.nimble">nimscripter.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.6.0</a></li>
+            
+              <li>https://github.com/disruptek/assume &gt;= 0.7.1</li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (4)</summary>
+          <ul><li><a href="/pkg/py2nim.html">py2nim</a></li><li><a href="/pkg/ratel.html">ratel</a></li><li><a href="/pkg/ezscr.html">ezscr</a></li><li><a href="/pkg/ants.html">ants</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          
+        
+        <a href="https://github.com/beef331/nimscripter/blob/HEAD/readme.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/beef331/nimscripter/stargazers">158</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/beef331/nimscripter/forks">7</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/beef331/nimscripter/issues">5</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/beef331/nimscripter/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2020-10-15. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 43</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 60 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 43. Values below.">
+        
+          <rect x="1" y="26" width="8" height="74"><title>2020: 32</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2021: 43</title></rect>
+        
+          <rect x="21" y="23" width="8" height="77"><title>2022: 33</title></rect>
+        
+          <rect x="31" y="35" width="8" height="65"><title>2023: 28</title></rect>
+        
+          <rect x="41" y="58" width="8" height="42"><title>2024: 18</title></rect>
+        
+          <rect x="51" y="91" width="8" height="9"><title>2025: 4</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2020</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2020</dt><dd>32</dd><dt>2021</dt><dd>43</dd><dt>2022</dt><dd>33</dd><dt>2023</dt><dd>28</dd><dt>2024</dt><dd>18</dd><dt>2025</dt><dd>4</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-nimscripter">Nimscripter</h1>
 <p>Nimscripter is enables easy interop between Nim and Nimscript for realtime scriptable applications.</p>
-<h2>How to use</h2>
+<h2 id="readme-how-to-use">How to use</h2>
 <p>Install Nimscripter(<code>nimble install nimscripter</code>) with Nimble then create a .nim file with the following.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nimscripter</span></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">doThing</span>(): <span class="ide">int</span> <span class="op">=</span> <span class="num">42</span></div></div><div class="line"><div class="line-content"><span class="ide">exportTo</span>(<span class="ide">myImpl</span>, <span class="ide">doThing</span>) <span class="com"># The name of our &quot;nimscript module&quot; is `myImpl`</span></div></div><div class="line"><div class="line-content"><span class="kwd">const</span> </div></div><div class="line"><div class="line-content">  <span class="ide">scriptProcs</span> <span class="op">=</span> <span class="ide">implNimScriptModule</span>(<span class="ide">myImpl</span>) <span class="com"># This emits our exported code</span></div></div><div class="line"><div class="line-content">  <span class="ide">ourScript</span> <span class="op">=</span> <span class="ide">NimScriptFile</span>(<span class="str">&quot;assert doThing() == 42&quot;</span>) <span class="com"># Convert to `NimScriptFile` for loading from strings</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">intr</span> <span class="op">=</span> <span class="ide">loadScript</span>(<span class="ide">ourScript</span>, <span class="ide">scriptProcs</span>) <span class="com"># Load our script with our code and using our system `stdlib`(not portable)</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> nimscripter
+<span class="hljs-keyword">proc</span> doThing(): <span class="hljs-type">int</span> = <span class="hljs-number">42</span>
+exportTo(myImpl, doThing) <span class="hljs-comment"># The name of our "nimscript module" is `myImpl`</span>
+<span class="hljs-keyword">const</span> 
+  scriptProcs = implNimScriptModule(myImpl) <span class="hljs-comment"># This emits our exported code</span>
+  ourScript = <span class="hljs-type">NimScriptFile</span>(<span class="hljs-string">"assert doThing() == 42"</span>) <span class="hljs-comment"># Convert to `NimScriptFile` for loading from strings</span>
+<span class="hljs-keyword">let</span> intr = loadScript(ourScript, scriptProcs) <span class="hljs-comment"># Load our script with our code and using our system `stdlib`(not portable)</span></code></pre>
 <p>Note that <code>exportTo</code> can take in multiple procedures, types, or global variables at once.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">doThing</span>(): <span class="ide">int</span> <span class="op">=</span> <span class="num">42</span></div></div><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">myGlobal</span> <span class="op">=</span> <span class="num">30</span></div></div><div class="line"><div class="line-content"><span class="kwd">type</span> <span class="ide">MyType</span> <span class="op">=</span> <span class="kwd">enum</span></div></div><div class="line"><div class="line-content">  <span class="ide">a</span>, <span class="ide">b</span>, <span class="ide">c</span></div></div><div class="line"><div class="line-content"><span class="ide">exportTo</span>(<span class="ide">myImpl</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">doThing</span></div></div><div class="line"><div class="line-content">  <span class="ide">myGlobal</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">myType</span>)</div></div>  </code></pre>
-<h3>Calling code from Nim</h3>
+<pre><code><span class="hljs-keyword">proc</span> doThing(): <span class="hljs-type">int</span> = <span class="hljs-number">42</span>
+<span class="hljs-keyword">var</span> myGlobal = <span class="hljs-number">30</span>
+<span class="hljs-keyword">type</span> <span class="hljs-type">MyType</span> = <span class="hljs-keyword">enum</span>
+  a, b, c
+exportTo(myImpl,
+  doThing
+  myGlobal,
+  myType)</code></pre>
+<h3 id="readme-calling-code-from-nim">Calling code from Nim</h3>
 <p>Any exported non overloaded and non generic procedures can be called from Nim</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">const</span> <span class="ide">script</span> <span class="op">=</span> NimScriptFile"proc fancyStuff*(a: int) = assert a in [10, 300]" <span class="com"># Notice `fancyStuff` is exported</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">intr</span> <span class="op">=</span> <span class="ide">loadScript</span>(<span class="ide">script</span>) <span class="com"># We are not exposing any procedures hence single parameter</span></div></div><div class="line"><div class="line-content"><span class="ide">intr</span><span class="op">.</span><span class="ide">invoke</span>(<span class="ide">fancyStuff</span>, <span class="num">10</span>) <span class="com"># Calls `fancyStuff(10)` in vm</span></div></div><div class="line"><div class="line-content"><span class="ide">intr</span><span class="op">.</span><span class="ide">invoke</span>(<span class="ide">fancyStuff</span>, <span class="num">300</span>) <span class="com"># Calls `fancyStuff(300)` in vm</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">const</span> script = <span class="hljs-string">NimScriptFile"proc fancyStuff*(a: int) = assert a in [10, 300]"</span> <span class="hljs-comment"># Notice `fancyStuff` is exported</span>
+<span class="hljs-keyword">let</span> intr = loadScript(script) <span class="hljs-comment"># We are not exposing any procedures hence single parameter</span>
+intr.invoke(fancyStuff, <span class="hljs-number">10</span>) <span class="hljs-comment"># Calls `fancyStuff(10)` in vm</span>
+intr.invoke(fancyStuff, <span class="hljs-number">300</span>) <span class="hljs-comment"># Calls `fancyStuff(300)` in vm</span></code></pre>
 <p>The above works but does not impose any safety on the VM code, to do that the following can be done</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">addCallable</span>(<span class="ide">test3</span>):</div></div><div class="line"><div class="line-content">  <span class="kwd">proc</span> <span class="ide">fancyStuff</span>(<span class="ide">a</span>: <span class="ide">int</span>) <span class="com"># Has checks for the nimscript to ensure it&apos;s definition doesnt change to something unexpected.</span></div></div><div class="line"><div class="line-content"><span class="kwd">const</span></div></div><div class="line"><div class="line-content">  <span class="ide">addins</span> <span class="op">=</span> <span class="ide">implNimscriptModule</span>(<span class="ide">test3</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">script</span> <span class="op">=</span> NimScriptFile"proc fancyStuff*(a: int) = assert a in [10, 300]" <span class="com"># Notice `fancyStuff` is exported</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">intr</span> <span class="op">=</span> <span class="ide">loadScript</span>(<span class="ide">script</span>, <span class="ide">addins</span>) <span class="com"># This adds in out checks for the proc</span></div></div><div class="line"><div class="line-content"><span class="ide">intr</span><span class="op">.</span><span class="ide">invoke</span>(<span class="ide">fancyStuff</span>, <span class="num">10</span>) <span class="com"># Calls `fancyStuff(10)` in vm</span></div></div><div class="line"><div class="line-content"><span class="ide">intr</span><span class="op">.</span><span class="ide">invoke</span>(<span class="ide">fancyStuff</span>, <span class="num">300</span>) <span class="com"># Calls `fancyStuff(300)` in vm</span></div></div>  </code></pre>
-<h3>Getting global variables from nimscript</h3>
+<pre><code>addCallable(test3):
+  <span class="hljs-keyword">proc</span> fancyStuff(a: <span class="hljs-type">int</span>) <span class="hljs-comment"># Has checks for the nimscript to ensure it's definition doesnt change to something unexpected.</span>
+<span class="hljs-keyword">const</span>
+  addins = implNimscriptModule(test3)
+  script = <span class="hljs-string">NimScriptFile"proc fancyStuff*(a: int) = assert a in [10, 300]"</span> <span class="hljs-comment"># Notice `fancyStuff` is exported</span>
+<span class="hljs-keyword">let</span> intr = loadScript(script, addins) <span class="hljs-comment"># This adds in out checks for the proc</span>
+intr.invoke(fancyStuff, <span class="hljs-number">10</span>) <span class="hljs-comment"># Calls `fancyStuff(10)` in vm</span>
+intr.invoke(fancyStuff, <span class="hljs-number">300</span>) <span class="hljs-comment"># Calls `fancyStuff(300)` in vm</span></code></pre>
+<h3 id="readme-getting-global-variables-from-nimscript">Getting global variables from nimscript</h3>
 <p>One may extract global variables from a nimscript file using a convenience macro.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nimscripter</span>, <span class="ide">nimscripter</span><span class="op">/</span><span class="ide">variables</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">script</span> <span class="op">=</span> NimScriptFile"""
-let required* = "main"
-let defaultValueExists* = "foo"
-"""</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">intr</span> <span class="op">=</span> <span class="ide">loadScript</span> <span class="ide">script</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">getGlobalNimsVars</span> <span class="ide">intr</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">required</span>: <span class="ide">string</span> <span class="com"># required variable</span></div></div><div class="line"><div class="line-content">  <span class="ide">optional</span>: <span class="ide">Option</span>[<span class="ide">string</span>] <span class="com"># optional variable</span></div></div><div class="line"><div class="line-content">  <span class="ide">defaultValue</span>: <span class="ide">int</span> <span class="op">=</span> <span class="num">1</span> <span class="com"># optional variable with default value</span></div></div><div class="line"><div class="line-content">  <span class="ide">defaultValueExists</span> <span class="op">=</span> <span class="str">&quot;bar&quot;</span> <span class="com"># You may omit the type if there is a default value</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="ide">required</span> <span class="op">==</span> <span class="str">&quot;main&quot;</span></div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="ide">optional</span><span class="op">.</span><span class="ide">isNone</span></div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="ide">defaultValue</span> <span class="op">==</span> <span class="num">1</span></div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="ide">defaultValueExists</span> <span class="op">==</span> <span class="str">&quot;foo&quot;</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> nimscripter, nimscripter/variables
+
+<span class="hljs-keyword">let</span> script = <span class="hljs-string">NimScriptFile"""
+let required* = "</span><span class="hljs-string">main"
+let defaultValueExists* = "</span><span class="hljs-string">foo"
+"""</span>
+<span class="hljs-keyword">let</span> intr = loadScript script
+
+getGlobalNimsVars intr:
+  required: <span class="hljs-type">string</span> <span class="hljs-comment"># required variable</span>
+  optional: <span class="hljs-type">Option</span>[<span class="hljs-type">string</span>] <span class="hljs-comment"># optional variable</span>
+  defaultValue: <span class="hljs-type">int</span> = <span class="hljs-number">1</span> <span class="hljs-comment"># optional variable with default value</span>
+  defaultValueExists = <span class="hljs-string">"bar"</span> <span class="hljs-comment"># You may omit the type if there is a default value</span>
+
+check required == <span class="hljs-string">"main"</span>
+check optional.isNone
+check defaultValue == <span class="hljs-number">1</span>
+check defaultValueExists == <span class="hljs-string">"foo"</span>
+
+</code></pre>
 <p>Basic types are supported, such as string, int, bool, etc..</p>
-<h3>Exporting code verbatim</h3>
+<h3 id="readme-exporting-code-verbatim">Exporting code verbatim</h3>
 <p><code>nimscriptr/expose</code> has <code>exportCode</code> and <code>exportCodeAndKeep</code> they both work the same, except the latter keeps the code so it can be used inside Nim.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">exportCode</span>(<span class="ide">nimScripter</span>):</div></div><div class="line"><div class="line-content"> <span class="kwd">proc</span> <span class="ide">doThing</span>(<span class="ide">a</span>, <span class="ide">b</span>: <span class="ide">int</span>) <span class="op">=</span> <span class="ide">echo</span> <span class="ide">a</span>, <span class="str">&quot; &quot;</span>, <span class="ide">b</span> <span class="com"># This runs on nimscript if called there</span></div></div>  </code></pre>
-<h3>Keeping state inbetween loads</h3>
+<pre><code>exportCode(nimScripter):
+ <span class="hljs-keyword">proc</span> doThing(a, b: <span class="hljs-type">int</span>) = echo a, <span class="hljs-string">" "</span>, b <span class="hljs-comment"># This runs on nimscript if called there</span></code></pre>
+<h3 id="readme-keeping-state-inbetween-loads">Keeping state inbetween loads</h3>
 <p><code>loadScriptWithState</code> will load a script, if it loads a valid script it will reset any global exported variables in the script with their preload values.</p>
-<p><code>safeloadScriptWithState</code> will attempt to load a script keeping global state, if it fails it does not change the interpeter, else it&apos;ll load the script and set it&apos;s state to the interpreters.</p>
+<p><code>safeloadScriptWithState</code> will attempt to load a script keeping global state, if it fails it does not change the interpeter, else it'll load the script and set it's state to the interpreters.</p>
 <p><code>saveState</code>/<code>loadState</code> can be used to manually manage the state inbetween loaded scripts.</p>
-<h3>VmOps</h3>
+<h3 id="readme-vmops">VmOps</h3>
 <p>A subset of the nimscript interopped procedures are available inside <code>nimscripter/vmops</code>.
 If you feel a new op should be added feel free to PR it.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nimscripter</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nimscripter</span><span class="op">/</span><span class="ide">vmops</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">const</span> <span class="ide">script</span> <span class="op">=</span> """
+<pre><code><span class="hljs-keyword">import</span> nimscripter
+<span class="hljs-keyword">import</span> nimscripter/vmops
+
+<span class="hljs-keyword">const</span> script = <span class="hljs-string">"""
 proc build*(): bool =
   echo "building nim... "
   echo getCurrentDir()
@@ -121,91 +272,42 @@ proc build*(): bool =
 
 when isMainModule:
   discard build()
-"""</div></div><div class="line"><div class="line-content"><span class="ide">addVmops</span>(<span class="ide">buildpackModule</span>)</div></div><div class="line"><div class="line-content"><span class="ide">addCallable</span>(<span class="ide">buildpackModule</span>):</div></div><div class="line"><div class="line-content">  <span class="kwd">proc</span> <span class="ide">build</span>(): <span class="ide">bool</span></div></div><div class="line"><div class="line-content"><span class="kwd">const</span> <span class="ide">addins</span> <span class="op">=</span> <span class="ide">implNimscriptModule</span>(<span class="ide">buildpackModule</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">discard</span> <span class="ide">loadScript</span>(<span class="ide">NimScriptFile</span>(<span class="ide">script</span>), <span class="ide">addins</span>)</div></div>  </code></pre>
-<h3>Using a custom/shipped stdlib</h3>
-<p>Make a folder entitled <code>stdlib</code> and copy all Nim files you wish to ship as a stdlib from Nim&apos;s stdlib and any of your own files.
+"""</span>
+addVmops(buildpackModule)
+addCallable(buildpackModule):
+  <span class="hljs-keyword">proc</span> build(): <span class="hljs-type">bool</span>
+<span class="hljs-keyword">const</span> addins = implNimscriptModule(buildpackModule)
+<span class="hljs-keyword">discard</span> loadScript(<span class="hljs-type">NimScriptFile</span>(script), addins)</code></pre>
+<h3 id="readme-using-a-customshipped-stdlib">Using a custom/shipped stdlib</h3>
+<p>Make a folder entitled <code>stdlib</code> and copy all Nim files you wish to ship as a stdlib from Nim's stdlib and any of your own files.
 <code>system.nim</code> and the <code>system</code> folder are required.
-<code>You can copy any other pure libraries and ship them, though they&apos;re only usable if they support Nimscript.</code>If you use choosenim you can find the the Nim stdlib to copy from inside <code>~/.choosenim/toolchains/nim-version/lib</code>.
+<code>You can copy any other pure libraries and ship them, though they're only usable if they support Nimscript. </code>If you use choosenim you can find the the Nim stdlib to copy from inside <code>~/.choosenim/toolchains/nim-version/lib</code>.
 When using a custom search paths add the root file only, if you provide more than that it will break modules.</p>
-<h3>Overriding the error hook</h3>
+<h3 id="readme-overriding-the-error-hook">Overriding the error hook</h3>
 <p>The error hook can be overridden for more behaviour like showing the error in the program,
 the builtin error hook is as follows:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">errorHook</span>(<span class="ide">config</span>: <span class="ide">ConfigRef</span>; <span class="ide">info</span>: <span class="ide">TLineInfo</span>; <span class="ide">msg</span>: <span class="ide">string</span>; <span class="ide">severity</span>: <span class="ide">Severity</span>) {<span class="op">.</span><span class="ide">gcsafe</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> <span class="ide">severity</span> <span class="op">==</span> <span class="ide">Error</span> <span class="kwd">and</span> <span class="ide">config</span><span class="op">.</span><span class="ide">error_counter</span> <span class="op">&gt;=</span> <span class="ide">config</span><span class="op">.</span><span class="ide">error_max</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">var</span> <span class="ide">fileName</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">    <span class="kwd">for</span> <span class="ide">k</span>, <span class="ide">v</span> <span class="kwd">in</span> <span class="ide">config</span><span class="op">.</span><span class="ide">m</span><span class="op">.</span><span class="ide">filenameToIndexTbl</span><span class="op">.</span><span class="ide">pairs</span>:</div></div><div class="line"><div class="line-content">      <span class="kwd">if</span> <span class="ide">v</span> <span class="op">==</span> <span class="ide">info</span><span class="op">.</span><span class="ide">fileIndex</span>:</div></div><div class="line"><div class="line-content">        <span class="ide">fileName</span> <span class="op">=</span> <span class="ide">k</span></div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;Script Error: $1:$2:$3 $4.&quot;</span> <span class="op">%</span> [<span class="ide">fileName</span>, <span class="op">$</span><span class="ide">info</span><span class="op">.</span><span class="ide">line</span>, <span class="op">$</span>(<span class="ide">info</span><span class="op">.</span><span class="ide">col</span> <span class="op">+</span> <span class="num">1</span>), <span class="ide">msg</span>]</div></div><div class="line"><div class="line-content">    <span class="kwd">raise</span> (<span class="kwd">ref</span> <span class="ide">VMQuit</span>)(<span class="ide">info</span>: <span class="ide">info</span>, <span class="ide">msg</span>: <span class="ide">msg</span>)</div></div>  </code></pre>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<pre><code><span class="hljs-keyword">proc</span> errorHook(config: <span class="hljs-type">ConfigRef</span>; info: <span class="hljs-type">TLineInfo</span>; msg: <span class="hljs-type">string</span>; severity: <span class="hljs-type">Severity</span>) <span class="hljs-meta">{.gcsafe.}</span> =
+  <span class="hljs-keyword">if</span> severity == <span class="hljs-type">Error</span> <span class="hljs-keyword">and</span> config.error_counter &gt;= config.error_max:
+    <span class="hljs-keyword">var</span> fileName: <span class="hljs-type">string</span>
+    <span class="hljs-keyword">for</span> k, v <span class="hljs-keyword">in</span> config.m.filenameToIndexTbl.pairs:
+      <span class="hljs-keyword">if</span> v == info.fileIndex:
+        fileName = k
+    echo <span class="hljs-string">"Script Error: $1:$2:$3 $4."</span> % [fileName, $info.line, $(info.col + <span class="hljs-number">1</span>), msg]
+    <span class="hljs-keyword">raise</span> (<span class="hljs-keyword">ref</span> <span class="hljs-type">VMQuit</span>)(info: info, msg: msg)</code></pre>
 
-                
-                    <p> <a href="https://github.com/beef331/nimscripter">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

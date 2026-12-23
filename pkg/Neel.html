@@ -1,342 +1,794 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>Neel · Nim Package Directory</title>
+  <meta name="description" content="A Nim library for making lightweight Electron-like HTML/JS GUI apps, with full access to Nim capabilities.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/Neel.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="Neel · Nim Package Directory">
+  <meta property="og:description" content="A Nim library for making lightweight Electron-like HTML/JS GUI apps, with full access to Nim capabilities.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/Neel.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/Neel.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Neel · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Neel · Nim Package Directory">
+  <meta name="twitter:description" content="A Nim library for making lightweight Electron-like HTML/JS GUI apps, with full access to Nim capabilities.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/Neel.jpg">
+  <meta name="twitter:image:alt" content="Neel · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">Neel</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">gui</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">nim</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">desktop-app</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">electron</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">electron-app</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">desktop-application</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">nim-language</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">nim-lang</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">gui-application</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">A Nim library for making lightweight Electron-like HTML/JS GUI apps, with full access to Nim capabilities.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install Neel" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:Neel"
+           data-pagefind-sort="catalog:22" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">Neel</h1>
+      <span class="version">2.2.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>A Nim library for making lightweight Electron-like HTML/JS GUI apps, with full access to Nim capabilities.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=gui">gui</a>
+      
+        <a class="tag" href="/?tag=nim">nim</a>
+      
+        <a class="tag" href="/?tag=desktop-app">desktop-app</a>
+      
+        <a class="tag" href="/?tag=electron">electron</a>
+      
+        <a class="tag" href="/?tag=electron-app">electron-app</a>
+      
+        <a class="tag" href="/?tag=desktop-application">desktop-application</a>
+      
+        <a class="tag" href="/?tag=nim-language">nim-language</a>
+      
+        <a class="tag" href="/?tag=nim-lang">nim-lang</a>
+      
+        <a class="tag" href="/?tag=gui-application">gui-application</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Neel | HTML/JS GUI Library for Nim</h1>
-<p>Neel is a Nim library for making lightweight Electron-like HTML/JS GUI apps, with full access to Nim capabilities and targets any of the C, C++, or Objective-C backends.</p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use Neel">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install Neel">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/Niminem/Neel">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Leon Lysak, Blane Lysak</dd>
+          <dt>Owner</dt> <dd>Niminem</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-11-23</dd>
+          <dt>Stars</dt> <dd>266</dd>
+          
+          <dt>Forks</dt> <dd>9</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/Niminem/Neel/releases/tag/v2.2.0">v2.2.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/Niminem/Neel/blob/HEAD/neel.nimble">neel.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.2.12</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/nimium.html">nimium</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>19</span></a>
+        
+        <a href="https://github.com/Niminem/Neel/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/Niminem/Neel/stargazers">266</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/Niminem/Neel/forks">9</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/Niminem/Neel/issues">2</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/Niminem/Neel/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2020-09-28. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 65</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 60 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 65. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2020: 65</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2021: 65</title></rect>
+        
+          <rect x="21" y="31" width="8" height="69"><title>2022: 45</title></rect>
+        
+          <rect x="31" y="42" width="8" height="58"><title>2023: 38</title></rect>
+        
+          <rect x="41" y="46" width="8" height="54"><title>2024: 35</title></rect>
+        
+          <rect x="51" y="77" width="8" height="23"><title>2025: 15</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2020</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2020</dt><dd>65</dd><dt>2021</dt><dd>65</dd><dt>2022</dt><dd>45</dd><dt>2023</dt><dd>38</dd><dt>2024</dt><dd>35</dd><dt>2025</dt><dd>15</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/Niminem/Neel/releases/tag/v2.2.0">v2.2.0</a><time datetime="2026-11-23">2026-11-23</time></td>
+          <td>2026-11-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Niminem/Neel/releases/tag/v2.1.0">v2.1.0</a><time datetime="2026-10-16">2026-10-16</time></td>
+          <td>2026-10-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Niminem/Neel/releases/tag/2.0.0">2.0.0</a><time datetime="2026-10-13">2026-10-13</time></td>
+          <td>2026-10-13</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Niminem/Neel/releases/tag/v1.1.0">v1.1.0</a><time datetime="2023-11-01">2023-11-01</time></td>
+          <td>2023-11-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Niminem/Neel/releases/tag/v1.0.2">v1.0.2</a><time datetime="2023-10-30">2023-10-30</time></td>
+          <td>2023-10-30</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Niminem/Neel/releases/tag/v1.0.1">v1.0.1</a><time datetime="2023-10-29">2023-10-29</time></td>
+          <td>2023-10-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Niminem/Neel/releases/tag/v1.0.0">v1.0.0</a><time datetime="2023-10-28">2023-10-28</time></td>
+          <td>2023-10-28</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Niminem/Neel/releases/tag/v0.4.0">v0.4.0</a><time datetime="2021-06-24">2021-06-24</time></td>
+          <td>2021-06-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Niminem/Neel/releases/tag/v0.3.2">v0.3.2</a><time datetime="2021-06-07">2021-06-07</time></td>
+          <td>2021-06-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Niminem/Neel/releases/tag/v0.3.1">v0.3.1</a><time datetime="2021-06-06">2021-06-06</time></td>
+          <td>2021-06-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Niminem/Neel/releases/tag/v0.3.0">v0.3.0</a><time datetime="2021-04-05">2021-04-05</time></td>
+          <td>2021-04-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Niminem/Neel/releases/tag/v0.2.7">v0.2.7</a><time datetime="2020-12-07">2020-12-07</time></td>
+          <td>2020-12-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Niminem/Neel/releases/tag/v0.2.6">v0.2.6</a><time datetime="2020-12-04">2020-12-04</time></td>
+          <td>2020-12-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Niminem/Neel/releases/tag/v0.2.5">v0.2.5</a><time datetime="2020-10-21">2020-10-21</time></td>
+          <td>2020-10-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Niminem/Neel/releases/tag/v0.2.4">v0.2.4</a><time datetime="2020-10-20">2020-10-20</time></td>
+          <td>2020-10-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Niminem/Neel/releases/tag/v0.2.3">v0.2.3</a><time datetime="2020-10-20">2020-10-20</time></td>
+          <td>2020-10-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Niminem/Neel/releases/tag/v0.2.2">v0.2.2</a><time datetime="2020-10-16">2020-10-16</time></td>
+          <td>2020-10-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Niminem/Neel/releases/tag/v0.2.1">v0.2.1</a><time datetime="2020-10-16">2020-10-16</time></td>
+          <td>2020-10-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/Niminem/Neel/releases/tag/0.2.0">0.2.0</a><time datetime="2020-10-16">2020-10-16</time></td>
+          <td>2020-10-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/Niminem/Neel/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-neel--htmljs-gui-library-for-nim">Neel | HTML/JS GUI Library for Nim</h1>
+<p>Neel is a Nim library for making lightweight Electron-like HTML/JS GUI apps, with full access to Nim capabilities.</p>
+<p>Write the user interface in HTML, CSS, and JavaScript and everything else in Nim. Mark a Nim proc with <code>{.expose.}</code> and the HTML page calls it as <code>neel.&lt;name&gt;(...)</code>, getting the return value back through a Promise; register a JS function with <code>neel.expose</code> and Nim calls it as <code>js.&lt;name&gt;(...)</code>, or as <code>js.wait.&lt;name&gt;(...)</code> when it needs the answer. Neel takes care of the server, the browser window, the JSON conversion, and the errors in between.</p>
 <blockquote>
-<p>By default, Neel opens a new Chrome session in app mode and allows the Nim backend and HTML/JS frontend to communicate via JSON and websockets. Alternate mode available, simply opening a new tab in your system&apos;s default browser. Webview capabilities coming soon.</p>
+<p>Neel runs its own thread-based HTTP/WebSocket server on <code>127.0.0.1</code>, in the spirit of <a href="https://github.com/guzba/mummy">Mummy</a>: one IO thread owns the sockets, a pool of worker threads runs your procs, and there is no async anywhere. It opens Chrome, Chromium, or Edge in app mode on that server, so your app gets its own window without tabs or an address bar. When none of them is installed, or when you ask for it, the app opens in a tab of your default browser instead.</p>
 </blockquote>
-<p>Neel is designed to take all the hassle out of writing GUI applications. Current Features:</p>
+<p><strong>This README gets you started and very well may be all you need. Every detail (the full type list, error messages, browser discovery, lifecycle, threading, and caveats) is in the <a href="https://github.com/Niminem/Neel/blob/HEAD/docs/GUIDE.md">Neel 2.2 guide</a>.</strong></p>
+<p>Features:</p>
 <ul>
-<li>Eliminate 99% of boilerplate code</li>
-<li>Automatic routes</li>
-<li>Embeds frontend assets at compiletime (on <code>release</code> builds)</li>
-<li>Automatic type conversions (from JSON to each procedure&apos;s parameter types)</li>
-<li>Simple interface for backend/frontend communication</li>
-<li>Cross-platform (tested on Mac, Windows, and Linux)</li>
+<li>Its own thread-based HTTP/WebSocket server, similar to Mummy: an IO thread plus a worker pool, no async</li>
+<li>Return values in both directions: Promises in JS, blocking <code>js.wait</code> calls with timeouts in Nim</li>
+<li><code>{.expose.}</code> on any top-level proc, in any module of your app</li>
+<li>Automatic type conversion, including objects, <code>Option</code>, <code>Table</code>, and default parameter values</li>
+<li>Structured errors across the bridge: a Nim exception reaches JS as <code>e.name</code> / <code>e.message</code>, a JS error reaches Nim as <code>NeelRemoteError</code></li>
+<li>Multiple windows, each addressable from Nim</li>
+<li>Browser discovery (Chrome, Chromium, Edge) with a default-browser fallback</li>
+<li>Serve mode: the same app as a persistent server without a browser, opened from any of your devices through an SSH forward, a tunnel, or a reverse proxy</li>
+<li>Custom routes: answer HTTP requests with your own Nim procs (rendered pages, JSON endpoints, form targets, webhooks), next to the web folder or instead of it</li>
+<li>Frontend assets embedded into the binary in <code>release</code> builds</li>
+<li>Zero dependencies: the Nim standard library only</li>
+<li>Hardened against other websites open in the same browser</li>
 </ul>
-<p>Neel is inspired by <a href="https://github.com/samuelhwilliams/Eel">Eel</a>, its Python cousin.</p>
+<p>Neel was originally inspired by <a href="https://github.com/python-eel/Eel">Eel</a>, its Python cousin, and has now grown far beyond it with our v2.0 release.</p>
 <hr />
-<h2>Introduction</h2>
-<p>Currently, Nim’s options for writing GUI applications are quite limited and if you wanted to use HTML/JS instead you can expect a lot of boilerplate code and headaches.</p>
-<p>Neel is still in its infancy, so as of right now I don’t think it’s suitable for making full-blown commercial applications like Slack or Twitch. It is, however, very suitable for making all kinds of other projects and tools.</p>
-<p>The best visualization libraries that exist are in Javascript and the most powerful capabilities of software can be harnessed with Nim. The goal of Neel is to combine the two languages and assist you in creating some killer applications.</p>
-<h2>Installation</h2>
-<p>Install from nimble:
-<code>nimble install neel</code></p>
-<h2>Usage</h2>
-<h3>Directory Structure</h3>
-<p>Currently, Neel applications consist of various static web assets (HTML,CSS,JS, etc.) and Nim modules.</p>
-<p>All of the frontend files need to be placed within a single folder (they can be further divided into more folders within it if necessary). The starting URL must be named <code>index.html</code> and placed within the root of the web folder.</p>
-<pre>  <code>main.nim            &lt;----\
-database.nim        &lt;-------- Nim files
+<h2 id="readme-introduction">Introduction</h2>
+<p>If you want to use HTML/JS as a GUI option for Nim you can expect a lot of boilerplate: a web server, a WebSocket protocol, JSON in and out of every call, and a browser to launch and clean up after.</p>
+<p>The best visualization libraries that exist are in JavaScript, and the most powerful capabilities of software can be harnessed with Nim. The goal of Neel is to combine the two languages, write the glue for you, and help you create some killer applications.</p>
+<h2 id="readme-requirements-and-platforms">Requirements and Platforms</h2>
+<ul>
+<li>Nim &gt;= 2.2.12. Neel refuses to compile with older versions, whose allocators crash when memory is freed across threads.</li>
+<li>No Nimble dependencies, only the standard library.</li>
+<li>Google Chrome, Chromium, or Microsoft Edge for app-mode windows; without one of them, any default browser, in a tab.</li>
+</ul>
+<p>Neel 2.2 is verified on macOS, Windows, and Linux (Ubuntu). Edge is verified on Windows only (as Edge is just edge-case browser on other OSs).</p>
+<h2 id="readme-installation">Installation</h2>
+<p>Install from nimble:</p>
+<pre><code>nimble install neel
+</code></pre>
+<p>To try the examples, clone the repository and run them from its root (no setup needed):</p>
+<pre><code>git clone https://github.com/Niminem/Neel.git
+cd Neel
+nim c -r examples/filepicker/filepicker.nim
+</code></pre>
+<h2 id="readme-usage">Usage</h2>
+<h3 id="readme-directory-structure">Directory Structure</h3>
+<p>A Neel application consists of Nim modules and a single folder of static web assets (HTML, CSS, JS, images, ...), which can be divided into more folders within it if necessary.</p>
+<pre><code>main.nim            &lt;----\
+database.nim        &lt;-------- Nim files (exposed procs may live in any of them)
 other.nim           &lt;----/
-/assets/             &lt;------- Web folder containing frontend files (can be named whatever you want)
-  index.html        &lt;-------- The starting URL for the application (**must** be named &apos;index.html&apos; and located within the root of the web folder)
-  /css/
+web/                &lt;-------- Web folder: "web" by default, any name via startApp's webDir
+  index.html        &lt;-------- The default start page ("/" serves index.html. startApp's startPath param can pick another)
+  css/
     style.css
-  /js/
+  js/
     main.js
 </code></pre>
-<h3>Developing the Application</h3>
-<h4>Nim / Backend</h4>
-<p>We begin with a very simple example, from there I&apos;ll explain the process and each part in detail.</p>
-<p>(main.nim)</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">neel</span> <span class="com">#1</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">exposeProcs</span>: <span class="com">#2</span></div></div><div class="line"><div class="line-content">    <span class="kwd">proc</span> <span class="ide">echoThis</span>(<span class="ide">jsMsg</span>: <span class="ide">string</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">        <span class="ide">echo</span> <span class="str">&quot;got this from frontend: &quot;</span> <span class="op">&amp;</span> <span class="ide">jsMsg</span></div></div><div class="line"><div class="line-content">        <span class="ide">callJs</span>(<span class="str">&quot;logThis&quot;</span>, <span class="str">&quot;Hello from Nim!&quot;</span>) <span class="com">#3</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">startApp</span>(<span class="ide">webDirPath</span><span class="op">=</span><span class="str">&quot;path-to-web-assets-folder&quot;</span>) <span class="com">#4</span></div></div>  </code></pre>
-<h5 />
-<p>When you <code>import neel</code>, several modules are exported into the calling module. <code>exposedProcs</code> and <code>startApp</code> are macros that require these modules in order to work properly. The list below are all of the exported modules. It&apos;s not necessary to remember them, and even if you accidently imported the module twice Nim disregards it. This is just for your reference really.</p>
 <ul>
-<li>  <code>std/os</code></li>
-<li>  <code>std/osproc</code></li>
-<li>  <code>std/strutils</code></li>
-<li>  <code>std/json</code></li>
-<li>  <code>std/threadpool</code></li>
-<li>  <code>std/browsers</code></li>
-<li>  <code>std/jsonutils</code></li>
-<li>  <code>pkg/mummy</code></li>
-<li>  <code>pkg/routers</code></li>
+<li>The web folder is resolved relative to the Nim source file that calls <code>startApp</code>, not the working directory, so the app runs from anywhere. An absolute path works too.</li>
+<li>The web folder is served at <code>/</code>. The first window opens <code>/</code>, which serves <code>index.html</code> from the root of the web folder; to start on another page, pass <code>startPath</code> (<code>startApp(startPath = "/app.html")</code>), and <code>index.html</code> is then not needed.</li>
+<li>Use absolute paths for assets in your pages: <code>&lt;script src="/js/main.js"&gt;</code>, <code>&lt;link rel="stylesheet" href="/css/style.css"&gt;</code>.</li>
+<li>The web folder is optional for an app that answers its pages with <a href="#readme-custom-routes">custom routes</a>.</li>
 </ul>
-<h5 />
-<p><code>exposeProcs</code> is a macro that <em>exposes</em> specific procedures for javascript to be able to call from the frontend. When the macro is expanded, it creates a procedure <code>callNim</code> which contains <strong>all exposed procedures</strong> and will call a specified procedure based on frontend data, passing in the appropriate parameters (should there be any).</p>
-<p>The data being received is initially <strong>JSON</strong> and needs to be converted into the appropriate types for each parameter in a procedure. This is also handled by the macro.</p>
-<p>As of Neel 1.1.0, you can use virtually any Nim type for parameters in <em>exposed procedures</em>. Neel uses <code>std/jsonutils</code> to programmatically handle the conversions. Some caveats:</p>
-<ul>
-<li>Does not support default values for parameters.</li>
-<li>Does not support generics for parameters.</li>
-</ul>
-<p>This above macro produces this result:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">callNim</span>(<span class="ide">procName</span>: <span class="ide">string</span>; <span class="ide">params</span>: <span class="ide">seq</span>[<span class="ide">JsonNode</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">proc</span> <span class="ide">echoThis</span>(<span class="ide">jsMsg</span>: <span class="ide">string</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">        <span class="ide">echo</span> <span class="str">&quot;got this from frontend: &quot;</span> <span class="op">&amp;</span> <span class="ide">jsMsg</span></div></div><div class="line"><div class="line-content">        <span class="ide">callJs</span>(<span class="str">&quot;logThis&quot;</span>, <span class="str">&quot;Hello from Nim!&quot;</span>)</div></div><div class="line"><div class="line-content">    <span class="kwd">case</span> <span class="ide">procName</span></div></div><div class="line"><div class="line-content">    <span class="kwd">of</span> <span class="str">&quot;echoThis&quot;</span>: <span class="ide">echoThis</span>(<span class="ide">params</span>[<span class="num">0</span>]<span class="op">.</span><span class="ide">getStr</span>)</div></div><div class="line"><div class="line-content">    <span class="op">...</span></div></div>  </code></pre>
-<p>NOTE: You <em>can</em> pass complex data in a single parameter now if you&apos;d like to. Use Javascript objects or dictionaries and simply create a custom object type to accept it from the Nim side.</p>
-<p>I&apos;m sure this is obvious, but it&apos;s much cleaner to have your exposed procedures call procedures from other modules.</p>
-<p>Example:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com"># (main.nim)</span></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">neel</span>, <span class="ide">othermodule</span></div></div><div class="line"><div class="line-content"><span class="ide">exposeProcs</span>:</div></div><div class="line"><div class="line-content">    <span class="kwd">proc</span> <span class="ide">proc1</span>(<span class="ide">param</span>: <span class="ide">seq</span>[<span class="ide">JsonNode</span>]) <span class="op">=</span></div></div><div class="line"><div class="line-content">        <span class="ide">doStuff</span>(<span class="ide">param</span>[<span class="num">0</span>]<span class="op">.</span><span class="ide">getInt</span>)</div></div><div class="line"><div class="line-content"><span class="op">...</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># (othermodule.nim)</span></div></div><div class="line"><div class="line-content"><span class="kwd">from</span> <span class="ide">neel</span> <span class="kwd">import</span> <span class="ide">callJs</span> <span class="com"># you only need to import this macro from Neel :)</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">doStuff</span><span class="op">*</span>(<span class="ide">param</span>: <span class="ide">int</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="kwd">var</span> <span class="ide">dataForFrontEnd</span> <span class="op">=</span> <span class="ide">param</span> <span class="op">+</span> <span class="num">100</span></div></div><div class="line"><div class="line-content">    <span class="ide">callJs</span>(<span class="str">&quot;myJavascriptFunc&quot;</span>, <span class="ide">dataForFrontEnd</span>)</div></div><div class="line"><div class="line-content"><span class="op">...</span></div></div>  </code></pre>
-<h5 />
-<p><code>callJs</code> is a macro that takes in at least one value, a <code>string</code>, and it&apos;s <em>the name of the javascript function you want to call</em>. Any other value will be passed into that javascript function call on the frontend. You may pass in any amount to satisfy your function parameters needs like so:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">callJs</span>(<span class="str">&quot;myJavascriptFunc&quot;</span>,<span class="num">1</span>,<span class="num">3.14</span>,[<span class="str">&quot;some stuff&quot;</span>,<span class="num">1</span>,<span class="num">9000</span>])</div></div>  </code></pre>
-<p>The above code gets converted into stringified JSON and sent to the frontend via websocket.</p>
-<h5 />
-<p><code>startApp</code> is a macro that handles server logic, routing, and Chrome web browser. <code>startApp</code> currently takes 6 parameters.
-example:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">startApp</span>(<span class="ide">webDirPath</span><span class="op">=</span> <span class="str">&quot;path_to_web_assets_folder&quot;</span>, <span class="ide">portNo</span><span class="op">=</span><span class="num">5000</span>,</div></div><div class="line"><div class="line-content">            <span class="ide">position</span><span class="op">=</span> [<span class="num">500</span>,<span class="num">150</span>], <span class="ide">size</span><span class="op">=</span> [<span class="num">600</span>,<span class="num">600</span>], <span class="ide">chromeFlags</span><span class="op">=</span> <span class="op">@</span>[<span class="str">&quot;--force-dark-mode&quot;</span>], <span class="ide">appMode</span><span class="op">=</span> <span class="ide">true</span>)</div></div><div class="line"><div class="line-content">            <span class="com"># left, top          # width, height</span></div></div>  </code></pre>
-<ul>
-<li><code>webDirPath</code> : sets the path to the web directory containing all frontend assets <strong>needs to be set</strong></li>
-<li><code>portNo</code> : specifies the port for serving your application (default is 5000)</li>
-<li><code>position</code> : positions the <em>top</em> and <em>left</em> side of your application window (default is 500 x 150)</li>
-<li><code>size</code> : sets the size of your application window by <em>width</em> and <em>height</em>(default is 600 x 600)</li>
-<li><code>chromeFlags</code> : passes any additional flags to chrome (default is none)</li>
-<li><code>appMode</code> : if &quot;true&quot; (default) Chrome will open a new session/window in App mode, if &quot;false&quot; a new tab will be opened in your <em>current default browser</em> - which can be very useful for debugging.</li>
-</ul>
-<h4>Javascript / Frontend</h4>
-<p>The Javascript aspect of a Neel app isn&apos;t nearly as complex. Let&apos;s build the frontend for the example above:</p>
-<p>(index.html)</p>
-<pre>  <code class="language-html">&lt;!DOCTYPE html&gt;
-&lt;html lang=&quot;en&quot;&gt;
-&lt;head&gt;
-    &lt;meta charset=&quot;UTF-8&quot;&gt;
-    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
-    &lt;title&gt;Neel App Example&lt;/title&gt;
-    &lt;script src=&quot;/neel.js&quot;&gt;&lt;/script&gt; &lt;!-- always include /neel.js in your &lt;head&gt; --&gt;
-&lt;/head&gt;
-&lt;body&gt;
-    &lt;h1&gt;My First Neel App&lt;/h1&gt;
-    &lt;script src=&quot;/main.js&quot;&gt;&lt;/script&gt; &lt;!-- always use absolute paths with web assets --&gt;
-&lt;/body&gt;
-&lt;/html&gt;
-</code></pre>
-<p>(main.js)</p>
-<pre>  <code class="language-javascript"><div class="line"><div class="line-content"><span class="ide">neel</span>.<span class="ide">callNim</span>(<span class="str">&quot;echoThis&quot;</span>,<span class="str">&quot;Hello from Javascript!&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">function</span> <span class="ide">logThis</span>(<span class="ide">param</span>){</div></div><div class="line"><div class="line-content">    <span class="ide">console</span>.<span class="ide">log</span>(<span class="ide">param</span>)</div></div><div class="line"><div class="line-content">}</div></div>  </code></pre>
-<p>The first thing you&apos;ll notice is we&apos;ve included a script tag containing <code>/neel.js</code> in the <head> section of our HTML page. This allows Neel to handle all of the logic on the frontend for websocket connections and function/procedure calls.</head><code>neel.callNim</code> is a function that takes in at least one value, a <code>string</code>, and it&apos;s <em>the name of the Nim procedure you want to call</em>. Any other value will be passed into that Nim procedure call on the backend asa parameter. <strong>You must pass in the correct number of params for that proc, in order, and of the correct types for it to be called properly.</strong> Example:</p>
-<p>frontend call to backend:</p>
-<pre>  <code class="language-javascript"><div class="line"><div class="line-content"><span class="ide">neel</span>.<span class="ide">callNim</span>(<span class="str">&quot;myNimProc&quot;</span>,<span class="num">1</span>,<span class="num">3.14</span>,[<span class="str">&quot;some stuff&quot;</span>,<span class="num">1</span>,<span class="num">9000</span>])</div></div>  </code></pre>
-<p>must match the result of the <code>exposeProcs</code> macro:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="op">...</span></div></div><div class="line"><div class="line-content"><span class="kwd">of</span> <span class="str">&quot;myNimProc&quot;</span>: <span class="kwd">return</span> <span class="ide">myNimProc</span>(<span class="ide">params</span>[<span class="num">0</span>]<span class="op">.</span><span class="ide">getInt</span>,<span class="ide">params</span>[<span class="num">1</span>]<span class="op">.</span><span class="ide">getFloat</span>,<span class="ide">params</span>[<span class="num">2</span>]<span class="op">.</span><span class="ide">getElems</span>)</div></div><div class="line"><div class="line-content"><span class="op">...</span></div></div>  </code></pre>
-<p>As of Neel 1.1.0, there is exception handling in place (with a verbose logging in debug builds) for unknown procedure calls and parameter type mismatches.</p>
-<p>Going back to our first example, when <code>index.html</code> is served, Javascript will call the <code>echoThis</code> procedure and pass &quot;Hello from Javascript!&quot; as the param. This will print the string in the terminal. Then, Nim will call the <code>logThis</code> function and pass &quot;Hello from Nim!&quot;. Neel handles the JSON conversion, calls the function and passes in the param.</p>
-<p>Now open the console in Chrome developer tools and you should see &quot;Hello from Nim!&quot;.</p>
-<p><strong>Keep In Mind: absolute paths must be used within your HTML files</strong> ex: <code>&lt;script src=&quot;/this_js_module.js&gt;&lt;/script&gt;</code></p>
-<h4>Compilation Step</h4>
-<p>If using nim 1.6.X branch, compile your Neel application with <code>--threads:on</code> and <code>--mm:orc</code>. <em>Nim &gt;= 2.0.0 does this by default.</em>
-example:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">nim</span> <span class="ide">c</span> <span class="op">-</span><span class="ide">r</span> <span class="op">--</span><span class="ide">threads</span>:<span class="ide">on</span> <span class="op">--</span><span class="ide">mm</span>:<span class="ide">orc</span> <span class="ide">main</span><span class="op">.</span><span class="ide">nim</span></div></div>  </code></pre>
-<p>When compiling for Windows, also pass the <code>--app:gui</code> flag on your <code>release</code> builds if you want to prevent the app opening up with a terminal.
-example:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">nim</span> <span class="ide">c</span> <span class="op">-</span><span class="ide">r</span> <span class="op">--</span><span class="ide">threads</span>:<span class="ide">on</span> <span class="op">--</span><span class="ide">mm</span>:<span class="ide">orc</span> <span class="op">--</span><span class="ide">app</span>:<span class="ide">gui</span> <span class="op">-</span><span class="ide">d</span>:<span class="ide">release</span> <span class="ide">main</span><span class="op">.</span><span class="ide">nim</span></div></div>  </code></pre>
-<h4>Final Thoughts Before Developing With Neel</h4>
-<p>Keep the following in mind when developing you Neel App:</p>
-<ul>
-<li>All of your frontend assets are embedded into the binary when compiling a <code>release</code> build. Stick to debug builds when needing to modify/change static frontend assets, as you can simply refresh a page and see the updates in real-time.</li>
-<li>To prevent crashes when users spam refresh or constantly switch between different pages, we implemented a sort of countdown timer for shutting down. For debug builds, approximately 3 seconds after closing the app window the server and program is shutdown if a websocket hasn&apos;t reconnected within that time period. For release builds that time delay is approximately 10 seconds for some extra cusion.</li>
-</ul>
-<h2>Examples</h2>
-<p>A simple Neel app that picks a random filename out of a given folder (something impossible from a browser):</p>
-<p>  <a href="https://github.com/Niminem/Neel/tree/master/examples/FilePicker">Random File Picker</a></p>
-<h2>Neel version 1.0.0 Newly Released 10/28/23</h2>
-<p>Neel now leverages the power of <a href="https://github.com/guzba/mummy">Mummy</a> for websever / websocket needs. Mummy returns to the ancient way of threads, removing the need for async entirely. Historically Neel applications ran into async problems in certain situations. For example, try/except blocks were necessary in some exposed procedures yet using async procedures within an except block is a no go.</p>
-<h2>Future Work</h2>
-<p>The vision for this library is to eventually have this as full-fledged as Electron for Nim. I believe it has the potential for developing commercial applications and maybe one day even rival Electron as a framework.</p>
-<p>A BIG teaser for what&apos;s to come within the next few releases:</p>
-<ul>
-<li>
-<p>[X] Arbitrary JavaScript-To-Nim Type Conversions (JSON Parsing)</p>
-<pre>  <code>As long as the parameter types from the Javascript side match to the Nim side, use what you want!
-</code></pre>
-</li>
-<li>
-<p>[ ] Webview Capabilities</p>
-<pre>  <code>[Webview](https://github.com/webview/webview) is an MIT licensed cross-platform webview library for C/C++. Uses WebKit (GTK/Cocoa) and Edge WebView2 (Windows). Having a webview target will get us closer to solid framework for shipping commercial builds.
-</code></pre>
-</li>
-<li>
-<p>[ ] Distributable Applications</p>
-<pre>  <code>Build your Neel app and have it packaged and ready to be shipped.
-</code></pre>
-</li>
-</ul>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<h3 id="readme-developing-the-application">Developing the Application</h3>
+<h4 id="readme-nim--backend">Nim / Backend</h4>
+<p>We begin with a complete example, <a href="https://github.com/Niminem/Neel/blob/HEAD/examples/filepicker"><code>examples/filepicker</code></a>: the page asks for a directory and Nim picks a random entry from it (something a browser alone cannot do). From there I'll explain each part in detail.</p>
+<p>(filepicker.nim)</p>
+<pre><code><span class="hljs-keyword">import</span> std/[os, random]
+<span class="hljs-keyword">import</span> neel <span class="hljs-comment">#1</span>
 
-                
-                    <p> <a href="https://github.com/Niminem/Neel">Project website</a> </p>
-                
+<span class="hljs-keyword">type</span>
+  <span class="hljs-type">MissingDirectoryError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">CatchableError</span>
+  <span class="hljs-type">EmptyDirectoryError</span> = <span class="hljs-keyword">object</span> <span class="hljs-keyword">of</span> <span class="hljs-type">CatchableError</span>
 
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
+<span class="hljs-keyword">proc</span> filePicker(directory: <span class="hljs-type">string</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.expose.}</span> = <span class="hljs-comment">#2</span>
+  <span class="hljs-keyword">let</span> dir = absolutePath(directory, root = getHomeDir())
+  <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> dirExists(dir):
+    <span class="hljs-keyword">raise</span> newException(<span class="hljs-type">MissingDirectoryError</span>, <span class="hljs-string">"no such directory: "</span> &amp; dir)
+  <span class="hljs-keyword">var</span> names: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>]
+  <span class="hljs-keyword">for</span> _, path <span class="hljs-keyword">in</span> walkDir(dir):
+    names.add path.extractFilename
+  <span class="hljs-keyword">if</span> names.len == <span class="hljs-number">0</span>:
+    <span class="hljs-keyword">raise</span> newException(<span class="hljs-type">EmptyDirectoryError</span>, <span class="hljs-string">"the directory is empty: "</span> &amp; dir)
+  <span class="hljs-keyword">var</span> rng = initRand() <span class="hljs-comment"># exposed procs run on worker threads: no global random state</span>
+  rng.sample(names)
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+startApp() <span class="hljs-comment">#4</span></code></pre>
+<h5 id="readme-1-import-neel">#1 import neel</h5>
+<p><code>import neel</code> is the only import Neel needs. Besides Neel's own API it re-exports <code>std/json</code> (<code>JsonNode</code>, <code>getStr</code>, <code>getInt</code>, <code>.to(T)</code>, <code>%*</code>) and <code>std/options</code> (<code>some</code>, <code>none</code>, <code>isSome</code>, <code>get</code>), because the API hands out values of those types. Nothing else is re-exported: import <code>std/os</code> and friends yourself, as above.</p>
+<h5 id="readme-2-expose">#2 {.expose.}</h5>
+<p><code>{.expose.}</code> makes a proc callable from the page as <code>neel.&lt;name&gt;(...)</code>. Neel converts the JSON arguments to the parameter types, calls the proc, and sends the return value back. The rules:</p>
+<ul>
+<li>The proc must be top-level (in any module of your app) and GC-safe. It runs on a worker thread, concurrently with other calls (see <a href="#readme-before-you-start">Before You Start</a>).</li>
+<li>The JS name is spelled exactly like the Nim name: <code>proc file_picker</code> is <code>neel.file_picker</code>, not <code>neel.filePicker</code>, even though Nim treats the two as the same name. Exposed names must be unique across modules.</li>
+<li>Parameters and results may be <code>bool</code>, integers, floats, <code>string</code>, enums, <code>seq</code>, <code>array</code>, <code>set</code>, tuples, objects, <code>ref</code>, <code>Option</code>, <code>Table[string, V]</code>, <code>HashSet</code>, or <code>JsonNode</code>. Default parameter values work: the page may leave trailing arguments out. A proc without a result resolves the Promise with <code>null</code>.</li>
+<li>Errors cross the bridge: a <code>CatchableError</code> raised in the proc rejects the page's Promise with an <code>Error</code> whose <code>name</code> is the Nim exception type (<code>"MissingDirectoryError"</code>) and whose <code>message</code> is its <code>msg</code>. Wrong arguments reject with a <code>NeelArgumentError</code>.</li>
+</ul>
+<p>The full rules, the type list, and every error message: <a href="https://github.com/Niminem/Neel/blob/HEAD/docs/GUIDE.md#exposing-nim-procs-to-the-page">Exposing Nim procs to the page</a>.</p>
+<h5 id="readme-3-js-and-jswait">#3 js and js.wait</h5>
+<p>The file picker never calls back into the page, so there is no <code>#3</code> above. When you need to, <code>js</code> calls a JS function the page registered with <code>neel.expose</code> (see <a href="#readme-calling-js-from-nim-neelexpose">Calling JS from Nim</a>) or a global function such as <code>alert</code>:</p>
+<pre><code><span class="hljs-keyword">proc</span> notify(text: <span class="hljs-type">string</span>) <span class="hljs-meta">{.expose.}</span> =
+  js.showToast(text)                    <span class="hljs-comment"># fire-and-forget, returns nothing</span>
+
+<span class="hljs-keyword">proc</span> askPage(question: <span class="hljs-type">string</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.expose.}</span> =
+  <span class="hljs-keyword">let</span> reply = js.wait.answer(question)  <span class="hljs-comment"># blocks until the page answers (10 s timeout)</span>
+  <span class="hljs-string">"the page answered: "</span> &amp; reply.getStr
+
+<span class="hljs-keyword">proc</span> askQuickly(question: <span class="hljs-type">string</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.expose.}</span> =
+  js.wait(<span class="hljs-number">500</span>).answer(question).getStr  <span class="hljs-comment"># explicit timeout in milliseconds</span></code></pre>
+<ul>
+<li><code>js.foo(...)</code> sends and returns at once. <code>js.wait.foo(...)</code> blocks the calling thread until the page replies and returns the result as a <code>JsonNode</code> (unpack it with <code>getStr</code>, <code>getInt</code>, or <code>.to(MyType)</code>). If the JS function throws, the call raises <code>NeelRemoteError</code>; no reply within the timeout raises <code>NeelTimeoutError</code>.</li>
+<li><code>js</code> works only inside an exposed proc, where it targets the window whose page made the call. Anywhere else (the main thread, your own threads, window hooks) it raises <code>NeelNoWindowError</code>; use a window's handle instead: <code>win.js.foo(...)</code>, <code>win.js.wait.foo(...)</code> (see <a href="#readme-multiple-windows">Multiple Windows</a>).</li>
+<li>A name that a Nim proc in scope also accepts goes to Nim, silently: <code>js.echo("x")</code> calls Nim's <code>echo</code>. For such names, and for names known only at runtime, use <code>jsSend(js, "echo", @[%"x"])</code> or <code>jsCallWait(js.wait, "name", @[])</code>.</li>
+</ul>
+<p>More: <a href="https://github.com/Niminem/Neel/blob/HEAD/docs/GUIDE.md#calling-the-page-from-nim-js">Calling the page from Nim</a>.</p>
+<h5 id="readme-4-startapp">#4 startApp</h5>
+<p><code>startApp</code> finds a browser, starts the server, opens the first window, and blocks until the app ends: a few seconds after the last window closes (the grace period, see <a href="#readme-compilation">Compilation</a>), or as soon as an exposed proc calls <code>quitApp()</code>. It returns an <code>ExitReason</code>, which you may ignore.</p>
+<p><code>startApp</code> must come after every exposed proc and after the imports of modules that contain exposed procs; a proc exposed after it cannot be called from the page. It may sit inside <code>proc main()</code>.</p>
+<p>All arguments are optional keyword arguments (the web folder may also be given positionally, <code>startApp("assets")</code>):</p>
+<pre><code>startApp(webDir = <span class="hljs-string">"web"</span>, size = some((<span class="hljs-number">1100</span>, <span class="hljs-number">800</span>)), position = some((<span class="hljs-number">80</span>, <span class="hljs-number">80</span>)),
+         browsers = @[<span class="hljs-type">Chrome</span>, <span class="hljs-type">Chromium</span>, <span class="hljs-type">Edge</span>], fallback = <span class="hljs-literal">true</span>)</code></pre>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>webDir</code></td>
+<td><code>"web"</code></td>
+<td>the web folder, relative to this source file unless absolute</td>
+</tr>
+<tr>
+<td><code>startPath</code></td>
+<td><code>"/"</code></td>
+<td>the page the first window opens (<code>"/"</code> serves <code>index.html</code>)</td>
+</tr>
+<tr>
+<td><code>port</code></td>
+<td><code>0</code></td>
+<td>port on <code>127.0.0.1</code>; 0 picks a free one</td>
+</tr>
+<tr>
+<td><code>size</code>, <code>position</code></td>
+<td>none</td>
+<td><code>some((width, height))</code>, <code>some((x, y))</code> for app-mode windows</td>
+</tr>
+<tr>
+<td><code>browsers</code></td>
+<td><code>@[Chrome, Chromium, Edge]</code></td>
+<td>browsers to try, in order; <code>@[Default]</code> always opens a default-browser tab</td>
+</tr>
+<tr>
+<td><code>fallback</code></td>
+<td><code>true</code></td>
+<td>open a default-browser tab when none of <code>browsers</code> is found (<code>false</code>: show an error page and raise <code>NeelBrowserError</code>)</td>
+</tr>
+<tr>
+<td><code>gracePeriodMs</code></td>
+<td>3 000 debug, 10 000 release</td>
+<td>how long the app stays up after the last window closes</td>
+</tr>
+<tr>
+<td><code>onWindowOpen</code>, <code>onWindowClose</code></td>
+<td><code>nil</code></td>
+<td>window hooks (see <a href="#readme-multiple-windows">Multiple Windows</a>)</td>
+</tr>
+<tr>
+<td><code>routes</code></td>
+<td><code>@[]</code></td>
+<td>your own HTTP routes (see <a href="#readme-custom-routes">Custom routes</a>); an app with routes needs no web folder</td>
+</tr>
+</tbody></table>
+<p>Every parameter (workers, timeouts, message size, extra browser flags, <code>browserPath</code>, ...): <a href="https://github.com/Niminem/Neel/blob/HEAD/docs/GUIDE.md#startapp-parameters"><code>startApp</code> parameters</a>.</p>
+<h4 id="readme-javascript--frontend">JavaScript / Frontend</h4>
+<p>The page side of the file picker:</p>
+<p>(web/index.html)</p>
+<pre><code><span class="hljs-meta">&lt;!doctype <span class="hljs-keyword">html</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">html</span> <span class="hljs-attr">lang</span>=<span class="hljs-string">"en"</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">head</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">charset</span>=<span class="hljs-string">"utf-8"</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">title</span>&gt;</span>Neel file picker<span class="hljs-tag">&lt;/<span class="hljs-name">title</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">"icon"</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"data:,"</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">"stylesheet"</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"/style.css"</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">"/neel.js"</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span> <span class="hljs-comment">&lt;!-- LOAD THIS FIRST!!! --&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">"/main.js"</span> <span class="hljs-attr">defer</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">head</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">h1</span>&gt;</span>File picker<span class="hljs-tag">&lt;/<span class="hljs-name">h1</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>
+    Enter a directory (relative to your home directory, or absolute) and Nim
+    picks a random entry from it.
+  <span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">form</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"form"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">input</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"directory"</span> <span class="hljs-attr">type</span>=<span class="hljs-string">"text"</span> <span class="hljs-attr">value</span>=<span class="hljs-string">"Desktop"</span> <span class="hljs-attr">autocomplete</span>=<span class="hljs-string">"off"</span> <span class="hljs-attr">spellcheck</span>=<span class="hljs-string">"false"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"pick"</span> <span class="hljs-attr">type</span>=<span class="hljs-string">"submit"</span>&gt;</span>Pick a random entry<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+  <span class="hljs-tag">&lt;/<span class="hljs-name">form</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">p</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"result"</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"result"</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">p</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"error"</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"error"</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">body</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">html</span>&gt;</span></code></pre>
+<p>(web/main.js)</p>
+<pre><code><span class="hljs-meta">"use strict"</span>;
+
+<span class="hljs-keyword">const</span> form = <span class="hljs-variable">document</span>.<span class="hljs-title">getElementById</span>(<span class="hljs-string">"form"</span>);
+<span class="hljs-keyword">const</span> input = <span class="hljs-variable">document</span>.<span class="hljs-title">getElementById</span>(<span class="hljs-string">"directory"</span>);
+<span class="hljs-keyword">const</span> button = <span class="hljs-variable">document</span>.<span class="hljs-title">getElementById</span>(<span class="hljs-string">"pick"</span>);
+<span class="hljs-keyword">const</span> result = <span class="hljs-variable">document</span>.<span class="hljs-title">getElementById</span>(<span class="hljs-string">"result"</span>);
+<span class="hljs-keyword">const</span> error = <span class="hljs-variable">document</span>.<span class="hljs-title">getElementById</span>(<span class="hljs-string">"error"</span>);
+
+<span class="hljs-keyword">async</span> <span class="hljs-keyword">function</span> <span class="hljs-title">pick</span>(<span class="hljs-params"></span>) {
+  button.<span class="hljs-property">disabled</span> = <span class="hljs-literal">true</span>;
+  result.<span class="hljs-property">textContent</span> = <span class="hljs-string">""</span>;
+  error.<span class="hljs-property">textContent</span> = <span class="hljs-string">""</span>;
+  <span class="hljs-keyword">try</span> {
+    <span class="hljs-keyword">const</span> name = <span class="hljs-keyword">await</span> neel.<span class="hljs-title">filePicker</span>(input.<span class="hljs-property">value</span>);
+    result.<span class="hljs-property">textContent</span> = name;
+  } <span class="hljs-keyword">catch</span> (e) {
+    error.<span class="hljs-property">textContent</span> = e.<span class="hljs-property">name</span> + <span class="hljs-string">": "</span> + e.<span class="hljs-property">message</span>;
+  } <span class="hljs-keyword">finally</span> {
+    button.<span class="hljs-property">disabled</span> = <span class="hljs-literal">false</span>;
+  }
+}
+
+form.<span class="hljs-title">addEventListener</span>(<span class="hljs-string">"submit"</span>, <span class="hljs-function">(<span class="hljs-params">event</span>) =&gt;</span> {
+  event.<span class="hljs-title">preventDefault</span>();
+  <span class="hljs-title">pick</span>();
+});</code></pre>
+<ul>
+<li>Load <code>/neel.js</code> with a classic <code>&lt;script&gt;</code> tag before your own scripts. Neel serves it for each window; it defines one global, <code>neel</code> (module scripts read it as <code>window.neel</code>).</li>
+<li><code>neel.filePicker(...)</code> exists because the Nim proc is exposed. It returns a Promise that resolves with the return value or rejects with the Nim exception as <code>e.name</code> / <code>e.message</code>, which is how the page above shows <code>MissingDirectoryError: no such directory: ...</code>.</li>
+<li><code>neel.filePicker.send(...)</code> is the fire-and-forget form: no Promise, no reply, and failures are not reported.</li>
+<li><code>neel.ready</code> is a Promise resolved once the connection is up. Calls made before that are queued and sent on connect, so you rarely need it.</li>
+<li><code>neel.onclose((code, reconnecting) =&gt; ...)</code> tells the page when the connection closes. After an unexpected drop the page reconnects by itself; <code>reconnecting</code> says whether another attempt follows.</li>
+</ul>
+<h5 id="readme-calling-js-from-nim-neelexpose">Calling JS from Nim: neel.expose</h5>
+<p>The other direction, the page side of <code>#3</code> above: <code>neel.expose</code> registers JS functions that Nim calls with <code>js.&lt;name&gt;(...)</code> and <code>js.wait.&lt;name&gt;(...)</code>. A function may be plain or async. A plain function's return value goes straight back to Nim; a returned Promise is awaited first, so <code>js.wait</code> receives the resolved value. A throw (or a rejected Promise) reaches Nim as a <code>NeelRemoteError</code> carrying the JS error's name and message.</p>
+<pre><code>neel.<span class="hljs-title">expose</span>(<span class="hljs-keyword">function</span> <span class="hljs-title">showToast</span>(<span class="hljs-params">text</span>) {          <span class="hljs-comment">// plain: Nim's js.showToast(text)</span>
+  <span class="hljs-variable">document</span>.<span class="hljs-title">getElementById</span>(<span class="hljs-string">"toast"</span>).<span class="hljs-property">textContent</span> = text;
+});
+
+neel.<span class="hljs-title">expose</span>(<span class="hljs-keyword">async</span> <span class="hljs-keyword">function</span> <span class="hljs-title">answer</span>(<span class="hljs-params">question</span>) {   <span class="hljs-comment">// async: Nim's js.wait.answer(question)</span>
+  <span class="hljs-keyword">return</span> <span class="hljs-title">prompt</span>(question);
+});</code></pre>
+<p><code>neel.expose(fn)</code> registers <code>fn</code> under <code>fn.name</code>, <code>neel.expose("name", fn)</code> under an explicit name, and <code>neel.expose({showToast, answer})</code> several at once. Nim can also call global functions such as <code>alert</code> without registering them.</p>
+<p>The full API: <a href="https://github.com/Niminem/Neel/blob/HEAD/docs/GUIDE.md#the-neeljs-api">The <code>neel.js</code> API</a>.</p>
+<h3 id="readme-multiple-windows">Multiple Windows</h3>
+<p>Each browser window is a <code>Window</code> handle with an <code>id</code> and its own <code>js</code>. <code>startApp</code> opens the first window; open more from Nim with <code>openWindow</code>. From <a href="https://github.com/Niminem/Neel/blob/HEAD/examples/roundtrip"><code>examples/roundtrip</code></a>:</p>
+<pre><code><span class="hljs-keyword">proc</span> openSecond(): <span class="hljs-type">int</span> <span class="hljs-meta">{.expose.}</span> =
+  openWindow(<span class="hljs-string">"/second.html"</span>).id
+
+<span class="hljs-keyword">proc</span> askSecond(id: <span class="hljs-type">int</span>): <span class="hljs-type">string</span> <span class="hljs-meta">{.expose.}</span> =
+  requireWindow(id).js.wait(<span class="hljs-number">5000</span>)
+    .ask(<span class="hljs-string">"Window 1 asks: what is your favourite number?"</span>).getStr
+
+<span class="hljs-keyword">proc</span> closeSecond(id: <span class="hljs-type">int</span>) <span class="hljs-meta">{.expose.}</span> =
+  <span class="hljs-keyword">let</span> w = window(id)
+  <span class="hljs-keyword">if</span> w.isSome:
+    closeWindow(w.get)</code></pre>
+<ul>
+<li><code>openWindow(path)</code> opens a window at a page of your web folder (<code>size</code> and <code>position</code> are optional) and returns its <code>Window</code>. <code>closeWindow(w)</code> closes it.</li>
+<li><code>windows()</code> lists the open windows and <code>window(id)</code> returns an <code>Option[Window]</code>. <code>requireWindow(id)</code> returns the window or raises <code>NeelNoWindowError</code>, which reaches the page as a structured error instead of crashing the app. <code>currentWindow()</code> is the window whose call is running.</li>
+<li><code>startApp(onWindowOpen = ..., onWindowClose = ...)</code> takes hooks of type <code>proc(w: Window) {.gcsafe.}</code>, called when a window's page first connects and when a window is closed.</li>
+</ul>
+<p>Navigating within a window (a plain link or <code>location.href</code>) drops <code>?window=&lt;id&gt;</code> from the URL, which only works while that window is the only one open; in multi-window apps, carry the query along (<code>"/other.html" + location.search</code>) or keep each window on one page. Open extra windows with <code>openWindow</code>, not <code>window.open</code>, and don't set a <code>no-referrer</code> referrer policy.</p>
+<p>Details, including when the hooks fire and on which thread: <a href="https://github.com/Niminem/Neel/blob/HEAD/docs/GUIDE.md#multiple-windows">Multiple windows</a>.</p>
+<h2 id="readme-compilation">Compilation</h2>
+<p>During development, compile a debug build:</p>
+<pre><code>nim c -r main.nim
+</code></pre>
+<p>The web folder is read from disk on every request, so you can edit a page and refresh to see the change. The app exits about 3 seconds after its last window closes.</p>
+<p>For distribution, compile a release build:</p>
+<pre><code>nim c -d:release main.nim
+</code></pre>
+<p>Every file in the web folder is embedded into the binary at compile time, so the binary no longer needs the folder and can be moved anywhere. The app exits about 10 seconds after its last window closes. The <code>embedAssets</code> parameter overrides the asset mode either way (see <a href="https://github.com/Niminem/Neel/blob/HEAD/docs/GUIDE.md#assets-and-build-modes">Assets and build modes</a>).</p>
+<p>Add <code>--app:gui</code> to release builds to avoid a visible terminal window:
+on Windows this suppresses the console window; on macOS it produces an
+<code>.app</code> bundle that launches without a Terminal session. On Linux most
+window managers already hide the terminal of a backgrounded process.</p>
+<h2 id="readme-serve-mode">Serve mode</h2>
+<p>Serve mode runs the same app as a persistent server for one user: no browser is launched, and you open the app yourself, from this machine or from any of your devices through an SSH port forward, a tunnel, or a reverse proxy.</p>
+<pre><code>startApp(serve = <span class="hljs-literal">true</span>, port = <span class="hljs-number">8080</span>,
+         allowedOrigins = @[<span class="hljs-string">"https://myapp.example.com"</span>])</code></pre>
+<ul>
+<li>The app prints <code>neel: serving http://127.0.0.1:8080 (allowed origins: https://myapp.example.com)</code> and runs until <code>quitApp()</code> or a stop signal (Ctrl-C, <code>SIGTERM</code>, closing the console window on Windows); <code>startApp</code> then returns <code>erQuit</code>.</li>
+<li>The server still binds <code>127.0.0.1</code> only. <code>allowedOrigins</code> lists the public origins your tunnel or proxy serves the app at; an SSH forward to <code>http://127.0.0.1:8080</code> needs none. Serve mode needs a fixed <code>port</code>.</li>
+<li>There is one window, used by whichever device connected last. Opening the app on another device displaces the previous page, whose <code>neel.onclose</code> reports <code>4000</code> (<code>CloseDisplaced</code>).</li>
+<li>Pages that lose the connection (a phone that slept, a tunnel that dropped) reconnect when they become visible again or the network comes back.</li>
+<li>Neel authenticates no one: put a private tunnel or an authenticating proxy in front of it.</li>
+</ul>
+<p>Everything else (validation, stop signals, reconnecting, the reload recipe for server restarts, the security model, and setups): <a href="https://github.com/Niminem/Neel/blob/HEAD/docs/GUIDE.md#serve-mode">Serve mode</a>. A runnable app: <a href="https://github.com/Niminem/Neel/blob/HEAD/examples/serve"><code>examples/serve</code></a>. Reaching it from anywhere behind a login: <a href="https://github.com/Niminem/Neel/blob/HEAD/docs/CLOUDFLARE_ACCESS.md">Cloudflare Tunnel with Access</a>.</p>
+<h2 id="readme-custom-routes">Custom routes</h2>
+<p>A route answers an HTTP request with a Nim proc instead of a file from the web folder: a page rendered in Nim, a JSON endpoint, a form target, a webhook. Routes work in app mode and in serve mode, on every platform.</p>
+<pre><code><span class="hljs-keyword">import</span> neel
+
+<span class="hljs-keyword">proc</span> home(req: <span class="hljs-type">HttpRequest</span>): <span class="hljs-type">HttpResponse</span> =
+  htmlResponse(<span class="hljs-string">"&lt;!doctype html&gt;&lt;script src=\"/neel.js\"&gt;&lt;/script&gt;&lt;h1&gt;Hello&lt;/h1&gt;"</span>)
+
+<span class="hljs-keyword">proc</span> user(req: <span class="hljs-type">HttpRequest</span>): <span class="hljs-type">HttpResponse</span> =
+  textResponse(<span class="hljs-string">"user "</span> &amp; req.param(<span class="hljs-string">"id"</span>))
+
+<span class="hljs-keyword">proc</span> slackHook(req: <span class="hljs-type">HttpRequest</span>): <span class="hljs-type">HttpResponse</span> =
+  <span class="hljs-keyword">let</span> event = parseJson(req.body)   <span class="hljs-comment"># verify the sender's signature first</span>
+  <span class="hljs-keyword">try</span>:
+    js.showEvent(event)             <span class="hljs-comment"># push it into the open page</span>
+  <span class="hljs-keyword">except</span> <span class="hljs-type">NeelNoWindowError</span>:
+    <span class="hljs-keyword">discard</span>                         <span class="hljs-comment"># no page is open right now</span>
+  textResponse(<span class="hljs-string">"ok"</span>)
+
+startApp(routes = @[
+  get(<span class="hljs-string">"/"</span>, home),
+  get(<span class="hljs-string">"/users/@id"</span>, user),
+  post(<span class="hljs-string">"/hooks/slack"</span>, slackHook)])</code></pre>
+<ul>
+<li>Build routes with <code>get</code>, <code>post</code>, <code>put</code>, <code>patch</code>, <code>delete</code>, or <code>route({hmGet, hmPost}, ...)</code>. In a pattern, <code>@name</code> captures one path segment and a final <code>*name</code> captures the rest; read them with <code>req.param("name")</code>. The request body is <code>req.body</code>, a query value <code>req.queryParam("x")</code>.</li>
+<li>Answer with <code>htmlResponse</code>, <code>textResponse</code>, <code>jsonResponse</code>, <code>redirectResponse</code>, or <code>initResponse(status, body, contentType)</code>.</li>
+<li>Files in the web folder are served first; routes answer everything that is not a file, in the order you list them. So <code>get("/@page", ...)</code> or a catch-all <code>get("/*", ...)</code> never hides your CSS and JS, and a route for a path that is also a file (<code>/</code> when there is an <code>index.html</code>) is not used.</li>
+<li>An app with routes does not need a web folder: if there is no <code>web</code> folder next to your source file, the app runs from its routes alone (an app without routes still gets an error for a missing folder). <code>webDir = ""</code> says "no web folder" explicitly, and a folder you name yourself must exist. A page rendered by a route becomes a Neel page by loading <code>/neel.js</code>.</li>
+<li>Handlers run on worker threads like exposed procs: they may block, and shared state needs a <code>Lock</code>. Inside one, <code>js</code> and <code>currentWindow()</code> refer to the window the request came from.</li>
+<li>A <code>POST</code>, <code>PUT</code>, <code>PATCH</code>, or <code>DELETE</code> sent by a browser from another origin is refused, so other websites cannot submit to your routes; keep state changes out of <code>GET</code> routes. Requests from programs (a webhook, <code>curl</code>) pass, and Neel authenticates no one: verify a webhook's signature in the handler.</li>
+<li>Request bodies are limited to 1 MiB by default (<code>maxBodySize</code>); responses are sent whole, without streaming.</li>
+</ul>
+<p>Everything else (pattern rules, precedence, the current window, webhooks, limits): <a href="https://github.com/Niminem/Neel/blob/HEAD/docs/GUIDE.md#custom-routes">Custom routes</a>. A runnable app without a web folder: <a href="https://github.com/Niminem/Neel/blob/HEAD/examples/routes"><code>examples/routes</code></a>.</p>
+<h2 id="readme-before-you-start">Before You Start</h2>
+<p>Keep the following in mind when developing your Neel app:</p>
+<ul>
+<li><p>Exposed procs run concurrently on worker threads, even two calls from the same page issued back to back. Guard shared state with a <code>Lock</code>, an <code>Atomic</code>, or a channel. A global of a GC'd type (<code>seq</code>, <code>string</code>, <code>Table</code>, ...) also needs <code>{.cast(gcsafe).}</code> around the locked access, or the compiler rejects it:</p>
+<pre><code><span class="hljs-keyword">import</span> std/locks
+
+<span class="hljs-keyword">var</span>
+  historyLock: <span class="hljs-type">Lock</span>
+  history: <span class="hljs-type">seq</span>[<span class="hljs-type">string</span>] <span class="hljs-comment"># guarded by historyLock</span>
+
+initLock historyLock
+
+<span class="hljs-keyword">proc</span> remember(item: <span class="hljs-type">string</span>): <span class="hljs-type">int</span> <span class="hljs-meta">{.expose.}</span> =
+  withLock historyLock:
+    <span class="hljs-meta">{.cast(gcsafe).}</span>: <span class="hljs-comment"># sound only because every access holds the lock</span>
+      history.add item
+      <span class="hljs-built_in">result</span> = history.len</code></pre>
+<p>More in <a href="https://github.com/Niminem/Neel/blob/HEAD/docs/GUIDE.md#shared-state">Shared state</a>.</p>
+</li>
+<li><p>There is no ordering guarantee between messages on one connection: if one call must finish before the next starts, <code>await</code> it first.</p>
+</li>
+<li><p>A Defect (<code>IndexDefect</code>, <code>AssertionDefect</code>, ...) raised in an exposed proc terminates the app; only <code>CatchableError</code>s become errors in the page.</p>
+</li>
+<li><p>The grace period (3 s in debug builds, 10 s in release builds, <code>gracePeriodMs</code>) exists because a page refresh or a dropped connection looks like a closed window for a moment; the app exits only when no window comes back within it.</p>
+</li>
+<li><p>Security: the server binds <code>127.0.0.1</code> only, and a per-launch token plus <code>Host</code> and <code>Origin</code> checks keep other websites in the user's browser out. The local machine is trusted, so treat the arguments of an exposed proc as untrusted input. In serve mode Neel trusts whoever can reach the server through your tunnel or proxy: see <a href="https://github.com/Niminem/Neel/blob/HEAD/docs/GUIDE.md#security-in-serve-mode">Security in serve mode</a>.</p>
+</li>
+</ul>
+<p>More in <a href="https://github.com/Niminem/Neel/blob/HEAD/docs/GUIDE.md#threading-model">Threading model</a>, <a href="https://github.com/Niminem/Neel/blob/HEAD/docs/GUIDE.md#security">Security</a>, and <a href="https://github.com/Niminem/Neel/blob/HEAD/docs/GUIDE.md#caveats">Caveats</a>.</p>
+<h2 id="readme-examples">Examples</h2>
+<p>Run them from the repository root with <code>nim c -r examples/&lt;name&gt;/&lt;name&gt;.nim</code>:</p>
+<ul>
+<li><a href="https://github.com/Niminem/Neel/blob/HEAD/examples/filepicker">File picker</a>: the example above, and the one to start with; one exposed proc with a return value and two structured errors.</li>
+<li><a href="https://github.com/Niminem/Neel/blob/HEAD/examples/serve">Serve mode</a>: a shared note served without a browser on port 5359, opened from your other devices through an SSH forward or a tunnel; shows every connection state a serve-mode page handles (displaced, dormant, server restarted).</li>
+<li><a href="https://github.com/Niminem/Neel/blob/HEAD/examples/routes">Custom routes</a>: an app with no web folder; pages rendered in Nim, a form that posts to a route, and a webhook you can call with <code>curl</code> that pushes into the open page.</li>
+</ul>
+<p>The other two exist mostly for manual (and stress) testing of Neel itself, but they are interesting to read to see how Neel does things:</p>
+<ul>
+<li><a href="https://github.com/Niminem/Neel/blob/HEAD/examples/roundtrip">Round trip</a>: return values in both directions, a second window, window hooks, and the errors a page sees when the other window is slow, closed, or throws.</li>
+<li><a href="https://github.com/Niminem/Neel/blob/HEAD/examples/stresstest">Stress test</a>: exercises every feature in one page, under load and in edge cases (every supported type, every error kind, hundreds of concurrent calls, large payloads, pushes from a plain thread).</li>
+</ul>
+<h2 id="readme-whats-new-in-22">What's New in 2.2</h2>
+<ul>
+<li><a href="#readme-custom-routes">Custom routes</a>: <code>startApp(routes = @[get("/", home), post("/hooks/x", hook)])</code> answers HTTP requests with Nim procs, for any method, with path parameters and request bodies.</li>
+<li>An app with routes needs no web folder: the default <code>web</code> folder is used when it exists and skipped when it does not, and <code>webDir = ""</code> runs without one in any case.</li>
+<li>A request with a method other than <code>GET</code> / <code>HEAD</code> that a browser sent from another origin is refused with a 403 (every such request used to get a 405).</li>
+</ul>
+<h2 id="readme-whats-new-in-21">What's New in 2.1</h2>
+<ul>
+<li><a href="#readme-serve-mode">Serve mode</a>: <code>startApp(serve = true, port = ..., allowedOrigins = ...)</code> runs the app as a persistent server without a browser, reached through an SSH forward, a tunnel, or a reverse proxy.</li>
+<li>A displaced connection (another tab or device taking a window over) now closes with code <code>4000</code> (<code>CloseDisplaced</code>) instead of <code>1000</code>.</li>
+<li>On Windows, starting a second app on a fixed port that is already in use now fails with <code>OSError</code>, as it already did on macOS and Linux.</li>
+</ul>
+<h2 id="readme-whats-new-in-20--migrating-from-1x">What's New in 2.0 / Migrating from 1.x</h2>
+<p>Neel 2.0 is a ground-up rewrite: its own multi-threaded HTTP/WebSocket server replaces Mummy, calls return values in both directions, and an app can open several windows. Nothing from 1.x compiles unchanged; the main renames:</p>
+<table>
+<thead>
+<tr>
+<th>1.x</th>
+<th>2.0</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>exposeProcs:</code> block</td>
+<td><code>{.expose.}</code> on each top-level proc, in any module</td>
+</tr>
+<tr>
+<td><code>callJs("fn", a, b)</code></td>
+<td><code>js.fn(a, b)</code>, or <code>js.wait.fn(a, b)</code> for the return value</td>
+</tr>
+<tr>
+<td><code>neel.callNim("proc", a, b)</code></td>
+<td><code>neel.proc(a, b)</code> (a Promise), or <code>neel.proc.send(a, b)</code></td>
+</tr>
+<tr>
+<td><code>startApp(webDirPath = ..., portNo = ..., chromeFlags = ...)</code></td>
+<td><code>startApp(webDir = ..., port = ..., extraFlags = ...)</code>; <code>webDir</code> is relative to the source file</td>
+</tr>
+<tr>
+<td><code>size = [600, 600]</code>, <code>position = [500, 150]</code></td>
+<td><code>size = some((600, 600))</code>, <code>position = some((500, 150))</code></td>
+</tr>
+<tr>
+<td><code>appMode = false</code></td>
+<td><code>browsers = @[Default]</code></td>
+</tr>
+<tr>
+<td><code>--threads:on --mm:orc</code> on Nim 1.6</td>
+<td>Nim &gt;= 2.2.12, no flags</td>
+</tr>
+</tbody></table>
+<p>Neel no longer re-exports <code>std/os</code>, <code>std/strutils</code>, and the rest; of the standard library it re-exports only <code>std/json</code> and <code>std/options</code>. The full table: <a href="https://github.com/Niminem/Neel/blob/HEAD/docs/GUIDE.md#migrating-from-neel-1x">Migrating from Neel 1.x</a>.</p>
+<h2 id="readme-future-work">Future Work</h2>
+<p>The vision for this library is to eventually have it be as full-fledged as Electron for Nim. Next on the list:</p>
+<ul>
+<li><input disabled="disabled" type="checkbox" /> <strong>Brave, Opera, and Vivaldi.</strong> They are already members of the <code>Browser</code> enum, reserved and skipped during discovery for now.</li>
+<li><input disabled="disabled" type="checkbox" /> <strong>Webview capabilities.</strong> <a href="https://github.com/webview/webview">Webview</a> is an MIT licensed cross-platform webview library for C/C++. Uses WebKit (GTK/Cocoa) and Edge WebView2 (Windows). Having a webview target will get us closer to a solid framework for shipping commercial builds.</li>
+<li><input checked disabled="disabled" type="checkbox" /> <strong>Custom routes.</strong> Let an app answer HTTP requests with its own Nim handlers next to the web folder, so pages can be rendered with template engines and the like. Done: see <a href="#readme-custom-routes">Custom routes</a>.</li>
+<li><input disabled="disabled" type="checkbox" /> <strong>Secure WebSockets (<code>wss:</code>).</strong> The page side already switches to <code>wss:</code> when served over <code>https:</code>; the server does not speak TLS yet.</li>
+</ul>
+<h2 id="readme-license">License</h2>
+<p>MIT; see <a href="https://github.com/Niminem/Neel/blob/HEAD/LICENSE"><code>LICENSE</code></a>.</p>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

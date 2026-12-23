@@ -1,174 +1,409 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>sqlbuilder · Nim Package Directory</title>
+  <meta name="description" content="A SQLbuilder with support for NULL values">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/sqlbuilder.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="sqlbuilder · Nim Package Directory">
+  <meta property="og:description" content="A SQLbuilder with support for NULL values">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/sqlbuilder.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/sqlbuilder.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="sqlbuilder · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="sqlbuilder · Nim Package Directory">
+  <meta name="twitter:description" content="A SQLbuilder with support for NULL values">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/sqlbuilder.jpg">
+  <meta name="twitter:image:alt" content="sqlbuilder · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">sqlbuilder</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">sql</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">sqlbuilder</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">A SQLbuilder with support for NULL values</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install sqlbuilder" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:sqlbuilder"
+           data-pagefind-sort="catalog:2543" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">sqlbuilder</h1>
+      <span class="version">1.1.4</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>A SQLbuilder with support for NULL values</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=sql">sql</a>
+      
+        <a class="tag" href="/?tag=sqlbuilder">sqlbuilder</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><p>  <em>This readme is generated with   <a href="https://github.com/ThomasTJdev/nimtomd">Nim to Markdown</a></em></p>
-<h1>SQL builder</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use sqlbuilder">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install sqlbuilder">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/ThomasTJdev/nim_sqlbuilder">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>ThomasTJdev</dd>
+          <dt>Owner</dt> <dd>ThomasTJdev</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-02-01</dd>
+          <dt>Stars</dt> <dd>15</dd>
+          
+          <dt>Forks</dt> <dd>0</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/ThomasTJdev/nim_sqlbuilder/releases/tag/v1.0.1">v1.0.1</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/ThomasTJdev/nim_sqlbuilder/blob/HEAD/sqlbuilder.nimble">sqlbuilder.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 0.20.2</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/nimletter.html">nimletter</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>2</span></a>
+        
+        <a href="https://github.com/ThomasTJdev/nim_sqlbuilder/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/ThomasTJdev/nim_sqlbuilder/stargazers">15</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/ThomasTJdev/nim_sqlbuilder/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/ThomasTJdev/nim_sqlbuilder/issues">1</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/ThomasTJdev/nim_sqlbuilder/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2018-10-19. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 4</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 80 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 4. Values below.">
+        
+          <rect x="1" y="75" width="8" height="25"><title>2018: 1</title></rect>
+        
+          <rect x="11" y="0" width="8" height="100"><title>2019: 4</title></rect>
+        
+          <rect x="21" y="75" width="8" height="25"><title>2020: 1</title></rect>
+        
+          <rect x="31" y="50" width="8" height="50"><title>2021: 2</title></rect>
+        
+          <rect x="41" y="25" width="8" height="75"><title>2022: 3</title></rect>
+        
+          <rect x="51" y="75" width="8" height="25"><title>2023: 1</title></rect>
+        
+          <rect x="71" y="50" width="8" height="50"><title>2025: 2</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2018</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2018</dt><dd>1</dd><dt>2019</dt><dd>4</dd><dt>2020</dt><dd>1</dd><dt>2021</dt><dd>2</dd><dt>2022</dt><dd>3</dd><dt>2023</dt><dd>1</dd><dt>2025</dt><dd>2</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/ThomasTJdev/nim_sqlbuilder/releases/tag/v1.0.1">v1.0.1</a><time datetime="2023-12-21">2023-12-21</time></td>
+          <td>2023-12-21</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/ThomasTJdev/nim_sqlbuilder/releases/tag/v0.2.0">v0.2.0</a><time datetime="2020-06-12">2020-06-12</time></td>
+          <td>2020-06-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/ThomasTJdev/nim_sqlbuilder/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <p><strong>⚠️ Not actively maintained - moved to <a href="https://github.com/ThomasTJdev/nim_sqlquery">https://github.com/ThomasTJdev/nim_sqlquery</a> ⚠️</strong></p>
+<h1 id="readme-sql-builder">SQL builder</h1>
 <p>SQL builder for <code>INSERT</code>, <code>UPDATE</code>, <code>SELECT</code> and <code>DELETE</code> queries.
 The builder will check for NULL values and build a query with them.</p>
-<p>After Nim&apos;s update to 0.19.0, the check for NULL values was removed
+<p>After Nim's update to 0.19.0, the check for NULL values was removed
 due to the removal of <code>nil</code>.</p>
 <p>This library allows the user, to insert NULL values into queries and
 ease the creating of queries.</p>
-<h1>TOC</h1>
+<h1 id="readme-toc">TOC</h1>
 <ul>
-<li>General
-<ul>
-<li>  <a href="#importing">Importing and use</a></li>
-<li>  <a href="#macro-generated-queries">Macro generated queries</a></li>
-<li>  <a href="#null-values">NULL values</a></li>
+<li>General<ul>
+<li><a href="#readme-importing">Importing and use</a></li>
+<li><a href="#readme-macro-generated-queries">Macro generated queries</a></li>
+<li><a href="#readme-null-values">NULL values</a></li>
 </ul>
 </li>
-<li>Main examples
-<ul>
-<li>  <a href="#examples-insert">Examples (INSERT)</a></li>
-<li>  <a href="#examples-update">Examples (UPDATE)</a></li>
-<li>  <a href="#examples-select">Examples (SELECT)</a></li>
+<li>Main examples<ul>
+<li><a href="#readme-examples-insert">Examples (INSERT)</a></li>
+<li><a href="#readme-examples-update">Examples (UPDATE)</a></li>
+<li><a href="#readme-examples-select">Examples (SELECT)</a></li>
 </ul>
 </li>
-<li>Utilities
-<ul>
-<li>  <a href="#custom-args">Custom args</a></li>
-<li>  <a href="#dynamic-selection-of-columns">Dynamic selection of columns</a></li>
-<li>  <a href="#query-calls-for-the-lazy">Query calls for the lazy</a></li>
-<li>  <a href="#convert-result-to-types">Convert result to types</a></li>
+<li>Utilities<ul>
+<li><a href="#readme-custom-args">Custom args</a></li>
+<li><a href="#readme-dynamic-selection-of-columns">Dynamic selection of columns</a></li>
+<li><a href="#readme-query-calls-for-the-lazy">Query calls for the lazy</a></li>
+<li><a href="#readme-convert-result-to-types">Convert result to types</a></li>
 </ul>
 </li>
-<li>  <a href="#examples">Examples</a></li>
+<li><a href="#readme-examples">Examples</a></li>
 </ul>
-<h1>Importing</h1>
-<h2>Import all</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">sqlbuilder</span></div></div>  </code></pre>
-<h2>Import only the SELECT builder</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">sqlbuilder</span><span class="op">/</span><span class="ide">select</span></div></div>  </code></pre>
-<h2>Import and set global soft delete marker</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">const</span> <span class="ide">tablesWithDeleteMarkerInit</span> <span class="op">=</span> [<span class="str">&quot;table_with_deletemarker&quot;</span>]</div></div><div class="line"><div class="line-content"><span class="kwd">include</span> <span class="ide">src</span><span class="op">/</span><span class="ide">sqlbuilder_include</span></div></div>  </code></pre>
-<h2>Import all but with legacy softdelete fix</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">src</span><span class="op">/</span><span class="ide">sqlbuilder</span><span class="op">/</span><span class="ide">sqlbuilderpkg</span><span class="op">/</span><span class="ide">insert</span></div></div><div class="line"><div class="line-content"><span class="kwd">export</span> <span class="ide">insert</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">src</span><span class="op">/</span><span class="ide">sqlbuilder</span><span class="op">/</span><span class="ide">sqlbuilderpkg</span><span class="op">/</span><span class="ide">update</span></div></div><div class="line"><div class="line-content"><span class="kwd">export</span> <span class="ide">update</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">src</span><span class="op">/</span><span class="ide">sqlbuilder</span><span class="op">/</span><span class="ide">sqlbuilderpkg</span><span class="op">/</span><span class="ide">delete</span></div></div><div class="line"><div class="line-content"><span class="kwd">export</span> <span class="ide">delete</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">src</span><span class="op">/</span><span class="ide">sqlbuilder</span><span class="op">/</span><span class="ide">sqlbuilderpkg</span><span class="op">/</span><span class="ide">utils</span></div></div><div class="line"><div class="line-content"><span class="kwd">export</span> <span class="ide">utils</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># This enables the softdelete columns for the legacy selector</span></div></div><div class="line"><div class="line-content"><span class="kwd">const</span> <span class="ide">tablesWithDeleteMarker</span> <span class="op">=</span> [<span class="str">&quot;tasks&quot;</span>, <span class="str">&quot;persons&quot;</span>]</div></div><div class="line"><div class="line-content"><span class="com"># Notice the include instead of import</span></div></div><div class="line"><div class="line-content"><span class="kwd">include</span> <span class="ide">src</span><span class="op">/</span><span class="ide">sqlbuilderpkg</span><span class="op">/</span><span class="ide">select</span></div></div>  </code></pre>
-<h1>Macro generated queries</h1>
+<h1 id="readme-importing">Importing</h1>
+<h2 id="readme-import-all">Import all</h2>
+<pre><code><span class="hljs-keyword">import</span> sqlbuilder</code></pre>
+<h2 id="readme-import-only-the-select-builder">Import only the SELECT builder</h2>
+<pre><code><span class="hljs-keyword">import</span> sqlbuilder/select</code></pre>
+<h2 id="readme-import-and-set-global-soft-delete-marker">Import and set global soft delete marker</h2>
+<pre><code><span class="hljs-keyword">const</span> tablesWithDeleteMarkerInit = [<span class="hljs-string">"table_with_deletemarker"</span>]
+<span class="hljs-keyword">include</span> src/sqlbuilder_include</code></pre>
+<h2 id="readme-import-all-but-with-legacy-softdelete-fix">Import all but with legacy softdelete fix</h2>
+<pre><code><span class="hljs-keyword">import</span> src/sqlbuilder/sqlbuilderpkg/insert
+<span class="hljs-keyword">export</span> insert
+
+<span class="hljs-keyword">import</span> src/sqlbuilder/sqlbuilderpkg/update
+<span class="hljs-keyword">export</span> update
+
+<span class="hljs-keyword">import</span> src/sqlbuilder/sqlbuilderpkg/delete
+<span class="hljs-keyword">export</span> delete
+
+<span class="hljs-keyword">import</span> src/sqlbuilder/sqlbuilderpkg/utils
+<span class="hljs-keyword">export</span> utils
+
+<span class="hljs-comment"># This enables the softdelete columns for the legacy selector</span>
+<span class="hljs-keyword">const</span> tablesWithDeleteMarker = [<span class="hljs-string">"tasks"</span>, <span class="hljs-string">"persons"</span>]
+<span class="hljs-comment"># Notice the include instead of import</span>
+<span class="hljs-keyword">include</span> src/sqlbuilderpkg/select</code></pre>
+<h1 id="readme-macro-generated-queries">Macro generated queries</h1>
 <p>The library supports generating some queries with a macro which can improve the
 performance due to query being generated on compile time.</p>
-<h1>NULL values</h1>
-<p>After Nim&apos;s update to 0.19.0, the check for NULL values was removed
+<h1 id="readme-null-values">NULL values</h1>
+<p>After Nim's update to 0.19.0, the check for NULL values was removed
 due to the removal of <code>nil</code>.</p>
 <p>You can use <code>NULL</code> values in different ways. See the examples.</p>
-<h2>Inline in query</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">sqlSelect</span>(</div></div><div class="line"><div class="line-content">      <span class="ide">table</span>     <span class="op">=</span> <span class="str">&quot;tasks&quot;</span>,</div></div><div class="line"><div class="line-content">      <span class="ide">tableAs</span>   <span class="op">=</span> <span class="str">&quot;t&quot;</span>,</div></div><div class="line"><div class="line-content">      <span class="ide">select</span>    <span class="op">=</span> <span class="op">@</span>[<span class="str">&quot;id&quot;</span>, <span class="str">&quot;name&quot;</span>, <span class="str">&quot;description&quot;</span>, <span class="str">&quot;created&quot;</span>, <span class="str">&quot;updated&quot;</span>, <span class="str">&quot;completed&quot;</span>],</div></div><div class="line"><div class="line-content">      <span class="ide">where</span>     <span class="op">=</span> <span class="op">@</span>[<span class="str">&quot;id =&quot;</span>, <span class="str">&quot;name != NULL&quot;</span>, <span class="str">&quot;description = NULL&quot;</span>],</div></div><div class="line"><div class="line-content">      <span class="ide">useDeleteMarker</span> <span class="op">=</span> <span class="ide">false</span></div></div><div class="line"><div class="line-content">    )</div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="ide">querycompare</span>(<span class="ide">test</span>, <span class="ide">sql</span>(<span class="str">&quot;SELECT id, name, description, created, updated, completed FROM tasks AS t WHERE id = ? AND name != NULL AND description = NULL &quot;</span>))</div></div>  </code></pre>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">sqlUpdate</span>(</div></div><div class="line"><div class="line-content">      <span class="str">&quot;table&quot;</span>,</div></div><div class="line"><div class="line-content">      [<span class="str">&quot;name&quot;</span>, <span class="str">&quot;age&quot;</span>, <span class="str">&quot;info = NULL&quot;</span>],</div></div><div class="line"><div class="line-content">      [<span class="str">&quot;id =&quot;</span>],</div></div><div class="line"><div class="line-content">    )</div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="ide">querycompare</span>(<span class="ide">q</span>, <span class="ide">sql</span>(<span class="str">&quot;UPDATE table SET name = ?, age = ?, info = NULL WHERE id = ?&quot;</span>))</div></div>  </code></pre>
-<h2>Custom args</h2>
-<h3>A NULL value</h3>
+<h2 id="readme-inline-in-query">Inline in query</h2>
+<pre><code>sqlSelect(
+      table     = <span class="hljs-string">"tasks"</span>,
+      tableAs   = <span class="hljs-string">"t"</span>,
+      select    = @[<span class="hljs-string">"id"</span>, <span class="hljs-string">"name"</span>, <span class="hljs-string">"description"</span>, <span class="hljs-string">"created"</span>, <span class="hljs-string">"updated"</span>, <span class="hljs-string">"completed"</span>],
+      where     = @[<span class="hljs-string">"id ="</span>, <span class="hljs-string">"name != NULL"</span>, <span class="hljs-string">"description = NULL"</span>],
+      useDeleteMarker = <span class="hljs-literal">false</span>
+    )
+check querycompare(test, sql(<span class="hljs-string">"SELECT id, name, description, created, updated, completed FROM tasks AS t WHERE id = ? AND name != NULL AND description = NULL "</span>))</code></pre>
+<pre><code>sqlUpdate(
+      <span class="hljs-string">"table"</span>,
+      [<span class="hljs-string">"name"</span>, <span class="hljs-string">"age"</span>, <span class="hljs-string">"info = NULL"</span>],
+      [<span class="hljs-string">"id ="</span>],
+    )
+check querycompare(q, sql(<span class="hljs-string">"UPDATE table SET name = ?, age = ?, info = NULL WHERE id = ?"</span>))</code></pre>
+<h2 id="readme-custom-args">Custom args</h2>
+<h3 id="readme-a-null-value">A NULL value</h3>
 <p>The global <code>const dbNullVal</code> represents a NULL value. Use <code>dbNullVal</code>
 in your args if you need to insert/update to a NULL value.</p>
-<h3>Insert value or NULL</h3>
+<h3 id="readme-insert-value-or-null">Insert value or NULL</h3>
 <p>The global <code>proc dbValOrNull()</code> will check, if it contains a value
 or is empty. If it contains a value, the value will be used in the args,
 otherwise a NULL value (<code>dbNullVal</code>) will be used.</p>
 <p><code>dbValOrNull()</code> accepts all types due to <code>value: auto</code>.</p>
-<h3>Auto NULL-values</h3>
+<h3 id="readme-auto-null-values">Auto NULL-values</h3>
 <p>There are two generators, which can generate the <code>NULL</code> values for you.</p>
 <ul>
 <li><code>genArgs</code> does only set a field to <code>NULL</code> if <code>dbNullVal</code>/<code>dbValOrNull()</code> is passed.</li>
-<li><code>genArgsSetNull</code> sets empty field (<code>&quot;&quot;</code> / <code>c.len() == 0</code>) to <code>NULL</code>.</li>
+<li><code>genArgsSetNull</code> sets empty field (<code>""</code> / <code>c.len() == 0</code>) to <code>NULL</code>.</li>
 </ul>
-<h1>Examples (INSERT)</h1>
-<h2>Insert default</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">test</span> <span class="op">=</span> <span class="ide">sqlInsert</span>(<span class="str">&quot;my-table&quot;</span>, [<span class="str">&quot;name&quot;</span>, <span class="str">&quot;age&quot;</span>])</div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="ide">querycompare</span>(<span class="ide">test</span>, <span class="ide">sql</span>(<span class="str">&quot;INSERT INTO my-table (name, age) VALUES (?, ?)&quot;</span>))</div></div>  </code></pre>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">test</span> <span class="op">=</span> <span class="ide">sqlInsert</span>(<span class="str">&quot;my-table&quot;</span>, [<span class="str">&quot;name&quot;</span>, <span class="str">&quot;age = NULL&quot;</span>])</div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="ide">querycompare</span>(<span class="ide">test</span>, <span class="ide">sql</span>(<span class="str">&quot;INSERT INTO my-table (name, age) VALUES (?, NULL)&quot;</span>))</div></div>  </code></pre>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">vals</span> <span class="op">=</span> <span class="op">@</span>[<span class="str">&quot;thomas&quot;</span>, <span class="str">&quot;&quot;</span>]</div></div><div class="line"><div class="line-content"><span class="ide">test</span> <span class="op">=</span> <span class="ide">sqlInsert</span>(<span class="str">&quot;my-table&quot;</span>, [<span class="str">&quot;name&quot;</span>, <span class="str">&quot;age&quot;</span>], <span class="ide">vals</span>)</div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="ide">querycompare</span>(<span class="ide">test</span>, <span class="ide">sql</span>(<span class="str">&quot;INSERT INTO my-table (name, age) VALUES (?, NULL)&quot;</span>))</div></div>  </code></pre>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">test</span> <span class="op">=</span> <span class="ide">sqlInsertMacro</span>(<span class="str">&quot;my-table&quot;</span>, [<span class="str">&quot;name&quot;</span>, <span class="str">&quot;age = NULL&quot;</span>])</div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="ide">querycompare</span>(<span class="ide">test</span>, <span class="ide">sql</span>(<span class="str">&quot;INSERT INTO my-table (name, age) VALUES (?, NULL)&quot;</span>))</div></div>  </code></pre>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">a</span> <span class="op">=</span> <span class="ide">genArgs</span>(<span class="str">&quot;em@em.com&quot;</span>, <span class="ide">dbNullVal</span>)</div></div><div class="line"><div class="line-content"> <span class="ide">exec</span>(<span class="ide">db</span>, <span class="ide">sqlInsert</span>(<span class="str">&quot;myTable&quot;</span>, [<span class="str">&quot;email&quot;</span>, <span class="str">&quot;age&quot;</span>], <span class="ide">a</span><span class="op">.</span><span class="ide">query</span>), <span class="ide">a</span><span class="op">.</span><span class="ide">args</span>)</div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; INSERT INTO myTable (email) VALUES (?)</span></div></div>  </code></pre>
-<h1>Examples (UPDATE)</h1>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">q</span> <span class="op">=</span> <span class="ide">sqlUpdate</span>(</div></div><div class="line"><div class="line-content">      <span class="str">&quot;table&quot;</span>,</div></div><div class="line"><div class="line-content">      [<span class="str">&quot;name&quot;</span>, <span class="str">&quot;age&quot;</span>, <span class="str">&quot;info&quot;</span>],</div></div><div class="line"><div class="line-content">      [<span class="str">&quot;id =&quot;</span>],</div></div><div class="line"><div class="line-content">    )</div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="ide">querycompare</span>(<span class="ide">q</span>, <span class="ide">sql</span>(<span class="str">&quot;UPDATE table SET name = ?, age = ?, info = ? WHERE id = ?&quot;</span>))</div></div>  </code></pre>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">q</span> <span class="op">=</span> <span class="ide">sqlUpdate</span>(</div></div><div class="line"><div class="line-content">      <span class="str">&quot;table&quot;</span>,</div></div><div class="line"><div class="line-content">      [<span class="str">&quot;name&quot;</span>, <span class="str">&quot;age&quot;</span>, <span class="str">&quot;info = NULL&quot;</span>],</div></div><div class="line"><div class="line-content">      [<span class="str">&quot;id =&quot;</span>],</div></div><div class="line"><div class="line-content">    )</div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="ide">querycompare</span>(<span class="ide">q</span>, <span class="ide">sql</span>(<span class="str">&quot;UPDATE table SET name = ?, age = ?, info = NULL WHERE id = ?&quot;</span>))</div></div>  </code></pre>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">q</span> <span class="op">=</span> <span class="ide">sqlUpdate</span>(</div></div><div class="line"><div class="line-content">      <span class="str">&quot;table&quot;</span>,</div></div><div class="line"><div class="line-content">      [<span class="str">&quot;name = NULL&quot;</span>, <span class="str">&quot;age&quot;</span>, <span class="str">&quot;info = NULL&quot;</span>],</div></div><div class="line"><div class="line-content">      [<span class="str">&quot;id =&quot;</span>, <span class="str">&quot;epoch &gt;&quot;</span>, <span class="str">&quot;parent IS NULL&quot;</span>, <span class="str">&quot;name IS NOT NULL&quot;</span>, <span class="str">&quot;age != 22&quot;</span>, <span class="str">&quot;age !=&quot;</span>],</div></div><div class="line"><div class="line-content">    )</div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="ide">querycompare</span>(<span class="ide">q</span>, <span class="ide">sql</span>(<span class="str">&quot;UPDATE table SET name = NULL, age = ?, info = NULL WHERE id = ? AND epoch &gt; ? AND parent IS NULL AND name IS NOT NULL AND age != 22 AND age != ?&quot;</span>))</div></div>  </code></pre>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">q</span> <span class="op">=</span> <span class="ide">sqlUpdate</span>(</div></div><div class="line"><div class="line-content">      <span class="str">&quot;table&quot;</span>,</div></div><div class="line"><div class="line-content">      [<span class="str">&quot;parents = ARRAY_APPEND(id, ?)&quot;</span>, <span class="str">&quot;age = ARRAY_REMOVE(id, ?)&quot;</span>, <span class="str">&quot;info = NULL&quot;</span>],</div></div><div class="line"><div class="line-content">      [<span class="str">&quot;last_name NOT IN (&apos;Anderson&apos;, &apos;Johnson&apos;, &apos;Smith&apos;)&quot;</span>],</div></div><div class="line"><div class="line-content">    )</div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="ide">querycompare</span>(<span class="ide">q</span>, <span class="ide">sql</span>(<span class="str">&quot;UPDATE table SET parents = ARRAY_APPEND(id, ?), age = ARRAY_REMOVE(id, ?), info = NULL WHERE last_name NOT IN (&apos;Anderson&apos;, &apos;Johnson&apos;, &apos;Smith&apos;)&quot;</span>))</div></div>  </code></pre>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com"># sqlUpdate or sqlUpdateMacro</span></div></div><div class="line"><div class="line-content">  <span class="kwd">let</span> <span class="ide">q</span> <span class="op">=</span> <span class="ide">sqlUpdate</span>(</div></div><div class="line"><div class="line-content">      <span class="str">&quot;table&quot;</span>,</div></div><div class="line"><div class="line-content">      [<span class="str">&quot;name = NULL&quot;</span>, <span class="str">&quot;age&quot;</span>, <span class="str">&quot;info = NULL&quot;</span>],</div></div><div class="line"><div class="line-content">      [<span class="str">&quot;id =&quot;</span>, <span class="str">&quot;epoch &gt;&quot;</span>, <span class="str">&quot;parent IS NULL&quot;</span>, <span class="str">&quot;name IS NOT NULL&quot;</span>, <span class="str">&quot;age != 22&quot;</span>, <span class="str">&quot;age !=&quot;</span>],</div></div><div class="line"><div class="line-content">    )</div></div><div class="line"><div class="line-content">  <span class="com"># ==&gt; UPDATE table SET name = NULL, age = ?, info = NULL WHERE id = ? AND epoch &gt; ? AND parent IS NULL AND name IS NOT NULL AND age != 22 AND age != ?</span></div></div>  </code></pre>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">a2</span> <span class="op">=</span> <span class="ide">genArgsSetNull</span>(<span class="str">&quot;hje&quot;</span>, <span class="str">&quot;&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">q</span> <span class="op">=</span> <span class="ide">sqlUpdate</span>(<span class="str">&quot;my-table&quot;</span>, [<span class="str">&quot;name&quot;</span>, <span class="str">&quot;age&quot;</span>], [<span class="str">&quot;id&quot;</span>], <span class="ide">a2</span><span class="op">.</span><span class="ide">query</span>)</div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="ide">querycompare</span>(<span class="ide">q</span>, <span class="ide">sql</span>(<span class="str">&quot;UPDATE my-table SET name = ?, age = NULL WHERE id = ?&quot;</span>))</div></div>  </code></pre>
-<h1>Examples (SELECT)</h1>
-<h2>Example on builder</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">test</span> <span class="op">=</span> <span class="ide">sqlSelect</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">table</span>     <span class="op">=</span> <span class="str">&quot;tasks&quot;</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">tableAs</span>   <span class="op">=</span> <span class="str">&quot;t&quot;</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">select</span>    <span class="op">=</span> <span class="op">@</span>[<span class="str">&quot;id&quot;</span>, <span class="str">&quot;name&quot;</span>],</div></div><div class="line"><div class="line-content">  <span class="ide">where</span>     <span class="op">=</span> <span class="op">@</span>[<span class="str">&quot;id =&quot;</span>],</div></div><div class="line"><div class="line-content">  <span class="ide">joinargs</span>  <span class="op">=</span> <span class="op">@</span>[(<span class="ide">table</span>: <span class="str">&quot;projects&quot;</span>, <span class="ide">tableAs</span>: <span class="str">&quot;&quot;</span>, <span class="ide">on</span>: <span class="op">@</span>[<span class="str">&quot;projects.id = t.project_id&quot;</span>, <span class="str">&quot;projects.status = 1&quot;</span>])],</div></div><div class="line"><div class="line-content">  <span class="ide">jointype</span>  <span class="op">=</span> <span class="ide">INNER</span></div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="ide">querycompare</span>(<span class="ide">test</span>, <span class="ide">sql</span>(<span class="str">&quot;SELECT id, name FROM tasks AS t INNER JOIN projects ON (projects.id = t.project_id AND projects.status = 1) WHERE id = ? &quot;</span>))</div></div>  </code></pre>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">test</span> <span class="op">=</span> <span class="ide">sqlSelect</span>(</div></div><div class="line"><div class="line-content">  <span class="ide">table</span>     <span class="op">=</span> <span class="str">&quot;tasksitems&quot;</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">tableAs</span>   <span class="op">=</span> <span class="str">&quot;tasks&quot;</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">select</span>    <span class="op">=</span> <span class="op">@</span>[</div></div><div class="line"><div class="line-content">      <span class="str">&quot;tasks.id&quot;</span>,</div></div><div class="line"><div class="line-content">      <span class="str">&quot;tasks.name&quot;</span>,</div></div><div class="line"><div class="line-content">      <span class="str">&quot;tasks.status&quot;</span>,</div></div><div class="line"><div class="line-content">      <span class="str">&quot;tasks.created&quot;</span>,</div></div><div class="line"><div class="line-content">      <span class="str">&quot;his.id&quot;</span>,</div></div><div class="line"><div class="line-content">      <span class="str">&quot;his.name&quot;</span>,</div></div><div class="line"><div class="line-content">      <span class="str">&quot;his.status&quot;</span>,</div></div><div class="line"><div class="line-content">      <span class="str">&quot;his.created&quot;</span>,</div></div><div class="line"><div class="line-content">      <span class="str">&quot;projects.id&quot;</span>,</div></div><div class="line"><div class="line-content">      <span class="str">&quot;projects.name&quot;</span>,</div></div><div class="line"><div class="line-content">      <span class="str">&quot;person.id&quot;</span>,</div></div><div class="line"><div class="line-content">      <span class="str">&quot;person.name&quot;</span>,</div></div><div class="line"><div class="line-content">      <span class="str">&quot;person.email&quot;</span></div></div><div class="line"><div class="line-content">    ],</div></div><div class="line"><div class="line-content">  <span class="ide">where</span>     <span class="op">=</span> <span class="op">@</span>[</div></div><div class="line"><div class="line-content">      <span class="str">&quot;projects.id =&quot;</span>,</div></div><div class="line"><div class="line-content">      <span class="str">&quot;tasks.status &gt;&quot;</span></div></div><div class="line"><div class="line-content">    ],</div></div><div class="line"><div class="line-content">  <span class="ide">joinargs</span>  <span class="op">=</span> <span class="op">@</span>[</div></div><div class="line"><div class="line-content">      (<span class="ide">table</span>: <span class="str">&quot;history&quot;</span>, <span class="ide">tableAs</span>: <span class="str">&quot;his&quot;</span>, <span class="ide">on</span>: <span class="op">@</span>[<span class="str">&quot;his.id = tasks.hid&quot;</span>, <span class="str">&quot;his.status = 1&quot;</span>]),</div></div><div class="line"><div class="line-content">      (<span class="ide">table</span>: <span class="str">&quot;projects&quot;</span>, <span class="ide">tableAs</span>: <span class="str">&quot;&quot;</span>, <span class="ide">on</span>: <span class="op">@</span>[<span class="str">&quot;projects.id = tasks.project_id&quot;</span>, <span class="str">&quot;projects.status = 1&quot;</span>]),</div></div><div class="line"><div class="line-content">      (<span class="ide">table</span>: <span class="str">&quot;person&quot;</span>, <span class="ide">tableAs</span>: <span class="str">&quot;&quot;</span>, <span class="ide">on</span>: <span class="op">@</span>[<span class="str">&quot;person.id = tasks.person_id&quot;</span>])</div></div><div class="line"><div class="line-content">    ],</div></div><div class="line"><div class="line-content">  <span class="ide">whereInField</span> <span class="op">=</span> <span class="str">&quot;tasks.id&quot;</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">whereInValue</span> <span class="op">=</span> <span class="op">@</span>[<span class="str">&quot;1&quot;</span>, <span class="str">&quot;2&quot;</span>, <span class="str">&quot;3&quot;</span>],</div></div><div class="line"><div class="line-content">  <span class="ide">customSQL</span> <span class="op">=</span> <span class="str">&quot;ORDER BY tasks.created DESC&quot;</span>,</div></div><div class="line"><div class="line-content">  <span class="ide">tablesWithDeleteMarker</span> <span class="op">=</span> <span class="ide">tableWithDeleteMarker</span></div></div><div class="line"><div class="line-content">)</div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="ide">querycompare</span>(<span class="ide">test</span>, (<span class="ide">sql</span>("""
+<h1 id="readme-examples-insert">Examples (INSERT)</h1>
+<h2 id="readme-insert-default">Insert default</h2>
+<pre><code>test = sqlInsert(<span class="hljs-string">"my-table"</span>, [<span class="hljs-string">"name"</span>, <span class="hljs-string">"age"</span>])
+check querycompare(test, sql(<span class="hljs-string">"INSERT INTO my-table (name, age) VALUES (?, ?)"</span>))</code></pre>
+<pre><code>test = sqlInsert(<span class="hljs-string">"my-table"</span>, [<span class="hljs-string">"name"</span>, <span class="hljs-string">"age = NULL"</span>])
+check querycompare(test, sql(<span class="hljs-string">"INSERT INTO my-table (name, age) VALUES (?, NULL)"</span>))</code></pre>
+<pre><code><span class="hljs-keyword">let</span> vals = @[<span class="hljs-string">"thomas"</span>, <span class="hljs-string">""</span>]
+test = sqlInsert(<span class="hljs-string">"my-table"</span>, [<span class="hljs-string">"name"</span>, <span class="hljs-string">"age"</span>], vals)
+check querycompare(test, sql(<span class="hljs-string">"INSERT INTO my-table (name, age) VALUES (?, NULL)"</span>))</code></pre>
+<pre><code>test = sqlInsertMacro(<span class="hljs-string">"my-table"</span>, [<span class="hljs-string">"name"</span>, <span class="hljs-string">"age = NULL"</span>])
+check querycompare(test, sql(<span class="hljs-string">"INSERT INTO my-table (name, age) VALUES (?, NULL)"</span>))</code></pre>
+<pre><code> <span class="hljs-keyword">let</span> a = genArgs(<span class="hljs-string">"em@em.com"</span>, dbNullVal)
+ exec(db, sqlInsert(<span class="hljs-string">"myTable"</span>, [<span class="hljs-string">"email"</span>, <span class="hljs-string">"age"</span>], a.query), a.args)
+ <span class="hljs-comment"># ==&gt; INSERT INTO myTable (email) VALUES (?)</span></code></pre>
+<h1 id="readme-examples-update">Examples (UPDATE)</h1>
+<pre><code><span class="hljs-keyword">let</span> q = sqlUpdate(
+      <span class="hljs-string">"table"</span>,
+      [<span class="hljs-string">"name"</span>, <span class="hljs-string">"age"</span>, <span class="hljs-string">"info"</span>],
+      [<span class="hljs-string">"id ="</span>],
+    )
+check querycompare(q, sql(<span class="hljs-string">"UPDATE table SET name = ?, age = ?, info = ? WHERE id = ?"</span>))</code></pre>
+<pre><code><span class="hljs-keyword">let</span> q = sqlUpdate(
+      <span class="hljs-string">"table"</span>,
+      [<span class="hljs-string">"name"</span>, <span class="hljs-string">"age"</span>, <span class="hljs-string">"info = NULL"</span>],
+      [<span class="hljs-string">"id ="</span>],
+    )
+check querycompare(q, sql(<span class="hljs-string">"UPDATE table SET name = ?, age = ?, info = NULL WHERE id = ?"</span>))</code></pre>
+<pre><code><span class="hljs-keyword">let</span> q = sqlUpdate(
+      <span class="hljs-string">"table"</span>,
+      [<span class="hljs-string">"name = NULL"</span>, <span class="hljs-string">"age"</span>, <span class="hljs-string">"info = NULL"</span>],
+      [<span class="hljs-string">"id ="</span>, <span class="hljs-string">"epoch &gt;"</span>, <span class="hljs-string">"parent IS NULL"</span>, <span class="hljs-string">"name IS NOT NULL"</span>, <span class="hljs-string">"age != 22"</span>, <span class="hljs-string">"age !="</span>],
+    )
+check querycompare(q, sql(<span class="hljs-string">"UPDATE table SET name = NULL, age = ?, info = NULL WHERE id = ? AND epoch &gt; ? AND parent IS NULL AND name IS NOT NULL AND age != 22 AND age != ?"</span>))</code></pre>
+<pre><code><span class="hljs-keyword">let</span> q = sqlUpdate(
+      <span class="hljs-string">"table"</span>,
+      [<span class="hljs-string">"parents = ARRAY_APPEND(id, ?)"</span>, <span class="hljs-string">"age = ARRAY_REMOVE(id, ?)"</span>, <span class="hljs-string">"info = NULL"</span>],
+      [<span class="hljs-string">"last_name NOT IN ('Anderson', 'Johnson', 'Smith')"</span>],
+    )
+check querycompare(q, sql(<span class="hljs-string">"UPDATE table SET parents = ARRAY_APPEND(id, ?), age = ARRAY_REMOVE(id, ?), info = NULL WHERE last_name NOT IN ('Anderson', 'Johnson', 'Smith')"</span>))</code></pre>
+<pre><code>  <span class="hljs-comment"># sqlUpdate or sqlUpdateMacro</span>
+  <span class="hljs-keyword">let</span> q = sqlUpdate(
+      <span class="hljs-string">"table"</span>,
+      [<span class="hljs-string">"name = NULL"</span>, <span class="hljs-string">"age"</span>, <span class="hljs-string">"info = NULL"</span>],
+      [<span class="hljs-string">"id ="</span>, <span class="hljs-string">"epoch &gt;"</span>, <span class="hljs-string">"parent IS NULL"</span>, <span class="hljs-string">"name IS NOT NULL"</span>, <span class="hljs-string">"age != 22"</span>, <span class="hljs-string">"age !="</span>],
+    )
+  <span class="hljs-comment"># ==&gt; UPDATE table SET name = NULL, age = ?, info = NULL WHERE id = ? AND epoch &gt; ? AND parent IS NULL AND name IS NOT NULL AND age != 22 AND age != ?</span></code></pre>
+<pre><code><span class="hljs-keyword">let</span> a2 = genArgsSetNull(<span class="hljs-string">"hje"</span>, <span class="hljs-string">""</span>)
+<span class="hljs-keyword">let</span> q = sqlUpdate(<span class="hljs-string">"my-table"</span>, [<span class="hljs-string">"name"</span>, <span class="hljs-string">"age"</span>], [<span class="hljs-string">"id"</span>], a2.query)
+check querycompare(q, sql(<span class="hljs-string">"UPDATE my-table SET name = ?, age = NULL WHERE id = ?"</span>))</code></pre>
+<h1 id="readme-examples-select">Examples (SELECT)</h1>
+<h2 id="readme-example-on-builder">Example on builder</h2>
+<pre><code>test = sqlSelect(
+  table     = <span class="hljs-string">"tasks"</span>,
+  tableAs   = <span class="hljs-string">"t"</span>,
+  select    = @[<span class="hljs-string">"id"</span>, <span class="hljs-string">"name"</span>],
+  where     = @[<span class="hljs-string">"id ="</span>],
+  joinargs  = @[(table: <span class="hljs-string">"projects"</span>, tableAs: <span class="hljs-string">""</span>, on: @[<span class="hljs-string">"projects.id = t.project_id"</span>, <span class="hljs-string">"projects.status = 1"</span>])],
+  jointype  = <span class="hljs-type">INNER</span>
+)
+check querycompare(test, sql(<span class="hljs-string">"SELECT id, name FROM tasks AS t INNER JOIN projects ON (projects.id = t.project_id AND projects.status = 1) WHERE id = ? "</span>))</code></pre>
+<pre><code>test = sqlSelect(
+  table     = <span class="hljs-string">"tasksitems"</span>,
+  tableAs   = <span class="hljs-string">"tasks"</span>,
+  select    = @[
+      <span class="hljs-string">"tasks.id"</span>,
+      <span class="hljs-string">"tasks.name"</span>,
+      <span class="hljs-string">"tasks.status"</span>,
+      <span class="hljs-string">"tasks.created"</span>,
+      <span class="hljs-string">"his.id"</span>,
+      <span class="hljs-string">"his.name"</span>,
+      <span class="hljs-string">"his.status"</span>,
+      <span class="hljs-string">"his.created"</span>,
+      <span class="hljs-string">"projects.id"</span>,
+      <span class="hljs-string">"projects.name"</span>,
+      <span class="hljs-string">"person.id"</span>,
+      <span class="hljs-string">"person.name"</span>,
+      <span class="hljs-string">"person.email"</span>
+    ],
+  where     = @[
+      <span class="hljs-string">"projects.id ="</span>,
+      <span class="hljs-string">"tasks.status &gt;"</span>
+    ],
+  joinargs  = @[
+      (table: <span class="hljs-string">"history"</span>, tableAs: <span class="hljs-string">"his"</span>, on: @[<span class="hljs-string">"his.id = tasks.hid"</span>, <span class="hljs-string">"his.status = 1"</span>]),
+      (table: <span class="hljs-string">"projects"</span>, tableAs: <span class="hljs-string">""</span>, on: @[<span class="hljs-string">"projects.id = tasks.project_id"</span>, <span class="hljs-string">"projects.status = 1"</span>]),
+      (table: <span class="hljs-string">"person"</span>, tableAs: <span class="hljs-string">""</span>, on: @[<span class="hljs-string">"person.id = tasks.person_id"</span>])
+    ],
+  whereInField = <span class="hljs-string">"tasks.id"</span>,
+  whereInValue = @[<span class="hljs-string">"1"</span>, <span class="hljs-string">"2"</span>, <span class="hljs-string">"3"</span>],
+  customSQL = <span class="hljs-string">"ORDER BY tasks.created DESC"</span>,
+  tablesWithDeleteMarker = tableWithDeleteMarker
+)
+check querycompare(test, (sql(<span class="hljs-string">"""
     SELECT
       tasks.id,
       tasks.name,
@@ -193,19 +428,22 @@ otherwise a NULL value (<code>dbNullVal</code>) will be used.</p>
       (person.id = tasks.person_id)
     WHERE
           projects.id = ?
-      AND tasks.status > ?
+      AND tasks.status &gt; ?
       AND tasks.id in (1,2,3)
       AND tasks.is_deleted IS NULL
     ORDER BY
       tasks.created DESC
-  """)))</div></div>  </code></pre>
-<h2>Convert legacy</h2>
+  """</span>)))</code></pre>
+<h2 id="readme-convert-legacy">Convert legacy</h2>
 <p>The legacy SELECT builder is deprecated and will be removed in the future. It
 is commented out in the source code, and a converter has been added to convert
 the legacy query to the new builder.</p>
-<p>That means, you don&apos;t have to worry, but you should definitely convert your
+<p>That means, you don't have to worry, but you should definitely convert your
 legacy queries to the new builder.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="com"># Legacy builder</span></div></div><div class="line"><div class="line-content"><span class="ide">test</span> <span class="op">=</span> <span class="ide">sqlSelect</span>(<span class="str">&quot;tasks AS t&quot;</span>, [<span class="str">&quot;t.id&quot;</span>, <span class="str">&quot;t.name&quot;</span>, <span class="str">&quot;p.id&quot;</span>], [<span class="str">&quot;project AS p ON p.id = t.project_id&quot;</span>], [<span class="str">&quot;t.id =&quot;</span>], <span class="str">&quot;&quot;</span>, <span class="str">&quot;&quot;</span>, <span class="str">&quot;&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">check</span> <span class="ide">querycompare</span>(<span class="ide">test</span>, <span class="ide">sql</span>("""
+<pre><code><span class="hljs-comment"># Legacy builder</span>
+test = sqlSelect(<span class="hljs-string">"tasks AS t"</span>, [<span class="hljs-string">"t.id"</span>, <span class="hljs-string">"t.name"</span>, <span class="hljs-string">"p.id"</span>], [<span class="hljs-string">"project AS p ON p.id = t.project_id"</span>], [<span class="hljs-string">"t.id ="</span>], <span class="hljs-string">""</span>, <span class="hljs-string">""</span>, <span class="hljs-string">""</span>)
+
+check querycompare(test, sql(<span class="hljs-string">"""
     SELECT
       t.id,
       t.name,
@@ -216,48 +454,95 @@ legacy queries to the new builder.</p>
       (p.id = t.project_id)
     WHERE
       t.id = ?
-  """))</div></div>  </code></pre>
-<h1>Custom args</h1>
-<h2>Update string &amp; int</h2>
-<h3>Version 1</h3>
-<p>  <em>Required if NULL values could be expected</em></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">a</span> <span class="op">=</span> <span class="ide">genArgs</span>(<span class="str">&quot;em@em.com&quot;</span>, <span class="num">20</span>, <span class="str">&quot;John&quot;</span>)</div></div><div class="line"><div class="line-content"> <span class="ide">exec</span>(<span class="ide">db</span>, <span class="ide">sqlUpdate</span>(<span class="str">&quot;myTable&quot;</span>, [<span class="str">&quot;email&quot;</span>, <span class="str">&quot;age&quot;</span>], [<span class="str">&quot;name&quot;</span>], <span class="ide">a</span><span class="op">.</span><span class="ide">query</span>), <span class="ide">a</span><span class="op">.</span><span class="ide">args</span>)</div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; string, int</span></div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; UPDATE myTable SET email = ?, age = ? WHERE name = ?</span></div></div>  </code></pre>
-<h3>Version 2</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">exec</span>(<span class="ide">db</span>, <span class="ide">sqlUpdate</span>(<span class="str">&quot;myTable&quot;</span>, [<span class="str">&quot;email&quot;</span>, <span class="str">&quot;age&quot;</span>], [<span class="str">&quot;name&quot;</span>]), <span class="str">&quot;em@em.com&quot;</span>, <span class="num">20</span>, <span class="str">&quot;John&quot;</span>)</div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; string, int</span></div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; UPDATE myTable SET email = ?, age = ? WHERE name = ?</span></div></div>  </code></pre>
-<h3>Version 3</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">a</span> <span class="op">=</span> <span class="ide">genArgsSetNull</span>(<span class="str">&quot;em@em.com&quot;</span>, <span class="str">&quot;&quot;</span>, <span class="str">&quot;John&quot;</span>)</div></div><div class="line"><div class="line-content"> <span class="ide">exec</span>(<span class="ide">db</span>, <span class="ide">sqlUpdate</span>(<span class="str">&quot;myTable&quot;</span>, [<span class="str">&quot;email&quot;</span>, <span class="str">&quot;age&quot;</span>], [<span class="str">&quot;name&quot;</span>], <span class="ide">a</span><span class="op">.</span><span class="ide">query</span>), <span class="ide">a</span><span class="op">.</span><span class="ide">args</span>)</div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; string, NULL</span></div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; UPDATE myTable SET email = ?, age = NULL WHERE name = ?</span></div></div>  </code></pre>
-<h2>Update NULL &amp; int</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">a</span> <span class="op">=</span> <span class="ide">genArgs</span>(<span class="str">&quot;&quot;</span>, <span class="num">20</span>, <span class="str">&quot;John&quot;</span>)</div></div><div class="line"><div class="line-content"> <span class="ide">exec</span>(<span class="ide">db</span>, <span class="ide">sqlUpdate</span>(<span class="str">&quot;myTable&quot;</span>, [<span class="str">&quot;email&quot;</span>, <span class="str">&quot;age&quot;</span>], [<span class="str">&quot;name&quot;</span>], <span class="ide">a</span><span class="op">.</span><span class="ide">query</span>), <span class="ide">a</span><span class="op">.</span><span class="ide">args</span>)</div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; NULL, int</span></div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; UPDATE myTable SET email = NULL, age = ? WHERE name = ?</span></div></div>  </code></pre>
-<h2>Update string &amp; NULL</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">a</span> <span class="op">=</span> <span class="ide">genArgs</span>(<span class="str">&quot;aa@aa.aa&quot;</span>, <span class="ide">dbNullVal</span>, <span class="str">&quot;John&quot;</span>)</div></div><div class="line"><div class="line-content"> <span class="ide">exec</span>(<span class="ide">db</span>, <span class="ide">sqlUpdate</span>(<span class="str">&quot;myTable&quot;</span>, [<span class="str">&quot;email&quot;</span>, <span class="str">&quot;age&quot;</span>], [<span class="str">&quot;name&quot;</span>], <span class="ide">a</span><span class="op">.</span><span class="ide">query</span>), <span class="ide">a</span><span class="op">.</span><span class="ide">args</span>)</div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; string, NULL</span></div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; UPDATE myTable SET email = ?, age = NULL WHERE name = ?</span></div></div>  </code></pre>
-<h2>Error: Update string &amp; NULL into an integer column</h2>
-<p>An empty string, &quot;&quot;, will be inserted into the database as NULL.
+  """</span>))</code></pre>
+<h1 id="readme-custom-args-1">Custom args</h1>
+<h2 id="readme-update-string--int">Update string &amp; int</h2>
+<h3 id="readme-version-1">Version 1</h3>
+<p><em>Required if NULL values could be expected</em></p>
+<pre><code> <span class="hljs-keyword">let</span> a = genArgs(<span class="hljs-string">"em@em.com"</span>, <span class="hljs-number">20</span>, <span class="hljs-string">"John"</span>)
+ exec(db, sqlUpdate(<span class="hljs-string">"myTable"</span>, [<span class="hljs-string">"email"</span>, <span class="hljs-string">"age"</span>], [<span class="hljs-string">"name"</span>], a.query), a.args)
+ <span class="hljs-comment"># ==&gt; string, int</span>
+ <span class="hljs-comment"># ==&gt; UPDATE myTable SET email = ?, age = ? WHERE name = ?</span></code></pre>
+<h3 id="readme-version-2">Version 2</h3>
+<pre><code> exec(db, sqlUpdate(<span class="hljs-string">"myTable"</span>, [<span class="hljs-string">"email"</span>, <span class="hljs-string">"age"</span>], [<span class="hljs-string">"name"</span>]), <span class="hljs-string">"em@em.com"</span>, <span class="hljs-number">20</span>, <span class="hljs-string">"John"</span>)
+ <span class="hljs-comment"># ==&gt; string, int</span>
+ <span class="hljs-comment"># ==&gt; UPDATE myTable SET email = ?, age = ? WHERE name = ?</span></code></pre>
+<h3 id="readme-version-3">Version 3</h3>
+<pre><code> <span class="hljs-keyword">let</span> a = genArgsSetNull(<span class="hljs-string">"em@em.com"</span>, <span class="hljs-string">""</span>, <span class="hljs-string">"John"</span>)
+ exec(db, sqlUpdate(<span class="hljs-string">"myTable"</span>, [<span class="hljs-string">"email"</span>, <span class="hljs-string">"age"</span>], [<span class="hljs-string">"name"</span>], a.query), a.args)
+ <span class="hljs-comment"># ==&gt; string, NULL</span>
+ <span class="hljs-comment"># ==&gt; UPDATE myTable SET email = ?, age = NULL WHERE name = ?</span></code></pre>
+<h2 id="readme-update-null--int">Update NULL &amp; int</h2>
+<pre><code> <span class="hljs-keyword">let</span> a = genArgs(<span class="hljs-string">""</span>, <span class="hljs-number">20</span>, <span class="hljs-string">"John"</span>)
+ exec(db, sqlUpdate(<span class="hljs-string">"myTable"</span>, [<span class="hljs-string">"email"</span>, <span class="hljs-string">"age"</span>], [<span class="hljs-string">"name"</span>], a.query), a.args)
+ <span class="hljs-comment"># ==&gt; NULL, int</span>
+ <span class="hljs-comment"># ==&gt; UPDATE myTable SET email = NULL, age = ? WHERE name = ?</span></code></pre>
+<h2 id="readme-update-string--null">Update string &amp; NULL</h2>
+<pre><code> a = genArgs(<span class="hljs-string">"aa@aa.aa"</span>, dbNullVal, <span class="hljs-string">"John"</span>)
+ exec(db, sqlUpdate(<span class="hljs-string">"myTable"</span>, [<span class="hljs-string">"email"</span>, <span class="hljs-string">"age"</span>], [<span class="hljs-string">"name"</span>], a.query), a.args)
+ <span class="hljs-comment"># ==&gt; string, NULL</span>
+ <span class="hljs-comment"># ==&gt; UPDATE myTable SET email = ?, age = NULL WHERE name = ?</span></code></pre>
+<h2 id="readme-error-update-string--null-into-an-integer-column">Error: Update string &amp; NULL into an integer column</h2>
+<p>An empty string, "", will be inserted into the database as NULL.
 Empty string cannot be used for an INTEGER column. You therefore
 need to use the <code>dbValOrNull()</code> or <code>dbNullVal</code> for <code>int-values</code>.</p>
 <p>This is due to, that the library does not know you DB-architecture, so it
 is your responsibility to respect the columns.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">a</span> <span class="op">=</span> <span class="ide">genArgs</span>(<span class="str">&quot;aa@aa.aa&quot;</span>, <span class="str">&quot;&quot;</span>, <span class="str">&quot;John&quot;</span>)</div></div><div class="line"><div class="line-content"> <span class="ide">exec</span>(<span class="ide">db</span>, <span class="ide">sqlUpdate</span>(<span class="str">&quot;myTable&quot;</span>, [<span class="str">&quot;email&quot;</span>, <span class="str">&quot;age&quot;</span>], [<span class="str">&quot;name&quot;</span>], <span class="ide">a</span><span class="op">.</span><span class="ide">query</span>), <span class="ide">a</span><span class="op">.</span><span class="ide">args</span>)</div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; string, ERROR</span></div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; UPDATE myTable SET email = ?, age = ? WHERE name = ?</span></div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; To insert a NULL into a int-field, it is required to use dbValOrNull()</span></div></div><div class="line"><div class="line-content"> <span class="com">#     or dbNullVal, it is only possible to pass and empty string.</span></div></div>  </code></pre>
-<h2>Update NULL &amp; NULL</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">cc</span> <span class="op">=</span> <span class="str">&quot;&quot;</span></div></div><div class="line"><div class="line-content"> <span class="ide">a</span> <span class="op">=</span> <span class="ide">genArgs</span>(<span class="ide">dbValOrNull</span>(<span class="ide">cc</span>), <span class="ide">dbValOrNull</span>(<span class="ide">cc</span>), <span class="str">&quot;John&quot;</span>)</div></div><div class="line"><div class="line-content"> <span class="ide">exec</span>(<span class="ide">db</span>, <span class="ide">sqlUpdate</span>(<span class="str">&quot;myTable&quot;</span>, [<span class="str">&quot;email&quot;</span>, <span class="str">&quot;age&quot;</span>], [<span class="str">&quot;name&quot;</span>], <span class="ide">a</span><span class="op">.</span><span class="ide">query</span>), <span class="ide">a</span><span class="op">.</span><span class="ide">args</span>)</div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; NULL, NULL</span></div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; UPDATE myTable SET email = NULL, age = NULL WHERE name = ?</span></div></div>  </code></pre>
-<h2>Update unknow value - maybe NULL</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">a</span> <span class="op">=</span> <span class="ide">genArgs</span>(<span class="ide">dbValOrNull</span>(<span class="ide">var1</span>), <span class="ide">dbValOrNull</span>(<span class="ide">var2</span>), <span class="str">&quot;John&quot;</span>)</div></div><div class="line"><div class="line-content"> <span class="ide">exec</span>(<span class="ide">db</span>, <span class="ide">sqlUpdate</span>(<span class="str">&quot;myTable&quot;</span>, [<span class="str">&quot;email&quot;</span>, <span class="str">&quot;age&quot;</span>], [<span class="str">&quot;name&quot;</span>], <span class="ide">a</span><span class="op">.</span><span class="ide">query</span>), <span class="ide">a</span><span class="op">.</span><span class="ide">args</span>)</div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; AUTO or NULL, AUTO or NULL, string</span></div></div>  </code></pre>
-<h1>Dynamic selection of columns</h1>
+<pre><code> a = genArgs(<span class="hljs-string">"aa@aa.aa"</span>, <span class="hljs-string">""</span>, <span class="hljs-string">"John"</span>)
+ exec(db, sqlUpdate(<span class="hljs-string">"myTable"</span>, [<span class="hljs-string">"email"</span>, <span class="hljs-string">"age"</span>], [<span class="hljs-string">"name"</span>], a.query), a.args)
+ <span class="hljs-comment"># ==&gt; string, ERROR</span>
+ <span class="hljs-comment"># ==&gt; UPDATE myTable SET email = ?, age = ? WHERE name = ?</span>
+ <span class="hljs-comment"># ==&gt; To insert a NULL into a int-field, it is required to use dbValOrNull()</span>
+ <span class="hljs-comment">#     or dbNullVal, it is only possible to pass and empty string.</span></code></pre>
+<h2 id="readme-update-null--null">Update NULL &amp; NULL</h2>
+<pre><code> <span class="hljs-keyword">let</span> cc = <span class="hljs-string">""</span>
+ a = genArgs(dbValOrNull(cc), dbValOrNull(cc), <span class="hljs-string">"John"</span>)
+ exec(db, sqlUpdate(<span class="hljs-string">"myTable"</span>, [<span class="hljs-string">"email"</span>, <span class="hljs-string">"age"</span>], [<span class="hljs-string">"name"</span>], a.query), a.args)
+ <span class="hljs-comment"># ==&gt; NULL, NULL</span>
+ <span class="hljs-comment"># ==&gt; UPDATE myTable SET email = NULL, age = NULL WHERE name = ?</span></code></pre>
+<h2 id="readme-update-unknow-value---maybe-null">Update unknow value - maybe NULL</h2>
+<pre><code> a = genArgs(dbValOrNull(var1), dbValOrNull(var2), <span class="hljs-string">"John"</span>)
+ exec(db, sqlUpdate(<span class="hljs-string">"myTable"</span>, [<span class="hljs-string">"email"</span>, <span class="hljs-string">"age"</span>], [<span class="hljs-string">"name"</span>], a.query), a.args)
+ <span class="hljs-comment"># ==&gt; AUTO or NULL, AUTO or NULL, string</span></code></pre>
+<h1 id="readme-dynamic-selection-of-columns">Dynamic selection of columns</h1>
 <p>Select which columns to include.</p>
 <p>Lets say, that you are importing data from a spreadsheet with static
 columns, and you need to update your DB with the new values.</p>
 <p>If the spreadsheet contains an empty field, you can update your DB with the
 NULL value. But sometimes the spreadsheet only contains 5 out of the 10
-static columns. Now you don&apos;t know the values of the last 5 columns,
+static columns. Now you don't know the values of the last 5 columns,
 which will result in updating the DB with NULL values.</p>
 <p>The template <code>genArgsColumns()</code> allows you to use the same query, but  selecting
 only the columns which shall be updated. When importing your spreadsheet, check
 if the column exists (bool), and pass that as the <code>use: bool</code> param. If
 the column does not exists, it will be skipped in the query.</p>
-<h2>Insert &amp; Delete</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> (<span class="ide">s</span>, <span class="ide">a</span>) <span class="op">=</span> <span class="ide">genArgsColumns</span>((<span class="ide">true</span>, <span class="str">&quot;name&quot;</span>, <span class="str">&quot;Thomas&quot;</span>), (<span class="ide">true</span>, <span class="str">&quot;age&quot;</span>, <span class="num">30</span>), (<span class="ide">false</span>, <span class="str">&quot;nim&quot;</span>, <span class="str">&quot;never&quot;</span>))</div></div><div class="line"><div class="line-content"> <span class="com"># We are using the column `name` and `age` and ignoring the column `nim`.</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"> <span class="ide">echo</span> <span class="op">$</span><span class="ide">a</span><span class="op">.</span><span class="ide">args</span></div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; Args: @[&quot;Thomas&quot;, &quot;30&quot;]</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"> <span class="kwd">let</span> <span class="ide">a1</span> <span class="op">=</span> <span class="ide">sqlInsert</span>(<span class="str">&quot;my-table&quot;</span>, <span class="ide">s</span>, <span class="ide">a</span><span class="op">.</span><span class="ide">query</span>)</div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; INSERT INTO my-table (name, age) VALUES (?, ?)</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"> <span class="kwd">let</span> <span class="ide">a2</span> <span class="op">=</span> <span class="ide">sqlDelete</span>(<span class="str">&quot;my-table&quot;</span>, <span class="ide">s</span>, <span class="ide">a</span><span class="op">.</span><span class="ide">query</span>)</div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; DELETE FROM my-table WHERE name = ? AND age = ?</span></div></div>  </code></pre>
-<h2>Update &amp; Select</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> (<span class="ide">s</span>, <span class="ide">a</span>) <span class="op">=</span> <span class="ide">genArgsColumns</span>((<span class="ide">true</span>, <span class="str">&quot;name&quot;</span>, <span class="str">&quot;Thomas&quot;</span>), (<span class="ide">true</span>, <span class="str">&quot;age&quot;</span>, <span class="num">30</span>), (<span class="ide">false</span>, <span class="str">&quot;nim&quot;</span>, <span class="str">&quot;&quot;</span>), (<span class="ide">true</span>, <span class="str">&quot;&quot;</span>, <span class="str">&quot;154&quot;</span>))</div></div><div class="line"><div class="line-content"> <span class="com"># We are using the column `name` and `age` and ignoring the column `nim`. We</span></div></div><div class="line"><div class="line-content"> <span class="com"># are using the value `154` as our identifier, therefor the column is not</span></div></div><div class="line"><div class="line-content"> <span class="com"># specified</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"> <span class="ide">echo</span> <span class="op">$</span><span class="ide">a</span><span class="op">.</span><span class="ide">args</span></div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; Args: @[&quot;Thomas&quot;, &quot;30&quot;, &quot;154&quot;]</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"> <span class="kwd">let</span> <span class="ide">a3</span> <span class="op">=</span> <span class="ide">sqlUpdate</span>(<span class="str">&quot;my-table&quot;</span>, <span class="ide">s</span>, [<span class="str">&quot;id&quot;</span>], <span class="ide">a</span><span class="op">.</span><span class="ide">query</span>)</div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; UPDATE my-table SET name = ?, age = ? WHERE id = ?</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"> <span class="kwd">let</span> <span class="ide">a4</span> <span class="op">=</span> <span class="ide">sqlSelect</span>(<span class="str">&quot;my-table&quot;</span>, <span class="ide">s</span>, [<span class="str">&quot;&quot;</span>], [<span class="str">&quot;id =&quot;</span>], <span class="str">&quot;&quot;</span>, <span class="str">&quot;&quot;</span>, <span class="str">&quot;&quot;</span>, <span class="ide">a</span><span class="op">.</span><span class="ide">query</span>)</div></div><div class="line"><div class="line-content"> <span class="com"># ==&gt; SELECT name, age FROM my-table WHERE id = ?</span></div></div>  </code></pre>
-<h1>Query calls for the lazy</h1>
+<h2 id="readme-insert--delete">Insert &amp; Delete</h2>
+<pre><code> <span class="hljs-keyword">let</span> (s, a) = genArgsColumns((<span class="hljs-literal">true</span>, <span class="hljs-string">"name"</span>, <span class="hljs-string">"Thomas"</span>), (<span class="hljs-literal">true</span>, <span class="hljs-string">"age"</span>, <span class="hljs-number">30</span>), (<span class="hljs-literal">false</span>, <span class="hljs-string">"nim"</span>, <span class="hljs-string">"never"</span>))
+ <span class="hljs-comment"># We are using the column `name` and `age` and ignoring the column `nim`.</span>
+
+ echo $a.args
+ <span class="hljs-comment"># ==&gt; Args: @["Thomas", "30"]</span>
+
+ <span class="hljs-keyword">let</span> a1 = sqlInsert(<span class="hljs-string">"my-table"</span>, s, a.query)
+ <span class="hljs-comment"># ==&gt; INSERT INTO my-table (name, age) VALUES (?, ?)</span>
+
+ <span class="hljs-keyword">let</span> a2 = sqlDelete(<span class="hljs-string">"my-table"</span>, s, a.query)
+ <span class="hljs-comment"># ==&gt; DELETE FROM my-table WHERE name = ? AND age = ?</span></code></pre>
+<h2 id="readme-update--select">Update &amp; Select</h2>
+<pre><code> <span class="hljs-keyword">let</span> (s, a) = genArgsColumns((<span class="hljs-literal">true</span>, <span class="hljs-string">"name"</span>, <span class="hljs-string">"Thomas"</span>), (<span class="hljs-literal">true</span>, <span class="hljs-string">"age"</span>, <span class="hljs-number">30</span>), (<span class="hljs-literal">false</span>, <span class="hljs-string">"nim"</span>, <span class="hljs-string">""</span>), (<span class="hljs-literal">true</span>, <span class="hljs-string">""</span>, <span class="hljs-string">"154"</span>))
+ <span class="hljs-comment"># We are using the column `name` and `age` and ignoring the column `nim`. We</span>
+ <span class="hljs-comment"># are using the value `154` as our identifier, therefor the column is not</span>
+ <span class="hljs-comment"># specified</span>
+
+ echo $a.args
+ <span class="hljs-comment"># ==&gt; Args: @["Thomas", "30", "154"]</span>
+
+ <span class="hljs-keyword">let</span> a3 = sqlUpdate(<span class="hljs-string">"my-table"</span>, s, [<span class="hljs-string">"id"</span>], a.query)
+ <span class="hljs-comment"># ==&gt; UPDATE my-table SET name = ?, age = ? WHERE id = ?</span>
+
+ <span class="hljs-keyword">let</span> a4 = sqlSelect(<span class="hljs-string">"my-table"</span>, s, [<span class="hljs-string">""</span>], [<span class="hljs-string">"id ="</span>], <span class="hljs-string">""</span>, <span class="hljs-string">""</span>, <span class="hljs-string">""</span>, a.query)
+ <span class="hljs-comment"># ==&gt; SELECT name, age FROM my-table WHERE id = ?</span></code></pre>
+<h1 id="readme-query-calls-for-the-lazy">Query calls for the lazy</h1>
 <p>These are procs to catch DB errors and return a default value to move on.
 This should only be used if:</p>
 <ul>
@@ -268,105 +553,67 @@ This should only be used if:</p>
 </ul>
 <p>!! These are not available if you use external libraries, e.g. <code>waterpark</code>,
 !! since they rely on default<code>DbConn</code>.</p>
-<h2>Import</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">sqlbuilder</span><span class="op">/</span><span class="ide">query_calls</span></div></div>  </code></pre>
-<h2>Procs</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">getValueTry</span><span class="op">*</span>(<span class="ide">db</span>: <span class="ide">DbConn</span>, <span class="ide">query</span>: <span class="ide">SqlQuery</span>, <span class="ide">args</span>: <span class="ide">varargs</span>[<span class="ide">string</span>, `<span class="op">$</span>`]): <span class="ide">string</span> <span class="op">=</span></div></div>  </code></pre>
+<h2 id="readme-import">Import</h2>
+<pre><code><span class="hljs-keyword">import</span> sqlbuilder/query_calls</code></pre>
+<h2 id="readme-procs">Procs</h2>
+<pre><code><span class="hljs-keyword">proc</span> getValueTry*(db: <span class="hljs-type">DbConn</span>, query: <span class="hljs-type">SqlQuery</span>, args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">string</span> =</code></pre>
 <hr />
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">getAllRowsTry</span><span class="op">*</span>(<span class="ide">db</span>: <span class="ide">DbConn</span>, <span class="ide">query</span>: <span class="ide">SqlQuery</span>, <span class="ide">args</span>: <span class="ide">varargs</span>[<span class="ide">string</span>, `<span class="op">$</span>`]): <span class="ide">seq</span>[<span class="ide">Row</span>] <span class="op">=</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> getAllRowsTry*(db: <span class="hljs-type">DbConn</span>, query: <span class="hljs-type">SqlQuery</span>, args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">seq</span>[<span class="hljs-type">Row</span>] =</code></pre>
 <hr />
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">getRowTry</span><span class="op">*</span>(<span class="ide">db</span>: <span class="ide">DbConn</span>, <span class="ide">query</span>: <span class="ide">SqlQuery</span>, <span class="ide">args</span>: <span class="ide">varargs</span>[<span class="ide">string</span>, `<span class="op">$</span>`]): <span class="ide">Row</span> <span class="op">=</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> getRowTry*(db: <span class="hljs-type">DbConn</span>, query: <span class="hljs-type">SqlQuery</span>, args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">Row</span> =</code></pre>
 <hr />
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">tryExecTry</span><span class="op">*</span>(<span class="ide">db</span>: <span class="ide">DbConn</span>, <span class="ide">query</span>: <span class="ide">SqlQuery</span>; <span class="ide">args</span>: <span class="ide">varargs</span>[<span class="ide">string</span>, `<span class="op">$</span>`]): <span class="ide">bool</span> <span class="op">=</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> tryExecTry*(db: <span class="hljs-type">DbConn</span>, query: <span class="hljs-type">SqlQuery</span>; args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">bool</span> =</code></pre>
 <hr />
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">execTry</span><span class="op">*</span>(<span class="ide">db</span>: <span class="ide">DbConn</span>, <span class="ide">query</span>: <span class="ide">SqlQuery</span>; <span class="ide">args</span>: <span class="ide">varargs</span>[<span class="ide">string</span>, `<span class="op">$</span>`]) <span class="op">=</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> execTry*(db: <span class="hljs-type">DbConn</span>, query: <span class="hljs-type">SqlQuery</span>; args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]) =</code></pre>
 <hr />
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">execAffectedRowsTry</span><span class="op">*</span>(<span class="ide">db</span>: <span class="ide">DbConn</span>, <span class="ide">query</span>: <span class="ide">SqlQuery</span>; <span class="ide">args</span>: <span class="ide">varargs</span>[<span class="ide">string</span>, `<span class="op">$</span>`]): <span class="ide">int64</span> <span class="op">=</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> execAffectedRowsTry*(db: <span class="hljs-type">DbConn</span>, query: <span class="hljs-type">SqlQuery</span>; args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">int64</span> =</code></pre>
 <hr />
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">iterator</span> <span class="ide">fastRowsTry</span><span class="op">*</span>(<span class="ide">db</span>: <span class="ide">DbConn</span>, <span class="ide">query</span>: <span class="ide">SqlQuery</span>, <span class="ide">args</span>: <span class="ide">varargs</span>[<span class="ide">string</span>, `<span class="op">$</span>`]): <span class="ide">Row</span> <span class="op">=</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">iterator</span> fastRowsTry*(db: <span class="hljs-type">DbConn</span>, query: <span class="hljs-type">SqlQuery</span>, args: <span class="hljs-type">varargs</span>[<span class="hljs-type">string</span>, `$`]): <span class="hljs-type">Row</span> =</code></pre>
 <hr />
-<h1>Convert result to types</h1>
+<h1 id="readme-convert-result-to-types">Convert result to types</h1>
 <p>The <code>totypes</code> module contains procs to convert the result to types.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">type</span></div></div><div class="line"><div class="line-content">  <span class="ide">Person</span> <span class="op">=</span> <span class="kwd">ref</span> <span class="kwd">object</span></div></div><div class="line"><div class="line-content">    <span class="ide">id</span>: <span class="ide">int</span></div></div><div class="line"><div class="line-content">    <span class="ide">name</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">    <span class="ide">age</span>: <span class="ide">int</span></div></div><div class="line"><div class="line-content">    <span class="ide">ident</span>: <span class="ide">string</span></div></div><div class="line"><div class="line-content">    <span class="ide">is_nimmer</span>: <span class="ide">bool</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span></div></div><div class="line"><div class="line-content">  <span class="ide">columns</span> <span class="op">=</span> <span class="op">@</span>[<span class="str">&quot;name&quot;</span>,<span class="str">&quot;id&quot;</span>,<span class="str">&quot;ident&quot;</span>]</div></div><div class="line"><div class="line-content">  <span class="ide">val</span> <span class="op">=</span> <span class="ide">db</span><span class="op">.</span><span class="ide">getRow</span>(<span class="ide">sql</span>(<span class="str">&quot;SELECT &quot;</span> <span class="op">&amp;</span> <span class="ide">columns</span><span class="op">.</span><span class="ide">join</span>(<span class="str">&quot;,&quot;</span>) <span class="op">&amp;</span> <span class="str">&quot; FROM my_table WHERE id = 1&quot;</span>))</div></div><div class="line"><div class="line-content">  <span class="ide">res</span> <span class="op">=</span> <span class="ide">sqlToType</span>(<span class="ide">Person</span>, <span class="ide">columns</span>, <span class="ide">val</span>)</div></div>  </code></pre>
-<h1>Examples</h1>
+<pre><code><span class="hljs-keyword">type</span>
+  <span class="hljs-type">Person</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
+    id: <span class="hljs-type">int</span>
+    username: <span class="hljs-type">string</span>
+    age: <span class="hljs-type">int</span>
+    secretIdent: <span class="hljs-type">string</span>
+    is_nimmer: <span class="hljs-type">bool</span>
+
+<span class="hljs-keyword">let</span>
+  columns = @[<span class="hljs-string">"name AS username"</span>,<span class="hljs-string">"id"</span>,<span class="hljs-string">"ident AS secretIdent"</span>]
+  val = db.getRow(sql(<span class="hljs-string">"SELECT "</span> &amp; columns.join(<span class="hljs-string">","</span>) &amp; <span class="hljs-string">" FROM my_table WHERE id = 1"</span>))
+  res = sqlToTypeAs(<span class="hljs-type">Person</span>, columns, val)</code></pre>
+<pre><code><span class="hljs-keyword">type</span>
+  <span class="hljs-type">Person</span> = <span class="hljs-keyword">ref</span> <span class="hljs-keyword">object</span>
+    id: <span class="hljs-type">int</span>
+    name: <span class="hljs-type">string</span>
+    age: <span class="hljs-type">int</span>
+    ident: <span class="hljs-type">string</span>
+    is_nimmer: <span class="hljs-type">bool</span>
+
+<span class="hljs-keyword">let</span>
+  columns = @[<span class="hljs-string">"name"</span>,<span class="hljs-string">"id"</span>,<span class="hljs-string">"ident"</span>]
+  val = db.getRow(sql(<span class="hljs-string">"SELECT "</span> &amp; columns.join(<span class="hljs-string">","</span>) &amp; <span class="hljs-string">" FROM my_table WHERE id = 1"</span>))
+  res = sqlToType(<span class="hljs-type">Person</span>, columns, val)</code></pre>
+<h1 id="readme-examples">Examples</h1>
 <p>See the test files in <code>tests/</code> for more examples.</p>
-<h1>Credit</h1>
+<h1 id="readme-credit">Credit</h1>
 <p>Inspiration for builder: <a href="https://github.com/nim-lang/nimforum">Nim Forum</a></p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/ThomasTJdev/nim_sqlbuilder">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

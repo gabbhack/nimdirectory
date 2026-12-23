@@ -1,118 +1,305 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>nmqtt · Nim Package Directory</title>
+  <meta name="description" content="Native MQTT client library">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/nmqtt.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="nmqtt · Nim Package Directory">
+  <meta property="og:description" content="Native MQTT client library">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/nmqtt.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/nmqtt.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="nmqtt · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="nmqtt · Nim Package Directory">
+  <meta name="twitter:description" content="Native MQTT client library">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/nmqtt.jpg">
+  <meta name="twitter:image:alt" content="nmqtt · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">nmqtt</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">MQTT</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">IoT</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">MQTT3</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Native MQTT client library</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install nmqtt" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:nmqtt"
+           data-pagefind-sort="catalog:1910" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">nmqtt</h1>
+      <span class="version">1.1.2</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Native MQTT client library</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=MQTT">MQTT</a>
+      
+        <a class="tag" href="/?tag=IoT">IoT</a>
+      
+        <a class="tag" href="/?tag=MQTT3">MQTT3</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Native Nim MQTT client library and binaries</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use nmqtt">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install nmqtt">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/zevv/nmqtt">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>zevv &amp; ThomasTJdev &amp; python36</dd>
+          <dt>Owner</dt> <dd>zevv</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-10-15</dd>
+          <dt>Stars</dt> <dd>55</dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">259</a></dd>
+          <dt>Forks</dt> <dd>10</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/python36/nmqtt/releases/tag/v1.1.2">v1.1.2</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/zevv/nmqtt/blob/HEAD/nmqtt.nimble">nmqtt.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.0.6</a></li>
+            
+              <li><a href="/pkg/cligen.html">cligen &gt;= 0.9.45</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (2)</summary>
+          <ul><li><a href="/pkg/eloverblik.html">eloverblik</a></li><li><a href="/pkg/nordnet.html">nordnet</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>10</span></a>
+        
+        <a href="https://github.com/zevv/nmqtt/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/zevv/nmqtt/stargazers">55</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/zevv/nmqtt/forks">10</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/zevv/nmqtt/issues">2</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/zevv/nmqtt/pulls">2</a></dd></div>
+  </dl>
+  <p>Repository created 2019-11-23. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+    <p><a href="#releases">259 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+  
+  
+  <p>No historical observations available yet.</p>
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <div class="download-summary">
+        <div>
+          <h2>Release file downloads</h2>
+          <strong>259</strong>
+          <span>All versions · all time</span>
+        </div>
+        
+          <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="17.374517374517374 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="14.671814671814673 100" stroke-dashoffset="-17.374517374517374" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="67.95366795366796 100" stroke-dashoffset="-32.04633204633205" transform="rotate(-90 51 51)"/>
+            
+          </svg>
+          <dl class="split-key">
+            <div><dt>v1.0.6</dt><dd>17.4%</dd></div><div><dt>v1.0.5</dt><dd>14.7%</dd></div><div><dt>Other versions</dt><dd>68.0%</dd></div>
+          </dl>
+        
+      </div>
+      <p>GitHub release files only. Excludes automatic source archives and doesn’t measure installs.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th><th>Share</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/python36/nmqtt/releases/tag/v1.1.2">v1.1.2</a><time datetime="2026-10-13">2026-10-13</time></td>
+          <td>2026-10-13</td>
+          <td>23</td>
+          <td>8.9%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/python36/nmqtt/releases/tag/v1.1.1">v1.1.1</a><time datetime="2026-09-25">2026-09-25</time></td>
+          <td>2026-09-25</td>
+          <td>18</td>
+          <td>6.9%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/python36/nmqtt/releases/tag/v1.1.0">v1.1.0</a><time datetime="2026-09-08">2026-09-08</time></td>
+          <td>2026-09-08</td>
+          <td>18</td>
+          <td>6.9%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/python36/nmqtt/releases/tag/v1.0.8">v1.0.8</a><time datetime="2026-03-30">2026-03-30</time></td>
+          <td>2026-03-30</td>
+          <td>18</td>
+          <td>6.9%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/python36/nmqtt/releases/tag/v1.0.7">v1.0.7</a><time datetime="2025-08-07">2025-08-07</time></td>
+          <td>2025-08-07</td>
+          <td>29</td>
+          <td>11.2%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/python36/nmqtt/releases/tag/v1.0.6">v1.0.6</a><time datetime="2024-02-11">2024-02-11</time></td>
+          <td>2024-02-11</td>
+          <td>45</td>
+          <td>17.4%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/python36/nmqtt/releases/tag/v1.0.5">v1.0.5</a><time datetime="2023-01-14">2023-01-14</time></td>
+          <td>2023-01-14</td>
+          <td>38</td>
+          <td>14.7%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/python36/nmqtt/releases/tag/v1.0.4">v1.0.4</a><time datetime="2020-10-17">2020-10-17</time></td>
+          <td>2020-10-17</td>
+          <td>34</td>
+          <td>13.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/python36/nmqtt/releases/tag/v1.0.3">v1.0.3</a><time datetime="2020-07-10">2020-07-10</time></td>
+          <td>2020-07-10</td>
+          <td>36</td>
+          <td>13.9%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/python36/nmqtt/releases/tag/v1.0.2">v1.0.2</a><time datetime="2020-04-26">2020-04-26</time></td>
+          <td>2020-04-26</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/zevv/nmqtt/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-native-nim-mqtt-client-library-and-binaries">Native Nim MQTT client library and binaries</h1>
 <p>This is a hybrid package including a native Nim MQTT library and
 binaries for a MQTT broker, publisher and subscriber.</p>
 <ul>
-<li>  <a href="#Install">Install</a></li>
-<li><a href="#Binaries">Binaries</a>
-<ul>
-<li>  <a href="#nmqtt">nmqtt</a></li>
-<li>  <a href="#nmqtt_password">nmqtt_password</a></li>
-<li>  <a href="#nmqtt_pub">nmqtt_pub</a></li>
-<li>  <a href="#nmqtt_sub">nmqtt_sub</a></li>
+<li><a href="#readme-install">Install</a></li>
+<li><a href="#readme-binaries">Binaries</a><ul>
+<li><a href="#readme-nmqtt">nmqtt</a></li>
+<li><a href="#readme-nmqtt_password">nmqtt_password</a></li>
+<li><a href="#readme-nmqtt_pub">nmqtt_pub</a></li>
+<li><a href="#readme-nmqtt_sub">nmqtt_sub</a></li>
 </ul>
 </li>
-<li><a href="#Library">Library</a>
-<ul>
-<li>  <a href="#Examples">Examples</a></li>
-<li>  <a href="#Procs">Procs</a></li>
+<li><a href="#readme-library">Library</a><ul>
+<li><a href="#readme-examples">Examples</a></li>
+<li><a href="#readme-procs">Procs</a></li>
 </ul>
 </li>
+<li><a href="#readme-ecosystem--gui">Ecosystem &amp; GUI</a></li>
 </ul>
-<h1>Install</h1>
+<h1 id="readme-install">Install</h1>
 <p>You can install this package with Nimble:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="op">$</span> <span class="ide">nimble</span> <span class="ide">install</span> <span class="ide">nmqtt</span></div></div>  </code></pre>
+<pre><code>$ nimble install nmqtt</code></pre>
 <p>or cloning and installing:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="op">$</span> <span class="ide">git</span> <span class="ide">clone</span> <span class="ide">https</span>:<span class="op">//</span><span class="ide">github</span><span class="op">.</span><span class="ide">com</span><span class="op">/</span><span class="ide">zevv</span><span class="op">/</span><span class="ide">nmqtt</span><span class="op">.</span><span class="ide">git</span> <span class="op">&amp;&amp;</span> <span class="ide">cd</span> <span class="ide">nmqtt</span></div></div><div class="line"><div class="line-content"><span class="op">$</span> <span class="ide">nimble</span> <span class="ide">install</span></div></div>  </code></pre>
-<h1>Binaries</h1>
+<pre><code>$ git clone https://github.com/zevv/nmqtt.git &amp;&amp; cd nmqtt
+$ nimble install</code></pre>
+<h1 id="readme-binaries">Binaries</h1>
 <p>The package provides 4 MQTT binaries:</p>
 <ol>
 <li><code>nmqtt</code> -&gt; Broker</li>
@@ -120,9 +307,9 @@ binaries for a MQTT broker, publisher and subscriber.</p>
 <li><code>nmqtt_pub</code> -&gt; MQTT publisher</li>
 <li><code>nmqtt_sub</code> -&gt; MQTT subscriber</li>
 </ol>
-<h2>nmqtt</h2>
+<h2 id="readme-nmqtt">nmqtt</h2>
 <p>A default configuration file is provided in <code>config/nmqtt.conf</code>. You can copy and paste this file to a desired location, or run <code>nimble setup nmqtt</code> which will guide you through it.</p>
-<pre>  <code>$ nmqtt --help
+<pre><code>$ nmqtt --help
 nmqtt version 1.0.0
 
 nmqtt is a MQTT v3.1.1 broker
@@ -158,8 +345,8 @@ OPTIONS
   --ssl-cert=         absolute path to the ssl certificate.
   --ssl-key=          absolute path to the ssl key.
 </code></pre>
-<h2>nmqtt_password</h2>
-<pre>  <code>$ nmqtt_password --help
+<h2 id="readme-nmqtt_password">nmqtt_password</h2>
+<pre><code>$ nmqtt_password --help
 nmqtt_password is a user and password manager for nmqtt
 nmqtt_password is based upon nmqtt version 1.0.0
 
@@ -177,8 +364,8 @@ OPTIONS
   -b, --batch    run in batch mode to allow passing passwords on the command line.
   -d, --deluser  delete a user from the password file.
 </code></pre>
-<h2>nmqtt_pub</h2>
-<pre>  <code>$ ./nmqtt_pub --help
+<h2 id="readme-nmqtt_pub">nmqtt_pub</h2>
+<pre><code>$ ./nmqtt_pub --help
 nmqtt_pub is a MQTT client for publishing messages to a MQTT-broker.
 nmqtt_pub is based upon nmqtt version 1.0.0
 
@@ -200,14 +387,14 @@ OPTIONS
   -r, --retain       retain messages on the broker.
   --repeat=          repeat the publish N times.
   --repeatdelay=     if using --repeat, wait N seconds between publish. Defaults to 0.
-  --willtopic=       set the will&apos;s topic
-  --willmsg=         set the will&apos;s message
-  --willqos=         set the will&apos;s quality of service
+  --willtopic=       set the will's topic
+  --willmsg=         set the will's message
+  --willqos=         set the will's quality of service
   --willretain       set to retain the will message
   -v=, --verbosity=  set the verbosity level from 0-2. Defaults to 0.
 </code></pre>
-<h2>nmqtt_sub</h2>
-<pre>  <code>$ ./nmqtt_sub --help
+<h2 id="readme-nmqtt_sub">nmqtt_sub</h2>
+<pre><code>$ ./nmqtt_sub --help
 nmqtt_sub is a MQTT client that will subscribe to a topic on a MQTT-broker.
 nmqtt_sub is based upon nmqtt version 1.0.0
 
@@ -227,178 +414,167 @@ OPTIONS
   -q=, --qos=        quality of service level to use for all messages. Defaults to 0.
   -k=, --keepalive=  keep alive in seconds for this client. Defaults to 60.
   --removeretained   clear any retained messages on the topic
-  --willtopic=       set the will&apos;s topic
-  --willmsg=         set the will&apos;s message
-  --willqos=         set the will&apos;s quality of service
+  --willtopic=       set the will's topic
+  --willmsg=         set the will's message
+  --willqos=         set the will's quality of service
   --willretain       set to retain the will message
   -v=, --verbosity=  set the verbosity level from 0-2. Defaults to 0.
 </code></pre>
-<h1>Library</h1>
-<p>This library includes all the needed proc&apos;s for publishing MQTT messages to
+<h1 id="readme-library">Library</h1>
+<p>This library includes all the needed proc's for publishing MQTT messages to
 a MQTT-broker and for subscribing to a topic on a MQTT-broker. The library supports QOS 1, 2 and 3 for both publishing and subscribing and sending retained messages.</p>
-<h2>Examples</h2>
-<h3>Subscribe to topic</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">nmqtt</span>, <span class="ide">asyncdispatch</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">ctx</span> <span class="op">=</span> <span class="ide">newMqttCtx</span>(<span class="str">&quot;nmqttClient&quot;</span>)</div></div><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">set_host</span>(<span class="str">&quot;test.mosquitto.org&quot;</span>, <span class="num">1883</span>)</div></div><div class="line"><div class="line-content"><span class="com">#ctx.set_auth(&quot;username&quot;, &quot;password&quot;)</span></div></div><div class="line"><div class="line-content"><span class="com">#ctx.set_ping_interval(30)</span></div></div><div class="line"><div class="line-content"><span class="com">#ctx.set_ssl_certificates(&quot;cert.crt&quot;, &quot;private.key&quot;)</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">mqttSub</span>() {<span class="op">.</span><span class="ide">async</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">await</span> <span class="ide">ctx</span><span class="op">.</span><span class="ide">start</span>()</div></div><div class="line"><div class="line-content">  <span class="kwd">proc</span> <span class="ide">on_data</span>(<span class="ide">topic</span>: <span class="ide">string</span>, <span class="ide">message</span>: <span class="ide">string</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;got &quot;</span>, <span class="ide">topic</span>, <span class="str">&quot;: &quot;</span>, <span class="ide">message</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="ide">await</span> <span class="ide">ctx</span><span class="op">.</span><span class="ide">subscribe</span>(<span class="str">&quot;nmqtt&quot;</span>, <span class="num">2</span>, <span class="ide">on_data</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">asyncCheck</span> <span class="ide">mqttSub</span>()</div></div><div class="line"><div class="line-content"><span class="ide">runForever</span>()</div></div>  </code></pre>
-<h3>Publish msg</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">mqttPub</span>() {<span class="op">.</span><span class="ide">async</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">await</span> <span class="ide">ctx</span><span class="op">.</span><span class="ide">start</span>()</div></div><div class="line"><div class="line-content">  <span class="ide">await</span> <span class="ide">ctx</span><span class="op">.</span><span class="ide">publish</span>(<span class="str">&quot;nmqtt&quot;</span>, <span class="str">&quot;hallo&quot;</span>, <span class="num">2</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">await</span> <span class="ide">sleepAsync</span> <span class="num">500</span></div></div><div class="line"><div class="line-content">  <span class="ide">await</span> <span class="ide">ctx</span><span class="op">.</span><span class="ide">disconnect</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">waitFor</span> <span class="ide">mqttPub</span>()</div></div>  </code></pre>
-<h3>Subscribe and publish</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">mqttSubPub</span>() {<span class="op">.</span><span class="ide">async</span><span class="op">.</span>} <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">await</span> <span class="ide">ctx</span><span class="op">.</span><span class="ide">start</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># Callback when receiving on the topic</span></div></div><div class="line"><div class="line-content">  <span class="kwd">proc</span> <span class="ide">on_data</span>(<span class="ide">topic</span>: <span class="ide">string</span>, <span class="ide">message</span>: <span class="ide">string</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="str">&quot;got &quot;</span>, <span class="ide">topic</span>, <span class="str">&quot;: &quot;</span>, <span class="ide">message</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># Subscribe to topic the topic `nmqtt`</span></div></div><div class="line"><div class="line-content">  <span class="ide">await</span> <span class="ide">ctx</span><span class="op">.</span><span class="ide">subscribe</span>(<span class="str">&quot;nmqtt&quot;</span>, <span class="num">2</span>, <span class="ide">on_data</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">await</span> <span class="ide">sleepAsync</span> <span class="num">500</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># Publish a message to the topic `nmqtt`</span></div></div><div class="line"><div class="line-content">  <span class="ide">await</span> <span class="ide">ctx</span><span class="op">.</span><span class="ide">publish</span>(<span class="str">&quot;nmqtt&quot;</span>, <span class="str">&quot;hallo&quot;</span>, <span class="num">2</span>)</div></div><div class="line"><div class="line-content">  <span class="ide">await</span> <span class="ide">sleepAsync</span> <span class="num">500</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content">  <span class="com"># Disconnect</span></div></div><div class="line"><div class="line-content">  <span class="ide">await</span> <span class="ide">ctx</span><span class="op">.</span><span class="ide">disconnect</span>()</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">waitFor</span> <span class="ide">mqttSubPub</span>()</div></div>  </code></pre>
-<h2>Procs</h2>
-<h3>newMqttCtx*</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">newMqttCtx</span><span class="op">*</span>(<span class="ide">clientId</span>: <span class="ide">string</span>): <span class="ide">MqttCtx</span> <span class="op">=</span></div></div>  </code></pre>
-<p>Initiate a new MQTT client</p>
+<h2 id="readme-examples">Examples</h2>
+<h3 id="readme-subscribe-to-topic">Subscribe to topic</h3>
+<pre><code><span class="hljs-keyword">import</span> nmqtt, asyncdispatch
+
+<span class="hljs-keyword">let</span> ctx = newMqttCtx(<span class="hljs-string">"nmqttClient"</span>)
+ctx.setHost(<span class="hljs-string">"test.mosquitto.org"</span>, <span class="hljs-number">1883</span>)
+<span class="hljs-comment">#ctx.setAuth("username", "password")</span>
+<span class="hljs-comment">#ctx.setPingInterval(30)</span>
+<span class="hljs-comment">#ctx.setSSLCertificates("cert.crt", "private.key")</span>
+
+<span class="hljs-keyword">proc</span> mqttSub() <span class="hljs-meta">{.async.}</span> =
+  await ctx.start()
+  <span class="hljs-keyword">proc</span> onData(topic: <span class="hljs-type">string</span>, message: <span class="hljs-type">string</span>) =
+    echo <span class="hljs-string">"got "</span>, topic, <span class="hljs-string">": "</span>, message
+
+  await ctx.subscribe(<span class="hljs-string">"nmqtt"</span>, <span class="hljs-number">2</span>, onData)
+
+asyncCheck mqttSub()
+runForever()</code></pre>
+<h3 id="readme-publish-msg">Publish msg</h3>
+<pre><code><span class="hljs-keyword">proc</span> mqttPub() <span class="hljs-meta">{.async.}</span> =
+  await ctx.start()
+  await ctx.publish(<span class="hljs-string">"nmqtt"</span>, <span class="hljs-string">"hallo"</span>, <span class="hljs-number">2</span>)
+  await sleepAsync(<span class="hljs-number">500</span>)
+  await ctx.disconnect()
+
+waitFor mqttPub()</code></pre>
+<h3 id="readme-subscribe-and-publish">Subscribe and publish</h3>
+<pre><code><span class="hljs-keyword">proc</span> mqttSubPub() <span class="hljs-meta">{.async.}</span> =
+  await ctx.start()
+
+  <span class="hljs-comment"># Callback when receiving on the topic</span>
+  <span class="hljs-keyword">proc</span> onData(topic: <span class="hljs-type">string</span>, message: <span class="hljs-type">string</span>) =
+    echo <span class="hljs-string">"got "</span>, topic, <span class="hljs-string">": "</span>, message
+
+  <span class="hljs-comment"># Subscribe to topic the topic `nmqtt`</span>
+  await ctx.subscribe(<span class="hljs-string">"nmqtt"</span>, <span class="hljs-number">2</span>, onData)
+  await sleepAsync(<span class="hljs-number">500</span>)
+
+  <span class="hljs-comment"># Publish a message to the topic `nmqtt`</span>
+  await ctx.publish(<span class="hljs-string">"nmqtt"</span>, <span class="hljs-string">"hallo"</span>, <span class="hljs-number">2</span>)
+  await sleepAsync(<span class="hljs-number">500</span>)
+
+  <span class="hljs-comment"># Disconnect</span>
+  await ctx.disconnect()
+
+waitFor mqttSubPub()</code></pre>
+<h2 id="readme-procs">Procs</h2>
+<h3 id="readme-newmqttctx">newMqttCtx*</h3>
+<pre><code><span class="hljs-keyword">proc</span> newMqttCtx*(clientId: <span class="hljs-type">string</span>): <span class="hljs-type">MqttCtx</span> =</code></pre>
+<p>Initiate a new MQTT client.</p>
 <hr />
-<h3>set_ping_interval*</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">set_ping_interval</span><span class="op">*</span>(<span class="ide">ctx</span>: <span class="ide">MqttCtx</span>, <span class="ide">txInterval</span>: <span class="ide">int</span>) <span class="op">=</span></div></div>  </code></pre>
+<h3 id="readme-setpinginterval">setPingInterval*</h3>
+<pre><code><span class="hljs-keyword">proc</span> setPingInterval*(ctx: <span class="hljs-type">MqttCtx</span>, txInterval: <span class="hljs-type">int</span>) =</code></pre>
 <p>Set the clients ping interval in seconds. Default is 60 seconds.</p>
 <hr />
-<h3>set_ssl_certificates*</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">set_ssl_certificates</span><span class="op">*</span>(<span class="ide">ctx</span>: <span class="ide">MqttCtx</span>, <span class="ide">sslCert</span>: <span class="ide">string</span>, <span class="ide">sslKey</span>: <span class="ide">string</span>) <span class="op">=</span></div></div>  </code></pre>
-<p>Sets the SSL Certificate and Key files to use Mutual TLS authentication</p>
+<h3 id="readme-setsslcertificates">setSSLCertificates*</h3>
+<pre><code><span class="hljs-keyword">proc</span> setSSLCertificates*(ctx: <span class="hljs-type">MqttCtx</span>, sslCert: <span class="hljs-type">string</span>, sslKey: <span class="hljs-type">string</span>) =</code></pre>
+<p>Sets the SSL Certificate and Key files to use Mutual TLS authentication.</p>
 <hr />
-<h3>set_host*</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">set_host</span><span class="op">*</span>(<span class="ide">ctx</span>: <span class="ide">MqttCtx</span>, <span class="ide">host</span>: <span class="ide">string</span>, <span class="ide">port</span>: <span class="ide">int</span><span class="op">=</span><span class="num">1883</span>, <span class="ide">sslOn</span><span class="op">=</span><span class="ide">false</span>) <span class="op">=</span></div></div>  </code></pre>
-<p>Set the MQTT host</p>
+<h3 id="readme-sethost">setHost*</h3>
+<pre><code><span class="hljs-keyword">proc</span> setHost*(ctx: <span class="hljs-type">MqttCtx</span>, host: <span class="hljs-type">string</span>, port: <span class="hljs-type">int</span> = <span class="hljs-number">1883</span>, sslOn = <span class="hljs-literal">false</span>) =</code></pre>
+<p>Set the MQTT host.</p>
 <hr />
-<h3>set_auth*</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">set_auth</span><span class="op">*</span>(<span class="ide">ctx</span>: <span class="ide">MqttCtx</span>, <span class="ide">username</span>: <span class="ide">string</span>, <span class="ide">password</span>: <span class="ide">string</span>) <span class="op">=</span></div></div>  </code></pre>
-<p>Set the authentication for the host</p>
+<h3 id="readme-setauth">setAuth*</h3>
+<pre><code><span class="hljs-keyword">proc</span> setAuth*(ctx: <span class="hljs-type">MqttCtx</span>, username: <span class="hljs-type">string</span>, password: <span class="hljs-type">string</span>) =</code></pre>
+<p>Set the authentication for the host.</p>
 <hr />
-<h3>set_will*</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">set_will</span><span class="op">*</span>(<span class="ide">ctx</span>: <span class="ide">MqttCtx</span>, <span class="ide">topic</span>, <span class="ide">msg</span>: <span class="ide">string</span>, <span class="ide">qos</span><span class="op">=</span><span class="num">0</span>, <span class="ide">retain</span><span class="op">=</span><span class="ide">false</span>) <span class="op">=</span></div></div>  </code></pre>
+<h3 id="readme-setwill">setWill*</h3>
+<pre><code><span class="hljs-keyword">proc</span> setWill*(ctx: <span class="hljs-type">MqttCtx</span>, topic, msg: <span class="hljs-type">string</span>, qos = <span class="hljs-number">0</span>, retain = <span class="hljs-literal">false</span>) =</code></pre>
 <p>Set the clients will.</p>
 <hr />
-<h3>connect*</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">connect</span><span class="op">*</span>(<span class="ide">ctx</span>: <span class="ide">MqttCtx</span>) {<span class="op">.</span><span class="ide">async</span><span class="op">.</span>} <span class="op">=</span></div></div>  </code></pre>
+<h3 id="readme-setmaxinflightmessages">setMaxInflightMessages*</h3>
+<pre><code><span class="hljs-keyword">proc</span> setMaxInflightMessages*(ctx: <span class="hljs-type">MqttCtx</span>, maxInflightMessages: <span class="hljs-type">int</span>) =</code></pre>
+<p>Sets the maximum number of unacknowledged MQTT messages (QoS 1 and QoS 2). Default = 20.</p>
+<hr />
+<h3 id="readme-connect">connect*</h3>
+<pre><code><span class="hljs-keyword">proc</span> connect*(ctx: <span class="hljs-type">MqttCtx</span>) <span class="hljs-meta">{.async.}</span> =</code></pre>
 <p>Connect to the broker.</p>
 <hr />
-<h3>start*</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">start</span><span class="op">*</span>(<span class="ide">ctx</span>: <span class="ide">MqttCtx</span>) {<span class="op">.</span><span class="ide">async</span><span class="op">.</span>} <span class="op">=</span></div></div>  </code></pre>
+<h3 id="readme-start">start*</h3>
+<pre><code><span class="hljs-keyword">proc</span> start*(ctx: <span class="hljs-type">MqttCtx</span>) <span class="hljs-meta">{.async.}</span> =</code></pre>
 <p>Auto-connect and reconnect to the broker. The client will try to
 reconnect when the state is <code>Disconnected</code> or <code>Error</code>. The <code>Error</code>-state
 happens, when the broker is down, but the client will try to reconnect
 until the broker is up again.</p>
 <hr />
-<h3>disconnect*</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">disconnect</span><span class="op">*</span>(<span class="ide">ctx</span>: <span class="ide">MqttCtx</span>) {<span class="op">.</span><span class="ide">async</span><span class="op">.</span>} <span class="op">=</span></div></div>  </code></pre>
+<h3 id="readme-disconnect">disconnect*</h3>
+<pre><code><span class="hljs-keyword">proc</span> disconnect*(ctx: <span class="hljs-type">MqttCtx</span>) <span class="hljs-meta">{.async.}</span> =</code></pre>
 <p>Disconnect from the broker.</p>
 <hr />
-<h3>publish*</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">publish</span><span class="op">*</span>(<span class="ide">ctx</span>: <span class="ide">MqttCtx</span>, <span class="ide">topic</span>: <span class="ide">string</span>, <span class="ide">message</span>: <span class="ide">string</span>, <span class="ide">qos</span><span class="op">=</span><span class="num">0</span>, <span class="ide">retain</span><span class="op">=</span><span class="ide">false</span>) {<span class="op">.</span><span class="ide">async</span><span class="op">.</span>} <span class="op">=</span></div></div>  </code></pre>
+<h3 id="readme-publish">publish*</h3>
+<pre><code><span class="hljs-keyword">proc</span> publish*(ctx: <span class="hljs-type">MqttCtx</span>, topic: <span class="hljs-type">string</span>, message: <span class="hljs-type">string</span>, qos = <span class="hljs-number">0</span>, retain = <span class="hljs-literal">false</span>) <span class="hljs-meta">{.async.}</span> =</code></pre>
 <p>Publish a message.</p>
-<p>  <strong>Required:</strong></p>
+<p><strong>Required:</strong></p>
 <ul>
 <li>topic: string</li>
 <li>message: string</li>
 </ul>
-<p>  <strong>Optional:</strong></p>
+<p><strong>Optional:</strong></p>
 <ul>
 <li>qos: int     = 0, 1 or 2</li>
 <li>retain: bool = true or false</li>
 </ul>
-<p>  <strong>Publish message:</strong></p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">publish</span>(<span class="ide">topic</span> <span class="op">=</span> <span class="str">&quot;nmqtt&quot;</span>, <span class="ide">message</span> <span class="op">=</span> <span class="str">&quot;Hey there&quot;</span>, <span class="ide">qos</span> <span class="op">=</span> <span class="num">0</span>, <span class="ide">retain</span> <span class="op">=</span> <span class="ide">true</span>)</div></div>  </code></pre>
-<p>  <strong>Remove retained message on topic:</strong></p>
+<p><strong>Publish message:</strong></p>
+<pre><code>ctx.publish(topic = <span class="hljs-string">"nmqtt"</span>, message = <span class="hljs-string">"Hey there"</span>, qos = <span class="hljs-number">0</span>, retain = <span class="hljs-literal">true</span>)</code></pre>
+<p><strong>Remove retained message on topic:</strong></p>
 <p>Set the <code>message</code> to <em>null</em>.</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">ctx</span><span class="op">.</span><span class="ide">publish</span>(<span class="ide">topic</span> <span class="op">=</span> <span class="str">&quot;nmqtt&quot;</span>, <span class="ide">message</span> <span class="op">=</span> <span class="str">&quot;&quot;</span>, <span class="ide">qos</span> <span class="op">=</span> <span class="num">0</span>, <span class="ide">retain</span> <span class="op">=</span> <span class="ide">true</span>)</div></div>  </code></pre>
+<pre><code>ctx.publish(topic = <span class="hljs-string">"nmqtt"</span>, message = <span class="hljs-string">""</span>, qos = <span class="hljs-number">0</span>, retain = <span class="hljs-literal">true</span>)</code></pre>
 <hr />
-<h3>subscribe*</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">subscribe</span><span class="op">*</span>(<span class="ide">ctx</span>: <span class="ide">MqttCtx</span>, <span class="ide">topic</span>: <span class="ide">string</span>, <span class="ide">qos</span>: <span class="ide">int</span>, <span class="ide">callback</span>: <span class="ide">PubCallback</span>): <span class="ide">Future</span>[<span class="ide">void</span>] <span class="op">=</span></div></div>  </code></pre>
-<p>Subscribe to a topic</p>
+<h3 id="readme-subscribe">subscribe*</h3>
+<pre><code><span class="hljs-keyword">proc</span> subscribe*(ctx: <span class="hljs-type">MqttCtx</span>, topic: <span class="hljs-type">string</span>, qos: <span class="hljs-type">QoS</span>, callback: <span class="hljs-type">PubCallback</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] =</code></pre>
+<p>Subscribe to a topic.</p>
 <p>Access the callback with:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">callbackName</span>(<span class="ide">topic</span>: <span class="ide">string</span>, <span class="ide">message</span>: <span class="ide">string</span>) <span class="op">=</span></div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="str">&quot;Topic: &quot;</span>, <span class="ide">topic</span>, <span class="str">&quot;: &quot;</span>, <span class="ide">message</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">proc</span> callbackName(topic: <span class="hljs-type">string</span>, message: <span class="hljs-type">string</span>) =
+  echo <span class="hljs-string">"Topic: "</span>, topic, <span class="hljs-string">": "</span>, message</code></pre>
 <hr />
-<h3>unsubscribe*</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">unsubscribe</span><span class="op">*</span>(<span class="ide">ctx</span>: <span class="ide">MqttCtx</span>, <span class="ide">topic</span>: <span class="ide">string</span>): <span class="ide">Future</span>[<span class="ide">void</span>] <span class="op">=</span></div></div>  </code></pre>
+<h3 id="readme-unsubscribe">unsubscribe*</h3>
+<pre><code><span class="hljs-keyword">proc</span> unsubscribe*(ctx: <span class="hljs-type">MqttCtx</span>, topic: <span class="hljs-type">string</span>): <span class="hljs-type">Future</span>[<span class="hljs-type">void</span>] =</code></pre>
 <p>Unubscribe from a topic.</p>
 <hr />
-<h3>isConnected*</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">isConnected</span><span class="op">*</span>(<span class="ide">ctx</span>: <span class="ide">MqttCtx</span>): <span class="ide">bool</span> <span class="op">=</span></div></div>  </code></pre>
+<h3 id="readme-isconnected">isConnected*</h3>
+<pre><code><span class="hljs-keyword">proc</span> isConnected*(ctx: <span class="hljs-type">MqttCtx</span>): <span class="hljs-type">bool</span> =</code></pre>
 <p>Returns true, if the client is connected to the broker.</p>
 <hr />
-<h3>msgQueue*</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">proc</span> <span class="ide">msgQueue</span><span class="op">*</span>(<span class="ide">ctx</span>: <span class="ide">MqttCtx</span>): <span class="ide">int</span> <span class="op">=</span></div></div>  </code></pre>
+<h3 id="readme-msgqueue">msgQueue*</h3>
+<pre><code><span class="hljs-keyword">proc</span> msgQueue*(ctx: <span class="hljs-type">MqttCtx</span>): <span class="hljs-type">int</span> =</code></pre>
 <p>Returns the number of unfinished packages, which still are in the work queue.
 This includes all publish and subscribe packages, which has not been fully
 send, acknowledged or completed.</p>
 <p>You can use this to ensure, that all your of messages are sent, before
 exiting your program.</p>
 <hr />
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<h1 id="readme-ecosystem--gui">Ecosystem &amp; GUI</h1>
+<p>If you are looking for a graphical interface to interact with this library, check out:</p>
+<ul>
+<li><a href="https://github.com/ThomasTJdev/nmqttgui">nmqttgui</a> — A GUI for <code>nmqtt_pub</code> that allows for easier interaction and connection management.</li>
+</ul>
 
-                
-                    <p> <a href="https://github.com/zevv/nmqtt">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

@@ -1,92 +1,337 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>curly · Nim Package Directory</title>
+  <meta name="description" content="Makes using libcurl efficiently easy">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/curly.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="curly · Nim Package Directory">
+  <meta property="og:description" content="Makes using libcurl efficiently easy">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/curly.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/curly.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="curly · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="curly · Nim Package Directory">
+  <meta name="twitter:description" content="Makes using libcurl efficiently easy">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/curly.jpg">
+  <meta name="twitter:image:alt" content="curly · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">curly</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">curl</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">libcurl</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Makes using libcurl efficiently easy</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install curly" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:curly"
+           data-pagefind-sort="catalog:514" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">curly</h1>
+      <span class="version">1.1.1</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Makes using libcurl efficiently easy</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=curl">curl</a>
+      
+        <a class="tag" href="/?tag=libcurl">libcurl</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>Curly</h1>
-<p>  <code>nimble install curly</code></p>
-<p>  <img src="https://github.com/guzba/curly/workflows/Github%20Actions/badge.svg" style="max-width: 100%;" alt="Github Actions" /></p>
-<p>  <a href="https://guzba.github.io/curly/">API reference</a></p>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use curly">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install curly">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/guzba/curly">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Ryan Oldenburg</dd>
+          <dt>Owner</dt> <dd>guzba</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-09-24</dd>
+          <dt>Stars</dt> <dd>63</dd>
+          
+          <dt>Forks</dt> <dd>4</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/guzba/curly/releases/tag/1.1.1">1.1.1</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/guzba/curly/blob/HEAD/curly.nimble">curly.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (4)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.6.10</a></li>
+            
+              <li><a href="/pkg/libcurl.html">libcurl &gt;= 1.0.0</a></li>
+            
+              <li><a href="/pkg/zippy.html">zippy &gt;= 0.10.6</a></li>
+            
+              <li><a href="/pkg/webby.html">webby &gt;= 0.1.7</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (2)</summary>
+          <ul><li><a href="/pkg/openai_leap.html">openai_leap</a></li><li><a href="/pkg/llama_leap.html">llama_leap</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>18</span></a>
+        
+        <a href="https://github.com/guzba/curly/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/guzba/curly/stargazers">63</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/guzba/curly/forks">4</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/guzba/curly/issues">3</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/guzba/curly/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2023-01-12. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 25</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 30 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 25. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2023: 25</title></rect>
+        
+          <rect x="11" y="4" width="8" height="96"><title>2024: 24</title></rect>
+        
+          <rect x="21" y="64" width="8" height="36"><title>2025: 9</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2023</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2023</dt><dd>25</dd><dt>2024</dt><dd>24</dd><dt>2025</dt><dd>9</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/curly/releases/tag/1.1.1">1.1.1</a><time datetime="2024-10-07">2024-10-07</time></td>
+          <td>2024-10-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/curly/releases/tag/1.1.0">1.1.0</a><time datetime="2024-10-07">2024-10-07</time></td>
+          <td>2024-10-07</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/curly/releases/tag/1.0.1">1.0.1</a><time datetime="2024-01-23">2024-01-23</time></td>
+          <td>2024-01-23</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/curly/releases/tag/1.0.0">1.0.0</a><time datetime="2024-01-20">2024-01-20</time></td>
+          <td>2024-01-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/curly/releases/tag/0.1.13">0.1.13</a><time datetime="2024-01-16">2024-01-16</time></td>
+          <td>2024-01-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/curly/releases/tag/0.1.12">0.1.12</a><time datetime="2023-08-29">2023-08-29</time></td>
+          <td>2023-08-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/curly/releases/tag/0.1.11">0.1.11</a><time datetime="2023-08-18">2023-08-18</time></td>
+          <td>2023-08-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/curly/releases/tag/0.1.10">0.1.10</a><time datetime="2023-05-29">2023-05-29</time></td>
+          <td>2023-05-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/curly/releases/tag/0.1.9">0.1.9</a><time datetime="2023-05-18">2023-05-18</time></td>
+          <td>2023-05-18</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/curly/releases/tag/0.1.8">0.1.8</a><time datetime="2023-05-17">2023-05-17</time></td>
+          <td>2023-05-17</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/curly/releases/tag/0.1.7">0.1.7</a><time datetime="2023-05-16">2023-05-16</time></td>
+          <td>2023-05-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/curly/releases/tag/0.1.6">0.1.6</a><time datetime="2023-04-04">2023-04-04</time></td>
+          <td>2023-04-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/curly/releases/tag/0.1.5">0.1.5</a><time datetime="2023-02-12">2023-02-12</time></td>
+          <td>2023-02-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/curly/releases/tag/0.1.4">0.1.4</a><time datetime="2023-02-10">2023-02-10</time></td>
+          <td>2023-02-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/curly/releases/tag/0.1.3">0.1.3</a><time datetime="2023-02-10">2023-02-10</time></td>
+          <td>2023-02-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/curly/releases/tag/0.1.2">0.1.2</a><time datetime="2023-02-04">2023-02-04</time></td>
+          <td>2023-02-04</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/curly/releases/tag/0.1.1">0.1.1</a><time datetime="2023-01-12">2023-01-12</time></td>
+          <td>2023-01-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/guzba/curly/releases/tag/0.1.0">0.1.0</a><time datetime="2023-01-12">2023-01-12</time></td>
+          <td>2023-01-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/guzba/curly/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-curly">Curly</h1>
+<p><code>nimble install curly</code></p>
+<p><img src="https://github.com/guzba/curly/workflows/Github%20Actions/badge.svg" alt="Github Actions" loading="lazy" /></p>
+<p><a href="https://guzba.github.io/curly/">API reference</a></p>
 <p>Curly is an efficient thread-ready parallel HTTP client built on top of libcurl.</p>
 <p>With Curly you can run one or multiple HTTP requests in parallel and you control how and when you want to block.</p>
 <p>Some highlights are:</p>
@@ -94,116 +339,87 @@
 <li>Automatic TCP connection re-use (a big performance benefit for HTTPS connections).</li>
 <li>Uses HTTP/2 multiplexing when possible (multiple requests in-flight on one TCP connection).</li>
 <li>Any number of threads can start any number of requests and choose their blocking / nonblocking behavior.</li>
-<li>Gzip&apos;ed response bodies are transparently uncompressed using <a href="https://github.com/guzba/zippy">Zippy</a>.</li>
+<li>Gzip'ed response bodies are transparently uncompressed using <a href="https://github.com/guzba/zippy">Zippy</a>.</li>
 <li>Control how many requests are allowed in-flight at the same time.</li>
 </ul>
-<p>By choosing what blocks and doesn&apos;t block, you can manage your program&apos;s control flow however makes sense for you.</p>
-<h3>Getting started</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">curly</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">curl</span> <span class="op">=</span> <span class="ide">newCurly</span>() <span class="com"># Best to start with a single long-lived instance</span></div></div>  </code></pre>
-<h3>A simple request</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">response</span> <span class="op">=</span> <span class="ide">curl</span><span class="op">.</span><span class="ide">post</span>(<span class="str">&quot;https://...&quot;</span>, <span class="ide">headers</span>, <span class="ide">body</span>) <span class="com"># blocks until complete</span></div></div>  </code></pre>
-<h3>Multiple requests in parallel</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">batch</span>: <span class="ide">RequestBatch</span></div></div><div class="line"><div class="line-content"><span class="ide">batch</span><span class="op">.</span><span class="ide">post</span>(<span class="str">&quot;https://...&quot;</span>, <span class="ide">headers</span>, <span class="ide">body</span>)</div></div><div class="line"><div class="line-content"><span class="ide">batch</span><span class="op">.</span><span class="ide">get</span>(<span class="str">&quot;https://...&quot;</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="kwd">for</span> (<span class="ide">response</span>, <span class="ide">error</span>) <span class="kwd">in</span> <span class="ide">curl</span><span class="op">.</span><span class="ide">makeRequests</span>(<span class="ide">batch</span>): <span class="com"># blocks until all are complete</span></div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> <span class="ide">error</span> <span class="op">==</span> <span class="str">&quot;&quot;</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="ide">response</span><span class="op">.</span><span class="ide">code</span></div></div><div class="line"><div class="line-content">  <span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">    <span class="com"># Something prevented a response from being received, maybe a connection</span></div></div><div class="line"><div class="line-content">    <span class="com"># interruption, DNS failure, timeout etc. Error here contains more info.</span></div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="ide">error</span></div></div>  </code></pre>
-<h3>A single non-blocking request</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">curl</span><span class="op">.</span><span class="ide">startRequest</span>(<span class="str">&quot;GET&quot;</span>, <span class="str">&quot;https://...&quot;</span>) <span class="com"># doesn&apos;t block</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># do whatever</span></div></div>  </code></pre>
-<h3>Multiple non-blocking requests</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">var</span> <span class="ide">batch</span>: <span class="ide">RequestBatch</span></div></div><div class="line"><div class="line-content"><span class="ide">batch</span><span class="op">.</span><span class="ide">get</span>(<span class="ide">url1</span>)</div></div><div class="line"><div class="line-content"><span class="ide">batch</span><span class="op">.</span><span class="ide">get</span>(<span class="ide">url2</span>)</div></div><div class="line"><div class="line-content"><span class="ide">batch</span><span class="op">.</span><span class="ide">get</span>(<span class="ide">url3</span>)</div></div><div class="line"><div class="line-content"><span class="ide">batch</span><span class="op">.</span><span class="ide">get</span>(<span class="ide">url4</span>)</div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">curl</span><span class="op">.</span><span class="ide">startRequests</span>(<span class="ide">batch</span>) <span class="com"># doesn&apos;t block</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="com"># do whatever</span></div></div>  </code></pre>
-<h3>Handle responses to non-blocking requests by waiting for them</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> (<span class="ide">response</span>, <span class="ide">error</span>) <span class="op">=</span> <span class="ide">curl</span><span class="op">.</span><span class="ide">waitForResponse</span>() <span class="com"># blocks until a request is complete</span></div></div><div class="line"><div class="line-content"><span class="kwd">if</span> <span class="ide">error</span> <span class="op">==</span> <span class="str">&quot;&quot;</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">response</span><span class="op">.</span><span class="ide">code</span></div></div><div class="line"><div class="line-content"><span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">echo</span> <span class="ide">error</span></div></div>  </code></pre>
-<h3>Handle responses to non-blocking requests by polling for them</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">answer</span> <span class="op">=</span> <span class="ide">curl</span><span class="op">.</span><span class="ide">pollForResponse</span>() <span class="com"># checks if a request has completed</span></div></div><div class="line"><div class="line-content"><span class="kwd">if</span> <span class="ide">answer</span><span class="op">.</span><span class="ide">isSome</span>:</div></div><div class="line"><div class="line-content">  <span class="kwd">if</span> <span class="ide">answer</span><span class="op">.</span><span class="ide">get</span><span class="op">.</span><span class="ide">error</span> <span class="op">==</span> <span class="str">&quot;&quot;</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="ide">answer</span><span class="op">.</span><span class="ide">get</span><span class="op">.</span><span class="ide">response</span><span class="op">.</span><span class="ide">request</span><span class="op">.</span><span class="ide">url</span></div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="ide">answer</span><span class="op">.</span><span class="ide">get</span><span class="op">.</span><span class="ide">response</span><span class="op">.</span><span class="ide">code</span></div></div><div class="line"><div class="line-content">  <span class="kwd">else</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">echo</span> <span class="ide">answer</span><span class="op">.</span><span class="ide">get</span><span class="op">.</span><span class="ide">error</span></div></div>  </code></pre>
+<p>By choosing what blocks and doesn't block, you can manage your program's control flow however makes sense for you.</p>
+<h3 id="readme-getting-started">Getting started</h3>
+<pre><code><span class="hljs-keyword">import</span> curly
+
+<span class="hljs-keyword">let</span> curl = newCurly() <span class="hljs-comment"># Best to start with a single long-lived instance</span></code></pre>
+<h3 id="readme-a-simple-request">A simple request</h3>
+<pre><code><span class="hljs-keyword">let</span> response = curl.post(<span class="hljs-string">"https://..."</span>, headers, body) <span class="hljs-comment"># blocks until complete</span></code></pre>
+<h3 id="readme-multiple-requests-in-parallel">Multiple requests in parallel</h3>
+<pre><code><span class="hljs-keyword">var</span> batch: <span class="hljs-type">RequestBatch</span>
+batch.post(<span class="hljs-string">"https://..."</span>, headers, body)
+batch.get(<span class="hljs-string">"https://..."</span>)
+
+<span class="hljs-keyword">for</span> (response, error) <span class="hljs-keyword">in</span> curl.makeRequests(batch): <span class="hljs-comment"># blocks until all are complete</span>
+  <span class="hljs-keyword">if</span> error == <span class="hljs-string">""</span>:
+    echo response.code
+  <span class="hljs-keyword">else</span>:
+    <span class="hljs-comment"># Something prevented a response from being received, maybe a connection</span>
+    <span class="hljs-comment"># interruption, DNS failure, timeout etc. Error here contains more info.</span>
+    echo error</code></pre>
+<h3 id="readme-a-single-non-blocking-request">A single non-blocking request</h3>
+<pre><code>curl.startRequest(<span class="hljs-string">"GET"</span>, <span class="hljs-string">"https://..."</span>) <span class="hljs-comment"># doesn't block</span>
+
+<span class="hljs-comment"># do whatever</span></code></pre>
+<h3 id="readme-multiple-non-blocking-requests">Multiple non-blocking requests</h3>
+<pre><code><span class="hljs-keyword">var</span> batch: <span class="hljs-type">RequestBatch</span>
+batch.get(url1)
+batch.get(url2)
+batch.get(url3)
+batch.get(url4)
+
+curl.startRequests(batch) <span class="hljs-comment"># doesn't block</span>
+
+<span class="hljs-comment"># do whatever</span></code></pre>
+<h3 id="readme-handle-responses-to-non-blocking-requests-by-waiting-for-them">Handle responses to non-blocking requests by waiting for them</h3>
+<pre><code><span class="hljs-keyword">let</span> (response, error) = curl.waitForResponse() <span class="hljs-comment"># blocks until a request is complete</span>
+<span class="hljs-keyword">if</span> error == <span class="hljs-string">""</span>:
+  echo response.code
+<span class="hljs-keyword">else</span>:
+  echo error</code></pre>
+<h3 id="readme-handle-responses-to-non-blocking-requests-by-polling-for-them">Handle responses to non-blocking requests by polling for them</h3>
+<pre><code><span class="hljs-keyword">let</span> answer = curl.pollForResponse() <span class="hljs-comment"># checks if a request has completed</span>
+<span class="hljs-keyword">if</span> answer.isSome:
+  <span class="hljs-keyword">if</span> answer.get.error == <span class="hljs-string">""</span>:
+    echo answer.get.response.request.url
+    echo answer.get.response.code
+  <span class="hljs-keyword">else</span>:
+    echo answer.get.error</code></pre>
 <p>Check out the <a href="https://github.com/guzba/curly/tree/master/examples">examples/</a> folder for examples using Curly.</p>
-<h2>Configuration</h2>
+<h2 id="readme-configuration">Configuration</h2>
 <p>When you create a Curly instance, you can optionally specify <code>maxInFlight</code>. This value lets you control the maximum HTTP requests that will be actively running at any time. The default <code>maxInFlight</code> value is 16.</p>
 <p>Controlling <code>maxInFlight</code> is useful because it means you can queue up 100,000 requests and know that only say 100 of them will be in-flight at a time.</p>
-<h2>Queue management</h2>
+<h2 id="readme-queue-management">Queue management</h2>
 <p>Since <code>startRequests</code> can add any number of HTTP requests to a queue, and since HTTP requests can block for a long time, it is really easy to find yourself with an ever-growing queue and run out of memory. This is no good.</p>
 <p>You can ask a Curly instance how long its queue is (<code>queueLen</code>) and if you think that is too long, you can call <code>clearQueue</code>. Clearing the queue will unblock all threads waiting for responses and each queued request will have an error stating it was canceled.</p>
-<h2>A key difference from Nim&apos;s std/httpclient</h2>
-<p>When using Nim&apos;s std/httpclient, it is expected that you use a new HttpClient or AsyncHttpClient for each request. This is both not needed and a bad idea with Curly.</p>
+<h2 id="readme-a-key-difference-from-nims-stdhttpclient">A key difference from Nim's std/httpclient</h2>
+<p>When using Nim's std/httpclient, it is expected that you use a new HttpClient or AsyncHttpClient for each request. This is both not needed and a bad idea with Curly.</p>
 <p>This is because Curly reuses connections instead of setting them up and tearing them down for each request. A Curly instance should be long-lived, probably for the entire process lifespan.</p>
 <p>It is a great starting point to simply have <code>let curl* = newCurly()</code> at the top of your program and use it everywhere for any number of requests from any number of threads.</p>
-<h2>Production tested</h2>
+<h2 id="readme-production-tested">Production tested</h2>
 <p>I am using Curly in a production <a href="https://github.com/guzba/mummy">Mummy</a> web server to make 20k+ HTTPS requests per minute on a tiny VM for a while now without any trouble.</p>
 <p>Both the blocking and non-blocking Curly APIs are used and confirmed working in a very multi-threaded production environment.</p>
-<h2>Platform support</h2>
+<h2 id="readme-platform-support">Platform support</h2>
 <p>Curly should work out-of-the-box on Linux and Mac.</p>
-<p>On Windows you&apos;ll need to grab the latest libcurl DLL from https://curl.se/windows/, rename it to libcurl.dll, and put it in the same directory as your executable.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+<p>On Windows you'll need to grab the latest libcurl DLL from <a href="https://curl.se/windows/">https://curl.se/windows/</a>, rename it to libcurl.dll, and put it in the same directory as your executable.</p>
 
-                
-                    <p> <a href="https://github.com/guzba/curly">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

@@ -1,237 +1,288 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>unittest2 · Nim Package Directory</title>
+  <meta name="description" content="Unit test framework evolved from std/unittest">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/unittest2.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="unittest2 · Nim Package Directory">
+  <meta property="og:description" content="Unit test framework evolved from std/unittest">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/unittest2.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/unittest2.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="unittest2 · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="unittest2 · Nim Package Directory">
+  <meta name="twitter:description" content="Unit test framework evolved from std/unittest">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/unittest2.jpg">
+  <meta name="twitter:image:alt" content="unittest2 · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">unittest2</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">tests</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">unit-testing</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">Unit test framework evolved from std/unittest</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install unittest2" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:unittest2"
+           data-pagefind-sort="catalog:2830" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">unittest2</h1>
+      <span class="version">0.3.1</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>Unit test framework evolved from std/unittest</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=tests">tests</a>
+      
+        <a class="tag" href="/?tag=unit-testing">unit-testing</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h2>Introduction</h2>
-<p><strong>  <code>unittest2</code></strong> is a library for writing unit tests for your <a href="https://nim-lang.org/">Nim</a> programs in the spirit of <a href="https://en.wikipedia.org/wiki/XUnit">xUnit</a>.</p>
-<p>Features of <code>unittest2</code> include:</p>
-<ul>
-<li>Beautiful and compact user experience adapted for both humans and CI</li>
-<li>Test separation with each test running in its own procedure</li>
-<li>Strict exception handling with support for <a href="https://nim-lang.org/docs/manual.html#effect-system-exception-tracking">exception tracking</a></li>
-<li>JUnit-compatible XML test reports for tooling integration</li>
-<li>Two-phase execution model as building block for advanced test scheduling and reporting features</li>
-</ul>
-<p><code>unittest2</code> is an evolution of the <a href="https://nim-lang.org/docs/unittest.html">unittest</a> module in Nim - porting, while not trivial should at least be easy.</p>
-<h2>Installing</h2>
-<pre>  <code class="language-sh">nimble install unittest2
-</code></pre>
-<p>or add a dependency in your <code>.nimble</code> file:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">requires</span> <span class="str">&quot;unittest2&quot;</span></div></div>  </code></pre>
-<h2>Usage</h2>
-<p>See <a href="https://status-im.github.io/nim-unittest2/unittest2.html">unittest2.html</a> documentation generated by <code>nim buildDocs</code>.</p>
-<p>Create a file that contains your unit tests:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">unittest2</span></div></div><div class="line"><div class="line-content"></div></div><div class="line"><div class="line-content"><span class="ide">suite</span> <span class="str">&quot;Suites can be used to group tests&quot;</span>:</div></div><div class="line"><div class="line-content">  <span class="ide">test</span> <span class="str">&quot;A test&quot;</span>:</div></div><div class="line"><div class="line-content">    <span class="ide">check</span>: <span class="num">1</span> <span class="op">+</span> <span class="num">1</span> <span class="op">==</span> <span class="num">2</span></div></div>  </code></pre>
-<p>Compile and run the unit tests:</p>
-<pre>  <code class="language-sh">nim c -r test.nim
-</code></pre>
-<p>The generated tests have a few command line options that can be viewed with <code>--help</code>:</p>
-<pre>  <code class="language-sh">nim c -r test.nim --help
-</code></pre>
-<p>See the <a href="./tests">tests</a> for more examples!</p>
-<h2>Operation</h2>
-<p><code>unittest2</code> has two modes of operation: two-phase &quot;collect-and-run&quot; and single-pass &quot;compatiblity&quot;.</p>
-<p>The single-pass mode is currently default and broadly similar to how <code>unittest</code> works: suites and tests are run in the order they are encountered in the test files.</p>
-<p>In &quot;collect&quot; mode a two-phase runner is used, first making a discovery pass to collect all tests then running them in a separate execution phase - this allows features such as test listing, progress indicators and in the future, smarter test scheduling strategies involving parallel and fully isolated execution.</p>
-<p>The two-phase &quot;collect&quot; mode runs into a few notable incompatibilites with respect to the traditional <code>unittest</code> model:</p>
-<ul>
-<li>globals and code inside <code>suite</code> but not part of <code>setup</code>, <code>test</code> etc runs for all modules before tests are run
-<ul>
-<li>this change in execution order may result in test failures and odd performance quirks</li>
-</ul>
-</li>
-<li>when re-running tests with filters, the globals end up being processed before filtering - this problem affects <code>unittest</code> also</li>
-<li>running with process isolation may lead to surprises such as resource conflicts (sockets, databases, files ..) and poor performance as both the &quot;collection&quot; process and the execution process ends up running the same global section of the code</li>
-</ul>
-<p>Porting code to the two-phase mode includes:</p>
-<ul>
-<li>moving code in <code>suite</code> into <code>setup</code>, <code>teardown</code> and similar locations</li>
-<li>removing order-dependency from tests ensuring that each test can be run independently</li>
-</ul>
-<p>The two-phase mode will at some point become the default execution model for <code>unittest2</code> - it is enabled when the compatibility mode is turned off by passing <code>-d:unittest2Compat=false</code> to the compilation process.</p>
-<h2>Porting code from <code>unittest</code></h2>
-<ul>
-<li>Replace <code>import unittest</code> with <code>import unittest2</code></li>
-<li><code>unittest2</code> places each test in a separate <code>proc</code> which changes the way templates inside tests are interpreted - some code changes may be necessary</li>
-<li>prepare the code for two-phase operation by reducing reliance on globals and test execution order</li>
-</ul>
-<h2>Testing <code>unittest2</code></h2>
-<pre>  <code class="language-text"># this calls a task in &quot;config.nims&quot;
-nim test
-</code></pre>
-<h2>License</h2>
-<p>MIT</p>
-<h2>Credits</h2>
-<ul>
-<li>
-<p>original author: Zahary Karadjov</p>
-</li>
-<li>
-<p>initial fork author: Ștefan Talpalaru &lt;stefantalpalaru@yahoo.com&gt;</p>
-</li>
-<li>
-<p>current maintainer: Status R&amp;D (https://status.im).</p>
-</li>
-<li>
-<p>homepage: https://github.com/status-im/nim-unittest2</p>
-</li>
-</ul>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
-
-                
-                    <p> <a href="https://github.com/status-im/nim-unittest2">Project website</a> </p>
-                
-
-                
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use unittest2">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
             </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install unittest2">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/status-im/nim-unittest2">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
         </div>
-    </div>
-</div>
-</div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Status Research &amp; Development GmbH</dd>
+          <dt>Owner</dt> <dd>status-im</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-11-16</dd>
+          <dt>Stars</dt> <dd>32</dd>
+          
+          <dt>Forks</dt> <dd>11</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/status-im/nim-unittest2/releases/tag/v0.3.0">v0.3.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/status-im/nim-unittest2/blob/HEAD/unittest2.nimble">unittest2.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.6</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (13)</summary>
+          <ul><li><a href="/pkg/rocksdb.html">rocksdb</a></li><li><a href="/pkg/debra.html">debra</a></li><li><a href="/pkg/lockfree.html">lockfree</a></li><li><a href="/pkg/lockfreequeues.html">lockfreequeues</a></li><li><a href="/pkg/containertools.html">containertools</a></li><li><a href="/pkg/nimalyzer.html">nimalyzer</a></li><li><a href="/pkg/fftr.html">fftr</a></li><li><a href="/pkg/pon2.html">pon2</a></li><li><a href="/pkg/minilru.html">minilru</a></li><li><a href="/pkg/quic.html">quic</a></li><li><a href="/pkg/lsquic.html">lsquic</a></li><li><a href="/pkg/intops.html">intops</a></li><li><a href="/pkg/narrow.html">narrow</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>5</span></a>
+        
+        <a href="https://github.com/status-im/nim-unittest2/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/status-im/nim-unittest2/stargazers">32</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/status-im/nim-unittest2/forks">11</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/status-im/nim-unittest2/issues">8</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/status-im/nim-unittest2/pulls">6</a></dd></div>
+  </dl>
+  <p>Repository created 2019-05-19. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 8</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 50 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 8. Values below.">
+        
+          <rect x="1" y="62" width="8" height="38"><title>2021: 3</title></rect>
+        
+          <rect x="11" y="25" width="8" height="75"><title>2022: 6</title></rect>
+        
+          <rect x="21" y="0" width="8" height="100"><title>2023: 8</title></rect>
+        
+          <rect x="31" y="25" width="8" height="75"><title>2024: 6</title></rect>
+        
+          <rect x="41" y="37" width="8" height="63"><title>2025: 5</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2021</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2021</dt><dd>3</dd><dt>2022</dt><dd>6</dd><dt>2023</dt><dd>8</dd><dt>2024</dt><dd>6</dd><dt>2025</dt><dd>5</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
 
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/status-im/nim-unittest2/releases/tag/v0.3.0">v0.3.0</a><time datetime="2026-10-05">2026-10-05</time></td>
+          <td>2026-10-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/status-im/nim-unittest2/releases/tag/v0.2.6">v0.2.6</a><time datetime="2026-10-05">2026-10-05</time></td>
+          <td>2026-10-05</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/status-im/nim-unittest2/releases/tag/v0.2.5">v0.2.5</a><time datetime="2025-11-06">2025-11-06</time></td>
+          <td>2025-11-06</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/status-im/nim-unittest2/releases/tag/v0.2.4">v0.2.4</a><time datetime="2025-04-24">2025-04-24</time></td>
+          <td>2025-04-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/status-im/nim-unittest2/releases/tag/v0.0.6">v0.0.6</a><time datetime="2023-02-15">2023-02-15</time></td>
+          <td>2023-02-15</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/status-im/nim-unittest2/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-unittest2">unittest2</h1>
+<p><strong><code>unittest2</code></strong> is a Nim library for writing automated tests. It provides a familiar syntax similar to the built-in <code>unittest</code> module but includes enhanced reporting, advanced execution modes, and first-class support for compile-time testing.</p>
+<h2 id="readme-key-features">Key Features</h2>
+<ul>
+<li><strong>Clean Output</strong>: Optimized for both human readability and CI pipelines.</li>
+<li><strong>Isolated Execution</strong>: Each test runs in its own procedure.</li>
+<li><strong>Strict Exceptions</strong>: Fully compatible with Nim's <a href="https://nim-lang.org/docs/manual.html#effect-system-exception-tracking">exception tracking system</a>.</li>
+<li><strong>Tooling Integration</strong>: Generates <a href="https://junit.org/">JUnit</a>-compatible XML reports for CI/CD workflows.</li>
+<li><strong>Compile-Time Tests</strong>: Run your tests in the Nim VM during compilation to verify code logic early.</li>
+<li><strong>Advanced Execution</strong>: Supports a two-phase "Collect-and-Run" model for better progress tracking and test listing.</li>
+</ul>
+<h2 id="readme-compatibility">Compatibility</h2>
+<p><code>unittest2</code> is designed to be mostly compatible with the standard library's <code>unittest</code> module. In many cases, you can simply replace <code>import unittest</code> with <code>import unittest2</code> to get started.</p>
+<h2 id="readme-installing">Installing</h2>
+<pre><code>nimble install unittest2</code></pre>
+<p>Or add it to your <code>.nimble</code> file:</p>
+<pre><code>requires <span class="hljs-string">"unittest2"</span></code></pre>
+<h2 id="readme-usage">Usage</h2>
+<p>For detailed instructions and advanced patterns, see the official documentation:</p>
+<ul>
+<li><strong><a href="https://status-im.github.io/nim-unittest2/">User Guide and Quickstart</a></strong></li>
+<li><strong><a href="https://status-im.github.io/nim-unittest2/examples.html">Examples</a></strong></li>
+<li><strong><a href="https://status-im.github.io/nim-unittest2/apidocs/unittest2.html">API Documentation</a></strong></li>
+</ul>
+<p>You can also explore the <a href="https://github.com/status-im/nim-unittest2/blob/HEAD/tests">tests</a> and <a href="https://github.com/status-im/nim-unittest2/blob/HEAD/examples">examples</a> directories in this repository for more inspiration.</p>
+<h2 id="readme-license">License</h2>
+<p>MIT</p>
+<h2 id="readme-credits">Credits</h2>
+<ul>
+<li>Original author: Zahary Karadjov</li>
+<li>Initial fork author: Ștefan Talpalaru</li>
+<li>Current maintainer: <a href="https://status.im/">Status R&amp;D</a></li>
+<li>Homepage: <a href="https://github.com/status-im/nim-unittest2">https://github.com/status-im/nim-unittest2</a></li>
+</ul>
+
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

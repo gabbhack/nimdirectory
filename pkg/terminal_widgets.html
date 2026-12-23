@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>terminal_widgets · Nim Package Directory</title>
+  <meta name="description" content="Pure-Nim persistent, composable terminal controls and focus handling">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/terminal_widgets.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="terminal_widgets · Nim Package Directory">
+  <meta property="og:description" content="Pure-Nim persistent, composable terminal controls and focus handling">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/terminal_widgets.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/terminal_widgets.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="terminal_widgets · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="terminal_widgets · Nim Package Directory">
+  <meta name="twitter:description" content="Pure-Nim persistent, composable terminal controls and focus handling">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/terminal_widgets.jpg">
+  <meta name="twitter:image:alt" content="terminal_widgets · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  
+  <script src="/js/app.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:terminal_widgets"
+           data-pagefind-sort="catalog:2688" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">terminal_widgets</h1>
+      <span class="version">0.2.0</span>
+      
+      
+    </div>
+    <p>Pure-Nim persistent, composable terminal controls and focus handling</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=terminal">terminal</a>
+      
+        <a class="tag" href="/?tag=tui">tui</a>
+      
+        <a class="tag" href="/?tag=cli">cli</a>
+      
+        <a class="tag" href="/?tag=terminaldeck">terminaldeck</a>
+      
+        <a class="tag" href="/?tag=widgets">widgets</a>
+      
+        <a class="tag" href="/?tag=controls">controls</a>
+      
+        <a class="tag" href="/?tag=forms">forms</a>
+      
+        <a class="tag" href="/?tag=input">input</a>
+      
+        <a class="tag" href="/?tag=focus">focus</a>
+      
+        <a class="tag" href="/?tag=layout">layout</a>
+      
+        <a class="tag" href="/?tag=unicode">unicode</a>
+      
+        <a class="tag" href="/?tag=interactive">interactive</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
+            
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use terminal_widgets">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install terminal_widgets">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/titanomachy/terminal-widgets">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>titanomachy</dd>
+          <dt>Owner</dt> <dd>titanomachy</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2026-10-25</dd>
+          <dt>Stars</dt> <dd>0</dd>
+          
+          <dt>Forks</dt> <dd>0</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/titanomachy/terminal-widgets/releases/tag/v0.2.0">v0.2.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/terminal_widgets.nimble">terminal_widgets.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (3)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 2.0.0</a></li>
+            
+              <li><a href="/pkg/terminal_style.html">terminal_style &gt;= 0.1.1</a></li>
+            
+              <li><a href="/pkg/terminal_screen.html">terminal_screen &gt;= 0.1.1</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/terminal_deck.html">terminal_deck</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>3</span></a>
+        
+        <a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/titanomachy/terminal-widgets/stargazers">0</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/titanomachy/terminal-widgets/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/titanomachy/terminal-widgets/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/titanomachy/terminal-widgets/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2026-08-26. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+  <p>No historical observations available yet.</p>
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/titanomachy/terminal-widgets/releases/tag/v0.2.0">v0.2.0</a><time datetime="2026-10-12">2026-10-12</time></td>
+          <td>2026-10-12</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/titanomachy/terminal-widgets/releases/tag/v0.1.1">v0.1.1</a><time datetime="2026-10-10">2026-10-10</time></td>
+          <td>2026-10-10</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/titanomachy/terminal-widgets/releases/tag/v0.1.0">v0.1.0</a><time datetime="2026-09-11">2026-09-11</time></td>
+          <td>2026-09-11</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/titanomachy/terminal-widgets/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-terminalwidgets">TerminalWidgets</h1>
+<p>Pure-Nim retained models for composable terminal controls: radio groups,
+switches, tabs, checkboxes, menus, text fields, scrollable lists, and keyboard
+focus handling. Applications own widget references and receive typed events;
+importing <code>terminal_widgets</code> performs no terminal I/O.</p>
+<p>The public model, layout, keyboard dispatch, single-line text editing, pure
+full-frame rendering, and opt-in guarded runtime are available now.</p>
+<p><a href="https://titanomachy.github.io/terminal-widgets/">Documentation</a> includes the
+quick start, API reference, symbol index, guides, and runnable examples.</p>
+<h2 id="readme-platform-support">Platform support</h2>
+<p>TerminalWidgets works on Linux, macOS, and Windows.</p>
+<h2 id="readme-requirements">Requirements</h2>
+<ul>
+<li>Nim 2.0.0 or newer</li>
+<li><a href="https://github.com/titanomachy/terminal-style"><code>terminal_style</code></a></li>
+<li><a href="https://github.com/titanomachy/terminal-screen"><code>terminal_screen</code></a></li>
+</ul>
+<h2 id="readme-terminaldeck">TerminalDeck</h2>
+<p>TerminalWidgets is the retained interaction library in <a href="https://github.com/titanomachy/terminal-deck">TerminalDeck</a>:</p>
+<p><img src="https://raw.githubusercontent.com/titanomachy/terminal-widgets/HEAD/docs/diagrams/terminal-deck.svg" alt="TerminalDeck ecosystem: Foundations, Output components, and Interaction." loading="lazy" /></p>
+<h2 id="readme-contents">Contents</h2>
+<ul>
+<li><a href="#readme-terminalwidgets">TerminalWidgets</a><ul>
+<li><a href="#readme-platform-support">Platform support</a></li>
+<li><a href="#readme-requirements">Requirements</a></li>
+<li><a href="#readme-terminaldeck">TerminalDeck</a></li>
+<li><a href="#readme-contents">Contents</a></li>
+<li><a href="#readme-installation">Installation</a></li>
+<li><a href="#readme-quick-start">Quick start</a></li>
+<li><a href="#readme-api-overview">API overview</a><ul>
+<li><a href="#readme-ids-and-geometry">IDs and geometry</a></li>
+<li><a href="#readme-retained-widget-state">Retained widget state</a></li>
+<li><a href="#readme-text-editing">Text editing</a></li>
+<li><a href="#readme-keyed-controls-and-composition">Keyed controls and composition</a></li>
+<li><a href="#readme-input-and-output-events">Input and output events</a></li>
+<li><a href="#readme-layout-and-focus-routing">Layout and focus routing</a></li>
+<li><a href="#readme-frames-themes-and-static-text">Frames, themes, and static text</a></li>
+<li><a href="#readme-interactive-runtime">Interactive runtime</a></li>
+</ul>
+</li>
+<li><a href="#readme-examples">Examples</a></li>
+<li><a href="#readme-guides">Guides</a></li>
+<li><a href="#readme-development-and-documentation">Development and documentation</a></li>
+<li><a href="#readme-release-information">Release information</a></li>
+<li><a href="#readme-attribution-and-license">Attribution and license</a></li>
+</ul>
+</li>
+</ul>
+<h2 id="readme-installation">Installation</h2>
+<p>During development, install directly from GitHub with Nimble:</p>
+<pre><code>nimble install https://github.com/titanomachy/terminal-widgets</code></pre>
+<p>Then import the public facade:</p>
+<pre><code><span class="hljs-keyword">import</span> terminal_widgets</code></pre>
+<p>The facade re-exports normalized input types from TerminalScreen's types-only
+module. It does not import session or platform code.</p>
+<h2 id="readme-quick-start">Quick start</h2>
+<p>Create a retained control, lay it out, dispatch normalized input, and render a
+pure frame:</p>
+<pre><code><span class="hljs-keyword">import</span> terminal_widgets
+
+<span class="hljs-keyword">let</span> control = newCheckbox(newWidgetId(<span class="hljs-string">"updates"</span>), <span class="hljs-string">"Install updates"</span>)
+<span class="hljs-keyword">let</span> tree = newWidgetTree(control)
+<span class="hljs-keyword">discard</span> tree.layout(newSize(<span class="hljs-number">24</span>, <span class="hljs-number">1</span>))
+<span class="hljs-keyword">discard</span> tree.dispatch(keyInput(keySpace))
+echo tree.render(newSize(<span class="hljs-number">24</span>, <span class="hljs-number">1</span>), plainWidgetTheme()).rows[<span class="hljs-number">0</span>]</code></pre>
+<p>Run the complete example with:</p>
+<pre><code>nim r <span class="hljs-attr">--path</span>:src examples/checkbox.nim</code></pre>
+<h2 id="readme-api-overview">API overview</h2>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>Main API</th>
+<th>Contract</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="#readme-ids-and-geometry">IDs and geometry</a></td>
+<td><code>WidgetId</code>, <code>ItemId</code>, <code>Rect</code>, <code>Size</code></td>
+<td>Validated stable IDs and nonnegative cell geometry</td>
+</tr>
+<tr>
+<td><a href="#readme-retained-widget-state">Retained widget state</a></td>
+<td><code>Widget</code>, common getters/setters, <code>revision</code></td>
+<td>Private mutable state; same-value setters do not revise</td>
+</tr>
+<tr>
+<td><a href="#readme-text-editing">Text editing</a></td>
+<td><code>TextField</code>, <code>TextValidator</code>, <code>editingBoundaries</code></td>
+<td>UTF-8 cluster-safe editing, scalar limits, validation, cell viewport</td>
+</tr>
+<tr>
+<td><a href="#readme-keyed-controls-and-composition">Keyed controls and composition</a></td>
+<td>control constructors, <code>ChoiceItem</code>, <code>TabPage</code>, row/column/stack, <code>WidgetTree</code></td>
+<td>Stable application keys, snapshot collections, retained widget identity</td>
+</tr>
+<tr>
+<td><a href="#readme-input-and-output-events">Input and output events</a></td>
+<td><code>InputEvent</code>, <code>WidgetEvent</code>, <code>DispatchResult</code></td>
+<td>Normalized input and ordered typed application output</td>
+</tr>
+<tr>
+<td><a href="#readme-layout-and-focus-routing">Layout and focus routing</a></td>
+<td>row/column/stack, sizing, <code>layout</code>, <code>requestFocus</code></td>
+<td>Cell allocation and depth-first focus routing</td>
+</tr>
+<tr>
+<td><a href="#readme-frames-themes-and-static-text">Frames and themes</a></td>
+<td><code>Frame</code>, <code>CursorCell</code>, <code>WidgetTheme</code>, <code>StaticText</code>, <code>render</code></td>
+<td>Pure exact-size compositing, safe clipping, semantic styles, optional cursor</td>
+</tr>
+<tr>
+<td><a href="#readme-interactive-runtime">Interactive runtime</a></td>
+<td><code>runWidgets</code>, <code>RuntimeOptions</code>, <code>RuntimeEventContext</code>, <code>RunResult</code></td>
+<td>Explicit owned/borrowed TerminalScreen lifecycle and full-frame loop</td>
+</tr>
+</tbody></table>
+<h3 id="readme-ids-and-geometry">IDs and geometry</h3>
+<p>Use <code>newWidgetId</code> and <code>newItemId</code> for nonempty IDs. The two distinct types stop
+widget and item identities from being mixed accidentally. Every public control
+constructor validates its ID again, including values created with an explicit
+distinct-type conversion.</p>
+<p><code>newRect(x, y, width, height)</code> accepts zero-based positions and nonnegative
+dimensions, including zero space, and rejects overflowing extents. <code>newSize</code>
+likewise accepts nonnegative viewport dimensions.</p>
+<pre><code><span class="hljs-keyword">import</span> terminal_widgets
+
+<span class="hljs-keyword">let</span> fieldId = newWidgetId(<span class="hljs-string">"search"</span>)
+<span class="hljs-keyword">let</span> choiceId = newItemId(<span class="hljs-string">"stable"</span>)
+<span class="hljs-keyword">let</span> viewport = newSize(<span class="hljs-number">80</span>, <span class="hljs-number">24</span>)
+<span class="hljs-keyword">let</span> bounds = newRect(x = <span class="hljs-number">2</span>, y = <span class="hljs-number">1</span>, width = <span class="hljs-number">30</span>, height = <span class="hljs-number">3</span>)</code></pre>
+<p>IDs are stable application keys; rectangles and sizes are terminal-cell
+measurements rather than pixel coordinates.</p>
+<h3 id="readme-retained-widget-state">Retained widget state</h3>
+<p>All controls derive from <code>Widget</code>. Common getters expose <code>id</code>, <code>visible</code>,
+<code>enabled</code>, <code>label</code>, optional <code>helpText</code>, and <code>revision</code>. Setters validate before
+mutation and increment the revision only when a value changes. Programmatic
+setters do not synthesize user events.</p>
+<p>Control-specific state currently includes:</p>
+<ul>
+<li><code>checked</code> / <code>setChecked</code> for <code>Checkbox</code></li>
+<li><code>isOn</code> / <code>setOn</code> for <code>Switch</code></li>
+<li><code>selected</code> / <code>setSelected</code> for <code>RadioGroup</code></li>
+<li><code>selected</code> for <code>ScrollList</code> and <code>active</code> for <code>Menu</code> and <code>Tabs</code></li>
+<li><code>value</code> / <code>setValue</code> for <code>TextField</code></li>
+</ul>
+<p>Checkboxes and switches toggle on Space or Enter and expose stable plain markers
+(<code>[ ]</code>/<code>[x]</code> and <code>[off]</code>/<code>[on]</code>). Radio groups keep an <code>active</code> navigation item
+separate from the optional <code>selected</code> value: Up/Down and Home/End move across
+enabled choices, while Space or Enter selects the active choice. Long radio
+groups expose <code>topIndex</code> and <code>visibleItems</code>, keep the active row inside their
+allocated viewport, and render only that visible slice. User value transitions
+return exactly one typed event; programmatic setters return none.
+<code>renderControl</code> produces deterministic semantic lines for these controls with
+either <code>plainWidgetTheme()</code> or styled <code>defaultWidgetTheme()</code> output. <code>render</code>
+composes those controls into a clipped full-tree frame.</p>
+<p>Scrollable lists and menus share stable <code>ChoiceItem</code> navigation and a <code>topIndex</code>
+viewport offset. Up/Down, Home/End, and PageUp/PageDown skip disabled items and
+keep the active row visible. List movement changes <code>selected</code>; menu movement
+changes <code>active</code>, while only Enter emits an <code>activated</code> menu event. <code>setItems</code>
+preserves enabled IDs across reorder/rename and otherwise chooses the specified
+forward-then-backward fallback. Application payloads remain in maps keyed by
+<code>ItemId</code>.
+Radio groups, lists, and menus expose <code>visibleItems</code>, and their allocated
+<code>renderControl</code> paths inspect only that slice. For
+performance verification, the <code>RenderMetrics.visitedItems</code> overload reports the
+number of rows visited; rendering five rows from a 100,000-item fixture visits
+exactly five items. Replacement remains O(n), while steady rendering is
+O(visible rows).</p>
+<p>Tabs retain keyed page roots and reserve one allocated row for their header.
+Left/Right and Home/End move among enabled headers; the active page alone enters
+layout and depth-first focus traversal. Header scrolling is measured in display
+cells and keeps the active header start visible when a single label is wider
+than the viewport. <code>renderControl</code> returns the clipped one-row semantic header;
+plain output uses brackets for the active page and parentheses for disabled
+pages. Space and Enter remain unhandled for application callbacks. Inactive page
+widgets keep editor values, selections, and scroll offsets across tab changes.</p>
+<pre><code><span class="hljs-keyword">import</span> terminal_widgets
+
+<span class="hljs-keyword">let</span> updates = newCheckbox(newWidgetId(<span class="hljs-string">"updates"</span>), <span class="hljs-string">"Install updates"</span>)
+<span class="hljs-keyword">let</span> before = updates.revision
+updates.setChecked(<span class="hljs-literal">true</span>)
+doAssert updates.checked <span class="hljs-keyword">and</span> updates.revision == before + <span class="hljs-number">1</span>
+
+<span class="hljs-comment"># Setting the same value is a no-op, including for revision tracking.</span>
+updates.setChecked(<span class="hljs-literal">true</span>)
+doAssert updates.revision == before + <span class="hljs-number">1</span></code></pre>
+<p><img src="https://raw.githubusercontent.com/titanomachy/terminal-widgets/HEAD/docs/images/api-controls.gif" alt="Checkbox, switch, and radio controls changing retained state" loading="lazy" /></p>
+<p>Run the complete
+<a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/basic_controls.nim"><code>examples/basic_controls.nim</code></a> example with:</p>
+<pre><code>nim r <span class="hljs-attr">--path</span>:src examples/basic_controls.nim</code></pre>
+<h3 id="readme-text-editing">Text editing</h3>
+<p><code>newTextField</code> accepts a valid UTF-8 value and optional <code>placeholder</code>, positive
+<code>maxRunes</code> (default <code>4096</code> Unicode scalars), <code>readOnly</code> flag, and
+<code>TextValidator</code>. Values and inserted text reject malformed UTF-8, C0/C1
+controls, and DEL atomically. The byte-offset <code>cursorByte</code> always rests on a
+bounded editing cluster boundary; Left/Right, Backspace, and Delete keep
+combining marks, variation selectors, emoji modifiers, ZWJ sequences, and
+regional-indicator pairs together. <code>Home</code> and <code>End</code> clamp to the value edges.</p>
+<p><code>keyText</code> and <code>keySpace</code> insert when Ctrl/Alt are absent. Successful edits emit
+one <code>textChanged</code> event; navigation only requests rendering. Read-only fields
+remain focusable and can navigate or submit, while editing keys are ignored.
+Tab and Backtab are left for the tree focus manager. <code>maxRunes</code> counts scalars,
+not UTF-8 bytes, graphemes, or terminal cells, and an insertion that would
+exceed it is rejected without truncation.</p>
+<p>Enter invokes the optional validator exactly once. Return <code>none(string)</code> to
+emit <code>submitted</code>; return <code>some(message)</code> to emit <code>validationFailed</code> and expose a
+sanitized <code>validationError</code> without changing focus or text. Validator exceptions
+propagate to the caller's runtime cleanup path. Validators must not mutate the
+widget tree while dispatch is in progress. A later successful edit or setter
+clears the old error. The placeholder is shown only while the value is empty and
+is never submitted.</p>
+<p>After layout, <code>contentWidth</code> reserves marker and sanitized-label cells.
+<code>contentStartCells</code>, <code>contentWidth</code>, <code>horizontalOffset</code>, and <code>cursorCell</code> accept
+an optional theme so custom marker widths match rendered geometry; omitting it
+uses the default theme. Horizontal scrolling keeps the cursor visible and leaves
+one blank caret cell at End when possible. <code>cursorCell</code> is an optional frame-local
+zero-based column and is absent when the field has no visible content cell.
+<code>visibleText(width)</code> uses TerminalStyle's cell-aware clipping and never splits a
+wide glyph. The public <code>editingBoundaries</code> helper documents the deliberately
+bounded segmentation policy used by the field.</p>
+<pre><code><span class="hljs-keyword">import</span> terminal_widgets
+
+<span class="hljs-keyword">let</span> field = newTextField(newWidgetId(<span class="hljs-string">"query"</span>), label = <span class="hljs-string">"Query"</span>,
+  placeholder = <span class="hljs-string">"Type a search"</span>, maxRunes = <span class="hljs-number">32</span>)
+<span class="hljs-keyword">let</span> tree = newWidgetTree(field)
+<span class="hljs-keyword">discard</span> tree.layout(newSize(<span class="hljs-number">32</span>, <span class="hljs-number">1</span>))
+<span class="hljs-keyword">discard</span> tree.dispatch(keyInput(keyText, text = <span class="hljs-string">"café"</span>))
+<span class="hljs-keyword">discard</span> tree.dispatch(keyInput(keyArrowLeft))
+<span class="hljs-keyword">discard</span> tree.dispatch(keyInput(keyBackspace))</code></pre>
+<p><img src="https://raw.githubusercontent.com/titanomachy/terminal-widgets/HEAD/docs/images/api-text-editing.gif" alt="Text-field validation and UTF-8-safe editing" loading="lazy" /></p>
+<p>Run the complete
+<a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/text_field_editing.nim"><code>examples/text_field_editing.nim</code></a> example
+with:</p>
+<pre><code>nim r <span class="hljs-attr">--path</span>:src examples/text_field_editing.nim</code></pre>
+<h3 id="readme-keyed-controls-and-composition">Keyed controls and composition</h3>
+<p><code>ChoiceItem</code> and <code>TabPage</code> keep labels separate from stable <code>ItemId</code> keys.
+Duplicate item/page IDs and selections targeting missing or disabled choices are
+rejected. Collection getters return independent sequence storage, while widget
+references intentionally preserve identity.</p>
+<p>Use <code>setPages</code> to replace or reorder pages while tabs are detached. Once tabs
+belong to a tree, call <code>replacePages(tree, tabs.id, pages)</code>: it preserves an
+enabled active ID when possible, otherwise searches from the old position
+forward and then backward. Removed page roots release ownership, newly added
+roots are validated atomically, and focus is repaired if its page disappears.</p>
+<p><code>newRow</code>, <code>newColumn</code>, and <code>newStack</code> create retained containers. Detached
+containers may replace their children atomically with <code>setChildren</code>; duplicate
+references, duplicate widget IDs, cycles, and already-owned widgets are rejected
+without changing the container. <code>newWidgetTree</code> validates the complete graph and
+takes exclusive ownership. Tree-managed structural mutation, allocation, and
+focus handling preserve retained values and repair invalid focus.</p>
+<pre><code><span class="hljs-keyword">import</span> terminal_widgets
+
+<span class="hljs-keyword">let</span> profile = newTextField(newWidgetId(<span class="hljs-string">"profile"</span>), value = <span class="hljs-string">"Ada"</span>)
+<span class="hljs-keyword">let</span> settings = newCheckbox(newWidgetId(<span class="hljs-string">"settings"</span>), <span class="hljs-string">"Compact layout"</span>)
+<span class="hljs-keyword">let</span> tabs = newTabs(newWidgetId(<span class="hljs-string">"pages"</span>), [
+  newTabPage(newItemId(<span class="hljs-string">"profile-page"</span>), <span class="hljs-string">"Profile"</span>, profile),
+  newTabPage(newItemId(<span class="hljs-string">"settings-page"</span>), <span class="hljs-string">"Settings"</span>, settings)])
+<span class="hljs-keyword">let</span> tree = newWidgetTree(tabs)
+<span class="hljs-keyword">discard</span> tree.layout(newSize(<span class="hljs-number">28</span>, <span class="hljs-number">3</span>))
+<span class="hljs-keyword">discard</span> tree.dispatch(keyInput(keyArrowRight))</code></pre>
+<p><img src="https://raw.githubusercontent.com/titanomachy/terminal-widgets/HEAD/docs/images/api-tabs.gif" alt="Keyed tabs retaining page state" loading="lazy" /></p>
+<p>Run <a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/tabs.nim"><code>examples/tabs.nim</code></a> with:</p>
+<pre><code>nim r <span class="hljs-attr">--path</span>:src examples/tabs.nim</code></pre>
+<h3 id="readme-input-and-output-events">Input and output events</h3>
+<p>TerminalScreen's <code>InputEvent</code>, <code>KeyEvent</code>, <code>Key</code>, and modifier types are
+available from the facade. <code>WidgetEvent</code> is a tagged object with a source
+<code>WidgetId</code> and exactly one payload selected by its kind:</p>
+<table>
+<thead>
+<tr>
+<th>Kind</th>
+<th>Payload</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>boolChanged</code></td>
+<td>New Boolean value</td>
+</tr>
+<tr>
+<td><code>selectionChanged</code></td>
+<td>Optional selected <code>ItemId</code></td>
+</tr>
+<tr>
+<td><code>textChanged</code></td>
+<td>New text</td>
+</tr>
+<tr>
+<td><code>activated</code></td>
+<td>Activated <code>ItemId</code></td>
+</tr>
+<tr>
+<td><code>submitted</code></td>
+<td>Submitted field text</td>
+</tr>
+<tr>
+<td><code>validationFailed</code></td>
+<td>Plain validation message</td>
+</tr>
+<tr>
+<td><code>focusChanged</code></td>
+<td>Previous and new optional <code>WidgetId</code> values</td>
+</tr>
+</tbody></table>
+<p><code>DispatchResult</code> carries <code>handled</code>, <code>needsRender</code>, and an ordered event sequence.
+Routing and controls return these events directly to the application or runtime.</p>
+<pre><code><span class="hljs-keyword">import</span> terminal_widgets
+
+<span class="hljs-keyword">let</span> checkbox = newCheckbox(newWidgetId(<span class="hljs-string">"updates"</span>), <span class="hljs-string">"Product updates"</span>)
+<span class="hljs-keyword">let</span> tree = newWidgetTree(checkbox)
+<span class="hljs-keyword">discard</span> tree.layout(newSize(<span class="hljs-number">32</span>, <span class="hljs-number">1</span>))
+
+<span class="hljs-keyword">let</span> outcome = tree.dispatch(keyInput(keySpace))
+<span class="hljs-keyword">for</span> event <span class="hljs-keyword">in</span> outcome.events:
+  <span class="hljs-keyword">case</span> event.kind
+  <span class="hljs-keyword">of</span> boolChanged:
+    echo event.source, <span class="hljs-string">" changed to "</span>, event.boolValue
+  <span class="hljs-keyword">else</span>:
+    <span class="hljs-keyword">discard</span></code></pre>
+<p><img src="https://raw.githubusercontent.com/titanomachy/terminal-widgets/HEAD/docs/images/api-events.gif" alt="Normalized input producing typed widget events" loading="lazy" /></p>
+<p>The event animation is generated by
+<a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/api_overview_demo.nim"><code>examples/api_overview_demo.nim</code></a>:</p>
+<pre><code>nim r <span class="hljs-attr">--path</span>:src examples/api_overview_demo.nim events</code></pre>
+<h3 id="readme-layout-and-focus-routing">Layout and focus routing</h3>
+<p>Rows and columns allocate visible children along their main axis; stacks give
+each visible child the same content rectangle. Configure nonnegative padding and
+gaps with <code>setPadding</code> and <code>setGap</code>, and set direct children to <code>fixed(cells)</code> or
+positive <code>flex(weight)</code> sizing with <code>setSizing</code>. Calling <code>layout(tree, size)</code>
+stores clipped cell allocations without querying the terminal.</p>
+<p>Each tree owns an independent depth-first focus order. Eligible controls must be
+effectively visible, enabled, and allocated nonzero space. <code>requestFocus</code> rejects
+ineligible IDs atomically. <code>dispatch</code> handles Tab and Backtab with wrapping,
+routes other normalized input to the focused widget, and bubbles unhandled input
+through its ancestors. Fixed per-control key bindings are listed in the
+<a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/docs/behavior.md#fixed-key-bindings">behavior guide</a>.</p>
+<p>Use <code>detach(tree, id)</code> to remove a non-root subtree and release its tree
+ownership, <code>attach(tree, parentId, widget)</code> to add a validated detached subtree,
+and <code>move(tree, id, newParentId)</code> to reparent an owned subtree atomically. These
+operations retain widget objects and values and repair focus against the latest
+layout size.</p>
+<pre><code><span class="hljs-keyword">import</span> terminal_widgets
+
+<span class="hljs-keyword">let</span> navigation = newMenu(newWidgetId(<span class="hljs-string">"navigation"</span>), [
+  newChoiceItem(newItemId(<span class="hljs-string">"home"</span>), <span class="hljs-string">"Home"</span>),
+  newChoiceItem(newItemId(<span class="hljs-string">"settings"</span>), <span class="hljs-string">"Settings"</span>)])
+<span class="hljs-keyword">let</span> content = newTextField(newWidgetId(<span class="hljs-string">"search"</span>), <span class="hljs-string">"Search"</span>)
+<span class="hljs-keyword">let</span> root = newRow(newWidgetId(<span class="hljs-string">"workspace"</span>),
+  [<span class="hljs-type">Widget</span>(navigation), <span class="hljs-type">Widget</span>(content)])
+root.setPadding(newPadding(<span class="hljs-number">1</span>))
+root.setGap(<span class="hljs-number">1</span>)
+root.setSizing(navigation.id, fixed(<span class="hljs-number">18</span>))
+root.setSizing(content.id, flex(<span class="hljs-number">1</span>))
+
+<span class="hljs-keyword">let</span> tree = newWidgetTree(root)
+<span class="hljs-keyword">discard</span> tree.layout(newSize(<span class="hljs-number">60</span>, <span class="hljs-number">5</span>))
+<span class="hljs-keyword">discard</span> tree.dispatch(keyInput(keyTab))</code></pre>
+<p><img src="https://raw.githubusercontent.com/titanomachy/terminal-widgets/HEAD/docs/images/api-layout-focus.gif" alt="Row layout and depth-first focus routing" loading="lazy" /></p>
+<p>Run the complete
+<a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/composition_focus.nim"><code>examples/composition_focus.nim</code></a> example with:</p>
+<pre><code>nim r <span class="hljs-attr">--path</span>:src examples/composition_focus.nim</code></pre>
+<h3 id="readme-frames-themes-and-static-text">Frames, themes, and static text</h3>
+<p>Call <code>layout(tree, size)</code> and then <code>render(tree, size, theme)</code> to produce a pure
+<code>Frame</code> with exactly <code>height</code> rows of display width <code>width</code>. A focused visible
+text field may set the optional zero-based <code>CursorCell</code>; frame rows never contain
+cursor movement or erase commands. Rendering rejects a mismatched or detectably
+stale layout, performs no terminal I/O, and does not mutate widget revisions.</p>
+<p><code>plainWidgetTheme()</code> emits no ANSI escapes. <code>defaultWidgetTheme()</code> uses semantic
+normal, focused, disabled, selected, placeholder, error, and accent styles with
+ASCII markers; <code>unicodeWidgetTheme()</code> opts into Unicode markers. Custom markers
+are measured by terminal cells and must be printable, single-line, positive-width
+text. Labels, items, placeholders, and errors are treated as untrusted plain text:
+malformed UTF-8 becomes U+FFFD and terminal controls become spaces.</p>
+<p><code>newStaticText</code> safely composes ordinary application or companion-library string
+output without adding that library as a dependency. Use the explicitly named
+<code>newTrustedStyledText</code> only for content that may retain SGR styling; the renderer
+still strips OSC, cursor, erase, and other terminal protocols. Wide glyphs are
+never cut in half, later stack children overwrite their complete rectangles, and
+all output rows close generated styles. Full-frame presentation is the baseline;
+diff rendering is intentionally deferred until measurement justifies it.</p>
+<p><img src="https://raw.githubusercontent.com/titanomachy/terminal-widgets/HEAD/docs/images/api-frames-themes.gif" alt="Pure frames rendered with three widget themes" loading="lazy" /></p>
+<pre><code><span class="hljs-keyword">import</span> terminal_widgets
+
+<span class="hljs-keyword">let</span> field = newTextField(newWidgetId(<span class="hljs-string">"name"</span>), label = <span class="hljs-string">"Name"</span>, value = <span class="hljs-string">"Ada"</span>)
+<span class="hljs-keyword">let</span> tree = newWidgetTree(field)
+<span class="hljs-keyword">let</span> size = newSize(<span class="hljs-number">24</span>, <span class="hljs-number">2</span>)
+<span class="hljs-keyword">discard</span> tree.layout(size)
+<span class="hljs-keyword">let</span> frame = tree.render(size, plainWidgetTheme())
+<span class="hljs-keyword">for</span> row <span class="hljs-keyword">in</span> frame.rows:
+  echo row</code></pre>
+<p>Run the complete example with:</p>
+<pre><code>nim r <span class="hljs-attr">--path</span>:src examples/render_frame.nim</code></pre>
+<h3 id="readme-interactive-runtime">Interactive runtime</h3>
+<p>Import <code>terminal_widgets/runtime</code> explicitly to opt into terminal I/O.
+<code>runWidgets(tree, options, onEvents, onTimeout)</code> opens one TerminalScreen session,
+verifies interactive ANSI/raw capabilities, obtains geometry (or uses the configured
+80×24 fallback), owns alternate-screen/cursor/autowrap modes, presents complete
+frames, and restores every acquired stage before closing. Ctrl+C returns
+<code>cancelled</code>, EOF returns <code>endOfInput</code>, and either handler returning <code>stopRunning</code>
+returns <code>requestedStop</code>; exceptions remain exceptions after cleanup.</p>
+<p>The handler receives each dispatched input plus its ordered <code>WidgetEvent</code>
+outcome. Unhandled keys, including Escape, are delivered there instead of being
+silently discarded. Application mutations made after dispatch cause one layout
+and redraw, including changes made in resize callbacks. Resize forces a full
+layout/frame, and <code>pollTimeoutMs</code> must be in <code>1..60000</code>.</p>
+<p>The optional <code>onTimeout: RuntimeTimeoutHandler</code> runs once per actual input
+timeout and can update widgets, request focus, or stop. Timeouts never dispatch
+to widgets or directly call <code>onEvents</code>. Changes use the same layout/focus repair
+and at most one redraw; repair events can call <code>onEvents</code> with the original
+timeout as input. Without an idle handler, or when it makes no changes, polling
+does not redraw. Returning <code>stopRunning</code> skips any final redraw.</p>
+<p>This is an idle hook, not a periodic timer: <code>pollTimeoutMs</code> controls the input
+wait, and continuous input may prevent timeout callbacks. Keep callbacks short;
+they run synchronously on the runtime thread. Use a monotonic clock to decide
+when work is due; if updates must also happen during continuous input, call the
+same update function from <code>onEvents</code>. See the <a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/docs/runtime.md">runtime guide</a>
+for the complete contract.</p>
+<p>Calling <code>requestFocus</code> in the handler updates the displayed focus marker and
+cursor before the next input, even when no widget value changes.</p>
+<p>The borrowed overload accepts an open <code>TerminalSession</code> and its exact matching
+output <code>File</code>—a necessary caller precondition because TerminalScreen 0.1.1 has no
+public output getter. It never opens or closes the session. By default it also
+leaves screen, cursor, and autowrap ownership with the caller; opt into
+<code>ownBorrowedPresentation</code> only when the known baseline is the normal screen,
+visible cursor, and enabled autowrap. Uncatchable process termination remains
+outside the cleanup guarantee.</p>
+<p><img src="https://raw.githubusercontent.com/titanomachy/terminal-widgets/HEAD/docs/images/interactive-form.gif" alt="TerminalWidgets interactive form" loading="lazy" /></p>
+<p>The animation’s reproducible source is
+<a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/docs/recordings/interactive_form.cast"><code>docs/recordings/interactive_form.cast</code></a>.</p>
+<pre><code><span class="hljs-keyword">import</span> terminal_widgets
+<span class="hljs-keyword">import</span> terminal_widgets/runtime
+
+<span class="hljs-keyword">let</span> field = newTextField(newWidgetId(<span class="hljs-string">"name"</span>), label = <span class="hljs-string">"Name"</span>)
+<span class="hljs-keyword">let</span> tree = newWidgetTree(field)
+<span class="hljs-keyword">let</span> <span class="hljs-built_in">result</span> = runWidgets(tree,
+  onEvents = <span class="hljs-keyword">proc</span>(context: <span class="hljs-type">RuntimeEventContext</span>): <span class="hljs-type">RunAction</span> =
+    <span class="hljs-keyword">for</span> event <span class="hljs-keyword">in</span> context.outcome.events:
+      <span class="hljs-keyword">if</span> event.kind == submitted:
+        <span class="hljs-keyword">return</span> stopRunning
+    continueRunning)</code></pre>
+<p>Compile the interactive example with:</p>
+<pre><code>nim c <span class="hljs-attr">--path</span>:src examples/interactive_form.nim</code></pre>
+<p>For updates while waiting for input:</p>
+<pre><code><span class="hljs-keyword">import</span> terminal_widgets
+<span class="hljs-keyword">import</span> terminal_widgets/runtime
+
+<span class="hljs-keyword">let</span> status = newStaticText(newWidgetId(<span class="hljs-string">"status"</span>), <span class="hljs-string">"Updates: 0"</span>)
+<span class="hljs-keyword">let</span> tree = newWidgetTree(status)
+<span class="hljs-keyword">var</span> updates = <span class="hljs-number">0</span>
+<span class="hljs-keyword">var</span> options = defaultRuntimeOptions()
+options.pollTimeoutMs = <span class="hljs-number">250</span>
+
+<span class="hljs-keyword">discard</span> runWidgets(tree, options = options,
+  onTimeout = <span class="hljs-keyword">proc</span>(): <span class="hljs-type">RunAction</span> =
+    <span class="hljs-keyword">if</span> updates == <span class="hljs-number">4</span>:
+      <span class="hljs-keyword">return</span> stopRunning
+    inc updates
+    status.setContent(<span class="hljs-string">"Updates: "</span> &amp; $updates)
+    continueRunning)</code></pre>
+<p>The fourth update is displayed; the next timeout stops. Compile the complete
+example, which also handles Escape, with:</p>
+<pre><code>nim c <span class="hljs-attr">--path</span>:src examples/idle_updates.nim</code></pre>
+<h2 id="readme-examples">Examples</h2>
+<p>The repository includes these runnable examples:</p>
+<table>
+<thead>
+<tr>
+<th>Example</th>
+<th>Demonstrates</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/checkbox.nim"><code>checkbox.nim</code></a></td>
+<td>Boolean checkbox controls</td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/switch.nim"><code>switch.nim</code></a></td>
+<td>Boolean switch controls</td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/radio_group.nim"><code>radio_group.nim</code></a></td>
+<td>Exclusive-choice radio controls</td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/scroll_list.nim"><code>scroll_list.nim</code></a></td>
+<td>Keyed list navigation</td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/menu.nim"><code>menu.nim</code></a></td>
+<td>Keyed menu navigation and explicit activation events</td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/tabs.nim"><code>tabs.nim</code></a></td>
+<td>Active-page layout</td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/text_field.nim"><code>text_field.nim</code></a></td>
+<td>Text editing</td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/headless_form.nim"><code>headless_form.nim</code></a></td>
+<td>A finite mixed-widget form used by compatibility checks without requiring a TTY</td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/form.nim"><code>form.nim</code></a></td>
+<td>A guarded interactive form where Enter submits and exits, Escape exits, and Ctrl+C cancels</td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/core_model.nim"><code>core_model.nim</code></a></td>
+<td>Constructing and updating a retained preferences tree using only the facade</td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/composition_focus.nim"><code>composition_focus.nim</code></a></td>
+<td>Fixed/flex layout, stored allocations, and focus traversal without terminal I/O</td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/basic_controls.nim"><code>basic_controls.nim</code></a></td>
+<td>Driving checkbox, switch, and radio state through the public dispatcher and printing final values</td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/selection_navigation.nim"><code>selection_navigation.nim</code></a></td>
+<td>Shared list/menu navigation and explicit menu activation</td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/tabs_retained.nim"><code>tabs_retained.nim</code></a></td>
+<td>Preserved state, semantic headers, and tree-managed page removal and reordering across three retained pages</td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/text_field_editing.nim"><code>text_field_editing.nim</code></a></td>
+<td>Unicode-safe insertion/deletion, scalar limits, placeholder text, and validator/submission events without opening a terminal</td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/validated_form.nim"><code>validated_form.nim</code></a></td>
+<td>Two validated fields, failed and successful submissions, and focus movement using only the public facade</td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/render_frame.nim"><code>render_frame.nim</code></a></td>
+<td>Laying out a small form, rendering an exact-size plain frame, and reporting optional cursor metadata</td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/companion_output.nim"><code>companion_output.nim</code></a></td>
+<td>Placing static graph-like string output in a frame without adding a companion dependency</td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/interactive_form.nim"><code>interactive_form.nim</code></a></td>
+<td>Running a small validated form through the owned TerminalScreen lifecycle in a real terminal</td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/idle_updates.nim"><code>idle_updates.nim</code></a></td>
+<td>Updating status on input timeouts, then stopping, with Escape and Ctrl+C exits</td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/runtime_demo.nim"><code>runtime_demo.nim</code></a></td>
+<td>The finite injected runtime sequence used to regenerate the README animation deterministically</td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/api_overview_demo.nim"><code>api_overview_demo.nim</code></a></td>
+<td>The finite <code>controls</code>, <code>tabs</code>, <code>text</code>, <code>events</code>, <code>layout</code>, and <code>frames</code> sequences used by the API overview animations</td>
+</tr>
+<tr>
+<td><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/examples/package_import.nim"><code>package_import.nim</code></a></td>
+<td>Verifying that a facade import does not initialize a terminal session</td>
+</tr>
+</tbody></table>
+<p>Most examples are side-effect-free. The interactive forms and idle updates opt
+into a real terminal session; the finite deterministic runtime demo produces the
+checked-in animation above.</p>
+<h2 id="readme-guides">Guides</h2>
+<ul>
+<li><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/docs/api.md"><code>docs/api.md</code></a> maps public types, constructors, state, composition,
+rendering, runtime entry points, and their standalone examples.</li>
+<li><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/docs/behavior.md"><code>docs/behavior.md</code></a> defines key bindings, state ownership,
+Unicode boundaries, themes, validation, and error behavior.</li>
+<li><a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/docs/runtime.md"><code>docs/runtime.md</code></a> defines owned/borrowed sessions, cleanup,
+termination, failures, and single-owner companion-output composition.</li>
+</ul>
+<h2 id="readme-development-and-documentation">Development and documentation</h2>
+<p>Repository builds are contained in <code>build/</code>: executables go to <code>build/bin</code>,
+compiler caches use a Nim-version and project-specific directory below
+<code>build/nimcache</code>, the generated documentation site goes to <code>build/docs</code>, and test
+fixtures belong in <code>build/tmp</code>.</p>
+<p><code>nimble docs</code> rebuilds the homepage, model and runtime API references, combined
+symbol index, and demo image. Preview the site with
+<code>python3 -m http.server 8000 --directory build/docs</code> and open
+<code>http://localhost:8000</code>. The Documentation workflow publishes this directory to
+<a href="https://titanomachy.github.io/terminal-widgets/">GitHub Pages</a> on pushes to
+<code>master</code> and can also be run manually.</p>
+<p>Run the focused public-model suite with:</p>
+<pre><code>nim c <span class="hljs-attr">-r</span> <span class="hljs-attr">--path</span>:src tests/test_core_model.nim</code></pre>
+<p>Run all package checks with:</p>
+<pre><code>nimble check
+nimble compilePackage
+nimble <span class="hljs-built_in">test</span>
+nimble testArc
+nimble testOrc
+nimble packageTest
+nimble examples
+nimble headlessExample
+nimble docs
+nimble releaseCheck</code></pre>
+<p><code>nimble benchmark</code> writes the reproducible 100,000-item release benchmark to
+<code>build/reports/large_list_benchmark.md</code>. Seeded robustness tests print the exact
+seed and step on failure. Platform scope, local results, and reproduction details
+are recorded in verification records.</p>
+<p>Command-line <code>--out</code> and <code>--nimcache</code> overrides take precedence over
+<code>config.nims</code>; project automation must keep any such paths below <code>build/</code>.</p>
+<h2 id="readme-release-information">Release information</h2>
+<p>See <a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/RELEASE_NOTES.md"><code>RELEASE_NOTES.md</code></a> for the v0.2.0 idle callback,
+compatibility checks, and known limits. <a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/CHANGELOG.md"><code>CHANGELOG.md</code></a> records
+the release history. Tagged releases are available on
+<a href="https://github.com/titanomachy/terminal-widgets/releases">GitHub</a>.</p>
+<h2 id="readme-attribution-and-license">Attribution and license</h2>
+<p>Copyright (c) 2026 titanomachy. TerminalWidgets is released under the
+<a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/LICENSE">MIT License</a>. The separately distributed MIT-licensed dependencies
+are listed in <a href="https://github.com/titanomachy/terminal-widgets/blob/HEAD/THIRD_PARTY_NOTICES.md"><code>THIRD_PARTY_NOTICES.md</code></a>.</p>
+
+        
+      </article>
+    </section>
+  </div>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

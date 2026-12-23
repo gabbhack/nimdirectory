@@ -1,358 +1,439 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>QRgen · Nim Package Directory</title>
+  <meta name="description" content="A QR code generation library.">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/QRgen.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="QRgen · Nim Package Directory">
+  <meta property="og:description" content="A QR code generation library.">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/QRgen.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/QRgen.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="QRgen · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="QRgen · Nim Package Directory">
+  <meta name="twitter:description" content="A QR code generation library.">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/QRgen.jpg">
+  <meta name="twitter:image:alt" content="QRgen · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">QRgen</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">qrcode</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">qr code</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">qr generator</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">qr</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">qr codes</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">qrcode generator</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">qr code generator</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">library</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">A QR code generation library.</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install QRgen" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:QRgen"
+           data-pagefind-sort="catalog:40" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">QRgen</h1>
+      <span class="version">3.1.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>A QR code generation library.</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=qrcode">qrcode</a>
+      
+        <a class="tag" href="/?tag=qr+code">qr code</a>
+      
+        <a class="tag" href="/?tag=qr+generator">qr generator</a>
+      
+        <a class="tag" href="/?tag=qr">qr</a>
+      
+        <a class="tag" href="/?tag=qr+codes">qr codes</a>
+      
+        <a class="tag" href="/?tag=qrcode+generator">qrcode generator</a>
+      
+        <a class="tag" href="/?tag=qr+code+generator">qr code generator</a>
+      
+        <a class="tag" href="/?tag=library">library</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><p align="center">
-<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/logo.svg" style="max-width: 100%;" width="300px" height="300px" />
-</p>
-<h1>QRgen - A QR generation library</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use QRgen">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install QRgen">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/aruZeta/QRgen">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>aruZeta</dd>
+          <dt>Owner</dt> <dd>aruZeta</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2024-01-29</dd>
+          <dt>Stars</dt> <dd>120</dd>
+          
+          <dt>Forks</dt> <dd>9</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/aruZeta/QRgen/releases/tag/v3.1.0">v3.1.0</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/aruZeta/QRgen/blob/HEAD/QRgen.nimble">QRgen.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (1)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 1.6.0</a></li>
+            
+          </ul>
+        </details>
+      
+      
+        <details class="related" id="used-by">
+          <summary>Used by (1)</summary>
+          <ul><li><a href="/pkg/nmr.html">nmr</a></li></ul>
+        </details>
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>9</span></a>
+        
+        <a href="https://github.com/aruZeta/QRgen/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/aruZeta/QRgen/stargazers">120</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/aruZeta/QRgen/forks">9</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/aruZeta/QRgen/issues">0</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/aruZeta/QRgen/pulls">1</a></dd></div>
+  </dl>
+  <p>Repository created 2022-06-20. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 66</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 40 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 66. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2022: 66</title></rect>
+        
+          <rect x="11" y="73" width="8" height="27"><title>2023: 18</title></rect>
+        
+          <rect x="21" y="70" width="8" height="30"><title>2024: 20</title></rect>
+        
+          <rect x="31" y="88" width="8" height="12"><title>2025: 8</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2022</span><span>2025</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2022</dt><dd>66</dd><dt>2023</dt><dd>18</dd><dt>2024</dt><dd>20</dd><dt>2025</dt><dd>8</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <p>Published GitHub releases. No complete download totals available.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/aruZeta/QRgen/releases/tag/v3.1.0">v3.1.0</a><time datetime="2024-01-29">2024-01-29</time></td>
+          <td>2024-01-29</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/aruZeta/QRgen/releases/tag/v3.0.0">v3.0.0</a><time datetime="2022-10-01">2022-10-01</time></td>
+          <td>2022-10-01</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/aruZeta/QRgen/releases/tag/v2.2.1">v2.2.1</a><time datetime="2022-09-26">2022-09-26</time></td>
+          <td>2022-09-26</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/aruZeta/QRgen/releases/tag/v2.2.0">v2.2.0</a><time datetime="2022-09-24">2022-09-24</time></td>
+          <td>2022-09-24</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/aruZeta/QRgen/releases/tag/v2.1.1">v2.1.1</a><time datetime="2022-09-20">2022-09-20</time></td>
+          <td>2022-09-20</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/aruZeta/QRgen/releases/tag/v2.1.0">v2.1.0</a><time datetime="2022-09-19">2022-09-19</time></td>
+          <td>2022-09-19</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/aruZeta/QRgen/releases/tag/v2.0.0">v2.0.0</a><time datetime="2022-09-16">2022-09-16</time></td>
+          <td>2022-09-16</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/aruZeta/QRgen/releases/tag/v1.0.1">v1.0.1</a><time datetime="2022-09-09">2022-09-09</time></td>
+          <td>2022-09-09</td>
+          <td>—</td>
+          
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/aruZeta/QRgen/releases/tag/v1.0.0">v1.0.0</a><time datetime="2022-09-08">2022-09-08</time></td>
+          <td>2022-09-08</td>
+          <td>—</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/aruZeta/QRgen/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <p align="center">
+<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/logo.svg" width="300px" loading="lazy" />
+</p><h1 id="readme-qrgen---a-qr-generation-library">QRgen - A QR generation library</h1>
 <p>QRgen is a QR generation library fully written in Nim that only uses a small
 amount of pure-nim stdlib modules.</p>
-<p><a href="https://github.com/aruZeta/QRgen/actions/workflows/tests.yaml">  <img src="https://github.com/aruZeta/QRgen/actions/workflows/tests.yaml/badge.svg" style="max-width: 100%;" alt="Run Tests" /></a>
-<a href="https://github.com/aruZeta/QRgen/actions/workflows/gendocs.yaml">  <img src="https://github.com/aruZeta/QRgen/actions/workflows/gendocs.yaml/badge.svg" style="max-width: 100%;" alt="Gen Docs" /></a>
-<a href="https://github.com/aruZeta/QRgen/actions/workflows/benchmarks.yaml">  <img src="https://github.com/aruZeta/QRgen/actions/workflows/benchmarks.yaml/badge.svg" style="max-width: 100%;" alt="Run Benchmarks" /></a></p>
-<h2>Prerequisites</h2>
+<p><a href="https://github.com/aruZeta/QRgen/actions/workflows/tests.yaml"><img src="https://github.com/aruZeta/QRgen/actions/workflows/tests.yaml/badge.svg" alt="Run Tests" loading="lazy" /></a>
+<a href="https://github.com/aruZeta/QRgen/actions/workflows/gendocs.yaml"><img src="https://github.com/aruZeta/QRgen/actions/workflows/gendocs.yaml/badge.svg" alt="Gen Docs" loading="lazy" /></a>
+<a href="https://github.com/aruZeta/QRgen/actions/workflows/benchmarks.yaml"><img src="https://github.com/aruZeta/QRgen/actions/workflows/benchmarks.yaml/badge.svg" alt="Run Benchmarks" loading="lazy" /></a></p>
+<h2 id="readme-prerequisites">Prerequisites</h2>
 <p><code>nim --version</code> &gt;= <code>1.6.0</code></p>
-<h2>Installation</h2>
-<p>  <code>nimble install qrgen</code></p>
-<h2>Features</h2>
+<h2 id="readme-installation">Installation</h2>
+<p><code>nimble install qrgen</code></p>
+<h2 id="readme-features">Features</h2>
 <ul>
-<li>
-<p>Supports all QR versions: from <code>1</code> to <code>40</code>.</p>
-</li>
-<li>
-<p>Supports all EC (Error Correction) levels: <code>L</code>, <code>M</code>, <code>Q</code> and <code>H</code>.</p>
-</li>
-<li>
-<p>Supports <code>numeric mode</code>, <code>alphanumeric mode</code> and <code>byte mode</code>.</p>
-</li>
-<li>
-<p>Supports printing a QR code on your terminal via standard output.</p>
-</li>
-<li>
-<p>Supports printing a QR code to SVG, with custom colors, using circles,
-embedding SVG logos etc.</p>
-</li>
-<li>
-<p>Supports rendering a QR code to pixie&apos;s <code>Image</code>, with the same features
-as SVG (but can embed more image formats). <code>Image</code> can be exported to</p>
-</li>
+<li>Supports all QR versions: from <code>1</code> to <code>40</code>.</li>
+<li>Supports all EC (Error Correction) levels: <code>L</code>, <code>M</code>, <code>Q</code> and <code>H</code>.</li>
+<li>Supports <code>numeric mode</code>, <code>alphanumeric mode</code> and <code>byte mode</code>.</li>
+<li>Supports printing a QR code on your terminal via standard output.</li>
+<li>Supports printing a QR code to SVG, with custom colors, using circles,
+embedding SVG logos etc.</li>
+<li>Supports rendering a QR code to pixie's <code>Image</code>, with the same features
+as SVG (but can embed more image formats). <code>Image</code> can be exported to
+various formats, like PNG.</li>
 </ul>
-<p>various formats, like PNG.</p>
-<h2>Usage</h2>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">QRgen</span></div></div><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">myQR</span> <span class="op">=</span> <span class="ide">newQR</span>(<span class="str">&quot;https://github.com/aruZeta/QRgen&quot;</span>)</div></div>  </code></pre>
-<h3>Terminal</h3>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">myQR</span><span class="op">.</span><span class="ide">printTerminal</span></div></div>  </code></pre>
+<h2 id="readme-usage">Usage</h2>
+<pre><code><span class="hljs-keyword">import</span> <span class="hljs-type">QRgen</span>
+<span class="hljs-keyword">let</span> myQR = newQR(<span class="hljs-string">"https://github.com/aruZeta/QRgen"</span>)</code></pre>
+<h3 id="readme-terminal">Terminal</h3>
+<pre><code>myQR.printTerminal</code></pre>
 <p align="center">
-<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/terminal-example.png" style="max-width: 100%;" width="200px" height="200px" />
-</p>
-<hr />
-<h3>SVG</h3>
-<h4>Generic QR with white background and black foreground</h4>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">myQR</span><span class="op">.</span><span class="ide">printSvg</span></div></div>  </code></pre>
+<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/terminal-example.png" width="200px" loading="lazy" />
+</p><hr />
+<h3 id="readme-svg">SVG</h3>
+<h4 id="readme-generic-qr-with-white-background-and-black-foreground">Generic QR with white background and black foreground</h4>
+<pre><code>myQR.printSvg</code></pre>
 <p align="center">
-<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/svg-example.svg" style="max-width: 100%;" width="200px" height="200px" />
-</p>
-<hr />
-<h4>Changing the background and foreground colors</h4>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">myQR</span><span class="op">.</span><span class="ide">printSvg</span>(<span class="str">&quot;#1d2021&quot;</span>,<span class="str">&quot;#98971a&quot;</span>)</div></div>  </code></pre>
+<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/svg-example.svg" width="200px" loading="lazy" />
+</p><hr />
+<h4 id="readme-changing-the-background-and-foreground-colors">Changing the background and foreground colors</h4>
+<pre><code>myQR.printSvg(<span class="hljs-string">"#1d2021"</span>,<span class="hljs-string">"#98971a"</span>)</code></pre>
 <p align="center">
-<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/svg-colors-example.svg" style="max-width: 100%;" width="200px" height="200px" />
-</p>
-<p><code>&quot;#1d2021&quot;</code> sets the &quot;light&quot; or &quot;background&quot; color.
-<code>&quot;#98971a&quot;</code> sets the &quot;dark&quot; or &quot;foreground&quot; color.</p>
+<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/svg-colors-example.svg" width="200px" loading="lazy" />
+</p><p><code>"#1d2021"</code> sets the "light" or "background" color.
+<code>"#98971a"</code> sets the "dark" or "foreground" color.</p>
 <hr />
-<h4>Making the alignment patterns rounded</h4>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">myQR</span><span class="op">.</span><span class="ide">printSvg</span>(<span class="str">&quot;#1d2021&quot;</span>,<span class="str">&quot;#98971a&quot;</span>,<span class="num">60</span>)</div></div>  </code></pre>
+<h4 id="readme-making-the-alignment-patterns-rounded">Making the alignment patterns rounded</h4>
+<pre><code>myQR.printSvg(<span class="hljs-string">"#1d2021"</span>,<span class="hljs-string">"#98971a"</span>,<span class="hljs-number">60</span>)</code></pre>
 <p align="center">
-<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/svg-rounded-example.svg" style="max-width: 100%;" width="200px" height="200px" />
-</p>
-<p><code>60</code> sets the alignment patterns&apos; roundness to 60%.</p>
+<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/svg-rounded-example.svg" width="200px" loading="lazy" />
+</p><p><code>60</code> sets the alignment patterns' roundness to 60%.</p>
 <hr />
-<h4>Making the modules rounded</h4>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">myQR</span><span class="op">.</span><span class="ide">printSvg</span>(<span class="str">&quot;#1d2021&quot;</span>,<span class="str">&quot;#98971a&quot;</span>,<span class="num">100</span>,<span class="num">100</span>)</div></div>  </code></pre>
+<h4 id="readme-making-the-modules-rounded">Making the modules rounded</h4>
+<pre><code>myQR.printSvg(<span class="hljs-string">"#1d2021"</span>,<span class="hljs-string">"#98971a"</span>,<span class="hljs-number">100</span>,<span class="hljs-number">100</span>)</code></pre>
 <p align="center">
-<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/svg-very-rounded-example.svg" style="max-width: 100%;" width="200px" height="200px" />
-</p>
-<p>The first <code>100</code> sets the alignment patterns&apos; roundness to 100%
-while the second <code>100</code> sets the module&apos;s roundness to 100% too.</p>
+<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/svg-very-rounded-example.svg" width="200px" loading="lazy" />
+</p><p>The first <code>100</code> sets the alignment patterns' roundness to 100%
+while the second <code>100</code> sets the module's roundness to 100% too.</p>
 <hr />
-<h4>Changing the separation of the modules</h4>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">myQR</span><span class="op">.</span><span class="ide">printSvg</span>(<span class="str">&quot;#1d2021&quot;</span>,<span class="str">&quot;#98971a&quot;</span>,<span class="num">100</span>,<span class="num">100</span>,<span class="num">25</span>)</div></div>  </code></pre>
+<h4 id="readme-changing-the-separation-of-the-modules">Changing the separation of the modules</h4>
+<pre><code>myQR.printSvg(<span class="hljs-string">"#1d2021"</span>,<span class="hljs-string">"#98971a"</span>,<span class="hljs-number">100</span>,<span class="hljs-number">100</span>,<span class="hljs-number">25</span>)</code></pre>
 <p align="center">
-<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/svg-separation-example.svg" style="max-width: 100%;" width="200px" height="200px" />
-</p>
-<p>The last <code>25</code> sets the module&apos;s separation to 25%.</p>
+<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/svg-separation-example.svg" width="200px" loading="lazy" />
+</p><p>The last <code>25</code> sets the module's separation to 25%.</p>
 <hr />
-<h4>Embedding another SVG in the generated QR code</h4>
+<h4 id="readme-embedding-another-svg-in-the-generated-qr-code">Embedding another SVG in the generated QR code</h4>
 <p>Here we will need the highest EC level, for a better result (bigger logo):</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">myQR</span> <span class="op">=</span> <span class="ide">newQR</span>(<span class="str">&quot;https://github.com/aruZeta/QRgen&quot;</span>, <span class="ide">ecLevel</span><span class="op">=</span><span class="ide">qrECH</span>)</div></div>  </code></pre>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">myQR</span><span class="op">.</span><span class="ide">printSvg</span>(<span class="str">&quot;#1d2021&quot;</span>,<span class="str">&quot;#98971a&quot;</span>,<span class="num">100</span>,<span class="num">100</span>,<span class="num">25</span>,<span class="ide">svgImg</span><span class="op">=</span><span class="ide">readFile</span>(<span class="str">&quot;QRgen-logo.svg&quot;</span>))</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span> myQR = newQR(<span class="hljs-string">"https://github.com/aruZeta/QRgen"</span>, ecLevel=qrECH)</code></pre>
+<pre><code>myQR.printSvg(<span class="hljs-string">"#1d2021"</span>,<span class="hljs-string">"#98971a"</span>,<span class="hljs-number">100</span>,<span class="hljs-number">100</span>,<span class="hljs-number">25</span>,svgImg=readFile(<span class="hljs-string">"QRgen-logo.svg"</span>))</code></pre>
 <p align="center">
-<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/svg-embed-example.svg" style="max-width: 100%;" width="200px" height="200px" />
-</p>
-<p><code>svgImg</code> adds an SVG image embed in the center of generated
+<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/svg-embed-example.svg" width="200px" loading="lazy" />
+</p><p><code>svgImg</code> adds an SVG image embed in the center of generated
 QR code, so we can pass it the contents of an SVG file, here a logo, and
 the result as you can see is the actual QRgen logo.</p>
 <hr />
 <p>Since the generated SVGs have css classes, we can do stuff like this:</p>
-<p>https://user-images.githubusercontent.com/68018085/190470749-66090814-08fe-45b5-881d-a96b272374be.mp4</p>
-<p>https://user-images.githubusercontent.com/68018085/190470760-8a5b5a30-5812-4777-8e05-8d2b250a9113.mp4</p>
+<p><a href="https://user-images.githubusercontent.com/68018085/190470749-66090814-08fe-45b5-881d-a96b272374be.mp4">https://user-images.githubusercontent.com/68018085/190470749-66090814-08fe-45b5-881d-a96b272374be.mp4</a></p>
+<p><a href="https://user-images.githubusercontent.com/68018085/190470760-8a5b5a30-5812-4777-8e05-8d2b250a9113.mp4">https://user-images.githubusercontent.com/68018085/190470760-8a5b5a30-5812-4777-8e05-8d2b250a9113.mp4</a></p>
 <hr />
-<h3>PNG</h3>
+<h3 id="readme-png">PNG</h3>
 <p>Note: The PNG renderer is not exported with <code>QRgen</code> since it depends on <code>pixie</code>
 (<a href="https://github.com/treeform/pixie">check pixie here</a>). To use it you will need
 to add this import:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">import</span> <span class="ide">QRgen</span><span class="op">/</span><span class="ide">renderer</span></div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">import</span> <span class="hljs-type">QRgen</span>/renderer</code></pre>
 <p>And obviously install and import <code>pixie</code> too.</p>
-<p>Note: <code>renderImg</code> returns an <code>Image</code> which to the save as let&apos;s say a PNG, you
+<p>Note: <code>renderImg</code> returns an <code>Image</code> which to the save as let's say a PNG, you
 will need to do:</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">myQRImg</span> <span class="op">=</span> <span class="ide">renderImg</span>(<span class="op">...</span>)</div></div><div class="line"><div class="line-content"><span class="ide">writeFile</span>(<span class="ide">myQRImg</span>, <span class="str">&quot;path/to/save/it.png&quot;</span>)</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span> myQRImg = renderImg(...)
+writeFile(myQRImg, <span class="hljs-string">"path/to/save/it.png"</span>)</code></pre>
 <p>You can check <a href="https://github.com/treeform/pixie">pixie</a> to learn about more
 formats you can save an <code>Image</code> as.</p>
 <hr />
-<h4>Generic QR with white background and black foreground</h4>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">myQR</span><span class="op">.</span><span class="ide">renderImg</span></div></div>  </code></pre>
+<h4 id="readme-generic-qr-with-white-background-and-black-foreground-1">Generic QR with white background and black foreground</h4>
+<pre><code>myQR.renderImg</code></pre>
 <p align="center">
-<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/png-example.png" style="max-width: 100%;" width="200px" height="200px" />
-</p>
-<hr />
-<h4>Changing the background and foreground colors</h4>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">myQR</span><span class="op">.</span><span class="ide">renderImg</span>(<span class="str">&quot;#1d2021&quot;</span>,<span class="str">&quot;#98971a&quot;</span>)</div></div>  </code></pre>
+<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/png-example.png" width="200px" loading="lazy" />
+</p><hr />
+<h4 id="readme-changing-the-background-and-foreground-colors-1">Changing the background and foreground colors</h4>
+<pre><code>myQR.renderImg(<span class="hljs-string">"#1d2021"</span>,<span class="hljs-string">"#98971a"</span>)</code></pre>
 <p align="center">
-<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/png-colors-example.png" style="max-width: 100%;" width="200px" height="200px" />
-</p>
-<p><code>&quot;#1d2021&quot;</code> sets the &quot;light&quot; or &quot;background&quot; color.
-<code>&quot;#98971a&quot;</code> sets the &quot;dark&quot; or &quot;foreground&quot; color.</p>
+<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/png-colors-example.png" width="200px" loading="lazy" />
+</p><p><code>"#1d2021"</code> sets the "light" or "background" color.
+<code>"#98971a"</code> sets the "dark" or "foreground" color.</p>
 <hr />
-<h4>Making the alignment patterns rounded</h4>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">myQR</span><span class="op">.</span><span class="ide">renderImg</span>(<span class="str">&quot;#1d2021&quot;</span>,<span class="str">&quot;#98971a&quot;</span>,<span class="num">60</span>)</div></div>  </code></pre>
+<h4 id="readme-making-the-alignment-patterns-rounded-1">Making the alignment patterns rounded</h4>
+<pre><code>myQR.renderImg(<span class="hljs-string">"#1d2021"</span>,<span class="hljs-string">"#98971a"</span>,<span class="hljs-number">60</span>)</code></pre>
 <p align="center">
-<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/png-rounded-example.png" style="max-width: 100%;" width="200px" height="200px" />
-</p>
-<p><code>60</code> sets the alignment patterns&apos; roundness to 60%.</p>
+<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/png-rounded-example.png" width="200px" loading="lazy" />
+</p><p><code>60</code> sets the alignment patterns' roundness to 60%.</p>
 <hr />
-<h4>Making the modules rounded</h4>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">myQR</span><span class="op">.</span><span class="ide">renderImg</span>(<span class="str">&quot;#1d2021&quot;</span>,<span class="str">&quot;#98971a&quot;</span>,<span class="num">100</span>,<span class="num">100</span>)</div></div>  </code></pre>
+<h4 id="readme-making-the-modules-rounded-1">Making the modules rounded</h4>
+<pre><code>myQR.renderImg(<span class="hljs-string">"#1d2021"</span>,<span class="hljs-string">"#98971a"</span>,<span class="hljs-number">100</span>,<span class="hljs-number">100</span>)</code></pre>
 <p align="center">
-<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/png-very-rounded-example.png" style="max-width: 100%;" width="200px" height="200px" />
-</p>
-<p>The first <code>100</code> sets the alignment patterns&apos; roundness to 100%
-while the second <code>100</code> sets the module&apos;s roundness to 100% too.</p>
+<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/png-very-rounded-example.png" width="200px" loading="lazy" />
+</p><p>The first <code>100</code> sets the alignment patterns' roundness to 100%
+while the second <code>100</code> sets the module's roundness to 100% too.</p>
 <hr />
-<h4>Changing the separation of the modules</h4>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">myQR</span><span class="op">.</span><span class="ide">renderImg</span>(<span class="str">&quot;#1d2021&quot;</span>,<span class="str">&quot;#98971a&quot;</span>,<span class="num">100</span>,<span class="num">100</span>,<span class="num">25</span>)</div></div>  </code></pre>
+<h4 id="readme-changing-the-separation-of-the-modules-1">Changing the separation of the modules</h4>
+<pre><code>myQR.renderImg(<span class="hljs-string">"#1d2021"</span>,<span class="hljs-string">"#98971a"</span>,<span class="hljs-number">100</span>,<span class="hljs-number">100</span>,<span class="hljs-number">25</span>)</code></pre>
 <p align="center">
-<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/png-separation-example.png" style="max-width: 100%;" width="200px" height="200px" />
-</p>
-<p>The last <code>25</code> sets the module&apos;s separation to 25%.</p>
+<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/png-separation-example.png" width="200px" loading="lazy" />
+</p><p>The last <code>25</code> sets the module's separation to 25%.</p>
 <hr />
-<h4>Embedding another PNG in the generated QR code</h4>
+<h4 id="readme-embedding-another-png-in-the-generated-qr-code">Embedding another PNG in the generated QR code</h4>
 <p>Here we will need the highest EC level, for a better result (bigger logo):</p>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="kwd">let</span> <span class="ide">myQR</span> <span class="op">=</span> <span class="ide">newQR</span>(<span class="str">&quot;https://github.com/aruZeta/QRgen&quot;</span>, <span class="ide">ecLevel</span><span class="op">=</span><span class="ide">qrECH</span>)</div></div>  </code></pre>
-<pre>  <code class="language-nim"><div class="line"><div class="line-content"><span class="ide">myQR</span><span class="op">.</span><span class="ide">renderImg</span>(<span class="str">&quot;#1d2021&quot;</span>,<span class="str">&quot;#98971a&quot;</span>,<span class="num">100</span>,<span class="num">100</span>,<span class="num">25</span>,<span class="ide">img</span><span class="op">=</span><span class="ide">readImage</span>(<span class="str">&quot;QRgen-logo.png&quot;</span>))</div></div>  </code></pre>
+<pre><code><span class="hljs-keyword">let</span> myQR = newQR(<span class="hljs-string">"https://github.com/aruZeta/QRgen"</span>, ecLevel=qrECH)</code></pre>
+<pre><code>myQR.renderImg(<span class="hljs-string">"#1d2021"</span>,<span class="hljs-string">"#98971a"</span>,<span class="hljs-number">100</span>,<span class="hljs-number">100</span>,<span class="hljs-number">25</span>,img=readImage(<span class="hljs-string">"QRgen-logo.png"</span>))</code></pre>
 <p align="center">
-<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/png-embed-example.png" style="max-width: 100%;" width="200px" height="200px" />
-</p>
-<p><code>img</code> embeds an <code>Image</code> in the center of the generated QR code,
-so we can use pixie&apos;s <code>readImage</code> to read a PNG file, here a logo,
+<img src="https://github.com/aruZeta/QRgen/blob/main/share/img/png-embed-example.png" width="200px" loading="lazy" />
+</p><p><code>img</code> embeds an <code>Image</code> in the center of the generated QR code,
+so we can use pixie's <code>readImage</code> to read a PNG file, here a logo,
 and the result as you can see is the actual QRgen logo.</p>
 <hr />
 <p>Note that you can change the resolution of the generated image by setting
-<code>pixels</code> to a higher value, by default it&apos;s set to 512 pixels
+<code>pixels</code> to a higher value, by default it's set to 512 pixels
 (both width and height).</p>
 <hr />
-<h2>Documentation</h2>
+<h2 id="readme-documentation">Documentation</h2>
 <p>Check the <a href="https://aruzeta.github.io/QRgen/main/QRgen.html">docs</a> to
 know more about the main API.</p>
-<h2>More examples</h2>
-<p>Check my simple terminal app&apos;s code, <a href="https://github.com/aruZeta/QRterm">QRterm</a>,
-which uses this library to generate QR codes from your terminal, and also it&apos;s
+<h2 id="readme-more-examples">More examples</h2>
+<p>Check my simple terminal app's code, <a href="https://github.com/aruZeta/QRterm">QRterm</a>,
+which uses this library to generate QR codes from your terminal, and also it's
 <a href="https://github.com/aruZeta/QRterm/blob/main/src/generateLogo.nim">logo generator</a>.</p>
 <p>Also check
-<a href="https://github.com/aruZeta/QRgen/blob/main/src/generateRepoImages.nim">this repo&apos;s logo and its README images generator</a>.</p>
-<h2>License</h2>
+<a href="https://github.com/aruZeta/QRgen/blob/main/src/generateRepoImages.nim">this repo's logo and its README images generator</a>.</p>
+<h2 id="readme-license">License</h2>
 <p>Distributed under the MIT License. See <code>LICENSE</code> for more information.</p>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
 
-                
-                    <p> <a href="https://github.com/aruZeta/QRgen">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>

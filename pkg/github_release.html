@@ -1,258 +1,370 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Nim Package Directory</title>
-  <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAUAAAAF////AP///wD///8A////AP///wD///8A////AP///wD///8A////AAAAAAIAAABbAAAAlQAAAKIAAACbAAAAmwAAAKIAAACVAAAAWwAAAAL///8A////AP///wD///8A////AAAAABQAAADAAAAAYwAAAA3///8A////AP///wD///8AAAAADQAAAGMAAADAAAAAFP///wD///8A////AP///wAAAACdAAAAOv///wD///8A////AP///wD///8A////AP///wD///8AAAAAOgAAAJ3///8A////AP///wAAAAAnAAAAcP///wAAAAAoAAAASv///wD///8A////AP///wAAAABKAAAAKP///wAAAABwAAAAJ////wD///8AAAAAgQAAABwAAACIAAAAkAAAAJMAAACtAAAAFQAAABUAAACtAAAAkwAAAJAAAACIAAAAHAAAAIH///8A////AAAAAKQAAACrAAAAaP///wD///8AAAAARQAAANIAAADSAAAARf///wD///8AAAAAaAAAAKsAAACk////AAAAADMAAACcAAAAnQAAABj///8A////AP///wAAAAAYAAAAGP///wD///8A////AAAAABgAAACdAAAAnAAAADMAAAB1AAAAwwAAAP8AAADpAAAAsQAAAE4AAAAb////AP///wAAAAAbAAAATgAAALEAAADpAAAA/wAAAMMAAAB1AAAAtwAAAOkAAAD/AAAA/wAAAP8AAADvAAAA3gAAAN4AAADeAAAA3gAAAO8AAAD/AAAA/wAAAP8AAADpAAAAtwAAAGUAAAA/AAAA3wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAADfAAAAPwAAAGX///8A////AAAAAEgAAADtAAAAvwAAAL0AAADGAAAA7wAAAO8AAADGAAAAvQAAAL8AAADtAAAASP///wD///8A////AP///wD///8AAAAAO////wD///8A////AAAAAIcAAACH////AP///wD///8AAAAAO////wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AAD4HwAA7/cAAN/7AAD//wAAoYUAAJ55AACf+QAAh+EAAAAAAADAAwAA4AcAAP5/AAD//wAA//8AAA=="/>
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="New and updated Nim packages" href="https://nimble.directory/packages.xml">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>github_release · Nim Package Directory</title>
+  <meta name="description" content="github-release package">
+  <link rel="canonical" href="https://nimble.eu.org/pkg/github_release.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nim Directory">
+  <meta property="og:title" content="github_release · Nim Package Directory">
+  <meta property="og:description" content="github-release package">
+  <meta property="og:url" content="https://nimble.eu.org/pkg/github_release.html">
+  <meta property="og:image" content="https://nimble.eu.org/previews/pkg/github_release.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="github_release · Nim Package Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="github_release · Nim Package Directory">
+  <meta name="twitter:description" content="github-release package">
+  <meta name="twitter:image" content="https://nimble.eu.org/previews/pkg/github_release.jpg">
+  <meta name="twitter:image:alt" content="github_release · Nim Package Directory">
+  <link rel="icon" href="/img/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/highlite.css">
-  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-  <script type="text/javascript" src="/js/app.js"></script>
+  
+  <script src="/js/app.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top py-3">
-  <div class="container">
-    <a href="/" class="logo fw-500 display-1 text-black text-decoration-none navbar-brand"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item mx-2">
-          <a href="https://nim-lang.org/" class="nav-link">What's Nim?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="/about.html" class="nav-link">What's Nimble?</a>
-        </li>
-        <li class="nav-item mx-2">
-          <a href="https://github.com/nim-lang/packages/" class="nav-link">Publish your package</a>
-        </li>
-        <!-- TODO: replace with something different -->
-        <li class="nav-item ms-3">
-          <a class="nav-link" href="https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-        </li>
-        <li class="nav-item ms-3">
-          <a class="nav-link theme-switcher-btn" id="darkmode" onclick="toggle_dark_mode()" href="#">
-            <span id="light-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </span>
-            <span id="dark-mode-icon">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            </span>
-          </a>
-        </li>
-      </ul>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img alt="" src="/img/crown.svg" width="30" height="30">Nim Directory</a>
+      <nav aria-label="Main" id="nav">
+        <a href="/?nimony=1" id="nimony-link">Nimony</a>
+        <a href="/analytics.html" id="analytics-link">Ecosystem</a>
+        <a href="/about.html" id="about-link">About</a>
+        <a href="https://github.com/nim-lang/packages/" class="publish">Submit a package <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+      </nav>
+      <button class="icon-button" id="theme" type="button" aria-label="Toggle dark theme">
+        <svg class="icon moon"><use href="/img/icons.svg#moon"/></svg>
+        <svg class="icon sun"><use href="/img/icons.svg#sun"/></svg>
+      </button>
+      <button class="icon-button" id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg class="icon"><use href="/img/icons.svg#menu"/></svg>
+      </button>
     </div>
-  </div>
-</nav>
-
-<div class="content">
-  <div class="container">
-    <div class="container pt-10">
-        <h3 class="mb-3 fw-bold display-6 pt-4">github_release</h3>
-        <p class="tags">
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">github</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">release</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">upload</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">create</button></a>
-                </span>
-            
-                <span class="tag">
-                    <button class="btn-tag pkg-btn-tag">delete</button></a>
-                </span>
-            
-        </p>
-        
-            <p class="pkg-desc">github-release package</p>
-        
-        <a title="Copy" onclick="document.querySelector('#cmd').select();document.execCommand('copy');"
-            alt="Copy on clipboard">
-            <i class="fa fa-copy"></i>
-        </a>
-        <input id="cmd" onclick="this.select();" value="nimble install github_release" readonly="">
-        <br>
-        <small style="font-size: 0.8rem;">Need help? Read <a
-                href="https://github.com/nim-lang/nimble#creating-packages">Nimble</a></small>
+  </header>
+  <main class="wrap" id="main">
+    
+  <a class="back" id="back" href="/">← All packages</a>
+  <section class="package-heading" data-pagefind-body data-pagefind-meta="pid:github_release"
+           data-pagefind-sort="catalog:866" data-pagefind-filter="catalogId:d6b32d65c31c19a2ba9eec99e33870ab4800e69f35376c676b0349ec1b58d922">
+    <div class="title-line">
+      <h1 data-pagefind-weight="5">github_release</h1>
+      <span class="version">0.1.0</span>
+      
+      
     </div>
-
-    <div class="container row pt-4" id="pkg-content">
-        <div class="col-8 box rounded p-3" id="readme-section">
+    <p>github-release package</p>
+    <div class="tags">
+      
+        <a class="tag" href="/?tag=github">github</a>
+      
+        <a class="tag" href="/?tag=release">release</a>
+      
+        <a class="tag" href="/?tag=upload">upload</a>
+      
+        <a class="tag" href="/?tag=create">create</a>
+      
+        <a class="tag" href="/?tag=delete">delete</a>
+      
+    </div>
+  </section>
+  <div class="package-layout">
+    <aside aria-label="Package details">
+      <section class="details">
+        
+          <div class="install-choice" role="radiogroup" aria-labelledby="install-title">
+            <h2 id="install-title">Install with</h2>
+            <input class="visually-hidden" type="radio" name="installer" id="use-nimble" value="nimble" checked>
+            <label for="use-nimble">Nimble</label>
+            <input class="visually-hidden" type="radio" name="installer" id="use-atlas" value="atlas">
+            <label for="use-atlas">Atlas</label>
             
-                <document><h1>github-release</h1>
+          </div>
+          <div class="atlas-install">
+            <div class="command">
+              <input id="atlas-cmd" readonly aria-label="Atlas command" value="atlas use github_release">
+              <button type="button" class="icon-button" data-copy="atlas-cmd" aria-label="Copy Atlas command">
+                <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+              </button>
+            </div>
+            <p>Run in your project to add a dependency to its <code>.nimble</code> file.</p>
+          </div>
+        
+        
+          <div class="command">
+            <input id="cmd" readonly aria-label="Install command" value="nimble install github_release">
+            <button type="button" id="copy" class="icon-button" data-copy="cmd" aria-label="Copy install command">
+              <svg class="icon"><use href="/img/icons.svg#copy"/></svg>
+            </button>
+          </div>
+        
+        
+        <span role="status" id="copy-result"></span>
+        <div class="project-links">
+          <a href="https://github.com/kdheepak/github-release">Repository <svg class="icon"><use href="/img/icons.svg#external"/></svg></a>
+          
+          
+        </div>
+      </section>
+      <details class="metadata" open>
+        <summary>Package details</summary>
+        <dl data-pagefind-body>
+          <dt>Author</dt> <dd>Dheepak Krishnamurthy</dd>
+          <dt>Owner</dt> <dd>kdheepak</dd>
+          <dt>License</dt> <dd>MIT</dd>
+          <dt>Last commit</dt> <dd>2018-10-04</dd>
+          <dt>Stars</dt> <dd>14</dd>
+          <dt>Asset downloads</dt> <dd><a href="#releases">474</a></dd>
+          <dt>Forks</dt> <dd>0</dd>
+          <dt>Latest release</dt> <dd><a href="https://github.com/kdheepak/github-release/releases/tag/v0.1.4">v0.1.4</a></dd>
+          <dt>Manifest</dt> <dd><a href="https://github.com/kdheepak/github-release/blob/HEAD/github_release.nimble">github_release.nimble</a></dd>
+          
+        </dl>
+      </details>
+      
+        <details class="related">
+          <summary>Requirements (2)</summary>
+          <ul data-pagefind-body>
+            
+              <li><a href="/pkg/nim.html">nim &gt;= 0.19.0</a></li>
+            
+              <li><a href="/pkg/cligen.html">cligen#head</a></li>
+            
+          </ul>
+        </details>
+      
+      
+    </aside>
+    <section class="readme-panel" aria-label="Package information">
+      <nav class="package-nav" aria-label="Package sections">
+        <a href="#readme">README</a>
+        
+          <a href="#activity">Activity</a>
+          <a href="#releases">Releases <span>7</span></a>
+        
+        <a href="https://github.com/kdheepak/github-release/blob/HEAD/README.md" class="source-link" aria-label="View README source">Source ↗</a>
+      </nav>
+      <section id="activity" class="repo-panel" aria-label="Repository activity">
+  <dl class="repo-metrics">
+    <div><dt>Stars</dt><dd><a href="https://github.com/kdheepak/github-release/stargazers">14</a></dd></div>
+    <div><dt>Forks</dt><dd><a href="https://github.com/kdheepak/github-release/forks">0</a></dd></div>
+    <div><dt>Open issues</dt><dd><a href="https://github.com/kdheepak/github-release/issues">6</a></dd></div>
+    <div><dt>Open PRs</dt><dd><a href="https://github.com/kdheepak/github-release/pulls">0</a></dd></div>
+  </dl>
+  <p>Repository created 2018-10-03. <a href="/about.html#statistics">How stats are collected</a></p>
+  
+    <p><a href="#releases">474 release asset downloads</a> · not Nimble, Atlas or pnak installs.</p>
+  
+  
+    <figure class="chart">
+      <figcaption>Stars added by year <span>Peak: 10</span></figcaption>
+      <p>Archived star events, not net growth. Excludes the current year.</p>
+      <svg viewBox="0 0 50 100" preserveAspectRatio="none" role="img" aria-label="Stars added by year. Peak: 10. Values below.">
+        
+          <rect x="1" y="0" width="8" height="100"><title>2018: 10</title></rect>
+        
+          <rect x="11" y="80" width="8" height="20"><title>2019: 2</title></rect>
+        
+          <rect x="21" y="80" width="8" height="20"><title>2020: 2</title></rect>
+        
+          <rect x="41" y="90" width="8" height="10"><title>2022: 1</title></rect>
+        
+      </svg>
+      <div class="axis"><span>2018</span><span>2022</span></div>
+      <details>
+        <summary>Show values</summary>
+        <dl><dt>2018</dt><dd>10</dd><dt>2019</dt><dd>2</dd><dt>2020</dt><dd>2</dd><dt>2022</dt><dd>1</dd></dl>
+      </details>
+    </figure>
+  
+  
+</section>
+
+  <section id="releases" class="repo-panel" aria-label="GitHub releases">
+    
+      <div class="download-summary">
+        <div>
+          <h2>Release file downloads</h2>
+          <strong>474</strong>
+          <span>All versions · all time</span>
+        </div>
+        
+          <svg viewBox="0 0 102 102" aria-hidden="true" class="split-chart">
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="90.29535864978902 100" stroke-dashoffset="0.0" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="2.742616033755274 100" stroke-dashoffset="-90.29535864978902" transform="rotate(-90 51 51)"/>
+            
+              <circle cx="51" cy="51" r="25" stroke-width="50" fill="none" pathLength="100" stroke-dasharray="6.962025316455696 100" stroke-dashoffset="-93.0379746835443" transform="rotate(-90 51 51)"/>
+            
+          </svg>
+          <dl class="split-key">
+            <div><dt>v0.1.4</dt><dd>90.3%</dd></div><div><dt>v0.1.3</dt><dd>2.7%</dd></div><div><dt>Other versions</dt><dd>7.0%</dd></div>
+          </dl>
+        
+      </div>
+      <p>GitHub release files only. Excludes automatic source archives and doesn’t measure installs.</p>
+    
+    <table class="releases">
+      <thead><tr><th>Version</th><th>Published</th><th>Downloads</th><th>Share</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://github.com/kdheepak/github-release/releases/tag/v0.1.4">v0.1.4</a><time datetime="2018-10-04">2018-10-04</time></td>
+          <td>2018-10-04</td>
+          <td>428</td>
+          <td>90.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/kdheepak/github-release/releases/tag/v0.1.3">v0.1.3</a><time datetime="2018-10-04">2018-10-04</time></td>
+          <td>2018-10-04</td>
+          <td>13</td>
+          <td>2.7%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/kdheepak/github-release/releases/tag/releases">releases</a><time datetime="2018-10-04">2018-10-04</time></td>
+          <td>2018-10-04</td>
+          <td>10</td>
+          <td>2.1%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/kdheepak/github-release/releases/tag/v0.1.2">v0.1.2</a><time datetime="2018-10-03">2018-10-03</time></td>
+          <td>2018-10-03</td>
+          <td>12</td>
+          <td>2.5%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/kdheepak/github-release/releases/tag/v0.1.1-alpha">v0.1.1-alpha</a><time datetime="2018-10-03">2018-10-03</time></td>
+          <td>2018-10-03</td>
+          <td>11</td>
+          <td>2.3%</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/kdheepak/github-release/releases/tag/v0.1.0">v0.1.0</a><time datetime="2018-10-03">2018-10-03</time></td>
+          <td>2018-10-03</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://github.com/kdheepak/github-release/releases/tag/v0.1.0-alpha">v0.1.0-alpha</a><time datetime="2018-10-03">2018-10-03</time></td>
+          <td>2018-10-03</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      
+      </tbody>
+    </table>
+    <p>— No asset count available. <a href="https://github.com/kdheepak/github-release/releases">All releases on GitHub ↗</a></p>
+  </section>
+
+
+      <article id="readme" class="readme" data-pagefind-body>
+        
+          <h1 id="readme-github-release">github-release</h1>
 <p><code>github-release</code> is a command line utility tool that allows you to easily manage your releases on GitHub.
 You can create releases, remove releases and upload files to existing releases using this tool.</p>
-<p>  <img src="./img/github-release.gif" style="max-width: 100%;" alt="" /></p>
+<p><img src="https://raw.githubusercontent.com/kdheepak/github-release/HEAD/img/github-release.gif" alt="" loading="lazy" /></p>
 <p><code>github-release</code> uses <a href="http://developer.github.com/v3/repos/releases">GitHub v3 API</a>.</p>
 <ul>
-<li>  <a href="#-setup"># Setup</a></li>
-<li>  <a href="#-create-a-release"># Create a release</a></li>
-<li>  <a href="#-remove-a-release"># Remove a release</a></li>
-<li>  <a href="#-upload-to-a-release"># Upload a file to a release</a></li>
-<li>  <a href="#-documentation"># Documentation</a></li>
+<li><a href="#readme--setup"># Setup</a></li>
+<li><a href="#readme--create-a-release"># Create a release</a></li>
+<li><a href="#readme--remove-a-release"># Remove a release</a></li>
+<li><a href="#readme--upload-to-a-release"># Upload a file to a release</a></li>
+<li><a href="#readme--documentation"># Documentation</a></li>
 </ul>
-<h3 />
+<h3 id="readme--setup"># Setup</h3>
 <p>You can download the latest binaries from <a href="https://github.com/kdheepak/github-release/releases">here</a>. Binaries are available for Windows, Mac and Linux.
 Additionally, you will need a GitHub Personal Access Token to manage your releases.
 Go to <a href="https://github.com/settings/tokens">this page</a> and click generate a new token, enter your password and select the necessary permissions. You may need just <code>repo</code> permissions on the token to manage your releases. Click Generate Token at the bottom of the screen and copy the token to a safe location. DO NOT SHARE THIS TOKEN ON THE INTERNET.</p>
-<p>Once you&apos;ve downloaded the binary, unzip it. On OSX for example, you can type the following in a command line to download and unzip the file.</p>
-<pre>  <code class="language-bash">curl -LO &apos;https://github.com/kdheepak/github-release/releases/download/v0.1.4/github-release-osx-amd64.tar.xz&apos;
-tar -xvf github-release-osx-amd64.tar.xz
-</code></pre>
+<p>Once you've downloaded the binary, unzip it. On OSX for example, you can type the following in a command line to download and unzip the file.</p>
+<pre><code>curl <span class="hljs-attr">-LO</span> <span class="hljs-string">'https://github.com/kdheepak/github-release/releases/download/v0.1.4/github-release-osx-amd64.tar.xz'</span>
+tar <span class="hljs-attr">-xvf</span> github-release-osx-amd64.tar.xz</code></pre>
 <p>You can run the command using the following:</p>
-<pre>  <code class="language-bash">./github-release-osx-amd64/github-release help
-</code></pre>
-<h3 />
-<p>The following will create a release named <code>v0.1.4</code> on a repo called <code>github-release</code> under the username <code>kdheepak</code> if it doesn&apos;t already exist.</p>
-<pre>  <code class="language-bash">github-release create -t $GITHUB_TOKEN -o kdheepak -r github-release --tag v0.1.4
-</code></pre>
+<pre><code>./github-release-osx-amd64/github-release <span class="hljs-built_in">help</span></code></pre>
+<h3 id="readme--create-a-release"># Create a release</h3>
+<p>The following will create a release named <code>v0.1.4</code> on a repo called <code>github-release</code> under the username <code>kdheepak</code> if it doesn't already exist.</p>
+<pre><code>github-release create <span class="hljs-attr">-t</span> <span class="hljs-variable">$GITHUB_TOKEN</span> <span class="hljs-attr">-o</span> kdheepak <span class="hljs-attr">-r</span> github-release <span class="hljs-attr">--tag</span> v0.1.4</code></pre>
 <p>Creating a release will also by default add a changelog based on all the commits from the previous tag to the most recent tag.</p>
-<p>  <img src="./img/screenshot-changelog.png" style="max-width: 100%;" alt="" /></p>
+<p><img src="https://raw.githubusercontent.com/kdheepak/github-release/HEAD/img/screenshot-changelog.png" alt="" loading="lazy" /></p>
 <p>You can specify any custom text by setting the <code>--body</code> flag in the command line.</p>
-<h3 />
+<h3 id="readme--remove-a-release"># Remove a release</h3>
 <p>The following will remove a release named <code>v0.1.4</code> on a repo called <code>github-release</code> under the username <code>kdheepak</code> if it exists.</p>
-<pre>  <code class="language-bash">github-release remove -t $GITHUB_TOKEN -o kdheepak -r github-release --tag v0.1.4
-</code></pre>
-<h3 />
+<pre><code>github-release remove <span class="hljs-attr">-t</span> <span class="hljs-variable">$GITHUB_TOKEN</span> <span class="hljs-attr">-o</span> kdheepak <span class="hljs-attr">-r</span> github-release <span class="hljs-attr">--tag</span> v0.1.4</code></pre>
+<h3 id="readme--upload-to-a-release"># Upload to a release</h3>
 <p>The following will upload the <code>./bin/github-release</code> file to a release named <code>v0.1.4</code> on a repo called <code>github-release</code> under the username <code>kdheepak</code> if there is no file already that exists by the same name and if the tag / release already exists.</p>
-<pre>  <code>github-release upload -t $GITHUB_TOKEN -o kdheepak -r github-release --tag v0.1.4 --file ./bin/githubr-release
+<pre><code>github-release upload -t $GITHUB_TOKEN -o kdheepak -r github-release --tag v0.1.4 --file ./bin/githubr-release
 </code></pre>
-<h3 />
-<pre>  <code class="language-bash">Usage:
+<h3 id="readme--documentation"># Documentation</h3>
+<pre><code>Usage:
   github-release subcommand [subcommand-opts &amp; args]
-where subcommand syntaxes are as follows:
+<span class="hljs-built_in">where</span> subcommand syntaxes are as follows:
 
   upload [required&amp;optional-params]
     Options(opt-arg sep :|=|spc):
-      -h, --help                       write this help to stdout
-      -t=, --token=  string  REQUIRED  set token
-      -o=, --owner=  string  REQUIRED  set owner
-      -r=, --repo=   string  REQUIRED  set repo
-      -f=, --file=   string  REQUIRED  set file
-      --tag=         string  REQUIRED  set tag
+      <span class="hljs-attr">-h</span>, <span class="hljs-attr">--help</span>                       write this <span class="hljs-built_in">help</span> to stdout
+      <span class="hljs-attr">-t</span>=, <span class="hljs-attr">--token</span>=  string  REQUIRED  <span class="hljs-built_in">set</span> token
+      <span class="hljs-attr">-o</span>=, <span class="hljs-attr">--owner</span>=  string  REQUIRED  <span class="hljs-built_in">set</span> owner
+      <span class="hljs-attr">-r</span>=, <span class="hljs-attr">--repo</span>=   string  REQUIRED  <span class="hljs-built_in">set</span> repo
+      <span class="hljs-attr">-f</span>=, <span class="hljs-attr">--file</span>=   string  REQUIRED  <span class="hljs-built_in">set</span> file
+      <span class="hljs-attr">--tag</span>=         string  REQUIRED  <span class="hljs-built_in">set</span> tag
 
   create [required&amp;optional-params]
     Options(opt-arg sep :|=|spc):
-      -h, --help                          write this help to stdout
-      -t=, --token=     string  REQUIRED  set token
-      -o=, --owner=     string  REQUIRED  set owner
-      -r=, --repo=      string  REQUIRED  set repo
-      --tag=            string  REQUIRED  set tag
-      --target_commit=  string  &quot;master&quot;  set target_commit
-      -n=, --name=      string  &quot;&quot;        set name
-      -b=, --body=      string  &quot;&quot;        set body
-      -d, --draft       bool    false     set draft
-      -p, --prerelease  bool    false     set prerelease
+      <span class="hljs-attr">-h</span>, <span class="hljs-attr">--help</span>                          write this <span class="hljs-built_in">help</span> to stdout
+      <span class="hljs-attr">-t</span>=, <span class="hljs-attr">--token</span>=     string  REQUIRED  <span class="hljs-built_in">set</span> token
+      <span class="hljs-attr">-o</span>=, <span class="hljs-attr">--owner</span>=     string  REQUIRED  <span class="hljs-built_in">set</span> owner
+      <span class="hljs-attr">-r</span>=, <span class="hljs-attr">--repo</span>=      string  REQUIRED  <span class="hljs-built_in">set</span> repo
+      <span class="hljs-attr">--tag</span>=            string  REQUIRED  <span class="hljs-built_in">set</span> tag
+      <span class="hljs-attr">--target_commit</span>=  string  <span class="hljs-string">"master"</span>  <span class="hljs-built_in">set</span> target_commit
+      <span class="hljs-attr">-n</span>=, <span class="hljs-attr">--name</span>=      string  <span class="hljs-string">""</span>        <span class="hljs-built_in">set</span> name
+      <span class="hljs-attr">-b</span>=, <span class="hljs-attr">--body</span>=      string  <span class="hljs-string">""</span>        <span class="hljs-built_in">set</span> body
+      <span class="hljs-attr">-d</span>, <span class="hljs-attr">--draft</span>       bool    <span class="hljs-literal">false</span>     <span class="hljs-built_in">set</span> draft
+      <span class="hljs-attr">-p</span>, <span class="hljs-attr">--prerelease</span>  bool    <span class="hljs-literal">false</span>     <span class="hljs-built_in">set</span> prerelease
 
   remove [required&amp;optional-params]
     Options(opt-arg sep :|=|spc):
-      -h, --help                       write this help to stdout
-      -t=, --token=  string  REQUIRED  set token
-      -o=, --owner=  string  REQUIRED  set owner
-      -r=, --repo=   string  REQUIRED  set repo
-      --tag=         string  REQUIRED  set tag
+      <span class="hljs-attr">-h</span>, <span class="hljs-attr">--help</span>                       write this <span class="hljs-built_in">help</span> to stdout
+      <span class="hljs-attr">-t</span>=, <span class="hljs-attr">--token</span>=  string  REQUIRED  <span class="hljs-built_in">set</span> token
+      <span class="hljs-attr">-o</span>=, <span class="hljs-attr">--owner</span>=  string  REQUIRED  <span class="hljs-built_in">set</span> owner
+      <span class="hljs-attr">-r</span>=, <span class="hljs-attr">--repo</span>=   string  REQUIRED  <span class="hljs-built_in">set</span> repo
+      <span class="hljs-attr">--tag</span>=         string  REQUIRED  <span class="hljs-built_in">set</span> tag
 
   logs [optional-params]
     Options(opt-arg sep :|=|spc):
-      -h, --help                write this help to stdout
-      -p, --pretty  bool  true  set pretty
+      <span class="hljs-attr">-h</span>, <span class="hljs-attr">--help</span>                write this <span class="hljs-built_in">help</span> to stdout
+      <span class="hljs-attr">-p</span>, <span class="hljs-attr">--pretty</span>  bool  <span class="hljs-literal">true</span>  <span class="hljs-built_in">set</span> pretty
 
   version [optional-params]
     Options(opt-arg sep :|=|spc):
-      -h, --help                write this help to stdout
-      -p, --pretty  bool  true  set pretty
-</code></pre>
-</document>
-            
-        </div>
-        <div class="col-3" id="meta-section">
-            <div class="container box rounded p-3">
-                
-                    <p>
-                        <strong>Licence:</strong>
-                        MIT
-                    </p>
-                
+      <span class="hljs-attr">-h</span>, <span class="hljs-attr">--help</span>                write this <span class="hljs-built_in">help</span> to stdout
+      <span class="hljs-attr">-p</span>, <span class="hljs-attr">--pretty</span>  bool  <span class="hljs-literal">true</span>  <span class="hljs-built_in">set</span> pretty</code></pre>
 
-                
-                    <p> <a href="https://github.com/kdheepak/github-release">Project website</a> </p>
-                
-
-                
-            </div>
-        </div>
-    </div>
-</div>
-</div>
-
-<footer class="pt-10 px-3">
-  <div class="container pt-4">
-    <div class="row mb-4">
-      <div class="col-lg-3">
-        <h4 class="h5">Getting started with Nim</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://learnxinyminutes.com/docs/nim/">Learn Nim in 5 minutes</a></li>
-          <li><a class="text-decoration-none" href="https://nim-by-example.github.io/">Nim by Example</a></li>
-          <li><a class="text-decoration-none" href="https://play.nim-lang.org/">Official Playground</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Official Tutorials</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut1.html">General Tutorial</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut2.html">Advanced Features</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tut3.html">Macros and Metaprogramming</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Nim for...</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-C-programmers">C programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers">Python programmers</a></li>
-          <li><a class="text-decoration-none" href="https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers">TypeScript programmers</a></li>
-        </ul>
-      </div>
-      <div class="col-lg-3">
-        <h4 class="h5">Documentation</h4>
-        <ul>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/lib.html">Standard Library</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/manual.html">Language Manual</a></li>
-          <li><a class="text-decoration-none" href="https://nim-lang.org/docs/tools.html">Tools Documentation</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-12 text-center mt-4 mx-auto">
-        <a href="#" class="d-block mb-3 mx-auto bw"></a>
-        <p class="text-muted">
-        Created in <a href="https://nim-lang.org/">Nim</a> on <a href="https://pages.github.com/">GitHub Pages</a>.
-        <a href="https://github.com/gabbhack/nimidirectory">Available</a>
-        under <a href="https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3">GPLv3</a>
-        </p>
-        <p class="text-muted">
-        Builded at 2025-01-15T01:27:22Z
-        </p>
-      </div>
-    </div>
+        
+      </article>
+    </section>
   </div>
-</footer>
-<script>
-</script>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Index updated 2026-12-23 05:30 UTC</span>
+      <a href="https://nim-lang.org/docs/learn.html">Learn Nim</a>
+      <a href="https://github.com/nim-lang/nimble">Nimble</a>
+      <a href="https://github.com/gabbhack/nimdirectory">Source on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>
