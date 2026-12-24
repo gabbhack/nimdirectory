@@ -77,7 +77,8 @@ GitHub GraphQL fetches metadata and file IDs for 30 packages at a time. Small se
 
 `checks` runs `npm audit --include=dev --audit-level=high` and `npm audit signatures --include=dev`
 after installation. Both require network access. High and critical findings, failed signature
-or provenance checks and network errors stop the build.
+or provenance checks and network errors stop the build. On pull requests, Dependency Review
+also checks changed dependencies in all scopes for high and critical vulnerabilities.
 
 ```sh
 npm run check  # TypeScript, type-aware Oxlint, Stylelint and Prettier
