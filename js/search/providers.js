@@ -103,7 +103,7 @@ export async function search(packages, query, view, current, paint) {
             }
             const index = await symbols();
             if (current())
-                result.api = searchSymbols(index, q).filter((s) => allowed.has(s.id) || (!filtered && s.id === 'std'));
+                result.api = searchSymbols(index, q, packages).filter((s) => allowed.has(s.id) || (!filtered && s.id === 'std'));
         });
     }
     if (view === 'examples') {

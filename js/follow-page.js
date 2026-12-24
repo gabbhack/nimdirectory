@@ -122,8 +122,13 @@ export function createView({ save, unfollow, report }) {
         function mark(ids) {
             save((data) => {
                 for (const id of ids) {
-                    if (data.following[id] && index)
-                        Object.assign(data.following[id], index[id]);
+                    const seen = data.following[id], current = index?.[id];
+                    if (!seen || !current)
+                        continue;
+                    // An acknowledged newer date invalidates the previously known commit.
+                    if (!current.commit && current.updated > seen.updated)
+                        delete seen.commit;
+                    Object.assign(seen, current);
                 }
             }, 'Updates marked as seen.').catch(console.error);
         }

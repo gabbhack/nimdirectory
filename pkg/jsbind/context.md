@@ -43,7 +43,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [jsbind](https://nimble.eu.org/pkg/jsbind.md) | Selected | — | — | MIT | 2023-05-19 | 3
-[metacall](https://nimble.eu.org/pkg/metacall.md) | #bindings | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-23 | 0
+[metacall](https://nimble.eu.org/pkg/metacall.md) | #bindings | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-24 | 0
 [javascriptcore](https://nimble.eu.org/pkg/javascriptcore.md) | #bindings | — | >= 2.2.10 | MIT | 2026-10-28 | 1
 [nimes](https://nimble.eu.org/pkg/nimes.md) | #javascript | — | >= 0.12.0 | MPL | 2020-05-10 | 1
 

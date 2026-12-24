@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [arturo](https://nimble.eu.org/pkg/arturo.md) | Selected | v0.11.1 | — | MIT | 2026-12-24 | 0
-[metacall](https://nimble.eu.org/pkg/metacall.md) | #ruby | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-23 | 0
+[metacall](https://nimble.eu.org/pkg/metacall.md) | #ruby | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-24 | 0
 [vancode](https://nimble.eu.org/pkg/vancode.md) | #vm | — | >= 2.2.0 | LGPL-3.0-or-later | 2026-12-24 | 3
 [chronos](https://nimble.eu.org/pkg/chronos.md) | programming | — | >= 1.6.16 | Apache-2.0 | 2026-12-08 | 37
 

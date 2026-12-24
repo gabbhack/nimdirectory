@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [cppconst](https://nimble.eu.org/pkg/cppconst.md) | Selected | — | — | MIT | 2024-06-08 | 0
-[koichiro](https://nimble.eu.org/pkg/koichiro.md) | #cpp | v0.5.3 | >= 2.2.0 | Apache-2.0 | 2026-12-24 | 0
+[koichiro](https://nimble.eu.org/pkg/koichiro.md) | #cpp | v0.5.4 | >= 2.2.0 | Apache-2.0 | 2026-12-24 | 0
 [ffi](https://nimble.eu.org/pkg/ffi.md) | #cpp | — | >= 2.2.6 | MIT or Apache License 2.0 | 2026-12-21 | 1
 [fragments](https://nimble.eu.org/pkg/fragments.md) | #cpp | — | >= 0.19.2 | MIT | 2020-01-04 | 1
 

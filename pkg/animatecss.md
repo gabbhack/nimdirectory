@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [animatecss](https://nimble.eu.org/pkg/animatecss.md) | Selected | — | >= 1.0.0 | MIT | 2021-11-08 | 0
-[metacall](https://nimble.eu.org/pkg/metacall.md) | #javascript | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-23 | 0
+[metacall](https://nimble.eu.org/pkg/metacall.md) | #javascript | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-24 | 0
 [nodejs](https://nimble.eu.org/pkg/nodejs.md) | #javascript | — | >= 1.0.0 | MIT | 2026-12-16 | 1
 [nimview](https://nimble.eu.org/pkg/nimview.md) | #javascript | 0.4.2 | >= 1.4.8 | MIT | 2026-11-05 | 0
 

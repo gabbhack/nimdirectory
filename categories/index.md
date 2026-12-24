@@ -46,7 +46,7 @@ Nim Directory · 2026-12-24 UTC. Counts include Nimony projects.
 - [F](https://nimble.eu.org/categories/by-letter/f.md): 180 categories
 - [G](https://nimble.eu.org/categories/by-letter/g.md): 179 categories
 - [H](https://nimble.eu.org/categories/by-letter/h.md): 132 categories
-- [I](https://nimble.eu.org/categories/by-letter/i.md): 174 categories
+- [I](https://nimble.eu.org/categories/by-letter/i.md): 175 categories
 - [J](https://nimble.eu.org/categories/by-letter/j.md): 53 categories
 - [K](https://nimble.eu.org/categories/by-letter/k.md): 52 categories
 - [L](https://nimble.eu.org/categories/by-letter/l.md): 193 categories

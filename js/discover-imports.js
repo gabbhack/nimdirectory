@@ -1,4 +1,4 @@
-import { identifier } from "./discover-search.js";
+import { identifier } from "./package-id.js";
 // Public modules shipped with the catalogue's Nim 2.4 toolchain. A bare name
 // can also belong to a package, while an explicit std/ path is unambiguous.
 const standard = new Set(`algorithm appdirs assertions async asyncdispatch asyncfile asyncfutures

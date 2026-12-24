@@ -1,5 +1,5 @@
+import { identifier } from "./package-id.js";
 const lower = (value) => (value || '').toLowerCase();
-export const identifier = (name) => lower(name).replaceAll('_', '');
 export const nimVersion = /^\d{1,6}(?:\.\d{1,6}){0,2}$/;
 function compare(a, b) {
     const x = a.split('.'), y = b.split('.');
@@ -166,7 +166,11 @@ export function rankPackages(text, packages, fuzzy = [], api = [], readme = []) 
     }
     for (const p of packages) {
         const tags = p.tags.map(lower);
-        if (identifier(p.name) === exact)
+        if (p.id === text)
+            add(p, -2);
+        else if (p.aliases?.includes(text))
+            add(p, -1);
+        else if (identifier(p.name) === exact)
             add(p, 0);
         else if (p.aliases?.some((a) => identifier(a) === exact))
             add(p, 1);
