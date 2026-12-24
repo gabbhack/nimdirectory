@@ -96,6 +96,7 @@ export interface Package {
   nimony: boolean;
   unlisted: boolean;
   hasManifest: boolean;
+  uncertainAdoption?: boolean;
   activeDependents?: number;
   externalDependents?: number | null;
   externalOwners?: number | null;
@@ -231,8 +232,9 @@ export function directDependencies(dependencies: Dependency[]) {
   return { resolved, unresolved };
 }
 
-export function parsePackages(records: PackageRecord[]) {
+export function parsePackages(records: PackageRecord[], unavailable: PackageRecord[] = []) {
   const packages = records.filter((row) => row.alias == null).map(normalize);
+  const failedSiblings = new Set(unavailable.map((p) => sibling(p.owner ?? '', p.name)));
   const byName = new Map<string, Package>(),
     byUrl = new Map<string, Package | null>(),
     byOwner = new Map<string, Package | null>();
@@ -292,11 +294,14 @@ export function parsePackages(records: PackageRecord[]) {
 
     for (const dep of p.dependencies) {
       const url = dependencyUrl(dep);
-      const local = p.nimony && byOwner.get(sibling(p.owner, dep.name));
+      const localKey = p.nimony && sibling(p.owner, dep.name);
+      const local = localKey && byOwner.get(localKey);
       const target = url ? byUrl.get(repositoryKey(url)) : local || lookup(dep.name);
       if (target && target !== p) {
         dep.id = dep.resolvedId = target.id;
         if (target.id.toLowerCase() === 'nim') dep.kind = 'compiler';
+        if (dep.kind === 'package' && localKey && !local && failedSiblings.has(localKey))
+          target.uncertainAdoption = true;
       }
     }
     const { resolved, unresolved } = directDependencies(p.dependencies);
