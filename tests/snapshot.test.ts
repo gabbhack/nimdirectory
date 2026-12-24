@@ -153,6 +153,17 @@ test('snapshot counts must include distinct unresolved requirements even when th
   );
   const [app] = snapshot.packages;
   assert.equal(app.unresolvedDirect, 2);
+  const [first, second] = app.dependencies;
+  for (const change of [
+    { text: 'other' },
+    { name: first.name },
+    { kind: 'compiler' as const },
+    { constraint: '> 1' },
+  ]) {
+    app.dependencies[1] = { ...second, ...change };
+    assert.throws(() => decodeSnapshot(snapshot, origin), /Invalid snapshot edge/);
+  }
+  app.dependencies[1] = second;
   app.declaredDirect = app.unresolvedDirect = 0;
   assert.throws(() => decodeSnapshot(snapshot, origin), /Invalid snapshot package/);
 });
