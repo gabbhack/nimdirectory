@@ -12,6 +12,17 @@ declare global {
   }
 }
 
+const read = (file: string) => readFileSync(file, 'utf8');
+assert(read('dist/index.html').includes('<script src="/js/app.js"></script>'));
+assert.match(read('dist/js/app.js'), /^["']use strict["'];\S/);
+assert.match(read('dist/js/search/providers.js'), /from["']\.\/catalog\.js["']/);
+assert(read('dist/css/style.css').length < read('static/css/style.css').length);
+const highlighter = read('dist/js/highlight-nim.js');
+assert(highlighter.includes(read('node_modules/highlight.js/LICENSE')));
+assert(highlighter.length < read('node_modules/highlight.js/lib/core.js').length);
+assert.equal(read('dist/js/fuse.js'), read('node_modules/fuse.js/dist/fuse.basic.min.mjs'));
+assert.match(read('dist/js/revisions.js'), /^export const revisions = \{/);
+
 verifyMarkdown();
 
 // Run against built HTML, including our actual CSP, Pagefind WASM and local assets.
