@@ -12,6 +12,7 @@ import {
   type ImportPackage,
 } from '../src/browser/discover-imports.ts';
 import { searchExamples, similarExamples } from '../src/browser/discover-examples.ts';
+import { resolvePackageId } from '../src/browser/package-id.ts';
 
 const pkg = (name: string, data: Partial<Package> = {}) => ({ id: name, name, tags: [], ...data });
 const modulePkg = (
@@ -38,6 +39,56 @@ test('an exact name, alias and tags beat substrings, API, README and typo matche
   const web = pkg('web', { tags: ['web', 'framework'] });
   const game = pkg('engine', { tags: ['framework'] });
   assert.deepEqual(rankPackages('web framework', [game, web], [], [], []), [web]);
+});
+
+test('exact package IDs and aliases survive normalized collisions in either catalogue order', () => {
+  const upper = pkg('Lib', { aliases: ['Old'], stars: 100 });
+  const lower = pkg('lib', { aliases: ['old'], stars: 1 });
+  const extra = pkg('lib', { id: 'nimony~team~lib' });
+  assert.deepEqual(rankPackages(extra.id, [upper, lower, extra]), [extra]);
+  const pair = [upper, lower];
+  for (const packages of [pair, pair.toReversed()]) {
+    const examples = packages.map(({ id }) => ({ id: id + '-1', package: id, code: 'draw()', imports: [] }));
+    const symbols = packages.map(({ id }) => ({ id, kind: 'proc', name: 'draw', url: '#' }));
+    assert.equal(rankPackages('lib', packages)[0], lower);
+    assert.equal(rankPackages('old', packages)[0], lower);
+    assert.equal(resolvePackageId('Old', packages), 'Lib');
+    assert.equal(resolvePackageId('old', packages), 'lib');
+    assert.equal(resolvePackageId('OLD', packages), undefined);
+    assert.deepEqual(
+      searchExamples(examples, { package: 'lib' }),
+      examples.filter((e) => e.package === 'lib'),
+    );
+    assert.deepEqual(
+      searchSymbols(symbols, 'Lib::draw'),
+      symbols.filter((s) => s.id === 'Lib'),
+    );
+    assert.deepEqual(searchExamples(examples, { package: 'LIB' }), []);
+    assert.deepEqual(searchSymbols(symbols, 'LIB::draw'), []);
+    assert.deepEqual(
+      searchExamples(
+        examples.filter((e) => e.package === 'lib'),
+        { package: 'Lib' },
+        packages,
+      ),
+      [],
+    );
+    assert.deepEqual(
+      searchSymbols(
+        symbols.filter((s) => s.id === 'lib'),
+        'Lib::draw',
+        packages,
+      ),
+      [],
+    );
+  }
+  assert.equal(resolvePackageId('OLD', [lower]), 'lib');
+  assert.equal(resolvePackageId('team/lib', [{ ...extra, label: 'team/lib' }]), extra.id);
+  const std = { id: 'std', kind: 'proc', name: 'draw', url: '#' };
+  const upperStd = { ...std, id: 'Std' };
+  assert.deepEqual(searchSymbols([std, upperStd], 'Std::draw', [upperStd]), [upperStd]);
+  assert.deepEqual(searchSymbols([std], 'STD::draw', []), [std]);
+  assert.deepEqual(searchSymbols([std], 'Std::draw', [upperStd]), []);
 });
 
 test('inline operators compose with each other and URL controls without changing API syntax', () => {

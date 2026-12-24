@@ -1,5 +1,6 @@
 import { searchSymbols, type ApiSymbol } from './docs-search.ts';
 import { nimCode } from './nim-code.ts';
+import { fullCatalog, symbols } from './search/catalog.ts';
 
 const query = document.querySelector<HTMLInputElement>('#docs-query')!;
 const results = document.querySelector('#docs-results');
@@ -31,9 +32,10 @@ if (results) {
     query.value = term;
     status.textContent = 'Searching APIs…';
     try {
-      const response = await fetch('/js/symbols.json');
-      if (!response.ok) throw Error();
-      matches = searchSymbols(await response.json(), term);
+      const index = await symbols();
+      const [scope] = term.split('::', 1);
+      const needsCatalog = term.includes('::') && !index.some((s) => s.id === scope);
+      matches = searchSymbols(index, term, needsCatalog ? await fullCatalog() : undefined);
       show();
       more.addEventListener('click', show);
     } catch {

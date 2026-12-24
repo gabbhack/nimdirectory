@@ -54,7 +54,13 @@ const repository = {
 };
 const fields = {
   method: count,
-  archive: Schema.optional(Schema.Struct({ through: count, years: Schema.Record(Schema.String, counts) })),
+  archive: Schema.optional(
+    Schema.Struct({
+      through: count,
+      years: Schema.Record(Schema.String, counts),
+      stale: Schema.optional(list(Schema.String)),
+    }),
+  ),
   packages: Schema.Record(
     Schema.String,
     Schema.Struct({

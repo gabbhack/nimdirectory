@@ -305,6 +305,8 @@ function readMetadata(batch: SourcePackage[], previous: SourceCache, data: GitHu
     const value = data[`p${i}`];
     if (value === null || decodeVisibility(value).visibility !== 'PUBLIC') continue;
     const repo = decodeMetadata(value);
+    // A cached topic hit can have been archived since the last successful search.
+    if (pkg.unlisted && repo.isArchived) continue;
     pkg.stars = repo.stargazerCount;
     pkg.forks = repo.forkCount;
     pkg.archived = repo.isArchived;

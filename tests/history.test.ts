@@ -16,6 +16,7 @@ import {
 } from '../scripts/history.ts';
 import { collectDetails, summarize } from '../scripts/maintenance.ts';
 import { updateHistory } from '../scripts/statistics.ts';
+import { delta, dependencyChanges } from '../scripts/insights-data.ts';
 
 test('only explicit initialization or a readable previous snapshot can start a publication', (t) => {
   const dir = mkdtempSync(join(tmpdir(), 'nim-history-'));
@@ -149,7 +150,7 @@ test('versioned graph tracks changes and monthly snapshots without treating a mi
   record('2026-01-08');
   record('2026-02-01');
   assert.equal(stats.registry?.length, 5);
-  assert.equal(stats.method, 3);
+  assert.equal(stats.method, 4);
   assert(!('activeDependents' in pkg));
   assert.equal(stats.compilers?.length, 2);
   assert.equal(stats.categories?.length, 2);
@@ -425,7 +426,7 @@ test('validateHistory allows normal compaction and same-day repair but rejects e
   assert.throws(() => validateHistory(previous, next, '2026-03-09'), /newer than/);
 });
 
-test('method 3 starts a new observation, even in a week already sampled with method 2', () => {
+test('a new extraction method starts a new observation, even in a week already sampled with method 2', () => {
   const packages = parsePackages([{ name: 'lib', hasManifest: true }]);
   const previous: Stats = {
     history: {},
@@ -438,13 +439,37 @@ test('method 3 starts a new observation, even in a week already sampled with met
   validateHistory(previous, stats, ctx.day);
   assert.deepEqual(stats.packages?.lib.weekly, [
     ['2026-03-02', 3, 2, 1, 2],
-    ['2026-03-03', 0, 0, null, 3],
+    ['2026-03-03', 0, 0, null, 4],
   ]);
   assert.deepEqual(stats.packages?.lib.graph, [
     ['2026-03-02', ['old'], 2],
-    ['2026-03-03', [], 3],
+    ['2026-03-03', [], 4],
   ]);
   assert.deepEqual(updatePackageHistory({ ...ctx, stats }).stats, stats);
+});
+
+test('newly readable requirements do not count as growth against the previous parser', () => {
+  const packages = parsePackages([{ name: 'lib' }, { name: 'app', hasManifest: true, requires: ['lib'] }]);
+  const previous: Stats = {
+    history: {},
+    observed: 0,
+    method: 3,
+    packages: {
+      lib: { weekly: [['2026-03-01', 0, 0, null, 3]] },
+      app: { weekly: [['2026-03-01', 0, 0, null, 3]], graph: [['2026-03-01', [], 3]] },
+    },
+  };
+  const day = '2026-03-02';
+  const { stats } = updatePackageHistory({
+    day,
+    packages,
+    byId: new Map(packages.map((p) => [p.id, p])),
+    stats: previous,
+  });
+  validateHistory(previous, stats, day);
+  assert.deepEqual(stats.packages?.app.graph?.at(-1), [day, ['lib'], 4]);
+  assert.equal(dependencyChanges(stats).size, 0);
+  assert.equal(delta(stats.packages?.lib.weekly, day, day, 1, true), null);
 });
 
 test('reject invalid, future or truncated baselines and invalid initial outputs', () => {

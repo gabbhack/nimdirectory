@@ -44,6 +44,17 @@ test('brief context bounds the README; download includes the complete text and o
   assert.match(full, /END\n```\n\n# one 1\.0 API/);
 });
 
+test('package cards and context disclose cached manifests even without a timestamp', () => {
+  const date = '2026-02-28T15:00:00Z';
+  for (const cachedManifestAt of [date, null, undefined]) {
+    const { brief, full } = packageMarkdown(context, { ...pkg, hasManifest: true, cachedManifestAt });
+    for (const text of [brief, full]) {
+      if (cachedManifestAt === undefined) assert.doesNotMatch(text, /Cached manifest/);
+      else assert.ok(text.includes('Cached manifest: ' + (cachedManifestAt ?? 'Date unknown')));
+    }
+  }
+});
+
 test('unlisted Nimony projects never suggest the registry package with the same name', () => {
   const p: FeaturedPackage = { ...pkg, id: 'nimony~author~one', unlisted: true, nimony: true, pnakRequirements: [] };
   const text = packageMarkdown(context, p).brief;

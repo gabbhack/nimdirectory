@@ -86,6 +86,8 @@ export function indexRegistry(
   }
   const monthly = [];
   if (records.length) {
+    // Replay renames in commit order above, then count registrations by UTC date.
+    records.sort((a, b) => a.day.localeCompare(b.day));
     let i = 0,
       size = 0;
     for (
@@ -96,12 +98,14 @@ export function indexRegistry(
       let added = 0,
         removed = 0;
       while (records[i]?.day.slice(0, 7) === month) {
-        const event = records[i++];
+        const event = records[i];
         added += event.added.length;
         removed += event.removed.length;
-        size = event.size;
+        size += event.added.length - event.removed.length;
+        if (event.size !== size) records[i] = { ...event, size };
+        i++;
       }
-      monthly.push({ month, size, added, removed, net: added - removed });
+      monthly.push({ month, size: size < 0 ? null : size, added, removed, net: added - removed });
     }
   }
   return {
@@ -131,7 +135,15 @@ export function growth(registry: Registry, start: string, end: string) {
     count(change.added, 1);
     count(change.removed, -1);
   }
-  return { size, added, removed, owners, changes, tags, net: added.length - removed.length };
+  return {
+    size: size != null && size < 0 ? null : size,
+    added,
+    removed,
+    owners,
+    changes,
+    tags,
+    net: added.length - removed.length,
+  };
 }
 
 // Classify only an increase between two consecutive, numeric stable tags.

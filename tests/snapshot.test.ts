@@ -51,6 +51,22 @@ test('cached manifests remain readable without inventing graph changes or fresh 
   assert.equal(monday.stats.packages?.lib.weekly?.at(-1)?.[0], '2026-12-28');
 });
 
+test('an unreadable manifest on Monday cannot lock in a lost dependent for the week', async () => {
+  const rows = (text?: string) =>
+    decodeSources([{ name: 'lib' }, { name: 'app', manifest: { name: 'app.nimble', text } }]);
+  const current = rows('requires "lib"');
+  const sunday = await Effect.runPromise(prepareCatalog(current, '2026-12-27T00:00:00Z', undefined, false));
+  const monday = await Effect.runPromise(prepareCatalog(rows(), '2026-12-28T00:00:00Z', sunday.stats, false));
+  const tuesday = await Effect.runPromise(prepareCatalog(current, '2026-12-29T00:00:00Z', monday.stats, false));
+  assert.deepEqual(monday.stats.packages?.lib.weekly, sunday.stats.packages?.lib.weekly);
+  assert.equal(monday.stats.packages?.app.weekly?.at(-1)?.[0], '2026-12-28');
+  assert.deepEqual(tuesday.stats.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-29', 1]);
+  const absent = await Effect.runPromise(
+    prepareCatalog([{ name: 'lib' }, { name: 'app' }], '2026-12-28T00:00:00Z', sunday.stats, false),
+  );
+  assert.deepEqual(absent.stats.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 0]);
+});
+
 test('snapshot replay needs no source files, compiler or network and failed builds keep the last good input', async (t) => {
   const cwd = process.cwd();
   const root = mkdtempSync(join(tmpdir(), 'nim-build-'));

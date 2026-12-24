@@ -314,7 +314,18 @@ test('star archive retains missing repositories and earlier yearly counts throug
   const saved = { through: 2024, years: { 1: { 2024: 8 }, 2: { 2023: 1 } } };
   t.mock.method(globalThis, 'fetch', async () => new Response('["team/new",202407,1]\n["team/new",202501,7]'));
   const archive = await starEvents([{ id: 1, name: 'team/new', created: '2020-01-01' }], 2025, saved);
-  assert.deepEqual(archive, { through: 2025, years: { 1: { 2024: 8, 2025: 7 }, 2: { 2023: 1 } } });
+  assert.deepEqual(archive, { through: 2025, years: { 1: { 2024: 8, 2025: 7 }, 2: { 2023: 1 } }, stale: ['2'] });
+});
+
+test('a repository absent at year rollover gets its missing stars when it returns', async (t) => {
+  const saved = { through: 2024, years: { 2: { 2023: 1 } } };
+  const repos = [{ id: 2, name: 'team/back', created: '2020-01-01' }];
+  const calls = t.mock.method(globalThis, 'fetch', async () => new Response('["team/back",202501,7]'));
+  const missing = await starEvents([], 2025, saved);
+  const next = await starEvents(repos, 2025, missing);
+  assert.deepEqual(next, { through: 2025, years: { 2: { 2023: 1, 2025: 7 } } });
+  assert.deepEqual(await starEvents(repos, 2025, next), next);
+  assert.equal(calls.mock.callCount(), 1);
 });
 
 test('multiple packages in the same repository keep known tags and use one complete scan for totals', () => {

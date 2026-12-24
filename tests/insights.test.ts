@@ -91,6 +91,35 @@ test('registry history distinguishes alias renames, retagging, owner changes, re
   assert.deepEqual(growth(indexRegistry(undefined, day), '2026-02-01', day), {});
 });
 
+test('a backdated registry commit does not hide later months or reorder renames', () => {
+  const renamed = { ...lib, name: 'renamed' };
+  const events = registryEvents([
+    ['2026-01-04', [{ name: 'first' }]],
+    ['2026-02-01', [{ name: 'first' }, lib]],
+    ['2026-01-31', [{ name: 'first' }, renamed, { name: 'second' }]],
+    ['2026-03-01', [renamed, { name: 'second' }]],
+  ]);
+  const registry = indexRegistry({ events }, day);
+  assert.equal(registry.names.get('renamed')?.date, '2026-02-01');
+  assert.deepEqual(registry.summary.monthly, [
+    { month: '2026-01', size: 2, added: 2, removed: 0, net: 2 },
+    { month: '2026-02', size: 3, added: 1, removed: 0, net: 1 },
+    { month: '2026-03', size: 2, added: 0, removed: 1, net: -1 },
+  ]);
+  assert.equal(growth(registry, '2026-01-01', '2026-01-31').size, 2);
+});
+
+test('a removal dated before the first registration leaves a gap instead of a negative registry size', () => {
+  const events = registryEvents([
+    ['2026-02-01', [lib]],
+    ['2026-01-31', []],
+  ]);
+  const registry = indexRegistry({ events }, day);
+  assert.equal(registry.summary.monthly[0].size, null);
+  assert.equal(growth(registry, '2026-01-01', '2026-01-31').size, null);
+  assert.equal(registry.summary.monthly[1].size, 0);
+});
+
 test('release intervals stay within repositories and numeric upgrades ignore pre-releases', () => {
   const a = fixture({
     name: 'a',
