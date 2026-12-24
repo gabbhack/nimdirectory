@@ -159,6 +159,15 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
   const previous: Record<string, string[]> = Object.assign(Object.create(null), context.stats.hiddenDependencies);
   const hidden: Record<string, string[]> = Object.create(null);
   const uncertain = new Set<string>();
+  let absent: Map<string, string[]> | undefined;
+  // GitHub owner and repository spellings can change case independently of the public package ID.
+  function githubCandidates(name: string) {
+    absent ??= Map.groupBy(
+      [...Object.keys(packageHistory), ...Object.keys(previous)].filter((id) => !byId.has(id)),
+      (id) => id.toLowerCase(),
+    );
+    return absent.get(name.toLowerCase()) ?? [];
+  }
   // A cached requirement may resolve for the first time after its library is registered.
   function deferChanges(consumer: string, pending = new Set<string>()) {
     for (const id of previous[consumer] ?? []) pending.add(id);
@@ -166,8 +175,9 @@ export function updatePackageHistory<T extends HistoryContext>(context: T) {
     const pkg = byId.get(consumer);
     const former = [...(pkg?.aliases ?? [])];
     const repo = /^https:\/\/github\.com\/([^/]+)\/([^/]+)$/.exec(pkg?.url ?? '');
-    if (consumer.startsWith('nimony~')) former.push(consumer.split('~')[2]);
-    else if (repo && !pkg?.subdir) former.push(`nimony~${repo[1]}~${repo[2]}`);
+    if (consumer.startsWith('nimony~'))
+      former.push(...githubCandidates(consumer), ...githubCandidates(consumer.split('~')[2]));
+    else if (repo && !pkg?.subdir) former.push(...githubCandidates(`nimony~${repo[1]}~${repo[2]}`));
     for (const id of former) {
       if (byId.has(id)) continue;
       for (const target of previous[id] ?? []) pending.add(target);

@@ -251,11 +251,15 @@ test('a new consumer can identify an unavailable library before its first resolv
 test('a failed read during registration or a rename can hide an existing consumer', async () => {
   const lib = { name: 'lib' };
   const listed = { name: 'app', url: topic('app').url };
+  const mixed = { ...topic('App'), url: 'https://github.com/Team/App' };
   const renamed = { ...listed, name: 'newApp' };
   const manifest = { name: 'app.nimble', text: 'requires "lib"' };
   for (const [before, after] of [
     [topic('app'), listed],
+    [mixed, listed],
+    [mixed, topic('app')],
     [listed, topic('app')],
+    [listed, mixed],
     [listed, renamed],
   ]) {
     const registry = after === renamed ? [lib, { name: 'app', alias: renamed.name }] : [lib];
@@ -265,6 +269,7 @@ test('a failed read during registration or a rename can hide an existing consume
     const monday = await observeHistory(28, failed, sunday);
     const repeated = await observeHistory(29, failed, monday);
     assert.deepEqual(repeated.packages?.lib.weekly, sunday.packages?.lib.weekly);
+    assert.deepEqual(repeated.packages?.['nimony~Team~App']?.graph, sunday.packages?.['nimony~Team~App']?.graph);
     const recovered = await observeHistory(30, [...registry, { ...after, manifest }], repeated);
     assert.deepEqual(recovered.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-30', 1]);
     assert.equal(recovered.hiddenDependencies, undefined);
@@ -273,6 +278,28 @@ test('a failed read during registration or a rename can hide an existing consume
   const separate = { ...topic('app'), url: 'https://github.com/other/app', manifestLookupFailed: true };
   const monday = await observeHistory(28, [lib, listed, separate], sunday);
   assert.deepEqual(monday.packages?.lib.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 0]);
+});
+
+test('only absent registrations can explain an unreadable GitHub namesake', async () => {
+  const libraries = [{ name: 'lib' }, { name: 'other' }];
+  const sunday = await observeHistory(27, [
+    ...libraries,
+    { name: 'app', manifest: { name: 'app.nimble', text: 'requires "lib"' } },
+    { name: 'APP', manifest: { name: 'APP.nimble', text: 'requires "other"' } },
+  ]);
+  const failed = { ...topic('App'), manifestLookupFailed: true };
+  const ambiguous = await observeHistory(28, [...libraries, failed], sunday);
+  assert.deepEqual(ambiguous.packages, sunday.packages);
+  const active = await observeHistory(28, [...libraries, failed, { name: 'APP' }], sunday);
+  const alias = [
+    { name: 'app', alias: 'renamed' },
+    { name: 'renamed', manifestLookupFailed: true },
+  ];
+  const renamed = await observeHistory(28, [...libraries, ...alias], sunday);
+  for (const result of [active, renamed]) {
+    assert.deepEqual(result.packages?.lib.weekly, sunday.packages?.lib.weekly);
+    assert.deepEqual(result.packages?.other.weekly?.at(-1)?.slice(0, 2), ['2026-12-28', 0]);
+  }
 });
 
 test('a manifest alone can select a Nimony sibling over a registry alias', async () => {
