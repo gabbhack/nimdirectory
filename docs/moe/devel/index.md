@@ -2,7 +2,7 @@
 
 Reference: [moe](https://nimble.eu.org/docs/moe/devel/) · failed · 0 indexed declarations
 
-Commit: 9c45926cfc109a1c0a6f6b204a57b6968f042d12 · Compiler: unknown · Coverage: unknown
+Commit: b8628a85bd965c1d56db3f7932fba03d10349d4a · Compiler: unknown · Coverage: unknown
 
 Build diagnostic:
 

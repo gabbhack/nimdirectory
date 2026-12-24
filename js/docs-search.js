@@ -1,10 +1,12 @@
+import { identifier as fold, resolvePackageId } from "./package-id.js";
 const kindPrefix = /^(proc|func|type|method|iterator|template|macro|converter|const|let|var|module):(.*)$/i;
 export const apiQuery = (text) => text.includes('::') || text.includes('->') || kindPrefix.test(text);
-const fold = (input) => input.toLowerCase().replaceAll('_', '');
 // Rank style-insensitive Nim matches before broader text matches.
 // The first character remains significant under Nim's identifier rules.
-export function searchSymbols(symbols, text) {
+export function searchSymbols(symbols, text, packages) {
     const [scope, query] = text.includes('::') ? text.split('::', 2) : ['', text];
+    const candidates = packages && fold(scope) === 'std' ? [{ id: 'std' }, ...packages] : (packages ?? symbols);
+    const packageId = scope && resolvePackageId(scope, candidates);
     const kind = kindPrefix.exec(query);
     const field = kind?.[1].toLowerCase();
     const term = kind?.[2] ?? query;
@@ -12,7 +14,7 @@ export function searchSymbols(symbols, text) {
     const arrow = needle.split(/\s*->\s*/);
     const exact = [], partial = [];
     for (const sym of symbols) {
-        if (scope && fold(sym.id) !== fold(scope))
+        if (scope && sym.id !== packageId)
             continue;
         if (field && field !== 'module' && sym.kind !== field)
             continue;

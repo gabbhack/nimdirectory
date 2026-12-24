@@ -42,7 +42,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [jv](https://nimble.eu.org/pkg/jv.md) | Selected | — | >= 2.0.0 | MIT | 2025-05-01 | 0
-[metacall](https://nimble.eu.org/pkg/metacall.md) | #java | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-23 | 0
+[metacall](https://nimble.eu.org/pkg/metacall.md) | #java | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-24 | 0
 [treesitter\_java](https://nimble.eu.org/pkg/treesitter_java.md) | #java | — | — | MIT | 2019-07-18 | 0
 [nuwa\_sdk](https://nimble.eu.org/pkg/nuwa_sdk.md) | #build-tool | v0.4.4 | >= 1.6.0 | MIT | 2026-09-02 | 0
 

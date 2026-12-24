@@ -1,11 +1,12 @@
-import { identifier } from "./discover-search.js";
+import { identifier, resolvePackageId } from "./package-id.js";
 import { nimSource } from "./discover-imports.js";
-export function searchExamples(items, { q = '', package: pkg, example, function: fn, import: path } = {}) {
+export function searchExamples(items, { q = '', package: pkg, example, function: fn, import: path } = {}, packages) {
     const words = q.trim().split(/\s+/).filter(Boolean).map(identifier);
     const target = identifier(fn);
     const module = identifier(path);
+    const packageId = pkg && resolvePackageId(pkg, packages ?? items);
     return items.filter((row) => {
-        if ((example && row.id !== example) || (pkg && identifier(row.package) !== identifier(pkg)))
+        if ((example && row.id !== example) || (pkg && row.package !== packageId))
             return false;
         if (module && !row.imports.some((name) => identifier(name).includes(module)))
             return false;

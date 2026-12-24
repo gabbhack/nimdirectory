@@ -7,7 +7,7 @@ A declared compiler requirement is not evidence that a package builds or passes 
 - [fragments](https://nimble.eu.org/pkg/fragments.md): Our very personal collection of utilities · Nim >= 0.19.2
 - [treesitter\_cpp](https://nimble.eu.org/pkg/treesitter_cpp.md): Nim wrapper for C++ language support within tree-sitter
 - [cppclass](https://nimble.eu.org/pkg/cppclass.md): Syntax sugar which helps to define C++ classes from Nim. · Nim >= 1.0.0
-- [koichiro](https://nimble.eu.org/pkg/koichiro.md): Annotation-driven static memory-safety checker for C and C++. · stable v0.5.3 · Nim >= 2.2.0
+- [koichiro](https://nimble.eu.org/pkg/koichiro.md): Annotation-driven static memory-safety checker for C and C++. · stable v0.5.4 · Nim >= 2.2.0
 - [cppany](https://nimble.eu.org/pkg/cppany.md): A wrapper for C++'s std::any
 - [cpptuples](https://nimble.eu.org/pkg/cpptuples.md): A wrapper for C++'s std::tuple
 - [cppconst](https://nimble.eu.org/pkg/cppconst.md): Nim wrapper for C++ const-qualified types.

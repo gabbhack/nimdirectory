@@ -48,7 +48,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [ffi](https://nimble.eu.org/pkg/ffi.md) | Selected | — | >= 2.2.6 | MIT or Apache License 2.0 | 2026-12-21 | 1
-[metacall](https://nimble.eu.org/pkg/metacall.md) | #ffi | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-23 | 0
+[metacall](https://nimble.eu.org/pkg/metacall.md) | #ffi | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-24 | 0
 [nimts](https://nimble.eu.org/pkg/nimts.md) | #ffi | v0.4.0 | >= 2.0.0 | MIT | 2026-12-14 | 0
 [nimline](https://nimble.eu.org/pkg/nimline.md) | #ffi | — | >= 1.0.6 | MIT | 2020-02-19 | 0
 

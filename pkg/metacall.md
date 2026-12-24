@@ -19,7 +19,7 @@ Nimble: `nimble install metacall` · Atlas: `atlas use metacall`
 - Latest tag: v0.9.24
 - Development manifest: 0.1.0
 - Requires Nim: >= 1.6.0
-- Last commit date: 2026-12-23
+- Last commit date: 2026-12-24
 - Stars: 1843
 - Documentation: external
 
@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
-[metacall](https://nimble.eu.org/pkg/metacall.md) | Selected | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-23 | 0
+[metacall](https://nimble.eu.org/pkg/metacall.md) | Selected | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-24 | 0
 [ffi](https://nimble.eu.org/pkg/ffi.md) | #ffi | — | >= 2.2.6 | MIT or Apache License 2.0 | 2026-12-21 | 1
 [genny](https://nimble.eu.org/pkg/genny.md) | #python | 0.1.1 | >= 1.4.8 | MIT | 2026-11-15 | 0
 [arturo](https://nimble.eu.org/pkg/arturo.md) | #ruby | v0.11.1 | — | MIT | 2026-12-24 | 0

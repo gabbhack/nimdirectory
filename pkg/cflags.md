@@ -45,7 +45,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [cflags](https://nimble.eu.org/pkg/cflags.md) | Selected | — | >= 2.0.0 | MIT | 2023-08-14 | 0
-[metacall](https://nimble.eu.org/pkg/metacall.md) | #c | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-23 | 0
+[metacall](https://nimble.eu.org/pkg/metacall.md) | #c | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-24 | 0
 [ffi](https://nimble.eu.org/pkg/ffi.md) | #c | — | >= 2.2.6 | MIT or Apache License 2.0 | 2026-12-21 | 1
 [nimline](https://nimble.eu.org/pkg/nimline.md) | #c | — | >= 1.0.6 | MIT | 2020-02-19 | 0
 

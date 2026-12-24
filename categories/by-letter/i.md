@@ -71,6 +71,7 @@
 - [indie](https://nimble.eu.org/categories/indie.md): 1 packages
 - [inertiacube](https://nimble.eu.org/categories/inertiacube.md): 2 packages
 - [inference](https://nimble.eu.org/categories/inference.md): 1 packages
+- [inference-engine](https://nimble.eu.org/categories/inference-engine.md): 1 packages
 - [infinite](https://nimble.eu.org/categories/infinite.md): 1 packages
 - [influx](https://nimble.eu.org/categories/influx.md): 2 packages
 - [influxdb](https://nimble.eu.org/categories/influxdb.md): 2 packages

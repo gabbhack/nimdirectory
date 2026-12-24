@@ -44,7 +44,7 @@ Discovery hints only, not drop-in replacements. [Compare packages](https://nimbl
 Package | Match | Stable release | Requires Nim | License | Last commit | Used by
 --- | --- | --- | --- | --- | --- | ---
 [timsort2](https://nimble.eu.org/pkg/timsort2.md) | Selected | — | >= 1.6.6 | Apache-2.0 | 2022-09-11 | 0
-[metacall](https://nimble.eu.org/pkg/metacall.md) | #python | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-23 | 0
+[metacall](https://nimble.eu.org/pkg/metacall.md) | #python | v0.9.24 | >= 1.6.0 | Apache-2.0 | 2026-12-24 | 0
 [stalinsort](https://nimble.eu.org/pkg/stalinsort.md) | #sort | — | >= 1.0.0 | CC0-1.0 | 2020-10-06 | 0
 [NPython](https://nimble.eu.org/pkg/NPython.md) | #python | v0.2.2 | > 2.0.8 | MIT | 2026-09-20 | 0
 

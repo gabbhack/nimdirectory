@@ -98,7 +98,7 @@ async function examples(form) {
         if (restore)
             for (const field of form.querySelectorAll('input'))
                 field.value = params.get(field.name) || '';
-        matches = filters.similar ? similarExamples(rows, filters.similar) : searchExamples(rows, filters);
+        matches = filters.similar ? similarExamples(rows, filters.similar) : searchExamples(rows, filters, packages);
         const label = filters.similar ? 'similar examples' : matches.length === 1 ? 'example' : 'examples';
         status.textContent = matches.length
             ? matches.length.toLocaleString('en') + ' ' + label
