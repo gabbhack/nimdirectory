@@ -88,17 +88,16 @@ export async function testFollowing(page: Page) {
     await page.evaluate((oldValue) => {
       const data = JSON.parse(oldValue!);
       data.following.streams = {};
+      delete data.following.canvas;
+      data.collections['Web & <b>tools</b>'] = [];
       dispatchEvent(
         new StorageEvent('storage', { key: 'nimdirectory.following', oldValue, newValue: JSON.stringify(data) }),
       );
     }, base);
     await page.waitForFunction(() => !!JSON.parse(localStorage.getItem('nimdirectory.following')!).following.streams);
-    assert.deepEqual(Object.keys((await saved()).following).sort(), [
-      'canvas',
-      'colors',
-      'nimony~other~canvas',
-      'streams',
-    ]);
+    const merged = await saved();
+    assert.deepEqual(Object.keys(merged.following).sort(), ['colors', 'nimony~other~canvas', 'streams']);
+    assert.deepEqual(merged.collections['Web & <b>tools</b>'], []);
     await peer.goto('/pkg/streams.html');
     await peer.locator('[data-follow][aria-pressed=true]').click();
     await page.waitForFunction(() => !JSON.parse(localStorage.getItem('nimdirectory.following')!).following.streams);

@@ -134,14 +134,20 @@ async function start() {
     const pending = lastWrite;
     lastWrite = undefined;
     // A renderer can acquire the lock before it sees the preceding tab's storage event.
-    // Recover only new subscriptions from that same base, never a later removal.
+    // Apply subscription changes only when both writes read the same library.
     if (pending && event.key === key && event.oldValue === pending.before && event.newValue) {
       const incoming = event.newValue;
       void save((data) => {
         if (JSON.stringify(data) !== pending.after) return false;
         const previous = load(pending.before);
+        const other = load(incoming);
         let changed = false;
-        for (const [id, seen] of Object.entries(load(incoming).following)) {
+        for (const id of Object.keys(previous.following)) {
+          if (other.following[id] || !data.following[id]) continue;
+          forget(data, id);
+          changed = true;
+        }
+        for (const [id, seen] of Object.entries(other.following)) {
           if (previous.following[id] || data.following[id]) continue;
           data.following[id] = seen;
           changed = true;
