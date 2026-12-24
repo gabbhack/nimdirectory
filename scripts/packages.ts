@@ -247,8 +247,8 @@ export function uncertainManifest(p: Package) {
 }
 
 export function parsePackages(records: PackageRecord[], unavailable: PackageRecord[] = []) {
-  const packages = records.filter((row) => row.alias == null).map(normalize);
-  const cachedCompilers = new Set(records.filter((row) => row.cachedCompiler).map(packageId));
+  const inputs = records.filter((row) => row.alias == null);
+  const packages = inputs.map(normalize);
   const candidates = unavailable.map(normalize);
   const failedUrls = new Map<string, string | null>();
   for (const p of candidates) indexUrls(failedUrls, p, p.id);
@@ -307,7 +307,7 @@ export function parsePackages(records: PackageRecord[], unavailable: PackageReco
   }
   for (const name of aliases.keys()) lookup(name)?.aliases.push(name);
 
-  for (const p of packages) {
+  for (const [i, p] of packages.entries()) {
     // Qualify transitive unpinned pnak siblings once, even in a cycle.
     if (p.nimony && p.pnakUrl) {
       const queue = new Set([p]);
@@ -321,7 +321,7 @@ export function parsePackages(records: PackageRecord[], unavailable: PackageReco
       }
     }
 
-    const cached = cachedCompilers.has(p.id);
+    const cached = inputs[i].cachedCompiler;
     for (const dep of p.dependencies) {
       const url = dependencyUrl(dep);
       const address = url && repositoryKey(url);
