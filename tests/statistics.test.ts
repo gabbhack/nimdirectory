@@ -242,3 +242,18 @@ test('complementary partial scans preserve known per-tag counts without inventin
   assert.equal(activities.get(1)?.downloads, null);
   assert.deepEqual(activities.get(1)?.releases.map(r => [r.tag, r.downloads]), [['v1', 2], ['v2', 0]]);
 });
+
+test('a complete scan cannot establish totals when a second scan contains another measured tag', async () => {
+  const first = pkg({a: 2});
+  first.github.releases[0].tag = 'v2';
+  const second = pkg({b: 3});
+  const partial = { ...second, github: { ...second.github, count: 2, cursor: 'next' } };
+  for (const packages of [[first, partial], [partial, first]]) {
+    const { activities, stats } = await statistics(packages, '2026-01-03');
+    const data = activities.get(1);
+    assert.deepEqual(data?.releases.map(r => [r.tag, r.downloads]).sort(), [['v1', 3], ['v2', 2]]);
+    assert.equal(data?.downloads, null);
+    assert.equal(stats.history[1].files, null);
+    assert.equal(stats.history[1].points.at(-1)?.[2], null);
+  }
+});
