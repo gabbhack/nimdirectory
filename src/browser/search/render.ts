@@ -1,5 +1,5 @@
 import { compatibility, nimVersion } from '../discover-search.ts';
-import type { ApiSymbol } from '../docs-search.ts';
+import type { SymbolLink } from '../docs-search.ts';
 import type { Package } from './catalog.ts';
 import type { Hit } from './providers.ts';
 
@@ -36,7 +36,7 @@ interface Options {
   version: string;
   nimony: boolean;
   textHits: Map<Package, Hit>;
-  apiHits: Map<string, ApiSymbol>;
+  apiHits: Map<string, SymbolLink>;
 }
 
 export function card(pkg: Package, { term, readme, version, nimony, textHits, apiHits }: Options) {

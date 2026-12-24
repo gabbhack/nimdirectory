@@ -481,6 +481,45 @@ test('GitLab keeps a verified file when another blob fails in a follow-up reques
   assert.equal(pkg.readme?.text, '# Old');
 });
 
+test('a missing or mismatched GitLab blob cannot erase a known manifest or restore a deleted README', async (t) => {
+  const missing = project('missing'),
+    changed = project('changed'),
+    gone = project('gone');
+  const packages = [missing, changed, gone];
+  const previous = sourceCache(
+    packages.map((pkg) => ({
+      ...pkg,
+      manifest: { name: pkg.name + '.nimble', text: 'old' },
+      readme: { name: 'README.md', text: 'deleted' },
+    })),
+  );
+  let calls = 0;
+  t.mock.method(globalThis, 'fetch', async () =>
+    ++calls === 1
+      ? reply(...packages.map((pkg) => node(pkg, [blob(pkg.name + '.nimble', 'a')])))
+      : reply(
+          node(missing, [], { repository: {} }),
+          node(changed, [blob('changed.nimble', 'b', 'other')]),
+          node(gone, [], { repository: null }),
+        ),
+  );
+  await run(packages, previous, noWait);
+  assert.equal(calls, 2);
+  assert.deepEqual(
+    packages.map((p) => p.manifest?.text),
+    ['old', 'old', undefined],
+  );
+  assert(packages.every((p) => !p.readme));
+});
+
+test('invalid GitLab object IDs are isolated before saving the source snapshot', async (t) => {
+  const pkg = project('demo');
+  const previous = sourceCache([{ ...pkg, manifest: { name: 'demo.nimble', text: 'old' } }]);
+  t.mock.method(globalThis, 'fetch', async () => reply(node(pkg, [blob('demo.nimble', 'x', 'bad')])));
+  await run([pkg], previous, noWait);
+  assert.equal(pkg.manifest?.text, 'old');
+});
+
 test('a rejected token is discarded permanently, including the next GitLab batch', async (t) => {
   const before = process.env.GITLAB_TOKEN;
   process.env.GITLAB_TOKEN = 'fake-token';

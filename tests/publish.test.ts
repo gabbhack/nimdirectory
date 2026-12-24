@@ -73,6 +73,7 @@ test('versions, feeds and analytics share merged releases and keep the latest de
     {
       name: 'demo',
       hasManifest: true,
+      cachedManifestAt: '2026-02-28T15:00:00Z',
       requires: ['nim', 'missing'],
       activity: {
         repoId: 1,
@@ -117,6 +118,7 @@ test('versions, feeds and analytics share merged releases and keep the latest de
   assert.equal(JSON.parse(read('api/v1/analytics.json')).months.at(-1).releases, 2);
   assert.match(result.dashboards['/analytics.html'], /data-month="2026-02" data-releases="2"/);
   const api = JSON.parse(read('api/v1/packages/demo.json'));
+  assert.equal(api.cachedManifestAt, '2026-02-28T15:00:00Z');
   assert.deepEqual([api.declaredDirect, api.resolvedDirect, api.unresolvedDirect], [1, 0, 1]);
   const series = JSON.parse(read('api/v1/packages/demo/statistics.json'));
   assert.deepEqual(series.development, [

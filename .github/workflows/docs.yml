@@ -2,18 +2,25 @@ name: Package documentation
 
 on:
   workflow_call:
-  workflow_dispatch:
+    outputs:
+      as_of:
+        description: UTC timestamp shared by the worker and the full build
+        value: ${{ jobs.docs.outputs.as_of }}
+      revision:
+        description: Published gh-pages revision or bootstrap for the first run
+        value: ${{ jobs.docs.outputs.revision }}
 
 permissions:
   contents: read
 
-concurrency: documentation
-
 jobs:
   docs:
-    if: github.ref == 'refs/heads/master'
+    if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    outputs:
+      as_of: ${{ steps.restore.outputs.as_of }}
+      revision: ${{ steps.restore.outputs.revision }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -23,29 +30,36 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci --ignore-scripts
-      - name: Get public metadata from a successful directory build
+      - name: Restore published versions
+        id: restore
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "as_of=$(date -u +%FT%TZ)" >> "$GITHUB_OUTPUT"
+          revision=$(bash scripts/restore-snapshots.sh --docs-only)
+          echo "revision=$revision" >> "$GITHUB_OUTPUT"
+      - name: Reuse public metadata from a successful directory build
         uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: .cache/sources.json
-          key: sources-v1-${{ github.run_id }}
+          key: sources-v1-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: sources-v1-
-      - name: Reuse completed revisions and save the next verified snapshot
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        with:
-          path: .cache/docs.json
-          key: docs-v1-${{ github.run_id }}
-          restore-keys: docs-v1-
-      - name: Recover published versions and bootstrap missing metadata
+      - name: Validate metadata or collect it on a cold start
         env:
           GH_TOKEN: ${{ github.token }}
+          NIMDIR_AS_OF: ${{ steps.restore.outputs.as_of }}
           NIMDIR_GITHUB: '1'
-        run: |
-          mkdir -p .cache
-          if [ ! -s .cache/docs.json ]; then bash scripts/restore-snapshots.sh --docs-only; fi
-          if [ ! -s .cache/sources.json ]; then
-            node --input-type=module -e "import { collect } from './scripts/sources.mjs'; await collect()"
-          fi
+        run: node scripts/docs-sources.ts
       - name: Collect public blobs and process modules in isolated containers
         env:
           GH_TOKEN: ${{ github.token }}
-        run: node scripts/docs-worker.mjs
+          NIMDIR_AS_OF: ${{ steps.restore.outputs.as_of }}
+        run: |
+          /usr/bin/time -v node scripts/docs-worker.ts
+          mv .cache/docs.json docs.json
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: docs-${{ github.run_id }}-${{ github.run_attempt }}
+          path: docs.json
+          if-no-files-found: error
+          retention-days: 5

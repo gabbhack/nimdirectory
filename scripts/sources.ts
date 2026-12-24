@@ -572,8 +572,8 @@ export const collect = Effect.fnUntraced(function* (asOfUtc: string) {
     const prior = sources.get(pkg);
     for (const key of ['manifest', 'readme'] as const) {
       const file = pkg[key];
-      // A stale fallback retains the time of its last successful lookup.
-      if (file && file !== prior?.[key]) file.observedAt = asOfUtc;
+      // Older caches have no timestamp. Preserve that uncertainty on a failed lookup.
+      if (file) pkg[key] = { ...file, observedAt: file === prior?.[key] ? (file.observedAt ?? null) : asOfUtc };
     }
   }
   return yield* Effect.try({

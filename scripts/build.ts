@@ -40,7 +40,7 @@ export const prepare = Effect.fnUntraced(function* (ctx: BuildContext) {
   const previous = yield* read('history', () => readHistory());
   const rows = yield* (yield* Sources).load;
   const online = ctx.mode === 'collect' && ctx.github && !ctx.source;
-  const catalog = yield* prepareCatalog(rows, ctx.asOfUtc.slice(0, 10), previous, online);
+  const catalog = yield* prepareCatalog(rows, ctx.asOfUtc, previous, online);
   return yield* read('validate snapshot', () =>
     decodeSnapshot(
       {

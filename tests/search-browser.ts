@@ -68,4 +68,24 @@ export async function testProgressiveSearch(page: Page) {
   await page.locator('.example').first().waitFor();
   assert.deepEqual(indexes, ['/js/packages.json', '/js/symbols.json', '/js/examples.json']);
   page.off('request', track);
+
+  // A README match must not hide an API match until the visitor opens the API tab.
+  const link = { id: 'jsonlite', kind: 'proc', name: 'intentionally', url: '/docs/jsonlite/latest/#example' };
+  await page.route('**/js/symbolLinks.json', (route) => route.fulfill({ json: [link] }), { times: 1 });
+  await page.route(
+    '**/js/symbols.json',
+    (route) => route.fulfill({ json: [{ ...link, module: 'jsonlite', signature: 'proc intentionally()' }] }),
+    { times: 1 },
+  );
+  await page.goto('/?q=intentionally');
+  const order = async () => {
+    await status.filter({ hasText: '2 results' }).waitFor();
+    assert.deepEqual(await page.locator('.card h2').allTextContents(), ['jsonlite', 'canvas']);
+    assert.equal(await page.locator('.card-footer a').first().getAttribute('href'), link.url);
+  };
+  await order();
+  await page.locator('a[data-view=api]').click();
+  await page.locator('.symbol').first().waitFor();
+  await page.locator('a[data-view=packages]').click();
+  await order();
 }

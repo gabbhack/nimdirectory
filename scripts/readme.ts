@@ -6,10 +6,18 @@ import { DomUtils, parseDocument } from 'htmlparser2';
 import { Marked } from 'marked';
 import sanitizeHtml from 'sanitize-html';
 
-// A README is untrusted, even when it comes from a known repository. Render
-// GFM first, then apply one allowlist to Markdown, embedded HTML and highlights.
 export function renderReadme(file: SourceFile | undefined, source: Source) {
   if (!file?.text) return '';
+  try {
+    return preview(file.name, file.text, source);
+  } catch (error) {
+    console.warn('Cannot render README for', source.url ?? file.name, error instanceof Error ? error.message : error);
+    return '';
+  }
+}
+
+// Apply one allowlist to Markdown, embedded HTML and highlights.
+function preview(name: string, text: string, source: Source) {
   const slugger = new GithubSlugger();
   const headings = new Set<string>();
   const unnumbered = new Map<string, string | null>();
@@ -38,9 +46,9 @@ export function renderReadme(file: SourceFile | undefined, source: Source) {
       },
     },
   });
-  const html = /\.(rst|txt)$/i.test(file.name)
-    ? `<pre>${file.text.replaceAll('&', '&amp;').replaceAll('<', '&lt;')}</pre>`
-    : markdown.parse(file.text, { async: false });
+  const html = /\.(rst|txt)$/i.test(name)
+    ? `<pre>${text.replaceAll('&', '&amp;').replaceAll('<', '&lt;')}</pre>`
+    : markdown.parse(text, { async: false });
 
   let explicit: Set<string> | undefined;
   function localAnchor(value: string) {
