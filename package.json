@@ -6,7 +6,7 @@
     "node": ">=24.2"
   },
   "scripts": {
-    "check": "tsc && tsc -p tsconfig.browser.json --noEmit",
+    "check": "tsc && tsc -p tsconfig.browser.json --noEmit && ASTRO_TELEMETRY_DISABLED=1 astro check --tsconfig tsconfig.astro.json",
     "test": "node --test tests/*.test.ts",
     "test:browser": "node tests/browser.ts",
     "collect": "node scripts/build.ts collect",
@@ -19,6 +19,7 @@
   "dependencies": {
     "@fontsource-variable/inter": "5.3.2",
     "@napi-rs/canvas": "1.2.1",
+    "astro": "7.5.3",
     "effect": "4.0.0-beta.107",
     "fuse.js": "7.5.0",
     "github-slugger": "2.0.0",
@@ -26,9 +27,11 @@
     "htmlparser2": "12.0.0",
     "marked": "18.4.4",
     "pagefind": "1.6.0",
+    "preact": "11.3.0",
     "sanitize-html": "2.19.0"
   },
   "devDependencies": {
+    "@astrojs/check": "0.9.12",
     "@types/node": "24.19.5",
     "@types/sanitize-html": "2.16.2",
     "playwright": "1.66.1",
