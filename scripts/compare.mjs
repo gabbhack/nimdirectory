@@ -89,8 +89,10 @@ export function recommendations(packages, graph, byId, day) {
     const connected = new Set([...uniqueIds(node.requires), ...uniqueIds(node.usedBy)]);
     const similar = ranked.filter(c => !connected.has(c.pkg.id) && (!p.kind || !c.pkg.kind || p.kind === c.pkg.kind));
     const topic = ({ reasons: r }) => r.tag ? '#' + r.tag : r.description || r.topic;
-    group('Alternatives to ' + p.name, similar.filter(c => c.reasons.tag ||
-      (c.reasons.description && (c.reasons.API || c.reasons.topic || c.reasons.dependency))), topic, { compare: true });
+    const alternatives = similar.filter(c => c.reasons.tag ||
+      (c.reasons.description && (c.reasons.API || c.reasons.topic || c.reasons.dependency))).slice(0, 3);
+    p.alternatives = alternatives.map(c => ({ id: c.pkg.id, reason: topic(c) }));
+    group('Alternatives to ' + p.name, alternatives, topic, { compare: true });
     group('Frequently used together', ranked.filter(c => c.consumers).sort((a, b) => b.consumers - a.consumers),
       c => `${c.consumers} shared consumer${c.consumers === 1 ? '' : 's'}`);
     group('Similar libraries', similar.filter(c => c.pkg.kind !== 'application' && (c.reasons.API || c.reasons.topic || c.reasons.tag)),
@@ -167,6 +169,7 @@ export function buildCompare({ packages, byId, stats, day }) {
         <datalist id="compare-options"></datalist>
         <button disabled>Add package</button>
         <button type="button" id="compare-share" hidden>Copy link</button>
+        <button type="button" id="compare-copy" hidden>Copy for AI</button>
       </form>
       <div id="compare-status" role="status">Loading package names…</div>
       <div id="compare-selected" aria-label="Selected packages"></div>

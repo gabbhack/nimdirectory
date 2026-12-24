@@ -1,7 +1,10 @@
 import assert from 'node:assert/strict';
+import { verifyMarkdown } from '../scripts/verify-markdown.mjs';
 import { chromium } from 'playwright';
 import { execFileSync, spawn } from 'node:child_process';
 import { once } from 'node:events';
+
+verifyMarkdown();
 
 // Run against built HTML, including our actual CSP, Pagefind WASM and local assets.
 const server = spawn('python3', ['-u', '-m', 'http.server', '0', '-b', '127.0.0.1', '-d', 'public'], { stdio: ['ignore', 'pipe', 'ignore'] });
@@ -294,6 +297,7 @@ try {
   await (await import('./discover-browser.mjs')).testDiscovery(page);
   await fits();
 
+  await (await import('./llms-browser.mjs')).testMarkdown(page);
   await (await import('./compare-browser.mjs')).testCompare(page);
   await (await import('./highlight-browser.mjs')).testHighlight(page);
 

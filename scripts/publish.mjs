@@ -89,7 +89,8 @@ export function publish(context, { analytics, categories, authors, weekly }) {
     const history = stats.history[p.activity.repoId];
     const path = api + '/packages/' + p.id;
     write(path + '.json', { ...records[i], author: p.author, platforms: p.platforms, kind: p.kind,
-      commit: p.commit, manifest: p.manifest, requires: p.requires, builds: p.builds });
+      commit: p.commit, manifest: p.manifest, requires: p.requires, builds: p.builds,
+      markdown: `/pkg/${p.id}.md`, context: p.contextUrl, alternatives: p.alternatives });
     write(path + '/versions.json', { development: p.version, stable: p.stable, prerelease: p.prerelease,
       tag: p.latestTag, pnakTag: p.pnakTag, docs: p.docVersions || [], releases: history?.releases || p.activity.releases });
     write(path + '/dependencies.json', p.dependencies);
@@ -148,8 +149,13 @@ export function publish(context, { analytics, categories, authors, weekly }) {
     <p>Use the exact case-sensitive <code>id</code> from packages.json. Try ${packageLink(sample)} ·
       ${['','versions','dependencies','dependents','statistics','examples','symbols'].map(apiLink).join(' · ')}.</p>
     <p><a href="https://github.com/gabbhack/nimdirectory/blob/master/API.md">Schema and limitations</a> · <a href="/api/v1/nimdirectory.nim" download>Nim client</a></p>
+    <h2>Markdown and AI tools</h2>
+    <p>Start at <a href="/llms.txt">llms.txt</a>, <a href="/docs/llms.txt">API references</a> or <a href="/nimony/llms.txt">Nimony</a>.
+    Read the <a href="/developers/index.md">Markdown guide</a> for package lookup, comparisons and version selection.</p>
+    <p>Try <a href="/pkg/${sample.id}.md">${esc(sample.id)}.md</a> or <a href="${sample.contextUrl}" download="${sample.id}-context.md">download context</a>.
+    Copy for AI uses your clipboard. The directory does not send anything to an AI service.</p>
     <h2 id="feeds">Subscribe</h2><ul>${news.map(([path, name]) => `<li>${name} · ${links(path)}</li>`).join('')}</ul>
     <p>Individual feeds are available for <a href="/categories/">categories</a>, <a href="/author/">repository owners</a> and <a href="/packages/">packages</a>.</p>
     <h2>README badges</h2><p>Open a package and expand <strong>README badges</strong> to copy the Markdown. The images refresh when the directory is published.</p>
-    <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a></article>`);
+    <a href="https://github.com/nim-lang/packages/">Submit a package ↗</a></article>`, { markdown: true });
 }
